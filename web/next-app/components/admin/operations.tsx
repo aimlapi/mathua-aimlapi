@@ -171,7 +171,10 @@ export default function AdminOperations() {
               <Card>
                 <CardHeader>
                   <CardTitle>Cache</CardTitle>
-                  <CardDescription>Process-local cache hit and error counters. Redis command counters are not collected yet.</CardDescription>
+                  <CardDescription>
+                    Process-local cache hit and error counters. Redis command counters track this process&apos;s client-level
+                    operations, not provider-billed commands.
+                  </CardDescription>
                 </CardHeader>
                 <CardContent>
                   <dl className="grid gap-4 sm:grid-cols-2">
@@ -181,7 +184,44 @@ export default function AdminOperations() {
                     <Fact label="Misses" value={count(data.cache.misses)} />
                     <Fact label="Errors" value={count(data.cache.errors)} />
                     <Fact label="Scope" value={data.cache.scope} />
+                    <Fact label="Redis client attached" value={data.cache.redis_commands.available ? 'Yes' : 'No'} />
+                    <Fact label="Redis operations attempted" value={count(data.cache.redis_commands.attempted)} />
+                    <Fact label="Redis operations succeeded" value={count(data.cache.redis_commands.succeeded)} />
+                    <Fact label="Redis operations errors" value={count(data.cache.redis_commands.errors)} />
                   </dl>
+                  {!data.cache.redis_commands.available ? (
+                    <p className="mt-4 font-mono text-[11px] text-mathua-muted">
+                      No Redis client is attached to this process; command counters stay empty.
+                    </p>
+                  ) : data.cache.redis_commands.by_command.length === 0 ? (
+                    <p className="mt-4 font-mono text-[11px] text-mathua-muted">No Redis operations recorded yet.</p>
+                  ) : (
+                    <div className="mt-4">
+                      <p className="mb-2 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+                        Redis operations by command
+                      </p>
+                      <Table>
+                        <TableHeader>
+                          <TableRow>
+                            <TableHead>Command</TableHead>
+                            <TableHead className="text-right">Attempted</TableHead>
+                            <TableHead className="text-right">Succeeded</TableHead>
+                            <TableHead className="text-right">Errors</TableHead>
+                          </TableRow>
+                        </TableHeader>
+                        <TableBody>
+                          {data.cache.redis_commands.by_command.map((row) => (
+                            <TableRow key={row.command}>
+                              <TableCell>{row.command}</TableCell>
+                              <TableCell className="text-right tabular-nums">{count(row.attempted)}</TableCell>
+                              <TableCell className="text-right tabular-nums">{count(row.succeeded)}</TableCell>
+                              <TableCell className="text-right tabular-nums">{count(row.errors)}</TableCell>
+                            </TableRow>
+                          ))}
+                        </TableBody>
+                      </Table>
+                    </div>
+                  )}
                 </CardContent>
               </Card>
 

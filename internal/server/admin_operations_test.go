@@ -99,6 +99,11 @@ func TestAdminOperationsSnapshotShapeAndNoSecrets(t *testing.T) {
 	if out.Cache.Source != "live_process" || out.Cache.Mode != "memory" || out.Cache.RedisConfigured {
 		t.Errorf("cache = %+v", out.Cache)
 	}
+	if out.Cache.RedisCommands.Available || out.Cache.RedisCommands.Source != "redis_client" ||
+		out.Cache.RedisCommands.Attempted != 0 || out.Cache.RedisCommands.ByCommand == nil ||
+		len(out.Cache.RedisCommands.ByCommand) != 0 {
+		t.Errorf("redis command counters = %+v", out.Cache.RedisCommands)
+	}
 	if len(out.RateLimit.Limiters) == 0 || out.RateLimit.Source != "live_process" {
 		t.Errorf("rate_limit = %+v", out.RateLimit)
 	}
@@ -147,6 +152,36 @@ func TestAdminOperationsSnapshotShapeAndNoSecrets(t *testing.T) {
 	}
 	if !out.Budget.Configured || out.Budget.MonthlyBudgetUSD != 425.5 {
 		t.Errorf("budget = %+v", out.Budget)
+	}
+}
+
+func TestAdminOperationsSummarizesRedisCommandCounters(t *testing.T) {
+	stats := cache.RedisStats{
+		Attempted: 19,
+		Succeeded: 17,
+		Errors:    2,
+		ByCommand: map[string]cache.RedisCommandStats{
+			"set":   {Attempted: 4, Succeeded: 4},
+			"ping":  {Attempted: 2, Succeeded: 2},
+			"get":   {Attempted: 12, Succeeded: 10, Errors: 2},
+			"other": {Attempted: 1},
+		},
+	}
+	got := summarizeOperationsRedisCommands(stats)
+	if !got.Available || got.Source != "redis_client" || got.Attempted != 19 || got.Succeeded != 17 || got.Errors != 2 {
+		t.Fatalf("summary = %+v", got)
+	}
+	if len(got.ByCommand) != 4 {
+		t.Fatalf("by_command = %+v", got.ByCommand)
+	}
+	wantOrder := []string{"get", "other", "ping", "set"}
+	for i, name := range wantOrder {
+		if got.ByCommand[i].Command != name {
+			t.Fatalf("by_command order = %+v, want %v", got.ByCommand, wantOrder)
+		}
+	}
+	if got.ByCommand[0].Attempted != 12 || got.ByCommand[0].Succeeded != 10 || got.ByCommand[0].Errors != 2 {
+		t.Errorf("get row = %+v", got.ByCommand[0])
 	}
 }
 

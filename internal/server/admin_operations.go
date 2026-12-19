@@ -11,6 +11,7 @@ import (
 	"strings"
 	"time"
 
+	"github.com/chuma-beep/mathua/internal/cache"
 	"github.com/chuma-beep/mathua/internal/grader"
 	"github.com/chuma-beep/mathua/internal/storage"
 )
@@ -58,14 +59,31 @@ type adminOperationsProcess struct {
 	GCPauseSecondsTotal float64 `json:"gc_pause_seconds_total"`
 }
 
+type adminOperationsRedisCommand struct {
+	Command   string `json:"command"`
+	Attempted uint64 `json:"attempted"`
+	Succeeded uint64 `json:"succeeded"`
+	Errors    uint64 `json:"errors"`
+}
+
+type adminOperationsRedisCommands struct {
+	Source    string                        `json:"source"`
+	Available bool                          `json:"available"`
+	Attempted uint64                        `json:"attempted"`
+	Succeeded uint64                        `json:"succeeded"`
+	Errors    uint64                        `json:"errors"`
+	ByCommand []adminOperationsRedisCommand `json:"by_command"`
+}
+
 type adminOperationsCache struct {
-	Source          string `json:"source"`
-	Mode            string `json:"mode"`
-	RedisConfigured bool   `json:"redis_configured"`
-	Hits            uint64 `json:"hits"`
-	Misses          uint64 `json:"misses"`
-	Errors          uint64 `json:"errors"`
-	Scope           string `json:"scope"`
+	Source          string                       `json:"source"`
+	Mode            string                       `json:"mode"`
+	RedisConfigured bool                         `json:"redis_configured"`
+	Hits            uint64                       `json:"hits"`
+	Misses          uint64                       `json:"misses"`
+	Errors          uint64                       `json:"errors"`
+	Scope           string                       `json:"scope"`
+	RedisCommands   adminOperationsRedisCommands `json:"redis_commands"`
 }
 
 type adminOperationsLimiter struct {
@@ -265,6 +283,35 @@ func operationsBuildInfo() adminOperationsBuild {
 	return out
 }
 
+// summarizeOperationsRedisCommands returns client operation counters with a
+// fixed sorted category order. It reports client-level operations, not wire
+// commands sent by other replicas or provider-billed usage.
+func summarizeOperationsRedisCommands(stats cache.RedisStats) adminOperationsRedisCommands {
+	out := adminOperationsRedisCommands{
+		Source:    "redis_client",
+		Available: true,
+		Attempted: stats.Attempted,
+		Succeeded: stats.Succeeded,
+		Errors:    stats.Errors,
+		ByCommand: make([]adminOperationsRedisCommand, 0, len(stats.ByCommand)),
+	}
+	names := make([]string, 0, len(stats.ByCommand))
+	for name := range stats.ByCommand {
+		names = append(names, name)
+	}
+	sort.Strings(names)
+	for _, name := range names {
+		row := stats.ByCommand[name]
+		out.ByCommand = append(out.ByCommand, adminOperationsRedisCommand{
+			Command:   name,
+			Attempted: row.Attempted,
+			Succeeded: row.Succeeded,
+			Errors:    row.Errors,
+		})
+	}
+	return out
+}
+
 // GET /api/admin/operations is a read-only operations snapshot built from
 // live process counters and small database aggregates. It never writes state,
 // never reads provider credentials and never includes learner identity.
@@ -287,12 +334,17 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 		role = normalizeProcessRole(os.Getenv("MATHUA_ROLE"))
 	}
 
-	// Cache statistics are process-local atomics. Redis command counters are
-	// intentionally absent until a later observability track adds them.
+	// Cache statistics are process-local atomics. Redis command counters come
+	// from this process's Redis client when one is attached and never send a
+	// command just to render this snapshot.
 	cacheSection := adminOperationsCache{
 		Source: "live_process",
 		Mode:   "disabled",
 		Scope:  "process_local",
+		RedisCommands: adminOperationsRedisCommands{
+			Source:    "redis_client",
+			ByCommand: []adminOperationsRedisCommand{},
+		},
 	}
 	if s.cache != nil {
 		cs := s.cache.Stats()
@@ -301,6 +353,9 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 		cacheSection.Hits = cs.Hits
 		cacheSection.Misses = cs.Misses
 		cacheSection.Errors = cs.Errors
+		if rc := s.cache.Redis(); rc != nil {
+			cacheSection.RedisCommands = summarizeOperationsRedisCommands(rc.Stats())
+		}
 	}
 
 	limiters := []struct {
@@ -509,7 +564,7 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 	response := adminOperationsResponse{
 		GeneratedAt: now.Format(time.RFC3339),
 		Notes: map[string]string{
-			"redis_command_counters": "Redis command counters are not collected yet. A later observability track will add them.",
+			"redis_command_counters": "Redis command counters are client-level operations by fixed command category from this process's Redis client. They exclude other replicas and are not provider-billed totals.",
 		},
 		Runtime: adminOperationsRuntime{
 			Source:       "live_process",
