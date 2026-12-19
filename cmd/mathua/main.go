@@ -100,6 +100,26 @@ func openRepo() (storage.Repository, string, error) {
 	return r, path, err
 }
 
+func envFlag(name string) bool {
+	switch strings.ToLower(strings.TrimSpace(os.Getenv(name))) {
+	case "1", "true", "yes", "on":
+		return true
+	default:
+		return false
+	}
+}
+
+// sharedRedisURL returns the configured Redis URL only when this process may
+// use the shared database. Load tests and local-limit mode must not spend the
+// quota of a production Redis database, and an operator can disable it without
+// deleting the secret.
+func sharedRedisURL() string {
+	if envFlag("MATHUA_LOADTEST") || envFlag("MATHUA_DISABLE_SHARED_REDIS") {
+		return ""
+	}
+	return strings.TrimSpace(os.Getenv("REDIS_URL"))
+}
+
 // adminCommand is the operator's bootstrap. It is the only way the first administrator comes
 // into existence, and it is a shell command on purpose.
 //
@@ -756,7 +776,7 @@ func main() {
 	}
 
 	var cacheStore cache.Store
-	if redisURL := strings.TrimSpace(os.Getenv("REDIS_URL")); redisURL != "" {
+	if redisURL := sharedRedisURL(); redisURL != "" {
 		rc, rerr := cache.NewRedisClient(redisURL)
 		if rerr != nil {
 			log.Printf("warning: REDIS_URL connect failed (%v); falling back to bounded in-memory cache", rerr)
@@ -765,6 +785,9 @@ func main() {
 			cacheStore = cache.NewRedisStore(rc, cache.RedisPrefix())
 			fmt.Println("cache enabled: Redis connected via REDIS_URL (shared cache and distributed rate limits)")
 		}
+	} else if strings.TrimSpace(os.Getenv("REDIS_URL")) != "" {
+		fmt.Println("cache enabled: shared Redis disabled for load-test/local mode; using bounded in-memory cache")
+		cacheStore = cache.NewMemoryStore(8192)
 	} else {
 		cacheStore = cache.NewMemoryStore(8192)
 	}
@@ -907,17 +930,13 @@ func main() {
 		var workerLoopCtx context.Context
 		workerLoopCtx, workerLoopCancel = context.WithCancel(context.Background())
 		go func() {
+			// Warm once at worker startup. Repeating this every 25 seconds wrote
+			// three cache keys per worker continuously (about 10,400 Redis
+			// commands per worker per day). Production and staging shared one
+			// free Upstash database, whose 500,000-command monthly quota was
+			// exhausted by those writers alone. Public requests populate and
+			// refresh the leaderboard cache on demand from here on.
 			recordBackgroundJob(usageMeter, func() { srv.WarmLeaderboardCache(workerLoopCtx) })
-			ticker := time.NewTicker(25 * time.Second)
-			defer ticker.Stop()
-			for {
-				select {
-				case <-workerLoopCtx.Done():
-					return
-				case <-ticker.C:
-					recordBackgroundJob(usageMeter, func() { srv.WarmLeaderboardCache(workerLoopCtx) })
-				}
-			}
 		}()
 		go func() {
 			backoff := 250 * time.Millisecond
