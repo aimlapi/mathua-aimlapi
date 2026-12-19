@@ -1,12 +1,15 @@
 package server
 
 import (
+	"context"
 	"os"
 	"strconv"
 	"strings"
 	"sync"
 	"sync/atomic"
 	"time"
+
+	"github.com/chuma-beep/mathua/internal/cache"
 )
 
 // abuseTracker counts repeated refusals per identity in a short window. It is
@@ -20,6 +23,8 @@ type abuseTracker struct {
 	window    time.Duration
 	flagged   atomic.Uint64
 	now       func() time.Time
+	redis     *cache.RedisClient
+	circuit   redisCircuit
 }
 
 type abuseEntry struct {
@@ -50,12 +55,42 @@ func newAbuseTracker() *abuseTracker {
 	}
 }
 
+// attachRedis switches this tracker to the shared Redis counter while keeping
+// the in-memory tracker as the fallback whenever Redis is unavailable.
+func (a *abuseTracker) attachRedis(client *cache.RedisClient) {
+	if a == nil || client == nil {
+		return
+	}
+	a.redis = client
+}
+
+func abuseRedisKey(identity string) string {
+	return cache.RedisPrefix() + "abuse:" + hashedIdentityKey("abuse", identity)
+}
+
 // Observe records one refusal for key and reports whether the key crossed the
 // threshold. It is bounded and never blocks for long.
 func (a *abuseTracker) Observe(key string) bool {
 	if a == nil || key == "" {
 		return false
 	}
+	if a.redis != nil && a.circuit.allow(time.Now()) {
+		ctx, cancel := context.WithTimeout(context.Background(), redisOpTimeout)
+		count, err := a.redis.IncrementWindow(ctx, abuseRedisKey(key), a.window)
+		cancel()
+		if err == nil {
+			if count == int64(a.threshold) {
+				a.flagged.Add(1)
+				return true
+			}
+			return false
+		}
+		a.circuit.fail("abuse tracker", err)
+	}
+	return a.observeLocal(key)
+}
+
+func (a *abuseTracker) observeLocal(key string) bool {
 	now := a.now()
 	a.mu.Lock()
 	defer a.mu.Unlock()

@@ -191,10 +191,19 @@ fails without writing if the Neon API key is missing or revoked.
   accounts by account id and guests or anonymous callers by trusted client
   address. Minting a fresh guest row no longer resets the bucket.
 - Slow AI and extraction requests keep the per-identity limit and gain a
-  process-wide `MATHUA_SLOW_MAX_CONCURRENCY` limit (default 16).
-- Repeated HTTP 429 and 403 responses are counted in a bounded abuse tracker.
-  Crossing `MATHUA_ABUSE_THRESHOLD` (default 20 in 300 seconds) records an abuse
-  flag and a metric. It does not block ordinary learning.
+  global `MATHUA_SLOW_MAX_CONCURRENCY` limit (default 16). When shared Redis is
+  configured, per-user and global permits are expiring leases in Redis with
+  atomic acquire and release scripts, so the limits hold across replicas. A
+  Redis error falls back to the bounded in-process guard.
+- Repeated HTTP 429 and 403 responses are counted with an atomic fixed-window
+  Redis counter when shared Redis is configured and in a bounded local map
+  otherwise. Crossing `MATHUA_ABUSE_THRESHOLD` (default 20 in 300 seconds)
+  records one abuse flag and metric per identity per window. It does not block
+  ordinary learning. Shared rate-limit and guard keys use a domain-separated
+  keyed HMAC of the identity derived from the application secret, never a raw
+  address, account id or unkeyed hash.
+- Redis client operation counters expose attempted, succeeded and error counts
+  by fixed command category for `/metrics`, without extra Redis commands.
 - Existing request timeouts, grading deadline, load shedding, database pool
   limits and graceful shutdown remain in force.
 - Production web and staging shared one free Upstash database. The key prefix
@@ -215,8 +224,9 @@ fails without writing if the Neon API key is missing or revoked.
   cache and distributed rate limits)` with no fresh quota errors. Staging was
   redeployed to the same image and, with `MATHUA_LOADTEST=1`, logged that
   shared Redis is disabled for load-test mode. Upstash charges per command on
-  this plan, so command usage needs monitoring. The in-process abuse tracker
-  and slow-request concurrency guard remain per replica.
+  this plan, so command usage needs monitoring. Shared Redis now carries the
+  abuse window counters and slow-request concurrency leases across replicas.
+  The local trackers remain as bounded fallback when Redis is unavailable.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.
@@ -365,5 +375,9 @@ Rollback:
   capacity. Neon remains `0.25` to `8` CU max on the Launch plan, below the 16
   CU measured staging ceiling. A $50 organization spend alert is
   notification-only and does not cap scale-out cost.
-- The in-process abuse tracker and slow-request guard are per replica. Shared
-  Redis counters can replace them if staging shows a need.
+- Shared abuse counters and slow-request leases add one Redis operation per
+  refused request and two per slow request (acquire and release) when shared
+  Redis is configured. A Redis outage falls back to per-replica local guards
+  with throttled warnings, so limits become per replica until Redis returns.
+  Crashed replicas stop holding a slow-request permit when its three-minute
+  lease TTL expires; a failed release holds capacity until the same expiry.

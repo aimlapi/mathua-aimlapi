@@ -247,6 +247,26 @@ func (s *Server) handleMetrics(w http.ResponseWriter, r *http.Request) {
 		fmt.Fprintf(&b, "mathua_cache_hits_total{mode=%q} %d\n", cs.Mode, cs.Hits)
 		fmt.Fprintf(&b, "mathua_cache_misses_total{mode=%q} %d\n", cs.Mode, cs.Misses)
 		fmt.Fprintf(&b, "mathua_cache_errors_total{mode=%q} %d\n", cs.Mode, cs.Errors)
+		if rc := s.cache.Redis(); rc != nil {
+			rs := rc.Stats()
+			cmds := make([]string, 0, len(rs.ByCommand))
+			for cmd := range rs.ByCommand {
+				cmds = append(cmds, cmd)
+			}
+			sort.Strings(cmds)
+			b.WriteString("# HELP mathua_redis_commands_attempted_total Redis client operations attempted.\n")
+			b.WriteString("# TYPE mathua_redis_commands_attempted_total counter\n")
+			b.WriteString("# HELP mathua_redis_commands_succeeded_total Redis client operations that completed.\n")
+			b.WriteString("# TYPE mathua_redis_commands_succeeded_total counter\n")
+			b.WriteString("# HELP mathua_redis_commands_errors_total Redis client operations that returned an error.\n")
+			b.WriteString("# TYPE mathua_redis_commands_errors_total counter\n")
+			for _, cmd := range cmds {
+				st := rs.ByCommand[cmd]
+				fmt.Fprintf(&b, "mathua_redis_commands_attempted_total{command=%q} %d\n", cmd, st.Attempted)
+				fmt.Fprintf(&b, "mathua_redis_commands_succeeded_total{command=%q} %d\n", cmd, st.Succeeded)
+				fmt.Fprintf(&b, "mathua_redis_commands_errors_total{command=%q} %d\n", cmd, st.Errors)
+			}
+		}
 	}
 
 	// Load-shedding backpressure metrics.

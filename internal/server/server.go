@@ -471,6 +471,8 @@ func WithCache(store cache.Store) Option {
 			s.mcpLimiter.attachRedis("mcp", rc)
 			s.writeLimiter.attachRedis("write", rc)
 			s.shareLimiter.attachRedis("share", rc)
+			s.abuse.attachRedis(rc)
+			s.slowConcurrency.attachRedis("slow", rc)
 		}
 	}
 }
