@@ -349,7 +349,10 @@ func TestAdminInfrastructureReportEmptyArrays(t *testing.T) {
 				Records json.RawMessage `json:"records"`
 			} `json:"actual_provider_reported"`
 		} `json:"cost"`
-		Imported json.RawMessage `json:"imported_usage_samples"`
+		Imported     json.RawMessage `json:"imported_usage_samples"`
+		UsageSummary struct {
+			Providers json.RawMessage `json:"providers"`
+		} `json:"imported_usage"`
 	}
 	if err := json.Unmarshal(rec.Body.Bytes(), &body); err != nil {
 		t.Fatalf("decode report: %v", err)
@@ -361,10 +364,105 @@ func TestAdminInfrastructureReportEmptyArrays(t *testing.T) {
 		"usage.gauges":                  body.Usage.Gauges,
 		"cost.actual_provider_reported": body.Cost.Actual.Records,
 		"imported_usage_samples":        body.Imported,
+		"imported_usage.providers":      body.UsageSummary.Providers,
 	} {
 		if string(raw) != "[]" {
 			t.Errorf("%s = %s, want [] not null", name, raw)
 		}
+	}
+}
+
+func TestAdminInfrastructureSummarizesImportedProviderUsage(t *testing.T) {
+	store, err := storage.NewSQLiteStore(":memory:")
+	if err != nil {
+		t.Fatalf("store: %v", err)
+	}
+	t.Cleanup(func() { store.Close() })
+	ctx := context.Background()
+	for _, sample := range []storage.InfraUsageSample{
+		{
+			Provider: "upstash", Resource: "redis", Metric: "month_to_date_billing_usd",
+			PeriodStart: "2026-12-01", PeriodEnd: "2026-12-18", Value: 12.5,
+			Unit: "USD", Source: "upstash_developer_api",
+		},
+		{
+			Provider: "upstash", Resource: "redis", Metric: "month_to_date_billing_usd",
+			PeriodStart: "2026-12-01", PeriodEnd: "2026-12-19", Value: 13.75,
+			Unit: "USD", Source: "upstash_developer_api",
+		},
+		{
+			Provider: "upstash", Resource: "redis", Metric: "daily_net_commands",
+			PeriodStart: "2026-12-19", PeriodEnd: "2026-12-19", Value: 4200,
+			Unit: "commands", Source: "upstash_developer_api",
+		},
+		{
+			Provider: "upstash", Resource: "redis", Metric: "month_to_date_requests",
+			PeriodStart: "2026-12-01", PeriodEnd: "2026-12-19", Value: 500000,
+			Unit: "requests", Source: "upstash_developer_api",
+		},
+		{
+			Provider: "neon", Resource: "postgres", Metric: "compute_cu_hours",
+			PeriodStart: "2026-12-19", PeriodEnd: "2026-12-19", Value: 2,
+			Unit: "cu_hours", Source: "neon_consumption_history_v2",
+		},
+	} {
+		if inserted, err := store.RecordInfraUsageSample(ctx, sample); err != nil || !inserted {
+			t.Fatalf("record %s/%s: inserted=%v err=%v", sample.Provider, sample.Metric, inserted, err)
+		}
+	}
+	server := New(nil, store, nil)
+	rec := httptest.NewRecorder()
+	server.handleAdminInfrastructure(rec, httptest.NewRequest("GET", "/api/admin/infrastructure?range=30d", nil))
+	if rec.Code != http.StatusOK {
+		t.Fatalf("report = %d %s", rec.Code, rec.Body.String())
+	}
+	var body struct {
+		Cost struct {
+			Actual struct {
+				AmountMinor int64 `json:"amount_minor"`
+			} `json:"actual_provider_reported"`
+		} `json:"cost"`
+		ImportedUsage struct {
+			SampleCount int `json:"sample_count"`
+			Providers   []struct {
+				Provider    string `json:"provider"`
+				SampleCount int    `json:"sample_count"`
+				Latest      []struct {
+					Metric      string  `json:"metric"`
+					Value       float64 `json:"value"`
+					Unit        string  `json:"unit"`
+					PeriodStart string  `json:"period_start"`
+					PeriodEnd   string  `json:"period_end"`
+					Source      string  `json:"source"`
+				} `json:"latest"`
+			} `json:"providers"`
+		} `json:"imported_usage"`
+	}
+	if err := json.Unmarshal(rec.Body.Bytes(), &body); err != nil {
+		t.Fatalf("decode: %v", err)
+	}
+	if body.Cost.Actual.AmountMinor != 0 {
+		t.Fatalf("provider usage snapshots leaked into actual bills: %d", body.Cost.Actual.AmountMinor)
+	}
+	if body.ImportedUsage.SampleCount != 5 || len(body.ImportedUsage.Providers) != 2 {
+		t.Fatalf("imported usage summary = %+v", body.ImportedUsage)
+	}
+	if body.ImportedUsage.Providers[0].Provider != "neon" || body.ImportedUsage.Providers[1].Provider != "upstash" {
+		t.Fatalf("provider order = %+v", body.ImportedUsage.Providers)
+	}
+	upstash := body.ImportedUsage.Providers[1]
+	if upstash.SampleCount != 4 || len(upstash.Latest) != 3 {
+		t.Fatalf("upstash summary = %+v", upstash)
+	}
+	latest := map[string]float64{}
+	for _, point := range upstash.Latest {
+		latest[point.Metric] = point.Value
+		if point.PeriodStart == "" || point.PeriodEnd == "" || point.Unit == "" || point.Source != "upstash_developer_api" {
+			t.Errorf("incomplete usage point: %+v", point)
+		}
+	}
+	if latest["month_to_date_billing_usd"] != 13.75 || latest["daily_net_commands"] != 4200 || latest["month_to_date_requests"] != 500000 {
+		t.Fatalf("latest upstash values = %+v", latest)
 	}
 }
 

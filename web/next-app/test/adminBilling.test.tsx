@@ -88,6 +88,7 @@ beforeEach(() => {
       monthly_budget_usd: 400,
       budget_exceeded: false,
     },
+    imported_usage: { sample_count: 0, providers: [] },
   })
 })
 
@@ -171,7 +172,7 @@ describe('admin finance pages', () => {
     expect(screen.getAllByText('$123.45').length).toBeGreaterThan(0)
     expect(screen.getByText(/within the configured budget/)).toBeTruthy()
     expect(screen.getByText(/No provider usage samples are imported/)).toBeTruthy()
-    expect(screen.getByText(/Neon compute, object-storage bytes and edge egress are missing/)).toBeTruthy()
+    expect(screen.getByText(/Neon compute, Upstash Redis commands, object-storage bytes and edge egress are missing/)).toBeTruthy()
     expect(adminInfrastructure).toHaveBeenCalledWith(30)
     expect(adminRevenue).not.toHaveBeenCalled()
   })
@@ -188,5 +189,41 @@ describe('admin finance pages', () => {
     await screen.findByRole('heading', { name: 'Costs and usage' })
     expect(screen.queryByText(/Neon compute is still missing/)).toBeNull()
     expect(screen.getByText(/1 provider usage sample imported/)).toBeTruthy()
+  })
+
+  it('shows imported Upstash usage snapshots separately from actual bills', async () => {
+    const base = await vi.mocked(adminInfrastructure)()
+    vi.mocked(adminInfrastructure).mockResolvedValueOnce({
+      ...base,
+      imported_usage_samples: [
+        { Provider: 'upstash', Resource: 'redis', Metric: 'month_to_date_billing_usd' },
+        { Provider: 'upstash', Resource: 'redis', Metric: 'daily_net_commands' },
+      ],
+      imported_usage: {
+        sample_count: 2,
+        providers: [{
+          provider: 'upstash',
+          sample_count: 2,
+          latest: [
+            {
+              metric: 'daily_net_commands', value: 4200, unit: 'commands',
+              period_start: '2026-12-19', period_end: '2026-12-19', source: 'upstash_developer_api',
+            },
+            {
+              metric: 'month_to_date_billing_usd', value: 13.75, unit: 'USD',
+              period_start: '2026-12-01', period_end: '2026-12-19', source: 'upstash_developer_api',
+            },
+          ],
+        }],
+      },
+    })
+    render(<AdminBillingInfrastructure />)
+    await screen.findByRole('heading', { name: 'Costs and usage' })
+    expect(screen.getByText('Imported provider usage')).toBeTruthy()
+    expect(screen.getByText('Reported month-to-date billing')).toBeTruthy()
+    expect(screen.getAllByText('$13.75').length).toBeGreaterThan(0)
+    expect(screen.getByText('4.2K commands')).toBeTruthy()
+    expect(screen.getAllByText('$123.45').length).toBeGreaterThan(0)
+    expect(screen.getByText(/Month-to-date values are cumulative snapshots/)).toBeTruthy()
   })
 })

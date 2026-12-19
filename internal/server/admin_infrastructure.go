@@ -4,6 +4,7 @@ import (
 	"context"
 	"net/http"
 	"os"
+	"sort"
 	"strconv"
 	"strings"
 	"time"
@@ -66,6 +67,103 @@ func nonNilSlice[T any](in []T) []T {
 		return []T{}
 	}
 	return in
+}
+
+type importedUsagePoint struct {
+	Metric      string  `json:"metric"`
+	Value       float64 `json:"value"`
+	Unit        string  `json:"unit"`
+	PeriodStart string  `json:"period_start"`
+	PeriodEnd   string  `json:"period_end"`
+	Source      string  `json:"source"`
+	ImportedAt  string  `json:"imported_at"`
+}
+
+type importedUsageProvider struct {
+	Provider    string               `json:"provider"`
+	SampleCount int                  `json:"sample_count"`
+	Latest      []importedUsagePoint `json:"latest"`
+}
+
+type importedUsageSummary struct {
+	SampleCount int                     `json:"sample_count"`
+	Providers   []importedUsageProvider `json:"providers"`
+}
+
+// summarizeImportedUsage keeps provider samples separate from both app
+// measurements and actual provider bills. Month-to-date provider values are
+// cumulative snapshots, so only the latest sample per metric is shown and
+// nothing here is summed into money totals.
+func summarizeImportedUsage(samples []storage.InfraUsageSample) importedUsageSummary {
+	summary := importedUsageSummary{SampleCount: len(samples), Providers: make([]importedUsageProvider, 0)}
+	byProvider := make(map[string]map[string]storage.InfraUsageSample)
+	counts := make(map[string]int)
+	for _, sample := range samples {
+		provider := strings.ToLower(strings.TrimSpace(sample.Provider))
+		if provider == "" {
+			continue
+		}
+		counts[provider]++
+		if byProvider[provider] == nil {
+			byProvider[provider] = make(map[string]storage.InfraUsageSample)
+		}
+		metric := strings.TrimSpace(sample.Metric)
+		if metric == "" {
+			continue
+		}
+		prev, exists := byProvider[provider][metric]
+		if !exists || newerUsageSample(sample, prev) {
+			byProvider[provider][metric] = sample
+		}
+	}
+	providers := make([]string, 0, len(counts))
+	for provider := range counts {
+		providers = append(providers, provider)
+	}
+	sort.Strings(providers)
+	for _, provider := range providers {
+		metrics := make([]string, 0, len(byProvider[provider]))
+		for metric := range byProvider[provider] {
+			metrics = append(metrics, metric)
+		}
+		sort.Strings(metrics)
+		latest := make([]importedUsagePoint, 0, len(metrics))
+		for _, metric := range metrics {
+			sample := byProvider[provider][metric]
+			importedAt := ""
+			if !sample.ImportedAt.IsZero() {
+				importedAt = sample.ImportedAt.UTC().Format(time.RFC3339)
+			}
+			latest = append(latest, importedUsagePoint{
+				Metric:      metric,
+				Value:       sample.Value,
+				Unit:        sample.Unit,
+				PeriodStart: sample.PeriodStart,
+				PeriodEnd:   sample.PeriodEnd,
+				Source:      sample.Source,
+				ImportedAt:  importedAt,
+			})
+		}
+		summary.Providers = append(summary.Providers, importedUsageProvider{
+			Provider:    provider,
+			SampleCount: counts[provider],
+			Latest:      latest,
+		})
+	}
+	return summary
+}
+
+func newerUsageSample(candidate, current storage.InfraUsageSample) bool {
+	if candidate.PeriodEnd != current.PeriodEnd {
+		return candidate.PeriodEnd > current.PeriodEnd
+	}
+	if candidate.PeriodStart != current.PeriodStart {
+		return candidate.PeriodStart > current.PeriodStart
+	}
+	if !candidate.ImportedAt.Equal(current.ImportedAt) {
+		return candidate.ImportedAt.After(current.ImportedAt)
+	}
+	return candidate.Value > current.Value
 }
 
 func usageTotalValue(rows []storage.UsageTotal, metric, kind string) int64 {
@@ -247,6 +345,7 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 			"actual_provider_reported": "Imported provider billing records. Empty until an operator imports them.",
 			"estimated":                "Configured rate card multiplied by measured or configured usage. Not a provider invoice.",
 			"allocated_per_user":       "Estimated total divided by active users. This is an allocation, not a provider charge per learner.",
+			"imported_provider_usage":  "Provider-reported usage samples imported from provider APIs or operator imports. Month-to-date values are snapshots, not additive bills, and are not included in actual provider-reported bills.",
 		},
 		"usage": map[string]any{
 			"active_users": map[string]int64{
@@ -306,6 +405,7 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 			"budget_exceeded":    budgetExceeded,
 		},
 		"imported_usage_samples": usageSamples,
+		"imported_usage":         summarizeImportedUsage(usageSamples),
 	}
 	w.Header().Set("Cache-Control", "private, no-store")
 	writeJSON(w, response)
