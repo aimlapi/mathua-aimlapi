@@ -4245,6 +4245,10 @@ func (s *Server) handleStudyAnswer(w http.ResponseWriter, r *http.Request) {
 			writeError(w, "no active question; re-serve it", 409)
 			return
 		}
+		if errors.Is(err, storage.ErrStudySubmissionExpired) {
+			writeError(w, "submission expired; re-serve the question", 409)
+			return
+		}
 		if errors.Is(err, storage.ErrStudySubmissionPayloadMismatch) {
 			writeError(w, "submission_id already used with a different answer", 409)
 			return

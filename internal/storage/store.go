@@ -246,6 +246,9 @@ var (
 	// ErrStudySubmissionInProgress means a concurrent transaction owns the key
 	// and has not stored its response yet. The caller should retry.
 	ErrStudySubmissionInProgress = errors.New("study submission is still in progress")
+	// ErrStudySubmissionExpired means the stored response was compacted after
+	// its replay window. The caller should re-serve the question.
+	ErrStudySubmissionExpired = errors.New("study submission response expired")
 )
 
 // StudySubmissionStore is implemented by the SQL stores. It is separate from
@@ -253,6 +256,7 @@ var (
 type StudySubmissionStore interface {
 	CommitStudySubmission(c StudySubmissionCommit) (StudySubmissionOutcome, error)
 	GetStudySubmission(studentID, operation, submissionID string) (*StudySubmission, error)
+	CompactStudySubmissions(olderThan time.Time, limit int) (int64, error)
 }
 
 // StudyEffectStore is the durable outbox for effects that must run after the

@@ -26,9 +26,11 @@ missing remedial target. The current code logs these failures and continues.
 row carries the submission id, effect kind and JSON payload. The rows are
 inserted in one batched statement, so the answer does not pay one round trip per
 effect. `ProcessStudyEffects` claims a bounded batch, applies each effect and
-marks it complete. A failed effect stays pending with exponential backoff and
-its `last_error` and attempt count remain inspectable. The server starts a
-worker at startup and drains every five seconds. Completed rows older than
+marks it complete. `ProcessStudyEffectsBatch` returns the completed count so
+the worker backs off while idle. A failed effect stays pending with exponential
+backoff and its `last_error` and attempt count remain inspectable. The server
+starts a worker at startup. It drains at 250 ms while effects are pending,
+then backs off on empty polls up to five seconds. Completed rows older than
 seven days are pruned hourly in bounded batches; pending and failed rows are
 never pruned.
 
@@ -56,9 +58,10 @@ move the disk-backed c80 result: both the batched and unbatched builds measured
 about 448 requests/s on the same btrfs scratch disk, so the residual cost is the
 extra rows and their transaction work, not the statement count.
 
-The background worker drains immediately at startup and every five seconds. It
-does not rely on an in-memory signal for durability, so a missed wakeup delays
-an effect but cannot lose it.
+The background worker drains immediately at startup. While work completes it
+drains at 250 ms; on empty polls it backs off from 250 ms up to five seconds and
+resets when new effects appear. It does not rely on an in-memory signal for
+durability, so a missed wakeup delays an effect but cannot lose it.
 
 ## Required behavior
 

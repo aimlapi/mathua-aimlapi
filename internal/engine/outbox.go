@@ -96,9 +96,17 @@ func (e *Engine) filteredStudyEffects(source, conceptID, attemptID string, corre
 // call after every answer and from the background worker. A failure is left
 // pending with a retry time rather than failing the answer that produced it.
 func (e *Engine) ProcessStudyEffects(studentID string, limit int) error {
+	_, err := e.ProcessStudyEffectsBatch(studentID, limit)
+	return err
+}
+
+// ProcessStudyEffectsBatch is ProcessStudyEffects returning how many effects
+// completed successfully. The worker uses the count to back off while idle
+// instead of polling every 250 ms forever.
+func (e *Engine) ProcessStudyEffectsBatch(studentID string, limit int) (int, error) {
 	store, ok := e.repo.(storage.StudyEffectStore)
 	if !ok {
-		return nil
+		return 0, nil
 	}
 	if limit <= 0 {
 		limit = 50
@@ -106,8 +114,9 @@ func (e *Engine) ProcessStudyEffects(studentID string, limit int) error {
 	now := time.Now().UTC()
 	effects, err := store.ClaimStudyEffects(studentID, now, limit)
 	if err != nil {
-		return fmt.Errorf("claim study effects: %w", err)
+		return 0, fmt.Errorf("claim study effects: %w", err)
 	}
+	completed := 0
 	for _, effect := range effects {
 		if err := e.applyStudyEffect(effect); err != nil {
 			log.Printf("warning: study effect %d %s for %s/%s failed: %v", effect.ID, effect.Effect, effect.StudentID, effect.SubmissionID, err)
@@ -119,9 +128,21 @@ func (e *Engine) ProcessStudyEffects(studentID string, limit int) error {
 		}
 		if err := store.CompleteStudyEffect(effect.ID); err != nil {
 			log.Printf("warning: complete study effect %d: %v", effect.ID, err)
+			continue
 		}
+		completed++
 	}
-	return nil
+	return completed, nil
+}
+
+// CompactStudySubmissions replaces old stored response bodies with a compact
+// expired marker while leaving attempts and XP untouched.
+func (e *Engine) CompactStudySubmissions(olderThan time.Time, limit int) (int64, error) {
+	store, ok := e.repo.(storage.StudySubmissionStore)
+	if !ok {
+		return 0, nil
+	}
+	return store.CompactStudySubmissions(olderThan, limit)
 }
 
 // PruneStudyEffects removes completed outbox rows older than the cutoff.

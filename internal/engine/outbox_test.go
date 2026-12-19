@@ -50,8 +50,12 @@ func TestOutbox_ProcessesCorrectAnswerEffects(t *testing.T) {
 		t.Fatalf("answer: %v", err)
 	}
 	effects := e.repo.(storage.StudyEffectStore)
-	if err := e.ProcessStudyEffects(st.ID, 50); err != nil {
+	processed, err := e.ProcessStudyEffectsBatch(st.ID, 50)
+	if err != nil {
 		t.Fatal(err)
+	}
+	if processed == 0 {
+		t.Fatal("outbox processed no effects")
 	}
 	pending, err := effects.ClaimStudyEffects(st.ID, time.Now().UTC().Add(time.Second), 50)
 	if err != nil {
