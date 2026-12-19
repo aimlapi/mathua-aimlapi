@@ -207,6 +207,8 @@ type Server struct {
 	// Diag/quiz sessions stay in memory by design (Fix 6): short-lived
 	// capability UUIDs swept hourly; a restart just means a retake.
 	mu                sync.Mutex
+	startedAt         time.Time
+	processRole       string
 	analyticsCache    *adminAnalyticsCache
 	authLimiter       *rateLimiter
 	authEmailLimiter  *rateLimiter
@@ -433,6 +435,23 @@ func WithFriends(enabled bool) Option {
 	}
 }
 
+// WithProcessRole records the role this process was started with (all, web or
+// worker). It is exposed on the admin operations page as a safe process fact.
+func WithProcessRole(role string) Option {
+	return func(s *Server) {
+		s.processRole = normalizeProcessRole(role)
+	}
+}
+
+func normalizeProcessRole(role string) string {
+	switch strings.ToLower(strings.TrimSpace(role)) {
+	case "web", "worker", "all":
+		return strings.ToLower(strings.TrimSpace(role))
+	default:
+		return "all"
+	}
+}
+
 // WithCache attaches a shared ephemeral cache (Redis in multi-replica mode or
 // bounded in-memory TTL store locally) and wires distributed Redis rate
 // limiting onto all server limiters when Redis is available.
@@ -519,6 +538,8 @@ func New(eng *engine.Engine, repo storage.Repository, auth *auth.AuthService, op
 		eng:                    eng,
 		repo:                   repo,
 		auth:                   auth,
+		startedAt:              time.Now(),
+		processRole:            normalizeProcessRole(os.Getenv("MATHUA_ROLE")),
 		diagSessions:           make(map[string]*diagnostic.Session),
 		diagCreated:            make(map[string]time.Time),
 		quizSessions:           make(map[string]*quiz.Session),
@@ -1130,6 +1151,7 @@ func (s *Server) Register(mux *http.ServeMux) {
 	// boundary and does not open any of these routes.
 	mux.HandleFunc("/api/admin/me", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminMe))))
 	mux.HandleFunc("/api/admin/overview", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminOverview))))
+	mux.HandleFunc("/api/admin/operations", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminOperations))))
 	mux.HandleFunc("/api/admin/analytics/live", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminAnalyticsLive))))
 	mux.HandleFunc("/api/admin/analytics", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminAnalytics))))
 	mux.HandleFunc("/api/admin/reports", s.logRequest(cors(s.requirePermission(admin.ReportsRead, s.handleAdminReports))))
