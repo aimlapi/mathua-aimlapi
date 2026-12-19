@@ -330,6 +330,7 @@ type Server struct {
 	// event rather than one per refused request.
 	killMu           sync.Mutex
 	killSwitchLogged bool
+	liveInfra        liveInfrastructureRuntimeConfig
 }
 
 // AILimits are the per-request token budgets the AI handlers apply.
@@ -1193,6 +1194,7 @@ func (s *Server) Register(mux *http.ServeMux) {
 	mux.HandleFunc("/api/admin/billing/revenue", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminBillingRevenue))))
 	mux.HandleFunc("/api/admin/billing/transactions", s.logRequest(cors(s.writeLimiter.middleware(s.requirePermission(admin.Access, s.handleAdminBillingTransactionImport)))))
 	mux.HandleFunc("/api/admin/infrastructure", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminInfrastructure))))
+	mux.HandleFunc("/api/admin/infrastructure/live", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminInfrastructureLive))))
 	mux.HandleFunc("/api/admin/infrastructure/billing", s.logRequest(cors(s.writeLimiter.middleware(s.requirePermission(admin.Access, s.handleAdminInfrastructureBilling)))))
 	mux.HandleFunc("/api/admin/infrastructure/usage", s.logRequest(cors(s.writeLimiter.middleware(s.requirePermission(admin.Access, s.handleAdminInfrastructureUsage)))))
 	mux.HandleFunc("/api/admin/audit", s.logRequest(cors(s.requirePermission(admin.AuditRead, s.handleAdminAudit))))

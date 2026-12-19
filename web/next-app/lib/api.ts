@@ -3537,6 +3537,117 @@ export const AdminInfrastructureSchema = z.object({
 })
 export type AdminInfrastructure = z.infer<typeof AdminInfrastructureSchema>
 
+const AdminLiveFlyRoleCountSchema = z.object({
+	total: z.number(),
+	started: z.number(),
+	stopped: z.number(),
+	other: z.number(),
+	role: z.string(),
+})
+
+const AdminLiveFlySummarySchema = z.object({
+	total: z.number(),
+	started: z.number(),
+	stopped: z.number(),
+	other: z.number(),
+	regions: z.array(z.string()),
+	release_versions: z.array(z.string()),
+	images: z.array(z.string()),
+	by_role: z.array(AdminLiveFlyRoleCountSchema),
+})
+
+const AdminLiveFlyMachineSchema = z.object({
+	id: z.string(),
+	state: z.string(),
+	region: z.string(),
+	role: z.string(),
+	process_group: z.string(),
+	release_version: z.string(),
+	image_tag: z.string(),
+	guest_cpu_kind: z.string(),
+	guest_cpus: z.number(),
+	guest_memory_mb: z.number(),
+})
+
+const AdminLiveFlyAppSchema = z.object({
+	app: z.string(),
+	available: z.boolean(),
+	error: z.string(),
+	machines: z.array(AdminLiveFlyMachineSchema),
+	summary: AdminLiveFlySummarySchema,
+})
+
+const AdminLiveNeonEndpointSchema = z.object({
+	id: z.string(),
+	branch_id: z.string(),
+	type: z.string(),
+	current_state: z.string(),
+	region_id: z.string(),
+	autoscaling_limit_min_cu: z.number(),
+	autoscaling_limit_max_cu: z.number(),
+	suspend_timeout_seconds: z.number(),
+	pooler_enabled: z.boolean(),
+	disabled: z.boolean(),
+})
+
+const AdminLiveNeonSummarySchema = z.object({
+	total: z.number(),
+	active: z.number(),
+	suspended: z.number(),
+	other: z.number(),
+	min_cu: z.number(),
+	max_cu: z.number(),
+})
+
+const AdminLiveUpstashDatabaseSchema = z.object({
+	name: z.string(),
+	database_type: z.string(),
+	type: z.string(),
+	plan: z.string(),
+	state: z.string(),
+	region: z.string(),
+	tls: z.boolean().nullable(),
+	max_requests_limit: z.number().nullable(),
+	max_bandwidth: z.number().nullable(),
+	max_clients: z.number().nullable(),
+	max_entry_size: z.number().nullable(),
+	budget: z.number().nullable(),
+	eviction: z.boolean().nullable(),
+	prod_pack_enabled: z.boolean().nullable(),
+})
+
+export const AdminLiveInfrastructureSchema = z.object({
+	generated_at: z.string(),
+	notes: z.object({
+		scope: z.string(),
+		not_billing: z.string(),
+		credentials: z.string(),
+	}),
+	providers: z.object({
+		fly: z.object({
+			configured: z.boolean(),
+			available: z.boolean(),
+			error: z.string(),
+			apps: z.array(AdminLiveFlyAppSchema),
+			apps_summary: AdminLiveFlySummarySchema,
+		}),
+		neon: z.object({
+			configured: z.boolean(),
+			available: z.boolean(),
+			error: z.string(),
+			endpoints: z.array(AdminLiveNeonEndpointSchema),
+			summary: AdminLiveNeonSummarySchema,
+		}),
+		upstash: z.object({
+			configured: z.boolean(),
+			available: z.boolean(),
+			error: z.string(),
+			database: AdminLiveUpstashDatabaseSchema.nullable(),
+		}),
+	}),
+})
+export type AdminLiveInfrastructure = z.infer<typeof AdminLiveInfrastructureSchema>
+
 const AdminOperationsPoolSchema = z.object({
 	open_connections: z.number(),
 	in_use: z.number(),
@@ -3706,6 +3817,12 @@ export async function adminInfrastructure(days = 30): Promise<AdminInfrastructur
 	const res = await authedFetch(`${API_BASE}/api/admin/infrastructure?range=${days}d`, { cache: 'no-store' })
 	if (!res.ok) await throwWithResponse(res, 'Could not load infrastructure report')
 	return validateResponse(AdminInfrastructureSchema, await res.json(), 'adminInfrastructure')
+}
+
+export async function adminLiveInfrastructure(): Promise<AdminLiveInfrastructure> {
+	const res = await authedFetch(`${API_BASE}/api/admin/infrastructure/live`, { cache: 'no-store' })
+	if (!res.ok) await throwWithResponse(res, 'Could not load live infrastructure status')
+	return validateResponse(AdminLiveInfrastructureSchema, await res.json(), 'adminLiveInfrastructure')
 }
 
 export interface AdminBillingTransactionImport {

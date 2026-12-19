@@ -17,6 +17,7 @@ provider-native spending alerts remain explicit operator actions.
 | Background work | Worker process drains outbox, warms leaderboard, generates and delivers notifications and runs extraction jobs |
 | AI | Shared provider chain with per-identity and global daily request caps; BYOK records estimated spend |
 | Cost visibility | Admin Finance pages at `/admin/billing` and `/admin/billing/costs`; Neon consumption history imported daily by GitHub Actions, Upstash Redis usage has a manual Developer API importer, while Fly and Cloudflare bills remain manual imports |
+| Live provider status | Admin page at `/admin/infrastructure`; read-only Fly, Neon and Upstash metadata; no live provider token env for these variables is configured in production yet |
 
 Fixed costs are dominated by always-running Fly machines, especially the
 duplicate staging topology. Variable costs are Neon compute and transfer, AI
@@ -147,6 +148,83 @@ The rate card is configured by `MATHUA_COST_*` environment variables. Defaults
 are documented list-price estimates and must not be presented as billed
 amounts. `MATHUA_MONTHLY_BUDGET_USD` enables the budget-exceeded flag when set
 above zero.
+
+### Live provider status
+
+The admin page `/admin/infrastructure` shows read-only live provider inventory
+from three provider APIs. It is an operations inventory, not a cost report.
+The page calls `GET /api/admin/infrastructure/live`, which requires
+`admin.access`, accepts only `GET`, returns `Cache-Control: private, no-store`
+and writes nothing to the database. It does not change provider resources,
+plans or billing settings, and it adds no schema.
+
+The response contains `generated_at`, three notes keys (`scope`, `not_billing`
+and `credentials`) and `providers.fly`, `providers.neon` and
+`providers.upstash`. Each provider section carries `configured`, `available`,
+`error` and only allowlisted metadata fields. A missing credential set produces
+HTTP 200 with `configured: false`, `available: false` and empty arrays. The
+page renders a Not configured state for each provider.
+
+Provider errors use safe classification codes (`timeout`, `canceled`,
+`network_error`, `unauthorized`, `not_found`, `rate_limited`,
+`upstream_error`, `http_error`, `invalid_response`, `response_too_large`,
+`invalid_configuration` and `partial_failure`) rather than raw provider
+response bodies or request URLs.
+
+All provider requests run server-side with a five-second overall timeout and a
+four-second per-provider timeout. The three providers fetch concurrently, and
+Fly app requests also run concurrently. The browser receives no provider
+credentials. Responses omit raw provider payloads and include only the fields
+listed below.
+
+Configuration is server-side environment only. No live provider token for
+these new variables is configured in the production runtime today, so the page
+shows the not-configured state instead of failing.
+
+- **Fly Machines.** Set `MATHUA_LIVE_FLY_TOKEN` to a read-only token. Use an
+  organization-scoped or app-scoped read-only token when Fly supports one.
+  `MATHUA_LIVE_FLY_APPS` optionally sets a comma-separated app list and
+  defaults to `mathua,mathua-sympy`. The server calls
+  `GET https://api.machines.dev/v1/apps/{app}/machines` with Bearer
+  authentication. Safe fields are machine id, state, region, process group
+  from `config.metadata.fly_process_group`, release version from
+  `config.metadata.fly_release_version`, image tag as the last path segment and
+  guest CPU kind, CPU count and memory when present. The response omits
+  machine environment variables, registry hosts and the rest of machine
+  metadata. `mathua-sympy` machines classify as role `sympy`. Other apps use
+  process groups `web`, `worker` or `other`. Summaries report total, started,
+  stopped and other counts plus unique regions, release versions and image tags
+  per app and by role. If one Fly app request fails while another succeeds, the
+  provider reports `available: true`, an error code of `partial_failure` and the
+  failed app row carries its own error code.
+- **Neon.** Set `MATHUA_LIVE_NEON_API_KEY` and
+  `MATHUA_LIVE_NEON_PROJECT_ID`. `MATHUA_LIVE_NEON_BRANCHES` optionally filters
+  the returned endpoints to a comma-separated list of branch ids. The server
+  calls `GET https://console.neon.tech/api/v2/projects/{project_id}/endpoints`
+  with Bearer authentication. Safe fields are endpoint id, branch id, type,
+  current state, region id, autoscaling minimum and maximum CU,
+  `suspend_timeout_seconds`, `pooler_enabled` and `disabled`. The response
+  omits connection URIs, hosts, passwords and the rest of the endpoint payload.
+  The summary reports total, active, suspended and other endpoint counts and
+  the minimum and maximum configured CU range.
+- **Upstash Redis.** Use the same `UPSTASH_EMAIL`, `UPSTASH_API_KEY` and
+  `UPSTASH_DATABASE_ID` variables as the usage importer. The Developer API key
+  is read-only. The server calls
+  `GET https://api.upstash.com/v2/redis/database/{id}?credentials=hide` with
+  HTTP Basic authentication. Safe fields are database name, database type,
+  type, plan, state, region, TLS, max requests limit, max bandwidth, max
+  clients, max entry size, budget, eviction and production pack flag when
+  present. The response omits REST tokens, the read-only REST token, password,
+  account email, endpoint host and raw payload. These credentials are also not
+  configured in deployment secrets today, so this card shows not configured
+  until the owner creates a Developer API key.
+
+Live provider status is separate from imported provider usage, actual provider
+bills, estimated costs and per-user allocations. None of the live fields are
+stored in `infra_usage_samples` or `infra_billing_records`, and they do not feed
+the cost report. Actual provider bills and cost estimates remain on the Finance
+pages `/admin/billing` and `/admin/billing/costs`. The automated tests use
+`httptest` servers and injected base URLs, never live provider APIs.
 
 ### Import Neon consumption history
 

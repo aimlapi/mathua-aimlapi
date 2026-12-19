@@ -8,6 +8,7 @@ import {
   Layers,
   Mail,
   MessagesSquare,
+  Network,
   Settings,
   Shield,
   Trophy,
@@ -30,6 +31,7 @@ export interface AdminNavItem {
 export const ADMIN_ITEMS: AdminNavItem[] = [
   { label: 'Overview', href: '/admin', perm: 'admin.access', icon: ChartNoAxesColumn, group: 'Operate' },
   { label: 'Operations', href: '/admin/operations', perm: 'admin.access', icon: Settings, group: 'Operate' },
+  { label: 'Live infrastructure', href: '/admin/infrastructure', perm: 'admin.access', icon: Network, group: 'Operate' },
   { label: 'Reports', href: '/admin/reports', perm: 'reports.read', icon: FileText, group: 'Operate' },
   { label: 'Users', href: '/admin/users', perm: 'users.read', icon: Users, group: 'Operate' },
   { label: 'Messages', href: '/admin/messages', perm: 'users.read', icon: Mail, group: 'Operate' },

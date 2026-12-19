@@ -173,6 +173,13 @@ labeled separately and must not be presented as provider invoices. See
 [`usage-based-infrastructure.md`](usage-based-infrastructure.md) for the table,
 request shapes and revenue labels.
 
+The read-only `/admin/infrastructure` page and
+`GET /api/admin/infrastructure/live` route show live Fly, Neon and Upstash
+provider metadata for administrators. They change no provider resources or
+plans, write no database rows and separate live inventory from billing,
+imported usage and cost estimates. Provider credentials stay server-side and
+the endpoint returns only classified errors and allowlisted metadata.
+
 ## What the frontend is not
 
 `AdminNav` shows a section only when the caller holds the permission for it. The entry is a
