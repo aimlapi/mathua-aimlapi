@@ -61,6 +61,27 @@ func newTestDelivery(ns storage.NotificationStore, sender mailer.Sender, now tim
 	})
 }
 
+func TestDeliveryRunOnceReportsClaimedBatchWork(t *testing.T) {
+	ns, _, now := deliveryFixture(t, true)
+	sender := &fakeSender{}
+	worker := newTestDelivery(ns, sender, now, 5)
+
+	first, err := worker.RunOnce()
+	if err != nil {
+		t.Fatalf("first run: %v", err)
+	}
+	if first.Claimed != 1 || first.Sent != 1 {
+		t.Fatalf("first result = %+v, want one claimed and sent row", first)
+	}
+	second, err := worker.RunOnce()
+	if err != nil {
+		t.Fatalf("second run: %v", err)
+	}
+	if second != (DeliveryResult{}) {
+		t.Fatalf("second result = %+v, want zero work when no row is due", second)
+	}
+}
+
 func TestDeliverySendsReviewReminder(t *testing.T) {
 	ns, notificationID, now := deliveryFixture(t, true)
 	sender := &fakeSender{}
