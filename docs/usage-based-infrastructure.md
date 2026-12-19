@@ -197,9 +197,14 @@ fails without writing if the Neon API key is missing or revoked.
   flag and a metric. It does not block ordinary learning.
 - Existing request timeouts, grading deadline, load shedding, database pool
   limits and graceful shutdown remain in force.
-- Production uses the Redis-backed shared cache and rate limiter from
-  `REDIS_URL`; `MATHUA_LOCAL_RATE_LIMIT` is not set. The in-process abuse
-  tracker and slow-request concurrency guard remain per replica.
+- Production configuration enables the Redis-backed shared cache and rate
+  limiter from `REDIS_URL`; `MATHUA_LOCAL_RATE_LIMIT` is not set. On the v797
+  boot Upstash rejected the Redis connection with `ERR max requests limit
+  exceeded. Limit: 500000, Usage: 500000`, so the process logged a warning and
+  fell back to its bounded in-memory cache. Shared limiters therefore require
+  the Upstash quota to reset or be raised, followed by a restart. The
+  in-process abuse tracker and slow-request concurrency guard remain per
+  replica.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.
