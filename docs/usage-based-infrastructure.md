@@ -230,6 +230,11 @@ fails without writing if the Neon API key is missing or revoked.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.
+- The notification delivery worker runs once at startup and polls every five
+  seconds while due email or push deliveries are claimed, backing off on empty
+  or failed passes to a 60-second idle maximum instead of querying every 30
+  seconds while idle. A notification created by the generator is observed
+  within one minute while the worker is idle.
 - `scripts/check_deploy_limits.py` runs before deploy and rejects more than 16
   web replicas, more than one worker or a database connection budget above 400.
   The ceilings are configurable with `MATHUA_MAX_WEB_REPLICAS`,
