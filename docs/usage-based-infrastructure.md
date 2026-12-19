@@ -197,14 +197,24 @@ fails without writing if the Neon API key is missing or revoked.
   flag and a metric. It does not block ordinary learning.
 - Existing request timeouts, grading deadline, load shedding, database pool
   limits and graceful shutdown remain in force.
-- Production configuration enables the Redis-backed shared cache and rate
-  limiter from `REDIS_URL`; `MATHUA_LOCAL_RATE_LIMIT` is not set. On the v797
-  boot Upstash rejected the Redis connection with `ERR max requests limit
-  exceeded. Limit: 500000, Usage: 500000`, so the process logged a warning and
-  fell back to its bounded in-memory cache. Shared limiters therefore require
-  the Upstash quota to reset or be raised, followed by a restart. The
-  in-process abuse tracker and slow-request concurrency guard remain per
-  replica.
+- Production web and staging shared one free Upstash database. The key prefix
+  keeps cache entries and rate-limit buckets separate, but it does not separate
+  the 500,000-command monthly quota. The worker warmed three leaderboard cache
+  keys every 25 seconds, which is about 10,400 Redis commands per worker per
+  day. With one production worker and one staging worker that is about 622,000
+  commands per month before ordinary traffic, enough to exhaust the free
+  quota. The worker now warms once at startup only. Public leaderboard
+  requests fill and refresh the cache on demand. `MATHUA_LOADTEST=1` and
+  `MATHUA_DISABLE_SHARED_REDIS=1` skip shared Redis entirely and use the
+  bounded in-memory store, so load tests cannot spend production quota.
+- The v797 production boot still found the Upstash quota exhausted
+  (`ERR max requests limit exceeded. Limit: 500000, Usage: 500000`), so the
+  process logged a warning and fell back to its bounded in-memory cache. The
+  shared cache and distributed rate limiter stay in that fallback until the
+  Upstash quota resets or the plan is raised, followed by a restart. Upstash
+  lists Pay as You Go at USD 0.20 per 100,000 commands and Fixed 250 MB at USD
+  10 per month; no paid plan or charge was approved. The in-process abuse
+  tracker and slow-request concurrency guard remain per replica.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.
