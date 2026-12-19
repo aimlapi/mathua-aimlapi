@@ -194,9 +194,6 @@ export default function AdminBillingInfrastructure() {
 		return provider === 'upstash' && resource === 'redis'
 	})
 	const budget = infra?.cost.budget_tracking
-	const budgetAheadOfPace = Boolean(
-		budget?.configured && budget.used_percent > budget.calendar_progress_percent,
-	)
 
 	return (
 		<div className="space-y-8">
@@ -321,11 +318,9 @@ export default function AdminBillingInfrastructure() {
 											<p>
 												Calendar month {budget.calendar_month} ({budget.month_start} to {budget.month_end} UTC): day {number(budget.days_elapsed)} of {number(budget.days_in_month)}, {budget.calendar_progress_percent.toFixed(1)}% elapsed, {number(budget.days_remaining)} day{budget.days_remaining === 1 ? '' : 's'} remaining.
 											</p>
-											{budgetAheadOfPace && (
-												<p className="text-mathua-red">
-													Projected run rate is ahead of calendar pace: {budget.used_percent.toFixed(1)}% of budget versus {budget.calendar_progress_percent.toFixed(1)}% of the month elapsed. This compares an estimate with calendar time, not actual invoices.
-												</p>
-											)}
+											<p className="text-mathua-muted">
+												Budget usage compares the projected full-month run rate with the full monthly budget, not month-to-date spend.
+											</p>
 											{budget.imported_records_current_month && (
 												<p className="text-mathua-muted">
 													Imported provider billing records in the current month: {money(budget.imported_records_current_month.amount_minor, infra.cost.currency)} across {number(budget.imported_records_current_month.record_count)} record{budget.imported_records_current_month.record_count === 1 ? '' : 's'}. {budget.imported_records_current_month.note}

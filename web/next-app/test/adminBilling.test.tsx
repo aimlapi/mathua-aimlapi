@@ -338,7 +338,7 @@ describe('admin finance pages', () => {
     expect(screen.getByText(/day 19 of 31, 61\.3% elapsed, 12 days remaining/)).toBeTruthy()
   })
 
-  it('shows over-budget projection, calendar pace warning and imported current-month records', async () => {
+  it('shows over-budget projection, calendar facts and imported current-month records', async () => {
     const base = await vi.mocked(adminInfrastructure)()
     vi.mocked(adminInfrastructure).mockResolvedValueOnce({
       ...base,
@@ -366,7 +366,7 @@ describe('admin finance pages', () => {
     await screen.findByRole('heading', { name: 'Costs and usage' })
     expect(screen.getByText(/Over budget/)).toBeTruthy()
     expect(screen.getByText(/Projected estimate exceeds the configured budget by \$50\.50/)).toBeTruthy()
-    expect(screen.getByText(/Projected run rate is ahead of calendar pace/)).toBeTruthy()
+    expect(screen.getByText(/Budget usage compares the projected full-month run rate with the full monthly budget, not month-to-date spend\./)).toBeTruthy()
     expect(screen.getByText(/Imported provider billing records in the current month: \$15\.00 across 2 records/)).toBeTruthy()
   })
 })
