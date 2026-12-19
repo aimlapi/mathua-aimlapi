@@ -3,9 +3,11 @@
 package cost
 
 import (
+	"math"
 	"os"
 	"strconv"
 	"strings"
+	"time"
 )
 
 // RateCard is the configurable list-price table used for estimates. Defaults
@@ -110,4 +112,77 @@ func PerUser(total float64, users int64) float64 {
 		return 0
 	}
 	return total / float64(users)
+}
+
+// BudgetTracking separates a monthly budget comparison from actual provider
+// invoices. The estimate is a run-rate projection derived from the configured
+// rate card and measured or imported usage. Calendar fields describe the
+// current UTC month so an operator can compare spend pace with elapsed days.
+type BudgetTracking struct {
+	Configured              bool    `json:"configured"`
+	Status                  string  `json:"status"`
+	MonthlyBudgetUSD        float64 `json:"monthly_budget_usd"`
+	EstimatedMonthlyUSD     float64 `json:"estimated_monthly_usd"`
+	RemainingUSD            float64 `json:"remaining_usd"`
+	OverBudgetUSD           float64 `json:"over_budget_usd"`
+	UsedPercent             float64 `json:"used_percent"`
+	CalendarMonth           string  `json:"calendar_month"`
+	MonthStart              string  `json:"month_start"`
+	MonthEnd                string  `json:"month_end"`
+	DaysInMonth             int     `json:"days_in_month"`
+	DaysElapsed             int     `json:"days_elapsed"`
+	DaysRemaining           int     `json:"days_remaining"`
+	CalendarProgressPercent float64 `json:"calendar_progress_percent"`
+}
+
+func roundTo(value float64, places float64) float64 {
+	scale := math.Pow(10, places)
+	return math.Round(value*scale) / scale
+}
+
+// TrackBudget compares an estimated monthly run rate with a configured monthly
+// budget. A budget at or below zero is reported as not configured rather than
+// inventing a limit.
+func TrackBudget(monthlyBudgetUSD, estimatedMonthlyUSD float64, now time.Time) BudgetTracking {
+	now = now.UTC()
+	monthStart := time.Date(now.Year(), now.Month(), 1, 0, 0, 0, 0, time.UTC)
+	nextMonth := monthStart.AddDate(0, 1, 0)
+	monthEnd := nextMonth.AddDate(0, 0, -1)
+	daysInMonth := monthEnd.Day()
+	daysElapsed := now.Day()
+	if daysElapsed < 1 {
+		daysElapsed = 1
+	}
+	if daysElapsed > daysInMonth {
+		daysElapsed = daysInMonth
+	}
+	calendarProgress := roundTo(float64(daysElapsed)/float64(daysInMonth)*100, 1)
+	tracking := BudgetTracking{
+		Configured:              monthlyBudgetUSD > 0,
+		Status:                  "not_configured",
+		MonthlyBudgetUSD:        roundTo(monthlyBudgetUSD, 2),
+		EstimatedMonthlyUSD:     roundTo(estimatedMonthlyUSD, 2),
+		CalendarMonth:           now.Format("2006-01"),
+		MonthStart:              monthStart.Format("2006-01-02"),
+		MonthEnd:                monthEnd.Format("2006-01-02"),
+		DaysInMonth:             daysInMonth,
+		DaysElapsed:             daysElapsed,
+		DaysRemaining:           daysInMonth - daysElapsed,
+		CalendarProgressPercent: calendarProgress,
+	}
+	if !tracking.Configured {
+		return tracking
+	}
+	used := roundTo(estimatedMonthlyUSD/monthlyBudgetUSD*100, 1)
+	tracking.UsedPercent = used
+	if estimatedMonthlyUSD > monthlyBudgetUSD {
+		tracking.Status = "over_budget"
+		tracking.OverBudgetUSD = roundTo(estimatedMonthlyUSD-monthlyBudgetUSD, 2)
+		tracking.RemainingUSD = 0
+	} else {
+		tracking.Status = "within_budget"
+		tracking.RemainingUSD = roundTo(monthlyBudgetUSD-estimatedMonthlyUSD, 2)
+		tracking.OverBudgetUSD = 0
+	}
+	return tracking
 }

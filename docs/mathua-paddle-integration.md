@@ -283,6 +283,58 @@ provider payments into `billing_transactions`.
   before reconciliation despite completed payments; the dry run and `--apply`
   are the documented backfill step.
 
+## Revenue reconciliation report
+
+`GET /api/admin/billing/revenue` returns a read-only `reconciliation` object
+alongside the existing totals, daily series, subscription counts and estimated
+MRR. The Finance revenue page renders this as the "Revenue reconciliation and
+webhook health" card. It adds no tables, writes no rows and makes no provider
+API calls.
+
+The selected report window is used for both halves of the health view:
+
+- `events_by_outcome` counts stored `billing_events` rows by outcome
+  (`applied`, `duplicate`, `stale`, `ignored`, `received` or any other stored
+  value) filtered by `received_at`. Stale events have a stored outcome; duplicate
+  webhook deliveries are rejected at insert by the `(provider, event_id)` unique
+  constraint and do not create a second row.
+- `last_webhook_received_at` and `last_webhook_occurred_at` are the latest
+  stored `received_at` and `occurred_at` values for events received in the
+  window.
+- `transactions_by_source` and `transactions_by_kind_status` count stored
+  `billing_transactions` rows filtered by `occurred_at` in the window.
+  `last_transaction_occurred_at` is the latest transaction timestamp in the
+  window.
+- `subscriptions_without_recorded_payment` lists safe subscription metadata for
+  stored `active`, `trialing` and `past_due` provider subscriptions with no
+  recorded non-failed payment transaction for the same provider and provider
+  subscription id. Each row carries `provider`, `provider_subscription_id`,
+  `status`, `price_id` and `current_period_end`. It carries no student id,
+  username, name or provider credential. Canceled subscriptions are excluded.
+- `warnings` contains factual entries computed from those rows. Stale webhook
+  events and subscriptions without a recorded payment are warning severity.
+  Stored duplicate outcomes are informational. A missing recorded payment does
+  not prove that money is missing: it can mean that transaction webhooks or the
+  reconciliation import have not run for that subscription. Verify the
+  subscription in the Paddle dashboard before treating it as unpaid.
+
+`notes.unpaid_checkouts` states the storage boundary directly: unpaid Paddle
+ready and draft checkouts are not stored in the Mathua database and remain in
+the Paddle dashboard. Captured payments, approved refunds and chargebacks
+recorded through verified webhooks or operator imports are the database totals
+for the window. The report does not fetch checkout or balance data from Paddle.
+
+Owner actions when the reconciliation card shows warnings:
+
+1. Compare the listed provider subscription ids with the Paddle dashboard.
+2. Run `mathua admin reconcile-paddle-transactions` as a dry run and review the
+   missing or eligible rows.
+3. Run the same command with `--apply` when the dry run matches the provider
+   records, then refresh the Finance revenue report.
+4. Use the Paddle dashboard for unpaid checkouts, invoices and receipts. Do not
+   edit `billing_subscriptions`, `billing_events` or `billing_transactions` by
+   hand.
+
 ## Production state (2026-12-19)
 
 Read-only verification of Paddle production and the production database found:
@@ -309,7 +361,9 @@ cancellation and portal calls, signature verification, stale timestamps, trial
 and subscription status mapping, transaction and adjustment mapping, scheduled
 cancellation, chargeback reversal, approved-only adjustments and pagination with
 minor units. `internal/storage/billing_transactions_test.go` covers provider
-earnings net and payment deduplication.
+earnings net, payment deduplication and the SQLite and PostgreSQL reconciliation
+query. `internal/server/admin_revenue_test.go` covers the reconciliation
+section, safe subscription metadata and warning facts.
 
 `internal/server/paddle_test.go` covers status in sandbox and production,
 checkout in both environments, owner-flag disablement, activation, duplicate
@@ -347,10 +401,13 @@ snapshot above came from a separate read-only verification on 2026-12-19.
   overlap.
 - Outage: the last verified entitlement remains in Mathua's database. Do not
   revoke access because Paddle is unreachable.
-- Reconciliation: run `mathua admin reconcile-paddle-transactions` as a dry run,
-  review the counts, then pass `--apply`. Compare `billing_events` and the
-  stored subscription with the Paddle dashboard. Repair subscription state
-  through a signed replay, not a manual database edit.
+- Reconciliation: check the Finance revenue reconciliation card for stale
+  events and subscriptions without recorded payment. Run
+  `mathua admin reconcile-paddle-transactions` as a dry run, review the counts,
+  then pass `--apply`. Compare `billing_events` and the stored subscription with
+  the Paddle dashboard. Repair subscription state through a signed replay, not a
+  manual database edit. Unpaid ready and draft checkouts stay in the Paddle
+  dashboard and are not in the Mathua database.
 - Refund/chargeback: use the Paddle dashboard. An approved adjustment webhook
   records the state change and a `billing_transactions` row; non-approved
   adjustments are ignored. Do not edit the entitlement by hand.

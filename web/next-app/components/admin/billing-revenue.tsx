@@ -44,6 +44,18 @@ const CUMULATIVE_CONFIG = {
 	cumulative: { label: 'Cumulative net', color: 'var(--chart-2)' },
 } satisfies ChartConfig
 
+function utcTimestamp(value: string): string {
+	if (!value) return '-'
+	const parsed = new Date(value)
+	if (Number.isNaN(parsed.getTime())) return value
+	return `${parsed.toISOString().slice(0, 16).replace('T', ' ')} UTC`
+}
+
+function utcDate(value: string): string {
+	if (!value || value.startsWith('0001-01-01')) return '-'
+	return value.slice(0, 10)
+}
+
 export default function AdminBillingRevenue() {
 	const [days, setDays] = useState(30)
 	const [refreshKey, setRefreshKey] = useState(0)
@@ -132,6 +144,9 @@ export default function AdminBillingRevenue() {
 							<p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Reporting notes</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{revenue.labels.actual_provider_reported}</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-muted">{revenue.labels.estimated_mrr}</p>
+							{revenue.labels.reconciliation && (
+								<p className="font-mono text-[11px] leading-5 text-mathua-muted">{revenue.labels.reconciliation}</p>
+							)}
 						</CardContent>
 					</Card>
 					<section aria-labelledby="revenue-heading" className="space-y-4">
@@ -173,6 +188,127 @@ export default function AdminBillingRevenue() {
 								hint={revenue.subscriptions.length === 0 ? 'No subscription records yet' : `${revenue.subscriptions.length} plan and status bucket${revenue.subscriptions.length === 1 ? '' : 's'}`}
 							/>
 						</div>
+
+						<Card>
+							<CardHeader>
+								<CardTitle>Revenue reconciliation and webhook health</CardTitle>
+								<CardDescription>{revenue.reconciliation.notes.scope}</CardDescription>
+							</CardHeader>
+							<CardContent className="space-y-5">
+								{revenue.reconciliation.warnings.length === 0 ? (
+									<p className="border border-mathua-border bg-mathua-surface p-3 font-mono text-[11px] leading-5 text-mathua-secondary">
+										No stale webhook events or subscriptions without recorded payment were found in the stored rows for this window.
+									</p>
+								) : (
+									<ul className="space-y-2">
+										{revenue.reconciliation.warnings.map((warning) => (
+											<li
+												key={warning.code}
+												role={warning.severity === 'warning' ? 'alert' : undefined}
+												className={`border p-3 font-mono text-[11px] leading-5 ${
+													warning.severity === 'warning'
+														? 'border-mathua-red text-mathua-red'
+														: 'border-mathua-border text-mathua-secondary'
+												}`}
+											>
+												<span className="uppercase tracking-wider">{warning.severity}</span> · {warning.message} ({number(warning.count)})
+											</li>
+										))}
+									</ul>
+								)}
+
+								<div className="grid gap-4 lg:grid-cols-2">
+									<div className="space-y-3">
+										<h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-primary">Recorded webhook events</h3>
+										<p className="font-mono text-[10px] text-mathua-muted">
+											Last received {utcTimestamp(revenue.reconciliation.last_webhook_received_at)} · Last provider occurrence {utcTimestamp(revenue.reconciliation.last_webhook_occurred_at)}
+										</p>
+										{revenue.reconciliation.events_by_outcome.length === 0 ? (
+											<p className="font-mono text-[11px] text-mathua-muted">No webhook events were received in the selected window.</p>
+										) : (
+											<div className="space-y-1">
+												{revenue.reconciliation.events_by_outcome.map((row) => (
+													<div key={row.outcome} className="flex items-center justify-between gap-3 border-b border-mathua-border pb-1 font-mono text-[11px] last:border-0 last:pb-0">
+														<span className="text-mathua-secondary">{row.outcome || 'unknown outcome'}</span>
+														<span className="text-mathua-primary tabular-nums">{number(row.count)}</span>
+													</div>
+												))}
+											</div>
+										)}
+									</div>
+
+									<div className="space-y-3">
+										<h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-primary">Recorded transactions</h3>
+										<p className="font-mono text-[10px] text-mathua-muted">
+											Last transaction {utcTimestamp(revenue.reconciliation.last_transaction_occurred_at)}
+										</p>
+										{revenue.reconciliation.transactions_by_source.length === 0 && revenue.reconciliation.transactions_by_kind_status.length === 0 ? (
+											<p className="font-mono text-[11px] text-mathua-muted">No billing transactions were recorded in the selected window.</p>
+										) : (
+											<div className="grid gap-3 sm:grid-cols-2">
+												<div className="space-y-1">
+													<p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">By source</p>
+													{revenue.reconciliation.transactions_by_source.length === 0 ? (
+														<p className="font-mono text-[11px] text-mathua-muted">No source counts.</p>
+													) : revenue.reconciliation.transactions_by_source.map((row) => (
+														<div key={row.source} className="flex items-center justify-between gap-2 font-mono text-[11px]">
+															<span className="text-mathua-secondary">{row.source}</span>
+															<span className="text-mathua-primary tabular-nums">{number(row.count)}</span>
+														</div>
+													))}
+												</div>
+												<div className="space-y-1">
+													<p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">By kind and status</p>
+													{revenue.reconciliation.transactions_by_kind_status.length === 0 ? (
+														<p className="font-mono text-[11px] text-mathua-muted">No kind or status counts.</p>
+													) : revenue.reconciliation.transactions_by_kind_status.map((row) => (
+														<div key={`${row.kind}-${row.status}`} className="flex items-center justify-between gap-2 font-mono text-[11px]">
+															<span className="text-mathua-secondary">{row.kind} / {row.status || 'unspecified'}</span>
+															<span className="text-mathua-primary tabular-nums">{number(row.count)}</span>
+														</div>
+													))}
+												</div>
+											</div>
+										)}
+									</div>
+								</div>
+
+								<div className="space-y-3">
+									<h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-primary">Subscriptions without recorded payment</h3>
+									<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{revenue.reconciliation.notes.subscriptions_without_recorded_payment}</p>
+									{revenue.reconciliation.subscriptions_without_recorded_payment.length === 0 ? (
+										<p className="font-mono text-[11px] text-mathua-muted">No active, trialing or past-due stored subscription lacks a recorded non-failed payment transaction in this database.</p>
+									) : (
+										<Table>
+											<TableHeader>
+												<TableRow>
+													<TableHead>Provider</TableHead>
+													<TableHead>Provider subscription</TableHead>
+													<TableHead>Status</TableHead>
+													<TableHead>Price</TableHead>
+													<TableHead>Current period end</TableHead>
+												</TableRow>
+											</TableHeader>
+											<TableBody>
+												{revenue.reconciliation.subscriptions_without_recorded_payment.map((sub) => (
+													<TableRow key={`${sub.provider}-${sub.provider_subscription_id}`}>
+														<TableCell className="capitalize text-mathua-primary">{sub.provider || '-'}</TableCell>
+														<TableCell className="font-mono text-[11px] text-mathua-secondary">{sub.provider_subscription_id || '-'}</TableCell>
+														<TableCell className="text-mathua-secondary">{sub.status || '-'}</TableCell>
+														<TableCell className="font-mono text-[11px] text-mathua-secondary">{sub.price_id || '-'}</TableCell>
+														<TableCell className="whitespace-nowrap text-mathua-secondary">{utcDate(sub.current_period_end)}</TableCell>
+													</TableRow>
+												))}
+											</TableBody>
+										</Table>
+									)}
+								</div>
+
+								<p className="border-t border-mathua-border pt-3 font-mono text-[11px] leading-5 text-mathua-muted">
+									{revenue.reconciliation.notes.unpaid_checkouts}
+								</p>
+							</CardContent>
+						</Card>
 
 						<div className="grid gap-4 lg:grid-cols-2">
 							<Card>

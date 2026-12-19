@@ -23,7 +23,82 @@ type billingRevenueReport struct {
 	Subscriptions  []storage.BillingSubscriptionCount `json:"subscriptions"`
 	MRR            map[string]any                     `json:"mrr_estimate"`
 	Recent         []storage.BillingTransactionRecord `json:"recent"`
+	Reconciliation billingReconciliationReport        `json:"reconciliation"`
 	Commercial     any                                `json:"commercial_counts,omitempty"`
+}
+
+type billingReconciliationWarning struct {
+	Code     string `json:"code"`
+	Severity string `json:"severity"`
+	Message  string `json:"message"`
+	Count    int    `json:"count"`
+}
+
+type billingReconciliationWindow struct {
+	From string `json:"from"`
+	To   string `json:"to"`
+}
+
+type billingReconciliationNotes struct {
+	Scope                               string `json:"scope"`
+	UnpaidCheckouts                     string `json:"unpaid_checkouts"`
+	SubscriptionsWithoutRecordedPayment string `json:"subscriptions_without_recorded_payment"`
+}
+
+type billingReconciliationReport struct {
+	Window billingReconciliationWindow `json:"window"`
+	storage.BillingReconciliation
+	Warnings []billingReconciliationWarning `json:"warnings"`
+	Notes    billingReconciliationNotes     `json:"notes"`
+}
+
+func buildBillingReconciliation(from, to time.Time, facts storage.BillingReconciliation) billingReconciliationReport {
+	facts.EventsByOutcome = nonNilSlice(facts.EventsByOutcome)
+	facts.TransactionsBySource = nonNilSlice(facts.TransactionsBySource)
+	facts.TransactionsByKindStatus = nonNilSlice(facts.TransactionsByKindStatus)
+	facts.SubscriptionsWithoutRecordedPayment = nonNilSlice(facts.SubscriptionsWithoutRecordedPayment)
+	warnings := make([]billingReconciliationWarning, 0)
+	outcomes := make(map[string]int, len(facts.EventsByOutcome))
+	for _, row := range facts.EventsByOutcome {
+		outcomes[row.Outcome] = row.Count
+	}
+	if stale := outcomes["stale"]; stale > 0 {
+		warnings = append(warnings, billingReconciliationWarning{
+			Code:     "stale_webhook_events",
+			Severity: "warning",
+			Message:  "Provider webhook events in the selected window were older than the stored subscription state and did not change it. Review provider event ordering or replay history.",
+			Count:    stale,
+		})
+	}
+	if missing := len(facts.SubscriptionsWithoutRecordedPayment); missing > 0 {
+		warnings = append(warnings, billingReconciliationWarning{
+			Code:     "subscriptions_without_recorded_payment",
+			Severity: "warning",
+			Message:  "Active, trialing or past-due subscriptions have no recorded non-failed payment transaction for the same provider subscription id. Run Paddle reconciliation or check the provider dashboard before assuming a payment is missing.",
+			Count:    missing,
+		})
+	}
+	if duplicate := outcomes["duplicate"]; duplicate > 0 {
+		warnings = append(warnings, billingReconciliationWarning{
+			Code:     "duplicate_webhook_events",
+			Severity: "info",
+			Message:  "Duplicate provider webhook deliveries in the selected window were recorded once and ignored. At-least-once delivery normally produces duplicates.",
+			Count:    duplicate,
+		})
+	}
+	return billingReconciliationReport{
+		Window: billingReconciliationWindow{
+			From: from.UTC().Format(time.RFC3339),
+			To:   to.UTC().Format(time.RFC3339),
+		},
+		BillingReconciliation: facts,
+		Warnings:              warnings,
+		Notes: billingReconciliationNotes{
+			Scope:                               "Recorded provider webhook outcomes and billing transaction counts for the selected UTC window. Events are filtered by received_at and transactions by occurred_at. Counts describe rows stored in this database.",
+			UnpaidCheckouts:                     "Unpaid Paddle ready and draft checkouts are not stored in the Mathua database and remain in the Paddle dashboard. Captured payments, approved refunds and chargebacks recorded through verified webhooks or operator imports are the database totals.",
+			SubscriptionsWithoutRecordedPayment: "Active, trialing and past-due provider subscriptions with no recorded non-failed payment transaction for the same provider subscription id. This can happen when webhook transaction recording or operator reconciliation imports have not run. Verify in the provider dashboard before treating it as missing money.",
+		},
+	}
 }
 
 // fillBillingDaily returns one point per UTC day and currency so the revenue
@@ -117,6 +192,11 @@ func (s *Server) handleAdminBillingRevenue(w http.ResponseWriter, r *http.Reques
 		writeError(w, "could not load subscription counts", http.StatusInternalServerError)
 		return
 	}
+	reconciliationFacts, err := store.BillingReconciliation(ctx, from, now)
+	if err != nil {
+		writeError(w, "could not load billing reconciliation", http.StatusInternalServerError)
+		return
+	}
 	totals = nonNilSlice(totals)
 	daily = fillBillingDaily(daily, totals, from, days)
 	previousTotals = nonNilSlice(previousTotals)
@@ -165,6 +245,7 @@ func (s *Server) handleAdminBillingRevenue(w http.ResponseWriter, r *http.Reques
 			"estimated_mrr":            "Active and trialing subscriptions multiplied by the configured price list. This is an estimate, not collected cash.",
 			"daily_series":             "One point per UTC day and currency. Zero days are filled for currencies with activity in the selected range.",
 			"previous_period":          "The immediately preceding window of the same length, used only for period-over-period comparison.",
+			"reconciliation":           "Recorded provider webhook outcomes and transaction counts for the selected window. Unpaid Paddle ready and draft checkouts are not stored here and remain in the Paddle dashboard.",
 		},
 		Totals:         totals,
 		PreviousTotals: previousTotals,
@@ -178,8 +259,9 @@ func (s *Server) handleAdminBillingRevenue(w http.ResponseWriter, r *http.Reques
 			"prices_configured":           monthlyPriceID != "" && annualPriceID != "",
 			"note":                        "Estimated recurring revenue from active and trialing subscriptions; not a provider invoice.",
 		},
-		Recent:     recent,
-		Commercial: commercial,
+		Recent:         recent,
+		Reconciliation: buildBillingReconciliation(from, now, reconciliationFacts),
+		Commercial:     commercial,
 	}
 	w.Header().Set("Cache-Control", "private, no-store")
 	writeJSON(w, report)

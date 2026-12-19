@@ -76,6 +76,52 @@ type BillingSubscriptionCount struct {
 	Count   int    `json:"count"`
 }
 
+// BillingEventOutcomeCount is the number of recorded provider webhook events
+// with one stored outcome in the reporting window.
+type BillingEventOutcomeCount struct {
+	Outcome string `json:"outcome"`
+	Count   int    `json:"count"`
+}
+
+// BillingTransactionSourceCount is the number of records from one import or
+// webhook source in the reporting window.
+type BillingTransactionSourceCount struct {
+	Source string `json:"source"`
+	Count  int    `json:"count"`
+}
+
+// BillingTransactionKindStatusCount is the number of transaction records for
+// one kind and status pair in the reporting window.
+type BillingTransactionKindStatusCount struct {
+	Kind   string `json:"kind"`
+	Status string `json:"status"`
+	Count  int    `json:"count"`
+}
+
+// BillingSubscriptionWithoutPayment is safe subscription metadata for a
+// provider subscription that has no recorded non-failed payment row. It carries
+// no student identifier, name or provider credential.
+type BillingSubscriptionWithoutPayment struct {
+	Provider               string    `json:"provider"`
+	ProviderSubscriptionID string    `json:"provider_subscription_id"`
+	Status                 string    `json:"status"`
+	PriceID                string    `json:"price_id"`
+	CurrentPeriodEnd       time.Time `json:"current_period_end"`
+}
+
+// BillingReconciliation is the read-only operational health view for the
+// revenue report. Events are filtered by received_at in Unix nanoseconds;
+// transactions are filtered by occurred_at in Unix seconds.
+type BillingReconciliation struct {
+	EventsByOutcome                     []BillingEventOutcomeCount          `json:"events_by_outcome"`
+	LastWebhookReceivedAt               string                              `json:"last_webhook_received_at"`
+	LastWebhookOccurredAt               string                              `json:"last_webhook_occurred_at"`
+	TransactionsBySource                []BillingTransactionSourceCount     `json:"transactions_by_source"`
+	TransactionsByKindStatus            []BillingTransactionKindStatusCount `json:"transactions_by_kind_status"`
+	LastTransactionOccurredAt           string                              `json:"last_transaction_occurred_at"`
+	SubscriptionsWithoutRecordedPayment []BillingSubscriptionWithoutPayment `json:"subscriptions_without_recorded_payment"`
+}
+
 // BillingRevenueStore is the admin revenue and payment-reporting surface.
 type BillingRevenueStore interface {
 	RecordBillingTransaction(ctx context.Context, rec BillingTransactionRecord) (bool, error)
@@ -83,6 +129,7 @@ type BillingRevenueStore interface {
 	BillingTransactionTotals(ctx context.Context, from, to time.Time) ([]BillingTransactionTotal, error)
 	BillingTransactionDaily(ctx context.Context, from, to time.Time) ([]BillingTransactionDaily, error)
 	BillingSubscriptionCounts(ctx context.Context) ([]BillingSubscriptionCount, error)
+	BillingReconciliation(ctx context.Context, from, to time.Time) (BillingReconciliation, error)
 }
 
 var _ BillingRevenueStore = (*SQLiteStore)(nil)
@@ -329,6 +376,141 @@ func (a usageAccess) billingSubscriptionCounts(ctx context.Context) ([]BillingSu
 	return out, nil
 }
 
+func (a usageAccess) billingReconciliation(ctx context.Context, from, to time.Time) (BillingReconciliation, error) {
+	out := BillingReconciliation{
+		EventsByOutcome:                     make([]BillingEventOutcomeCount, 0),
+		TransactionsBySource:                make([]BillingTransactionSourceCount, 0),
+		TransactionsByKindStatus:            make([]BillingTransactionKindStatusCount, 0),
+		SubscriptionsWithoutRecordedPayment: make([]BillingSubscriptionWithoutPayment, 0),
+	}
+	eventRows, err := a.db.QueryContext(ctx, a.rebind(`
+		SELECT outcome, COUNT(*) FROM billing_events
+		WHERE received_at >= ? AND received_at <= ?
+		GROUP BY outcome ORDER BY outcome
+	`), from.UTC().UnixNano(), to.UTC().UnixNano())
+	if err != nil {
+		return out, fmt.Errorf("billing reconciliation: events by outcome: %w", err)
+	}
+	for eventRows.Next() {
+		var row BillingEventOutcomeCount
+		if err := eventRows.Scan(&row.Outcome, &row.Count); err != nil {
+			eventRows.Close()
+			return out, fmt.Errorf("billing reconciliation: events by outcome scan: %w", err)
+		}
+		out.EventsByOutcome = append(out.EventsByOutcome, row)
+	}
+	if err := eventRows.Err(); err != nil {
+		eventRows.Close()
+		return out, fmt.Errorf("billing reconciliation: events by outcome rows: %w", err)
+	}
+	eventRows.Close()
+
+	var lastReceived, lastOccurred int64
+	if err := a.db.QueryRowContext(ctx, a.rebind(`
+		SELECT COALESCE(MAX(received_at), 0), COALESCE(MAX(occurred_at), 0)
+		FROM billing_events WHERE received_at >= ? AND received_at <= ?
+	`), from.UTC().UnixNano(), to.UTC().UnixNano()).Scan(&lastReceived, &lastOccurred); err != nil {
+		return out, fmt.Errorf("billing reconciliation: last webhook: %w", err)
+	}
+	if lastReceived != 0 {
+		out.LastWebhookReceivedAt = time.Unix(0, lastReceived).UTC().Format(time.RFC3339)
+	}
+	if lastOccurred != 0 {
+		out.LastWebhookOccurredAt = time.Unix(0, lastOccurred).UTC().Format(time.RFC3339)
+	}
+
+	sourceRows, err := a.db.QueryContext(ctx, a.rebind(`
+		SELECT CASE WHEN TRIM(source) = '' THEN 'unspecified' ELSE TRIM(source) END AS source,
+		       COUNT(*)
+		FROM billing_transactions
+		WHERE occurred_at >= ? AND occurred_at <= ?
+		GROUP BY CASE WHEN TRIM(source) = '' THEN 'unspecified' ELSE TRIM(source) END
+		ORDER BY source
+	`), from.UTC().Unix(), to.UTC().Unix())
+	if err != nil {
+		return out, fmt.Errorf("billing reconciliation: transactions by source: %w", err)
+	}
+	for sourceRows.Next() {
+		var row BillingTransactionSourceCount
+		if err := sourceRows.Scan(&row.Source, &row.Count); err != nil {
+			sourceRows.Close()
+			return out, fmt.Errorf("billing reconciliation: transactions by source scan: %w", err)
+		}
+		out.TransactionsBySource = append(out.TransactionsBySource, row)
+	}
+	if err := sourceRows.Err(); err != nil {
+		sourceRows.Close()
+		return out, fmt.Errorf("billing reconciliation: transactions by source rows: %w", err)
+	}
+	sourceRows.Close()
+
+	kindRows, err := a.db.QueryContext(ctx, a.rebind(`
+		SELECT kind, status, COUNT(*) FROM billing_transactions
+		WHERE occurred_at >= ? AND occurred_at <= ?
+		GROUP BY kind, status ORDER BY kind, status
+	`), from.UTC().Unix(), to.UTC().Unix())
+	if err != nil {
+		return out, fmt.Errorf("billing reconciliation: transactions by kind: %w", err)
+	}
+	for kindRows.Next() {
+		var row BillingTransactionKindStatusCount
+		if err := kindRows.Scan(&row.Kind, &row.Status, &row.Count); err != nil {
+			kindRows.Close()
+			return out, fmt.Errorf("billing reconciliation: transactions by kind scan: %w", err)
+		}
+		out.TransactionsByKindStatus = append(out.TransactionsByKindStatus, row)
+	}
+	if err := kindRows.Err(); err != nil {
+		kindRows.Close()
+		return out, fmt.Errorf("billing reconciliation: transactions by kind rows: %w", err)
+	}
+	kindRows.Close()
+
+	var lastTransaction int64
+	if err := a.db.QueryRowContext(ctx, a.rebind(`
+		SELECT COALESCE(MAX(occurred_at), 0) FROM billing_transactions
+		WHERE occurred_at >= ? AND occurred_at <= ?
+	`), from.UTC().Unix(), to.UTC().Unix()).Scan(&lastTransaction); err != nil {
+		return out, fmt.Errorf("billing reconciliation: last transaction: %w", err)
+	}
+	if lastTransaction != 0 {
+		out.LastTransactionOccurredAt = time.Unix(lastTransaction, 0).UTC().Format(time.RFC3339)
+	}
+
+	subRows, err := a.db.QueryContext(ctx, a.rebind(`
+		SELECT s.provider, s.provider_subscription_id, s.status, s.price_id, s.current_period_end
+		FROM billing_subscriptions s
+		WHERE TRIM(s.provider) <> ''
+		  AND TRIM(s.provider_subscription_id) <> ''
+		  AND LOWER(TRIM(s.status)) IN ('active', 'trialing', 'past_due')
+		  AND NOT EXISTS (
+		      SELECT 1 FROM billing_transactions t
+		      WHERE LOWER(TRIM(t.provider)) = LOWER(TRIM(s.provider))
+		        AND TRIM(t.provider_subscription_id) = TRIM(s.provider_subscription_id)
+		        AND LOWER(TRIM(t.kind)) = 'payment'
+		        AND LOWER(TRIM(t.status)) NOT IN ('failed', 'pending', 'rejected', 'canceled')
+		  )
+		ORDER BY s.provider, s.provider_subscription_id
+	`))
+	if err != nil {
+		return out, fmt.Errorf("billing reconciliation: subscriptions without payment: %w", err)
+	}
+	defer subRows.Close()
+	for subRows.Next() {
+		var row BillingSubscriptionWithoutPayment
+		var periodEnd int64
+		if err := subRows.Scan(&row.Provider, &row.ProviderSubscriptionID, &row.Status, &row.PriceID, &periodEnd); err != nil {
+			return out, fmt.Errorf("billing reconciliation: subscriptions without payment scan: %w", err)
+		}
+		row.CurrentPeriodEnd = billingTime(periodEnd)
+		out.SubscriptionsWithoutRecordedPayment = append(out.SubscriptionsWithoutRecordedPayment, row)
+	}
+	if err := subRows.Err(); err != nil {
+		return out, fmt.Errorf("billing reconciliation: subscriptions without payment rows: %w", err)
+	}
+	return out, nil
+}
+
 func (s *SQLiteStore) RecordBillingTransaction(ctx context.Context, rec BillingTransactionRecord) (bool, error) {
 	return s.usage().recordBillingTransaction(ctx, rec)
 }
@@ -343,6 +525,9 @@ func (s *SQLiteStore) BillingTransactionDaily(ctx context.Context, from, to time
 }
 func (s *SQLiteStore) BillingSubscriptionCounts(ctx context.Context) ([]BillingSubscriptionCount, error) {
 	return s.usage().billingSubscriptionCounts(ctx)
+}
+func (s *SQLiteStore) BillingReconciliation(ctx context.Context, from, to time.Time) (BillingReconciliation, error) {
+	return s.usage().billingReconciliation(ctx, from, to)
 }
 
 func (s *PostgresStore) RecordBillingTransaction(ctx context.Context, rec BillingTransactionRecord) (bool, error) {
@@ -359,6 +544,9 @@ func (s *PostgresStore) BillingTransactionDaily(ctx context.Context, from, to ti
 }
 func (s *PostgresStore) BillingSubscriptionCounts(ctx context.Context) ([]BillingSubscriptionCount, error) {
 	return s.usage().billingSubscriptionCounts(ctx)
+}
+func (s *PostgresStore) BillingReconciliation(ctx context.Context, from, to time.Time) (BillingReconciliation, error) {
+	return s.usage().billingReconciliation(ctx, from, to)
 }
 
 // String names the transaction without ever including a provider key.

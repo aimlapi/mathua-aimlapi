@@ -4,6 +4,7 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
+	"math"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -559,5 +560,123 @@ func TestAdminInfrastructureReportAndImport(t *testing.T) {
 	actual, _ := costAfter["actual_provider_reported"].(map[string]any)
 	if actual == nil || actual["amount_minor"].(float64) != 1234 {
 		t.Errorf("actual billing not reflected: %v", actual)
+	}
+}
+
+func TestAdminInfrastructureBudgetTrackingConfiguredAndUnconfigured(t *testing.T) {
+	store, err := storage.NewSQLiteStore(":memory:")
+	if err != nil {
+		t.Fatalf("store: %v", err)
+	}
+	t.Cleanup(func() { store.Close() })
+	now := time.Now().UTC()
+	monthStart := time.Date(now.Year(), now.Month(), 1, 0, 0, 0, 0, time.UTC)
+	monthEnd := monthStart.AddDate(0, 1, -1)
+	prevEnd := monthStart.AddDate(0, 0, -1)
+	prevStart := time.Date(prevEnd.Year(), prevEnd.Month(), 1, 0, 0, 0, 0, time.UTC)
+	ctx := context.Background()
+	infra := store
+	if _, err := infra.RecordInfraBillingRecord(ctx, storage.InfraBillingRecord{
+		Provider: "fly", PeriodStart: monthStart.Format("2006-01-02"), PeriodEnd: monthEnd.Format("2006-01-02"),
+		Currency: "USD", AmountMinor: 1500, Category: "compute", Source: "test current month",
+	}); err != nil {
+		t.Fatalf("record current month bill: %v", err)
+	}
+	if _, err := infra.RecordInfraBillingRecord(ctx, storage.InfraBillingRecord{
+		Provider: "fly", PeriodStart: prevStart.Format("2006-01-02"), PeriodEnd: prevEnd.Format("2006-01-02"),
+		Currency: "USD", AmountMinor: 9900, Category: "compute", Source: "test prior month",
+	}); err != nil {
+		t.Fatalf("record prior month bill: %v", err)
+	}
+	server := New(nil, store, nil)
+
+	type budgetTrackingBody struct {
+		Cost struct {
+			MonthlyBudgetUSD float64 `json:"monthly_budget_usd"`
+			BudgetExceeded   bool    `json:"budget_exceeded"`
+			EstimatedMonthly struct {
+				TotalUSD float64 `json:"total_usd"`
+			} `json:"estimated_monthly"`
+			BudgetTracking struct {
+				Configured                  bool    `json:"configured"`
+				Status                      string  `json:"status"`
+				MonthlyBudgetUSD            float64 `json:"monthly_budget_usd"`
+				EstimatedMonthlyUSD         float64 `json:"estimated_monthly_usd"`
+				RemainingUSD                float64 `json:"remaining_usd"`
+				OverBudgetUSD               float64 `json:"over_budget_usd"`
+				UsedPercent                 float64 `json:"used_percent"`
+				CalendarMonth               string  `json:"calendar_month"`
+				MonthStart                  string  `json:"month_start"`
+				MonthEnd                    string  `json:"month_end"`
+				DaysInMonth                 int     `json:"days_in_month"`
+				DaysElapsed                 int     `json:"days_elapsed"`
+				DaysRemaining               int     `json:"days_remaining"`
+				CalendarProgressPercent     float64 `json:"calendar_progress_percent"`
+				ImportedRecordsCurrentMonth struct {
+					AmountMinor int64  `json:"amount_minor"`
+					RecordCount int    `json:"record_count"`
+					Note        string `json:"note"`
+				} `json:"imported_records_current_month"`
+			} `json:"budget_tracking"`
+		} `json:"cost"`
+	}
+	get := func() budgetTrackingBody {
+		t.Helper()
+		rec := httptest.NewRecorder()
+		server.handleAdminInfrastructure(rec, httptest.NewRequest("GET", "/api/admin/infrastructure?range=30d", nil))
+		if rec.Code != http.StatusOK {
+			t.Fatalf("report = %d %s", rec.Code, rec.Body.String())
+		}
+		var body budgetTrackingBody
+		if err := json.Unmarshal(rec.Body.Bytes(), &body); err != nil {
+			t.Fatalf("decode: %v", err)
+		}
+		return body
+	}
+
+	t.Setenv("MATHUA_MONTHLY_BUDGET_USD", "")
+	unconfigured := get().Cost
+	bt := unconfigured.BudgetTracking
+	if unconfigured.MonthlyBudgetUSD != 0 || unconfigured.BudgetExceeded {
+		t.Errorf("unconfigured backward-compatible fields = %+v", unconfigured)
+	}
+	if bt.Configured || bt.Status != "not_configured" || bt.RemainingUSD != 0 || bt.OverBudgetUSD != 0 || bt.UsedPercent != 0 {
+		t.Errorf("unconfigured budget tracking = %+v", bt)
+	}
+	if bt.CalendarMonth != now.Format("2006-01") || bt.MonthStart != monthStart.Format("2006-01-02") || bt.MonthEnd != monthEnd.Format("2006-01-02") {
+		t.Errorf("calendar range = %+v", bt)
+	}
+	if bt.DaysInMonth != monthEnd.Day() || bt.DaysElapsed != now.Day() || bt.DaysRemaining != monthEnd.Day()-now.Day() {
+		t.Errorf("calendar days = %+v", bt)
+	}
+	if bt.ImportedRecordsCurrentMonth.AmountMinor != 1500 || bt.ImportedRecordsCurrentMonth.RecordCount != 1 {
+		t.Errorf("current month imported records = %+v", bt.ImportedRecordsCurrentMonth)
+	}
+	if bt.ImportedRecordsCurrentMonth.Note == "" {
+		t.Error("current month imported records note is empty")
+	}
+
+	t.Setenv("MATHUA_MONTHLY_BUDGET_USD", "1000")
+	within := get().Cost
+	if !within.BudgetTracking.Configured || within.BudgetTracking.Status != "within_budget" || within.BudgetExceeded {
+		t.Errorf("within budget tracking = %+v", within)
+	}
+	if math.Abs(within.BudgetTracking.MonthlyBudgetUSD-1000) > 0.001 {
+		t.Errorf("monthly budget = %v", within.BudgetTracking.MonthlyBudgetUSD)
+	}
+	if math.Abs(within.BudgetTracking.EstimatedMonthlyUSD-within.EstimatedMonthly.TotalUSD) > 0.01 {
+		t.Errorf("estimated monthly = %v, cost estimate = %v", within.BudgetTracking.EstimatedMonthlyUSD, within.EstimatedMonthly.TotalUSD)
+	}
+	if within.BudgetTracking.RemainingUSD <= 0 || within.BudgetTracking.OverBudgetUSD != 0 || within.BudgetTracking.UsedPercent <= 0 {
+		t.Errorf("within amounts = %+v", within.BudgetTracking)
+	}
+
+	t.Setenv("MATHUA_MONTHLY_BUDGET_USD", "1")
+	over := get().Cost
+	if !over.BudgetTracking.Configured || over.BudgetTracking.Status != "over_budget" || !over.BudgetExceeded {
+		t.Errorf("over budget tracking = %+v", over)
+	}
+	if over.BudgetTracking.RemainingUSD != 0 || over.BudgetTracking.OverBudgetUSD <= 0 || over.BudgetTracking.UsedPercent <= 100 {
+		t.Errorf("over amounts = %+v", over.BudgetTracking)
 	}
 }

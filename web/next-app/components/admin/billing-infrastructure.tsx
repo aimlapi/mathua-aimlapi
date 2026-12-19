@@ -193,6 +193,7 @@ export default function AdminBillingInfrastructure() {
 		const resource = textValue(sample, ['Resource', 'resource']).toLowerCase()
 		return provider === 'upstash' && resource === 'redis'
 	})
+	const budget = infra?.cost.budget_tracking
 
 	return (
 		<div className="space-y-8">
@@ -221,6 +222,9 @@ export default function AdminBillingInfrastructure() {
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.estimated}</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.actual_provider_reported}</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.imported_provider_usage}</p>
+							{infra.labels.budget_tracking && (
+								<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.budget_tracking}</p>
+							)}
 							<p className="font-mono text-[11px] leading-5 text-mathua-muted">{infra.labels.allocated_per_user}</p>
 							{importedUsageSamples.length === 0 && (
 								<div className="w-full border-t border-mathua-border pt-2">
@@ -284,32 +288,65 @@ export default function AdminBillingInfrastructure() {
 						<Card>
 							<CardHeader>
 								<CardTitle>Monthly budget</CardTitle>
-								<CardDescription>{infra.labels.estimated}</CardDescription>
+								<CardDescription>
+									{infra.labels.budget_tracking ?? infra.labels.estimated}
+								</CardDescription>
 							</CardHeader>
 							<CardContent>
-								{infra.cost.monthly_budget_usd > 0 ? (
+								{budget?.configured ? (
 									<>
 										<div className="flex flex-wrap items-baseline justify-between gap-2">
 											<p className="font-mono text-sm text-mathua-primary tabular-nums">
-												{usd(infra.cost.estimated_monthly.total_usd)} <span className="text-mathua-muted">of {usd(infra.cost.monthly_budget_usd)}</span>
+												{usd(budget.estimated_monthly_usd)} estimated monthly run rate <span className="text-mathua-muted">of {usd(budget.monthly_budget_usd)} budget</span>
 											</p>
-											<p className={`font-mono text-[11px] ${infra.cost.budget_exceeded ? 'text-mathua-red' : 'text-mathua-secondary'}`}>
-												{((infra.cost.estimated_monthly.total_usd / infra.cost.monthly_budget_usd) * 100).toFixed(1)}% used
+											<p className={`font-mono text-[11px] ${budget.status === 'over_budget' ? 'text-mathua-red' : 'text-mathua-secondary'}`}>
+												{budget.used_percent.toFixed(1)}% of budget (projected) · {budget.status === 'over_budget' ? 'Over budget' : 'Within budget'}
 											</p>
 										</div>
 										<div className="mt-3 h-2 w-full overflow-hidden bg-mathua-surface-elevated">
 											<div
-												className={`h-full ${infra.cost.budget_exceeded ? 'bg-mathua-red' : 'bg-mathua-blue'}`}
-												style={{ width: `${Math.min(100, (infra.cost.estimated_monthly.total_usd / infra.cost.monthly_budget_usd) * 100)}%` }}
+												className={`h-full ${budget.status === 'over_budget' ? 'bg-mathua-red' : 'bg-mathua-blue'}`}
+												style={{ width: `${Math.min(100, Math.max(0, budget.used_percent))}%` }}
 											/>
 										</div>
-										<p className={`mt-3 font-mono text-[11px] ${infra.cost.budget_exceeded ? 'text-mathua-red' : 'text-mathua-secondary'}`}>
-											{infra.cost.budget_exceeded ? 'Estimate exceeds the configured budget.' : 'Estimate is within the configured budget.'}
+										<p className={`mt-3 font-mono text-[11px] ${budget.status === 'over_budget' ? 'text-mathua-red' : 'text-mathua-secondary'}`}>
+											{budget.status === 'over_budget'
+												? `Projected estimate exceeds the configured budget by ${usd(budget.over_budget_usd)}. This is an estimate, not actual provider spend.`
+												: `Projected estimate is within the configured budget, with ${usd(budget.remaining_usd)} remaining. This is an estimate, not actual provider spend.`}
 										</p>
+										<div className="mt-3 space-y-1 border-t border-mathua-border pt-3 font-mono text-[11px] leading-5 text-mathua-secondary">
+											<p>
+												Calendar month {budget.calendar_month} ({budget.month_start} to {budget.month_end} UTC): day {number(budget.days_elapsed)} of {number(budget.days_in_month)}, {budget.calendar_progress_percent.toFixed(1)}% elapsed, {number(budget.days_remaining)} day{budget.days_remaining === 1 ? '' : 's'} remaining.
+											</p>
+											<p className="text-mathua-muted">
+												Budget usage compares the projected full-month run rate with the full monthly budget, not month-to-date spend.
+											</p>
+											{budget.imported_records_current_month && (
+												<p className="text-mathua-muted">
+													Imported provider billing records in the current month: {money(budget.imported_records_current_month.amount_minor, infra.cost.currency)} across {number(budget.imported_records_current_month.record_count)} record{budget.imported_records_current_month.record_count === 1 ? '' : 's'}. {budget.imported_records_current_month.note}
+												</p>
+											)}
+										</div>
 									</>
 								) : (
-									<div className="border border-dashed border-mathua-border p-4 font-mono text-[11px] text-mathua-muted">
-										No monthly budget configured. Set MATHUA_MONTHLY_BUDGET_USD to track budget usage here.
+									<div className="space-y-2 border border-dashed border-mathua-border p-4 font-mono text-[11px] leading-5 text-mathua-muted">
+										<p className="text-mathua-secondary">Not configured.</p>
+										<p>No monthly budget configured. Set MATHUA_MONTHLY_BUDGET_USD to track budget usage here.</p>
+										{budget && (
+											<p>
+												Estimated monthly run rate: {usd(budget.estimated_monthly_usd)}. This is a projection, not a provider invoice or actual bill.
+											</p>
+										)}
+										{budget && (
+											<p>
+												Calendar month {budget.calendar_month} ({budget.month_start} to {budget.month_end} UTC): day {number(budget.days_elapsed)} of {number(budget.days_in_month)}, {budget.calendar_progress_percent.toFixed(1)}% elapsed, {number(budget.days_remaining)} day{budget.days_remaining === 1 ? '' : 's'} remaining.
+											</p>
+										)}
+										{budget?.imported_records_current_month && (
+											<p className="text-mathua-muted">
+												Imported provider billing records in the current month: {money(budget.imported_records_current_month.amount_minor, infra.cost.currency)} across {number(budget.imported_records_current_month.record_count)} record{budget.imported_records_current_month.record_count === 1 ? '' : 's'}. {budget.imported_records_current_month.note}
+											</p>
+										)}
 									</div>
 								)}
 							</CardContent>

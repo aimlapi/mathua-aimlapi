@@ -173,3 +173,155 @@ func TestAdminRevenueReportAndImport(t *testing.T) {
 		t.Errorf("after refund totals = %+v", body.Totals)
 	}
 }
+
+func TestAdminRevenueReconciliationSectionAndWarnings(t *testing.T) {
+	store, err := storage.NewSQLiteStore(":memory:")
+	if err != nil {
+		t.Fatalf("store: %v", err)
+	}
+	t.Cleanup(func() { store.Close() })
+	now := time.Now().UTC()
+	suffix := time.Now().Format("150405.000000")
+	paid, err := store.CreateUser("Paid", "reconcile-paid-"+suffix, "hash")
+	if err != nil {
+		t.Fatalf("create paid user: %v", err)
+	}
+	unpaid, err := store.CreateUser("Unpaid", "reconcile-unpaid-"+suffix, "hash")
+	if err != nil {
+		t.Fatalf("create unpaid user: %v", err)
+	}
+	apply := func(userID, username, subID, customerID, status, eventID string, occurred time.Time) string {
+		t.Helper()
+		sub := storage.BillingSubscriptionRecord{
+			StudentID: userID, Provider: "paddle", ProviderCustomerID: customerID,
+			ProviderSubscriptionID: subID, PriceID: "pri_m", Status: status,
+			CurrentPeriodEnd: now.Add(30 * 24 * time.Hour), LastEventAt: occurred, UpdatedAt: now,
+		}
+		event := storage.BillingEventRecord{
+			Provider: "paddle", EventID: eventID, EventType: "subscription.updated",
+			StudentID: userID, ProviderSubscriptionID: subID, OccurredAt: occurred, ReceivedAt: occurred,
+		}
+		ent := storage.EntitlementRecord{
+			StudentID: userID, Plan: "premium", Status: "active", Source: "billing:paddle",
+			ValidUntil: sub.CurrentPeriodEnd, UpdatedAt: now,
+		}
+		_, outcome, err := store.ApplyBillingEvent(sub, event, ent)
+		if err != nil {
+			t.Fatalf("apply %s: err=%v", eventID, err)
+		}
+		return outcome
+	}
+	base := now.Add(-10 * time.Minute)
+	if outcome := apply(paid.ID, "paid", "sub_paid", "ctm_paid", "active", "evt_paid", base); outcome != "applied" {
+		t.Fatalf("apply evt_paid: outcome=%q", outcome)
+	}
+	if outcome := apply(paid.ID, "paid", "sub_paid", "ctm_paid", "active", "evt_stale", base.Add(-time.Hour)); outcome != "stale" {
+		t.Fatalf("apply evt_stale: outcome=%q", outcome)
+	}
+	if outcome := apply(unpaid.ID, "unpaid", "sub_unpaid", "ctm_unpaid", "active", "evt_unpaid", base.Add(time.Minute)); outcome != "applied" {
+		t.Fatalf("apply evt_unpaid: outcome=%q", outcome)
+	}
+	if _, err := store.RecordBillingTransaction(context.Background(), storage.BillingTransactionRecord{
+		Provider: "paddle", ProviderTransactionID: "txn_paid", EventID: "evt_txn_paid",
+		StudentID: paid.ID, ProviderSubscriptionID: "sub_paid", Kind: "payment", Status: "completed",
+		Currency: "USD", GrossMinor: 1000, FeeMinor: 50, NetMinor: 950,
+		OccurredAt: base.Add(2 * time.Minute), Source: "paddle_webhook",
+	}); err != nil {
+		t.Fatalf("record transaction: %v", err)
+	}
+	server := New(nil, store, nil)
+	rec := httptest.NewRecorder()
+	server.handleAdminBillingRevenue(rec, httptest.NewRequest("GET", "/api/admin/billing/revenue?days=30", nil))
+	if rec.Code != http.StatusOK {
+		t.Fatalf("revenue = %d %s", rec.Code, rec.Body.String())
+	}
+	var body struct {
+		Labels         map[string]string `json:"labels"`
+		Reconciliation struct {
+			Window struct {
+				From string `json:"from"`
+				To   string `json:"to"`
+			} `json:"window"`
+			EventsByOutcome                     []storage.BillingEventOutcomeCount          `json:"events_by_outcome"`
+			LastWebhookReceivedAt               string                                      `json:"last_webhook_received_at"`
+			LastWebhookOccurredAt               string                                      `json:"last_webhook_occurred_at"`
+			TransactionsBySource                []storage.BillingTransactionSourceCount     `json:"transactions_by_source"`
+			TransactionsByKindStatus            []storage.BillingTransactionKindStatusCount `json:"transactions_by_kind_status"`
+			LastTransactionOccurredAt           string                                      `json:"last_transaction_occurred_at"`
+			SubscriptionsWithoutRecordedPayment []struct {
+				Provider               string `json:"provider"`
+				ProviderSubscriptionID string `json:"provider_subscription_id"`
+				Status                 string `json:"status"`
+				PriceID                string `json:"price_id"`
+				CurrentPeriodEnd       string `json:"current_period_end"`
+				StudentID              string `json:"student_id"`
+			} `json:"subscriptions_without_recorded_payment"`
+			Warnings []struct {
+				Code     string `json:"code"`
+				Severity string `json:"severity"`
+				Message  string `json:"message"`
+				Count    int    `json:"count"`
+			} `json:"warnings"`
+			Notes struct {
+				Scope                               string `json:"scope"`
+				UnpaidCheckouts                     string `json:"unpaid_checkouts"`
+				SubscriptionsWithoutRecordedPayment string `json:"subscriptions_without_recorded_payment"`
+			} `json:"notes"`
+		} `json:"reconciliation"`
+	}
+	if err := json.Unmarshal(rec.Body.Bytes(), &body); err != nil {
+		t.Fatalf("decode: %v", err)
+	}
+	r := body.Reconciliation
+	if r.Window.From == "" || r.Window.To == "" {
+		t.Errorf("reconciliation window = %+v", r.Window)
+	}
+	outcomes := map[string]int{}
+	for _, row := range r.EventsByOutcome {
+		outcomes[row.Outcome] = row.Count
+	}
+	if outcomes["applied"] != 2 || outcomes["stale"] != 1 {
+		t.Errorf("events by outcome = %+v", r.EventsByOutcome)
+	}
+	if r.LastWebhookReceivedAt == "" || r.LastWebhookOccurredAt == "" {
+		t.Errorf("last webhook timestamps = %q / %q", r.LastWebhookReceivedAt, r.LastWebhookOccurredAt)
+	}
+	if len(r.TransactionsBySource) != 1 || r.TransactionsBySource[0].Source != "paddle_webhook" || r.TransactionsBySource[0].Count != 1 {
+		t.Errorf("transactions by source = %+v", r.TransactionsBySource)
+	}
+	if len(r.TransactionsByKindStatus) != 1 || r.TransactionsByKindStatus[0].Kind != "payment" || r.TransactionsByKindStatus[0].Status != "completed" {
+		t.Errorf("transactions by kind/status = %+v", r.TransactionsByKindStatus)
+	}
+	if r.LastTransactionOccurredAt == "" {
+		t.Error("last transaction occurred_at is empty")
+	}
+	if len(r.SubscriptionsWithoutRecordedPayment) != 1 {
+		t.Fatalf("subscriptions without payment = %+v", r.SubscriptionsWithoutRecordedPayment)
+	}
+	missing := r.SubscriptionsWithoutRecordedPayment[0]
+	if missing.ProviderSubscriptionID != "sub_unpaid" || missing.Status != "active" || missing.PriceID != "pri_m" || missing.CurrentPeriodEnd == "" {
+		t.Errorf("missing subscription metadata = %+v", missing)
+	}
+	if missing.StudentID != "" {
+		t.Errorf("missing subscription exposed student id: %+v", missing)
+	}
+	warnings := map[string]string{}
+	for _, warning := range r.Warnings {
+		warnings[warning.Code] = warning.Severity
+		if warning.Message == "" || warning.Count <= 0 {
+			t.Errorf("incomplete warning = %+v", warning)
+		}
+	}
+	if warnings["stale_webhook_events"] != "warning" || warnings["subscriptions_without_recorded_payment"] != "warning" {
+		t.Errorf("warnings = %+v", r.Warnings)
+	}
+	if !strings.Contains(r.Notes.UnpaidCheckouts, "Paddle dashboard") || !strings.Contains(r.Notes.UnpaidCheckouts, "not stored") {
+		t.Errorf("unpaid checkout note = %q", r.Notes.UnpaidCheckouts)
+	}
+	if r.Notes.Scope == "" || r.Notes.SubscriptionsWithoutRecordedPayment == "" {
+		t.Errorf("reconciliation notes = %+v", r.Notes)
+	}
+	if body.Labels["reconciliation"] == "" {
+		t.Errorf("missing reconciliation label: %+v", body.Labels)
+	}
+}
