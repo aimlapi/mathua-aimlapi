@@ -359,7 +359,9 @@ func TestConcurrencyGuardMiddlewareRejectsSharedAndReleasesOnPanic(t *testing.T)
 	allowClient, allowFake := newFakeRedisClient(t, func(args []string) string { return ":1\r\n" })
 	allow := newUserConcurrencyGuardWithGlobal(3, 16)
 	allow.attachRedis("slow", allowClient)
-	panicking := allow.middleware("", func(w http.ResponseWriter, r *http.Request) { panic("boom") })
+	panicking := allow.middleware("", func(w http.ResponseWriter, r *http.Request) {
+		panic("boom") //nolint:paniclint // test intentionally panics to verify deferred permit release
+	})
 	func() {
 		defer func() {
 			if recover() == nil {
