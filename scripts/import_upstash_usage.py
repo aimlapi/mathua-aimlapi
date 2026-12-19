@@ -322,13 +322,10 @@ def _http_error_detail(exc: urllib.error.HTTPError, secrets: Iterable[str]) -> s
             body = raw.decode("utf-8", errors="replace")
         elif isinstance(raw, str):
             body = raw
-    except Exception:
+    except (OSError, ValueError):
         body = ""
     finally:
-        try:
-            exc.close()
-        except Exception:
-            pass
+        exc.close()
     reason = exc.reason if isinstance(exc.reason, str) else ""
     detail = error_detail(body, reason, secrets)
     if len(detail) > MAX_ERROR_DETAIL:
