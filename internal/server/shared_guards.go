@@ -1,13 +1,17 @@
 package server
 
 import (
+	"crypto/hmac"
 	"crypto/rand"
 	"crypto/sha256"
 	"encoding/hex"
 	"fmt"
 	"log"
+	"sync"
 	"sync/atomic"
 	"time"
+
+	"github.com/chuma-beep/mathua/internal/auth"
 )
 
 const (
@@ -41,11 +45,24 @@ func (c *redisCircuit) fail(scope string, err error) {
 	}
 }
 
+var guardIdentityHashOnce sync.Once
+var guardIdentityHashKey []byte
+
+func guardIdentitySubkey() []byte {
+	guardIdentityHashOnce.Do(func() {
+		guardIdentityHashKey = auth.DeriveSubkey("redis-identity-hash-v1")
+	})
+	return guardIdentityHashKey
+}
+
 // hashedIdentityKey replaces an identity (student, guest or client address)
-// with a domain-separated SHA-256 token before it becomes a Redis key. The raw
-// identity never leaves the process.
+// with a domain-separated keyed token before it becomes a Redis key. A plain
+// hash of an IPv4 address is reversible by enumeration; the HMAC key comes
+// from the application's shared secret so replicas produce identical tokens
+// without sending raw identities or a reversible hash to the Redis provider.
+// The raw identity never leaves the process.
 func hashedIdentityKey(domain, identity string) string {
-	h := sha256.New()
+	h := hmac.New(sha256.New, guardIdentitySubkey())
 	h.Write([]byte(domain))
 	h.Write([]byte{0})
 	h.Write([]byte(identity))

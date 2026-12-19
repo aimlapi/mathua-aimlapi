@@ -246,16 +246,18 @@ func TestRedisSharedAbuseWindowAndLeasesLive(t *testing.T) {
 		t.Fatalf("acquire b2 after release = %v, err=%v", ok, err)
 	}
 
-	// An unreleased lease expires by itself instead of leaking a permit.
+	// An unreleased lease expires by itself instead of leaking a permit. Use
+	// a separate global key so the leases held above do not consume its cap.
+	expGlobal := prefix + "conc:default:exp:global"
 	expUser := prefix + "conc:default:user:exp"
-	if ok, err := client.AcquireLease(ctx, globalKey, expUser, "e1", 1, 3, now, 150*time.Millisecond); err != nil || !ok {
+	if ok, err := client.AcquireLease(ctx, expGlobal, expUser, "e1", 1, 3, now, 150*time.Millisecond); err != nil || !ok {
 		t.Fatalf("acquire e1 = %v, err=%v", ok, err)
 	}
-	if ok, err := client.AcquireLease(ctx, globalKey, expUser, "e2", 1, 3, now, 150*time.Millisecond); err != nil || ok {
+	if ok, err := client.AcquireLease(ctx, expGlobal, expUser, "e2", 1, 3, now, 150*time.Millisecond); err != nil || ok {
 		t.Fatalf("acquire e2 before expiry = %v, err=%v; want refusal", ok, err)
 	}
 	later := now.Add(300 * time.Millisecond)
-	if ok, err := client.AcquireLease(ctx, globalKey, expUser, "e3", 1, 3, later, 150*time.Millisecond); err != nil || !ok {
+	if ok, err := client.AcquireLease(ctx, expGlobal, expUser, "e3", 1, 3, later, 150*time.Millisecond); err != nil || !ok {
 		t.Fatalf("acquire e3 after expiry = %v, err=%v; want success", ok, err)
 	}
 

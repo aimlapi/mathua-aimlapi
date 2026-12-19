@@ -199,8 +199,9 @@ fails without writing if the Neon API key is missing or revoked.
   Redis counter when shared Redis is configured and in a bounded local map
   otherwise. Crossing `MATHUA_ABUSE_THRESHOLD` (default 20 in 300 seconds)
   records one abuse flag and metric per identity per window. It does not block
-  ordinary learning. Redis keys use a domain-separated SHA-256 token of the
-  identity, never a raw address or account id.
+  ordinary learning. Shared rate-limit and guard keys use a domain-separated
+  keyed HMAC of the identity derived from the application secret, never a raw
+  address, account id or unkeyed hash.
 - Redis client operation counters expose attempted, succeeded and error counts
   by fixed command category for `/metrics`, without extra Redis commands.
 - Existing request timeouts, grading deadline, load shedding, database pool
