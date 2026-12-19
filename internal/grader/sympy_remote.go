@@ -4,6 +4,7 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
+	"io"
 	"net"
 	"net/http"
 	"os"
@@ -44,7 +45,14 @@ type remoteSymPyClient struct {
 const (
 	remoteSymPyFailureThreshold = 5
 	remoteSymPyCooldown         = 10 * time.Second
-	remoteSymPyTimeout          = 2 * time.Second
+	// One attempt covers normal grading plus the HTTP service's own 2s CAS
+	// timeout. The overall bound leaves room for a Fly Proxy cold start (the
+	// measured wake is 2.3-2.8s) and two bounded retries before the server's
+	// 20s grading deadline. Retrying is safe because /grade is pure.
+	remoteSymPyAttemptTimeout = 2 * time.Second
+	remoteSymPyTimeout        = 6 * time.Second
+	remoteSymPyMaxAttempts    = 3
+	remoteSymPyRetryDelay     = 100 * time.Millisecond
 )
 
 var (
@@ -78,7 +86,7 @@ func getRemoteSymPyClient() *remoteSymPyClient {
 	remoteSymPyInst = &remoteSymPyClient{
 		endpoint: rawURL + "/grade",
 		token:    strings.TrimSpace(os.Getenv("SYMPY_AUTH_TOKEN")),
-		client:   &http.Client{Transport: transport, Timeout: remoteSymPyTimeout},
+		client:   &http.Client{Transport: transport, Timeout: remoteSymPyAttemptTimeout},
 	}
 	return remoteSymPyInst
 }
@@ -105,6 +113,21 @@ func (c *remoteSymPyClient) recordFailure(now time.Time) {
 	c.mu.Unlock()
 }
 
+func remoteSymPyRetryableStatus(status int) bool {
+	return status == http.StatusBadGateway || status == http.StatusGatewayTimeout
+}
+
+func waitRemoteSymPyRetry(ctx context.Context) bool {
+	timer := time.NewTimer(remoteSymPyRetryDelay)
+	defer timer.Stop()
+	select {
+	case <-ctx.Done():
+		return false
+	case <-timer.C:
+		return true
+	}
+}
+
 func (c *remoteSymPyClient) Grade(ctx context.Context, expected, answer string) Result {
 	now := time.Now()
 	if c.isCircuitOpen(now) {
@@ -120,48 +143,71 @@ func (c *remoteSymPyClient) Grade(ctx context.Context, expected, answer string) 
 	if err != nil {
 		return Result{Correct: false, Score: 0, Feedback: "Internal error"}
 	}
-	req, err := http.NewRequestWithContext(ctx, http.MethodPost, c.endpoint, bytes.NewReader(payload))
-	if err != nil {
-		c.recordFailure(time.Now())
-		sympyUnavailableTotal.Add(1)
-		return Result{Correct: false, Score: 0, Feedback: "Grading service unavailable", Unavailable: true}
-	}
-	req.Header.Set("Content-Type", "application/json")
-	if c.token != "" {
-		req.Header.Set("Authorization", "Bearer "+c.token)
-	}
 
 	start := time.Now()
-	resp, err := c.client.Do(req)
+	failureFeedback := "Grading service error"
+	for attempt := 0; attempt < remoteSymPyMaxAttempts; attempt++ {
+		if attempt > 0 && !waitRemoteSymPyRetry(ctx) {
+			break
+		}
+		req, err := http.NewRequestWithContext(ctx, http.MethodPost, c.endpoint, bytes.NewReader(payload))
+		if err != nil {
+			failureFeedback = "Grading service unavailable"
+			break
+		}
+		req.Header.Set("Content-Type", "application/json")
+		if c.token != "" {
+			req.Header.Set("Authorization", "Bearer "+c.token)
+		}
+		resp, err := c.client.Do(req)
+		if err != nil {
+			failureFeedback = "Grading service unreachable"
+			if ctx.Err() != nil {
+				break
+			}
+			if attempt+1 < remoteSymPyMaxAttempts {
+				continue
+			}
+			break
+		}
+		if remoteSymPyRetryableStatus(resp.StatusCode) {
+			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4<<10))
+			resp.Body.Close()
+			failureFeedback = "Grading service error"
+			if attempt+1 < remoteSymPyMaxAttempts && ctx.Err() == nil {
+				continue
+			}
+			break
+		}
+		if resp.StatusCode != http.StatusOK {
+			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4<<10))
+			resp.Body.Close()
+			failureFeedback = "Grading service error"
+			break
+		}
+		var out sympyResponse
+		decodeErr := json.NewDecoder(resp.Body).Decode(&out)
+		resp.Body.Close()
+		if decodeErr != nil {
+			failureFeedback = "Grading service response error"
+			break
+		}
+		sympyQueueWaitNanos.Add(uint64(time.Since(start).Nanoseconds()))
+		c.recordSuccess()
+		sympyGradedTotal.Add(1)
+		if out.Correct {
+			return Result{Correct: true, Score: 1}
+		}
+		fb := out.Feedback
+		if fb == "" {
+			fb = "Incorrect"
+		}
+		return Result{Correct: false, Score: 0, Feedback: fb}
+	}
 	sympyQueueWaitNanos.Add(uint64(time.Since(start).Nanoseconds()))
-	if err != nil {
-		c.recordFailure(time.Now())
-		sympyUnavailableTotal.Add(1)
-		return Result{Correct: false, Score: 0, Feedback: "Grading service unreachable", Unavailable: true}
-	}
-	defer resp.Body.Close()
-
-	if resp.StatusCode != http.StatusOK {
-		c.recordFailure(time.Now())
-		sympyUnavailableTotal.Add(1)
-		return Result{Correct: false, Score: 0, Feedback: "Grading service error", Unavailable: true}
-	}
-	var out sympyResponse
-	if err := json.NewDecoder(resp.Body).Decode(&out); err != nil {
-		c.recordFailure(time.Now())
-		sympyUnavailableTotal.Add(1)
-		return Result{Correct: false, Score: 0, Feedback: "Grading service response error", Unavailable: true}
-	}
-	c.recordSuccess()
-	sympyGradedTotal.Add(1)
-	if out.Correct {
-		return Result{Correct: true, Score: 1}
-	}
-	fb := out.Feedback
-	if fb == "" {
-		fb = "Incorrect"
-	}
-	return Result{Correct: false, Score: 0, Feedback: fb}
+	c.recordFailure(time.Now())
+	sympyUnavailableTotal.Add(1)
+	return Result{Correct: false, Score: 0, Feedback: failureFeedback, Unavailable: true}
 }
 
 // SymPyStats reports current SymPy grader utilization and circuit state for /metrics.

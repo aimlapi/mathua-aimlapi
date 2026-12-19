@@ -9,7 +9,7 @@ provider-native spending alerts remain explicit operator actions.
 | Component | State |
 |---|---|
 | Fly production `mathua` | `ams`, 16 web `performance-2x` 4 GB machines configured as an on-demand ceiling with autostop and minimum 1 running, 1 worker `shared-cpu-2x` 2 GB |
-| Fly SymPy | `mathua-sympy`, `ams`, 1 `performance-2x` 4 GB machine |
+| Fly SymPy | `mathua-sympy`, `ams`, 1 `performance-2x` 4 GB scale-to-zero machine, reached over public HTTPS with bearer auth |
 | Fly staging | `mathua-staging`, `fra`, 1 web `performance-2x` 4 GB and 1 worker |
 | Neon | PostgreSQL 18, Launch plan, production and staging branches |
 | Neon compute | Both production and staging endpoints `0.25` to `8` CU max, `pooler_enabled = false`, `suspend_timeout_seconds = 0` |
@@ -207,14 +207,16 @@ fails without writing if the Neon API key is missing or revoked.
   requests fill and refresh the cache on demand. `MATHUA_LOADTEST=1` and
   `MATHUA_DISABLE_SHARED_REDIS=1` skip shared Redis entirely and use the
   bounded in-memory store, so load tests cannot spend production quota.
-- The v797 production boot still found the Upstash quota exhausted
-  (`ERR max requests limit exceeded. Limit: 500000, Usage: 500000`), so the
-  process logged a warning and fell back to its bounded in-memory cache. The
-  shared cache and distributed rate limiter stay in that fallback until the
-  Upstash quota resets or the plan is raised, followed by a restart. Upstash
-  lists Pay as You Go at USD 0.20 per 100,000 commands and Fixed 250 MB at USD
-  10 per month; no paid plan or charge was approved. The in-process abuse
-  tracker and slow-request concurrency guard remain per replica.
+- The v797 production boot found the Upstash free quota exhausted
+  (`ERR max requests limit exceeded. Limit: 500000, Usage: 500000`) and fell
+  back to a bounded in-memory cache. The owner enabled Upstash Pay as You Go,
+  and production web and worker machines were restarted: all active production
+  machines then logged `cache enabled: Redis connected via REDIS_URL (shared
+  cache and distributed rate limits)` with no fresh quota errors. Staging was
+  redeployed to the same image and, with `MATHUA_LOADTEST=1`, logged that
+  shared Redis is disabled for load-test mode. Upstash charges per command on
+  this plan, so command usage needs monitoring. The in-process abuse tracker
+  and slow-request concurrency guard remain per replica.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.
@@ -230,8 +232,16 @@ Applied to production through `deploy/fly.scale.toml` and the deploy guard:
 - Production web: 16 configured machines as the on-demand ceiling, with
   `auto_stop_machines = "stop"`, `auto_start_machines = true` and
   `min_machines_running = 1`.
-- Production worker: 1 replica. SymPy: 1 machine until cold-start behavior is
-  measured.
+- Production worker: 1 replica. SymPy: 1 scale-to-zero machine with
+  `min_machines_running = 0`. Stopping the machine and requesting
+  `https://mathua-sympy.fly.dev/health` from a production web container
+  auto-started it in 2.3 to 2.8 seconds; follow-up requests returned in
+  0.06 seconds. `.internal` DNS disappears while stopped and private Flycast
+  returned a connection reset without waking the machine, so production uses
+  the public HTTPS hostname with `SYMPY_AUTH_TOKEN` and `force_https = true`;
+  unauthenticated `POST /grade` returns 401. The remote grader uses 2-second
+  attempts within a 6-second overall bound and retries only transport errors,
+  timeouts, 502 and 504; `Unavailable` still writes no attempt or XP.
 - `scripts/check_deploy_limits.py` rejects more than 16 web replicas, more
   than one worker or a database connection budget above 400 unless its ceilings
   are raised.
