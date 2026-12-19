@@ -170,6 +170,12 @@ CREATE TABLE IF NOT EXISTS answer_submissions (
     FOREIGN KEY (student_id) REFERENCES students(id)
 );
 
+-- The admin operations snapshot counts compaction candidates without walking
+-- every stored response. The predicate mirrors CompactStudySubmissions.
+CREATE INDEX IF NOT EXISTS idx_answer_submissions_compaction
+    ON answer_submissions (created_at)
+    WHERE response_json <> '' AND response_json <> '{"expired":true}' AND attempt_id > 0;
+
 CREATE TABLE IF NOT EXISTS study_answer_effects (
     id            BIGSERIAL PRIMARY KEY,
     student_id    TEXT    NOT NULL,
@@ -613,6 +619,8 @@ CREATE INDEX IF NOT EXISTS idx_billing_events_student_time
     ON billing_events(student_id, occurred_at);
 CREATE INDEX IF NOT EXISTS idx_billing_events_type_time
     ON billing_events(event_type, occurred_at);
+CREATE INDEX IF NOT EXISTS idx_billing_events_received_time
+    ON billing_events(received_at);
 
 CREATE TABLE IF NOT EXISTS billing_transactions (
     id                       BIGSERIAL PRIMARY KEY,
