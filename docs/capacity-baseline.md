@@ -167,7 +167,7 @@ Phase 1 gates:
 | Concurrent duplicate is one submission or an explicit 409 | Pass on SQLite and PostgreSQL |
 | Core answer writes are atomic | Pass |
 | Post-commit weakness, credit and provisional fallback | Not atomic, best effort |
-| Idempotency retention policy | Defined, compaction not implemented |
+| Idempotency retention policy | Defined; response compaction implemented 2026-12-19 |
 
 Post-commit effects were classified by learner-visible impact:
 
@@ -273,8 +273,10 @@ production.
 ## Remaining before Phase 2
 
 1. Profile the answer path to identify the lock or CPU work behind the c40 to c80 collapse.
-2. Move weakness propagation, implicit credit and provisional fallback to a
-   durable outbox or accept their best-effort status.
+2. ~~Move weakness propagation, implicit credit and provisional fallback to a
+   durable outbox.~~ Durable outbox implemented; failed effects back off in the
+   worker.
 3. Re-run the baseline against a production-sized database.
-4. Implement the `answer_submissions` compaction policy described in `capacity-plan.md`.
+4. ~~Implement the `answer_submissions` compaction policy described in
+   `capacity-plan.md`.~~ Implemented 2026-12-19 with the hourly compaction job.
 5. Run the additive migration on a copy of production data before any deploy.

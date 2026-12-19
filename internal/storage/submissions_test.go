@@ -56,6 +56,57 @@ func studySubmissionStore(t testing.TB, store Repository) StudySubmissionStore {
 	return sub
 }
 
+func TestStudySubmissionCompactionExpiresReplay(t *testing.T) {
+	store := newTestStore(t)
+	sub := studySubmissionStore(t, store)
+	st, err := store.CreateStudent("compaction")
+	if err != nil {
+		t.Fatal(err)
+	}
+	session, err := store.CreateSession(st.ID)
+	if err != nil {
+		t.Fatal(err)
+	}
+	commit := studySubmissionTestCommit(st.ID, "compact-1", "4")
+	commit.Attempt.SessionID = session.ID
+	if _, err := sub.CommitStudySubmission(commit); err != nil {
+		t.Fatalf("commit: %v", err)
+	}
+
+	cutoff := time.Now().UTC().Add(time.Hour)
+	compacted, err := sub.CompactStudySubmissions(cutoff, 10)
+	if err != nil || compacted != 1 {
+		t.Fatalf("compact = %d, %v; want 1", compacted, err)
+	}
+	saved, err := sub.GetStudySubmission(st.ID, "study", "compact-1")
+	if err != nil || saved == nil {
+		t.Fatalf("saved = %+v, %v", saved, err)
+	}
+	if saved.ResponseJSON != compactedSubmissionResponse {
+		t.Fatalf("response_json = %q, want expired marker", saved.ResponseJSON)
+	}
+	attempts, _ := store.GetRecentAttemptsForConcept(st.ID, "a", 10)
+	if len(attempts) != 1 {
+		t.Fatalf("compaction changed attempts: %d", len(attempts))
+	}
+	student, _ := store.GetStudent(st.ID)
+	if student.XPTotal != 1 {
+		t.Fatalf("compaction changed XP: %d", student.XPTotal)
+	}
+	if _, err := sub.CommitStudySubmission(commit); err != ErrStudySubmissionExpired {
+		t.Fatalf("expired replay = %v, want ErrStudySubmissionExpired", err)
+	}
+	wrong := commit
+	wrong.RequestHash = "hash-different"
+	if _, err := sub.CommitStudySubmission(wrong); err != ErrStudySubmissionPayloadMismatch {
+		t.Fatalf("mismatched expired replay = %v, want payload mismatch", err)
+	}
+	again, err := sub.CompactStudySubmissions(cutoff, 10)
+	if err != nil || again != 0 {
+		t.Fatalf("second compact = %d, %v; want 0", again, err)
+	}
+}
+
 func TestStudySubmission_ReplayAndPayloadMismatch(t *testing.T) {
 	store := newTestStore(t)
 	sub := studySubmissionStore(t, store)

@@ -188,20 +188,7 @@ func commitStudySubmissionPostgresFast(db *sql.DB, c StudySubmissionCommit) (Stu
 		if err != nil {
 			return StudySubmissionOutcome{}, err
 		}
-		if existing == nil {
-			return StudySubmissionOutcome{}, ErrStudySubmissionInProgress
-		}
-		if existing.RequestHash != c.RequestHash {
-			return StudySubmissionOutcome{}, ErrStudySubmissionPayloadMismatch
-		}
-		if existing.ResponseJSON == "" {
-			return StudySubmissionOutcome{}, ErrStudySubmissionInProgress
-		}
-		return StudySubmissionOutcome{
-			Replayed:     true,
-			ResponseJSON: existing.ResponseJSON,
-			AttemptID:    existing.AttemptID,
-		}, nil
+		return existingSubmissionOutcome(existing, c.RequestHash)
 	}
 	return StudySubmissionOutcome{
 		ResponseJSON: c.ResponseJSON,

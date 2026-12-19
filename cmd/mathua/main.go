@@ -920,6 +920,7 @@ func main() {
 			}
 		}()
 		go func() {
+			backoff := 250 * time.Millisecond
 			for {
 				select {
 				case <-workerLoopCtx.Done():
@@ -927,8 +928,13 @@ func main() {
 				default:
 				}
 				started := time.Now()
-				var drainErr error
-				recordBackgroundJob(usageMeter, func() { drainErr = eng.ProcessStudyEffects("", 500) })
+				var (
+					processed int
+					drainErr  error
+				)
+				recordBackgroundJob(usageMeter, func() {
+					processed, drainErr = eng.ProcessStudyEffectsBatch("", 500)
+				})
 				if drainErr != nil {
 					log.Printf("outbox: drain: %v", drainErr)
 					select {
@@ -938,28 +944,52 @@ func main() {
 					}
 					continue
 				}
-				if time.Since(started) < 100*time.Millisecond {
-					select {
-					case <-workerLoopCtx.Done():
-						return
-					case <-time.After(250 * time.Millisecond):
+				if processed > 0 {
+					backoff = 250 * time.Millisecond
+					if time.Since(started) < 100*time.Millisecond {
+						select {
+						case <-workerLoopCtx.Done():
+							return
+						case <-time.After(backoff):
+						}
 					}
+					continue
+				}
+				select {
+				case <-workerLoopCtx.Done():
+					return
+				case <-time.After(backoff):
+				}
+				backoff *= 2
+				if backoff > 5*time.Second {
+					backoff = 5 * time.Second
 				}
 			}
 		}()
 		go func() {
 			prune := func() {
 				var (
-					n   int64
-					err error
+					n          int64
+					err        error
+					compacted  int64
+					compactErr error
 				)
+				cutoff := time.Now().Add(-7 * 24 * time.Hour)
 				recordBackgroundJob(usageMeter, func() {
-					n, err = eng.PruneStudyEffects(time.Now().Add(-7*24*time.Hour), 1000)
+					n, err = eng.PruneStudyEffects(cutoff, 1000)
+					if err == nil {
+						compacted, compactErr = eng.CompactStudySubmissions(cutoff, 5000)
+					}
 				})
 				if err != nil {
 					log.Printf("outbox: prune: %v", err)
 				} else if n > 0 {
 					log.Printf("outbox: pruned %d completed effects", n)
+				}
+				if compactErr != nil {
+					log.Printf("outbox: compact submissions: %v", compactErr)
+				} else if compacted > 0 {
+					log.Printf("outbox: compacted %d stored submission responses", compacted)
 				}
 			}
 			prune()

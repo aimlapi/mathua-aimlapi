@@ -180,10 +180,10 @@ rerun leaves existing rows unchanged. Values for the same metric and timeframe
 are summed across projects because `infra_usage_samples` has no project column.
 
 The workflow `.github/workflows/neon-usage-import.yml` runs this import daily at
-04:17 UTC and on manual dispatch. It uses the project-scoped GitHub Actions
-secret `NEON_API_KEY` and imports the last seven days into production with
-`--apply`. Overlapping days are safe because the insert is idempotent. A
-workflow run fails without writing if the Neon API key is missing or revoked.
+04:17 UTC and on manual dispatch. It uses the org-scoped GitHub Actions secret
+`NEON_API_KEY` and imports the last seven days into production with `--apply`.
+Overlapping days are safe because the insert is idempotent. A workflow run
+fails without writing if the Neon API key is missing or revoked.
 
 ## Protection changes
 
@@ -197,6 +197,12 @@ workflow run fails without writing if the Neon API key is missing or revoked.
   flag and a metric. It does not block ordinary learning.
 - Existing request timeouts, grading deadline, load shedding, database pool
   limits and graceful shutdown remain in force.
+- Production uses the Redis-backed shared cache and rate limiter from
+  `REDIS_URL`; `MATHUA_LOCAL_RATE_LIMIT` is not set. The in-process abuse
+  tracker and slow-request concurrency guard remain per replica.
+- The worker outbox poll backs off from 250 ms while effects are pending to a
+  five-second idle maximum. The hourly prune also compacts stored study
+  submission responses older than seven days in bounded batches.
 - `scripts/check_deploy_limits.py` runs before deploy and rejects more than 16
   web replicas, more than one worker or a database connection budget above 400.
   The ceilings are configurable with `MATHUA_MAX_WEB_REPLICAS`,

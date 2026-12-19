@@ -51,6 +51,31 @@ const upsertTopicSpeedSQL = `
 		updated_at = excluded.updated_at
 `
 
+const compactedSubmissionResponse = `{"expired":true}`
+
+// existingSubmissionOutcome classifies a replay against the stored row.
+// Payload mismatch is checked before compaction so reusing an idempotency key
+// for another answer still fails as a mismatch rather than an expired replay.
+func existingSubmissionOutcome(existing *StudySubmission, requestHash string) (StudySubmissionOutcome, error) {
+	if existing == nil {
+		return StudySubmissionOutcome{}, ErrStudySubmissionInProgress
+	}
+	if existing.RequestHash != requestHash {
+		return StudySubmissionOutcome{}, ErrStudySubmissionPayloadMismatch
+	}
+	if existing.ResponseJSON == compactedSubmissionResponse {
+		return StudySubmissionOutcome{}, ErrStudySubmissionExpired
+	}
+	if existing.ResponseJSON == "" {
+		return StudySubmissionOutcome{}, ErrStudySubmissionInProgress
+	}
+	return StudySubmissionOutcome{
+		Replayed:     true,
+		ResponseJSON: existing.ResponseJSON,
+		AttemptID:    existing.AttemptID,
+	}, nil
+}
+
 type attemptInserter func(tx *sql.Tx, entry AttemptEntry) (int64, error)
 
 // commitStudySubmissionTx is shared by both SQL stores. rebind turns the
@@ -84,17 +109,7 @@ func commitStudySubmissionTx(db *sql.DB, rebind func(string) string, forUpdate s
 		if err != nil {
 			return StudySubmissionOutcome{}, err
 		}
-		if existing.RequestHash != c.RequestHash {
-			return StudySubmissionOutcome{}, ErrStudySubmissionPayloadMismatch
-		}
-		if existing.ResponseJSON == "" {
-			return StudySubmissionOutcome{}, ErrStudySubmissionInProgress
-		}
-		return StudySubmissionOutcome{
-			Replayed:     true,
-			ResponseJSON: existing.ResponseJSON,
-			AttemptID:    existing.AttemptID,
-		}, nil
+		return existingSubmissionOutcome(existing, c.RequestHash)
 	}
 
 	attemptID, err := insertAttempt(tx, c.Attempt)
@@ -305,6 +320,63 @@ func getStudySubmission(db *sql.DB, rebind func(string) string, studentID, opera
 	}
 	out.CreatedAt = time.Unix(0, created).UTC()
 	return &out, nil
+}
+
+// compactStudySubmissions replaces old replay response bodies with a small
+// expired marker. Attempt rows, XP rows and idempotency identities stay in
+// place. Postgres skips locked rows so parallel workers do not contend.
+func compactStudySubmissions(db *sql.DB, rebind func(string) string, postgres bool, olderThan time.Time, limit int) (int64, error) {
+	if limit <= 0 {
+		limit = 1000
+	}
+	cutoff := olderThan.UTC().UnixNano()
+	var (
+		res sql.Result
+		err error
+	)
+	if postgres {
+		res, err = db.Exec(rebind(`
+			UPDATE answer_submissions AS s
+			SET response_json = ?
+			FROM (
+				SELECT student_id, operation, submission_id
+				FROM answer_submissions
+				WHERE response_json <> '' AND response_json <> ?
+				  AND attempt_id > 0 AND created_at < ?
+				ORDER BY created_at
+				LIMIT ?
+				FOR UPDATE SKIP LOCKED
+			) AS old
+			WHERE s.student_id = old.student_id
+			  AND s.operation = old.operation
+			  AND s.submission_id = old.submission_id
+		`), compactedSubmissionResponse, compactedSubmissionResponse, cutoff, limit)
+	} else {
+		res, err = db.Exec(rebind(`
+			UPDATE answer_submissions
+			SET response_json = ?
+			WHERE rowid IN (
+				SELECT rowid FROM answer_submissions
+				WHERE response_json <> '' AND response_json <> ?
+				  AND attempt_id > 0 AND created_at < ?
+				ORDER BY created_at, rowid
+				LIMIT ?
+			)
+		`), compactedSubmissionResponse, compactedSubmissionResponse, cutoff, limit)
+	}
+	if err != nil {
+		return 0, fmt.Errorf("compact study submissions: %w", err)
+	}
+	n, _ := res.RowsAffected()
+	return n, nil
+}
+
+func (s *SQLiteStore) CompactStudySubmissions(olderThan time.Time, limit int) (int64, error) {
+	return compactStudySubmissions(s.db, rebindQuestion, false, olderThan, limit)
+}
+
+func (s *PostgresStore) CompactStudySubmissions(olderThan time.Time, limit int) (int64, error) {
+	return compactStudySubmissions(s.db, rebindDollars, true, olderThan, limit)
 }
 
 // claimStudyEffects atomically leases pending effects. Postgres uses SKIP
