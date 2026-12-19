@@ -12,6 +12,7 @@ import (
 	"strconv"
 	"strings"
 	"sync"
+	"sync/atomic"
 	"time"
 )
 
@@ -30,9 +31,82 @@ type RedisClient struct {
 	tlsServer string
 	timeout   time.Duration
 
-	mu   sync.Mutex
-	pool []*redisConn
-	max  int
+	mu    sync.Mutex
+	pool  []*redisConn
+	max   int
+	stats redisClientStats
+}
+
+// RedisCommandStats counts operations for one Redis command category.
+type RedisCommandStats struct {
+	Attempted uint64
+	Succeeded uint64
+	Errors    uint64
+}
+
+// RedisStats is a snapshot of Redis client operation counters. It counts
+// client-level operations (one AllowTokenBucket call is one EVAL operation);
+// a retried stale pooled connection may send an extra wire command without
+// changing the operation total.
+type RedisStats struct {
+	Attempted uint64
+	Succeeded uint64
+	Errors    uint64
+	ByCommand map[string]RedisCommandStats
+}
+
+const redisCommandCategoryCount = 6
+
+var redisCommandNames = [redisCommandCategoryCount]string{
+	"ping", "get", "set", "del", "eval", "other",
+}
+
+type redisCommandCounter struct {
+	attempted atomic.Uint64
+	succeeded atomic.Uint64
+	errors    atomic.Uint64
+}
+
+type redisClientStats struct {
+	commands [redisCommandCategoryCount]redisCommandCounter
+}
+
+func redisCommandIndex(cmd string) int {
+	switch strings.ToUpper(cmd) {
+	case "PING":
+		return 0
+	case "GET":
+		return 1
+	case "SET":
+		return 2
+	case "DEL":
+		return 3
+	case "EVAL", "EVALSHA":
+		return 4
+	default:
+		return 5
+	}
+}
+
+// Stats returns the current Redis operation counters without sending a Redis
+// command.
+func (c *RedisClient) Stats() RedisStats {
+	if c == nil {
+		return RedisStats{ByCommand: map[string]RedisCommandStats{}}
+	}
+	out := RedisStats{ByCommand: make(map[string]RedisCommandStats, redisCommandCategoryCount)}
+	for i, name := range redisCommandNames {
+		cs := RedisCommandStats{
+			Attempted: c.stats.commands[i].attempted.Load(),
+			Succeeded: c.stats.commands[i].succeeded.Load(),
+			Errors:    c.stats.commands[i].errors.Load(),
+		}
+		out.Attempted += cs.Attempted
+		out.Succeeded += cs.Succeeded
+		out.Errors += cs.Errors
+		out.ByCommand[name] = cs
+	}
+	return out
 }
 
 type redisConn struct {
@@ -178,12 +252,26 @@ func (c *RedisClient) putConn(rc *redisConn) {
 	rc.close()
 }
 
-func (c *RedisClient) do(ctx context.Context, args ...string) (any, error) {
-	rc, err := c.getConn(ctx)
-	if err != nil {
-		return nil, err
+func (c *RedisClient) do(ctx context.Context, args ...string) (val any, err error) {
+	cmdName := "other"
+	if len(args) > 0 {
+		cmdName = args[0]
 	}
-	val, err := c.execOn(ctx, rc, args...)
+	counter := &c.stats.commands[redisCommandIndex(cmdName)]
+	counter.attempted.Add(1)
+	defer func() {
+		if err != nil {
+			counter.errors.Add(1)
+		} else {
+			counter.succeeded.Add(1)
+		}
+	}()
+
+	rc, derr := c.getConn(ctx)
+	if derr != nil {
+		return nil, derr
+	}
+	val, err = c.execOn(ctx, rc, args...)
 	if err != nil {
 		rc.close()
 		// Retry once on a fresh connection in case an idle pooled socket closed.
@@ -383,4 +471,119 @@ func (c *RedisClient) AllowTokenBucket(ctx context.Context, key string, rate, bu
 		return false, errors.New("unexpected redis eval result")
 	}
 	return n == 1, nil
+}
+
+// incrementWindowLua atomically increments a fixed-window counter and sets its
+// expiry on creation so an abuse key cannot live forever.
+const incrementWindowLua = `
+local count = redis.call("INCR", KEYS[1])
+if count == 1 then
+  redis.call("PEXPIRE", KEYS[1], ARGV[1])
+elseif redis.call("PTTL", KEYS[1]) < 0 then
+  redis.call("PEXPIRE", KEYS[1], ARGV[1])
+end
+return count
+`
+
+// IncrementWindow increments a fixed-window counter in Redis and returns the
+// new count. The window starts at the first increment and expires by TTL.
+func (c *RedisClient) IncrementWindow(ctx context.Context, key string, window time.Duration) (int64, error) {
+	windowMs := window.Milliseconds()
+	if windowMs < 1 {
+		windowMs = 1
+	}
+	v, err := c.do(ctx, "EVAL", incrementWindowLua, "1", key, strconv.FormatInt(windowMs, 10))
+	if err != nil {
+		return 0, err
+	}
+	n, ok := v.(int64)
+	if !ok {
+		return 0, errors.New("unexpected redis eval result")
+	}
+	return n, nil
+}
+
+// acquireLeaseLua atomically prunes expired leases, checks per-user and global
+// limits and records a new expiring lease. A crashed process therefore stops
+// holding capacity after the lease TTL instead of leaking permits forever.
+const acquireLeaseLua = `
+local global_key = KEYS[1]
+local user_key = KEYS[2]
+local now_ms = tonumber(ARGV[1])
+local expires_ms = tonumber(ARGV[2])
+local max_user = tonumber(ARGV[3])
+local max_global = tonumber(ARGV[4])
+local token = ARGV[5]
+local key_ttl_ms = tonumber(ARGV[6])
+
+redis.call("ZREMRANGEBYSCORE", user_key, "-inf", now_ms)
+if max_global > 0 then
+  redis.call("ZREMRANGEBYSCORE", global_key, "-inf", now_ms)
+end
+if max_user > 0 and redis.call("ZCARD", user_key) >= max_user then
+  return 0
+end
+if max_global > 0 and redis.call("ZCARD", global_key) >= max_global then
+  return 0
+end
+redis.call("ZADD", user_key, expires_ms, token)
+redis.call("PEXPIRE", user_key, key_ttl_ms)
+if max_global > 0 then
+  redis.call("ZADD", global_key, expires_ms, token)
+  redis.call("PEXPIRE", global_key, key_ttl_ms)
+end
+return 1
+`
+
+// AcquireLease claims one in-flight concurrency permit shared across replicas.
+func (c *RedisClient) AcquireLease(ctx context.Context, globalKey, userKey, token string, maxPerUser, maxGlobal int, now time.Time, lease time.Duration) (bool, error) {
+	if strings.TrimSpace(token) == "" {
+		return false, errors.New("lease token required")
+	}
+	leaseMs := lease.Milliseconds()
+	if leaseMs < 1 {
+		leaseMs = 1
+	}
+	keyTTLMs := leaseMs + 5000
+	expires := now.Add(lease).UnixMilli()
+	v, err := c.do(ctx,
+		"EVAL", acquireLeaseLua, "2", globalKey, userKey,
+		strconv.FormatInt(now.UnixMilli(), 10),
+		strconv.FormatInt(expires, 10),
+		strconv.Itoa(maxPerUser),
+		strconv.Itoa(maxGlobal),
+		token,
+		strconv.FormatInt(keyTTLMs, 10),
+	)
+	if err != nil {
+		return false, err
+	}
+	n, ok := v.(int64)
+	if !ok {
+		return false, errors.New("unexpected redis eval result")
+	}
+	return n == 1, nil
+}
+
+// releaseLeaseLua removes a permit by token and deletes empty keys.
+const releaseLeaseLua = `
+local removed = 0
+removed = removed + redis.call("ZREM", KEYS[1], ARGV[1])
+removed = removed + redis.call("ZREM", KEYS[2], ARGV[1])
+if redis.call("ZCARD", KEYS[1]) == 0 then
+  redis.call("DEL", KEYS[1])
+end
+if redis.call("ZCARD", KEYS[2]) == 0 then
+  redis.call("DEL", KEYS[2])
+end
+return removed
+`
+
+// ReleaseLease releases a previously acquired shared permit.
+func (c *RedisClient) ReleaseLease(ctx context.Context, globalKey, userKey, token string) error {
+	if strings.TrimSpace(token) == "" {
+		return nil
+	}
+	_, err := c.do(ctx, "EVAL", releaseLeaseLua, "2", globalKey, userKey, token)
+	return err
 }
