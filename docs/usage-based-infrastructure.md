@@ -265,8 +265,11 @@ existing rows unchanged.
 No scheduled workflow runs this import. A workflow would require the missing
 Upstash secrets, and the owner must create the Developer API key first. Run
 the documented command manually until a key exists and an operator approves
-a schedule. The admin cost report does not read Upstash samples yet; that
-integration is a follow-up.
+a schedule. The admin cost report reads imported Upstash rows through its
+`imported_usage` summary, which shows the latest value per provider metric,
+including month-to-date snapshots, without summing cumulative snapshots into
+actual provider bills. The Finance page renders this as a separate imported
+provider usage table beside actual bills and estimated costs.
 
 ## Protection changes
 

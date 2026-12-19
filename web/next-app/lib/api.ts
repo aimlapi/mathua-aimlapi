@@ -3473,6 +3473,22 @@ const AdminUsageTotalSchema = z.object({
 	subjects: z.number().optional(),
 })
 
+const AdminImportedUsagePointSchema = z.object({
+	metric: z.string(),
+	value: z.number(),
+	unit: z.string(),
+	period_start: z.string(),
+	period_end: z.string(),
+	source: z.string(),
+	imported_at: z.string().optional(),
+})
+
+const AdminImportedUsageProviderSchema = z.object({
+	provider: z.string(),
+	sample_count: z.number(),
+	latest: z.array(AdminImportedUsagePointSchema),
+})
+
 export const AdminInfrastructureSchema = z.object({
 	generated_at: z.string(),
 	range: z.object({ from: z.string(), to: z.string(), days: z.number() }),
@@ -3514,6 +3530,10 @@ export const AdminInfrastructureSchema = z.object({
 		budget_exceeded: z.boolean(),
 	}),
 	imported_usage_samples: z.array(z.unknown()).optional(),
+	imported_usage: z.object({
+		sample_count: z.number(),
+		providers: z.array(AdminImportedUsageProviderSchema),
+	}).optional(),
 })
 export type AdminInfrastructure = z.infer<typeof AdminInfrastructureSchema>
 
