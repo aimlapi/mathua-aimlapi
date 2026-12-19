@@ -16,7 +16,7 @@ provider-native spending alerts remain explicit operator actions.
 | Database pool | 20 open and 5 idle per process in production; SQLite uses 8 open connections |
 | Background work | Worker process drains outbox, warms leaderboard, generates and delivers notifications and runs extraction jobs |
 | AI | Shared provider chain with per-identity and global daily request caps; BYOK records estimated spend |
-| Cost visibility | Admin Finance pages at `/admin/billing` and `/admin/billing/costs`; Neon consumption history imported daily by GitHub Actions, while Fly and Cloudflare bills remain manual imports |
+| Cost visibility | Admin Finance pages at `/admin/billing` and `/admin/billing/costs`; Neon consumption history imported daily by GitHub Actions, Upstash Redis usage has a manual Developer API importer, while Fly and Cloudflare bills remain manual imports |
 
 Fixed costs are dominated by always-running Fly machines, especially the
 duplicate staging topology. Variable costs are Neon compute and transfer, AI
@@ -60,7 +60,8 @@ All tables are additive and mirrored in SQLite and PostgreSQL:
 - `usage_monthly`: the same shape keyed by `YYYY-MM`.
 - `usage_gauges`: point-in-time values such as storage bytes.
 - `infra_usage_samples`: operator-imported provider usage such as Neon CU
-  seconds or Fly machine hours.
+  seconds, Upstash Redis daily and month-to-date snapshots or Fly machine
+  hours.
 - `infra_billing_records`: operator-imported actual provider billing records.
 
 Existing `ai_usage`, `ai_usage_events` and `product_events` remain in place.
@@ -184,6 +185,88 @@ The workflow `.github/workflows/neon-usage-import.yml` runs this import daily at
 `NEON_API_KEY` and imports the last seven days into production with `--apply`.
 Overlapping days are safe because the insert is idempotent. A workflow run
 fails without writing if the Neon API key is missing or revoked.
+
+### Import Upstash Redis usage
+
+`scripts/import_upstash_usage.py` imports Upstash Redis usage for one
+database into `infra_usage_samples` with `provider='upstash'`,
+`resource='redis'` and `source='upstash_developer_api'`. The script calls the
+Upstash Developer API over HTTPS with HTTP Basic authentication. It never
+prints the account email, API key, Authorization header or raw provider
+payload.
+
+The Developer API key is read-only and is created in Upstash Console under
+Account > Developer API. The Developer API works only for native Upstash
+accounts, not databases created through a marketplace or Fly.io. No Upstash
+provider key exists in deployment secrets today, so the owner must create a
+key before any import can run.
+
+Credentials and the database id come from the environment. Credentials are
+never accepted as command-line arguments:
+
+- `UPSTASH_EMAIL`: Upstash account email, used as the Basic auth username.
+- `UPSTASH_API_KEY`: read-only Developer API key.
+- `UPSTASH_DATABASE_ID`: Redis database id, or pass `--database-id`.
+
+Dry-run command:
+
+```bash
+UPSTASH_EMAIL=owner@example.com UPSTASH_API_KEY=... \
+UPSTASH_DATABASE_ID=96ad0856-03b1-4ee7-9666-e81abd0349e1 \
+  python3 scripts/import_upstash_usage.py --period 1d
+```
+
+The database metadata request always passes `credentials=hide`, so the
+response does not carry database passwords or REST tokens. `--period`
+accepts `1h`, `3h`, `12h`, `1d`, `3d`, `7d` and `30d` with a default of
+`1d`. `30d` also requires `--allow-30d-period` because Upstash offers it only
+on Pro and Production Pack databases.
+
+The importer stores documented scalar fields only. It does not convert time
+series arrays into rows because their timestamp shape and bucket semantics
+are not part of the scalar contract. The mapping is:
+
+| Upstash field | Metric | Unit | Period |
+|---|---|---|---|
+| `daily_net_commands` | `daily_net_commands` | `commands` | current UTC day |
+| `daily_read_requests` | `daily_read_requests` | `requests` | current UTC day |
+| `daily_write_requests` | `daily_write_requests` | `requests` | current UTC day |
+| `dailybandwidth` | `daily_bandwidth_bytes` | `bytes` | current UTC day |
+| `total_monthly_requests` | `month_to_date_requests` | `requests` | month start through today |
+| `total_monthly_read_requests` | `month_to_date_read_requests` | `requests` | month start through today |
+| `total_monthly_write_requests` | `month_to_date_write_requests` | `requests` | month start through today |
+| `total_monthly_bandwidth` | `month_to_date_bandwidth_bytes` | `bytes` | month start through today |
+| `total_monthly_storage` | `month_to_date_storage_bytes` | `bytes` | month start through today |
+| `total_monthly_billing` | `month_to_date_billing_usd` | `USD` | month start through today |
+| `current_storage` | `current_storage_bytes` | `bytes` | current UTC day |
+
+Daily fields are today's running totals and use `period_start` and
+`period_end` equal to the current UTC date. Run the import once per UTC day.
+Because the record hash includes the value, a second run later the same UTC
+day after a counter changes inserts a second row for that day. Use one row
+per day for additive daily totals.
+
+Month-to-date fields are cumulative snapshots. They use the first UTC day of
+the month as `period_start` and the current UTC day as `period_end`. Do not
+sum multiple snapshot rows for the same metric and month.
+`total_monthly_billing` is stored only as the `month_to_date_billing_usd`
+usage sample. It is never inserted into `infra_billing_records`, so repeated
+cumulative snapshots cannot be summed as actual provider billing records.
+`current_storage_bytes` is a point-in-time storage snapshot.
+
+The dry run prints the safe database summary (`database_type`, plan, state
+and region), the planned rows, skipped malformed or missing fields and raw
+field counts, without credentials or owner details. Pass `--apply` to pipe
+the deterministic SQL to `neon psql production -- ...`. Use `--branch`,
+`--target-project-id` or `--psql-command` to change the target. The insert
+uses `ON CONFLICT (record_hash) DO NOTHING`, so an identical rerun leaves
+existing rows unchanged.
+
+No scheduled workflow runs this import. A workflow would require the missing
+Upstash secrets, and the owner must create the Developer API key first. Run
+the documented command manually until a key exists and an operator approves
+a schedule. The admin cost report does not read Upstash samples yet; that
+integration is a follow-up.
 
 ## Protection changes
 
