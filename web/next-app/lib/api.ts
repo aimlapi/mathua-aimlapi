@@ -3568,6 +3568,19 @@ export const AdminOperationsSchema = z.object({
 		misses: z.number(),
 		errors: z.number(),
 		scope: z.string(),
+		redis_commands: z.object({
+			source: z.string(),
+			available: z.boolean(),
+			attempted: z.number(),
+			succeeded: z.number(),
+			errors: z.number(),
+			by_command: z.array(z.object({
+				command: z.string(),
+				attempted: z.number(),
+				succeeded: z.number(),
+				errors: z.number(),
+			})),
+		}),
 	}),
 	rate_limit: z.object({
 		source: z.string(),

@@ -204,6 +204,9 @@ fails without writing if the Neon API key is missing or revoked.
   address, account id or unkeyed hash.
 - Redis client operation counters expose attempted, succeeded and error counts
   by fixed command category for `/metrics`, without extra Redis commands.
+  `/api/admin/operations` and `/admin/operations` also show the same
+  process-local counters. They are client-level operations, exclude other
+  replicas and are not provider-billed totals.
 - Existing request timeouts, grading deadline, load shedding, database pool
   limits and graceful shutdown remain in force.
 - Production web and staging shared one free Upstash database. The key prefix
@@ -227,6 +230,10 @@ fails without writing if the Neon API key is missing or revoked.
   this plan, so command usage needs monitoring. Shared Redis now carries the
   abuse window counters and slow-request concurrency leases across replicas.
   The local trackers remain as bounded fallback when Redis is unavailable.
+  Application Redis operation counters and imported provider usage snapshots
+  are approximate monitoring. Upstash `INFO` counters sampled from different
+  connections were not monotonic, and provider billing usage requires a native
+  Upstash Developer API key, which has not been created.
 - The worker outbox poll backs off from 250 ms while effects are pending to a
   five-second idle maximum. The hourly prune also compacts stored study
   submission responses older than seven days in bounded batches.

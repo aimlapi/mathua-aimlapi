@@ -12,7 +12,10 @@ vi.mock('../lib/api', async (importOriginal) => ({
 function sample(overrides: Partial<AdminOperationsData> = {}): AdminOperationsData {
   return {
     generated_at: '2026-12-19T10:00:00Z',
-    notes: { redis_command_counters: 'Redis command counters are not collected yet.' },
+    notes: {
+      redis_command_counters:
+        "Redis command counters are client-level operations by fixed command category from this process's Redis client. They exclude other replicas and are not provider-billed totals.",
+    },
     runtime: {
       source: 'live_process',
       role: 'worker',
@@ -29,7 +32,16 @@ function sample(overrides: Partial<AdminOperationsData> = {}): AdminOperationsDa
         gc_pause_seconds_total: 0.25,
       },
     },
-    cache: { source: 'live_process', mode: 'memory', redis_configured: false, hits: 10, misses: 3, errors: 0, scope: 'process_local' },
+    cache: {
+      source: 'live_process',
+      mode: 'memory',
+      redis_configured: false,
+      hits: 10,
+      misses: 3,
+      errors: 0,
+      scope: 'process_local',
+      redis_commands: { source: 'redis_client', available: false, attempted: 0, succeeded: 0, errors: 0, by_command: [] },
+    },
     rate_limit: {
       source: 'live_process',
       mode: 'local_memory',
@@ -134,11 +146,36 @@ describe('admin operations page', () => {
     expect(screen.getByText('Stored database aggregates')).toBeTruthy()
     expect(screen.getByText('worker')).toBeTruthy()
     expect(screen.getByText('22e46bdb')).toBeTruthy()
-    expect(screen.getByText('Redis command counters are not collected yet.')).toBeTruthy()
+    expect(screen.getByText(/Redis command counters are client-level operations/)).toBeTruthy()
+    expect(screen.getByText(/No Redis client is attached to this process/)).toBeTruthy()
     expect(screen.getByText('subscription.activated')).toBeTruthy()
     expect(screen.getByText('2026-12-18')).toBeTruthy()
     expect(screen.getByText('$425.50')).toBeTruthy()
     expect(adminOperations).toHaveBeenCalledTimes(1)
+  })
+
+  it('renders Redis client operation counters when attached', async () => {
+    const withRedis = sample()
+    withRedis.cache.redis_configured = true
+    withRedis.cache.mode = 'redis'
+    withRedis.cache.redis_commands = {
+      source: 'redis_client',
+      available: true,
+      attempted: 12,
+      succeeded: 11,
+      errors: 1,
+      by_command: [
+        { command: 'get', attempted: 9, succeeded: 8, errors: 1 },
+        { command: 'set', attempted: 3, succeeded: 3, errors: 0 },
+      ],
+    }
+    vi.mocked(adminOperations).mockResolvedValue(withRedis)
+    render(<AdminOperations />)
+    await screen.findByText('Redis operations by command')
+    expect(screen.getByText('Redis client attached')).toBeTruthy()
+    expect(screen.getByText('get')).toBeTruthy()
+    expect(screen.getByText('set')).toBeTruthy()
+    expect(screen.queryByText(/No Redis client is attached/)).toBeNull()
   })
 
   it('shows clear empty states and unavailable sections without inventing data', async () => {
