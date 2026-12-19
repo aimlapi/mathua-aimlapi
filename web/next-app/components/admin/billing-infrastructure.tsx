@@ -58,6 +58,37 @@ const COST_LABELS: Record<string, string> = {
 	ai_output: 'AI output tokens',
 }
 
+const USAGE_METRIC_LABELS: Record<string, string> = {
+	daily_net_commands: 'Commands today',
+	daily_read_requests: 'Read requests today',
+	daily_write_requests: 'Write requests today',
+	daily_bandwidth_bytes: 'Bandwidth today',
+	month_to_date_requests: 'Month-to-date requests',
+	month_to_date_read_requests: 'Month-to-date read requests',
+	month_to_date_write_requests: 'Month-to-date write requests',
+	month_to_date_bandwidth_bytes: 'Month-to-date bandwidth',
+	month_to_date_storage_bytes: 'Month-to-date storage',
+	month_to_date_billing_usd: 'Reported month-to-date billing',
+	current_storage_bytes: 'Current storage',
+	commands: 'Commands',
+	requests: 'Requests',
+}
+
+function formatUsageValue(value: number, unit: string): string {
+	switch (unit.toLowerCase()) {
+		case 'usd':
+			return usd(value)
+		case 'bytes':
+			return `${compact(value)} bytes`
+		default:
+			return `${compact(value)} ${unit}`
+	}
+}
+
+function usageMetricLabel(metric: string): string {
+	return USAGE_METRIC_LABELS[metric] ?? metric.replace(/_/g, ' ')
+}
+
 function recordValue(row: unknown, keys: string[]): unknown {
 	if (!row || typeof row !== 'object') return undefined
 	const record = row as Record<string, unknown>
@@ -150,11 +181,17 @@ export default function AdminBillingInfrastructure() {
 	const maxCost = Math.max(0, ...costRows.map((row) => row.value))
 	const billRecords = infra?.cost.actual_provider_reported.records ?? []
 	const importedUsageSamples = infra?.imported_usage_samples ?? []
+	const importedUsageProviders = infra?.imported_usage?.providers ?? []
 	const hasNeonUsageSample = importedUsageSamples.some((sample) => {
 		const provider = textValue(sample, ['Provider', 'provider']).toLowerCase()
 		const resource = textValue(sample, ['Resource', 'resource']).toLowerCase()
 		const metric = textValue(sample, ['Metric', 'metric']).toLowerCase()
 		return provider === 'neon' && resource === 'postgres' && (metric === 'compute_cu_hours' || metric === 'compute_cu_seconds')
+	})
+	const hasUpstashUsageSample = importedUsageSamples.some((sample) => {
+		const provider = textValue(sample, ['Provider', 'provider']).toLowerCase()
+		const resource = textValue(sample, ['Resource', 'resource']).toLowerCase()
+		return provider === 'upstash' && resource === 'redis'
 	})
 
 	return (
@@ -183,11 +220,12 @@ export default function AdminBillingInfrastructure() {
 							<p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Reporting notes</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.estimated}</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.actual_provider_reported}</p>
+							<p className="font-mono text-[11px] leading-5 text-mathua-secondary">{infra.labels.imported_provider_usage}</p>
 							<p className="font-mono text-[11px] leading-5 text-mathua-muted">{infra.labels.allocated_per_user}</p>
 							{importedUsageSamples.length === 0 && (
 								<div className="w-full border-t border-mathua-border pt-2">
 									<p className="font-mono text-[11px] leading-5 text-mathua-secondary">
-										No provider usage samples are imported for this window. Neon compute, object-storage bytes and edge egress are missing from the cost estimate until imported.
+										No provider usage samples are imported for this window. Neon compute, Upstash Redis commands, object-storage bytes and edge egress are missing from the cost estimate until imported.
 									</p>
 								</div>
 							)}
@@ -195,6 +233,13 @@ export default function AdminBillingInfrastructure() {
 								<div className="w-full border-t border-mathua-border pt-2">
 									<p className="font-mono text-[11px] leading-5 text-mathua-secondary">
 										Neon compute is still missing from the cost estimate until a Neon Postgres usage sample is imported for this window.
+									</p>
+								</div>
+							)}
+							{importedUsageSamples.length > 0 && !hasUpstashUsageSample && (
+								<div className="w-full border-t border-mathua-border pt-2">
+									<p className="font-mono text-[11px] leading-5 text-mathua-secondary">
+										Upstash Redis usage is not imported for this window. Provider command and billing snapshots appear here only after an operator runs the Upstash importer.
 									</p>
 								</div>
 							)}
@@ -436,6 +481,55 @@ export default function AdminBillingInfrastructure() {
 								</CardContent>
 							</Card>
 						</div>
+
+						<Card>
+							<CardHeader>
+								<CardTitle>Imported provider usage</CardTitle>
+								<CardDescription>
+									Provider-reported usage samples stay separate from app measurements, estimates and actual bills. Month-to-date values are cumulative snapshots, not additional invoices.
+								</CardDescription>
+							</CardHeader>
+							<CardContent>
+								{importedUsageProviders.length === 0 ? (
+									<EmptyState>No imported provider usage metrics are available for this window.</EmptyState>
+								) : (
+									<div className="space-y-5">
+										{importedUsageProviders.map((provider) => (
+											<div key={provider.provider} className="space-y-2">
+												<div className="flex flex-wrap items-baseline justify-between gap-2">
+													<h3 className="font-mono text-[11px] uppercase tracking-wider text-mathua-primary">{provider.provider}</h3>
+													<p className="font-mono text-[10px] text-mathua-muted">
+														{number(provider.sample_count)} sample{provider.sample_count === 1 ? '' : 's'} imported · latest per metric shown
+													</p>
+												</div>
+												<Table>
+													<TableHeader>
+														<TableRow>
+															<TableHead>Metric</TableHead>
+															<TableHead>Period</TableHead>
+															<TableHead className="text-right">Latest value</TableHead>
+															<TableHead>Source</TableHead>
+														</TableRow>
+													</TableHeader>
+													<TableBody>
+														{provider.latest.map((point) => (
+															<TableRow key={point.metric}>
+																<TableCell className="text-mathua-primary">{usageMetricLabel(point.metric)}</TableCell>
+																<TableCell className="whitespace-nowrap text-mathua-secondary">
+																	{point.period_start === point.period_end ? point.period_end : `${point.period_start} to ${point.period_end}`}
+																</TableCell>
+																<TableCell className="text-right tabular-nums">{formatUsageValue(point.value, point.unit)}</TableCell>
+																<TableCell className="text-mathua-secondary">{point.source || '-'}</TableCell>
+															</TableRow>
+														))}
+													</TableBody>
+												</Table>
+											</div>
+										))}
+									</div>
+								)}
+							</CardContent>
+						</Card>
 
 						<Card>
 							<CardHeader>
