@@ -1,6 +1,9 @@
-# Standalone autoscaled SymPy grader service on Fly.io internal networking.
-# Set SYMPY_SERVICE_URL=http://mathua-sympy.internal:8090 and SYMPY_AUTH_TOKEN
+# Standalone autoscaled SymPy grader service on Fly.io.
+# Set SYMPY_SERVICE_URL=https://mathua-sympy.fly.dev and SYMPY_AUTH_TOKEN
 # on the mathua web machines so symbolic grading scales independently on CPU.
+# Public HTTPS wakes a stopped machine through Fly Proxy; .internal DNS and
+# private Flycast did not autostart it (tested 2026-12-19). The server enforces
+# the bearer token on /grade, and force_https keeps requests off cleartext.
 
 app = "mathua-sympy"
 primary_region = "ams"
@@ -10,10 +13,10 @@ primary_region = "ams"
 
 [http_service]
   internal_port = 8090
-  force_https = false
+  force_https = true
   auto_stop_machines = "stop"
   auto_start_machines = true
-  min_machines_running = 1
+  min_machines_running = 0
 
   [[http_service.checks]]
     method = "GET"

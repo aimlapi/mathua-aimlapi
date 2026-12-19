@@ -715,7 +715,8 @@ For horizontal multi-replica scaling, the same binary supports process role sepa
 (`REDIS_URL`), standalone HTTP SymPy grading with an ADR-006 circuit breaker
 (`SYMPY_SERVICE_URL` and `grading/sympy_http_server.py`), per-replica load shedding
 (`MATHUA_MAX_INFLIGHT`) and Prometheus metrics (`GET /metrics` with
-`MATHUA_METRICS_TOKEN`). Multi-process Fly manifests live in `deploy/fly.scale.toml`,
+`MATHUA_METRICS_TOKEN`). The production SymPy URL uses public HTTPS so Fly
+Proxy can autostart a stopped machine, with bearer auth on `/grade`. Multi-process Fly manifests live in `deploy/fly.scale.toml`,
 `deploy/Dockerfile.sympy` and `deploy/fly.sympy.toml`.
 
 ## 14. Diagnostic and Placement

@@ -61,4 +61,7 @@ primary_region = "ams"
   MATHUA_BATCH_ANCHORS = "1"
   MATHUA_SLOW_MAX_CONCURRENCY = "16"
   MATHUA_ABUSE_THRESHOLD = "20"
-  SYMPY_SERVICE_URL = "http://mathua-sympy.internal:8090"
+  # Fly Proxy public HTTPS ingress is required for autostart: .internal DNS
+  # and private Flycast do not wake a stopped machine. /grade requires the
+  # SYMPY_AUTH_TOKEN bearer secret, and force_https keeps it off cleartext.
+  SYMPY_SERVICE_URL = "https://mathua-sympy.fly.dev"
