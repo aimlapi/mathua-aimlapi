@@ -821,7 +821,7 @@ func main() {
 		AssistantMaxTokens: aiSettings.AssistantMaxTokens,
 		GoalMaxTokens:      aiSettings.GoalMaxTokens,
 	}), server.WithFriends(friendsEnabled), server.WithPushPublicKey(pushOpts.PublicKey), server.WithCache(cacheStore),
-		server.WithMetering(usageMeter, usageQuota)}
+		server.WithMetering(usageMeter, usageQuota), server.WithProcessRole(role)}
 	integrationOpt, integrationsEnabled, err := integrationOption(repo)
 	if err != nil {
 		log.Fatalf("integrations configuration: %v", err)

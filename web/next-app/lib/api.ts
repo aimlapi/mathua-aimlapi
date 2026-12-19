@@ -3517,6 +3517,152 @@ export const AdminInfrastructureSchema = z.object({
 })
 export type AdminInfrastructure = z.infer<typeof AdminInfrastructureSchema>
 
+const AdminOperationsPoolSchema = z.object({
+	open_connections: z.number(),
+	in_use: z.number(),
+	idle: z.number(),
+	max_open_connections: z.number(),
+	wait_count: z.number(),
+	wait_duration_seconds_total: z.number(),
+	max_idle_closed_total: z.number(),
+	max_idle_time_closed_total: z.number(),
+	max_lifetime_closed_total: z.number(),
+})
+
+const AdminOperationsDatabaseSectionSchema = z.object({
+	source: z.string(),
+	available: z.boolean(),
+	error: z.string().optional(),
+})
+
+export const AdminOperationsSchema = z.object({
+	generated_at: z.string(),
+	notes: z.record(z.string(), z.string()),
+	runtime: z.object({
+		source: z.string(),
+		role: z.string(),
+		loadtest_mode: z.boolean(),
+		jobs_enabled: z.boolean(),
+		friends_enabled: z.boolean(),
+		build: z.object({
+			version: z.string(),
+			commit: z.string(),
+			commit_time: z.string(),
+			modified: z.boolean(),
+			go_version: z.string(),
+		}),
+		process: z.object({
+			uptime_seconds: z.number(),
+			goroutines: z.number(),
+			heap_alloc_bytes: z.number(),
+			heap_inuse_bytes: z.number(),
+			gc_cycles: z.number(),
+			gc_pause_seconds_total: z.number(),
+		}),
+	}),
+	cache: z.object({
+		source: z.string(),
+		mode: z.string(),
+		redis_configured: z.boolean(),
+		hits: z.number(),
+		misses: z.number(),
+		errors: z.number(),
+		scope: z.string(),
+	}),
+	rate_limit: z.object({
+		source: z.string(),
+		mode: z.string(),
+		local_override: z.boolean(),
+		limiters: z.array(z.object({
+			name: z.string(),
+			backend: z.string(),
+			keys: z.number(),
+			rejected: z.number(),
+		})),
+	}),
+	load_shedding: z.object({
+		source: z.string(),
+		inflight: z.number(),
+		max: z.number(),
+		rejected_total: z.number(),
+	}),
+	metering: z.object({
+		source: z.string(),
+		enabled: z.boolean(),
+		pending_keys: z.number(),
+		dropped: z.number(),
+		flush_errors: z.number(),
+		last_flush_at: z.string(),
+	}),
+	sympy: z.object({
+		source: z.string(),
+		mode: z.string(),
+		circuit_open: z.boolean(),
+		pool_size: z.number(),
+		idle_workers: z.number(),
+		graded_total: z.number(),
+		unavailable_total: z.number(),
+		queue_wait_seconds_total: z.number(),
+		remote_failures: z.number(),
+	}),
+	database: z.object({
+		source: z.string(),
+		driver: z.string(),
+		pool: z.object({
+			primary: AdminOperationsPoolSchema.nullable(),
+			read_replica: AdminOperationsPoolSchema.nullable(),
+		}),
+		outbox: AdminOperationsDatabaseSectionSchema.extend({
+			pending: z.number(),
+			retrying: z.number(),
+			completed: z.number(),
+		}),
+		submissions: AdminOperationsDatabaseSectionSchema.extend({
+			compaction_cutoff: z.string(),
+			compaction_candidates: z.number(),
+		}),
+		background_jobs: AdminOperationsDatabaseSectionSchema.extend({
+			counts: z.record(z.string(), z.number()),
+		}),
+		notifications: AdminOperationsDatabaseSectionSchema.extend({
+			by_channel_status: z.array(z.object({
+				channel: z.string(),
+				status: z.string(),
+				count: z.number(),
+			})),
+		}),
+		billing_webhooks: AdminOperationsDatabaseSectionSchema.extend({
+			window_hours: z.number(),
+			recent_outcomes: z.record(z.string(), z.number()),
+			last_event_type: z.string(),
+			last_outcome: z.string(),
+			last_received_at: z.string(),
+			last_occurred_at: z.string(),
+		}),
+		provider_imports: AdminOperationsDatabaseSectionSchema.extend({
+			usage_samples: z.number(),
+			last_imported_at: z.string(),
+			neon_usage_samples: z.number(),
+			neon_last_imported_at: z.string(),
+			neon_last_period_end: z.string(),
+		}),
+	}),
+	budget: z.object({
+		source: z.string(),
+		configured: z.boolean(),
+		monthly_budget_usd: z.number(),
+		note: z.string(),
+	}),
+})
+
+export type AdminOperations = z.infer<typeof AdminOperationsSchema>
+
+export async function adminOperations(): Promise<AdminOperations> {
+	const res = await authedFetch(`${API_BASE}/api/admin/operations`, { cache: 'no-store' })
+	if (!res.ok) await throwWithResponse(res, 'Could not load operations snapshot')
+	return validateResponse(AdminOperationsSchema, await res.json(), 'adminOperations')
+}
+
 export async function adminRevenue(days = 30): Promise<AdminRevenue> {
 	const res = await authedFetch(`${API_BASE}/api/admin/billing/revenue?days=${days}`, { cache: 'no-store' })
 	if (!res.ok) await throwWithResponse(res, 'Could not load revenue report')
