@@ -116,6 +116,17 @@ amounts. They never contain card data or a raw provider payload.
   refunds, chargebacks, fees, net revenue, a daily series, previous-period
   totals, recent records and an estimated MRR based on active or trialing
   subscriptions and the price list.
+- The same revenue response carries a read-only `reconciliation` section with
+  webhook event outcomes, transaction counts by source and kind/status,
+  subscriptions without a recorded payment and factual warnings. The Finance
+  revenue page shows this in the "Revenue reconciliation and webhook health"
+  card. It reads stored rows only and makes no provider API call.
+- Unpaid Paddle ready and draft checkouts are not stored in the Mathua database
+  and remain in the Paddle dashboard. Captured payments, approved refunds and
+  chargebacks recorded through verified webhooks or operator imports are the
+  database totals. A subscription without a recorded payment is a warning to
+  check the provider dashboard and reconciliation command, not proof that money
+  is missing.
 - `POST /api/admin/billing/transactions` imports or backfills one payment,
   refund or chargeback record idempotently.
 - Estimated MRR is labelled as an estimate. It is not collected cash.
@@ -147,7 +158,43 @@ The response labels three different quantities:
 The rate card is configured by `MATHUA_COST_*` environment variables. Defaults
 are documented list-price estimates and must not be presented as billed
 amounts. `MATHUA_MONTHLY_BUDGET_USD` enables the budget-exceeded flag when set
-above zero.
+above zero. No default budget is invented; when the variable is unset or zero
+the budget section reports `not_configured`.
+
+### Budget burn-down and monthly clarity
+
+The cost report keeps `monthly_budget_usd` and `budget_exceeded` for backward
+compatibility and adds `cost.budget_tracking`:
+
+- `configured` and `status`: `not_configured`, `within_budget` or
+  `over_budget`.
+- `monthly_budget_usd` and `estimated_monthly_usd`: the configured limit and
+  the estimated monthly run-rate projection from the rate card and measured or
+  imported usage. The projection is not a provider invoice or actual bill.
+- `remaining_usd`, `over_budget_usd` and `used_percent`: the projected gap to
+  the budget. `remaining_usd` is zero when over budget. `over_budget_usd` is
+  zero when within budget.
+- `calendar_month`, `month_start`, `month_end`, `days_in_month`,
+  `days_elapsed`, `days_remaining` and `calendar_progress_percent`: the current
+  UTC month and day-based pacing. The Finance costs page compares the projected
+  budget percentage with calendar progress and labels the result as an estimate
+  comparison, not actual invoices.
+- `imported_records_current_month`: the sum and count of imported provider
+  billing records whose periods fall fully inside the current UTC month. It is
+  labelled as imported records only rather than complete provider spend. It
+  remains separate from the projected run rate.
+
+Month-to-date provider usage snapshots such as Upstash
+`month_to_date_billing_usd` stay in `imported_usage` only. They are never summed
+into actual provider bills, the budget estimate or the current-month imported
+records sum.
+
+Owner actions: set `MATHUA_MONTHLY_BUDGET_USD` to a value approved by the owner
+when budget tracking is required. Import provider invoices or billing records
+through `POST /api/admin/infrastructure/billing` for actual provider-reported
+amounts, and import provider usage samples for usage that the rate-card
+estimate cannot measure. Budget pacing warnings never replace provider spending
+alerts or the provider dashboard.
 
 ### Live provider status
 
@@ -519,6 +566,14 @@ Rollback:
   suspension disabled; Neon emails org admins at 80% and 100%.
 - Fly organization spend alerts are configured at `$50/month`, with warning
   emails at 90% and 100%; it is a notification only and does not cap resources.
+- No monthly budget value is configured in application secrets unless the owner
+  sets `MATHUA_MONTHLY_BUDGET_USD`. The budget card reports `not_configured`
+  until then. The budget comparison uses the estimated monthly run rate and is
+  not a provider invoice.
+- Revenue reconciliation warnings describe stored rows only. A subscription
+  without a recorded payment may need `mathua admin reconcile-paddle-transactions`
+  or a webhook check. Unpaid ready and draft Paddle checkouts remain in the
+  Paddle dashboard and are not stored in the application database.
 - Cloudflare billing and budget-alert APIs returned 403 with the current OAuth
   token scopes. Cloudflare budget alerts and Workers spend policies still need
   an owner-configured Billing token or dashboard action.

@@ -163,13 +163,22 @@ and resource usage. User payments come from verified Paddle webhooks or
 `POST /api/admin/billing/transactions`; the revenue report is
 `GET /api/admin/billing/revenue?days=30`. It returns actual payment, refund,
 chargeback, fee and net totals, a daily series, previous-period totals, recent
-records and an estimated MRR from active or trialing subscriptions. No card
-data or provider secrets are stored or returned.
+records and an estimated MRR from active or trialing subscriptions. The same
+report includes a read-only reconciliation section with webhook outcomes,
+transaction counts by source and kind/status, safe provider subscription
+metadata for subscriptions without a recorded payment and factual warnings.
+Unpaid Paddle ready and draft checkouts are not stored in the application
+database and remain in the Paddle dashboard. No card data or provider secrets
+are stored or returned.
 
 Infrastructure provider bills use the separate admin routes under
 `/api/admin/infrastructure`. Actual provider-reported expenditure comes only
 from imported billing records. Estimated cost and allocated per-user cost are
-labeled separately and must not be presented as provider invoices. See
+labeled separately and must not be presented as provider invoices. The cost
+report also includes `budget_tracking`, which compares the estimated monthly
+run rate with `MATHUA_MONTHLY_BUDGET_USD` when configured and reports current
+UTC calendar pacing. Imported records for the current month are shown as a
+separate imported-records figure. See
 [`usage-based-infrastructure.md`](usage-based-infrastructure.md) for the table,
 request shapes and revenue labels.
 

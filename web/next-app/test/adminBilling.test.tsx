@@ -22,6 +22,7 @@ beforeEach(() => {
       estimated_mrr: 'Active subscriptions times the configured price list.',
       daily_series: 'One point per UTC day and currency.',
       previous_period: 'The immediately preceding window of the same length.',
+      reconciliation: 'Recorded provider webhook outcomes and transaction counts for the selected window. Unpaid Paddle ready and draft checkouts remain in the Paddle dashboard.',
     },
     totals: [{
       currency: 'USD', gross_minor: 2000, refund_minor: 1000, chargeback_minor: 0,
@@ -51,6 +52,29 @@ beforeEach(() => {
       currency: 'USD', gross_minor: 1000, fee_minor: 50, net_minor: 950,
       occurred_at: '2026-12-18T10:00:00Z', student_id: 'stu_1', student_username: 'ada', student_name: 'Ada',
     }],
+    reconciliation: {
+      window: { from: '2026-11-19T12:00:00Z', to: '2026-12-18T12:00:00Z' },
+      events_by_outcome: [{ outcome: 'applied', count: 2 }],
+      last_webhook_received_at: '2026-12-18T11:55:00Z',
+      last_webhook_occurred_at: '2026-12-18T11:54:00Z',
+      transactions_by_source: [{ source: 'paddle_webhook', count: 2 }],
+      transactions_by_kind_status: [{ kind: 'payment', status: 'completed', count: 2 }],
+      last_transaction_occurred_at: '2026-12-18T10:00:00Z',
+      subscriptions_without_recorded_payment: [{
+        provider: 'paddle', provider_subscription_id: 'sub_missing',
+        status: 'active', price_id: 'pri_monthly', current_period_end: '2027-01-18T00:00:00Z',
+      }],
+      warnings: [{
+        code: 'subscriptions_without_recorded_payment', severity: 'warning',
+        message: 'Active, trialing or past-due subscriptions have no recorded non-failed payment transaction for the same provider subscription id.',
+        count: 1,
+      }],
+      notes: {
+        scope: 'Recorded provider webhook outcomes and billing transaction counts for the selected UTC window.',
+        unpaid_checkouts: 'Unpaid Paddle ready and draft checkouts are not stored in the Mathua database and remain in the Paddle dashboard. Captured payments, approved refunds and chargebacks recorded through verified webhooks or operator imports are the database totals.',
+        subscriptions_without_recorded_payment: 'Active, trialing and past-due provider subscriptions with no recorded non-failed payment transaction for the same provider subscription id.',
+      },
+    },
   })
   vi.mocked(adminInfrastructure).mockResolvedValue({
     generated_at: '2026-12-18T12:00:00Z',
@@ -59,6 +83,7 @@ beforeEach(() => {
       actual_provider_reported: 'Imported provider billing records.',
       estimated: 'Configured rate card times measured usage.',
       allocated_per_user: 'Estimated total divided by active users.',
+      budget_tracking: 'Estimated monthly run rate compared with MATHUA_MONTHLY_BUDGET_USD. A projection, not a provider invoice. Calendar pacing shows elapsed days in the current UTC month.',
     },
     usage: {
       active_users: { free_registered: 10, plus_registered: 2, anonymous: 3, registered_total: 12 },
@@ -87,6 +112,17 @@ beforeEach(() => {
       allocated_per_user: { cost_per_active_user_usd: 20.88, cost_per_paying_user_usd: 125.25 },
       monthly_budget_usd: 400,
       budget_exceeded: false,
+      budget_tracking: {
+        configured: true, status: 'within_budget', monthly_budget_usd: 400,
+        estimated_monthly_usd: 250.5, remaining_usd: 149.5, over_budget_usd: 0,
+        used_percent: 62.6, calendar_month: '2026-12', month_start: '2026-12-01',
+        month_end: '2026-12-31', days_in_month: 31, days_elapsed: 19,
+        days_remaining: 12, calendar_progress_percent: 61.3,
+        imported_records_current_month: {
+          amount_minor: 0, record_count: 0,
+          note: 'Imported provider billing records fully contained in the current UTC calendar month. This is not complete provider spend.',
+        },
+      },
     },
     imported_usage: { sample_count: 0, providers: [] },
   })
@@ -123,6 +159,22 @@ describe('admin finance navigation and report contracts', () => {
         price_matched_subscriptions: 0, prices_configured: false, note: '',
       },
       recent: [],
+      reconciliation: {
+        window: { from: '2026-11-19T00:00:00Z', to: '2026-12-18T12:00:00Z' },
+        events_by_outcome: [],
+        last_webhook_received_at: '',
+        last_webhook_occurred_at: '',
+        transactions_by_source: [],
+        transactions_by_kind_status: [],
+        last_transaction_occurred_at: '',
+        subscriptions_without_recorded_payment: [],
+        warnings: [],
+        notes: {
+          scope: 'Recorded provider webhook outcomes and billing transaction counts for the selected UTC window.',
+          unpaid_checkouts: 'Unpaid Paddle ready and draft checkouts are not stored in the Mathua database and remain in the Paddle dashboard.',
+          subscriptions_without_recorded_payment: 'Active, trialing and past-due provider subscriptions with no recorded non-failed payment transaction for the same provider subscription id.',
+        },
+      },
     })
     expect(revenue.success).toBe(true)
 
@@ -144,6 +196,16 @@ describe('admin finance navigation and report contracts', () => {
         allocated_per_user: { cost_per_active_user_usd: 0, cost_per_paying_user_usd: 0 },
         monthly_budget_usd: 0,
         budget_exceeded: false,
+        budget_tracking: {
+          configured: false, status: 'not_configured', monthly_budget_usd: 0,
+          estimated_monthly_usd: 0, remaining_usd: 0, over_budget_usd: 0, used_percent: 0,
+          calendar_month: '2026-12', month_start: '2026-12-01', month_end: '2026-12-31',
+          days_in_month: 31, days_elapsed: 19, days_remaining: 12, calendar_progress_percent: 61.3,
+          imported_records_current_month: {
+            amount_minor: 0, record_count: 0,
+            note: 'Imported provider billing records fully contained in the current UTC calendar month. This is not complete provider spend.',
+          },
+        },
       },
     })
     expect(infrastructure.success).toBe(true)
@@ -159,8 +221,29 @@ describe('admin finance pages', () => {
     expect(screen.getByText('@ada')).toBeTruthy()
     expect(screen.getByText('Daily cash flow')).toBeTruthy()
     expect(screen.getByText('Cumulative net revenue')).toBeTruthy()
+    expect(screen.getByText('Revenue reconciliation and webhook health')).toBeTruthy()
+    expect(screen.getByText('sub_missing')).toBeTruthy()
+    expect(screen.getByText('paddle_webhook')).toBeTruthy()
+    expect(screen.getAllByText(/remain in the Paddle dashboard/).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/no recorded non-failed payment transaction/).length).toBeGreaterThan(0)
     expect(adminRevenue).toHaveBeenCalledWith(30)
     expect(adminInfrastructure).not.toHaveBeenCalled()
+  })
+
+  it('shows a clean reconciliation state when no warnings are recorded', async () => {
+    const base = await vi.mocked(adminRevenue)()
+    vi.mocked(adminRevenue).mockResolvedValueOnce({
+      ...base,
+      reconciliation: {
+        ...base.reconciliation,
+        subscriptions_without_recorded_payment: [],
+        warnings: [],
+      },
+    })
+    render(<AdminBillingRevenue />)
+    await screen.findByRole('heading', { name: 'Payments and revenue' })
+    expect(screen.getByText(/No stale webhook events or subscriptions without recorded payment were found/)).toBeTruthy()
+    expect(screen.getByText(/No active, trialing or past-due stored subscription lacks/)).toBeTruthy()
   })
 
   it('shows the infrastructure dashboard without loading revenue data', async () => {
@@ -225,5 +308,65 @@ describe('admin finance pages', () => {
     expect(screen.getByText('4.2K commands')).toBeTruthy()
     expect(screen.getAllByText('$123.45').length).toBeGreaterThan(0)
     expect(screen.getByText(/Month-to-date values are cumulative snapshots/)).toBeTruthy()
+  })
+
+  it('shows budget not configured state with calendar pacing', async () => {
+    const base = await vi.mocked(adminInfrastructure)()
+    vi.mocked(adminInfrastructure).mockResolvedValueOnce({
+      ...base,
+      cost: {
+        ...base.cost,
+        monthly_budget_usd: 0,
+        budget_exceeded: false,
+        budget_tracking: {
+          ...base.cost.budget_tracking,
+          configured: false,
+          status: 'not_configured',
+          monthly_budget_usd: 0,
+          remaining_usd: 0,
+          over_budget_usd: 0,
+          used_percent: 0,
+        },
+      },
+    })
+    render(<AdminBillingInfrastructure />)
+    await screen.findByRole('heading', { name: 'Costs and usage' })
+    expect(screen.getByText('Not configured.')).toBeTruthy()
+    expect(screen.getByText(/No monthly budget configured/)).toBeTruthy()
+    expect(screen.getByText(/Estimated monthly run rate: \$250\.50/)).toBeTruthy()
+    expect(screen.getByText(/Calendar month 2026-12/)).toBeTruthy()
+    expect(screen.getByText(/day 19 of 31, 61\.3% elapsed, 12 days remaining/)).toBeTruthy()
+  })
+
+  it('shows over-budget projection, calendar pace warning and imported current-month records', async () => {
+    const base = await vi.mocked(adminInfrastructure)()
+    vi.mocked(adminInfrastructure).mockResolvedValueOnce({
+      ...base,
+      cost: {
+        ...base.cost,
+        monthly_budget_usd: 200,
+        budget_exceeded: true,
+        budget_tracking: {
+          ...base.cost.budget_tracking,
+          configured: true,
+          status: 'over_budget',
+          monthly_budget_usd: 200,
+          estimated_monthly_usd: 250.5,
+          remaining_usd: 0,
+          over_budget_usd: 50.5,
+          used_percent: 125.3,
+          imported_records_current_month: {
+            amount_minor: 1500, record_count: 2,
+            note: 'Imported provider billing records fully contained in the current UTC calendar month. This is not complete provider spend.',
+          },
+        },
+      },
+    })
+    render(<AdminBillingInfrastructure />)
+    await screen.findByRole('heading', { name: 'Costs and usage' })
+    expect(screen.getByText(/Over budget/)).toBeTruthy()
+    expect(screen.getByText(/Projected estimate exceeds the configured budget by \$50\.50/)).toBeTruthy()
+    expect(screen.getByText(/Projected run rate is ahead of calendar pace/)).toBeTruthy()
+    expect(screen.getByText(/Imported provider billing records in the current month: \$15\.00 across 2 records/)).toBeTruthy()
   })
 })

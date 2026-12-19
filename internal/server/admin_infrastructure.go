@@ -2,6 +2,7 @@ package server
 
 import (
 	"context"
+	"math"
 	"net/http"
 	"os"
 	"sort"
@@ -54,7 +55,7 @@ func envFloat64(name string, fallback float64) float64 {
 		return fallback
 	}
 	v, err := strconv.ParseFloat(raw, 64)
-	if err != nil || v < 0 {
+	if err != nil || math.IsNaN(v) || math.IsInf(v, 0) || v < 0 {
 		return fallback
 	}
 	return v
@@ -88,6 +89,17 @@ type importedUsageProvider struct {
 type importedUsageSummary struct {
 	SampleCount int                     `json:"sample_count"`
 	Providers   []importedUsageProvider `json:"providers"`
+}
+
+type importedCurrentMonthBills struct {
+	AmountMinor int64  `json:"amount_minor"`
+	RecordCount int    `json:"record_count"`
+	Note        string `json:"note"`
+}
+
+type budgetTrackingResponse struct {
+	cost.BudgetTracking
+	ImportedRecordsCurrentMonth importedCurrentMonthBills `json:"imported_records_current_month"`
 }
 
 // summarizeImportedUsage keeps provider samples separate from both app
@@ -241,19 +253,32 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 	gauges = nonNilSlice(gauges)
 
 	var (
-		billingRecords []storage.InfraBillingRecord
-		usageSamples   []storage.InfraUsageSample
-		actualTotal    int64
+		billingRecords  []storage.InfraBillingRecord
+		usageSamples    []storage.InfraUsageSample
+		actualTotal     int64
+		budget          = envFloat64("MATHUA_MONTHLY_BUDGET_USD", 0)
+		currentMonthRec []storage.InfraBillingRecord
 	)
+	monthStart := time.Date(now.Year(), now.Month(), 1, 0, 0, 0, 0, time.UTC)
+	monthEnd := monthStart.AddDate(0, 1, -1)
+	monthStartDay := monthStart.Format("2006-01-02")
+	monthEndDay := monthEnd.Format("2006-01-02")
 	if billingStore, ok := s.repo.(storage.InfraBillingStore); ok {
 		billingRecords, _ = billingStore.ListInfraBillingRecords(ctx, fromDay, toDay)
 		usageSamples, _ = billingStore.ListInfraUsageSamples(ctx, fromDay, toDay)
 		for _, rec := range billingRecords {
 			actualTotal += rec.AmountMinor
 		}
+		// Records fully inside the current UTC month are reported separately as
+		// imported records, never as complete provider spend.
+		currentMonthRec, _ = billingStore.ListInfraBillingRecords(ctx, monthStartDay, monthEndDay)
 	}
 	billingRecords = nonNilSlice(billingRecords)
 	usageSamples = nonNilSlice(usageSamples)
+	var currentMonthAmount int64
+	for _, rec := range currentMonthRec {
+		currentMonthAmount += rec.AmountMinor
+	}
 
 	var (
 		activeDaily = make([]storage.UsageDayActive, 0, days)
@@ -335,8 +360,15 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 		AIOutputTokens:     float64(aiOutput) * scale,
 	})
 
-	budget := envFloat64("MATHUA_MONTHLY_BUDGET_USD", 0)
 	budgetExceeded := budget > 0 && estimate.TotalUSD > budget
+	budgetTracking := budgetTrackingResponse{
+		BudgetTracking: cost.TrackBudget(budget, estimate.TotalUSD, now),
+		ImportedRecordsCurrentMonth: importedCurrentMonthBills{
+			AmountMinor: currentMonthAmount,
+			RecordCount: len(currentMonthRec),
+			Note:        "Imported provider billing records fully contained in the current UTC calendar month. This is not complete provider spend.",
+		},
+	}
 
 	response := map[string]any{
 		"generated_at": now.Format(time.RFC3339),
@@ -346,6 +378,7 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 			"estimated":                "Configured rate card multiplied by measured or configured usage. Not a provider invoice.",
 			"allocated_per_user":       "Estimated total divided by active users. This is an allocation, not a provider charge per learner.",
 			"imported_provider_usage":  "Provider-reported usage samples imported from provider APIs or operator imports. Month-to-date values are snapshots, not additive bills, and are not included in actual provider-reported bills.",
+			"budget_tracking":          "Estimated monthly run rate from the configured rate card and measured or imported usage compared with MATHUA_MONTHLY_BUDGET_USD. A projection, not a provider invoice or actual bill. Calendar pacing shows elapsed days in the current UTC month.",
 		},
 		"usage": map[string]any{
 			"active_users": map[string]int64{
@@ -403,6 +436,7 @@ func (s *Server) handleAdminInfrastructure(w http.ResponseWriter, r *http.Reques
 			},
 			"monthly_budget_usd": budget,
 			"budget_exceeded":    budgetExceeded,
+			"budget_tracking":    budgetTracking,
 		},
 		"imported_usage_samples": usageSamples,
 		"imported_usage":         summarizeImportedUsage(usageSamples),
