@@ -1087,26 +1087,29 @@ func main() {
 				notifyWG.Add(1)
 				go func() {
 					defer notifyWG.Done()
-					ticker := time.NewTicker(30 * time.Second)
-					defer ticker.Stop()
+					poller := notifications.NewDeliveryPoller()
 					for {
 						select {
 						case <-notifyCtx.Done():
 							return
-						case <-ticker.C:
-							var (
-								result notifications.DeliveryResult
-								err    error
-							)
-							recordBackgroundJob(usageMeter, func() { result, err = delivery.RunOnce() })
-							if err != nil {
-								log.Printf("notifications: deliver: %v", err)
-								continue
-							}
-							if result.Sent > 0 || result.Failed > 0 {
-								log.Printf("notifications: delivered %d, retried %d, suppressed %d, failed %d",
-									result.Sent, result.Retried, result.Suppressed, result.Failed)
-							}
+						default:
+						}
+						var (
+							result notifications.DeliveryResult
+							err    error
+						)
+						recordBackgroundJob(usageMeter, func() { result, err = delivery.RunOnce() })
+						if err != nil {
+							log.Printf("notifications: deliver: %v", err)
+						} else if result.Sent > 0 || result.Failed > 0 {
+							log.Printf("notifications: delivered %d, retried %d, suppressed %d, failed %d",
+								result.Sent, result.Retried, result.Suppressed, result.Failed)
+						}
+						wait := poller.Next(result, err)
+						select {
+						case <-notifyCtx.Done():
+							return
+						case <-time.After(wait):
 						}
 					}
 				}()
