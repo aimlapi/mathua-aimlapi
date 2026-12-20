@@ -378,8 +378,8 @@ snapshot above came from a separate read-only verification on 2026-12-19.
 
 ## Remaining gates and limitations
 
-- Final Terms, Privacy and Refund legal wording awaits owner and counsel
-  review.
+- The owner approved the public Terms, Privacy and Refund policy on 2026-12-20.
+  Formal legal review remains pending.
 - Tax handling, merchant-of-record terms, Nigerian payout confirmation and the
   support/refund/chargeback runbook require written confirmation.
 - Reconciliation is an operator command, not an automatic scheduled job. No

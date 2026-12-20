@@ -431,10 +431,11 @@ export default function UpgradePage() {
           <p className="mt-2 text-sm text-mathua-secondary">
             Cancel in Settings at any time. Access continues to the paid-through date. A failed
             renewal has a 72-hour grace period while payment is retried. Refund requests follow
-            the draft{' '}
+            our{' '}
             <Link href="/refund-policy" className="text-mathua-blue underline underline-offset-4">refund policy</Link>
-            , which is pending owner and counsel review; the guideline is a request within 14 days
-            of a first charge if Plus was not substantially used. See the{' '}
+            . A request for a first subscription charge can be made within 14 days if Plus was not
+            substantially used. Renewal charges, partial periods and accounts closed for abuse
+            are not automatically refundable. See the{' '}
             <Link href="/terms" className="text-mathua-blue underline underline-offset-4">terms page</Link>.
           </p>
         </section>

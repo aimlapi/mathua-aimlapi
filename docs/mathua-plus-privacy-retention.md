@@ -1,7 +1,11 @@
 # Mathua Plus privacy and retention
 
-Status: implemented controls plus a retention proposal updated 2026-12-19. Not
-a legal opinion and not a claim of GDPR, NDPR or other compliance.
+Status: implemented controls plus a retention proposal updated 2026-12-20. Not
+a legal opinion and not a claim of GDPR, NDPR or other compliance. The owner
+approved the public policy package on 2026-12-20, including retaining billing
+events and transactions after account deletion for tax, accounting, dispute
+handling and financial audit. The exact retention periods below remain open for
+counsel and tax advice.
 
 ## Data classes
 
@@ -15,8 +19,8 @@ a legal opinion and not a claim of GDPR, NDPR or other compliance.
 | Learner corrections | `course_topics` | preserve the learner's review | map/document/account delete |
 | Contributor record | `contributors`, `contributor_audit` | access evidence and audit | account deletion detaches and revokes; record kept for audit |
 | Billing subscription | `billing_subscriptions` | entitlement source and paid-through date | account deletion is refused while `active`, `trialing` or `past_due`; after cancellation, account delete removes the subscription row |
-| Billing events | `billing_events` | idempotency and audit | retained after account deletion for dispute and audit; no automatic deletion job |
-| Billing transactions | `billing_transactions` | provider-reported payments, refunds, chargebacks, fees and earnings | retained after account deletion for financial audit and disputes; no automatic deletion job |
+| Billing events | `billing_events` | idempotency and audit | retained after account deletion for tax, accounting, dispute handling and financial audit; no automatic deletion job |
+| Billing transactions | `billing_transactions` | provider-reported payments, refunds, chargebacks, fees and earnings | retained after account deletion for tax, accounting, dispute handling and financial audit; no automatic deletion job |
 | Product events | `product_events` | first-party product analytics | account delete removes |
 | Session and auth | existing tables | sign-in and security | existing account delete |
 
@@ -37,9 +41,10 @@ a legal opinion and not a claim of GDPR, NDPR or other compliance.
   row. It detaches and revokes a contributor record instead of deleting the
   audit evidence.
 - `billing_events` and `billing_transactions` are retained after account
-  deletion for dispute handling and financial audit. `billing_transactions`
-  stores provider transaction ids, amounts, provider fee and earnings, status
-  and timestamps, with no card data and no raw provider payload.
+  deletion for tax, accounting, dispute handling and financial audit.
+  `billing_transactions` stores provider transaction ids, amounts, provider fee
+  and earnings, status and timestamps, with no card data and no raw provider
+  payload.
 - Uploaded text is not written to application logs or product events.
 - No OCR service receives an uploaded document. Course Mapper AI assistance is
   off unless the operator enables AI.
@@ -58,8 +63,10 @@ a legal opinion and not a claim of GDPR, NDPR or other compliance.
 
 ## Retention proposal
 
-These periods are proposals for owner and counsel approval. They are not
-implemented as an automatic job in this build.
+The owner approved retention of billing audit rows for tax, accounting,
+dispute handling and financial audit on 2026-12-20. The specific periods below
+remain proposals for counsel and tax advice. They are not implemented as an
+automatic job in this build.
 
 | Data | Proposed retention | Reason |
 |---|---|---|

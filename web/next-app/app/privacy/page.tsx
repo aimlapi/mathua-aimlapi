@@ -110,8 +110,8 @@ export default function PrivacyPage() {
           deleted. Deletion then removes your account and learning data: progress,
           attempts, sessions, quiz history, connected sign-ins, settings, plans,
           avatars, entitlement rows and the ended subscription row. Billing event
-          and payment transaction records are retained for dispute and financial
-          audit as described below. The contributor record is also handled
+          and payment transaction records are retained for tax, accounting,
+          dispute handling and financial audit as described below. The contributor record is also handled
           separately. Guest progress lives in the browser and goes when you clear
           site data.
         </p>
@@ -151,8 +151,8 @@ export default function PrivacyPage() {
           payment transaction records. Transaction records include transaction
           and event identifiers, amounts, currency, status, provider fees and
           earnings. Mathua does not store card numbers. Billing event and
-          transaction records are retained after account deletion for dispute
-          handling and financial audit. A contributor record stores the GitHub
+          transaction records are retained after account deletion for tax,
+          accounting, dispute handling and financial audit. A contributor record stores the GitHub
           numeric account id, the current username, the linked Mathua account,
           the approval and revocation decision and an audit trail. The registry
           is not public and is readable only by authorized administrators.

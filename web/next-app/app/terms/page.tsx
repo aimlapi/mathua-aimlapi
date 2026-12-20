@@ -16,13 +16,13 @@ export default function TermsPage() {
     <>
       <Header />
       <main className="mx-auto w-full max-w-2xl px-4 pb-24 pt-24 sm:px-6">
-        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-mathua-muted">Draft policy, pending owner and counsel review</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-mathua-muted">Owner-approved policy, published 20 December 2026</p>
         <h1 className="mt-2 font-sans text-3xl text-mathua-primary">Terms of service</h1>
         <p className={p}>
-          These terms are a draft for owner and counsel review. They are not legal advice and do
-          not claim compliance with any regulation. Mathua Plus checkout is live and paid
-          subscriptions are available through Paddle; the billing description below reflects the
-          current service.
+          These terms govern use of Mathua and Mathua Plus. The Mathua owner approved them for the
+          live service on 20 December 2026. Formal legal review remains pending, and these terms
+          do not claim compliance with any regulation. Mathua Plus checkout is live and paid
+          subscriptions are available through Paddle.
         </p>
 
         <h2 className={h2}>The service</h2>
@@ -35,8 +35,8 @@ export default function TermsPage() {
         <h2 className={h2}>Accounts</h2>
         <p className={p}>
           You are responsible for the activity on your account and for keeping your sign-in method
-          secure. Do not share an account or use another person&apos;s account. You may delete your
-          account from Settings.
+          secure. Do not share an account or use another person&apos;s account. Cancel an active,
+          trialing or past-due subscription before deleting your account from Settings.
         </p>
 
         <h2 className={h2}>Mathua Plus and billing</h2>
@@ -50,9 +50,14 @@ export default function TermsPage() {
           payment method and view invoices. A cancelled subscription keeps access until the
           paid-through date. A failed payment has a 72-hour grace period while the provider
           retries. Pending disputes do not change Mathua access until an approved adjustment is
-          recorded; an approved chargeback or refund ends Plus access when recorded. If a
-          chargeback is later reversed and the payment stands, access is restored for the
-          remaining paid period.
+          recorded; an approved chargeback or refund ends Plus access when recorded.
+        </p>
+        <p className={p}>
+          A refund request for a first subscription charge can be made within 14 days if Plus
+          features were not substantially used. Renewal charges, partial periods and accounts
+          closed for abuse are not automatically refundable. Paddle processes an approved refund
+          to the original payment method. If a chargeback is later reversed and the payment
+          stands, access is restored for the remaining paid period.
         </p>
 
         <h2 className={h2}>Uploaded documents</h2>

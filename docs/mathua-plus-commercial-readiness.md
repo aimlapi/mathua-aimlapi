@@ -1,6 +1,6 @@
 # Mathua Plus commercial readiness
 
-Status: implementation review and launch assessment updated 2026-12-19. This is
+Status: implementation review and launch assessment updated 2026-12-20. This is
 not legal advice and does not claim legal or regulatory compliance.
 
 ## Verdict
@@ -9,9 +9,14 @@ Commercially live with open legal and operational conditions. Paddle production
 is live with one active product and two configured prices, and has processed
 real card payments. The product boundary, server-side entitlement enforcement,
 contributor grant, billing foundation, privacy controls and tests are in place.
-Unrestricted launch still depends on final Terms, Privacy and Refund legal
-wording, tax and merchant-of-record confirmation, Nigerian payout confirmation,
-a support and refund runbook, and content licensing and provenance clearance.
+The owner approved the public policy package on 2026-12-20: no trial, end-of-period
+cancellation with paid-through access, 72-hour grace, a 14-day first-charge
+refund window for substantially unused Plus, approved refund and chargeback
+revocation with reversal restoration, private billing support through the
+contact form and Settings billing portal, and billing audit retention for tax,
+accounting, dispute handling and financial audit. Formal legal review, tax and
+merchant-of-record confirmation, Nigerian payout confirmation, a support and
+refund runbook, and content licensing and provenance clearance remain open.
 
 ## What is implemented
 
@@ -54,7 +59,7 @@ The USD 10 monthly and USD 84 annual prices are live Paddle prices and match
 | Trial | none | Plus starts only after a verified payment |
 | Grace | 3 days | Covers a failed card retry without giving away a month |
 | Cancellation | End of paid period | Matches the implemented resolver |
-| Refund | Proposal only: case by case inside 14 days, unused | Needs final legal wording, owner approval and a provider runbook |
+| Refund | Owner-approved 2026-12-20: request within 14 days of a first charge if Plus was not substantially used | Formal legal review and provider runbook remain pending |
 
 Known costs:
 
@@ -128,8 +133,8 @@ manual webhook adapter remains for tests and operator-simulated state.
 1. External legal review of the NC curriculum and paid feature boundary, plus
    content licensing and provenance clearance. The current boundary is that paid
    features do not use NC content.
-2. Final Terms, Privacy and Refund legal wording approved by the owner and
-   counsel.
+2. Formal legal review of the owner-approved Terms, Privacy and Refund policy
+   published on 2026-12-20.
 3. Written confirmation of tax handling, merchant-of-record terms and Nigerian
    payout terms for the live account.
 4. Written support, refund, chargeback and grace-period runbook, including who
