@@ -34,8 +34,13 @@ describe('workspace shells expose the Mathua left sidebar', () => {
     const wrapper = container.querySelector('[data-state]')
     expect(wrapper).toHaveAttribute('data-state', 'collapsed')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Toggle Mathua sidebar' }))
+    const toggle = screen.getByRole('button', { name: 'Toggle Mathua sidebar' })
+    expect(toggle).toHaveClass('md:hidden')
+    expect(screen.getByRole('button', { name: 'Expand sidebar' })).toBeInTheDocument()
+
+    fireEvent.click(toggle)
     expect(wrapper).toHaveAttribute('data-state', 'expanded')
+    expect(screen.getByRole('button', { name: 'Collapse sidebar' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Learn' })).toBeInTheDocument()
   })
 
@@ -63,8 +68,13 @@ describe('workspace shells expose the Mathua left sidebar', () => {
     const wrapper = container.querySelector('[data-state]')
     expect(wrapper).toHaveAttribute('data-state', 'collapsed')
 
-    fireEvent.click(screen.getByRole('button', { name: 'Toggle Mathua sidebar' }))
+    const toggle = screen.getByRole('button', { name: 'Toggle Mathua sidebar' })
+    expect(toggle).toHaveClass('md:hidden')
+    expect(screen.getByRole('button', { name: 'Expand sidebar' })).toBeInTheDocument()
+
+    fireEvent.click(toggle)
     expect(wrapper).toHaveAttribute('data-state', 'expanded')
+    expect(screen.getByRole('button', { name: 'Collapse sidebar' })).toBeInTheDocument()
     expect(screen.getByRole('link', { name: 'Courses' })).toBeInTheDocument()
   })
 })
