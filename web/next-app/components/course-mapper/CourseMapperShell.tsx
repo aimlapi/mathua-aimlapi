@@ -96,7 +96,7 @@ export default function CourseMapperShell({
                 variant="outline"
                 aria-label="Toggle Mathua sidebar"
                 title="Toggle Mathua sidebar"
-                className="h-8 w-8 min-h-0 min-w-0 shrink-0 rounded-none border-mathua-border bg-mathua-bg text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue"
+                className="h-8 w-8 min-h-0 min-w-0 shrink-0 rounded-none border-mathua-border bg-mathua-bg text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue md:hidden"
               >
                 <PanelLeft size={14} isAnimated={false} />
               </SidebarTrigger>
