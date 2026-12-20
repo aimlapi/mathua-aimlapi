@@ -461,6 +461,45 @@ provider usage table beside actual bills and estimated costs.
   The ceilings are configurable with `MATHUA_MAX_WEB_REPLICAS`,
   `MATHUA_MAX_WORKER_REPLICAS` and `MATHUA_DB_CONNECTION_BUDGET`.
 
+### Cloudflare Worker deploy in CI
+
+The public apex and `www` hostnames are served by Cloudflare Worker `mathua-web`
+(`web/next-app/cloudflare/worker.js`, `web/next-app/wrangler.toml`) from the
+static export in `web/next-app/out`. A Fly deploy updates the Go origin and does
+not update Worker static assets; public policy pages stayed on the old export
+on 2026-12-20 until the Worker was redeployed.
+
+The `Deploy to Fly.io` job now includes a guarded Worker deploy after the Fly
+rollout. It runs only for a non-documentation push to `main` with
+`vars.DEPLOY_ENABLED == 'true'`, the same conditions as the Fly deploy. It
+requires three repository secrets:
+
+- `CLOUDFLARE_API_TOKEN`: an account-scoped token with Workers Scripts:Edit and
+  Workers Routes:Edit permission plus account and zone read access. It does not
+  need billing permission.
+- `CLOUDFLARE_ACCOUNT_ID`: the Cloudflare account holding the `mathua.com` zone.
+- `NEXT_PUBLIC_PADDLE_CLIENT_TOKEN`: the production Paddle.js client token,
+  which starts with `live_`. The value is public in the browser bundle but is
+  kept as a secret so the production build does not depend on a developer
+  checkout.
+
+If any of the three secrets is missing, the guard prints a notice and skips
+the Worker steps while the Fly deploy still runs. If a Paddle token is present
+without the `live_` prefix, the guard fails the job before either deploy. Once
+the secrets exist, the job installs Node 24.22.1, runs `npm ci` and
+`npm run build` in `web/next-app` with `NEXT_PUBLIC_SAME_ORIGIN_API=1` and
+`NEXT_PUBLIC_PADDLE_ENVIRONMENT=production`, and verifies that the export
+exists, contains no e2e stub API URL, contains no draft policy label and
+contains the production Paddle client token in a built chunk. It then runs
+`./node_modules/.bin/wrangler deploy --keep-vars`. `--keep-vars` is required
+because the Worker reads `EDGE_SECRET` from Cloudflare; without it a deploy
+removes that secret.
+
+Manual fallback: build `web/next-app` with the production Paddle environment
+and token, then run `./node_modules/.bin/wrangler deploy --keep-vars` from
+`web/next-app` with an authenticated Wrangler session. Do not build the
+production export with a developer's `.env.local` sandbox token.
+
 ## Infrastructure defaults and rollout state
 
 Applied to production through `deploy/fly.scale.toml` and the deploy guard:
@@ -524,9 +563,8 @@ machines were already active. Production is configured with a 16-web-machine
 on-demand ceiling and the current `0.25` to `8` Neon CU max with minimum 1 web
 machine. Three cold-start on-demand staging tests on 2026-12-20 stopped all web
 machines first. The first two runs exposed anchor persistence loss and 409
-failures, the anchor flusher was fixed to retry failed batches, and the
-Postgres merge was batched so a 100-row chunk uses a fixed number of
-statements. The third run on release v811 had zero HTTP 409 answers and 199,836
+failures. The anchor flusher was fixed to retry failed batches. The Postgres
+merge was batched so a 100-row chunk uses a fixed number of statements. The third run on release v811 had zero HTTP 409 answers and 199,836
 of 199,958 answer requests succeeded, but only three web replicas woke under
 that traffic, guest creation returned 21 HTTP 500s and answers had 122
 transport failures. The staging measurement also ran fixed 16 CU, and
