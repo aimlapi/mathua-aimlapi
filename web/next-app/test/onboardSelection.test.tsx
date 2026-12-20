@@ -189,6 +189,110 @@ describe('/onboard domain selection', () => {
     expect(await screen.findByText('Resumed question')).toBeTruthy()
   })
 
+  it('keeps a saved diagnostic through a temporary network failure and retries with Continue', async () => {
+    vi.mocked(api.resumeGoalDiagnostic)
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce({
+        done: false,
+        question: 'Resumed after retry',
+        concept_id: 'c1',
+        concept_name: 'C',
+        grading_type: 'numeric',
+        progress: { answered: 1, estimated_total: 25, min_total: 25, max_total: 45, probe_budget: 45, done: false },
+      } as never)
+    localStorage.setItem('mathua_diag_session_onboard', 's-saved')
+    localStorage.setItem('mathua_onboard_step', 'diagnostic')
+    localStorage.setItem('mathua_diag_session_at', String(Date.now()))
+
+    render(<OnboardPage />)
+
+    expect((await screen.findByRole('alert')).textContent).toMatch(/progress is still saved/)
+    expect(localStorage.getItem('mathua_diag_session_onboard')).toBe('s-saved')
+    expect(localStorage.getItem('mathua_onboard_step')).toBe('diagnostic')
+    fireEvent.click(screen.getByRole('button', { name: /Continue diagnostic/ }))
+    expect(await screen.findByText('Resumed after retry')).toBeTruthy()
+    expect(api.resumeGoalDiagnostic).toHaveBeenCalledTimes(2)
+    expect(api.resumeGoalDiagnostic).toHaveBeenLastCalledWith('s-saved')
+  })
+
+  it('drops a saved diagnostic only when the server confirms it is gone', async () => {
+    vi.mocked(api.resumeGoalDiagnostic).mockRejectedValue(
+      Object.assign(new Error('Goal resume failed: 404'), { status: 404 }),
+    )
+    localStorage.setItem('mathua_diag_session_onboard', 's-gone')
+    localStorage.setItem('mathua_onboard_step', 'diagnostic')
+    localStorage.setItem('mathua_diag_session_at', String(Date.now()))
+
+    render(<OnboardPage />)
+
+    await waitFor(() => expect(localStorage.getItem('mathua_diag_session_onboard')).toBeNull())
+    expect(localStorage.getItem('mathua_onboard_step')).toBeNull()
+    expect(screen.queryByRole('button', { name: /Continue diagnostic/ })).toBeNull()
+  })
+
+  it('loads results when a refresh finds a completed run waiting for its plan', async () => {
+    vi.mocked(api.resumeGoalDiagnostic).mockResolvedValue({
+      done: true,
+      progress: { answered: 12, estimated_total: 12, min_total: 25, max_total: 45, probe_budget: 45, done: true },
+    } as never)
+    vi.mocked(api.getGoalPlan).mockResolvedValue({
+      readiness: 0.62,
+      total_tested: 12,
+      correct_count: 9,
+      weak_areas: { arithmetic: [] },
+      strong_areas: {},
+      frontier_label: 'Linear equations',
+      frontier_idx: 3,
+      frontier_conditional: false,
+      conditionally_completed: [],
+      placement_course_id: 'a1',
+      completion_estimates: {},
+    } as never)
+    localStorage.setItem('mathua_diag_session_onboard', 's-done')
+    localStorage.setItem('mathua_onboard_step', 'diagnostic')
+    localStorage.setItem('mathua_diag_session_at', String(Date.now()))
+
+    render(<OnboardPage />)
+
+    await waitFor(() => expect(api.getGoalPlan).toHaveBeenCalledWith('s-done'))
+    expect(await screen.findByText(/Start here: Linear equations/)).toBeTruthy()
+    expect(localStorage.getItem('mathua_diag_session_onboard')).toBeNull()
+  })
+
+  it('keeps a completed run when loading results fails temporarily', async () => {
+    vi.mocked(api.resumeGoalDiagnostic).mockResolvedValue({
+      done: true,
+      progress: { answered: 12, estimated_total: 12, min_total: 25, max_total: 45, probe_budget: 45, done: true },
+    } as never)
+    vi.mocked(api.getGoalPlan)
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce({
+        readiness: 0.62,
+        total_tested: 12,
+        correct_count: 9,
+        weak_areas: { arithmetic: [] },
+        strong_areas: {},
+        frontier_label: 'Linear equations',
+        frontier_idx: 3,
+        frontier_conditional: false,
+        conditionally_completed: [],
+        placement_course_id: 'a1',
+        completion_estimates: {},
+      } as never)
+    localStorage.setItem('mathua_diag_session_onboard', 's-done')
+    localStorage.setItem('mathua_onboard_step', 'diagnostic')
+    localStorage.setItem('mathua_diag_session_at', String(Date.now()))
+
+    render(<OnboardPage />)
+
+    expect((await screen.findByRole('alert')).textContent).toMatch(/results did not load/)
+    expect(localStorage.getItem('mathua_diag_session_onboard')).toBe('s-done')
+    fireEvent.click(screen.getByRole('button', { name: /Continue diagnostic/ }))
+    expect(await screen.findByText(/Start here: Linear equations/)).toBeTruthy()
+    await waitFor(() => expect(api.getGoalPlan).toHaveBeenCalledTimes(2))
+    expect(localStorage.getItem('mathua_diag_session_onboard')).toBeNull()
+  })
+
   it('offers a way into the topics without taking the test', async () => {
     render(<OnboardPage />)
     await waitFor(() => expect(screen.getByText(/Browse topics/)).toBeTruthy())

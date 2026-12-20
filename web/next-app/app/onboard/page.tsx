@@ -94,6 +94,13 @@ function storeStep(step: string): void {
   } catch { /* storage unavailable */ }
 }
 
+// A session id may survive a temporary network failure, but 404 means the
+// server no longer has the run and 403 means this account cannot read it.
+function isTerminalResumeError(err: unknown): boolean {
+  const status = getErrorStatus(err)
+  return status === 404 || status === 403
+}
+
 function clearStoredSession(): void {
   try {
     sessionStorage.removeItem(DIAG_KEY)
@@ -177,6 +184,7 @@ export default function OnboardPage() {
   const [demo, setDemo] = useState(false)
   const [submitError, setSubmitError] = useState<SubmitError | null>(null)
   const [planError, setPlanError] = useState('')
+  const [resumeError, setResumeError] = useState('')
   const [finished, setFinished] = useState(false)
   const [skipCount, setSkipCount] = useState(0)
   const [retryAvailable, setRetryAvailable] = useState(false)
@@ -225,6 +233,7 @@ export default function OnboardPage() {
     sessionId.current = ''
     clearStoredSession()
     setHasPaused(false)
+    setResumeError('')
   }
 
   function toggleDomain(name: string) {
@@ -277,6 +286,7 @@ export default function OnboardPage() {
     sessionId.current = res.session_id
     storeSession(res.session_id, 'diagnostic')
     setHasPaused(true)
+    setResumeError('')
     setQuestion(res.question || '')
     conceptId.current = res.concept_id || ''
     questionShownAt.current = Date.now()
@@ -310,6 +320,7 @@ export default function OnboardPage() {
       setDemo(false)
       setNeedsName(false)
       setStoredDemo(false)
+      setResumeError('')
       beginSession(res)
     } catch (err) {
       if (getErrorStatus(err) === 401) {
@@ -336,6 +347,7 @@ export default function OnboardPage() {
       setDemo(true)
       setNeedsName(false)
       setStoredDemo(true)
+      setResumeError('')
       beginSession(res)
     } catch {
       toast.error("Something went wrong, but we're working on it.")
@@ -345,22 +357,37 @@ export default function OnboardPage() {
   }
 
   async function resumeDiagnostic(savedSid?: string) {
-    let sid = savedSid || ''
+    let sid = typeof savedSid === 'string' ? savedSid : ''
     if (!sid) sid = readStoredSession().sid
     if (!sid) return
     setLoading(true)
+    setResumeError('')
     try {
       const data = await resumeGoalDiagnostic(sid)
+      sessionId.current = sid
       if (data.done) {
-        clearStoredSession()
-        setHasPaused(false)
-        setStep('welcome')
-        toast.error('That diagnostic already finished, start a fresh one below.')
-        setLoading(false)
+        try {
+          const planRes = await getGoalPlan(sid)
+          setPlan(planRes)
+          setFinished(true)
+          setStep('results')
+          clearStoredSession()
+          setHasPaused(false)
+        } catch (planErr) {
+          if (isTerminalResumeError(planErr)) {
+            clearStoredSession()
+            setHasPaused(false)
+            setStep('welcome')
+            toast.error('That diagnostic already finished, start a fresh one below.')
+            return
+          }
+          setHasPaused(true)
+          setStep('welcome')
+          setResumeError('Your diagnostic is finished, but its results did not load. Your run is still saved; check your connection and try Continue again.')
+        }
         return
       }
       storeStep('diagnostic')
-      sessionId.current = sid
       setQuestion(data.question || '')
       conceptId.current = data.concept_id || ''
       questionShownAt.current = Date.now()
@@ -380,11 +407,17 @@ export default function OnboardPage() {
       setRetryAvailable(false)
       setRetryConcept('')
       setStep('diagnostic')
-    } catch {
-      clearStoredSession()
-      setHasPaused(false)
+    } catch (err) {
+      if (isTerminalResumeError(err)) {
+        clearStoredSession()
+        setHasPaused(false)
+        setStep('welcome')
+        toast.error('Could not resume, that session expired. Start a fresh diagnostic.')
+        return
+      }
+      setHasPaused(true)
       setStep('welcome')
-      toast.error('Could not resume, that session expired. Start a fresh diagnostic.')
+      setResumeError('Could not load your saved diagnostic. Your progress is still saved; check your connection and try Continue again.')
     } finally {
       setLoading(false)
     }
@@ -503,9 +536,11 @@ export default function OnboardPage() {
     try {
       const planRes = await getGoalPlan(sessionId.current)
       setPlan(planRes)
+      setFinished(true)
       setStep('results')
       clearStoredSession()
       setHasPaused(false)
+      setResumeError('')
     } catch (e) {
       setPlanError(getErrorMessage(e) || 'Could not generate plan.')
     } finally {
@@ -576,6 +611,7 @@ export default function OnboardPage() {
   function restartDiagnostic() {
     setSubmitError(null)
     setPlanError('')
+    setResumeError('')
     setSkipCount(0)
     setRetryAvailable(false)
     setRetryConcept('')
@@ -642,12 +678,13 @@ export default function OnboardPage() {
               domains={domains}
               loading={loading}
               hasPaused={hasPaused}
+              resumeError={resumeError}
               selectedCount={scopeCount()}
               confirming={confirming}
               onToggle={toggleDomain}
               onSelectAll={selectAll}
               onStart={() => setConfirming(true)}
-              onResume={resumeDiagnostic}
+              onResume={() => { void resumeDiagnostic() }}
               onBegin={() => { setConfirming(false); void startDiagnostic() }}
               onCancel={() => setConfirming(false)}
               needsName={needsName}

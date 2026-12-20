@@ -24,6 +24,7 @@ export function WelcomeStep({
   domains,
   loading,
   hasPaused,
+  resumeError,
   selectedCount,
   confirming,
   onToggle,
@@ -41,6 +42,7 @@ export function WelcomeStep({
   domains: DomainInfo[]
   loading: boolean
   hasPaused: boolean
+  resumeError?: string
   selectedCount: number
   confirming: boolean
   onToggle: (name: string) => void
@@ -208,6 +210,11 @@ export function WelcomeStep({
       </div>
 
       <div className="text-center px-4">
+        {hasPaused && resumeError && (
+          <p role="alert" className="mb-3 mx-auto max-w-xl border border-mathua-red bg-mathua-surface px-3 py-2 text-left font-mono text-xs text-mathua-red">
+            {resumeError}
+          </p>
+        )}
         {hasPaused && (
           <button
             type="button"
