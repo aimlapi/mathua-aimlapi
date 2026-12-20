@@ -1519,11 +1519,66 @@ func (s *PostgresStore) ReadDBStats() (sql.DBStats, bool) {
 	return s.readDB.Stats(), true
 }
 
+const (
+	pgSchemaBaselineVersion = 0
+	pgMigrationLockKey      = "mathua:postgres:migrations"
+)
+
 func (s *PostgresStore) Migrate() error {
-	if _, err := s.db.Exec(pgSchema); err != nil {
+	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
+	defer cancel()
+	conn, err := s.db.Conn(ctx)
+	if err != nil {
+		return fmt.Errorf("acquire migration lock connection: %w", err)
+	}
+	defer conn.Close()
+	if _, err := conn.ExecContext(ctx, `SELECT pg_advisory_lock(hashtextextended($1, 0))`, pgMigrationLockKey); err != nil {
+		return fmt.Errorf("acquire migration lock: %w", err)
+	}
+	defer func() {
+		unlockCtx, unlockCancel := context.WithTimeout(context.Background(), 5*time.Second)
+		defer unlockCancel()
+		_, _ = conn.ExecContext(unlockCtx, `SELECT pg_advisory_unlock(hashtextextended($1, 0))`, pgMigrationLockKey)
+	}()
+	applied, err := pgSchemaBaselineApplied(ctx, s.db)
+	if err != nil {
 		return err
 	}
-	return pgAuthMigrate(s.db)
+	if !applied {
+		if _, err := s.db.ExecContext(ctx, pgSchema); err != nil {
+			return err
+		}
+		if err := pgAuthMigrateSchema(s.db); err != nil {
+			return err
+		}
+		if _, err := s.db.ExecContext(ctx, `INSERT INTO schema_migrations (version) VALUES ($1) ON CONFLICT DO NOTHING`, pgSchemaBaselineVersion); err != nil {
+			return fmt.Errorf("record schema baseline: %w", err)
+		}
+	}
+	return pgAuthMigrateData(s.db)
+}
+
+// pgSchemaBaselineApplied reports whether this database already has the base
+// schema and additive DDL. On a fresh or legacy database the first boot runs
+// them once under the advisory lock; later replicas skip DDL that would take
+// ACCESS EXCLUSIVE locks on hot tables while answering traffic.
+func pgSchemaBaselineApplied(ctx context.Context, db *sql.DB) (bool, error) {
+	var table sql.NullString
+	if err := db.QueryRowContext(ctx, `SELECT to_regclass('schema_migrations')::text`).Scan(&table); err != nil {
+		return false, fmt.Errorf("check schema baseline table: %w", err)
+	}
+	if !table.Valid || table.String == "" {
+		return false, nil
+	}
+	var one int
+	err := db.QueryRowContext(ctx, `SELECT 1 FROM schema_migrations WHERE version = $1`, pgSchemaBaselineVersion).Scan(&one)
+	if err == nil {
+		return true, nil
+	}
+	if err == sql.ErrNoRows {
+		return false, nil
+	}
+	return false, fmt.Errorf("check schema baseline: %w", err)
 }
 
 // rebindDollars renumbers `?` placeholders for Postgres. Statements shared by
@@ -1544,6 +1599,13 @@ func rebindDollars(query string) string {
 }
 
 func pgAuthMigrate(db *sql.DB) error {
+	if err := pgAuthMigrateSchema(db); err != nil {
+		return err
+	}
+	return pgAuthMigrateData(db)
+}
+
+func pgAuthMigrateSchema(db *sql.DB) error {
 	migrations := []string{
 		"ALTER TABLE integration_documents ADD COLUMN IF NOT EXISTS revision INTEGER NOT NULL DEFAULT 1",
 		"ALTER TABLE integration_documents ADD COLUMN IF NOT EXISTS previous_id TEXT NOT NULL DEFAULT ''",
@@ -1777,6 +1839,15 @@ func pgAuthMigrate(db *sql.DB) error {
 			}
 		}
 	}
+	// Give existing accounts their stable public identity before the unique
+	// indexes below make either lookup key ambiguous.
+	if err := backfillFriendIdentities(db, rebindDollars); err != nil {
+		return err
+	}
+	return nil
+}
+
+func pgAuthMigrateData(db *sql.DB) error {
 	// One-time data backfills, version-guarded (Fix 7), see sqlite twin.
 	dataMigrations := map[int][]string{
 		1: {"UPDATE students SET daily_xp_goal = 30 WHERE daily_xp_goal = 150"},
@@ -1837,11 +1908,6 @@ func pgAuthMigrate(db *sql.DB) error {
 			return err
 		}
 	}
-	// Give existing accounts their stable public identity before the unique
-	// indexes below make either lookup key ambiguous.
-	if err := backfillFriendIdentities(db, rebindDollars); err != nil {
-		return err
-	}
 	// Back the app-level one-email-one-account 409s with a partial unique
 	// index (case-insensitive, legacy '' rows excluded). Retried each boot
 	// until clean so dirty databases still start; see the SQLite twin.
@@ -1867,6 +1933,13 @@ func pgAuthMigrate(db *sql.DB) error {
 // whole students table and the identities table; with them Postgres can use an
 // index for the substring patterns the admin page sends.
 func ensurePgTrgmSearchIndexes(db *sql.DB) error {
+	var found int
+	if err := db.QueryRow(`SELECT COUNT(*) FROM pg_indexes WHERE schemaname = current_schema() AND indexname IN ('idx_students_name_trgm', 'idx_students_username_trgm', 'idx_students_email_trgm', 'idx_students_id_trgm', 'idx_identities_email_trgm')`).Scan(&found); err != nil {
+		return fmt.Errorf("check trigram indexes: %w", err)
+	}
+	if found == 5 {
+		return nil
+	}
 	if _, err := db.Exec(`CREATE EXTENSION IF NOT EXISTS pg_trgm`); err != nil {
 		return fmt.Errorf("enable pg_trgm: %w", err)
 	}
