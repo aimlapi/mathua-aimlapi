@@ -1,5 +1,5 @@
 import { describe, expect, it, vi, beforeEach } from 'vitest'
-import { render, screen } from '@testing-library/react'
+import { fireEvent, render, screen } from '@testing-library/react'
 import AdminOperations from '../components/admin/operations'
 import { ADMIN_ITEMS, adminActiveHref } from '../components/admin/nav'
 import { AdminOperationsSchema, adminOperations, type AdminOperations as AdminOperationsData } from '../lib/api'
@@ -8,6 +8,37 @@ vi.mock('../lib/api', async (importOriginal) => ({
   ...(await importOriginal<typeof import('../lib/api')>()),
   adminOperations: vi.fn(),
 }))
+
+function historyPoint(overrides: Partial<AdminOperationsData['history']['one_hour'][number]> = {}) {
+  return {
+    t: '2026-12-19T09:59:00Z',
+    replicas: 2,
+    goroutines: 42,
+    heap_alloc_bytes: 1048576,
+    heap_inuse_bytes: 2097152,
+    cache_hits: 10,
+    cache_misses: 3,
+    cache_errors: 0,
+    cache_hit_permille: 769,
+    rate_limit_rejected: 1,
+    load_shed_rejected: 0,
+    sympy_graded: 12,
+    sympy_unavailable: 1,
+    db_open: 2,
+    db_in_use: 1,
+    db_idle: 1,
+    db_max_open: 8,
+    db_wait_count: 0,
+    outbox_pending: 2,
+    outbox_retrying: 1,
+    outbox_completed: 4,
+    jobs_queued: 1,
+    jobs_running: 0,
+    jobs_succeeded: 5,
+    jobs_dead: 1,
+    ...overrides,
+  }
+}
 
 function sample(overrides: Partial<AdminOperationsData> = {}): AdminOperationsData {
   return {
@@ -112,6 +143,16 @@ function sample(overrides: Partial<AdminOperationsData> = {}): AdminOperationsDa
       monthly_budget_usd: 425.5,
       note: 'Budget configured.',
     },
+    history: {
+      start_at: '2026-12-18T10:00:00Z',
+      end_at: '2026-12-19T10:00:00Z',
+      one_hour: [
+        historyPoint({ t: '2026-12-19T09:58:00Z', heap_inuse_bytes: 2097152, goroutines: 40 }),
+        historyPoint({ t: '2026-12-19T09:59:00Z', heap_inuse_bytes: 3145728, goroutines: 42 }),
+      ],
+      six_hours: [historyPoint()],
+      day: [historyPoint()],
+    },
     ...overrides,
   }
 }
@@ -138,19 +179,29 @@ describe('admin operations navigation and schema', () => {
 })
 
 describe('admin operations page', () => {
-  it('renders live process and stored database sections with source labels', async () => {
+  it('renders chart-first sections and sampled history across tabs', async () => {
     render(<AdminOperations />)
-    await screen.findByRole('heading', { name: 'Process runtime' })
-    expect(screen.getByRole('heading', { name: 'Cache, limits and grading' })).toBeTruthy()
-    expect(screen.getAllByText('Live process-local data').length).toBeGreaterThan(0)
-    expect(screen.getByText('Stored database aggregates')).toBeTruthy()
-    expect(screen.getByText('worker')).toBeTruthy()
-    expect(screen.getByText('22e46bdb')).toBeTruthy()
-    expect(screen.getByText(/Redis command counters are client-level operations/)).toBeTruthy()
+    await screen.findByRole('heading', { name: 'Process memory' })
+    expect(screen.getByRole('heading', { name: 'Cache hit rate' })).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Outbox backlog' })).toBeTruthy()
+    expect(screen.getByText(/role worker/)).toBeTruthy()
+    expect(screen.getByText('1h')).toBeTruthy()
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Process runtime' }))
+    expect(await screen.findByText('22e46bdb')).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Heap allocation over time' })).toBeTruthy()
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Cache, limits and grading' }))
     expect(screen.getByText(/No Redis client is attached to this process/)).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Rate limiters' })).toBeTruthy()
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Stored database aggregates' }))
     expect(screen.getByText('subscription.activated')).toBeTruthy()
     expect(screen.getByText('2026-12-18')).toBeTruthy()
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Configuration' }))
     expect(screen.getByText('$425.50')).toBeTruthy()
+    expect(screen.getByText(/Redis command counters are client-level operations/)).toBeTruthy()
     expect(adminOperations).toHaveBeenCalledTimes(1)
   })
 
@@ -171,8 +222,9 @@ describe('admin operations page', () => {
     }
     vi.mocked(adminOperations).mockResolvedValue(withRedis)
     render(<AdminOperations />)
-    await screen.findByText('Redis operations by command')
-    expect(screen.getByText('Redis client attached')).toBeTruthy()
+    await screen.findByRole('heading', { name: 'Process memory' })
+    fireEvent.click(screen.getByRole('tab', { name: 'Cache, limits and grading' }))
+    expect(await screen.findByRole('heading', { name: 'Redis operations' })).toBeTruthy()
     expect(screen.getByText('get')).toBeTruthy()
     expect(screen.getByText('set')).toBeTruthy()
     expect(screen.queryByText(/No Redis client is attached/)).toBeNull()
@@ -185,9 +237,10 @@ describe('admin operations page', () => {
     empty.database.outbox = { source: 'database', available: false, pending: 0, retrying: 0, completed: 0, error: 'could not read study outbox counts' }
     vi.mocked(adminOperations).mockResolvedValue(empty)
     render(<AdminOperations />)
-    await screen.findByText('No delivery records have been written yet.')
+    expect(await screen.findByText(/could not read study outbox counts/)).toBeTruthy()
+    fireEvent.click(screen.getByRole('tab', { name: 'Stored database aggregates' }))
+    expect(screen.getByText('No delivery records have been written yet.')).toBeTruthy()
     expect(screen.getByText(/No webhook events arrived in the last 24 hours/)).toBeTruthy()
-    expect(screen.getByText(/could not read study outbox counts/)).toBeTruthy()
   })
 
   it('shows the server error when the snapshot fails', async () => {

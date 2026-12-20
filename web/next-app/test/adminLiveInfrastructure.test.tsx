@@ -1,5 +1,5 @@
 import { describe, expect, it, vi, beforeEach } from 'vitest'
-import { render, screen } from '@testing-library/react'
+import { fireEvent, render, screen } from '@testing-library/react'
 import AdminLiveInfrastructure from '../components/admin/live-infrastructure'
 import { ADMIN_ITEMS, adminActiveHref } from '../components/admin/nav'
 import {
@@ -22,6 +22,31 @@ const EMPTY_FLY_SUMMARY = {
   release_versions: [],
   images: [],
   by_role: [],
+}
+
+function historyPoint(overrides: Partial<AdminLiveInfrastructureData['history']['day'][number]> = {}) {
+  return {
+    t: '2026-12-19T09:00:00Z',
+    fly_configured: true,
+    fly_available: true,
+    fly_total: 3,
+    fly_started: 2,
+    fly_stopped: 1,
+    fly_other: 0,
+    fly_web_started: 1,
+    fly_worker_started: 0,
+    fly_sympy_started: 1,
+    neon_configured: true,
+    neon_available: true,
+    neon_total: 2,
+    neon_active: 1,
+    neon_suspended: 1,
+    neon_other: 0,
+    upstash_configured: true,
+    upstash_available: true,
+    upstash_active: true,
+    ...overrides,
+  }
 }
 
 function unconfiguredSample(): AdminLiveInfrastructureData {
@@ -54,6 +79,7 @@ function unconfiguredSample(): AdminLiveInfrastructureData {
         database: null,
       },
     },
+    history: { day: [], week: [] },
   }
 }
 
@@ -212,6 +238,13 @@ function configuredSample(): AdminLiveInfrastructureData {
         },
       },
     },
+    history: {
+      day: [
+        historyPoint({ t: '2026-12-19T08:00:00Z', fly_started: 1, fly_stopped: 2 }),
+        historyPoint({ t: '2026-12-19T09:00:00Z', fly_started: 2, fly_stopped: 1 }),
+      ],
+      week: [historyPoint()],
+    },
   }
 }
 
@@ -251,18 +284,24 @@ describe('admin live infrastructure page', () => {
     expect(screen.getByText('m-sympy-1')).toBeTruthy()
     expect(screen.getAllByText('mathua:deployment-1200').length).toBeGreaterThan(0)
     expect(screen.getAllByText('sympy').length).toBeGreaterThan(0)
+    expect(screen.getByRole('heading', { name: 'Machines over time' })).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Fleet state' })).toBeTruthy()
 
-    expect(screen.getByText('ep-prod')).toBeTruthy()
+    fireEvent.click(screen.getByRole('tab', { name: 'Neon Postgres' }))
+    expect(await screen.findByText('ep-prod')).toBeTruthy()
     expect(screen.getByText('ep-stage')).toBeTruthy()
     expect(screen.getAllByText('0.25 to 8 CU').length).toBeGreaterThan(0)
     expect(screen.getByText('300 s')).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Active endpoints over time' })).toBeTruthy()
 
-    expect(screen.getByText('mathua-prod')).toBeTruthy()
+    fireEvent.click(screen.getByRole('tab', { name: 'Upstash Redis' }))
+    expect(await screen.findByText('mathua-prod')).toBeTruthy()
     expect(screen.getByText('Pay as You Go')).toBeTruthy()
     expect(screen.getByText('pay-as-you-go')).toBeTruthy()
     expect(screen.getByText('500,000')).toBeTruthy()
     expect(screen.getByText('1,048,576')).toBeTruthy()
     expect(screen.getByText('12.5')).toBeTruthy()
+    expect(screen.getByRole('heading', { name: 'Database availability' })).toBeTruthy()
     expect(adminLiveInfrastructure).toHaveBeenCalledTimes(1)
   })
 
@@ -271,9 +310,9 @@ describe('admin live infrastructure page', () => {
     render(<AdminLiveInfrastructure />)
     await screen.findByRole('heading', { name: 'Provider inventory' })
 
-    expect(screen.getByText(/Not configured\. Set MATHUA_LIVE_FLY_TOKEN/)).toBeTruthy()
-    expect(screen.getByText(/Not configured\. Set MATHUA_LIVE_NEON_API_KEY/)).toBeTruthy()
-    expect(screen.getByText(/Not configured\. Set UPSTASH_EMAIL/)).toBeTruthy()
+    expect(screen.getAllByText(/Not configured\. Set MATHUA_LIVE_FLY_TOKEN/).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/Not configured\. Set MATHUA_LIVE_NEON_API_KEY/).length).toBeGreaterThan(0)
+    expect(screen.getAllByText(/Not configured\. Set UPSTASH_EMAIL/).length).toBeGreaterThan(0)
     expect(screen.queryByText('mathua-prod')).toBeNull()
     expect(screen.queryByText('m-web-1')).toBeNull()
   })
@@ -304,10 +343,12 @@ describe('admin live infrastructure page', () => {
     render(<AdminLiveInfrastructure />)
     await screen.findByRole('heading', { name: 'Provider inventory' })
 
-    const alerts = screen.getAllByRole('alert')
-    expect(alerts.some((node) => /Provider rejected the server credentials\. \(unauthorized\)/.test(node.textContent ?? ''))).toBe(true)
-    expect(alerts.some((node) => /Provider request timed out\. \(timeout\)/.test(node.textContent ?? ''))).toBe(true)
-    expect(alerts.some((node) => /Provider rate limit was reached\. \(rate_limited\)/.test(node.textContent ?? ''))).toBe(true)
+    const flyAlerts = screen.getAllByRole('alert')
+    expect(flyAlerts.some((node) => /Provider rejected the server credentials\. \(unauthorized\)/.test(node.textContent ?? ''))).toBe(true)
+    fireEvent.click(screen.getByRole('tab', { name: 'Neon Postgres' }))
+    expect((await screen.findByRole('alert')).textContent).toContain('Provider request timed out. (timeout)')
+    fireEvent.click(screen.getByRole('tab', { name: 'Upstash Redis' }))
+    expect((await screen.findByRole('alert')).textContent).toContain('Provider rate limit was reached. (rate_limited)')
     expect(screen.queryByText('mathua-prod')).toBeNull()
   })
 

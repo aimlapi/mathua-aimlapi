@@ -277,6 +277,22 @@ the cost report. Actual provider bills and cost estimates remain on the Finance
 pages `/admin/billing` and `/admin/billing/costs`. The automated tests use
 `httptest` servers and injected base URLs, never live provider APIs.
 
+### Dashboard history samples
+
+The admin Operations page reads bounded sampled history alongside its live
+snapshot. Each web replica writes one process-local sample per minute, and the
+worker writes one database aggregate sample per minute with pool usage, outbox
+counts and background job counts. Process samples store interval deltas and
+derived cache hit rate so a replica restart does not create a false spike.
+Rows are retained for 24 hours and returned as 1-hour, 6-hour and 24-hour
+buckets.
+
+The Live Infrastructure page records aggregate Fly, Neon and Upstash inventory
+counts every 15 minutes using the existing read-only provider requests and
+retains 7 days. History rows contain only aggregate counts and state. They do
+not store credentials, resource IDs, learner identity or raw provider payloads,
+and the sampler does not poll providers more often than every 15 minutes.
+
 ### Import Neon consumption history
 
 `scripts/import_neon_usage.py` imports daily Neon project consumption for

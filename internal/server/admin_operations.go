@@ -30,6 +30,7 @@ type adminOperationsResponse struct {
 	SymPy       adminOperationsSymPy    `json:"sympy"`
 	Database    adminOperationsDatabase `json:"database"`
 	Budget      adminOperationsBudget   `json:"budget"`
+	History     adminOperationsHistory  `json:"history"`
 }
 
 type adminOperationsRuntime struct {
@@ -599,6 +600,7 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 		SymPy:    sympy,
 		Database: db,
 		Budget:   budgetSection,
+		History:  s.operationsHistory(ctx, now),
 	}
 	writeJSON(w, response)
 }

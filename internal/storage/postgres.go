@@ -1522,7 +1522,7 @@ func (s *PostgresStore) ReadDBStats() (sql.DBStats, bool) {
 const (
 	pgSchemaBaselineVersion = 0
 	pgMigrationLockKey      = "mathua:postgres:migrations"
-	pgDataMigrationCount    = 9
+	pgDataMigrationCount    = 10
 )
 
 func (s *PostgresStore) Migrate() error {
@@ -1933,6 +1933,68 @@ func pgAuthMigrateData(db *sql.DB) error {
 		// Enable untouched rows only, preserving explicit learner opt-outs.
 		9: {`UPDATE notification_preferences SET email_enabled = 1
 			WHERE email_enabled = 0 AND updated_at = created_at`},
+		// v10 bounded dashboard history. Aggregate counters only; no provider
+		// credentials, learner identity or raw provider payloads.
+		10: {
+			`CREATE TABLE IF NOT EXISTS operation_process_samples (
+				id BIGSERIAL PRIMARY KEY,
+				sampled_at BIGINT NOT NULL,
+				replica_id TEXT NOT NULL,
+				role TEXT NOT NULL,
+				goroutines BIGINT NOT NULL DEFAULT 0,
+				heap_alloc_bytes BIGINT NOT NULL DEFAULT 0,
+				heap_inuse_bytes BIGINT NOT NULL DEFAULT 0,
+				cache_hits BIGINT NOT NULL DEFAULT 0,
+				cache_misses BIGINT NOT NULL DEFAULT 0,
+				cache_errors BIGINT NOT NULL DEFAULT 0,
+				cache_hit_permille BIGINT NOT NULL DEFAULT 0,
+				rate_limit_rejected BIGINT NOT NULL DEFAULT 0,
+				load_shed_rejected BIGINT NOT NULL DEFAULT 0,
+				sympy_graded BIGINT NOT NULL DEFAULT 0,
+				sympy_unavailable BIGINT NOT NULL DEFAULT 0
+			)`,
+			`CREATE INDEX IF NOT EXISTS idx_operation_process_samples_time ON operation_process_samples(sampled_at)`,
+			`CREATE TABLE IF NOT EXISTS operation_database_samples (
+				id BIGSERIAL PRIMARY KEY,
+				sampled_at BIGINT NOT NULL,
+				db_open BIGINT NOT NULL DEFAULT 0,
+				db_in_use BIGINT NOT NULL DEFAULT 0,
+				db_idle BIGINT NOT NULL DEFAULT 0,
+				db_max_open BIGINT NOT NULL DEFAULT 0,
+				db_wait_count BIGINT NOT NULL DEFAULT 0,
+				outbox_pending BIGINT NOT NULL DEFAULT 0,
+				outbox_retrying BIGINT NOT NULL DEFAULT 0,
+				outbox_completed BIGINT NOT NULL DEFAULT 0,
+				jobs_queued BIGINT NOT NULL DEFAULT 0,
+				jobs_running BIGINT NOT NULL DEFAULT 0,
+				jobs_succeeded BIGINT NOT NULL DEFAULT 0,
+				jobs_dead BIGINT NOT NULL DEFAULT 0
+			)`,
+			`CREATE INDEX IF NOT EXISTS idx_operation_database_samples_time ON operation_database_samples(sampled_at)`,
+			`CREATE TABLE IF NOT EXISTS infra_inventory_samples (
+				id BIGSERIAL PRIMARY KEY,
+				sampled_at BIGINT NOT NULL,
+				fly_configured INTEGER NOT NULL DEFAULT 0,
+				fly_available INTEGER NOT NULL DEFAULT 0,
+				fly_total BIGINT NOT NULL DEFAULT 0,
+				fly_started BIGINT NOT NULL DEFAULT 0,
+				fly_stopped BIGINT NOT NULL DEFAULT 0,
+				fly_other BIGINT NOT NULL DEFAULT 0,
+				fly_web_started BIGINT NOT NULL DEFAULT 0,
+				fly_worker_started BIGINT NOT NULL DEFAULT 0,
+				fly_sympy_started BIGINT NOT NULL DEFAULT 0,
+				neon_configured INTEGER NOT NULL DEFAULT 0,
+				neon_available INTEGER NOT NULL DEFAULT 0,
+				neon_total BIGINT NOT NULL DEFAULT 0,
+				neon_active BIGINT NOT NULL DEFAULT 0,
+				neon_suspended BIGINT NOT NULL DEFAULT 0,
+				neon_other BIGINT NOT NULL DEFAULT 0,
+				upstash_configured INTEGER NOT NULL DEFAULT 0,
+				upstash_available INTEGER NOT NULL DEFAULT 0,
+				upstash_active INTEGER NOT NULL DEFAULT 0
+			)`,
+			`CREATE INDEX IF NOT EXISTS idx_infra_inventory_samples_time ON infra_inventory_samples(sampled_at)`,
+		},
 	}
 	if len(dataMigrations) != pgDataMigrationCount {
 		return fmt.Errorf("data migration count = %d, want %d", len(dataMigrations), pgDataMigrationCount)

@@ -209,6 +209,10 @@ type Server struct {
 	mu                sync.Mutex
 	startedAt         time.Time
 	processRole       string
+	opsHistoryMu      sync.Mutex
+	opsHistoryPrev    operationProcessCounters
+	opsHistoryPrevSet bool
+	opsHistoryReplica string
 	analyticsCache    *adminAnalyticsCache
 	authLimiter       *rateLimiter
 	authEmailLimiter  *rateLimiter
