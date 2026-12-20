@@ -4283,6 +4283,7 @@ func (s *Server) handleStudyAnswer(w http.ResponseWriter, r *http.Request) {
 			writeError(w, "submission is still being recorded; retry", 409)
 			return
 		}
+		log.Printf("handleStudyAnswer: submit %s/%s: %v", studentID, req.ConceptID, err)
 		writeError(w, "failed to submit study answer", 500)
 		return
 	}
