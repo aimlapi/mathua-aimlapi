@@ -130,13 +130,13 @@ beforeEach(() => {
 
 describe('admin finance navigation and report contracts', () => {
   it('groups billing and infrastructure costs under Finance', () => {
-    expect(ADMIN_GROUPS).toEqual(['Operate', 'Finance', 'Publish', 'Review'])
+    expect(ADMIN_GROUPS).toEqual(['Overview', 'Operations', 'Community', 'Finance', 'Publishing', 'Access & governance'])
     expect(ADMIN_ITEMS.filter(item => item.group === 'Finance')).toMatchObject([
       { label: 'Billing & revenue', href: '/admin/billing' },
       { label: 'Infrastructure costs', href: '/admin/billing/costs' },
     ])
     expect(ADMIN_ITEMS.filter(item => item.href.startsWith('/admin/billing')).every(item => item.group === 'Finance')).toBe(true)
-    expect(ADMIN_ITEMS.filter(item => item.group === 'Review').some(item => item.href.startsWith('/admin/billing'))).toBe(false)
+    expect(ADMIN_ITEMS.filter(item => item.group === 'Access & governance').some(item => item.href.startsWith('/admin/billing'))).toBe(false)
   })
 
   it('marks only the most specific finance route active', () => {

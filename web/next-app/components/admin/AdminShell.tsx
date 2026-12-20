@@ -73,7 +73,9 @@ function AdminSidebar({ items, pathname, loading, me, mounted, toggleTheme, coll
               if (groupItems.length === 0) return null
               return (
                 <div key={group}>
-                  {!collapsed && <p className="px-3 pb-1 font-mono text-[9px] uppercase tracking-[0.18em] text-mathua-muted">{group}</p>}
+                  {!collapsed && !(group === 'Overview' && groupItems.length === 1) && (
+                    <p className="px-3 pb-1 font-mono text-[9px] uppercase tracking-[0.18em] text-mathua-muted">{group}</p>
+                  )}
                   <ul className="space-y-1">
                     {groupItems.map((item) => {
                       const active = activeHref === item.href
