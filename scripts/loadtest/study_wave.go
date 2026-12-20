@@ -255,8 +255,8 @@ func cleanReason(raw string) string {
 	return raw
 }
 
-func readErrorReason(resp *http.Response) string {
-	raw, _ := io.ReadAll(io.LimitReader(resp.Body, 4096))
+func readErrorReason(body io.ReadCloser) string {
+	raw, _ := io.ReadAll(io.LimitReader(body, 4096))
 	raw = bytes.TrimSpace(raw)
 	if len(raw) == 0 {
 		return ""
@@ -607,7 +607,7 @@ func submitAnswer(client *http.Client, base string, st *student, wave int, runID
 	}
 	defer resp.Body.Close()
 	if resp.StatusCode < 200 || resp.StatusCode >= 300 {
-		return resp.StatusCode, readErrorReason(resp), nil
+		return resp.StatusCode, readErrorReason(resp.Body), nil
 	}
 	_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 1<<20))
 	return resp.StatusCode, "", nil

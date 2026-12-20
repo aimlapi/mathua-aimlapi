@@ -42,8 +42,8 @@ func TestReadErrorReasonIsShortAndSafe(t *testing.T) {
 		{strings.Repeat("x", 400), strings.Repeat("x", 180)},
 		{``, ""},
 	} {
-		resp := &http.Response{Body: io.NopCloser(strings.NewReader(tc.body)), StatusCode: http.StatusConflict}
-		if got := readErrorReason(resp); got != tc.want {
+		body := io.NopCloser(strings.NewReader(tc.body))
+		if got := readErrorReason(body); got != tc.want {
 			t.Errorf("readErrorReason(%q) = %q, want %q", tc.body, got, tc.want)
 		}
 	}
