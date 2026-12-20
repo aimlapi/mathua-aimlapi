@@ -221,12 +221,12 @@ beforeEach(() => {
 })
 
 describe('admin live infrastructure navigation and schema', () => {
-  it('registers Live infrastructure under Operate behind admin.access', () => {
+  it('registers Live infrastructure under Operations behind admin.access', () => {
     const item = ADMIN_ITEMS.find((entry) => entry.href === '/admin/infrastructure')
     expect(item).toMatchObject({
       label: 'Live infrastructure',
       perm: 'admin.access',
-      group: 'Operate',
+      group: 'Operations',
     })
     expect(adminActiveHref(ADMIN_ITEMS, '/admin/infrastructure')).toBe('/admin/infrastructure')
   })

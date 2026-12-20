@@ -25,27 +25,27 @@ export interface AdminNavItem {
   href: string
   perm: string
   icon: IconComponent
-  group: 'Operate' | 'Finance' | 'Publish' | 'Review'
+  group: 'Overview' | 'Operations' | 'Community' | 'Finance' | 'Publishing' | 'Access & governance'
 }
 
 export const ADMIN_ITEMS: AdminNavItem[] = [
-  { label: 'Overview', href: '/admin', perm: 'admin.access', icon: ChartNoAxesColumn, group: 'Operate' },
-  { label: 'Operations', href: '/admin/operations', perm: 'admin.access', icon: Settings, group: 'Operate' },
-  { label: 'Live infrastructure', href: '/admin/infrastructure', perm: 'admin.access', icon: Network, group: 'Operate' },
-  { label: 'Reports', href: '/admin/reports', perm: 'reports.read', icon: FileText, group: 'Operate' },
-  { label: 'Users', href: '/admin/users', perm: 'users.read', icon: Users, group: 'Operate' },
-  { label: 'Messages', href: '/admin/messages', perm: 'users.read', icon: Mail, group: 'Operate' },
-  { label: 'Audience', href: '/admin/audience', perm: 'users.read', icon: Globe, group: 'Operate' },
-  { label: 'Leagues', href: '/admin/leagues', perm: 'users.read', icon: Trophy, group: 'Operate' },
-  { label: 'Notifications', href: '/admin/notifications', perm: 'users.read', icon: Bell, group: 'Operate' },
+  { label: 'Overview', href: '/admin', perm: 'admin.access', icon: ChartNoAxesColumn, group: 'Overview' },
+  { label: 'Operations', href: '/admin/operations', perm: 'admin.access', icon: Settings, group: 'Operations' },
+  { label: 'Live infrastructure', href: '/admin/infrastructure', perm: 'admin.access', icon: Network, group: 'Operations' },
+  { label: 'Notifications', href: '/admin/notifications', perm: 'users.read', icon: Bell, group: 'Operations' },
+  { label: 'Reports', href: '/admin/reports', perm: 'reports.read', icon: FileText, group: 'Community' },
+  { label: 'Messages', href: '/admin/messages', perm: 'users.read', icon: Mail, group: 'Community' },
+  { label: 'Users', href: '/admin/users', perm: 'users.read', icon: Users, group: 'Community' },
+  { label: 'Audience', href: '/admin/audience', perm: 'users.read', icon: Globe, group: 'Community' },
+  { label: 'Leagues', href: '/admin/leagues', perm: 'users.read', icon: Trophy, group: 'Community' },
   { label: 'Billing & revenue', href: '/admin/billing', perm: 'admin.access', icon: FileText, group: 'Finance' },
   { label: 'Infrastructure costs', href: '/admin/billing/costs', perm: 'admin.access', icon: ChartNoAxesColumn, group: 'Finance' },
-  { label: 'Team', href: '/admin/contributors', perm: 'admins.read', icon: Handshake, group: 'Publish' },
-  { label: 'Plus access', href: '/admin/plus-contributors', perm: 'contributors.read', icon: Handshake, group: 'Publish' },
-  { label: 'Content', href: '/admin/content', perm: 'content.read', icon: Layers, group: 'Publish' },
-  { label: 'Announcements', href: '/admin/announcements', perm: 'content.read', icon: MessagesSquare, group: 'Publish' },
-  { label: 'Lab', href: '/admin/lab', perm: 'content.read', icon: Dices, group: 'Publish' },
-  { label: 'Audit Log', href: '/admin/audit', perm: 'audit.read', icon: Shield, group: 'Review' },
+  { label: 'Content', href: '/admin/content', perm: 'content.read', icon: Layers, group: 'Publishing' },
+  { label: 'Announcements', href: '/admin/announcements', perm: 'content.read', icon: MessagesSquare, group: 'Publishing' },
+  { label: 'Lab', href: '/admin/lab', perm: 'content.read', icon: Dices, group: 'Publishing' },
+  { label: 'Team', href: '/admin/contributors', perm: 'admins.read', icon: Handshake, group: 'Access & governance' },
+  { label: 'Plus access', href: '/admin/plus-contributors', perm: 'contributors.read', icon: Handshake, group: 'Access & governance' },
+  { label: 'Audit Log', href: '/admin/audit', perm: 'audit.read', icon: Shield, group: 'Access & governance' },
 ]
 
 export function isAdminNavActive(pathname: string, href: string): boolean {
@@ -63,7 +63,7 @@ export function adminActiveHref(items: AdminNavItem[], pathname: string): string
     .sort((a, b) => b.href.length - a.href.length)[0]?.href
 }
 
-export const ADMIN_GROUPS: AdminNavItem['group'][] = ['Operate', 'Finance', 'Publish', 'Review']
+export const ADMIN_GROUPS: AdminNavItem['group'][] = ['Overview', 'Operations', 'Community', 'Finance', 'Publishing', 'Access & governance']
 
 // Subpages that are not sections of their own. The mapping keeps a breadcrumb
 // readable without adding a route table the nav already owns.

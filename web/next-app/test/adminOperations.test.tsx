@@ -122,9 +122,9 @@ beforeEach(() => {
 })
 
 describe('admin operations navigation and schema', () => {
-  it('registers Operations under Operate behind admin.access', () => {
+  it('registers Operations under Operations behind admin.access', () => {
     const item = ADMIN_ITEMS.find((entry) => entry.href === '/admin/operations')
-    expect(item).toMatchObject({ label: 'Operations', perm: 'admin.access', group: 'Operate' })
+    expect(item).toMatchObject({ label: 'Operations', perm: 'admin.access', group: 'Operations' })
     expect(adminActiveHref(ADMIN_ITEMS, '/admin/operations')).toBe('/admin/operations')
   })
 
