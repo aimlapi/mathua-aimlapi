@@ -562,6 +562,23 @@ def build_insert_sql(rows: Sequence[UsageRow]) -> str:
     hashes = [row.record_hash for row in ordered]
     if len(set(hashes)) != len(hashes):
         raise ValueError("duplicate record_hash in rows; refusing nondeterministic SQL")
+    keys = [
+        (
+            row.provider,
+            row.resource,
+            row.metric,
+            row.period_start,
+            row.period_end,
+            row.source,
+        )
+        for row in ordered
+    ]
+    if len(set(keys)) != len(keys):
+        raise ValueError("duplicate logical snapshot key in rows; refusing ambiguous SQL")
+    delete_values = [
+        "    (" + ", ".join(sql_quote(value) for value in key) + ")"
+        for key in sorted(set(keys))
+    ]
     values: list[str] = []
     for row in ordered:
         values.append(
@@ -581,9 +598,18 @@ def build_insert_sql(rows: Sequence[UsageRow]) -> str:
             )
             + ")"
         )
+    delete_body = ",\n".join(delete_values)
     body = ",\n".join(f"    {value}" for value in values)
+    # Upstash returns running snapshots for the current day and month. Repeat
+    # imports replace the same logical snapshot in one transaction so a later
+    # run never leaves two different values for one period, while past days and
+    # other sources stay untouched.
     return (
         "BEGIN;\n"
+        "DELETE FROM infra_usage_samples\n"
+        "WHERE (provider, resource, metric, period_start, period_end, source) IN (\n"
+        f"{delete_body}\n"
+        ");\n"
         "INSERT INTO infra_usage_samples\n"
         "    (provider, resource, metric, period_start, period_end, value, unit, source, record_hash)\n"
         "VALUES\n"

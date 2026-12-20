@@ -16,7 +16,7 @@ provider-native spending alerts remain explicit operator actions.
 | Database pool | 20 open and 5 idle per process in production; SQLite uses 8 open connections |
 | Background work | Worker process drains outbox, warms leaderboard, generates and delivers notifications and runs extraction jobs |
 | AI | Shared provider chain with per-identity and global daily request caps; BYOK records estimated spend |
-| Cost visibility | Admin Finance pages at `/admin/billing` and `/admin/billing/costs`; Neon consumption history imported daily by GitHub Actions, Upstash Redis usage has a manual Developer API importer, while Fly and Cloudflare bills remain manual imports |
+| Cost visibility | Admin Finance pages at `/admin/billing` and `/admin/billing/costs`; Neon and Upstash usage imported daily by GitHub Actions, while Fly and Cloudflare bills remain manual imports |
 | Live provider status | Admin page at `/admin/infrastructure`; read-only Fly, Neon and Upstash metadata; no live provider token env for these variables is configured in production yet |
 
 Fixed costs are dominated by always-running Fly machines, especially the
@@ -371,9 +371,6 @@ are not part of the scalar contract. The mapping is:
 
 Daily fields are today's running totals and use `period_start` and
 `period_end` equal to the current UTC date. Run the import once per UTC day.
-Because the record hash includes the value, a second run later the same UTC
-day after a counter changes inserts a second row for that day. Use one row
-per day for additive daily totals.
 
 Month-to-date fields are cumulative snapshots. They use the first UTC day of
 the month as `period_start` and the current UTC day as `period_end`. Do not
@@ -387,9 +384,12 @@ The dry run prints the safe database summary (`database_type`, plan, state
 and region), the planned rows, skipped malformed or missing fields and raw
 field counts, without credentials or owner details. Pass `--apply` to pipe
 the deterministic SQL to `neon psql production -- ...`. Use `--branch`,
-`--target-project-id` or `--psql-command` to change the target. The insert
-uses `ON CONFLICT (record_hash) DO NOTHING`, so an identical rerun leaves
-existing rows unchanged.
+`--target-project-id` or `--psql-command` to change the target. Apply runs in
+one transaction: it replaces rows matching the same provider, resource,
+metric, `period_start`, `period_end` and source, then inserts the new
+snapshot. A rerun on the same UTC day therefore replaces that day's running
+value instead of creating a second row, while historical days and other
+sources remain untouched. Repeating with the same values is idempotent.
 
 The workflow `.github/workflows/upstash-usage-import.yml` runs this import
 daily at 23:45 UTC and on manual dispatch. It passes the `mathua-redis`
@@ -401,14 +401,13 @@ writing rows.
 
 The schedule runs near the end of the UTC day because Upstash returns the
 daily scalar fields as running snapshots for the current day. A rerun after a
-value changes inserts another snapshot row for the same period because the
-record hash includes the value. Treat one run per UTC day as the additive
-daily sample and never sum cumulative month-to-date snapshots into a bill.
-The admin cost report reads imported Upstash rows through its `imported_usage`
-summary, which shows the latest value per provider metric, including
-month-to-date snapshots, without summing cumulative snapshots into actual
-provider bills. The Finance page renders this as a separate imported provider
-usage table beside actual bills and estimated costs.
+value changes replaces that day's snapshot rather than adding a duplicate row.
+Never sum cumulative month-to-date snapshots into a bill. The admin cost
+report reads imported Upstash rows through its `imported_usage` summary, which
+shows the latest value per provider metric, including month-to-date snapshots,
+without summing cumulative snapshots into actual provider bills. The Finance
+page renders this as a separate imported provider usage table beside actual
+bills and estimated costs.
 
 ## Protection changes
 
