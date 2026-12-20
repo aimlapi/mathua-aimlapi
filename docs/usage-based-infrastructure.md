@@ -625,6 +625,19 @@ throughput, so production still needs an approved sizing and monthly cost
 decision before claiming 100,000-user capacity. Staging was restored to one web
 machine, one worker, a 13 MB empty database and Neon `0.25-8` CU afterward.
 
+The eleventh cold run used the same bounded pool at the current production
+Neon `0.25-8` CU range. All 16 replicas started and all 100,000 guest creations
+and 100,000 practice prefetches succeeded. Answers succeeded 199,950 of 200,000
+with HTTP 200 and 50 returned recoverable HTTP 409 replies, at 1,798.75/s over
+111.16 s with p50 378.09 ms, p95 1,446.07 ms and p99 2,444.5 ms. All 400,000
+responses used 289 TCP dial attempts with zero failures. Recommendation awaiting
+owner approval: keep the 16-web on-demand ceiling and promote production Neon
+from `0.25-8` to `8-16` CU. The configured rate-card minimum would rise by about
+USD 679 per month to about USD 701 for Neon, with an estimated floor near USD
+846 per month and a continuous full-ceiling estimate near USD 2,536 per month
+before storage, AI and egress. Staying at `0.25-8` has an estimated floor near
+USD 167 and full ceiling near USD 1,836 per month. No production change was made.
+
 ## Rollout and rollback
 
 Production rollout completed after staging measurement and owner approval:
@@ -634,8 +647,9 @@ Production rollout completed after staging measurement and owner approval:
 3. AI quota, upload quota, cost import and cost report routes were exercised.
 4. The deployment-default guard passed before the production release.
 
-Remaining capacity work is the production sizing and monthly cost decision
-before production depends on tighter instance limits. Neon staging cold start
+Remaining capacity work is the owner decision on the production Neon
+`8-16` CU sizing and monthly cost estimate before production depends on tighter
+instance limits. Neon staging cold start
 and Fly staging autostart have both been measured and are recorded above.
 
 Production restore drill on 2026-12-19: a temporary Neon branch was created
