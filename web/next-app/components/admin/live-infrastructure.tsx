@@ -1,10 +1,19 @@
 'use client'
 
 import { useCallback, useEffect, useState } from 'react'
+import { Bar, BarChart, CartesianGrid, Cell, Pie, PieChart, XAxis, YAxis } from 'recharts'
 import { adminLiveInfrastructure, getErrorMessage, type AdminLiveInfrastructure } from '../../lib/api'
 import Loading from '../Loading'
 import { Button } from '../ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card'
+import {
+  ChartContainer,
+  ChartLegend,
+  ChartLegendContent,
+  ChartTooltip,
+  ChartTooltipContent,
+  type ChartConfig,
+} from '../ui/chart'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '../ui/table'
 import { EmptyState } from './billing-shared'
 
@@ -22,6 +31,22 @@ const ERROR_LABELS: Record<string, string> = {
   invalid_configuration: 'Provider configuration is invalid on the server.',
   partial_failure: 'Some provider requests failed; partial data is shown.',
 }
+
+const FLEET_CONFIG = {
+  started: { label: 'Started', color: 'var(--chart-3)' },
+  stopped: { label: 'Stopped', color: 'var(--chart-5)' },
+  other: { label: 'Other', color: 'var(--chart-2)' },
+} satisfies ChartConfig
+
+const NEON_CONFIG = {
+  count: { label: 'Endpoints', color: 'var(--chart-1)' },
+} satisfies ChartConfig
+
+const NEON_PIE_CONFIG = {
+  active: { label: 'Active', color: 'var(--chart-3)' },
+  suspended: { label: 'Suspended', color: 'var(--chart-5)' },
+  other: { label: 'Other', color: 'var(--chart-2)' },
+} satisfies ChartConfig
 
 function errorLabel(code: string): string {
   if (!code) return 'Provider request failed.'
@@ -68,9 +93,7 @@ function StateTag({ configured, available }: { configured: boolean; available: b
   return (
     <span
       className={`border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider ${
-        available
-          ? 'border-mathua-blue text-mathua-blue'
-          : 'border-mathua-red text-mathua-red'
+        available ? 'border-mathua-blue text-mathua-blue' : 'border-mathua-red text-mathua-red'
       }`}
     >
       {available ? 'Available' : 'Unavailable'}
@@ -95,6 +118,38 @@ function ProviderFailure({ error }: { error: string }) {
   )
 }
 
+function MetricCard({ label, value, hint }: { label: string; value: string; hint: string }) {
+  return (
+    <div className="border border-mathua-border bg-mathua-surface p-4">
+      <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">{label}</p>
+      <p className="mt-1 font-mono text-2xl tabular-nums text-mathua-primary">{value}</p>
+      <p className="mt-1 font-mono text-[10px] leading-4 text-mathua-muted">{hint}</p>
+    </div>
+  )
+}
+
+function ProviderSummaryCard({
+  provider,
+  configured,
+  available,
+  detail,
+}: {
+  provider: string
+  configured: boolean
+  available: boolean
+  detail: string
+}) {
+  return (
+    <div className="border border-mathua-border bg-mathua-surface p-4">
+      <div className="flex items-center justify-between gap-2">
+        <p className="font-mono text-[11px] uppercase tracking-wider text-mathua-primary">{provider}</p>
+        <StateTag configured={configured} available={available} />
+      </div>
+      <p className="mt-2 font-mono text-[11px] leading-5 text-mathua-secondary">{detail}</p>
+    </div>
+  )
+}
+
 function FlySummaryFacts({ summary }: { summary: AdminLiveInfrastructure['providers']['fly']['apps_summary'] }) {
   return (
     <dl className="grid gap-4 sm:grid-cols-3 lg:grid-cols-4">
@@ -106,6 +161,85 @@ function FlySummaryFacts({ summary }: { summary: AdminLiveInfrastructure['provid
       <Fact label="Release versions" value={listOrNone(summary.release_versions)} />
       <Fact label="Images" value={listOrNone(summary.images)} />
     </dl>
+  )
+}
+
+function FleetChart({ fly }: { fly: AdminLiveInfrastructure['providers']['fly'] }) {
+  const rows = fly.apps
+    .filter((app) => app.available)
+    .map((app) => ({
+      name: app.app,
+      started: app.summary.started,
+      stopped: app.summary.stopped,
+      other: app.summary.other,
+    }))
+  if (!fly.configured || !fly.available || rows.length === 0) return null
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Fleet state by app</CardTitle>
+        <CardDescription>Machine counts grouped by process state across configured Fly apps.</CardDescription>
+      </CardHeader>
+      <CardContent>
+        <ChartContainer config={FLEET_CONFIG} className="h-[230px] w-full">
+          <BarChart data={rows} margin={{ top: 8, right: 8, left: -16, bottom: 0 }}>
+            <CartesianGrid vertical={false} strokeDasharray="3 3" />
+            <XAxis dataKey="name" tickLine={false} axisLine={false} tickMargin={8} />
+            <YAxis allowDecimals={false} tickLine={false} axisLine={false} />
+            <ChartTooltip content={<ChartTooltipContent />} />
+            <ChartLegend content={<ChartLegendContent />} />
+            <Bar dataKey="started" stackId="fleet" fill="var(--color-started)" />
+            <Bar dataKey="stopped" stackId="fleet" fill="var(--color-stopped)" />
+            <Bar dataKey="other" stackId="fleet" fill="var(--color-other)" />
+          </BarChart>
+        </ChartContainer>
+      </CardContent>
+    </Card>
+  )
+}
+
+function NeonChart({ neon }: { neon: AdminLiveInfrastructure['providers']['neon'] }) {
+  if (!neon.configured || !neon.available || neon.summary.total === 0) return null
+  const rows = [
+    { name: 'Active', count: neon.summary.active },
+    { name: 'Suspended', count: neon.summary.suspended },
+    { name: 'Other', count: neon.summary.other },
+  ]
+  const pieRows = [
+    { key: 'active', value: neon.summary.active },
+    { key: 'suspended', value: neon.summary.suspended },
+    { key: 'other', value: neon.summary.other },
+  ].filter((row) => row.value > 0)
+  return (
+    <Card>
+      <CardHeader>
+        <CardTitle>Neon endpoint state</CardTitle>
+        <CardDescription>Count of provisioned endpoints by current state.</CardDescription>
+      </CardHeader>
+      <CardContent className="grid gap-4 sm:grid-cols-[minmax(0,1fr)_160px]">
+        <ChartContainer config={NEON_CONFIG} className="h-[210px] w-full">
+          <BarChart data={rows} margin={{ top: 8, right: 8, left: -16, bottom: 0 }}>
+            <CartesianGrid vertical={false} strokeDasharray="3 3" />
+            <XAxis dataKey="name" tickLine={false} axisLine={false} tickMargin={8} />
+            <YAxis allowDecimals={false} tickLine={false} axisLine={false} />
+            <ChartTooltip content={<ChartTooltipContent />} />
+            <Bar dataKey="count" fill="var(--color-count)" radius={[2, 2, 0, 0]} />
+          </BarChart>
+        </ChartContainer>
+        {pieRows.length > 0 ? (
+          <ChartContainer config={NEON_PIE_CONFIG} className="h-[160px] w-full">
+            <PieChart>
+              <ChartTooltip content={<ChartTooltipContent />} />
+              <Pie data={pieRows} dataKey="value" nameKey="key" innerRadius={38} outerRadius={62} strokeWidth={1}>
+                {pieRows.map((row) => (
+                  <Cell key={row.key} fill={`var(--color-${row.key})`} />
+                ))}
+              </Pie>
+            </PieChart>
+          </ChartContainer>
+        ) : null}
+      </CardContent>
+    </Card>
   )
 }
 
@@ -316,8 +450,7 @@ function UpstashCard({ upstash }: { upstash: AdminLiveInfrastructure['providers'
           <StateTag configured={upstash.configured} available={upstash.available} />
         </div>
         <CardDescription>
-          Read-only database metadata from the Upstash Developer API with credentials hidden from the provider
-          response.
+          Read-only database metadata from the Upstash Developer API with credentials hidden from the provider response.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -380,12 +513,28 @@ export default function AdminLiveInfrastructure() {
 
   useEffect(() => load(), [load, refreshKey])
 
+  const providers = data?.providers
+  const configuredProviders = providers
+    ? [providers.fly, providers.neon, providers.upstash].filter((provider) => provider.configured).length
+    : 0
+  const availableProviders = providers
+    ? [providers.fly, providers.neon, providers.upstash].filter((provider) => provider.available).length
+    : 0
+
   return (
     <div className="space-y-8">
-      <div className="flex flex-wrap items-center justify-between gap-3">
-        <p className="font-mono text-[11px] text-mathua-secondary">
-          Live provider metadata only. Read-only requests run server-side; credentials stay on the server.
-        </p>
+      <div className="flex flex-wrap items-end justify-between gap-3 border-b border-mathua-border pb-4">
+        <div>
+          <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Read-only provider observability</p>
+          <p className="mt-1 max-w-3xl font-mono text-[11px] leading-5 text-mathua-secondary">
+            Live provider metadata only. Read-only requests run server-side; credentials stay on the server.
+          </p>
+          {data && (
+            <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+              Generated {data.generated_at} UTC
+            </p>
+          )}
+        </div>
         <Button type="button" variant="outline" size="sm" onClick={() => setRefreshKey((key) => key + 1)} disabled={loading}>
           {loading ? 'Refreshing' : 'Refresh'}
         </Button>
@@ -399,16 +548,94 @@ export default function AdminLiveInfrastructure() {
 
       {!data && !error && <Loading label="LOADING LIVE INFRASTRUCTURE" />}
 
-      {data && (
+      {data && providers && (
         <>
-          <div className="space-y-1 border border-mathua-border bg-mathua-surface p-3">
-            <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-              Generated {data.generated_at} UTC
-            </p>
+          <div className="space-y-1 border border-mathua-border bg-mathua-surface p-4">
             <p className="font-mono text-[11px] leading-5 text-mathua-secondary">{data.notes.scope}</p>
             <p className="font-mono text-[11px] leading-5 text-mathua-secondary">{data.notes.not_billing}</p>
             <p className="font-mono text-[11px] leading-5 text-mathua-secondary">{data.notes.credentials}</p>
           </div>
+
+          <section aria-labelledby="live-overview-heading" className="space-y-4">
+            <div>
+              <h2 id="live-overview-heading" className="font-serif text-xl text-mathua-primary">
+                Provider health
+              </h2>
+              <p className="mt-1 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+                Live provider APIs, not imported billing
+              </p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+              <MetricCard
+                label="Provider coverage"
+                value={`${availableProviders} / 3`}
+                hint={`${configuredProviders} configured with server-side credentials`}
+              />
+              <MetricCard
+                label="Fly fleet"
+                value={providers.fly.configured ? `${count(providers.fly.apps_summary.started)} running` : 'Not configured'}
+                hint={
+                  providers.fly.configured
+                    ? `${count(providers.fly.apps_summary.total)} machines across ${listOrNone(providers.fly.apps_summary.regions)}`
+                    : 'MATHUA_LIVE_FLY_TOKEN is not set'
+                }
+              />
+              <MetricCard
+                label="Neon endpoints"
+                value={providers.neon.configured ? `${count(providers.neon.summary.active)} active` : 'Not configured'}
+                hint={
+                  providers.neon.configured
+                    ? `${count(providers.neon.summary.total)} total, ${count(providers.neon.summary.suspended)} suspended`
+                    : 'Neon inventory credentials are not set'
+                }
+              />
+              <MetricCard
+                label="Upstash Redis"
+                value={providers.upstash.configured ? (providers.upstash.available ? 'Online' : 'Needs attention') : 'Not configured'}
+                hint={providers.upstash.configured ? 'Read-only database metadata' : 'Upstash inventory credentials are not set'}
+              />
+            </div>
+            <div className="grid gap-3 md:grid-cols-3">
+              <ProviderSummaryCard
+                provider="Fly machines"
+                configured={providers.fly.configured}
+                available={providers.fly.available}
+                detail={
+                  providers.fly.configured
+                    ? `${count(providers.fly.apps.length)} app inventory responses, release ${listOrNone(providers.fly.apps_summary.release_versions)}`
+                    : 'Not connected to the Fly Machines API.'
+                }
+              />
+              <ProviderSummaryCard
+                provider="Neon Postgres"
+                configured={providers.neon.configured}
+                available={providers.neon.available}
+                detail={
+                  providers.neon.configured
+                    ? `${count(providers.neon.summary.total)} endpoints, ${cuRange(providers.neon.summary.min_cu, providers.neon.summary.max_cu)} configured`
+                    : 'Not connected to the Neon API.'
+                }
+              />
+              <ProviderSummaryCard
+                provider="Upstash Redis"
+                configured={providers.upstash.configured}
+                available={providers.upstash.available}
+                detail={
+                  providers.upstash.configured
+                    ? providers.upstash.database
+                      ? 'Database metadata is reported and available.'
+                      : 'No database metadata reported.'
+                    : 'Not connected to the Upstash Developer API.'
+                }
+              />
+            </div>
+            {(providers.fly.configured || providers.neon.configured) && (
+              <div className="grid gap-4 lg:grid-cols-2">
+                <FleetChart fly={providers.fly} />
+                <NeonChart neon={providers.neon} />
+              </div>
+            )}
+          </section>
 
           <section aria-labelledby="live-infrastructure-heading" className="space-y-4">
             <div>
@@ -420,9 +647,9 @@ export default function AdminLiveInfrastructure() {
               </p>
             </div>
             <div className="space-y-4">
-              <FlyCard fly={data.providers.fly} />
-              <NeonCard neon={data.providers.neon} />
-              <UpstashCard upstash={data.providers.upstash} />
+              <FlyCard fly={providers.fly} />
+              <NeonCard neon={providers.neon} />
+              <UpstashCard upstash={providers.upstash} />
             </div>
           </section>
         </>
