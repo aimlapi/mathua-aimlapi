@@ -176,9 +176,10 @@ compatibility and adds `cost.budget_tracking`:
   zero when within budget.
 - `calendar_month`, `month_start`, `month_end`, `days_in_month`,
   `days_elapsed`, `days_remaining` and `calendar_progress_percent`: the current
-  UTC month and day-based pacing. The Finance costs page compares the projected
-  budget percentage with calendar progress and labels the result as an estimate
-  comparison, not actual invoices.
+  UTC month and day-based progress. The Finance costs page labels the budget
+  comparison as a projected full-month run rate against the full monthly
+  budget, not month-to-date spend or actual invoices; calendar progress is
+  shown separately as a reference.
 - `imported_records_current_month`: the sum and count of imported provider
   billing records whose periods fall fully inside the current UTC month. It is
   labelled as imported records only rather than complete provider spend. It
@@ -190,11 +191,13 @@ into actual provider bills, the budget estimate or the current-month imported
 records sum.
 
 Owner actions: set `MATHUA_MONTHLY_BUDGET_USD` to a value approved by the owner
-when budget tracking is required. Import provider invoices or billing records
-through `POST /api/admin/infrastructure/billing` for actual provider-reported
-amounts, and import provider usage samples for usage that the rate-card
-estimate cannot measure. Budget pacing warnings never replace provider spending
-alerts or the provider dashboard.
+when budget tracking is required. The owner set the production value to `100`
+on 2026-12-20, so the production budget card is configured at USD 100 per
+month. Import provider invoices or billing records through
+`POST /api/admin/infrastructure/billing` for actual provider-reported amounts,
+and import provider usage samples for usage that the rate-card estimate cannot
+measure. Budget tracking never replaces provider spending alerts or the
+provider dashboard.
 
 ### Live provider status
 
@@ -516,13 +519,21 @@ cost estimation, storage and cost report endpoints and deployment ceilings.
 Load tests run only against staging. Record requests per second, p50, p95 and
 p99 latency, error rate, Neon compute and connections, memory and estimated
 cost per test. `docs/capacity-plan.md` records a staging measurement at 100,000
-simulated users using 16 web replicas and 16 Neon compute units. Production is
-configured with a 16-web-machine on-demand ceiling and the current `0.25` to
-`8` Neon CU max with minimum 1 web machine. The staging measurement ran all 16
-machines and fixed 16 CU rather than a cold simultaneous wake-up, and
+simulated users using 16 web replicas and 16 Neon compute units when all
+machines were already active. Production is configured with a 16-web-machine
+on-demand ceiling and the current `0.25` to `8` Neon CU max with minimum 1 web
+machine. Three cold-start on-demand staging tests on 2026-12-20 stopped all web
+machines first. The first two runs exposed anchor persistence loss and 409
+failures, the anchor flusher was fixed to retry failed batches, and the
+Postgres merge was batched so a 100-row chunk uses a fixed number of
+statements. The third run on release v811 had zero HTTP 409 answers and 199,836
+of 199,958 answer requests succeeded, but only three web replicas woke under
+that traffic, guest creation returned 21 HTTP 500s and answers had 122
+transport failures. The staging measurement also ran fixed 16 CU, and
 production cannot set a `0.25` minimum with a 16 CU maximum on the Launch plan.
-Production therefore still does not claim that capacity until a controlled
-on-demand cold-start load test is recorded with an approved Neon configuration.
+Production therefore still does not claim 100,000-user capacity until a
+controlled on-demand cold-start test verifies all 16 replicas and records the
+remaining wake-up and transport errors.
 
 ## Rollout and rollback
 
@@ -566,10 +577,10 @@ Rollback:
   suspension disabled; Neon emails org admins at 80% and 100%.
 - Fly organization spend alerts are configured at `$50/month`, with warning
   emails at 90% and 100%; it is a notification only and does not cap resources.
-- No monthly budget value is configured in application secrets unless the owner
-  sets `MATHUA_MONTHLY_BUDGET_USD`. The budget card reports `not_configured`
-  until then. The budget comparison uses the estimated monthly run rate and is
-  not a provider invoice.
+- The owner set `MATHUA_MONTHLY_BUDGET_USD=100` in production on 2026-12-20.
+  The budget card reports the projected full-month run rate against that
+  monthly budget; this is not month-to-date spend or a provider invoice. An
+  unset or zero value still reports `not_configured`.
 - Revenue reconciliation warnings describe stored rows only. A subscription
   without a recorded payment may need `mathua admin reconcile-paddle-transactions`
   or a webhook check. Unpaid ready and draft Paddle checkouts remain in the
@@ -596,11 +607,15 @@ Rollback:
 - Fly autostop is observed in production with one web machine stopped while the
   other serves traffic. Staging manual-stop autostart was measured at 7.88
   seconds. Production now has 16 web machines configured as an on-demand
-  ceiling with minimum 1 running; controlled simultaneous wake-up and load
-  behavior for all 16 still needs measurement before claiming 100,000-user
-  capacity. Neon remains `0.25` to `8` CU max on the Launch plan, below the 16
-  CU measured staging ceiling. A $50 organization spend alert is
-  notification-only and does not cap scale-out cost.
+  ceiling with minimum 1 running. Three controlled cold-start tests on staging
+  on 2026-12-20 woke only 3-4 web replicas under the offered traffic, and the
+  third run on release v811 completed 199,836 of 199,958 answers with zero 409
+  failures but 122 transport failures and 21 guest HTTP 500s during wake-up.
+  All 16 replicas starting together and the remaining wake-up errors still
+  need measurement before claiming 100,000-user capacity. Neon remains `0.25`
+  to `8` CU max on the Launch plan, below the 16 CU measured staging ceiling.
+  A $50 organization spend alert is notification-only and does not cap
+  scale-out cost.
 - Shared abuse counters and slow-request leases add one Redis operation per
   refused request and two per slow request (acquire and release) when shared
   Redis is configured. A Redis outage falls back to per-replica local guards
