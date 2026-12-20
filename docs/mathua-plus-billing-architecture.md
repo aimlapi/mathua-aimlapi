@@ -3,8 +3,9 @@
 Status as of 2026-12-19: provider-independent foundation implemented, with a
 Paddle adapter that supports sandbox and production. Paddle production checkout
 is live with one active product. The signed manual webhook remains for tests and
-operator-simulated state. Paddle merchant onboarding is live; final legal wording,
-tax and merchant-of-record confirmation, Nigerian payout terms and the
+operator-simulated state. Paddle merchant onboarding is live. The owner approved
+the public billing policy package on 2026-12-20; formal legal review, tax and
+merchant-of-record confirmation, Nigerian payout terms and the
 support/refund/chargeback runbook remain pending.
 
 ## Boundary
@@ -204,7 +205,7 @@ adapter.
 - Automatic dunning beyond Paddle's own retries and emails.
 - Proration and plan changes.
 - Regional pricing or purchasing-power discounts.
-- Final Terms, Privacy and Refund legal wording approved by owner and counsel.
+- Formal legal review of the owner-approved Terms, Privacy and Refund policy.
 - Written tax, merchant-of-record, Nigerian payout and support/refund/chargeback
   confirmation.
 - Per-user cost allocation.

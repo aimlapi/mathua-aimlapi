@@ -184,9 +184,10 @@ curriculum. See `docs/mathua-plus-provenance.md`.
   USD 10 and annual USD 84. The adapter supports sandbox and production;
   `checkout_available` and `prices_approved` are computed from configuration
   and environment.
-- Final Terms, Privacy and Refund legal wording awaits owner and counsel.
-  Tax, merchant-of-record terms, Nigerian payout confirmation and the
-  support/refund/chargeback runbook are pending written confirmation.
+- Formal legal review of the owner-approved Terms, Privacy and Refund policy,
+  published on 2026-12-20. Tax, merchant-of-record terms, Nigerian payout
+  confirmation and the support/refund/chargeback runbook remain pending written
+  confirmation.
 - Reconciliation is an operator command,
   `mathua admin reconcile-paddle-transactions [--apply]`, dry-run by default;
   there is no automatic scheduled reconciliation job. Provider-paid revenue in

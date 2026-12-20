@@ -16,27 +16,29 @@ export default function RefundPolicyPage() {
     <>
       <Header />
       <main className="mx-auto w-full max-w-2xl px-4 pb-24 pt-24 sm:px-6">
-        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-mathua-muted">Draft policy, pending owner and counsel review</p>
+        <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-mathua-muted">Owner-approved policy, published 20 December 2026</p>
         <h1 className="mt-2 font-sans text-3xl text-mathua-primary">Refund and cancellation</h1>
         <p className={p}>
-          This policy applies to Mathua Plus subscriptions bought through Paddle. Mathua Plus
-          checkout is live; final legal wording awaits owner and counsel approval.
+          This policy applies to Mathua Plus subscriptions bought through Paddle. The Mathua owner
+          approved it for the live service on 20 December 2026; formal legal review remains
+          pending.
         </p>
 
         <h2 className={h2}>Cancellation</h2>
         <p className={p}>
-          You may cancel in Settings at any time. Access continues until the paid-through date.
-          Cancellation does not shorten the period you already paid for and does not delete your
-          learning history.
+          You may cancel in Settings at any time or use the Paddle billing portal in Settings to
+          update a payment method and view invoices. Access continues until the paid-through
+          date. Cancellation does not shorten the period you already paid for and does not
+          delete your learning history.
         </p>
 
         <h2 className={h2}>Refunds</h2>
         <p className={p}>
-          Under the proposed policy, Mathua reviews a refund request for a first subscription
-          charge made within 14 days if the Plus features were not substantially used. Renewal
-          charges, partial periods and accounts closed for abuse are not automatically refundable.
-          Paddle processes an approved refund to the original payment method. An approved refund
-          ends Plus access when it is recorded.
+          Mathua reviews a refund request for a first subscription charge made within 14 days if
+          the Plus features were not substantially used. Renewal charges, partial periods and
+          accounts closed for abuse are not automatically refundable. Paddle processes an
+          approved refund to the original payment method. An approved refund ends Plus access
+          when it is recorded.
         </p>
 
         <h2 className={h2}>Chargebacks</h2>
