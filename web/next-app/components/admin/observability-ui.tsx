@@ -214,7 +214,7 @@ export function ChartPanel({
 
 export function ChartEmpty({ children }: { children: ReactNode }) {
   return (
-    <div className="flex min-h-[190px] items-center justify-center border border-dashed border-mathua-border bg-mathua-surface-elevated/30 p-5 text-center">
+    <div className="flex min-h-[190px] items-center justify-center border border-dashed border-mathua-border bg-mathua-surface-elevated p-5 text-center">
       <p className="max-w-sm font-mono text-[11px] leading-5 text-mathua-muted">{children}</p>
     </div>
   )

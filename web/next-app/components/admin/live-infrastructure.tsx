@@ -183,7 +183,7 @@ function EndpointRangeBar({ min, max, ceiling }: { min: number; max: number; cei
         <span className="text-mathua-primary tabular-nums">{cuRange(min, max)}</span>
       </div>
       <div className="relative mt-1.5 h-2 w-full overflow-hidden border border-mathua-border bg-mathua-bg">
-        <div className="absolute top-0 h-full bg-mathua-blue/20" style={{ left: `${minPct}%`, width: `${Math.max(2, maxPct - minPct)}%` }} />
+        <div className="absolute top-0 h-full bg-mathua-blue-faint" style={{ left: `${minPct}%`, width: `${Math.max(2, maxPct - minPct)}%` }} />
         <div className="absolute top-0 h-full w-0.5 bg-mathua-blue" style={{ left: `${minPct}%` }} />
         <div className="absolute top-0 h-full w-0.5 bg-mathua-blue" style={{ left: `${Math.max(0, maxPct - 0.5)}%` }} />
       </div>

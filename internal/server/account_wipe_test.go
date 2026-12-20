@@ -119,7 +119,12 @@ func TestAccountReset_WipesLearningRecord(t *testing.T) {
 }
 
 func runAccountResetWipe(t *testing.T, store storage.Repository, mux *http.ServeMux) {
-	sfx := fmt.Sprintf("%d", time.Now().UnixNano()%100000000)
+	sfx := time.Now().UnixNano() % 100000000
+	username := fmt.Sprintf("wipe%d", sfx)
+	for auth.ValidateUsername(username) != nil {
+		sfx++
+		username = fmt.Sprintf("wipe%d", sfx)
+	}
 	authSvc := auth.New(store)
 
 	post := func(token, body string) *httptest.ResponseRecorder {
@@ -133,7 +138,7 @@ func runAccountResetWipe(t *testing.T, store storage.Repository, mux *http.Serve
 	}
 
 	// --- Account holder -----------------------------------------------------
-	token, st, err := authSvc.Signup("Resetter", "resetter"+sfx, "Engine!n1")
+	token, st, err := authSvc.Signup("Reset Learner", username, "Engine!n1")
 	if err != nil || token == "" {
 		t.Fatalf("signup: %v", err)
 	}
@@ -166,10 +171,10 @@ func runAccountResetWipe(t *testing.T, store storage.Repository, mux *http.Serve
 		t.Errorf("learning record survives reset: %+v", p)
 	}
 	// The account itself must survive, credentials intact.
-	if p := probeWipeState(t, store, st.ID); p.Name != "Resetter" {
+	if p := probeWipeState(t, store, st.ID); p.Name != "Reset Learner" {
 		t.Errorf("account must survive reset: %+v", p)
 	}
-	if _, _, err := authSvc.Login("resetter"+sfx, "Engine!n1"); err != nil {
+	if _, _, err := authSvc.Login(username, "Engine!n1"); err != nil {
 		t.Errorf("password must survive reset so the learner can sign back in: %v", err)
 	}
 	// Retry-safe.

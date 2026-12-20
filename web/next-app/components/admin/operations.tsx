@@ -317,7 +317,7 @@ export default function AdminOperations() {
                 ) : (
                   <div className="grid gap-3 md:grid-cols-2">
                     {attention.map((item) => (
-                      <div key={item.title} className="flex items-start gap-3 border border-mathua-border bg-mathua-surface-elevated/40 p-3">
+                      <div key={item.title} className="flex items-start gap-3 border border-mathua-border bg-mathua-surface-elevated p-3">
                         <span className={`mt-1 h-2 w-2 shrink-0 ${item.tone === 'bad' ? 'bg-mathua-red' : item.tone === 'warn' ? 'bg-mathua-orange' : 'bg-mathua-blue'}`} aria-hidden="true" />
                         <div>
                           <p className="font-mono text-[11px] text-mathua-primary">{item.title}</p>
