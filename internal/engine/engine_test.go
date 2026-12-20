@@ -1,6 +1,7 @@
 package engine
 
 import (
+	"context"
 	"errors"
 	"fmt"
 	"math"
@@ -1307,6 +1308,106 @@ func TestEngine_StudyAnchor_CrossReplicaMergeAndRead(t *testing.T) {
 		if got, ok := q.engine.studyAnchorFor(st.ID, "a", q.text); !ok || got.Answer != q.answer {
 			t.Errorf("anchor %s = %+v ok=%v, want answer %s", q.text, got, ok, q.answer)
 		}
+	}
+}
+
+type flakyMergeRepository struct {
+	storage.Repository
+	mu       sync.Mutex
+	failNext int
+	calls    int
+}
+
+func (r *flakyMergeRepository) MergeServerSessions(ctx context.Context, updates []storage.ServerSessionMerge) ([]string, error) {
+	r.mu.Lock()
+	r.calls++
+	fail := r.failNext > 0
+	if fail {
+		r.failNext--
+	}
+	r.mu.Unlock()
+	if fail {
+		return nil, errors.New("forced merge failure")
+	}
+	merger, ok := r.Repository.(storage.ServerSessionMerger)
+	if !ok {
+		return nil, errors.New("underlying repository lacks ServerSessionMerger")
+	}
+	return merger.MergeServerSessions(ctx, updates)
+}
+
+func TestEngine_StudyAnchorFlushRetriesAfterMergeFailure(t *testing.T) {
+	e := testEngine(t)
+	st, _ := e.CreateStudent("anchor_retry")
+	flaky := &flakyMergeRepository{Repository: e.repo, failNext: 1}
+	e.repo = flaky
+	key := st.ID + "|a"
+	exp := time.Now().UTC().Add(studyAnchorTTL).Format(time.RFC3339)
+
+	e.enqueueAnchorWrite(key, map[string]Anchor{"Q1": {Answer: "11", Explanation: "first"}}, exp)
+	e.flushAnchorWrites()
+
+	e.anchorWriteMu.Lock()
+	pending, kept := e.anchorWritePending[key]
+	retryAt := e.anchorWriteRetryAt
+	e.anchorWriteMu.Unlock()
+	if !kept || len(pending.anchors) != 1 || pending.anchors["Q1"].Answer != "11" {
+		t.Fatalf("failed batch was dropped: pending=%+v kept=%v", pending, kept)
+	}
+	if retryAt.IsZero() {
+		t.Fatal("failed flush did not schedule a retry delay")
+	}
+
+	// A newer serve for the same learner must survive alongside the failed batch.
+	e.enqueueAnchorWrite(key, map[string]Anchor{"Q2": {Answer: "22", Explanation: "second"}}, exp)
+	e.anchorWriteMu.Lock()
+	e.anchorWriteRetryAt = time.Time{}
+	e.anchorWriteMu.Unlock()
+	e.flushAnchorWrites()
+
+	if flaky.calls != 2 {
+		t.Fatalf("merge calls = %d, want 2", flaky.calls)
+	}
+	raw, _, found, err := e.repo.GetServerSession(serverSessionStudyExpected, key)
+	if err != nil || !found {
+		t.Fatalf("durable row missing after retry: found=%v err=%v", found, err)
+	}
+	decoded := decodeStudyAnchor(raw)
+	if decoded["Q1"].Answer != "11" || decoded["Q2"].Answer != "22" {
+		t.Fatalf("durable anchors = %+v", decoded)
+	}
+	other := New(e.repo, e.dag, e.registry, nil, nil)
+	for question, answer := range map[string]string{"Q1": "11", "Q2": "22"} {
+		got, ok := other.studyAnchorFor(st.ID, "a", question)
+		if !ok || got.Answer != answer {
+			t.Errorf("replica anchor %s = %+v ok=%v, want %s", question, got, ok, answer)
+		}
+	}
+}
+
+func TestEngine_StudyAnchorFlushFailureAfterResetDoesNotRequeue(t *testing.T) {
+	e := testEngine(t)
+	st, _ := e.CreateStudent("anchor_retry_reset")
+	flaky := &flakyMergeRepository{Repository: e.repo, failNext: 1}
+	e.repo = flaky
+	key := st.ID + "|a"
+	exp := time.Now().UTC().Add(studyAnchorTTL).Format(time.RFC3339)
+
+	e.enqueueAnchorWrite(key, map[string]Anchor{"Q1": {Answer: "11"}}, exp)
+	e.flushAnchorWrites()
+	e.mu.Lock()
+	e.resetGen[st.ID]++
+	e.mu.Unlock()
+	e.anchorWriteMu.Lock()
+	e.anchorWriteRetryAt = time.Time{}
+	e.anchorWriteMu.Unlock()
+	e.flushAnchorWrites()
+
+	if _, kept := e.anchorWritePending[key]; kept {
+		t.Fatal("wiped learner's failed anchor was requeued")
+	}
+	if _, _, found, _ := e.repo.GetServerSession(serverSessionStudyExpected, key); found {
+		t.Fatal("wiped learner's anchor reached the durable row")
 	}
 }
 
