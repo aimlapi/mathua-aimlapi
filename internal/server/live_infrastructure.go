@@ -229,6 +229,7 @@ type adminLiveInfrastructureResponse struct {
 	GeneratedAt string                           `json:"generated_at"`
 	Notes       map[string]string                `json:"notes"`
 	Providers   adminLiveInfrastructureProviders `json:"providers"`
+	History     adminInfrastructureHistory       `json:"history"`
 }
 
 type adminLiveInfrastructureProviders struct {
@@ -1018,9 +1019,11 @@ func (s *Server) handleAdminInfrastructureLive(w http.ResponseWriter, r *http.Re
 	defer cancel()
 	cfg := loadLiveInfrastructureConfig()
 	providers := fetchLiveInfrastructureProviders(ctx, cfg, deps)
+	now := time.Now().UTC()
 	writeJSON(w, adminLiveInfrastructureResponse{
-		GeneratedAt: time.Now().UTC().Format(time.RFC3339),
+		GeneratedAt: now.Format(time.RFC3339),
 		Notes:       liveInfrastructureNotes(),
 		Providers:   providers,
+		History:     s.liveInfrastructureHistory(ctx, now),
 	})
 }

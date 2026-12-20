@@ -3664,6 +3664,33 @@ const AdminLiveUpstashDatabaseSchema = z.object({
 	prod_pack_enabled: z.boolean().nullable(),
 })
 
+const AdminInfrastructureHistoryPointSchema = z.object({
+	t: z.string(),
+	fly_configured: z.boolean(),
+	fly_available: z.boolean(),
+	fly_total: z.number(),
+	fly_started: z.number(),
+	fly_stopped: z.number(),
+	fly_other: z.number(),
+	fly_web_started: z.number(),
+	fly_worker_started: z.number(),
+	fly_sympy_started: z.number(),
+	neon_configured: z.boolean(),
+	neon_available: z.boolean(),
+	neon_total: z.number(),
+	neon_active: z.number(),
+	neon_suspended: z.number(),
+	neon_other: z.number(),
+	upstash_configured: z.boolean(),
+	upstash_available: z.boolean(),
+	upstash_active: z.boolean(),
+})
+
+const AdminInfrastructureHistorySchema = z.object({
+	day: z.array(AdminInfrastructureHistoryPointSchema).default([]),
+	week: z.array(AdminInfrastructureHistoryPointSchema).default([]),
+})
+
 export const AdminLiveInfrastructureSchema = z.object({
 	generated_at: z.string(),
 	notes: z.object({
@@ -3693,6 +3720,7 @@ export const AdminLiveInfrastructureSchema = z.object({
 			database: AdminLiveUpstashDatabaseSchema.nullable(),
 		}),
 	}),
+	history: AdminInfrastructureHistorySchema.default({ day: [], week: [] }),
 })
 export type AdminLiveInfrastructure = z.infer<typeof AdminLiveInfrastructureSchema>
 
@@ -3712,6 +3740,42 @@ const AdminOperationsDatabaseSectionSchema = z.object({
 	source: z.string(),
 	available: z.boolean(),
 	error: z.string().optional(),
+})
+
+const AdminOperationsHistoryPointSchema = z.object({
+	t: z.string(),
+	replicas: z.number(),
+	goroutines: z.number(),
+	heap_alloc_bytes: z.number(),
+	heap_inuse_bytes: z.number(),
+	cache_hits: z.number(),
+	cache_misses: z.number(),
+	cache_errors: z.number(),
+	cache_hit_permille: z.number(),
+	rate_limit_rejected: z.number(),
+	load_shed_rejected: z.number(),
+	sympy_graded: z.number(),
+	sympy_unavailable: z.number(),
+	db_open: z.number(),
+	db_in_use: z.number(),
+	db_idle: z.number(),
+	db_max_open: z.number(),
+	db_wait_count: z.number(),
+	outbox_pending: z.number(),
+	outbox_retrying: z.number(),
+	outbox_completed: z.number(),
+	jobs_queued: z.number(),
+	jobs_running: z.number(),
+	jobs_succeeded: z.number(),
+	jobs_dead: z.number(),
+})
+
+const AdminOperationsHistorySchema = z.object({
+	start_at: z.string().default(''),
+	end_at: z.string().default(''),
+	one_hour: z.array(AdminOperationsHistoryPointSchema).default([]),
+	six_hours: z.array(AdminOperationsHistoryPointSchema).default([]),
+	day: z.array(AdminOperationsHistoryPointSchema).default([]),
 })
 
 export const AdminOperationsSchema = z.object({
@@ -3845,6 +3909,7 @@ export const AdminOperationsSchema = z.object({
 		monthly_budget_usd: z.number(),
 		note: z.string(),
 	}),
+	history: AdminOperationsHistorySchema.default({ start_at: '', end_at: '', one_hour: [], six_hours: [], day: [] }),
 })
 
 export type AdminOperations = z.infer<typeof AdminOperationsSchema>

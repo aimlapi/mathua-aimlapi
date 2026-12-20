@@ -864,6 +864,62 @@ func main() {
 		}
 	}
 	srv := server.New(eng, repo, authSvc, opts...)
+	historyCtx, historyCancel := context.WithCancel(context.Background())
+	var historyWG sync.WaitGroup
+	if runWeb {
+		historyWG.Add(1)
+		go func() {
+			defer historyWG.Done()
+			sample := func() {
+				if err := srv.SampleOperationsProcess(historyCtx); err != nil && historyCtx.Err() == nil {
+					log.Printf("operations history: process sample: %v", err)
+				}
+			}
+			sample()
+			ticker := time.NewTicker(time.Minute)
+			defer ticker.Stop()
+			for {
+				select {
+				case <-historyCtx.Done():
+					return
+				case <-ticker.C:
+					sample()
+				}
+			}
+		}()
+	}
+	if runWorker {
+		historyWG.Add(1)
+		go func() {
+			defer historyWG.Done()
+			sampleDB := func() {
+				if err := srv.SampleOperationsDatabase(historyCtx); err != nil && historyCtx.Err() == nil {
+					log.Printf("operations history: database sample: %v", err)
+				}
+			}
+			sampleInfra := func() {
+				if err := srv.SampleLiveInfrastructure(historyCtx); err != nil && historyCtx.Err() == nil {
+					log.Printf("operations history: infrastructure sample: %v", err)
+				}
+			}
+			sampleDB()
+			sampleInfra()
+			minute := time.NewTicker(time.Minute)
+			defer minute.Stop()
+			infra := time.NewTicker(15 * time.Minute)
+			defer infra.Stop()
+			for {
+				select {
+				case <-historyCtx.Done():
+					return
+				case <-minute.C:
+					sampleDB()
+				case <-infra.C:
+					sampleInfra()
+				}
+			}
+		}()
+	}
 	mux := http.NewServeMux()
 	srv.Register(mux)
 	if info, err := os.Stat("web/next-app/out"); err == nil && info.IsDir() {
@@ -1171,6 +1227,8 @@ func main() {
 		jobWorkerCancel()
 		jobWorkerWG.Wait()
 	}
+	historyCancel()
+	historyWG.Wait()
 	eng.Close()
 	fmt.Println("server stopped")
 }
