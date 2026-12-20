@@ -1,9 +1,11 @@
 package storage
 
 import (
+	"context"
 	"os"
 	"strings"
 	"testing"
+	"time"
 )
 
 func testPostgresMigrationStore(t *testing.T) *PostgresStore {
@@ -106,5 +108,38 @@ func TestPostgresMigrate_ConcurrentStartupSerialized(t *testing.T) {
 
 	if got := migrationVersionCount(t, seed, pgSchemaBaselineVersion); got != 1 {
 		t.Fatalf("baseline migration rows after concurrent startup = %d, want 1", got)
+	}
+}
+
+// A boot on an already-migrated database must not take the session advisory
+// lock. Through Neon's transaction-pooling endpoint, an unlock can land on a
+// different backend and leak the lock, blocking later replicas at startup.
+func TestPostgresMigrate_AlreadyAppliedSkipsSessionLock(t *testing.T) {
+	store := testPostgresMigrationStore(t)
+	ctx, cancel := context.WithTimeout(context.Background(), 10*time.Second)
+	defer cancel()
+	blocker, err := store.db.Conn(ctx)
+	if err != nil {
+		t.Fatalf("reserve blocker connection: %v", err)
+	}
+	defer blocker.Close()
+	if _, err := blocker.ExecContext(ctx, `SELECT pg_advisory_lock(hashtextextended($1, 0))`, pgMigrationLockKey); err != nil {
+		t.Fatalf("hold migration lock: %v", err)
+	}
+	defer func() {
+		unlockCtx, unlockCancel := context.WithTimeout(context.Background(), 5*time.Second)
+		defer unlockCancel()
+		_, _ = blocker.ExecContext(unlockCtx, `SELECT pg_advisory_unlock(hashtextextended($1, 0))`, pgMigrationLockKey)
+	}()
+
+	done := make(chan error, 1)
+	go func() { done <- store.Migrate() }()
+	select {
+	case err := <-done:
+		if err != nil {
+			t.Fatalf("Migrate on applied database: %v", err)
+		}
+	case <-time.After(3 * time.Second):
+		t.Fatal("Migrate blocked on migration lock even though all migrations are applied")
 	}
 }
