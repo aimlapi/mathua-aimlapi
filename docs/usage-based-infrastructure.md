@@ -571,17 +571,32 @@ cost per test. `docs/capacity-plan.md` records a staging measurement at 100,000
 simulated users using 16 web replicas and 16 Neon compute units when all
 machines were already active. Production is configured with a 16-web-machine
 on-demand ceiling and the current `0.25` to `8` Neon CU max with minimum 1 web
-machine. Three cold-start on-demand staging tests on 2026-12-20 stopped all web
+machine. Six cold-start on-demand staging tests on 2026-12-20 stopped all web
 machines first. The first two runs exposed anchor persistence loss and 409
 failures. The anchor flusher was fixed to retry failed batches. The Postgres
 merge was batched so a 100-row chunk uses a fixed number of statements. The third run on release v811 had zero HTTP 409 answers and 199,836
 of 199,958 answer requests succeeded, but only three web replicas woke under
 that traffic, guest creation returned 21 HTTP 500s and answers had 122
-transport failures. The staging measurement also ran fixed 16 CU, and
+transport failures. The fourth run on release v816 raised concurrency to
+1,000 guest creations, 1,500 practice prefetches and 5,000 answers. Nine web
+replicas woke and all 100,000 guests were created, but 139,443 of 199,848
+answer requests returned HTTP 500 `failed to submit study answer`, wave 1
+completed zero answers, and 87 HTTP 409s and transport errors also occurred.
+The fifth run aborted during guest creation with 100,000 HTTP 500s. Server logs
+reported `could not extend file because project size limit (3072 MB) has been
+exceeded (SQLSTATE 53100)`: staging had accumulated 3,049 MB of load-test data
+and the Neon project storage limit is shared with the production branch. Only
+staging was truncated, reducing it from 3,049 MB with 410,181 students and
+492,219 attempts to 13 MB with zero user rows; the production branch held
+1,531 MB, stayed untouched and showed no matching errors. The sixth run on the
+cleaned staging branch succeeded on 183,568 of 199,000 answers with all HTTP
+responses 200, zero answer HTTP 500s and zero HTTP 409s, but had 15,432 answer
+transport failures, 79 guest HTTP 500s, 421 practice deadline failures and only
+six web replicas woke. The staging measurement also ran fixed 16 CU, and
 production cannot set a `0.25` minimum with a 16 CU maximum on the Launch plan.
 Production therefore still does not claim 100,000-user capacity until a
 controlled on-demand cold-start test verifies all 16 replicas and records the
-remaining wake-up and transport errors.
+remaining wake-up and transport errors without exceeding project storage.
 
 ## Rollout and rollback
 
@@ -655,15 +670,25 @@ Rollback:
 - Fly autostop is observed in production with one web machine stopped while the
   other serves traffic. Staging manual-stop autostart was measured at 7.88
   seconds. Production now has 16 web machines configured as an on-demand
-  ceiling with minimum 1 running. Three controlled cold-start tests on staging
-  on 2026-12-20 woke only 3-4 web replicas under the offered traffic, and the
+  ceiling with minimum 1 running. Six controlled cold-start tests on staging
+  on 2026-12-20 woke only 3-9 web replicas under the offered traffic. The
   third run on release v811 completed 199,836 of 199,958 answers with zero 409
   failures but 122 transport failures and 21 guest HTTP 500s during wake-up.
-  All 16 replicas starting together and the remaining wake-up errors still
-  need measurement before claiming 100,000-user capacity. Neon remains `0.25`
-  to `8` CU max on the Launch plan, below the 16 CU measured staging ceiling.
-  A $50 organization spend alert is notification-only and does not cap
-  scale-out cost.
+  The fourth run on v816 woke nine replicas but returned 139,443 answer HTTP
+  500s and zero wave 1 successes; the fifth run exposed the shared Neon
+  project storage limit when the staging branch reached 3,049 MB of test data
+  and writes failed with SQLSTATE 53100. The Neon Launch project storage limit
+  of 3,072 MB applies across both production and staging branches, so staging
+  load-test data must be truncated between runs; the production branch held
+  1,531 MB and stayed untouched with no matching errors. After staging-only
+  cleanup to 13 MB, the sixth run had zero answer HTTP 500s and zero HTTP 409s
+  with 183,568 of 199,000 answers succeeding, but still had 15,432 transport
+  failures, 79 guest HTTP 500s, 421 practice deadline failures and only six
+  replicas awake. All 16 replicas starting together and the remaining wake-up
+  and transport errors still need measurement before claiming 100,000-user
+  capacity. Neon remains `0.25` to `8` CU max on the Launch plan, below the
+  16 CU measured staging ceiling. A $50 organization spend alert is
+  notification-only and does not cap scale-out cost.
 - Shared abuse counters and slow-request leases add one Redis operation per
   refused request and two per slow request (acquire and release) when shared
   Redis is configured. A Redis outage falls back to per-replica local guards
