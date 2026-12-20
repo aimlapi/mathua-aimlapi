@@ -191,7 +191,7 @@ func runAccountResetWipe(t *testing.T, store storage.Repository, mux *http.Serve
 	}
 
 	// --- Guest --------------------------------------------------------------
-	gr := postGuest(t, mux, fmt.Sprintf(`{"student_id":"guest_%s"}`, sfx), "")
+	gr := postGuest(t, mux, fmt.Sprintf(`{"student_id":"guest_%d"}`, sfx), "")
 	var g struct {
 		Token     string `json:"token"`
 		StudentID string `json:"student_id"`
