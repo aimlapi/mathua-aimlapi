@@ -1522,11 +1522,19 @@ func (s *PostgresStore) ReadDBStats() (sql.DBStats, bool) {
 const (
 	pgSchemaBaselineVersion = 0
 	pgMigrationLockKey      = "mathua:postgres:migrations"
+	pgDataMigrationCount    = 9
 )
 
 func (s *PostgresStore) Migrate() error {
 	ctx, cancel := context.WithTimeout(context.Background(), 2*time.Minute)
 	defer cancel()
+	ready, err := pgMigrationsApplied(ctx, s.db)
+	if err != nil {
+		return err
+	}
+	if ready {
+		return nil
+	}
 	conn, err := s.db.Conn(ctx)
 	if err != nil {
 		return fmt.Errorf("acquire migration lock connection: %w", err)
@@ -1540,6 +1548,13 @@ func (s *PostgresStore) Migrate() error {
 		defer unlockCancel()
 		_, _ = conn.ExecContext(unlockCtx, `SELECT pg_advisory_unlock(hashtextextended($1, 0))`, pgMigrationLockKey)
 	}()
+	ready, err = pgMigrationsApplied(ctx, s.db)
+	if err != nil {
+		return err
+	}
+	if ready {
+		return nil
+	}
 	applied, err := pgSchemaBaselineApplied(ctx, s.db)
 	if err != nil {
 		return err
@@ -1556,6 +1571,22 @@ func (s *PostgresStore) Migrate() error {
 		}
 	}
 	return pgAuthMigrateData(s.db)
+}
+
+// pgMigrationsApplied is the lock-free startup path. Session advisory locks are
+// unreliable through a transaction-pooling endpoint because the unlock can land
+// on a different backend and leak the lock. Replicas that already have the
+// baseline and every versioned data migration must not take that lock at all.
+func pgMigrationsApplied(ctx context.Context, db *sql.DB) (bool, error) {
+	applied, err := pgSchemaBaselineApplied(ctx, db)
+	if err != nil || !applied {
+		return false, err
+	}
+	var count int
+	if err := db.QueryRowContext(ctx, `SELECT COUNT(*) FROM schema_migrations WHERE version BETWEEN 1 AND $1`, pgDataMigrationCount).Scan(&count); err != nil {
+		return false, fmt.Errorf("check data migrations: %w", err)
+	}
+	return count == pgDataMigrationCount, nil
 }
 
 // pgSchemaBaselineApplied reports whether this database already has the base
@@ -1903,7 +1934,10 @@ func pgAuthMigrateData(db *sql.DB) error {
 		9: {`UPDATE notification_preferences SET email_enabled = 1
 			WHERE email_enabled = 0 AND updated_at = created_at`},
 	}
-	for v := 1; v <= len(dataMigrations); v++ {
+	if len(dataMigrations) != pgDataMigrationCount {
+		return fmt.Errorf("data migration count = %d, want %d", len(dataMigrations), pgDataMigrationCount)
+	}
+	for v := 1; v <= pgDataMigrationCount; v++ {
 		if err := runOncePostgres(db, v, dataMigrations[v]); err != nil {
 			return err
 		}
