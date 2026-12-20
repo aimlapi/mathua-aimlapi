@@ -571,7 +571,7 @@ cost per test. `docs/capacity-plan.md` records a staging measurement at 100,000
 simulated users using 16 web replicas and 16 Neon compute units when all
 machines were already active. Production is configured with a 16-web-machine
 on-demand ceiling and the current `0.25` to `8` Neon CU max with minimum 1 web
-machine. Nine cold-start on-demand staging tests on 2026-12-20 stopped all web
+machine. Ten cold-start on-demand staging tests on 2026-12-20 stopped all web
 machines
 first. The first two runs exposed anchor persistence loss and 409 failures. The
 third run on release v811 fixed 409 answers but still had 122 transport
@@ -608,10 +608,35 @@ answers succeeded only 382,552 times out of 499,360 requests. Of those requests,
 Transport counters recorded 350,974 TCP dial attempts and 238,768 failures, and
 target dispatch lag reached p50 82.40 s. The
 staging measurement also ran fixed 16 CU, and production cannot set a `0.25`
-minimum with a 16 CU maximum on the Launch plan. Production therefore still does
-not claim 100,000-user capacity until a controlled on-demand cold-start test
-verifies all 16 replicas and records the remaining wake-up and transport errors
-without exceeding project storage.
+minimum with a 16 CU maximum on the Launch plan. The tenth run used a bounded
+HTTP/2 client pool with `-connections 256`, 950 concurrent requests and a 60 s
+request timeout, with all 16 web machines stopped before load. All 16 replicas
+started. Guest creation and practice prefetch each succeeded 100,000 of 100,000,
+and answer submissions succeeded 200,000 of 200,000 with HTTP 200 and zero HTTP
+500, 409, 503 or transport failures. All 400,000 responses used 290 TCP dial
+attempts with zero dial failures and no HTTP/1.1 fallback, removing the earlier
+local port exhaustion. Guest creation finished in 43.40 s (p50 190.41 ms, p99
+2,933.66 ms), practice prefetch in 25.43 s (p50 207.88 ms, p99 636.44 ms), and
+the two answer waves in 65.06 s at 3,074.31 answers/s with p50 279.49 ms, p95
+524.28 ms and p99 681.74 ms. Target dispatch lag was p50 14.27 s and p99 24.77 s
+because 950 workers bounded offered concurrency. This closes the controlled
+cold-transition gate without request errors. It is below the warm baseline
+throughput, so production still needs an approved sizing and monthly cost
+decision before claiming 100,000-user capacity. Staging was restored to one web
+machine, one worker, a 13 MB empty database and Neon `0.25-8` CU afterward.
+
+The eleventh cold run used the same bounded pool at the current production
+Neon `0.25-8` CU range. All 16 replicas started and all 100,000 guest creations
+and 100,000 practice prefetches succeeded. Answers succeeded 199,950 of 200,000
+with HTTP 200 and 50 returned recoverable HTTP 409 replies, at 1,798.75/s over
+111.16 s with p50 378.09 ms, p95 1,446.07 ms and p99 2,444.5 ms. All 400,000
+responses used 289 TCP dial attempts with zero failures. Recommendation awaiting
+owner approval: keep the 16-web on-demand ceiling and promote production Neon
+from `0.25-8` to `8-16` CU. The configured rate-card minimum would rise by about
+USD 679 per month to about USD 701 for Neon, with an estimated floor near USD
+846 per month and a continuous full-ceiling estimate near USD 2,536 per month
+before storage, AI and egress. Staying at `0.25-8` has an estimated floor near
+USD 167 and full ceiling near USD 1,836 per month. No production change was made.
 
 ## Rollout and rollback
 
@@ -622,9 +647,10 @@ Production rollout completed after staging measurement and owner approval:
 3. AI quota, upload quota, cost import and cost report routes were exercised.
 4. The deployment-default guard passed before the production release.
 
-Remaining staging work is concurrency scaling before production depends on
-tighter instance limits. Neon staging cold start and Fly staging autostart have
-both been measured and are recorded above.
+Remaining capacity work is the owner decision on the production Neon
+`8-16` CU sizing and monthly cost estimate before production depends on tighter
+instance limits. Neon staging cold start
+and Fly staging autostart have both been measured and are recorded above.
 
 Production restore drill on 2026-12-19: a temporary Neon branch was created
 from production, reached ready, matched production's public schema fingerprint
@@ -685,7 +711,7 @@ Rollback:
 - Fly autostop is observed in production with one web machine stopped while the
   other serves traffic. Staging manual-stop autostart was measured at 7.88
   seconds. Production now has 16 web machines configured as an on-demand
-  ceiling with minimum 1 running. Nine controlled cold-start tests on staging on 2026-12-20 woke only 3-14 web replicas under the offered traffic. The third run on release v811 completed 199,836 of 199,958 answers with zero 409 failures but 122 transport failures and 21 guest HTTP 500s during wake-up. The fourth and fifth runs hit the shared Neon project 3,072 MB storage limit after staging accumulated 3,049 MB and writes failed with SQLSTATE 53100. The Neon Launch project storage limit of 3,072 MB applies across both production and staging branches, so staging load-test data must be truncated between runs; the production branch held 1,531 MB and stayed untouched with no matching errors. After staging-only cleanup to 13 MB, the sixth run had zero answer HTTP 500s and zero HTTP 409s with 183,568 of 199,000 answers succeeding, but still had 15,432 transport failures, 79 guest HTTP 500s, 421 practice deadline failures and only six replicas awake. The seventh run on release v819 returned 76 HTTP 500s, 1,862 HTTP 503s and 123,904 total answer failures, with only 76,096 of 200,000 answers succeeding while Neon compute activation overlapped load and local generator ports were exhausted. PostgreSQL startup migrations now serialize baseline DDL once per database under a session advisory lock and a schema baseline version 0 marker, and release v820 deployed that fix. The eighth run on release v820 recorded zero answer HTTP 500s and zero HTTP 409s, with 159,932 of 200,000 answers succeeding, 5,073 HTTP 503s and 34,995 transport failures while only six web replicas woke; its transport counters recorded 365,005 HTTP/2 responses, 115,999 TCP dial attempts and 53,178 dial failures, exposing local connection churn and port exhaustion in the generator. The ninth run on release v820 used the corrected HTTP/1.1 transport and woke up to 14 web replicas, but answers succeeded only 382,552 times out of 499,360 requests, with 20,825 HTTP 503 responses, 95,983 requests producing no HTTP response and 350,974 TCP dial attempts (238,768 failures); target dispatch lag reached p50 82.40 s. All 16 replicas starting together and a clean harness run without local port exhaustion still need measurement before claiming 100,000-user capacity. Neon remains `0.25` to `8` CU max on the Launch plan, below the 16 CU measured staging ceiling. A $50 organization spend alert is notification-only and does not cap scale-out cost.
+  ceiling with minimum 1 running. Nine controlled cold-start tests on staging on 2026-12-20 woke only 3-14 web replicas under the offered traffic. The tenth run used a bounded HTTP/2 pool with `-connections 256` and 950 concurrent requests: all 16 replicas started, all 100,000 guest creations and 100,000 practice prefetches succeeded, and all 200,000 answers returned HTTP 200 with zero 500, 409, 503 or transport failures. All 400,000 responses used 290 TCP dial attempts with zero failures; guest creation took 43.40 s, practice prefetch 25.43 s, and answers ran at 3,074.31/s with p50 279.49 ms, p95 524.28 ms and p99 681.74 ms. The third run on release v811 completed 199,836 of 199,958 answers with zero 409 failures but 122 transport failures and 21 guest HTTP 500s during wake-up. The fourth and fifth runs hit the shared Neon project 3,072 MB storage limit after staging accumulated 3,049 MB and writes failed with SQLSTATE 53100. The Neon Launch project storage limit of 3,072 MB applies across both production and staging branches, so staging load-test data must be truncated between runs; the production branch held 1,531 MB and stayed untouched with no matching errors. After staging-only cleanup to 13 MB, the sixth run had zero answer HTTP 500s and zero HTTP 409s with 183,568 of 199,000 answers succeeding, but still had 15,432 transport failures, 79 guest HTTP 500s, 421 practice deadline failures and only six replicas awake. The seventh run on release v819 returned 76 HTTP 500s, 1,862 HTTP 503s and 123,904 total answer failures, with only 76,096 of 200,000 answers succeeding while Neon compute activation overlapped load and local generator ports were exhausted. PostgreSQL startup migrations now serialize baseline DDL once per database under a session advisory lock and a schema baseline version 0 marker, and release v820 deployed that fix. The eighth run on release v820 recorded zero answer HTTP 500s and zero HTTP 409s, with 159,932 of 200,000 answers succeeding, 5,073 HTTP 503s and 34,995 transport failures while only six web replicas woke; its transport counters recorded 365,005 HTTP/2 responses, 115,999 TCP dial attempts and 53,178 dial failures, exposing local connection churn and port exhaustion in the generator. The ninth run on release v820 used the corrected HTTP/1.1 transport and woke up to 14 web replicas, but answers succeeded only 382,552 times out of 499,360 requests, with 20,825 HTTP 503 responses, 95,983 requests producing no HTTP response and 350,974 TCP dial attempts (238,768 failures); target dispatch lag reached p50 82.40 s. The tenth run closed the all-16-replica clean cold-start gate but is below the warm baseline throughput; production still needs an owner-approved sizing and monthly cost decision before claiming 100,000-user capacity. Neon remains `0.25` to `8` CU max on the Launch plan, below the 16 CU measured staging ceiling. A $50 organization spend alert is notification-only and does not cap scale-out cost.
 - Shared abuse counters and slow-request leases add one Redis operation per
   refused request and two per slow request (acquire and release) when shared
   Redis is configured. A Redis outage falls back to per-replica local guards

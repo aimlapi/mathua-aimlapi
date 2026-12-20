@@ -3,7 +3,11 @@
 // waves while recording per-phase and per-wave latency, target lag, statuses
 // and sanitized error reasons. The -base-url host must contain "staging".
 //
-// Answers use HTTP/2 by default, as browsers do. -answer-concurrency 0
+// Answers use HTTP/2 by default, as browsers do. -connections caps the
+// client's TCP pool to the staging host, so the HTTP/2 transport multiplexes
+// requests across a bounded number of connections instead of opening thousands
+// and exhausting local ephemeral ports. Excess requests wait in the client
+// pool when every connection reaches its stream limit. -answer-concurrency 0
 // schedules each wave open-loop at its target time with no worker cap, so
 // on-demand replicas see the arrival concurrency the scenario actually offers
 // rather than the generator's closed-loop worker count.
@@ -361,6 +365,7 @@ func main() {
 	waveSpread := flag.Duration("wave-spread", 20*time.Second, "dispatch spread within each answer wave")
 	timeout := flag.Duration("timeout", 30*time.Second, "per-request HTTP timeout")
 	http1 := flag.Bool("http1", false, "force HTTP/1.1 connections instead of HTTP/2")
+	maxConns := flag.Int("connections", 32, "maximum TCP connections to the staging host")
 	outPath := flag.String("out", "", "optional JSON result path")
 	runID := flag.String("run-id", time.Now().UTC().Format("0102T150405"), "unique run id prefix for submission ids")
 	flag.Parse()
@@ -379,17 +384,17 @@ func main() {
 		fmt.Fprintf(os.Stderr, "refusing non-staging host %q\n", parsed.Host)
 		os.Exit(2)
 	}
-	if *users < 1 || *waves < 1 || *practiceCount < 1 || *practiceCount > 5 || *waves > *practiceCount || *createConc < 1 || *practiceConc < 1 || *answerConc < 0 {
+	if *users < 1 || *waves < 1 || *practiceCount < 1 || *practiceCount > 5 || *waves > *practiceCount || *createConc < 1 || *practiceConc < 1 || *answerConc < 0 || *maxConns < 1 {
 		fmt.Fprintln(os.Stderr, "invalid concurrency/count flags")
 		os.Exit(2)
 	}
 
-	transport := newCountingTransport(*http1)
+	transport := newCountingTransport(*http1, *maxConns)
 	transportByPhase := make(map[string]map[string]int64)
 	client := &http.Client{Transport: transport, Timeout: *timeout}
 	runStarted := time.Now().UTC()
-	fmt.Printf("study-wave starting base=%s users=%d practice_count=%d answer_conc=%d waves=%d interval=%s spread=%s run_id=%s\n",
-		base, *users, *practiceCount, *answerConc, *waves, *waveInterval, *waveSpread, *runID)
+	fmt.Printf("study-wave starting base=%s users=%d practice_count=%d answer_conc=%d connections=%d waves=%d interval=%s spread=%s run_id=%s\n",
+		base, *users, *practiceCount, *answerConc, *maxConns, *waves, *waveInterval, *waveSpread, *runID)
 
 	// Phase 1: create guests.
 	guestStats := newPhaseStats()
@@ -544,6 +549,7 @@ func main() {
 		"wave_interval":      waveInterval.String(),
 		"wave_spread":        waveSpread.String(),
 		"answer_concurrency": *answerConc,
+		"max_connections":    *maxConns,
 		"transport":          transport.summary(),
 		"transport_by_phase": transportByPhase,
 		"answer_mode": func() string {
@@ -607,13 +613,16 @@ type countingTransport struct {
 	metrics *transportMetrics
 }
 
-func newCountingTransport(http1 bool) *countingTransport {
+func newCountingTransport(http1 bool, maxConns int) *countingTransport {
+	if maxConns < 1 {
+		maxConns = 32
+	}
 	base := &http.Transport{}
 	if dt, ok := http.DefaultTransport.(*http.Transport); ok {
 		base = dt.Clone()
 	}
-	base.MaxConnsPerHost = 0
-	maxIdle, idleTimeout := 6000, 90*time.Second
+	base.MaxConnsPerHost = maxConns
+	maxIdle, idleTimeout := maxConns, 90*time.Second
 	base.ForceAttemptHTTP2 = !http1
 	if http1 {
 		base.ForceAttemptHTTP2 = false
@@ -624,7 +633,7 @@ func newCountingTransport(http1 bool) *countingTransport {
 		}
 		tlsConfig.NextProtos = []string{"http/1.1"}
 		base.TLSClientConfig = tlsConfig
-		maxIdle, idleTimeout = 30000, 10*time.Minute
+		idleTimeout = 10 * time.Minute
 	}
 	base.MaxIdleConns = maxIdle
 	base.MaxIdleConnsPerHost = maxIdle
