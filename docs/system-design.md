@@ -567,7 +567,7 @@ Mathua implements a compressed-covering + info-gain CAT to locate a student's kn
 
 ### Key Properties
 
-- **Covering-set + info-gain efficiency**: `2 × |cover|` probes, `≤ 45` total, vs `666` exhaustive; `80%` difficulty targeting via `engine.computeDifficulty` `engine.go:873`
+- **Covering-set + info-gain efficiency**: `2 × |cover|` probes, `≤ 45` total, vs `666` exhaustive; `80%` difficulty targeting via `engine.computeDifficulty` `engine.go:1111`
 - **Evidence propagation**: correct boosts prereqs, wrong penalizes postrequisites, finds frontier even with conflicting evidence
 - **Mastery + automaticity**: `fast` (`elapsed < timeThreshold`) distinguishes `PRACTICING` vs `LEARNING` placement
 - **Optimistic merge**: Retaking does not delete progress; `ApplyGoalResults` in `internal/engine/engine.go` merges with `Practicing/Learning` vs `Unseen`
