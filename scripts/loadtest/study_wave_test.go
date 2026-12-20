@@ -1,11 +1,13 @@
 package main
 
 import (
+	"crypto/tls"
 	"errors"
 	"io"
 	"net/http"
 	"net/http/httptest"
 	"strings"
+	"sync"
 	"testing"
 	"time"
 )
@@ -151,7 +153,7 @@ func TestCountingTransportCountsHTTPResponsesAndDials(t *testing.T) {
 		_, _ = w.Write([]byte("ok"))
 	}))
 	defer srv.Close()
-	rt := newCountingTransport(false)
+	rt := newCountingTransport(false, 4)
 	resp, err := (&http.Client{Transport: rt, Timeout: time.Second}).Get(srv.URL)
 	if err != nil {
 		t.Fatalf("GET: %v", err)
@@ -171,15 +173,18 @@ func TestCountingTransportCountsHTTPResponsesAndDials(t *testing.T) {
 }
 
 func TestNewCountingTransportHTTP1Mode(t *testing.T) {
-	rt := newCountingTransport(true)
+	rt := newCountingTransport(true, 16)
 	if rt.base.ForceAttemptHTTP2 {
 		t.Fatal("HTTP/1.1 mode left HTTP/2 enabled")
 	}
 	if rt.base.TLSNextProto == nil {
 		t.Fatal("HTTP/1.1 mode did not disable TLS next-proto protocols")
 	}
-	if rt.base.MaxIdleConnsPerHost != 30000 || rt.base.MaxIdleConns != 30000 {
-		t.Fatalf("idle connection pool = %d/%d, want 30000", rt.base.MaxIdleConns, rt.base.MaxIdleConnsPerHost)
+	if rt.base.MaxConnsPerHost != 16 {
+		t.Fatalf("MaxConnsPerHost = %d, want 16", rt.base.MaxConnsPerHost)
+	}
+	if rt.base.MaxIdleConnsPerHost != 16 || rt.base.MaxIdleConns != 16 {
+		t.Fatalf("idle connection pool = %d/%d, want 16", rt.base.MaxIdleConns, rt.base.MaxIdleConnsPerHost)
 	}
 	if rt.base.IdleConnTimeout != 10*time.Minute {
 		t.Fatalf("idle timeout = %s, want 10m", rt.base.IdleConnTimeout)
@@ -187,17 +192,67 @@ func TestNewCountingTransportHTTP1Mode(t *testing.T) {
 }
 
 func TestNewCountingTransportDefaultHTTP2Mode(t *testing.T) {
-	rt := newCountingTransport(false)
+	rt := newCountingTransport(false, 32)
 	if !rt.base.ForceAttemptHTTP2 {
 		t.Fatal("default mode did not enable HTTP/2")
 	}
-	if rt.base.MaxIdleConnsPerHost != 6000 || rt.base.IdleConnTimeout != 90*time.Second {
-		t.Fatalf("HTTP/2 pool = %d/%s, want 6000/90s", rt.base.MaxIdleConnsPerHost, rt.base.IdleConnTimeout)
+	if rt.base.MaxConnsPerHost != 32 {
+		t.Fatalf("MaxConnsPerHost = %d, want 32", rt.base.MaxConnsPerHost)
+	}
+	if rt.base.MaxIdleConnsPerHost != 32 || rt.base.IdleConnTimeout != 90*time.Second {
+		t.Fatalf("HTTP/2 pool = %d/%s, want 32/90s", rt.base.MaxIdleConnsPerHost, rt.base.IdleConnTimeout)
+	}
+	if rt.base.HTTP2 != nil && rt.base.HTTP2.StrictMaxConcurrentRequests {
+		t.Fatal("HTTP/2 mode must allow the bounded pool to add connections up to the cap")
+	}
+}
+
+func TestHTTP2TransportBoundsConnectionsUnderConcurrency(t *testing.T) {
+	srv := httptest.NewUnstartedServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		time.Sleep(10 * time.Millisecond)
+		_, _ = w.Write([]byte("ok"))
+	}))
+	srv.EnableHTTP2 = true
+	srv.StartTLS()
+	defer srv.Close()
+
+	rt := newCountingTransport(false, 2)
+	rt.base.TLSClientConfig = &tls.Config{InsecureSkipVerify: true}
+	client := &http.Client{Transport: rt, Timeout: 5 * time.Second}
+	var wg sync.WaitGroup
+	errs := make(chan error, 40)
+	for i := 0; i < 40; i++ {
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			resp, err := client.Get(srv.URL)
+			if err != nil {
+				errs <- err
+				return
+			}
+			_, _ = io.Copy(io.Discard, resp.Body)
+			_ = resp.Body.Close()
+			if resp.StatusCode != http.StatusOK {
+				errs <- errors.New(resp.Status)
+			}
+		}()
+	}
+	wg.Wait()
+	close(errs)
+	for err := range errs {
+		t.Fatalf("bounded HTTP/2 request failed: %v", err)
+	}
+	summary := rt.summary()
+	if summary["http2_responses"] != 40 {
+		t.Fatalf("http2_responses = %d, want 40", summary["http2_responses"])
+	}
+	if summary["tcp_dial_attempts"] > 2 {
+		t.Fatalf("tcp_dial_attempts = %d, want at most 2", summary["tcp_dial_attempts"])
 	}
 }
 
 func TestNewCountingTransportHTTP1OffersOnlyHTTP1ALPN(t *testing.T) {
-	rt := newCountingTransport(true)
+	rt := newCountingTransport(true, 8)
 	if rt.base.TLSClientConfig == nil {
 		t.Fatal("HTTP/1.1 mode has no TLS config")
 	}
