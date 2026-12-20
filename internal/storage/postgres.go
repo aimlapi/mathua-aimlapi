@@ -1535,25 +1535,24 @@ func (s *PostgresStore) Migrate() error {
 	if ready {
 		return nil
 	}
-	conn, err := s.db.Conn(ctx)
+	// Transaction-scoped advisory lock: the pooling endpoint pins one backend
+	// for the transaction, and a lost connection or failed migration releases
+	// the lock automatically. Session-scoped locks can leak through a
+	// transaction pooler when the unlock lands on another backend.
+	tx, err := s.db.BeginTx(ctx, nil)
 	if err != nil {
-		return fmt.Errorf("acquire migration lock connection: %w", err)
+		return fmt.Errorf("begin migration lock transaction: %w", err)
 	}
-	defer conn.Close()
-	if _, err := conn.ExecContext(ctx, `SELECT pg_advisory_lock(hashtextextended($1, 0))`, pgMigrationLockKey); err != nil {
+	defer tx.Rollback()
+	if _, err := tx.ExecContext(ctx, `SELECT pg_advisory_xact_lock(hashtextextended($1, 0))`, pgMigrationLockKey); err != nil {
 		return fmt.Errorf("acquire migration lock: %w", err)
 	}
-	defer func() {
-		unlockCtx, unlockCancel := context.WithTimeout(context.Background(), 5*time.Second)
-		defer unlockCancel()
-		_, _ = conn.ExecContext(unlockCtx, `SELECT pg_advisory_unlock(hashtextextended($1, 0))`, pgMigrationLockKey)
-	}()
 	ready, err = pgMigrationsApplied(ctx, s.db)
 	if err != nil {
 		return err
 	}
 	if ready {
-		return nil
+		return tx.Commit()
 	}
 	applied, err := pgSchemaBaselineApplied(ctx, s.db)
 	if err != nil {
@@ -1570,13 +1569,14 @@ func (s *PostgresStore) Migrate() error {
 			return fmt.Errorf("record schema baseline: %w", err)
 		}
 	}
-	return pgAuthMigrateData(s.db)
+	if err := pgAuthMigrateData(s.db); err != nil {
+		return err
+	}
+	return tx.Commit()
 }
 
-// pgMigrationsApplied is the lock-free startup path. Session advisory locks are
-// unreliable through a transaction-pooling endpoint because the unlock can land
-// on a different backend and leak the lock. Replicas that already have the
-// baseline and every versioned data migration must not take that lock at all.
+// pgMigrationsApplied is the lock-free startup path. Replicas that already have
+// the baseline and every versioned data migration must not take a lock at all.
 func pgMigrationsApplied(ctx context.Context, db *sql.DB) (bool, error) {
 	applied, err := pgSchemaBaselineApplied(ctx, db)
 	if err != nil || !applied {
