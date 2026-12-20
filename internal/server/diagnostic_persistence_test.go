@@ -1,6 +1,7 @@
 package server
 
 import (
+	"encoding/json"
 	"fmt"
 	"net/http"
 	"net/http/httptest"
@@ -64,6 +65,38 @@ func TestDiagnosticSession_PlanConsumesTheFinishedRun(t *testing.T) {
 	code, plan := postJSON(t, mux, "/api/goal/plan", `{"session_id":"`+dsid+`"}`)
 	if code != 200 {
 		t.Fatalf("plan: %d %v", code, plan)
+	}
+	if _, found, _ := s.repo.LoadDiagnosticSession(dsid); found {
+		t.Error("plan left the consumed run in storage")
+	}
+}
+
+// A refresh after the final answer can ask to resume before the browser has
+// loaded the plan. The completed run is still durable, so resume reports done
+// and the plan request consumes it normally rather than discarding the results.
+func TestDiagnosticSession_ResumeCompletedStillAllowsPlan(t *testing.T) {
+	s, mux := twoConceptServer(t)
+	_, dsid := journeyDiagnostic(t, mux)
+
+	rec := httptest.NewRecorder()
+	mux.ServeHTTP(rec, httptest.NewRequest("GET", "/api/goal/diagnostic/resume?session_id="+dsid, nil))
+	if rec.Code != 200 {
+		t.Fatalf("resume completed: %d %s", rec.Code, rec.Body.String())
+	}
+	var resumed map[string]interface{}
+	if err := json.Unmarshal(rec.Body.Bytes(), &resumed); err != nil {
+		t.Fatalf("decode resume: %v", err)
+	}
+	if resumed["done"] != true {
+		t.Fatalf("resume completed done = %v, want true", resumed["done"])
+	}
+	if _, ok := resumed["question"]; ok {
+		t.Fatalf("completed resume still served a question: %v", resumed)
+	}
+
+	code, plan := postJSON(t, mux, "/api/goal/plan", `{"session_id":"`+dsid+`"}`)
+	if code != 200 {
+		t.Fatalf("plan after completed resume: %d %v", code, plan)
 	}
 	if _, found, _ := s.repo.LoadDiagnosticSession(dsid); found {
 		t.Error("plan left the consumed run in storage")
