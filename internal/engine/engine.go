@@ -293,6 +293,8 @@ type Engine struct {
 	anchorWriteMu        sync.Mutex
 	anchorWritePending   map[string]pendingAnchorWrite
 	anchorFlusherStarted bool
+	anchorWriteRetryAt   time.Time
+	anchorWriteRetryWait time.Duration
 	// Immediate remedial queue from quiz misses (studentID → conceptIDs).
 	// In-memory by design, same as diag/quiz sessions: a restart just means
 	// a retake; weakness propagation (+0.2/miss) is the durable signal.
@@ -506,8 +508,9 @@ func anchorBatchingEnabled() bool {
 // concept. The durable merge happens at flush time against the current row,
 // so another replica's served questions are never overwritten.
 type pendingAnchorWrite struct {
-	anchors map[string]Anchor
-	expires time.Time
+	anchors    map[string]Anchor
+	expires    time.Time
+	generation uint64
 }
 
 func mergeAnchorMaps(existing, incoming map[string]Anchor) map[string]Anchor {
@@ -548,13 +551,13 @@ func mergeStudyAnchorBlob(existing string, incoming map[string]Anchor) (string, 
 // persistStudyAnchor merges an incoming question batch into the durable row,
 // or queues it for the batched flusher. A full-blob read-modify-write would
 // lose questions whenever another replica served the same learner concurrently.
-func (e *Engine) persistStudyAnchor(key string, anchors map[string]Anchor, expires time.Time) {
+func (e *Engine) persistStudyAnchor(key string, anchors map[string]Anchor, expires time.Time, generation uint64) {
 	if e.repo == nil || len(anchors) == 0 {
 		return
 	}
 	exp := expires.Format(time.RFC3339)
 	if anchorBatchingEnabled() {
-		e.enqueueAnchorWrite(key, anchors, exp)
+		e.enqueueAnchorWriteForGeneration(key, anchors, exp, generation)
 		return
 	}
 	merger, ok := e.repo.(storage.ServerSessionMerger)
@@ -575,7 +578,7 @@ func (e *Engine) persistStudyAnchor(key string, anchors map[string]Anchor, expir
 			log.Printf("warning: persist study anchor %s: %v", key, err)
 			return
 		}
-		e.storeAnchorResult(key, blobText, expires)
+		e.storeAnchorResultIfCurrent(key, blobText, expires, generation)
 		return
 	}
 	values, err := merger.MergeServerSessions(context.Background(), []storage.ServerSessionMerge{{
@@ -589,16 +592,31 @@ func (e *Engine) persistStudyAnchor(key string, anchors map[string]Anchor, expir
 		return
 	}
 	if len(values) > 0 {
-		e.storeAnchorResult(key, values[0], expires)
+		e.storeAnchorResultIfCurrent(key, values[0], expires, generation)
 	}
 }
 
 func (e *Engine) storeAnchorResult(key, blobText string, expires time.Time) {
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	e.storeAnchorResultLocked(key, blobText, expires)
+}
+
+func (e *Engine) storeAnchorResultIfCurrent(key, blobText string, expires time.Time, generation uint64) {
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	studentID, _, _ := strings.Cut(key, "|")
+	if e.resetGen[studentID] != generation {
+		return
+	}
+	e.storeAnchorResultLocked(key, blobText, expires)
+}
+
+func (e *Engine) storeAnchorResultLocked(key, blobText string, expires time.Time) {
 	var decoded map[string]Anchor
 	if blobText != "" {
 		decoded = decodeStudyAnchor(blobText)
 	}
-	e.mu.Lock()
 	if e.studyAnchor == nil {
 		e.studyAnchor = make(map[string]string)
 	}
@@ -611,12 +629,27 @@ func (e *Engine) storeAnchorResult(key, blobText string, expires time.Time) {
 	e.studyAnchor[key] = blobText
 	e.studyAnchorDecoded[key] = decoded
 	e.studyAnchorPersisted[key] = persistedStudyAnchor{blob: blobText, expires: expires}
-	e.mu.Unlock()
 }
 
 func (e *Engine) enqueueAnchorWrite(key string, anchors map[string]Anchor, expiresAt string) {
+	studentID, _, _ := strings.Cut(key, "|")
+	e.mu.Lock()
+	generation := e.resetGen[studentID]
+	e.mu.Unlock()
+	e.enqueueAnchorWriteForGeneration(key, anchors, expiresAt, generation)
+}
+
+func (e *Engine) enqueueAnchorWriteForGeneration(key string, anchors map[string]Anchor, expiresAt string, generation uint64) {
 	exp, err := time.Parse(time.RFC3339, expiresAt)
 	if err != nil {
+		return
+	}
+	studentID, _, _ := strings.Cut(key, "|")
+	// e.mu before anchorWriteMu matches reset/delete lock order and makes a
+	// wipe cancel a queued anchor instead of letting it resurrect afterward.
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	if e.resetGen[studentID] != generation {
 		return
 	}
 	e.anchorWriteMu.Lock()
@@ -624,6 +657,9 @@ func (e *Engine) enqueueAnchorWrite(key string, anchors map[string]Anchor, expir
 		e.anchorWritePending = make(map[string]pendingAnchorWrite)
 	}
 	pending := e.anchorWritePending[key]
+	if pending.generation != generation {
+		pending = pendingAnchorWrite{expires: exp, generation: generation}
+	}
 	if pending.anchors == nil {
 		pending.anchors = make(map[string]Anchor, len(anchors))
 	}
@@ -650,47 +686,136 @@ func (e *Engine) anchorWriteFlusher() {
 }
 
 func (e *Engine) flushAnchorWrites() {
+	now := time.Now()
+	// Filter against the current wipe generation under the same lock order as
+	// reset/enqueue so a batch queued before an account wipe cannot be written
+	// after it.
+	e.mu.Lock()
 	e.anchorWriteMu.Lock()
-	if len(e.anchorWritePending) == 0 {
+	if len(e.anchorWritePending) == 0 || now.Before(e.anchorWriteRetryAt) {
 		e.anchorWriteMu.Unlock()
+		e.mu.Unlock()
 		return
 	}
 	pending := make(map[string]pendingAnchorWrite, len(e.anchorWritePending))
 	for key, batch := range e.anchorWritePending {
-		pending[key] = batch
 		delete(e.anchorWritePending, key)
+		studentID, _, _ := strings.Cut(key, "|")
+		if e.resetGen[studentID] != batch.generation {
+			continue
+		}
+		pending[key] = batch
 	}
 	e.anchorWriteMu.Unlock()
+	e.mu.Unlock()
+	if len(pending) == 0 {
+		return
+	}
 	merger, ok := e.repo.(storage.ServerSessionMerger)
 	if !ok {
+		e.requeueAnchorWrites(pending)
 		return
 	}
 	keys := make([]string, 0, len(pending))
-	updates := make([]storage.ServerSessionMerge, 0, len(pending))
-	expiresByKey := make(map[string]time.Time, len(pending))
-	for key, batch := range pending {
+	for key := range pending {
 		keys = append(keys, key)
-		expiresByKey[key] = batch.expires
-		anchors := batch.anchors
-		updates = append(updates, storage.ServerSessionMerge{
-			Kind: serverSessionStudyExpected, Key: key,
-			ExpiresAt: batch.expires.Format(time.RFC3339),
-			Merge: func(existing string) (string, error) {
-				return mergeStudyAnchorBlob(existing, anchors)
-			},
-		})
 	}
-	values, err := merger.MergeServerSessions(context.Background(), updates)
-	if err != nil {
-		log.Printf("warning: persist %d study anchors: %v", len(updates), err)
-		return
-	}
-	for i, key := range keys {
-		if i >= len(values) {
-			break
+	// Stable lock order prevents two replicas flushing overlapping learners
+	// from deadlocking each other on Postgres row locks.
+	sort.Strings(keys)
+	const chunkSize = 100
+	for start := 0; start < len(keys); start += chunkSize {
+		end := start + chunkSize
+		if end > len(keys) {
+			end = len(keys)
 		}
-		e.storeAnchorResult(key, values[i], expiresByKey[key])
+		chunkKeys := keys[start:end]
+		updates := make([]storage.ServerSessionMerge, 0, len(chunkKeys))
+		expiresByKey := make(map[string]time.Time, len(chunkKeys))
+		for _, key := range chunkKeys {
+			batch := pending[key]
+			expiresByKey[key] = batch.expires
+			anchors := batch.anchors
+			updates = append(updates, storage.ServerSessionMerge{
+				Kind: serverSessionStudyExpected, Key: key,
+				ExpiresAt: batch.expires.Format(time.RFC3339),
+				Merge: func(existing string) (string, error) {
+					return mergeStudyAnchorBlob(existing, anchors)
+				},
+			})
+		}
+		ctx, cancel := context.WithTimeout(context.Background(), 15*time.Second)
+		values, err := merger.MergeServerSessions(ctx, updates)
+		cancel()
+		if err == nil && len(values) != len(chunkKeys) {
+			err = fmt.Errorf("merge returned %d values for %d updates", len(values), len(chunkKeys))
+		}
+		if err != nil {
+			// Put this chunk and every later chunk back. New writes that
+			// arrived while the merge was in flight are merged in too, with
+			// their fresher anchor winning on identical question text.
+			remaining := make(map[string]pendingAnchorWrite, len(keys)-start)
+			for _, key := range keys[start:] {
+				remaining[key] = pending[key]
+			}
+			delay := e.requeueAnchorWrites(remaining)
+			log.Printf("warning: persist %d study anchors: %v; retrying in %s", len(remaining), err, delay)
+			return
+		}
+		for i, key := range chunkKeys {
+			e.storeAnchorResultIfCurrent(key, values[i], expiresByKey[key], pending[key].generation)
+		}
 	}
+	e.anchorWriteMu.Lock()
+	e.anchorWriteRetryAt = time.Time{}
+	e.anchorWriteRetryWait = 0
+	e.anchorWriteMu.Unlock()
+}
+
+// requeueAnchorWrites restores a failed flush into the pending map instead of
+// dropping it. Newer queued entries win on identical question text because
+// their batch was enqueued later. The retry delay backs off so a database
+// outage does not turn the 100 ms flusher into a tight error loop.
+func (e *Engine) requeueAnchorWrites(failed map[string]pendingAnchorWrite) time.Duration {
+	// e.mu before anchorWriteMu matches reset/delete lock order. A reset that
+	// advanced the student's generation while the merge was in flight must not
+	// have its old anchors queued back.
+	e.mu.Lock()
+	defer e.mu.Unlock()
+	e.anchorWriteMu.Lock()
+	defer e.anchorWriteMu.Unlock()
+	if e.anchorWritePending == nil {
+		e.anchorWritePending = make(map[string]pendingAnchorWrite)
+	}
+	for key, batch := range failed {
+		studentID, _, _ := strings.Cut(key, "|")
+		if e.resetGen[studentID] != batch.generation {
+			continue
+		}
+		if newer, exists := e.anchorWritePending[key]; exists {
+			if newer.generation != batch.generation {
+				continue
+			}
+			merged := mergeAnchorMaps(batch.anchors, newer.anchors)
+			expires := batch.expires
+			if newer.expires.After(expires) {
+				expires = newer.expires
+			}
+			e.anchorWritePending[key] = pendingAnchorWrite{anchors: merged, expires: expires, generation: batch.generation}
+			continue
+		}
+		e.anchorWritePending[key] = batch
+	}
+	if e.anchorWriteRetryWait <= 0 {
+		e.anchorWriteRetryWait = 250 * time.Millisecond
+	} else {
+		e.anchorWriteRetryWait *= 2
+		if e.anchorWriteRetryWait > 2*time.Second {
+			e.anchorWriteRetryWait = 2 * time.Second
+		}
+	}
+	e.anchorWriteRetryAt = time.Now().Add(e.anchorWriteRetryWait)
+	return e.anchorWriteRetryWait
 }
 
 func (e *Engine) SetStudyAnchorBatch(studentID, conceptID string, byQuestion map[string]Anchor) {
@@ -700,11 +825,13 @@ func (e *Engine) SetStudyAnchorBatch(studentID, conceptID string, byQuestion map
 	key := studentID + "|" + conceptID
 	now := time.Now().UTC()
 	expires := now.Add(studyAnchorTTL)
+	generation := uint64(0)
 
 	// Read-merge-write under one lock. Two serves racing could otherwise
 	// interleave and drop a batch even though each merge was individually
 	// correct.
 	e.mu.Lock()
+	generation = e.resetGen[studentID]
 	if e.studyAnchor == nil {
 		e.studyAnchor = make(map[string]string)
 	}
@@ -765,7 +892,7 @@ func (e *Engine) SetStudyAnchorBatch(studentID, conceptID string, byQuestion map
 		if blobText == "" {
 			return
 		}
-		e.persistStudyAnchor(key, byQuestion, expires)
+		e.persistStudyAnchor(key, byQuestion, expires, generation)
 		return
 	}
 	blob, err := json.Marshal(merged)
@@ -788,7 +915,7 @@ func (e *Engine) SetStudyAnchorBatch(studentID, conceptID string, byQuestion map
 	e.mu.Unlock()
 
 	if e.repo != nil && !skipPersist {
-		e.persistStudyAnchor(key, byQuestion, expires)
+		e.persistStudyAnchor(key, byQuestion, expires, generation)
 	}
 }
 
