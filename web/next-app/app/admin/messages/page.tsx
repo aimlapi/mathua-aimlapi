@@ -99,12 +99,14 @@ function AdminMessagesInbox() {
   }, [initialThreadId])
 
   useEffect(() => {
-    if (selectedId) {
-      void loadThread(selectedId)
-    } else if (threads && threads.length > 0 && !activeThread) {
+    if (selectedId) void loadThread(selectedId)
+  }, [selectedId, loadThread])
+
+  useEffect(() => {
+    if (!selectedId && threads && threads.length > 0) {
       setSelectedId(threads[0].id)
     }
-  }, [selectedId, threads, activeThread, loadThread])
+  }, [selectedId, threads])
 
   async function handleSendReply(e: React.FormEvent) {
     e.preventDefault()

@@ -226,11 +226,41 @@ func requestIdentityKey(r *http.Request, ipHeader string) string {
 	return "ip:" + clientIP(r, ipHeader)
 }
 
+const (
+	rateLimitGenericMessage = "too many requests at once, retrying in a moment"
+	rateLimitAnswerMessage  = "too many answers at once, retrying in a moment"
+)
+
 func (rl *rateLimiter) middleware(next http.HandlerFunc) http.HandlerFunc {
+	return rl.limit(rateLimitGenericMessage, next)
+}
+
+// writeMiddleware limits mutating requests while leaving reads alone. Browser
+// pages and admin views issue several GETs while loading; charging those to a
+// write quota makes ordinary navigation look like an answer burst.
+func (rl *rateLimiter) writeMiddleware(next http.HandlerFunc) http.HandlerFunc {
+	limited := rl.limit(rateLimitGenericMessage, next)
+	return func(w http.ResponseWriter, r *http.Request) {
+		switch r.Method {
+		case http.MethodGet, http.MethodHead, http.MethodOptions:
+			next(w, r)
+		default:
+			limited(w, r)
+		}
+	}
+}
+
+// answerMiddleware keeps the learner-facing copy on the five routes that take
+// submitted answers, where pausing a burst of answers is the point.
+func (rl *rateLimiter) answerMiddleware(next http.HandlerFunc) http.HandlerFunc {
+	return rl.limit(rateLimitAnswerMessage, next)
+}
+
+func (rl *rateLimiter) limit(message string, next http.HandlerFunc) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
 		if !rl.allow(rl.key(r)) {
 			w.Header().Set("Retry-After", "2")
-			http.Error(w, `{"error":"too many answers at once, retrying in a moment"}`, 429)
+			writeError(w, message, http.StatusTooManyRequests)
 			return
 		}
 		next(w, r)
