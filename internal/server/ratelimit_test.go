@@ -230,3 +230,59 @@ func TestRateLimiter_KeysLearnersApart(t *testing.T) {
 		t.Errorf("anonymous caller was limited by a learner's spend: %d", anonymous.Code)
 	}
 }
+
+func TestWriteMiddlewareSkipsReadsAndUsesRequestCopy(t *testing.T) {
+	rl := newRateLimiter(1, 1, time.Hour, "")
+	next := func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusOK)
+		_, _ = w.Write([]byte("ok"))
+	}
+	h := rl.writeMiddleware(next)
+	for _, method := range []string{http.MethodGet, http.MethodHead, http.MethodOptions} {
+		for i := 0; i < 4; i++ {
+			rec := httptest.NewRecorder()
+			h(rec, httptest.NewRequest(method, "/api/admin/messages", nil))
+			if rec.Code != http.StatusOK {
+				t.Fatalf("%s read was charged to the write limiter: %d %s", method, rec.Code, rec.Body.String())
+			}
+		}
+	}
+	first := httptest.NewRecorder()
+	h(first, httptest.NewRequest(http.MethodPost, "/api/messages", nil))
+	if first.Code != http.StatusOK {
+		t.Fatalf("first write = %d %s, want 200", first.Code, first.Body.String())
+	}
+	second := httptest.NewRecorder()
+	h(second, httptest.NewRequest(http.MethodPost, "/api/messages", nil))
+	if second.Code != http.StatusTooManyRequests {
+		t.Fatalf("burst write = %d %s, want 429", second.Code, second.Body.String())
+	}
+	if !strings.Contains(second.Body.String(), "too many requests at once") {
+		t.Fatalf("write 429 copy = %q", second.Body.String())
+	}
+	if strings.Contains(second.Body.String(), "answers") {
+		t.Fatalf("write 429 leaked learner answer copy: %q", second.Body.String())
+	}
+}
+
+func TestAnswerMiddlewareKeepsLearnerCopy(t *testing.T) {
+	rl := newRateLimiter(1, 1, time.Hour, "")
+	h := rl.answerMiddleware(func(w http.ResponseWriter, r *http.Request) {
+		w.WriteHeader(http.StatusOK)
+	})
+	for i := 0; i < 2; i++ {
+		rec := httptest.NewRecorder()
+		h(rec, httptest.NewRequest(http.MethodPost, "/api/study/answer", nil))
+		if i == 0 && rec.Code != http.StatusOK {
+			t.Fatalf("first answer = %d, want 200", rec.Code)
+		}
+		if i == 1 {
+			if rec.Code != http.StatusTooManyRequests {
+				t.Fatalf("burst answer = %d, want 429", rec.Code)
+			}
+			if !strings.Contains(rec.Body.String(), "too many answers at once") {
+				t.Fatalf("answer 429 copy = %q", rec.Body.String())
+			}
+		}
+	}
+}

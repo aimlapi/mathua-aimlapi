@@ -122,6 +122,7 @@ describe('two-way direct messages UI', () => {
 
     render(<AdminMessagesPage />)
     expect(await screen.findByText('We enabled Plus on your account.')).toBeTruthy()
+    expect(getAdminMessageThread).toHaveBeenCalledTimes(1)
 
     fireEvent.change(screen.getByLabelText('Reply to learner'), { target: { value: 'Happy to help!' } })
     fireEvent.click(screen.getByRole('button', { name: 'Send reply' }))
