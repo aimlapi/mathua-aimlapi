@@ -54,7 +54,7 @@ function ChartContainer({
         data-chart={chartId}
         style={chartStyle}
         className={cn(
-          'flex aspect-auto justify-center text-[10px] [&_.recharts-cartesian-axis-tick_text]:fill-mathua-muted [&_.recharts-cartesian-grid_line]:stroke-mathua-border [&_.recharts-curve.recharts-tooltip-cursor]:stroke-mathua-border [&_.recharts-layer]:outline-none [&_.recharts-surface]:outline-none',
+          'flex aspect-auto justify-center text-[10px] [&_.recharts-cartesian-axis-tick_text]:fill-mathua-muted [&_.recharts-cartesian-grid_line]:stroke-mathua-border [&_.recharts-rectangle.recharts-tooltip-cursor]:fill-[var(--surface-elevated)] [&_.recharts-rectangle.recharts-tooltip-cursor]:opacity-60 [&_.recharts-curve.recharts-tooltip-cursor]:stroke-[var(--border-strong)] [&_.recharts-layer]:outline-none [&_.recharts-surface]:outline-none',
           className,
         )}
         {...props}

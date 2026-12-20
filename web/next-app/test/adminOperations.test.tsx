@@ -1,6 +1,7 @@
 import { describe, expect, it, vi, beforeEach } from 'vitest'
 import { fireEvent, render, screen } from '@testing-library/react'
 import AdminOperations from '../components/admin/operations'
+import { ChartContainer } from '../components/ui/chart'
 import { ADMIN_ITEMS, adminActiveHref } from '../components/admin/nav'
 import { AdminOperationsSchema, adminOperations, type AdminOperations as AdminOperationsData } from '../lib/api'
 
@@ -175,6 +176,18 @@ describe('admin operations navigation and schema', () => {
     empty.database.notifications.by_channel_status = []
     empty.database.billing_webhooks.recent_outcomes = {}
     expect(AdminOperationsSchema.safeParse(empty).success).toBe(true)
+  })
+
+  it('themes the Recharts hover cursor instead of using its default light fill', () => {
+    render(
+      <ChartContainer config={{ value: { label: 'Value', color: 'var(--chart-1)' } }} className="h-20 w-40">
+        <div />
+      </ChartContainer>,
+    )
+    const chart = document.querySelector('[data-chart]')
+    expect(chart?.className).toContain('[&_.recharts-rectangle.recharts-tooltip-cursor]:fill-[var(--surface-elevated)]')
+    expect(chart?.className).toContain('[&_.recharts-rectangle.recharts-tooltip-cursor]:opacity-60')
+    expect(chart?.className).toContain('[&_.recharts-curve.recharts-tooltip-cursor]:stroke-[var(--border-strong)]')
   })
 })
 
