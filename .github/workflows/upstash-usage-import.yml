@@ -1,0 +1,88 @@
+name: Upstash usage import
+
+on:
+  # Run near the end of the UTC day so the daily scalar fields cover almost the
+  # whole day. The API returns snapshots, not deltas, so a rerun after a value
+  # changes inserts another snapshot row for the same period.
+  schedule:
+    - cron: '45 23 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print the dry-run summary without applying rows
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: upstash-usage-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: main
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version: '24.22.1'
+      - name: Install Neon CLI
+        run: npm install --global neon@9.15.5
+      - name: Ensure psql is available
+        run: command -v psql >/dev/null || (sudo apt-get update && sudo apt-get install -y postgresql-client)
+      # The Upstash Developer API key can read its database stats, but the
+      # deterministic SQL is applied through `neon psql production`, which needs
+      # the Neon CLI credential. Skip with a visible warning when any secret is
+      # absent rather than failing a scheduled run that cannot authenticate.
+      - name: Check Upstash import secrets
+        id: guard
+        env:
+          UPSTASH_EMAIL: ${{ secrets.UPSTASH_EMAIL }}
+          UPSTASH_API_KEY: ${{ secrets.UPSTASH_API_KEY }}
+          NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+        run: |
+          missing=0
+          if [ -z "${UPSTASH_EMAIL:-}" ]; then
+            echo "::warning::Missing repository secret UPSTASH_EMAIL; skipping Upstash usage import."
+            missing=1
+          fi
+          if [ -z "${UPSTASH_API_KEY:-}" ]; then
+            echo "::warning::Missing repository secret UPSTASH_API_KEY; skipping Upstash usage import."
+            missing=1
+          fi
+          if [ -z "${NEON_API_KEY:-}" ]; then
+            echo "::warning::Missing repository secret NEON_API_KEY; skipping Upstash usage import."
+            missing=1
+          fi
+          if [ "$missing" -eq 0 ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Import daily Upstash Redis usage
+        if: steps.guard.outputs.enabled == 'true'
+        env:
+          UPSTASH_EMAIL: ${{ secrets.UPSTASH_EMAIL }}
+          UPSTASH_API_KEY: ${{ secrets.UPSTASH_API_KEY }}
+          NEON_API_KEY: ${{ secrets.NEON_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=()
+          if [ "${DRY_RUN:-false}" != "true" ]; then
+            args+=(--apply)
+          fi
+          python3 scripts/import_upstash_usage.py \
+            --database-id 2423f27e-fcb3-463c-a2cc-1eb33c9e1eb8 \
+            --period 1d \
+            --branch production \
+            --target-project-id wispy-dew-74896361 \
+            "${args[@]}"

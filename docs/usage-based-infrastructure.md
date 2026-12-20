@@ -265,9 +265,10 @@ shows the not-configured state instead of failing.
   type, plan, state, region, TLS, max requests limit, max bandwidth, max
   clients, max entry size, budget, eviction and production pack flag when
   present. The response omits REST tokens, the read-only REST token, password,
-  account email, endpoint host and raw payload. These credentials are also not
-  configured in deployment secrets today, so this card shows not configured
-  until the owner creates a Developer API key.
+  account email, endpoint host and raw payload. The owner created a read-only
+  Developer API key for the usage importer, but the live status card still
+  requires these variables on the Fly app itself; until they are added there,
+  the card shows not configured.
 
 Live provider status is separate from imported provider usage, actual provider
 bills, estimated costs and per-user allocations. None of the live fields are
@@ -325,9 +326,9 @@ payload.
 
 The Developer API key is read-only and is created in Upstash Console under
 Account > Developer API. The Developer API works only for native Upstash
-accounts, not databases created through a marketplace or Fly.io. No Upstash
-provider key exists in deployment secrets today, so the owner must create a
-key before any import can run.
+accounts, not databases created through a marketplace or Fly.io. Repository
+secrets `UPSTASH_EMAIL` and `UPSTASH_API_KEY` are configured for the scheduled
+import workflow; they are not stored in the Fly runtime.
 
 Credentials and the database id come from the environment. Credentials are
 never accepted as command-line arguments:
@@ -390,14 +391,24 @@ the deterministic SQL to `neon psql production -- ...`. Use `--branch`,
 uses `ON CONFLICT (record_hash) DO NOTHING`, so an identical rerun leaves
 existing rows unchanged.
 
-No scheduled workflow runs this import. A workflow would require the missing
-Upstash secrets, and the owner must create the Developer API key first. Run
-the documented command manually until a key exists and an operator approves
-a schedule. The admin cost report reads imported Upstash rows through its
-`imported_usage` summary, which shows the latest value per provider metric,
-including month-to-date snapshots, without summing cumulative snapshots into
-actual provider bills. The Finance page renders this as a separate imported
-provider usage table beside actual bills and estimated costs.
+The workflow `.github/workflows/upstash-usage-import.yml` runs this import
+daily at 23:45 UTC and on manual dispatch. It passes the `mathua-redis`
+database id and uses repository secrets `UPSTASH_EMAIL`, `UPSTASH_API_KEY`
+and `NEON_API_KEY` for the production apply. If any of the three secrets is
+missing, the guard prints a warning and skips without failing the run. A
+manual dispatch can set `dry_run` to `true` to print the summary without
+writing rows.
+
+The schedule runs near the end of the UTC day because Upstash returns the
+daily scalar fields as running snapshots for the current day. A rerun after a
+value changes inserts another snapshot row for the same period because the
+record hash includes the value. Treat one run per UTC day as the additive
+daily sample and never sum cumulative month-to-date snapshots into a bill.
+The admin cost report reads imported Upstash rows through its `imported_usage`
+summary, which shows the latest value per provider metric, including
+month-to-date snapshots, without summing cumulative snapshots into actual
+provider bills. The Finance page renders this as a separate imported provider
+usage table beside actual bills and estimated costs.
 
 ## Protection changes
 
