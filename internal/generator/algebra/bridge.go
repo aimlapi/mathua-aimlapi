@@ -286,13 +286,17 @@ func (g *algBridgeGen) Generate(ctx generator.GeneratorContext) generator.Proble
 			return algProb(o, fmt.Sprintf("Solve $x^{1/%d} = %d$ for $x$. (enter a number)", n, k), strconv.Itoa(x), fmt.Sprintf("Raise both sides to the %d power: x = %d^%d = %d.", n, k, n, x))
 		case 2:
 			n := 2 + rand.Intn(3)
-			x := 2 + rand.Intn(4)
+			b := 2 + rand.Intn(3)
 			m := 1 + rand.Intn(n-1)
+			x := 1
+			for i := 0; i < n; i++ {
+				x *= b
+			}
 			k := 1
 			for i := 0; i < m; i++ {
-				k *= x
+				k *= b
 			}
-			return algProb(o, fmt.Sprintf("Solve the equation $x^{%d/%d} = %d$ for $x$. (enter a number)", m, n, k), strconv.Itoa(x), fmt.Sprintf("Raise both sides to the %d/%d power: x = %d.", n, m, x))
+			return algProb(o, fmt.Sprintf("Solve the equation $x^{%d/%d} = %d$ for $x$. (enter a number)", m, n, k), strconv.Itoa(x), fmt.Sprintf("Raise both sides to the %d/%d power: x is %d to the %d/%d power, which equals %d.", n, m, k, n, m, x))
 		default:
 			n := 2 + rand.Intn(2)
 			k := 2 + rand.Intn(5)

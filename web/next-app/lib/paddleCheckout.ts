@@ -33,8 +33,29 @@ export function paddleClientToken(): string {
   return process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN ?? ''
 }
 
-export function paddleEnvironment(): 'sandbox' | 'production' {
+export function paddleTokenEnvironment(token = paddleClientToken()): 'sandbox' | 'production' | 'unknown' {
+  const value = token.trim()
+  if (value.startsWith('live_')) return 'production'
+  if (value.startsWith('test_')) return 'sandbox'
+  return 'unknown'
+}
+
+export function paddleEnvironment(token = paddleClientToken()): 'sandbox' | 'production' {
+  const tokenEnvironment = paddleTokenEnvironment(token)
+  if (tokenEnvironment !== 'unknown') return tokenEnvironment
   return process.env.NEXT_PUBLIC_PADDLE_ENVIRONMENT === 'production' ? 'production' : 'sandbox'
+}
+
+// Returns a user-facing reason when the served page bundle and the server that
+// creates the transaction disagree about Paddle's environment. Opening checkout
+// across environments produces Paddle's Page Not Found inside the overlay.
+export function checkoutConfigurationProblem(serverEnvironment: string, token = paddleClientToken()): string {
+  if (!token.trim()) return 'Checkout is not configured for this build.'
+  const tokenEnvironment = paddleTokenEnvironment(token)
+  if (tokenEnvironment === 'unknown' || tokenEnvironment !== serverEnvironment) {
+    return 'Checkout is out of date. Reload the page and try again.'
+  }
+  return ''
 }
 
 let loading: Promise<PaddleInstance | null> | null = null
@@ -46,7 +67,7 @@ function initialize(paddle: PaddleInstance, token: string) {
   initialized = true
   // Production is Paddle.js's built-in default; only set the environment
   // explicitly when targeting sandbox.
-  if (paddleEnvironment() === 'sandbox') {
+  if (paddleEnvironment(token) === 'sandbox') {
     paddle.Environment?.set('sandbox')
   }
   paddle.Initialize({

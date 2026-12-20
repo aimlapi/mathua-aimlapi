@@ -579,9 +579,16 @@ jobs:
           import pathlib
           import sys
           token = os.environ["NEXT_PUBLIC_PADDLE_CLIENT_TOKEN"]
+          if not token.startswith("live_"):
+              sys.exit("production Paddle client token must use the live_ prefix")
           chunks = pathlib.Path("out/_next/static/chunks")
-          if not any(token in path.read_text(errors="ignore") for path in chunks.glob("*.js")):
+          chunk_texts = [path.read_text(errors="ignore") for path in chunks.glob("*.js")]
+          if not any(token in text for text in chunk_texts):
               sys.exit("production Paddle client token is missing from the built Worker chunks")
+          if any("cdn.paddle.com/paddle/v2/paddle.js" in text and (
+              "Environment.set" in text or "sandbox" in text
+          ) for text in chunk_texts):
+              sys.exit("production Paddle bundle contains sandbox configuration")
           site_key = os.environ.get("NEXT_PUBLIC_TURNSTILE_SITE_KEY", "").strip()
           if site_key and not any(site_key in path.read_text(errors="ignore") for path in chunks.glob("*.js")):
               sys.exit("Turnstile site key is missing from the built Worker chunks")

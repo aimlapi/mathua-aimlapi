@@ -16,7 +16,7 @@ import {
   type Entitlement,
   type PlusPricing,
 } from '../../lib/api'
-import { openPaddleCheckout, paddleClientToken } from '../../lib/paddleCheckout'
+import { checkoutConfigurationProblem, openPaddleCheckout, paddleClientToken } from '../../lib/paddleCheckout'
 
 function dateLabel(value?: string) {
   if (!value) return ''
@@ -201,6 +201,11 @@ export default function UpgradePage() {
         // link points at the configured default payment page, which is production.
         // Sending a local tester there is a 404, so say what is wrong instead.
         setNotice('Checkout is not configured for this build.')
+        return
+      }
+      const configurationProblem = checkoutConfigurationProblem(session.environment)
+      if (configurationProblem) {
+        setNotice(configurationProblem)
         return
       }
       const successUrl = `${window.location.origin}/upgrade?checkout=complete`

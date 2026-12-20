@@ -1228,11 +1228,11 @@ export async function listBillingEvents(): Promise<BillingEvent[]> {
 export interface CheckoutSession {
   checkout_url: string
   transaction_id: string
-  environment: 'sandbox'
+  environment: 'sandbox' | 'production'
 }
 
 /**
- * Creates a Paddle sandbox transaction when the server has checkout enabled.
+ * Creates a Paddle transaction when the server has checkout enabled.
  * Otherwise the route answers 503 and no payment is taken.
  */
 export async function requestCheckout(plan: 'monthly' | 'annual'): Promise<CheckoutSession> {

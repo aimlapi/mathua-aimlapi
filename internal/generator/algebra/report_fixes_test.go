@@ -132,3 +132,62 @@ func TestFactorTrinomialGradeIgnoresSeparatorsAndOrder(t *testing.T) {
 		}
 	}
 }
+
+// Report 566: x^(2/4) = 16 asked for x but answered 4. The equation
+// x^(m/n) = k with x = b^n and k = b^m has positive integer solution b^n;
+// verify the reported question shape and all three difficulty branches.
+func TestRationalExponentEquationMatchesAnswer(t *testing.T) {
+	g := &algBridgeGen{kind: "rational_exponent"}
+	pow := func(a, e int) int {
+		r := 1
+		for i := 0; i < e; i++ {
+			r *= a
+		}
+		return r
+	}
+	re := regexp.MustCompile(`^Solve the equation \$x\^\{(\d+)/(\d+)\} = (\d+)\$ for \$x\$\. \(enter a number\)$`)
+	for i := 0; i < 3000; i++ {
+		p := g.Generate(generator.GeneratorContext{KPOrdinal: 2})
+		m := re.FindStringSubmatch(p.Question)
+		if m == nil {
+			t.Fatalf("unexpected rational exponent question: %q", p.Question)
+		}
+		num, _ := strconv.Atoi(m[1])
+		den, _ := strconv.Atoi(m[2])
+		rhs, _ := strconv.Atoi(m[3])
+		x, err := strconv.Atoi(p.Answer)
+		if err != nil {
+			t.Fatalf("answer is not an integer: %q", p.Answer)
+		}
+		if pow(x, num) != pow(rhs, den) {
+			t.Fatalf("answer %d does not solve %q: %d^%d != %d^%d", x, p.Question, x, num, rhs, den)
+		}
+	}
+
+	pos := regexp.MustCompile(`^Solve \$x\^\{1/(\d+)\} = (\d+)\$ for \$x\$\. \(enter a number\)$`)
+	neg := regexp.MustCompile(`^Solve \$x\^\{-1/(\d+)\} = 1/(\d+)\$ for \$x\$\. \(enter a number\)$`)
+	for i := 0; i < 500; i++ {
+		p := g.Generate(generator.GeneratorContext{KPOrdinal: 1})
+		m := pos.FindStringSubmatch(p.Question)
+		if m == nil {
+			t.Fatalf("unexpected root question: %q", p.Question)
+		}
+		n, _ := strconv.Atoi(m[1])
+		rhs, _ := strconv.Atoi(m[2])
+		x, _ := strconv.Atoi(p.Answer)
+		if x != pow(rhs, n) {
+			t.Fatalf("answer %d does not solve %q", x, p.Question)
+		}
+		p = g.Generate(generator.GeneratorContext{KPOrdinal: 3})
+		m = neg.FindStringSubmatch(p.Question)
+		if m == nil {
+			t.Fatalf("unexpected negative exponent question: %q", p.Question)
+		}
+		n, _ = strconv.Atoi(m[1])
+		rhs, _ = strconv.Atoi(m[2])
+		x, _ = strconv.Atoi(p.Answer)
+		if x != pow(rhs, n) {
+			t.Fatalf("answer %d does not solve %q", x, p.Question)
+		}
+	}
+}
