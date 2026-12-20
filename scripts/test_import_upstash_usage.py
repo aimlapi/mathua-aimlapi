@@ -437,10 +437,11 @@ class MetricMappingTest(unittest.TestCase):
 
 
 class SqlTest(unittest.TestCase):
-    def test_insert_sql_is_deterministic_and_idempotent(self):
+    def test_insert_sql_replaces_same_day_snapshot_and_is_idempotent(self):
         result = IMPORTER.parse_stats(sample_stats(), TODAY)
         sql = IMPORTER.build_insert_sql(result.rows)
         self.assertEqual(sql, IMPORTER.build_insert_sql(list(reversed(result.rows))))
+        self.assertIn("DELETE FROM infra_usage_samples", sql)
         self.assertIn("ON CONFLICT (record_hash) DO NOTHING", sql)
         self.assertNotIn("infra_billing_records", sql)
         self.assertTrue(sql.startswith("BEGIN;\n"))
@@ -482,7 +483,13 @@ class SqlTest(unittest.TestCase):
             ).fetchone()
             self.assertEqual(monthly[0], 12.5)
 
-            kept_hash = result.rows[0].record_hash
+            # A later run replaces the same logical snapshot rather than
+            # leaving two values for one period.
+            kept_hash = next(
+                row.record_hash
+                for row in result.rows
+                if row.metric == "month_to_date_billing_usd"
+            )
             conn.execute(
                 "UPDATE infra_usage_samples SET value = 999 WHERE record_hash = ?",
                 (kept_hash,),
@@ -493,7 +500,33 @@ class SqlTest(unittest.TestCase):
                 "SELECT value FROM infra_usage_samples WHERE record_hash = ?",
                 (kept_hash,),
             ).fetchone()
-            self.assertEqual(row[0], 999)
+            self.assertEqual(row[0], 12.5)
+
+            # Past periods and rows from another source are not deleted.
+            conn.execute(
+                """
+                INSERT INTO infra_usage_samples
+                  (provider, resource, metric, period_start, period_end, value, unit, source, record_hash)
+                VALUES
+                  ('upstash', 'redis', 'month_to_date_billing_usd',
+                   '2026-12-01', '2026-12-18', 10.0, 'USD', 'upstash_developer_api', 'historical-hash'),
+                  ('upstash', 'redis', 'month_to_date_billing_usd',
+                   '2026-12-01', '2026-12-19', 11.0, 'USD', 'operator_manual', 'manual-hash')
+                """
+            )
+            conn.commit()
+            conn.executescript(sql)
+            rows = dict(
+                conn.execute(
+                    "SELECT record_hash, value FROM infra_usage_samples WHERE record_hash IN (?, ?)",
+                    ("historical-hash", "manual-hash"),
+                ).fetchall()
+            )
+            self.assertEqual(rows, {"historical-hash": 10.0, "manual-hash": 11.0})
+            self.assertEqual(
+                conn.execute("SELECT COUNT(*) FROM infra_usage_samples").fetchone()[0],
+                13,
+            )
         finally:
             conn.close()
 
