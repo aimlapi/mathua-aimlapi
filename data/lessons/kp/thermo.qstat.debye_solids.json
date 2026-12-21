@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Phonons and the Debye model of solids: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Phonons and the Debye model of solids",
+      "Identify the variables, constraints and hypotheses in Phonons and the Debye model of solids",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Phonons and the Debye model of solids: core result",
+    "subgoals": [
+      "Explain the central statement for Phonons and the Debye model of solids in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Phonons and the Debye model of solids: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Phonons and the Debye model of solids",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

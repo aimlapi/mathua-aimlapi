@@ -1,0 +1,2515 @@
+{
+  "wave": 18,
+  "pilot_size": 10,
+  "domain_adds": {
+    "electromagnetism": 50
+  },
+  "concepts": [
+    {
+      "id": "em.estat.coulomb_law",
+      "label": "Coulomb's law and superposition of point charges",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law",
+        "linalg.vector.add"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coulomb's law and superposition of point charges: definitions and notation",
+        "Coulomb's law and superposition of point charges: core result",
+        "Coulomb's law and superposition of point charges: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coulomb's law and superposition of point charges: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coulomb's law and superposition of point charges",
+            "Identify the variables, constraints and hypotheses in Coulomb's law and superposition of point charges",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coulomb's law and superposition of point charges: core result",
+          "subgoals": [
+            "Explain the central statement for Coulomb's law and superposition of point charges in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coulomb's law and superposition of point charges: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coulomb's law and superposition of point charges",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.coulomb_law.md"
+    },
+    {
+      "id": "em.estat.electric_field",
+      "label": "Electric field and field lines",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.coulomb_law",
+        "calc.multi.triple_integral_box"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electric field and field lines: definitions and notation",
+        "Electric field and field lines: core result",
+        "Electric field and field lines: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electric field and field lines: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electric field and field lines",
+            "Identify the variables, constraints and hypotheses in Electric field and field lines",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electric field and field lines: core result",
+          "subgoals": [
+            "Explain the central statement for Electric field and field lines in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electric field and field lines: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electric field and field lines",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.electric_field.md"
+    },
+    {
+      "id": "em.estat.gauss_law",
+      "label": "Gauss's law for electric flux",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.electric_field",
+        "calc.vec.divergence_theorem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gauss's law for electric flux: definitions and notation",
+        "Gauss's law for electric flux: core result",
+        "Gauss's law for electric flux: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gauss's law for electric flux: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gauss's law for electric flux",
+            "Identify the variables, constraints and hypotheses in Gauss's law for electric flux",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gauss's law for electric flux: core result",
+          "subgoals": [
+            "Explain the central statement for Gauss's law for electric flux in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gauss's law for electric flux: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gauss's law for electric flux",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.gauss_law.md"
+    },
+    {
+      "id": "em.estat.electric_potential",
+      "label": "Electric potential and conservative electrostatic fields",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.electric_field",
+        "calc.vec.line_integral",
+        "calc.deriv.gradient"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electric potential and conservative electrostatic fields: definitions and notation",
+        "Electric potential and conservative electrostatic fields: core result",
+        "Electric potential and conservative electrostatic fields: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electric potential and conservative electrostatic fields: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electric potential and conservative electrostatic fields",
+            "Identify the variables, constraints and hypotheses in Electric potential and conservative electrostatic fields",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electric potential and conservative electrostatic fields: core result",
+          "subgoals": [
+            "Explain the central statement for Electric potential and conservative electrostatic fields in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electric potential and conservative electrostatic fields: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electric potential and conservative electrostatic fields",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.electric_potential.md"
+    },
+    {
+      "id": "em.estat.poisson_laplace",
+      "label": "Poisson and Laplace equations in electrostatics",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.gauss_law",
+        "em.estat.electric_potential",
+        "ode.pde.laplace_eq"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Poisson and Laplace equations in electrostatics: definitions and notation",
+        "Poisson and Laplace equations in electrostatics: core result",
+        "Poisson and Laplace equations in electrostatics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Poisson and Laplace equations in electrostatics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Poisson and Laplace equations in electrostatics",
+            "Identify the variables, constraints and hypotheses in Poisson and Laplace equations in electrostatics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Poisson and Laplace equations in electrostatics: core result",
+          "subgoals": [
+            "Explain the central statement for Poisson and Laplace equations in electrostatics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Poisson and Laplace equations in electrostatics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Poisson and Laplace equations in electrostatics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.poisson_laplace.md"
+    },
+    {
+      "id": "em.estat.energy_electrostatic",
+      "label": "Electrostatic potential energy and field energy density",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.electric_potential",
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electrostatic potential energy and field energy density: definitions and notation",
+        "Electrostatic potential energy and field energy density: core result",
+        "Electrostatic potential energy and field energy density: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electrostatic potential energy and field energy density: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electrostatic potential energy and field energy density",
+            "Identify the variables, constraints and hypotheses in Electrostatic potential energy and field energy density",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electrostatic potential energy and field energy density: core result",
+          "subgoals": [
+            "Explain the central statement for Electrostatic potential energy and field energy density in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electrostatic potential energy and field energy density: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electrostatic potential energy and field energy density",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.energy_electrostatic.md"
+    },
+    {
+      "id": "em.estat.conductors_shielding",
+      "label": "Electrostatic equilibrium in conductors and shielding",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.gauss_law",
+        "em.estat.electric_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electrostatic equilibrium in conductors and shielding: definitions and notation",
+        "Electrostatic equilibrium in conductors and shielding: core result",
+        "Electrostatic equilibrium in conductors and shielding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electrostatic equilibrium in conductors and shielding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electrostatic equilibrium in conductors and shielding",
+            "Identify the variables, constraints and hypotheses in Electrostatic equilibrium in conductors and shielding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electrostatic equilibrium in conductors and shielding: core result",
+          "subgoals": [
+            "Explain the central statement for Electrostatic equilibrium in conductors and shielding in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electrostatic equilibrium in conductors and shielding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electrostatic equilibrium in conductors and shielding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.conductors_shielding.md"
+    },
+    {
+      "id": "em.estat.uniqueness_boundary",
+      "label": "Uniqueness theorems for electrostatic potentials",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.poisson_laplace",
+        "em.estat.conductors_shielding"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uniqueness theorems for electrostatic potentials: definitions and notation",
+        "Uniqueness theorems for electrostatic potentials: core result",
+        "Uniqueness theorems for electrostatic potentials: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uniqueness theorems for electrostatic potentials: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uniqueness theorems for electrostatic potentials",
+            "Identify the variables, constraints and hypotheses in Uniqueness theorems for electrostatic potentials",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uniqueness theorems for electrostatic potentials: core result",
+          "subgoals": [
+            "Explain the central statement for Uniqueness theorems for electrostatic potentials in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uniqueness theorems for electrostatic potentials: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uniqueness theorems for electrostatic potentials",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.uniqueness_boundary.md"
+    },
+    {
+      "id": "em.estat.method_of_images",
+      "label": "Method of images in electrostatics",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.uniqueness_boundary",
+        "ode.pde.images"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Method of images in electrostatics: definitions and notation",
+        "Method of images in electrostatics: core result",
+        "Method of images in electrostatics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Method of images in electrostatics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Method of images in electrostatics",
+            "Identify the variables, constraints and hypotheses in Method of images in electrostatics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Method of images in electrostatics: core result",
+          "subgoals": [
+            "Explain the central statement for Method of images in electrostatics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Method of images in electrostatics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Method of images in electrostatics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.method_of_images.md"
+    },
+    {
+      "id": "em.estat.multipole_expansion",
+      "label": "Multipole expansion and electric dipoles",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.electric_potential",
+        "calc.series.taylor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multipole expansion and electric dipoles: definitions and notation",
+        "Multipole expansion and electric dipoles: core result",
+        "Multipole expansion and electric dipoles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multipole expansion and electric dipoles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multipole expansion and electric dipoles",
+            "Identify the variables, constraints and hypotheses in Multipole expansion and electric dipoles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multipole expansion and electric dipoles: core result",
+          "subgoals": [
+            "Explain the central statement for Multipole expansion and electric dipoles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multipole expansion and electric dipoles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multipole expansion and electric dipoles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.estat.multipole_expansion.md"
+    },
+    {
+      "id": "em.diel.capacitance",
+      "label": "Capacitance and capacitor networks",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.conductors_shielding",
+        "em.estat.energy_electrostatic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Capacitance and capacitor networks: definitions and notation",
+        "Capacitance and capacitor networks: core result",
+        "Capacitance and capacitor networks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Capacitance and capacitor networks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Capacitance and capacitor networks",
+            "Identify the variables, constraints and hypotheses in Capacitance and capacitor networks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Capacitance and capacitor networks: core result",
+          "subgoals": [
+            "Explain the central statement for Capacitance and capacitor networks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Capacitance and capacitor networks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Capacitance and capacitor networks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.capacitance.md"
+    },
+    {
+      "id": "em.diel.polarization_bound",
+      "label": "Dielectric polarization and bound charges",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.multipole_expansion",
+        "calc.vec.divergence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dielectric polarization and bound charges: definitions and notation",
+        "Dielectric polarization and bound charges: core result",
+        "Dielectric polarization and bound charges: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dielectric polarization and bound charges: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dielectric polarization and bound charges",
+            "Identify the variables, constraints and hypotheses in Dielectric polarization and bound charges",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dielectric polarization and bound charges: core result",
+          "subgoals": [
+            "Explain the central statement for Dielectric polarization and bound charges in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dielectric polarization and bound charges: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dielectric polarization and bound charges",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.polarization_bound.md"
+    },
+    {
+      "id": "em.diel.displacement_field",
+      "label": "Electric displacement D and linear dielectrics",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.polarization_bound",
+        "em.estat.gauss_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electric displacement D and linear dielectrics: definitions and notation",
+        "Electric displacement D and linear dielectrics: core result",
+        "Electric displacement D and linear dielectrics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electric displacement D and linear dielectrics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electric displacement D and linear dielectrics",
+            "Identify the variables, constraints and hypotheses in Electric displacement D and linear dielectrics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electric displacement D and linear dielectrics: core result",
+          "subgoals": [
+            "Explain the central statement for Electric displacement D and linear dielectrics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electric displacement D and linear dielectrics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electric displacement D and linear dielectrics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.displacement_field.md"
+    },
+    {
+      "id": "em.diel.boundary_conditions",
+      "label": "Electrostatic boundary conditions across dielectrics",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.displacement_field",
+        "calc.vec.curl"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electrostatic boundary conditions across dielectrics: definitions and notation",
+        "Electrostatic boundary conditions across dielectrics: core result",
+        "Electrostatic boundary conditions across dielectrics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electrostatic boundary conditions across dielectrics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electrostatic boundary conditions across dielectrics",
+            "Identify the variables, constraints and hypotheses in Electrostatic boundary conditions across dielectrics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electrostatic boundary conditions across dielectrics: core result",
+          "subgoals": [
+            "Explain the central statement for Electrostatic boundary conditions across dielectrics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electrostatic boundary conditions across dielectrics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electrostatic boundary conditions across dielectrics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.boundary_conditions.md"
+    },
+    {
+      "id": "em.diel.current_continuity",
+      "label": "Electric current density and charge continuity",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.gauss_law",
+        "calc.vec.divergence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electric current density and charge continuity: definitions and notation",
+        "Electric current density and charge continuity: core result",
+        "Electric current density and charge continuity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electric current density and charge continuity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electric current density and charge continuity",
+            "Identify the variables, constraints and hypotheses in Electric current density and charge continuity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electric current density and charge continuity: core result",
+          "subgoals": [
+            "Explain the central statement for Electric current density and charge continuity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electric current density and charge continuity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electric current density and charge continuity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.current_continuity.md"
+    },
+    {
+      "id": "em.diel.ohms_law_resistance",
+      "label": "Ohm's law, resistivity and Joule heating",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.current_continuity",
+        "mech.cons.power_efficiency"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ohm's law, resistivity and Joule heating: definitions and notation",
+        "Ohm's law, resistivity and Joule heating: core result",
+        "Ohm's law, resistivity and Joule heating: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ohm's law, resistivity and Joule heating: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ohm's law, resistivity and Joule heating",
+            "Identify the variables, constraints and hypotheses in Ohm's law, resistivity and Joule heating",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ohm's law, resistivity and Joule heating: core result",
+          "subgoals": [
+            "Explain the central statement for Ohm's law, resistivity and Joule heating in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ohm's law, resistivity and Joule heating: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ohm's law, resistivity and Joule heating",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.ohms_law_resistance.md"
+    },
+    {
+      "id": "em.diel.kirchhoff_laws",
+      "label": "Kirchhoff's junction and loop rules",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.ohms_law_resistance",
+        "linalg.systems.matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kirchhoff's junction and loop rules: definitions and notation",
+        "Kirchhoff's junction and loop rules: core result",
+        "Kirchhoff's junction and loop rules: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kirchhoff's junction and loop rules: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kirchhoff's junction and loop rules",
+            "Identify the variables, constraints and hypotheses in Kirchhoff's junction and loop rules",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kirchhoff's junction and loop rules: core result",
+          "subgoals": [
+            "Explain the central statement for Kirchhoff's junction and loop rules in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kirchhoff's junction and loop rules: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kirchhoff's junction and loop rules",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.kirchhoff_laws.md"
+    },
+    {
+      "id": "em.diel.rc_transients",
+      "label": "RC charging and discharging transients",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.capacitance",
+        "em.diel.kirchhoff_laws",
+        "ode.first_order.linear"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "RC charging and discharging transients: definitions and notation",
+        "RC charging and discharging transients: core result",
+        "RC charging and discharging transients: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "RC charging and discharging transients: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for RC charging and discharging transients",
+            "Identify the variables, constraints and hypotheses in RC charging and discharging transients",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "RC charging and discharging transients: core result",
+          "subgoals": [
+            "Explain the central statement for RC charging and discharging transients in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "RC charging and discharging transients: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for RC charging and discharging transients",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.rc_transients.md"
+    },
+    {
+      "id": "em.diel.rlc_oscillations",
+      "label": "RLC transient response and damping",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.rc_transients",
+        "mech.osc.damped_oscillator"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "RLC transient response and damping: definitions and notation",
+        "RLC transient response and damping: core result",
+        "RLC transient response and damping: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "RLC transient response and damping: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for RLC transient response and damping",
+            "Identify the variables, constraints and hypotheses in RLC transient response and damping",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "RLC transient response and damping: core result",
+          "subgoals": [
+            "Explain the central statement for RLC transient response and damping in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "RLC transient response and damping: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for RLC transient response and damping",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.rlc_oscillations.md"
+    },
+    {
+      "id": "em.diel.ac_impedance",
+      "label": "Phasors and AC complex impedance",
+      "domain": "electromagnetism",
+      "subdomain": "em.dielectrics_circuits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.diel.rlc_oscillations",
+        "complex.adv.exponential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Phasors and AC complex impedance: definitions and notation",
+        "Phasors and AC complex impedance: core result",
+        "Phasors and AC complex impedance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Phasors and AC complex impedance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Phasors and AC complex impedance",
+            "Identify the variables, constraints and hypotheses in Phasors and AC complex impedance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Phasors and AC complex impedance: core result",
+          "subgoals": [
+            "Explain the central statement for Phasors and AC complex impedance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Phasors and AC complex impedance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Phasors and AC complex impedance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.diel.ac_impedance.md"
+    },
+    {
+      "id": "em.mag.lorentz_force",
+      "label": "Magnetic Lorentz force and cyclotron motion",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.electric_field",
+        "mech.kin.circular_motion"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetic Lorentz force and cyclotron motion: definitions and notation",
+        "Magnetic Lorentz force and cyclotron motion: core result",
+        "Magnetic Lorentz force and cyclotron motion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetic Lorentz force and cyclotron motion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetic Lorentz force and cyclotron motion",
+            "Identify the variables, constraints and hypotheses in Magnetic Lorentz force and cyclotron motion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetic Lorentz force and cyclotron motion: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetic Lorentz force and cyclotron motion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetic Lorentz force and cyclotron motion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetic Lorentz force and cyclotron motion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.lorentz_force.md"
+    },
+    {
+      "id": "em.mag.force_on_currents",
+      "label": "Magnetic force and torque on current loops",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.lorentz_force",
+        "mech.rot.torque_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetic force and torque on current loops: definitions and notation",
+        "Magnetic force and torque on current loops: core result",
+        "Magnetic force and torque on current loops: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetic force and torque on current loops: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetic force and torque on current loops",
+            "Identify the variables, constraints and hypotheses in Magnetic force and torque on current loops",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetic force and torque on current loops: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetic force and torque on current loops in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetic force and torque on current loops: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetic force and torque on current loops",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.force_on_currents.md"
+    },
+    {
+      "id": "em.mag.biot_savart",
+      "label": "Biot-Savart law for steady currents",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.lorentz_force",
+        "em.diel.current_continuity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Biot-Savart law for steady currents: definitions and notation",
+        "Biot-Savart law for steady currents: core result",
+        "Biot-Savart law for steady currents: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Biot-Savart law for steady currents: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Biot-Savart law for steady currents",
+            "Identify the variables, constraints and hypotheses in Biot-Savart law for steady currents",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Biot-Savart law for steady currents: core result",
+          "subgoals": [
+            "Explain the central statement for Biot-Savart law for steady currents in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Biot-Savart law for steady currents: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Biot-Savart law for steady currents",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.biot_savart.md"
+    },
+    {
+      "id": "em.mag.ampere_law",
+      "label": "Ampere's circuital law and magnetostatic curl",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.biot_savart",
+        "calc.vec.greens_theorem",
+        "calc.vec.curl"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ampere's circuital law and magnetostatic curl: definitions and notation",
+        "Ampere's circuital law and magnetostatic curl: core result",
+        "Ampere's circuital law and magnetostatic curl: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ampere's circuital law and magnetostatic curl: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ampere's circuital law and magnetostatic curl",
+            "Identify the variables, constraints and hypotheses in Ampere's circuital law and magnetostatic curl",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ampere's circuital law and magnetostatic curl: core result",
+          "subgoals": [
+            "Explain the central statement for Ampere's circuital law and magnetostatic curl in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ampere's circuital law and magnetostatic curl: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ampere's circuital law and magnetostatic curl",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.ampere_law.md"
+    },
+    {
+      "id": "em.mag.vector_potential",
+      "label": "Magnetic vector potential and Coulomb gauge",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.ampere_law",
+        "calc.vec.divergence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetic vector potential and Coulomb gauge: definitions and notation",
+        "Magnetic vector potential and Coulomb gauge: core result",
+        "Magnetic vector potential and Coulomb gauge: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetic vector potential and Coulomb gauge: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetic vector potential and Coulomb gauge",
+            "Identify the variables, constraints and hypotheses in Magnetic vector potential and Coulomb gauge",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetic vector potential and Coulomb gauge: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetic vector potential and Coulomb gauge in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetic vector potential and Coulomb gauge: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetic vector potential and Coulomb gauge",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.vector_potential.md"
+    },
+    {
+      "id": "em.mag.magnetic_dipoles",
+      "label": "Magnetic dipole moments and far fields",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.vector_potential",
+        "em.estat.multipole_expansion"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetic dipole moments and far fields: definitions and notation",
+        "Magnetic dipole moments and far fields: core result",
+        "Magnetic dipole moments and far fields: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetic dipole moments and far fields: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetic dipole moments and far fields",
+            "Identify the variables, constraints and hypotheses in Magnetic dipole moments and far fields",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetic dipole moments and far fields: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetic dipole moments and far fields in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetic dipole moments and far fields: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetic dipole moments and far fields",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.magnetic_dipoles.md"
+    },
+    {
+      "id": "em.mag.magnetization_bound",
+      "label": "Magnetization and bound currents",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.magnetic_dipoles",
+        "calc.vec.curl"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetization and bound currents: definitions and notation",
+        "Magnetization and bound currents: core result",
+        "Magnetization and bound currents: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetization and bound currents: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetization and bound currents",
+            "Identify the variables, constraints and hypotheses in Magnetization and bound currents",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetization and bound currents: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetization and bound currents in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetization and bound currents: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetization and bound currents",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.magnetization_bound.md"
+    },
+    {
+      "id": "em.mag.auxiliary_field_h",
+      "label": "Auxiliary magnetic field H and linear media",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.magnetization_bound",
+        "em.mag.ampere_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Auxiliary magnetic field H and linear media: definitions and notation",
+        "Auxiliary magnetic field H and linear media: core result",
+        "Auxiliary magnetic field H and linear media: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Auxiliary magnetic field H and linear media: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Auxiliary magnetic field H and linear media",
+            "Identify the variables, constraints and hypotheses in Auxiliary magnetic field H and linear media",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Auxiliary magnetic field H and linear media: core result",
+          "subgoals": [
+            "Explain the central statement for Auxiliary magnetic field H and linear media in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Auxiliary magnetic field H and linear media: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Auxiliary magnetic field H and linear media",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.auxiliary_field_h.md"
+    },
+    {
+      "id": "em.mag.magnetic_boundary",
+      "label": "Magnetostatic boundary conditions across media",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.auxiliary_field_h"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Magnetostatic boundary conditions across media: definitions and notation",
+        "Magnetostatic boundary conditions across media: core result",
+        "Magnetostatic boundary conditions across media: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Magnetostatic boundary conditions across media: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Magnetostatic boundary conditions across media",
+            "Identify the variables, constraints and hypotheses in Magnetostatic boundary conditions across media",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Magnetostatic boundary conditions across media: core result",
+          "subgoals": [
+            "Explain the central statement for Magnetostatic boundary conditions across media in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Magnetostatic boundary conditions across media: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Magnetostatic boundary conditions across media",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.magnetic_boundary.md"
+    },
+    {
+      "id": "em.mag.ferromagnetism",
+      "label": "Paramagnetism, diamagnetism and ferromagnetism",
+      "domain": "electromagnetism",
+      "subdomain": "em.magnetostatics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.auxiliary_field_h"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Paramagnetism, diamagnetism and ferromagnetism: definitions and notation",
+        "Paramagnetism, diamagnetism and ferromagnetism: core result",
+        "Paramagnetism, diamagnetism and ferromagnetism: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Paramagnetism, diamagnetism and ferromagnetism: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Paramagnetism, diamagnetism and ferromagnetism",
+            "Identify the variables, constraints and hypotheses in Paramagnetism, diamagnetism and ferromagnetism",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Paramagnetism, diamagnetism and ferromagnetism: core result",
+          "subgoals": [
+            "Explain the central statement for Paramagnetism, diamagnetism and ferromagnetism in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Paramagnetism, diamagnetism and ferromagnetism: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Paramagnetism, diamagnetism and ferromagnetism",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.mag.ferromagnetism.md"
+    },
+    {
+      "id": "em.edyn.faraday_law",
+      "label": "Faraday's law of electromagnetic induction",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.ampere_law",
+        "calc.vec.curl"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Faraday's law of electromagnetic induction: definitions and notation",
+        "Faraday's law of electromagnetic induction: core result",
+        "Faraday's law of electromagnetic induction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Faraday's law of electromagnetic induction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Faraday's law of electromagnetic induction",
+            "Identify the variables, constraints and hypotheses in Faraday's law of electromagnetic induction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Faraday's law of electromagnetic induction: core result",
+          "subgoals": [
+            "Explain the central statement for Faraday's law of electromagnetic induction in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Faraday's law of electromagnetic induction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Faraday's law of electromagnetic induction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.faraday_law.md"
+    },
+    {
+      "id": "em.edyn.lenz_motional",
+      "label": "Lenz's law and motional EMF",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.faraday_law",
+        "em.mag.lorentz_force"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lenz's law and motional EMF: definitions and notation",
+        "Lenz's law and motional EMF: core result",
+        "Lenz's law and motional EMF: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lenz's law and motional EMF: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lenz's law and motional EMF",
+            "Identify the variables, constraints and hypotheses in Lenz's law and motional EMF",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lenz's law and motional EMF: core result",
+          "subgoals": [
+            "Explain the central statement for Lenz's law and motional EMF in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lenz's law and motional EMF: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lenz's law and motional EMF",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.lenz_motional.md"
+    },
+    {
+      "id": "em.edyn.self_inductance",
+      "label": "Self-inductance and magnetic field energy",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.faraday_law",
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Self-inductance and magnetic field energy: definitions and notation",
+        "Self-inductance and magnetic field energy: core result",
+        "Self-inductance and magnetic field energy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Self-inductance and magnetic field energy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Self-inductance and magnetic field energy",
+            "Identify the variables, constraints and hypotheses in Self-inductance and magnetic field energy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Self-inductance and magnetic field energy: core result",
+          "subgoals": [
+            "Explain the central statement for Self-inductance and magnetic field energy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Self-inductance and magnetic field energy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Self-inductance and magnetic field energy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.self_inductance.md"
+    },
+    {
+      "id": "em.edyn.mutual_inductance",
+      "label": "Mutual inductance and coupled transformers",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.self_inductance",
+        "em.diel.ac_impedance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mutual inductance and coupled transformers: definitions and notation",
+        "Mutual inductance and coupled transformers: core result",
+        "Mutual inductance and coupled transformers: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mutual inductance and coupled transformers: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mutual inductance and coupled transformers",
+            "Identify the variables, constraints and hypotheses in Mutual inductance and coupled transformers",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mutual inductance and coupled transformers: core result",
+          "subgoals": [
+            "Explain the central statement for Mutual inductance and coupled transformers in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mutual inductance and coupled transformers: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mutual inductance and coupled transformers",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.mutual_inductance.md"
+    },
+    {
+      "id": "em.edyn.displacement_current",
+      "label": "Maxwell's displacement current",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.ampere_law",
+        "em.diel.current_continuity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maxwell's displacement current: definitions and notation",
+        "Maxwell's displacement current: core result",
+        "Maxwell's displacement current: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maxwell's displacement current: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maxwell's displacement current",
+            "Identify the variables, constraints and hypotheses in Maxwell's displacement current",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maxwell's displacement current: core result",
+          "subgoals": [
+            "Explain the central statement for Maxwell's displacement current in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maxwell's displacement current: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maxwell's displacement current",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.displacement_current.md"
+    },
+    {
+      "id": "em.edyn.maxwell_differential",
+      "label": "Maxwell equations in differential form",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.estat.gauss_law",
+        "em.edyn.faraday_law",
+        "em.edyn.displacement_current"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maxwell equations in differential form: definitions and notation",
+        "Maxwell equations in differential form: core result",
+        "Maxwell equations in differential form: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maxwell equations in differential form: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maxwell equations in differential form",
+            "Identify the variables, constraints and hypotheses in Maxwell equations in differential form",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maxwell equations in differential form: core result",
+          "subgoals": [
+            "Explain the central statement for Maxwell equations in differential form in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maxwell equations in differential form: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maxwell equations in differential form",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.maxwell_differential.md"
+    },
+    {
+      "id": "em.edyn.maxwell_integral",
+      "label": "Maxwell equations in integral form and media",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.maxwell_differential",
+        "em.diel.displacement_field",
+        "em.mag.auxiliary_field_h"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maxwell equations in integral form and media: definitions and notation",
+        "Maxwell equations in integral form and media: core result",
+        "Maxwell equations in integral form and media: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maxwell equations in integral form and media: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maxwell equations in integral form and media",
+            "Identify the variables, constraints and hypotheses in Maxwell equations in integral form and media",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maxwell equations in integral form and media: core result",
+          "subgoals": [
+            "Explain the central statement for Maxwell equations in integral form and media in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maxwell equations in integral form and media: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maxwell equations in integral form and media",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.maxwell_integral.md"
+    },
+    {
+      "id": "em.edyn.poynting_theorem",
+      "label": "Poynting vector and electromagnetic energy balance",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.maxwell_differential",
+        "em.estat.energy_electrostatic",
+        "em.edyn.self_inductance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Poynting vector and electromagnetic energy balance: definitions and notation",
+        "Poynting vector and electromagnetic energy balance: core result",
+        "Poynting vector and electromagnetic energy balance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Poynting vector and electromagnetic energy balance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Poynting vector and electromagnetic energy balance",
+            "Identify the variables, constraints and hypotheses in Poynting vector and electromagnetic energy balance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Poynting vector and electromagnetic energy balance: core result",
+          "subgoals": [
+            "Explain the central statement for Poynting vector and electromagnetic energy balance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Poynting vector and electromagnetic energy balance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Poynting vector and electromagnetic energy balance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.poynting_theorem.md"
+    },
+    {
+      "id": "em.edyn.em_momentum",
+      "label": "Electromagnetic momentum and Maxwell stress tensor",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.poynting_theorem",
+        "mech.cons.linear_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electromagnetic momentum and Maxwell stress tensor: definitions and notation",
+        "Electromagnetic momentum and Maxwell stress tensor: core result",
+        "Electromagnetic momentum and Maxwell stress tensor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electromagnetic momentum and Maxwell stress tensor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electromagnetic momentum and Maxwell stress tensor",
+            "Identify the variables, constraints and hypotheses in Electromagnetic momentum and Maxwell stress tensor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electromagnetic momentum and Maxwell stress tensor: core result",
+          "subgoals": [
+            "Explain the central statement for Electromagnetic momentum and Maxwell stress tensor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electromagnetic momentum and Maxwell stress tensor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electromagnetic momentum and Maxwell stress tensor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.em_momentum.md"
+    },
+    {
+      "id": "em.edyn.gauge_potentials",
+      "label": "Electrodynamic potentials and Lorenz gauge",
+      "domain": "electromagnetism",
+      "subdomain": "em.electrodynamics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.mag.vector_potential",
+        "em.edyn.maxwell_differential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electrodynamic potentials and Lorenz gauge: definitions and notation",
+        "Electrodynamic potentials and Lorenz gauge: core result",
+        "Electrodynamic potentials and Lorenz gauge: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electrodynamic potentials and Lorenz gauge: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electrodynamic potentials and Lorenz gauge",
+            "Identify the variables, constraints and hypotheses in Electrodynamic potentials and Lorenz gauge",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electrodynamic potentials and Lorenz gauge: core result",
+          "subgoals": [
+            "Explain the central statement for Electrodynamic potentials and Lorenz gauge in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electrodynamic potentials and Lorenz gauge: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electrodynamic potentials and Lorenz gauge",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.edyn.gauge_potentials.md"
+    },
+    {
+      "id": "em.wave.wave_equation",
+      "label": "Electromagnetic wave equation in vacuum",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.maxwell_differential",
+        "ode.pde.wave"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electromagnetic wave equation in vacuum: definitions and notation",
+        "Electromagnetic wave equation in vacuum: core result",
+        "Electromagnetic wave equation in vacuum: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electromagnetic wave equation in vacuum: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electromagnetic wave equation in vacuum",
+            "Identify the variables, constraints and hypotheses in Electromagnetic wave equation in vacuum",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electromagnetic wave equation in vacuum: core result",
+          "subgoals": [
+            "Explain the central statement for Electromagnetic wave equation in vacuum in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electromagnetic wave equation in vacuum: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electromagnetic wave equation in vacuum",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.wave_equation.md"
+    },
+    {
+      "id": "em.wave.plane_polarization",
+      "label": "Plane electromagnetic waves and polarization",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.wave_equation",
+        "complex.adv.exponential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Plane electromagnetic waves and polarization: definitions and notation",
+        "Plane electromagnetic waves and polarization: core result",
+        "Plane electromagnetic waves and polarization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Plane electromagnetic waves and polarization: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Plane electromagnetic waves and polarization",
+            "Identify the variables, constraints and hypotheses in Plane electromagnetic waves and polarization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Plane electromagnetic waves and polarization: core result",
+          "subgoals": [
+            "Explain the central statement for Plane electromagnetic waves and polarization in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Plane electromagnetic waves and polarization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Plane electromagnetic waves and polarization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.plane_polarization.md"
+    },
+    {
+      "id": "em.wave.fresnel_reflection",
+      "label": "Reflection, refraction and Fresnel equations",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.plane_polarization",
+        "em.diel.boundary_conditions",
+        "em.mag.magnetic_boundary"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reflection, refraction and Fresnel equations: definitions and notation",
+        "Reflection, refraction and Fresnel equations: core result",
+        "Reflection, refraction and Fresnel equations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reflection, refraction and Fresnel equations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reflection, refraction and Fresnel equations",
+            "Identify the variables, constraints and hypotheses in Reflection, refraction and Fresnel equations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reflection, refraction and Fresnel equations: core result",
+          "subgoals": [
+            "Explain the central statement for Reflection, refraction and Fresnel equations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reflection, refraction and Fresnel equations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reflection, refraction and Fresnel equations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.fresnel_reflection.md"
+    },
+    {
+      "id": "em.wave.conductors_skin",
+      "label": "Electromagnetic waves in conductors and skin depth",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.plane_polarization",
+        "em.diel.ohms_law_resistance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electromagnetic waves in conductors and skin depth: definitions and notation",
+        "Electromagnetic waves in conductors and skin depth: core result",
+        "Electromagnetic waves in conductors and skin depth: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electromagnetic waves in conductors and skin depth: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electromagnetic waves in conductors and skin depth",
+            "Identify the variables, constraints and hypotheses in Electromagnetic waves in conductors and skin depth",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electromagnetic waves in conductors and skin depth: core result",
+          "subgoals": [
+            "Explain the central statement for Electromagnetic waves in conductors and skin depth in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electromagnetic waves in conductors and skin depth: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electromagnetic waves in conductors and skin depth",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.conductors_skin.md"
+    },
+    {
+      "id": "em.wave.waveguides",
+      "label": "Rectangular waveguides and cutoff frequencies",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.conductors_skin",
+        "ode.boundary.eigenfunction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rectangular waveguides and cutoff frequencies: definitions and notation",
+        "Rectangular waveguides and cutoff frequencies: core result",
+        "Rectangular waveguides and cutoff frequencies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rectangular waveguides and cutoff frequencies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rectangular waveguides and cutoff frequencies",
+            "Identify the variables, constraints and hypotheses in Rectangular waveguides and cutoff frequencies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rectangular waveguides and cutoff frequencies: core result",
+          "subgoals": [
+            "Explain the central statement for Rectangular waveguides and cutoff frequencies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rectangular waveguides and cutoff frequencies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rectangular waveguides and cutoff frequencies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.waveguides.md"
+    },
+    {
+      "id": "em.wave.resonant_cavities",
+      "label": "Electromagnetic resonant cavities and quality factor",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.waveguides",
+        "mech.osc.driven_resonance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electromagnetic resonant cavities and quality factor: definitions and notation",
+        "Electromagnetic resonant cavities and quality factor: core result",
+        "Electromagnetic resonant cavities and quality factor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electromagnetic resonant cavities and quality factor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electromagnetic resonant cavities and quality factor",
+            "Identify the variables, constraints and hypotheses in Electromagnetic resonant cavities and quality factor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electromagnetic resonant cavities and quality factor: core result",
+          "subgoals": [
+            "Explain the central statement for Electromagnetic resonant cavities and quality factor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electromagnetic resonant cavities and quality factor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electromagnetic resonant cavities and quality factor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.resonant_cavities.md"
+    },
+    {
+      "id": "em.wave.retarded_potentials",
+      "label": "Retarded potentials and causal propagation",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.gauge_potentials",
+        "em.wave.wave_equation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Retarded potentials and causal propagation: definitions and notation",
+        "Retarded potentials and causal propagation: core result",
+        "Retarded potentials and causal propagation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Retarded potentials and causal propagation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Retarded potentials and causal propagation",
+            "Identify the variables, constraints and hypotheses in Retarded potentials and causal propagation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Retarded potentials and causal propagation: core result",
+          "subgoals": [
+            "Explain the central statement for Retarded potentials and causal propagation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Retarded potentials and causal propagation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Retarded potentials and causal propagation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.retarded_potentials.md"
+    },
+    {
+      "id": "em.wave.dipole_radiation",
+      "label": "Electric dipole radiation and Larmor formula",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.retarded_potentials",
+        "em.edyn.poynting_theorem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electric dipole radiation and Larmor formula: definitions and notation",
+        "Electric dipole radiation and Larmor formula: core result",
+        "Electric dipole radiation and Larmor formula: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electric dipole radiation and Larmor formula: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electric dipole radiation and Larmor formula",
+            "Identify the variables, constraints and hypotheses in Electric dipole radiation and Larmor formula",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electric dipole radiation and Larmor formula: core result",
+          "subgoals": [
+            "Explain the central statement for Electric dipole radiation and Larmor formula in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electric dipole radiation and Larmor formula: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electric dipole radiation and Larmor formula",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.dipole_radiation.md"
+    },
+    {
+      "id": "em.wave.field_tensor",
+      "label": "Relativistic electromagnetic field tensor",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.edyn.gauge_potentials",
+        "mech.osc.four_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Relativistic electromagnetic field tensor: definitions and notation",
+        "Relativistic electromagnetic field tensor: core result",
+        "Relativistic electromagnetic field tensor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Relativistic electromagnetic field tensor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Relativistic electromagnetic field tensor",
+            "Identify the variables, constraints and hypotheses in Relativistic electromagnetic field tensor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Relativistic electromagnetic field tensor: core result",
+          "subgoals": [
+            "Explain the central statement for Relativistic electromagnetic field tensor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Relativistic electromagnetic field tensor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Relativistic electromagnetic field tensor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.field_tensor.md"
+    },
+    {
+      "id": "em.wave.covariant_maxwell",
+      "label": "Covariant Maxwell equations and field invariants",
+      "domain": "electromagnetism",
+      "subdomain": "em.waves_relativity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.field_tensor",
+        "mech.osc.lorentz_kinematics"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Covariant Maxwell equations and field invariants: definitions and notation",
+        "Covariant Maxwell equations and field invariants: core result",
+        "Covariant Maxwell equations and field invariants: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Covariant Maxwell equations and field invariants: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Covariant Maxwell equations and field invariants",
+            "Identify the variables, constraints and hypotheses in Covariant Maxwell equations and field invariants",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Covariant Maxwell equations and field invariants: core result",
+          "subgoals": [
+            "Explain the central statement for Covariant Maxwell equations and field invariants in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Covariant Maxwell equations and field invariants: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Covariant Maxwell equations and field invariants",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/em.wave.covariant_maxwell.md"
+    }
+  ]
+}

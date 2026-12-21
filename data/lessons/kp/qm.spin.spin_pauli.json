@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Electron spin-half and Pauli matrices: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Electron spin-half and Pauli matrices",
+      "Identify the variables, constraints and hypotheses in Electron spin-half and Pauli matrices",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Electron spin-half and Pauli matrices: core result",
+    "subgoals": [
+      "Explain the central statement for Electron spin-half and Pauli matrices in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Electron spin-half and Pauli matrices: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Electron spin-half and Pauli matrices",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

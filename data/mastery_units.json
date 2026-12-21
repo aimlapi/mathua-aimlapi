@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3280,
-  "unit_count": 191,
+  "concept_count": 3480,
+  "unit_count": 219,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -1584,6 +1584,164 @@
       "concept_count": 4
     },
     {
+      "id": "classical_mechanics.b10",
+      "title": "Classical Mechanics · Stage 11",
+      "domain": "classical_mechanics",
+      "band": 10,
+      "depth_min": 31,
+      "depth_max": 32,
+      "subdomains": [
+        "mech.kinematics"
+      ],
+      "concept_ids": [
+        "mech.kin.position_velocity",
+        "mech.kin.relative_velocity"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "classical_mechanics.b11",
+      "title": "Classical Mechanics · Stage 12",
+      "domain": "classical_mechanics",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 33,
+      "subdomains": [
+        "mech.newtonian",
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.newt.first_law",
+        "mech.osc.lorentz_kinematics"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "classical_mechanics.b12",
+      "title": "Classical Mechanics · Stage 13",
+      "domain": "classical_mechanics",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.work_energy",
+        "mech.kin.acceleration_1d",
+        "mech.kin.circular_motion",
+        "mech.kin.dimensional_analysis",
+        "mech.kin.intrinsic_coords",
+        "mech.kin.polar_velocity",
+        "mech.kin.projectile_motion",
+        "mech.newt.fluid_drag",
+        "mech.newt.free_body",
+        "mech.newt.second_law",
+        "mech.newt.third_law",
+        "mech.rot.torque_angmom"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "classical_mechanics.b13",
+      "title": "Classical Mechanics · Stage 14",
+      "domain": "classical_mechanics",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.conservative_forces",
+        "mech.cons.energy_conservation",
+        "mech.cons.linear_momentum",
+        "mech.cons.power_efficiency",
+        "mech.cons.stability_equilibria",
+        "mech.kin.kinematic_constraints",
+        "mech.kin.polar_acceleration",
+        "mech.newt.center_of_mass",
+        "mech.newt.constrained_pulleys",
+        "mech.newt.equilibrium_statics",
+        "mech.newt.particle_systems",
+        "mech.newt.static_kinetic_friction",
+        "mech.osc.generalized_coords",
+        "mech.rot.central_force",
+        "mech.rot.coriolis_effects",
+        "mech.rot.euler_equations",
+        "mech.rot.inertia_tensor",
+        "mech.rot.moment_of_inertia",
+        "mech.rot.newton_gravitation",
+        "mech.rot.noninertial_frames",
+        "mech.rot.rolling_motion"
+      ],
+      "concept_count": 21
+    },
+    {
+      "id": "classical_mechanics.b14",
+      "title": "Classical Mechanics · Stage 15",
+      "domain": "classical_mechanics",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "mech.conservation",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.cm_frame_collisions",
+        "mech.cons.elastic_collisions",
+        "mech.cons.inelastic_collisions",
+        "mech.cons.rocket_equation",
+        "mech.osc.coupled_normal_modes",
+        "mech.osc.damped_oscillator",
+        "mech.osc.driven_resonance",
+        "mech.osc.four_momentum",
+        "mech.osc.simple_harmonic",
+        "mech.rot.kepler_orbits"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "classical_mechanics.b15",
+      "title": "Classical Mechanics · Stage 16",
+      "domain": "classical_mechanics",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 46,
+      "subdomains": [
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.osc.lagrangian_mechanics"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "classical_mechanics.b16",
+      "title": "Classical Mechanics · Stage 17",
+      "domain": "classical_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 49,
+      "subdomains": [
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.osc.hamiltonian_phase_space",
+        "mech.osc.symmetries_cyclic"
+      ],
+      "concept_count": 2
+    },
+    {
       "id": "complex_numbers.b3",
       "title": "Complex Numbers · Stage 4",
       "domain": "complex_numbers",
@@ -2527,6 +2685,136 @@
         "discrete.combinatorics.egf"
       ],
       "concept_count": 1
+    },
+    {
+      "id": "electromagnetism.b12",
+      "title": "Electromagnetism · Stage 13",
+      "domain": "electromagnetism",
+      "band": 12,
+      "depth_min": 38,
+      "depth_max": 38,
+      "subdomains": [
+        "em.electrostatics"
+      ],
+      "concept_ids": [
+        "em.estat.coulomb_law"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "electromagnetism.b13",
+      "title": "Electromagnetism · Stage 14",
+      "domain": "electromagnetism",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ],
+      "concept_ids": [
+        "em.diel.current_continuity",
+        "em.estat.conductors_shielding",
+        "em.estat.electric_field",
+        "em.estat.electric_potential",
+        "em.estat.energy_electrostatic",
+        "em.estat.gauss_law",
+        "em.estat.multipole_expansion",
+        "em.estat.poisson_laplace",
+        "em.mag.force_on_currents",
+        "em.mag.lorentz_force"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "electromagnetism.b14",
+      "title": "Electromagnetism · Stage 15",
+      "domain": "electromagnetism",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ],
+      "concept_ids": [
+        "em.diel.boundary_conditions",
+        "em.diel.capacitance",
+        "em.diel.displacement_field",
+        "em.diel.kirchhoff_laws",
+        "em.diel.ohms_law_resistance",
+        "em.diel.polarization_bound",
+        "em.diel.rc_transients",
+        "em.edyn.displacement_current",
+        "em.edyn.faraday_law",
+        "em.estat.method_of_images",
+        "em.estat.uniqueness_boundary",
+        "em.mag.ampere_law",
+        "em.mag.biot_savart",
+        "em.mag.vector_potential"
+      ],
+      "concept_count": 14
+    },
+    {
+      "id": "electromagnetism.b15",
+      "title": "Electromagnetism · Stage 16",
+      "domain": "electromagnetism",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "concept_ids": [
+        "em.diel.ac_impedance",
+        "em.diel.rlc_oscillations",
+        "em.edyn.em_momentum",
+        "em.edyn.gauge_potentials",
+        "em.edyn.lenz_motional",
+        "em.edyn.maxwell_differential",
+        "em.edyn.mutual_inductance",
+        "em.edyn.poynting_theorem",
+        "em.edyn.self_inductance",
+        "em.mag.auxiliary_field_h",
+        "em.mag.magnetic_dipoles",
+        "em.mag.magnetization_bound",
+        "em.wave.field_tensor",
+        "em.wave.plane_polarization",
+        "em.wave.retarded_potentials",
+        "em.wave.wave_equation"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "electromagnetism.b16",
+      "title": "Electromagnetism · Stage 17",
+      "domain": "electromagnetism",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "em.electrodynamics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "concept_ids": [
+        "em.edyn.maxwell_integral",
+        "em.mag.ferromagnetism",
+        "em.mag.magnetic_boundary",
+        "em.wave.conductors_skin",
+        "em.wave.covariant_maxwell",
+        "em.wave.dipole_radiation",
+        "em.wave.fresnel_reflection",
+        "em.wave.resonant_cavities",
+        "em.wave.waveguides"
+      ],
+      "concept_count": 9
     },
     {
       "id": "fractions.b2",
@@ -5629,6 +5917,189 @@
       "concept_count": 5
     },
     {
+      "id": "quantum_mechanics.b14",
+      "title": "Quantum Mechanics · Stage 15",
+      "domain": "quantum_mechanics",
+      "band": 14,
+      "depth_min": 43,
+      "depth_max": 44,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.doppler_effect",
+        "qm.wave.standing_waves",
+        "qm.wave.superposition_beats",
+        "qm.wave.traveling_waves"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "quantum_mechanics.b15",
+      "title": "Quantum Mechanics · Stage 16",
+      "domain": "quantum_mechanics",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 45,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.phase_group_velocity"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "quantum_mechanics.b16",
+      "title": "Quantum Mechanics · Stage 17",
+      "domain": "quantum_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.double_slit",
+        "qm.wave.fraunhofer_diffraction",
+        "qm.wave.geometric_optics",
+        "qm.wave.rayleigh_resolution",
+        "qm.wave.thin_films"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "quantum_mechanics.b19",
+      "title": "Quantum Mechanics · Stage 20",
+      "domain": "quantum_mechanics",
+      "band": 19,
+      "depth_min": 58,
+      "depth_max": 59,
+      "subdomains": [
+        "qm.foundations"
+      ],
+      "concept_ids": [
+        "qm.found.compton_scattering",
+        "qm.found.photoelectric"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "quantum_mechanics.b20",
+      "title": "Quantum Mechanics · Stage 21",
+      "domain": "quantum_mechanics",
+      "band": 20,
+      "depth_min": 60,
+      "depth_max": 62,
+      "subdomains": [
+        "qm.foundations"
+      ],
+      "concept_ids": [
+        "qm.found.born_rule",
+        "qm.found.de_broglie",
+        "qm.found.heisenberg_uncertainty",
+        "qm.found.wave_packets"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "quantum_mechanics.b21",
+      "title": "Quantum Mechanics · Stage 22",
+      "domain": "quantum_mechanics",
+      "band": 21,
+      "depth_min": 63,
+      "depth_max": 65,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.foundations",
+        "qm.one_d"
+      ],
+      "concept_ids": [
+        "qm.form.dirac_braket",
+        "qm.found.ehrenfest",
+        "qm.found.probability_current",
+        "qm.found.tdse",
+        "qm.found.tise_stationary",
+        "qm.oned.infinite_well"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "quantum_mechanics.b22",
+      "title": "Quantum Mechanics · Stage 23",
+      "domain": "quantum_mechanics",
+      "band": 22,
+      "depth_min": 66,
+      "depth_max": 68,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.one_d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.commutators_uncertainty",
+        "qm.form.hermitian_observables",
+        "qm.form.landau_levels",
+        "qm.form.orbital_angmom",
+        "qm.form.time_evolution",
+        "qm.oned.coherent_states",
+        "qm.oned.delta_potential",
+        "qm.oned.finite_well",
+        "qm.oned.qho_analytic",
+        "qm.oned.qho_ladder",
+        "qm.oned.step_potential",
+        "qm.oned.tunneling",
+        "qm.spin.perturbation_nondeg",
+        "qm.spin.variational_principle"
+      ],
+      "concept_count": 14
+    },
+    {
+      "id": "quantum_mechanics.b23",
+      "title": "Quantum Mechanics · Stage 24",
+      "domain": "quantum_mechanics",
+      "band": 23,
+      "depth_min": 69,
+      "depth_max": 71,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.one_d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.central_potentials",
+        "qm.form.hydrogen_spectrum",
+        "qm.form.spherical_harmonics",
+        "qm.oned.double_well",
+        "qm.oned.scattering_matrix",
+        "qm.spin.addition_angmom",
+        "qm.spin.entanglement_bell",
+        "qm.spin.fermi_golden_rule",
+        "qm.spin.identical_particles",
+        "qm.spin.spin_pauli",
+        "qm.spin.stern_gerlach",
+        "qm.spin.wkb_approximation"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "quantum_mechanics.b24",
+      "title": "Quantum Mechanics · Stage 25",
+      "domain": "quantum_mechanics",
+      "band": 24,
+      "depth_min": 72,
+      "depth_max": 72,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.hydrogen_wavefunctions",
+        "qm.spin.perturbation_deg"
+      ],
+      "concept_count": 2
+    },
+    {
       "id": "real_analysis.b9",
       "title": "Real Analysis · Stage 10",
       "domain": "real_analysis",
@@ -6095,6 +6566,163 @@
         "stat.reg.poisson"
       ],
       "concept_count": 3
+    },
+    {
+      "id": "thermodynamics_statmech.b13",
+      "title": "Thermodynamics Statmech · Stage 14",
+      "domain": "thermodynamics_statmech",
+      "band": 13,
+      "depth_min": 41,
+      "depth_max": 41,
+      "subdomains": [
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.laws.zeroth_temperature"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "thermodynamics_statmech.b14",
+      "title": "Thermodynamics Statmech · Stage 15",
+      "domain": "thermodynamics_statmech",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.kin.kinetic_pressure",
+        "thermo.kin.maxwell_boltzmann",
+        "thermo.laws.heat_first_law",
+        "thermo.laws.ideal_gas",
+        "thermo.laws.quasistatic_work",
+        "thermo.laws.van_der_waals"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "thermodynamics_statmech.b15",
+      "title": "Thermodynamics Statmech · Stage 16",
+      "domain": "thermodynamics_statmech",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.ent.carnot_cycle",
+        "thermo.ent.second_law",
+        "thermo.kin.mean_free_path",
+        "thermo.laws.adiabatic_process",
+        "thermo.laws.enthalpy_throttling",
+        "thermo.laws.heat_capacities",
+        "thermo.laws.heat_transfer_modes",
+        "thermo.laws.isothermal_process"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "thermodynamics_statmech.b16",
+      "title": "Thermodynamics Statmech · Stage 17",
+      "domain": "thermodynamics_statmech",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.potentials"
+      ],
+      "concept_ids": [
+        "thermo.ent.clausius_theorem",
+        "thermo.ent.engine_cycles",
+        "thermo.ent.entropy_changes",
+        "thermo.ent.entropy_maximum",
+        "thermo.ent.fundamental_relation",
+        "thermo.ent.irreversibility_exergy",
+        "thermo.ent.refrigerators_pumps",
+        "thermo.ent.third_law",
+        "thermo.kin.microstates_boltzmann",
+        "thermo.pot.helmholtz"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b17",
+      "title": "Thermodynamics Statmech · Stage 18",
+      "domain": "thermodynamics_statmech",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.kin.canonical_boltzmann",
+        "thermo.kin.microcanonical",
+        "thermo.kin.partition_function",
+        "thermo.pot.chemical_equilibrium",
+        "thermo.pot.chemical_potential",
+        "thermo.pot.gibbs",
+        "thermo.pot.gibbs_duhem",
+        "thermo.pot.maxwell_relations",
+        "thermo.pot.thermodynamic_identities",
+        "thermo.qstat.density_of_states"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b18",
+      "title": "Thermodynamics Statmech · Stage 19",
+      "domain": "thermodynamics_statmech",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.kin.energy_fluctuations",
+        "thermo.kin.grand_canonical",
+        "thermo.kin.sackur_tetrode",
+        "thermo.pot.clausius_clapeyron",
+        "thermo.pot.critical_points",
+        "thermo.pot.phase_coexistence",
+        "thermo.qstat.bose_einstein",
+        "thermo.qstat.equipartition",
+        "thermo.qstat.fermi_dirac",
+        "thermo.qstat.quantum_occupations"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b19",
+      "title": "Thermodynamics Statmech · Stage 20",
+      "domain": "thermodynamics_statmech",
+      "band": 19,
+      "depth_min": 57,
+      "depth_max": 58,
+      "subdomains": [
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.qstat.bec",
+        "thermo.qstat.debye_solids",
+        "thermo.qstat.degenerate_fermi_gas",
+        "thermo.qstat.ising_mean_field",
+        "thermo.qstat.planck_blackbody"
+      ],
+      "concept_count": 5
     },
     {
       "id": "topology.b10",

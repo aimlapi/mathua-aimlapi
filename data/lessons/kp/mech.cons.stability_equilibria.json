@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Equilibria and potential-energy stability: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Equilibria and potential-energy stability",
+      "Identify the variables, constraints and hypotheses in Equilibria and potential-energy stability",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Equilibria and potential-energy stability: core result",
+    "subgoals": [
+      "Explain the central statement for Equilibria and potential-energy stability in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Equilibria and potential-energy stability: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Equilibria and potential-energy stability",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

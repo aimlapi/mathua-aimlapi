@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Entropy calculation for ideal gases and mixing: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Entropy calculation for ideal gases and mixing",
+      "Identify the variables, constraints and hypotheses in Entropy calculation for ideal gases and mixing",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Entropy calculation for ideal gases and mixing: core result",
+    "subgoals": [
+      "Explain the central statement for Entropy calculation for ideal gases and mixing in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Entropy calculation for ideal gases and mixing: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Entropy calculation for ideal gases and mixing",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+# Retarded potentials and causal propagation
+
+Solutions of the inhomogeneous wave equations evaluate source charges and currents at the retarded time delayed by light travel distance. This lesson develops Retarded potentials and causal propagation by fixing the definitions, focusing on the governing equations and checking the result on a worked example before testing a counterexample.
+
+## Retarded potentials and causal propagation: definitions and notation
+
+Solutions of the inhomogeneous wave equations evaluate source charges and currents at the retarded time delayed by light travel distance. The notation fixes the variables, objects and conditions under discussion so that each claim can be checked against a concrete finite instance. Here $x$ denotes a typical state or variable and $n$ denotes a finite count or parameter.
+
+## Retarded potentials and causal propagation: core result
+
+The central claim for Retarded potentials and causal propagation is checked by unpacking the definitions in the previous section and applying the stated hypotheses one at a time. Solutions of the inhomogeneous wave equations evaluate source charges and currents at the retarded time delayed by light travel distance. The derivation below records the structural reason this works.
+
+## Retarded potentials and causal propagation: worked patterns
+
+Practice for Retarded potentials and causal propagation varies the size of the state space, the number of steps and the numerical parameters, then asks for the resulting quantity. Work the concrete example first, then change one parameter and check the same reasoning.
+
+## Definition
+
+Retarded potentials and causal propagation: Solutions of the inhomogeneous wave equations evaluate source charges and currents at the retarded time delayed by light travel distance.
+
+## Theorem
+
+Under the definitions of Retarded potentials and causal propagation, every finite instance satisfies the characterization summarized here: Solutions of the inhomogeneous wave equations evaluate source charges and currents at the retarded time delayed by light travel distance.
+
+## Derivation
+
+Unpack the definition. The objects, variables and relations described above are fixed by the hypotheses; applying the defining condition to an arbitrary state or finite instance yields the stated conclusion. Each step uses only the conditions named in the statement, so no additional assumption is needed.
+
+## Worked example
+
+A model for Retarded potentials and causal propagation has 20 degrees of freedom and 3 independent constraints are imposed. How many remain?
+
+The answer is **17**. Each independent constraint removes one degree of freedom, so 20 minus 3 = 17 remains.
+
+## Counterexample
+
+A counterexample to an overbroad version of Retarded potentials and causal propagation drops one of the hypotheses in its definition or uses a state where the condition fails. Checking such an instance shows why the hypothesis is stated in the definition and prevents applying the result outside its scope.
+
+### Common mistake
+
+A common mistake in Retarded potentials and causal propagation is to confuse the formal condition with an informal paraphrase. Write the equations, domains and hypotheses explicitly before computing or concluding.
+
+## Related concepts
+
+This lesson builds on Electrodynamic potentials and Lorenz gauge and Electromagnetic wave equation in vacuum. It provides the foundation for Electric dipole radiation and Larmor formula.

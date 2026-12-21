@@ -3175,5 +3175,100 @@
       "diffgeo.lie.bch",
       "diffgeo.lie.root_systems"
     ]
+  },
+  {
+    "id": "mech",
+    "name": "Classical Mechanics",
+    "grade": "university",
+    "description": "Kinematics, Newtonian dynamics, conservation laws, rigid-body rotation, gravitation, oscillations, Lagrangian and Hamiltonian mechanics and special relativistic kinematics.",
+    "targets": [
+      "mech.kin.projectile_motion",
+      "mech.kin.intrinsic_coords",
+      "mech.kin.dimensional_analysis",
+      "mech.newt.static_kinetic_friction",
+      "mech.newt.constrained_pulleys",
+      "mech.newt.equilibrium_statics",
+      "mech.cons.power_efficiency",
+      "mech.cons.inelastic_collisions",
+      "mech.cons.cm_frame_collisions",
+      "mech.cons.rocket_equation",
+      "mech.rot.rolling_motion",
+      "mech.rot.euler_equations",
+      "mech.rot.coriolis_effects",
+      "mech.rot.kepler_orbits",
+      "mech.osc.driven_resonance",
+      "mech.osc.coupled_normal_modes",
+      "mech.osc.symmetries_cyclic",
+      "mech.osc.hamiltonian_phase_space",
+      "mech.osc.four_momentum"
+    ]
+  },
+  {
+    "id": "em",
+    "name": "Electromagnetism",
+    "grade": "university",
+    "description": "Electrostatics, dielectrics and circuits, magnetostatics, Faraday induction, Maxwell equations, electromagnetic waves, radiation and relativistic field tensors.",
+    "targets": [
+      "em.estat.method_of_images",
+      "em.mag.force_on_currents",
+      "em.mag.ferromagnetism",
+      "em.edyn.lenz_motional",
+      "em.edyn.mutual_inductance",
+      "em.edyn.maxwell_integral",
+      "em.edyn.em_momentum",
+      "em.wave.fresnel_reflection",
+      "em.wave.resonant_cavities",
+      "em.wave.dipole_radiation",
+      "em.wave.covariant_maxwell"
+    ]
+  },
+  {
+    "id": "thermo",
+    "name": "Thermodynamics and Statistical Mechanics",
+    "grade": "university",
+    "description": "Laws of thermodynamics, heat engines, entropy, thermodynamic potentials, phase transitions, kinetic theory, statistical ensembles and quantum statistical mechanics.",
+    "targets": [
+      "thermo.laws.heat_transfer_modes",
+      "thermo.ent.refrigerators_pumps",
+      "thermo.ent.irreversibility_exergy",
+      "thermo.ent.third_law",
+      "thermo.ent.engine_cycles",
+      "thermo.ent.entropy_maximum",
+      "thermo.pot.thermodynamic_identities",
+      "thermo.pot.chemical_equilibrium",
+      "thermo.kin.mean_free_path",
+      "thermo.kin.energy_fluctuations",
+      "thermo.kin.sackur_tetrode",
+      "thermo.qstat.equipartition",
+      "thermo.qstat.degenerate_fermi_gas",
+      "thermo.qstat.bec",
+      "thermo.qstat.debye_solids",
+      "thermo.qstat.ising_mean_field"
+    ]
+  },
+  {
+    "id": "qm",
+    "name": "Waves, Optics and Quantum Mechanics",
+    "grade": "university",
+    "description": "Mechanical and optical waves, interference and diffraction, quantum foundations, one-dimensional Schrodinger systems, Dirac formalism, hydrogen atom, spin and approximation methods.",
+    "targets": [
+      "qm.wave.doppler_effect",
+      "qm.wave.geometric_optics",
+      "qm.wave.thin_films",
+      "qm.wave.rayleigh_resolution",
+      "qm.found.ehrenfest",
+      "qm.oned.delta_potential",
+      "qm.oned.coherent_states",
+      "qm.oned.scattering_matrix",
+      "qm.oned.double_well",
+      "qm.form.hydrogen_wavefunctions",
+      "qm.form.landau_levels",
+      "qm.spin.identical_particles",
+      "qm.spin.perturbation_deg",
+      "qm.spin.variational_principle",
+      "qm.spin.wkb_approximation",
+      "qm.spin.fermi_golden_rule",
+      "qm.spin.entanglement_bell"
+    ]
   }
 ]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lagrangian mechanics for physical systems: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lagrangian mechanics for physical systems",
+      "Identify the variables, constraints and hypotheses in Lagrangian mechanics for physical systems",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lagrangian mechanics for physical systems: core result",
+    "subgoals": [
+      "Explain the central statement for Lagrangian mechanics for physical systems in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lagrangian mechanics for physical systems: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lagrangian mechanics for physical systems",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

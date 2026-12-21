@@ -833,17 +833,20 @@
       "label": "Mechanics of particles and systems",
       "status": "partial_subdomain",
       "existing_domains": [
+        "classical_mechanics",
         "differential_equations"
       ],
       "existing_subdomains": [
-        "differential_equations.variational"
+        "differential_equations.variational",
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
       ],
       "planned_waves": [
-        17,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
         "mathematical_physics"
       ],
       "reason": ""
@@ -879,81 +882,95 @@
     {
       "code": "78",
       "label": "Optics, electromagnetic theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        18,
-        20
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "electromagnetism",
         "quantum_mechanics"
       ],
+      "existing_subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics",
+        "qm.waves_optics"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "80",
       "label": "Classical thermodynamics, heat transfer",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        19
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "thermodynamics_statmech"
       ],
+      "existing_subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "81",
       "label": "Quantum theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "quantum_mechanics"
+      ],
+      "existing_subdomains": [
+        "qm.formalism_3d",
+        "qm.foundations",
+        "qm.one_d",
+        "qm.spin_approx"
+      ],
       "planned_waves": [
-        20,
         30
       ],
       "planned_domains": [
-        "mathematical_physics",
-        "quantum_mechanics"
+        "mathematical_physics"
       ],
       "reason": ""
     },
     {
       "code": "82",
       "label": "Statistical mechanics, structure of matter",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "quantum_mechanics",
+        "thermodynamics_statmech"
+      ],
+      "existing_subdomains": [
+        "thermo.quantum_stat"
+      ],
       "planned_waves": [
-        19,
-        20,
         30
       ],
       "planned_domains": [
-        "mathematical_physics",
-        "quantum_mechanics",
-        "thermodynamics_statmech"
+        "mathematical_physics"
       ],
       "reason": ""
     },
     {
       "code": "83",
       "label": "Relativity and gravitational theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "classical_mechanics",
+        "electromagnetism"
+      ],
+      "existing_subdomains": [
+        "em.waves_relativity",
+        "mech.oscillations_analytical"
+      ],
       "planned_waves": [
-        17,
-        18,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
-        "electromagnetism",
         "mathematical_physics"
       ],
       "reason": ""
@@ -1164,14 +1181,19 @@
       "msc": [
         "70"
       ],
-      "status": "planned",
-      "planned_waves": [
-        17
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "classical_mechanics"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
+      ]
     },
     {
       "id": "electromagnetism",
@@ -1179,14 +1201,19 @@
       "msc": [
         "78"
       ],
-      "status": "planned",
-      "planned_waves": [
-        18
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "electromagnetism"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ]
     },
     {
       "id": "thermodynamics_statmech",
@@ -1195,14 +1222,20 @@
         "80",
         "82"
       ],
-      "status": "planned",
-      "planned_waves": [
-        19
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "thermodynamics_statmech"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ]
     },
     {
       "id": "waves_optics",
@@ -1210,14 +1243,16 @@
       "msc": [
         "78"
       ],
-      "status": "planned",
-      "planned_waves": [
-        20
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "quantum_mechanics"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "qm.waves_optics"
+      ]
     },
     {
       "id": "quantum_mechanics",
@@ -1225,14 +1260,19 @@
       "msc": [
         "81"
       ],
-      "status": "planned",
-      "planned_waves": [
-        20
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "quantum_mechanics"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "qm.formalism_3d",
+        "qm.foundations",
+        "qm.one_d",
+        "qm.spin_approx"
+      ]
     },
     {
       "id": "relativity",
@@ -1240,18 +1280,22 @@
       "msc": [
         "83"
       ],
-      "status": "planned",
+      "status": "partial_subdomain",
       "planned_waves": [
-        17,
-        18,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
-        "electromagnetism",
         "mathematical_physics"
       ],
-      "reason": ""
+      "reason": "",
+      "existing_domains": [
+        "classical_mechanics",
+        "electromagnetism"
+      ],
+      "existing_subdomains": [
+        "em.waves_relativity",
+        "mech.oscillations_analytical"
+      ]
     },
     {
       "id": "mathematical_physics",
@@ -1273,98 +1317,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 17,
-      "domain": "classical_mechanics",
-      "course": "mech",
-      "concepts": 50,
-      "subdomains": [
-        "mech.kinematics",
-        "mech.newtonian",
-        "mech.conservation",
-        "mech.rotation_gravity",
-        "mech.oscillations_analytical"
-      ],
-      "msc": [
-        "70",
-        "83"
-      ],
-      "physics_areas": [
-        "classical_mechanics",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 18,
-      "domain": "electromagnetism",
-      "course": "em",
-      "concepts": 50,
-      "subdomains": [
-        "em.electrostatics",
-        "em.dielectrics_circuits",
-        "em.magnetostatics",
-        "em.electrodynamics",
-        "em.waves_relativity"
-      ],
-      "msc": [
-        "78",
-        "83"
-      ],
-      "physics_areas": [
-        "electromagnetism",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 19,
-      "domain": "thermodynamics_statmech",
-      "course": "thermo",
-      "concepts": 50,
-      "subdomains": [
-        "thermo.laws",
-        "thermo.entropy_engines",
-        "thermo.potentials",
-        "thermo.kinetic_ensembles",
-        "thermo.quantum_stat"
-      ],
-      "msc": [
-        "80",
-        "82"
-      ],
-      "physics_areas": [
-        "thermodynamics_statmech"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 20,
-      "domain": "quantum_mechanics",
-      "course": "qm",
-      "concepts": 50,
-      "subdomains": [
-        "qm.waves_optics",
-        "qm.foundations",
-        "qm.one_d",
-        "qm.formalism_3d",
-        "qm.spin_approx"
-      ],
-      "msc": [
-        "81",
-        "78",
-        "82"
-      ],
-      "physics_areas": [
-        "quantum_mechanics",
-        "waves_optics"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 21,
       "domain": "game_theory",
@@ -1665,6 +1617,98 @@
         "17"
       ],
       "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 17,
+      "domain": "classical_mechanics",
+      "course": "mech",
+      "concepts": 50,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "msc": [
+        "70",
+        "83"
+      ],
+      "physics_areas": [
+        "classical_mechanics",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 18,
+      "domain": "electromagnetism",
+      "course": "em",
+      "concepts": 50,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "msc": [
+        "78",
+        "83"
+      ],
+      "physics_areas": [
+        "electromagnetism",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 19,
+      "domain": "thermodynamics_statmech",
+      "course": "thermo",
+      "concepts": 50,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "msc": [
+        "80",
+        "82"
+      ],
+      "physics_areas": [
+        "thermodynamics_statmech"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 20,
+      "domain": "quantum_mechanics",
+      "course": "qm",
+      "concepts": 50,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.foundations",
+        "qm.one_d",
+        "qm.spin_approx",
+        "qm.waves_optics"
+      ],
+      "msc": [
+        "81",
+        "78",
+        "82"
+      ],
+      "physics_areas": [
+        "quantum_mechanics",
+        "waves_optics"
+      ],
       "kind": "new_domain",
       "pilot_concepts": 10
     }

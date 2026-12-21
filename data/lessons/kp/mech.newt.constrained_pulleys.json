@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Atwood machines and constrained dynamics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Atwood machines and constrained dynamics",
+      "Identify the variables, constraints and hypotheses in Atwood machines and constrained dynamics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Atwood machines and constrained dynamics: core result",
+    "subgoals": [
+      "Explain the central statement for Atwood machines and constrained dynamics in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Atwood machines and constrained dynamics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Atwood machines and constrained dynamics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

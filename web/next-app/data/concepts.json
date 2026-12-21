@@ -13202,6 +13202,940 @@
     "subdomain": "cat.adjunctions_monads"
   },
   {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.position_velocity",
+    "key_prerequisites": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ],
+    "label": "Position, displacement and velocity in mechanics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.acceleration_1d",
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ],
+    "label": "Acceleration and constant-acceleration kinematics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.projectile_motion",
+    "key_prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ],
+    "label": "Projectile motion in uniform gravity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.circular_motion",
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ],
+    "label": "Uniform and nonuniform circular motion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.polar_velocity",
+    "key_prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ],
+    "label": "Velocity in polar and cylindrical coordinates",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.polar_acceleration",
+    "key_prerequisites": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ],
+    "label": "Acceleration in polar and cylindrical coordinates",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.relative_velocity",
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ],
+    "label": "Galilean relative velocity and frames",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.intrinsic_coords",
+    "key_prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ],
+    "label": "Tangential and normal acceleration components",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.dimensional_analysis",
+    "key_prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ],
+    "label": "Dimensional analysis and physical scaling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.kin.kinematic_constraints",
+    "key_prerequisites": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ],
+    "label": "Kinematic constraints and degrees of freedom",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ],
+    "subdomain": "mech.kinematics"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.first_law",
+    "key_prerequisites": [
+      "mech.kin.relative_velocity"
+    ],
+    "label": "Inertia and Newton's first law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.relative_velocity"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.second_law",
+    "key_prerequisites": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d"
+    ],
+    "label": "Newton's second law and equation of motion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d",
+      "ode.first_order.separable"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.third_law",
+    "key_prerequisites": [
+      "mech.newt.second_law"
+    ],
+    "label": "Action-reaction pairs and Newton's third law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.free_body",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ],
+    "label": "Free-body diagrams and force decomposition",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.static_kinetic_friction",
+    "key_prerequisites": [
+      "mech.newt.free_body"
+    ],
+    "label": "Static and kinetic dry friction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.free_body"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.fluid_drag",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ],
+    "label": "Linear and quadratic fluid drag",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.constrained_pulleys",
+    "key_prerequisites": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ],
+    "label": "Atwood machines and constrained dynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.center_of_mass",
+    "key_prerequisites": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ],
+    "label": "Center of mass of particle systems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.particle_systems",
+    "key_prerequisites": [
+      "mech.newt.center_of_mass"
+    ],
+    "label": "Internal forces and many-particle dynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.center_of_mass"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.newt.equilibrium_statics",
+    "key_prerequisites": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ],
+    "label": "Static equilibrium of rigid assemblies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ],
+    "subdomain": "mech.newtonian"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.work_energy",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ],
+    "label": "Mechanical work and the work-energy theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.power_efficiency",
+    "key_prerequisites": [
+      "mech.cons.work_energy"
+    ],
+    "label": "Mechanical power and energy transfer rate",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.conservative_forces",
+    "key_prerequisites": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test"
+    ],
+    "label": "Conservative forces and potential energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test",
+      "calc.deriv.gradient"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.energy_conservation",
+    "key_prerequisites": [
+      "mech.cons.conservative_forces"
+    ],
+    "label": "Conservation of mechanical energy and turning points",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.conservative_forces"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.stability_equilibria",
+    "key_prerequisites": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ],
+    "label": "Equilibria and potential-energy stability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.linear_momentum",
+    "key_prerequisites": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ],
+    "label": "Linear momentum and impulse",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.elastic_collisions",
+    "key_prerequisites": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Elastic collisions in one and two dimensions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.inelastic_collisions",
+    "key_prerequisites": [
+      "mech.cons.linear_momentum"
+    ],
+    "label": "Inelastic collisions and restitution",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.linear_momentum"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.cm_frame_collisions",
+    "key_prerequisites": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ],
+    "label": "Center-of-mass frame collision analysis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.cons.rocket_equation",
+    "key_prerequisites": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ],
+    "label": "Variable-mass systems and the Tsiolkovsky rocket equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ],
+    "subdomain": "mech.conservation"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.torque_angmom",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ],
+    "label": "Torque and angular momentum of a particle",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.moment_of_inertia",
+    "key_prerequisites": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ],
+    "label": "Moment of inertia and parallel-axis theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.rolling_motion",
+    "key_prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Rigid-body rotation and rolling without slipping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.inertia_tensor",
+    "key_prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ],
+    "label": "Inertia tensor and principal axes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.euler_equations",
+    "key_prerequisites": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ],
+    "label": "Euler equations for rigid-body dynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.noninertial_frames",
+    "key_prerequisites": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Rotating reference frames and fictitious forces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.coriolis_effects",
+    "key_prerequisites": [
+      "mech.rot.noninertial_frames"
+    ],
+    "label": "Coriolis deflection and Foucault motion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.noninertial_frames"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.newton_gravitation",
+    "key_prerequisites": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ],
+    "label": "Newtonian gravitation and Gauss's law for gravity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.central_force",
+    "key_prerequisites": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Central-force reduction and effective potential",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.rot.kepler_orbits",
+    "key_prerequisites": [
+      "mech.rot.central_force"
+    ],
+    "label": "Kepler's laws and orbital mechanics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.rot.central_force"
+    ],
+    "subdomain": "mech.rotation_gravity"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.simple_harmonic",
+    "key_prerequisites": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ],
+    "label": "Simple harmonic oscillator dynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.damped_oscillator",
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ],
+    "label": "Damped harmonic oscillators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.driven_resonance",
+    "key_prerequisites": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ],
+    "label": "Driven oscillators and resonance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.coupled_normal_modes",
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ],
+    "label": "Coupled oscillators and normal modes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.generalized_coords",
+    "key_prerequisites": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ],
+    "label": "Generalized coordinates and virtual work",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.lagrangian_mechanics",
+    "key_prerequisites": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ],
+    "label": "Lagrangian mechanics for physical systems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.symmetries_cyclic",
+    "key_prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ],
+    "label": "Cyclic coordinates and physical conservation laws",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.hamiltonian_phase_space",
+    "key_prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ],
+    "label": "Hamiltonian dynamics and phase space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.lorentz_kinematics",
+    "key_prerequisites": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ],
+    "label": "Special relativity and Lorentz transformations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
+    "domain": "classical_mechanics",
+    "grading_type": "numeric",
+    "id": "mech.osc.four_momentum",
+    "key_prerequisites": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ],
+    "label": "Relativistic energy and four-momentum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ],
+    "subdomain": "mech.oscillations_analytical"
+  },
+  {
     "domain": "complex_numbers",
     "grading_type": "complex",
     "id": "complex.basics.concept",
@@ -20411,6 +21345,960 @@
     ],
     "subdomain": "discrete_math.proof",
     "variants": []
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.coulomb_law",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ],
+    "label": "Coulomb's law and superposition of point charges",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.electric_field",
+    "key_prerequisites": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ],
+    "label": "Electric field and field lines",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.gauss_law",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ],
+    "label": "Gauss's law for electric flux",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.electric_potential",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral"
+    ],
+    "label": "Electric potential and conservative electrostatic fields",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral",
+      "calc.deriv.gradient"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.poisson_laplace",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "label": "Poisson and Laplace equations in electrostatics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential",
+      "ode.pde.laplace_eq"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.energy_electrostatic",
+    "key_prerequisites": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ],
+    "label": "Electrostatic potential energy and field energy density",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.conductors_shielding",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "label": "Electrostatic equilibrium in conductors and shielding",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.uniqueness_boundary",
+    "key_prerequisites": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ],
+    "label": "Uniqueness theorems for electrostatic potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.method_of_images",
+    "key_prerequisites": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ],
+    "label": "Method of images in electrostatics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.multipole_expansion",
+    "key_prerequisites": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ],
+    "label": "Multipole expansion and electric dipoles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.capacitance",
+    "key_prerequisites": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ],
+    "label": "Capacitance and capacitor networks",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.polarization_bound",
+    "key_prerequisites": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ],
+    "label": "Dielectric polarization and bound charges",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.displacement_field",
+    "key_prerequisites": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ],
+    "label": "Electric displacement D and linear dielectrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.boundary_conditions",
+    "key_prerequisites": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ],
+    "label": "Electrostatic boundary conditions across dielectrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.current_continuity",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ],
+    "label": "Electric current density and charge continuity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.ohms_law_resistance",
+    "key_prerequisites": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ],
+    "label": "Ohm's law, resistivity and Joule heating",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.kirchhoff_laws",
+    "key_prerequisites": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ],
+    "label": "Kirchhoff's junction and loop rules",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.rc_transients",
+    "key_prerequisites": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws"
+    ],
+    "label": "RC charging and discharging transients",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws",
+      "ode.first_order.linear"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.rlc_oscillations",
+    "key_prerequisites": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ],
+    "label": "RLC transient response and damping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.ac_impedance",
+    "key_prerequisites": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ],
+    "label": "Phasors and AC complex impedance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.lorentz_force",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ],
+    "label": "Magnetic Lorentz force and cyclotron motion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.force_on_currents",
+    "key_prerequisites": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Magnetic force and torque on current loops",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.biot_savart",
+    "key_prerequisites": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ],
+    "label": "Biot-Savart law for steady currents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.ampere_law",
+    "key_prerequisites": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem"
+    ],
+    "label": "Ampere's circuital law and magnetostatic curl",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.vector_potential",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ],
+    "label": "Magnetic vector potential and Coulomb gauge",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetic_dipoles",
+    "key_prerequisites": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ],
+    "label": "Magnetic dipole moments and far fields",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetization_bound",
+    "key_prerequisites": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ],
+    "label": "Magnetization and bound currents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.auxiliary_field_h",
+    "key_prerequisites": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ],
+    "label": "Auxiliary magnetic field H and linear media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetic_boundary",
+    "key_prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "label": "Magnetostatic boundary conditions across media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.ferromagnetism",
+    "key_prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "label": "Paramagnetism, diamagnetism and ferromagnetism",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.faraday_law",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ],
+    "label": "Faraday's law of electromagnetic induction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.lenz_motional",
+    "key_prerequisites": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ],
+    "label": "Lenz's law and motional EMF",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.self_inductance",
+    "key_prerequisites": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ],
+    "label": "Self-inductance and magnetic field energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.mutual_inductance",
+    "key_prerequisites": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ],
+    "label": "Mutual inductance and coupled transformers",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.displacement_current",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ],
+    "label": "Maxwell's displacement current",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.maxwell_differential",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law"
+    ],
+    "label": "Maxwell equations in differential form",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law",
+      "em.edyn.displacement_current"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.maxwell_integral",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field"
+    ],
+    "label": "Maxwell equations in integral form and media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field",
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.poynting_theorem",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic"
+    ],
+    "label": "Poynting vector and electromagnetic energy balance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic",
+      "em.edyn.self_inductance"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.em_momentum",
+    "key_prerequisites": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ],
+    "label": "Electromagnetic momentum and Maxwell stress tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.gauge_potentials",
+    "key_prerequisites": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ],
+    "label": "Electrodynamic potentials and Lorenz gauge",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.wave_equation",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ],
+    "label": "Electromagnetic wave equation in vacuum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.plane_polarization",
+    "key_prerequisites": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ],
+    "label": "Plane electromagnetic waves and polarization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.fresnel_reflection",
+    "key_prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions"
+    ],
+    "label": "Reflection, refraction and Fresnel equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions",
+      "em.mag.magnetic_boundary"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.conductors_skin",
+    "key_prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ],
+    "label": "Electromagnetic waves in conductors and skin depth",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.waveguides",
+    "key_prerequisites": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ],
+    "label": "Rectangular waveguides and cutoff frequencies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.resonant_cavities",
+    "key_prerequisites": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ],
+    "label": "Electromagnetic resonant cavities and quality factor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.retarded_potentials",
+    "key_prerequisites": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ],
+    "label": "Retarded potentials and causal propagation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.dipole_radiation",
+    "key_prerequisites": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ],
+    "label": "Electric dipole radiation and Larmor formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.field_tensor",
+    "key_prerequisites": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ],
+    "label": "Relativistic electromagnetic field tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.covariant_maxwell",
+    "key_prerequisites": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Covariant Maxwell equations and field invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "em.waves_relativity"
   },
   {
     "domain": "fractions",
@@ -44270,6 +46158,940 @@
     "variants": []
   },
   {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.traveling_waves",
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ],
+    "label": "Traveling waves and the linear wave equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.standing_waves",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ],
+    "label": "Standing waves and boundary harmonics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.superposition_beats",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves"
+    ],
+    "label": "Wave superposition and beat frequencies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.doppler_effect",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Acoustic and relativistic Doppler shifts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.phase_group_velocity",
+    "key_prerequisites": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ],
+    "label": "Dispersion relations, phase velocity and group velocity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.geometric_optics",
+    "key_prerequisites": [
+      "em.wave.fresnel_reflection"
+    ],
+    "label": "Fermat's principle, mirrors and thin lenses",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.fresnel_reflection"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.double_slit",
+    "key_prerequisites": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ],
+    "label": "Coherence and Young's double-slit interference",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.thin_films",
+    "key_prerequisites": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ],
+    "label": "Thin-film interference and phase shifts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.fraunhofer_diffraction",
+    "key_prerequisites": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ],
+    "label": "Single-slit and grating Fraunhofer diffraction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.rayleigh_resolution",
+    "key_prerequisites": [
+      "qm.wave.fraunhofer_diffraction"
+    ],
+    "label": "Circular apertures and the Rayleigh resolution criterion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.fraunhofer_diffraction"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.photoelectric",
+    "key_prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Quanta of light and the photoelectric effect",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.compton_scattering",
+    "key_prerequisites": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ],
+    "label": "Compton scattering and photon momentum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.de_broglie",
+    "key_prerequisites": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ],
+    "label": "de Broglie matter waves and electron diffraction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.wave_packets",
+    "key_prerequisites": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity"
+    ],
+    "label": "Gaussian wave packets and dispersion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity",
+      "ode.transforms.fourier"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.heisenberg_uncertainty",
+    "key_prerequisites": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ],
+    "label": "Heisenberg position-momentum uncertainty relation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.born_rule",
+    "key_prerequisites": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ],
+    "label": "Wavefunctions and the Born probability interpretation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.tdse",
+    "key_prerequisites": [
+      "qm.found.born_rule",
+      "ode.pde.heat"
+    ],
+    "label": "Time-dependent Schrodinger equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.born_rule",
+      "ode.pde.heat",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.tise_stationary",
+    "key_prerequisites": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ],
+    "label": "Stationary states and the time-independent Schrodinger equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.probability_current",
+    "key_prerequisites": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ],
+    "label": "Probability current and local conservation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.ehrenfest",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ],
+    "label": "Expectation values and Ehrenfest's theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.infinite_well",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ],
+    "label": "Infinite square well and quantized energies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.finite_well",
+    "key_prerequisites": [
+      "qm.oned.infinite_well"
+    ],
+    "label": "Finite square well and bound-state parity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.infinite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.step_potential",
+    "key_prerequisites": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ],
+    "label": "Step potentials, reflection and transmission",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.tunneling",
+    "key_prerequisites": [
+      "qm.oned.step_potential"
+    ],
+    "label": "Potential barriers and quantum tunneling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.step_potential"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.delta_potential",
+    "key_prerequisites": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ],
+    "label": "Delta-function well and barrier potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.qho_analytic",
+    "key_prerequisites": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ],
+    "label": "Quantum harmonic oscillator analytic eigenfunctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.qho_ladder",
+    "key_prerequisites": [
+      "qm.oned.qho_analytic"
+    ],
+    "label": "Creation and annihilation ladder operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_analytic"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.coherent_states",
+    "key_prerequisites": [
+      "qm.oned.qho_ladder"
+    ],
+    "label": "Coherent states of the harmonic oscillator",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_ladder"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.scattering_matrix",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ],
+    "label": "One-dimensional scattering and transfer matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.double_well",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ],
+    "label": "Double-well tunneling and level splitting",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.dirac_braket",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ],
+    "label": "Hilbert space and Dirac bra-ket notation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hermitian_observables",
+    "key_prerequisites": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ],
+    "label": "Hermitian operators and spectral measurement",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.commutators_uncertainty",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ],
+    "label": "Commutators and generalized uncertainty",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.time_evolution",
+    "key_prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ],
+    "label": "Unitary time evolution and Heisenberg picture",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.orbital_angmom",
+    "key_prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Orbital angular momentum algebra",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.spherical_harmonics",
+    "key_prerequisites": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ],
+    "label": "Spherical harmonics and angular wavefunctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.central_potentials",
+    "key_prerequisites": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ],
+    "label": "Radial Schrodinger equation in central potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hydrogen_spectrum",
+    "key_prerequisites": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ],
+    "label": "Hydrogen atom energy spectrum and degeneracy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hydrogen_wavefunctions",
+    "key_prerequisites": [
+      "qm.form.hydrogen_spectrum"
+    ],
+    "label": "Hydrogen radial wavefunctions and orbital nodes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hydrogen_spectrum"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.landau_levels",
+    "key_prerequisites": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ],
+    "label": "Charged particle in a magnetic field and Landau levels",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.spin_pauli",
+    "key_prerequisites": [
+      "qm.form.orbital_angmom"
+    ],
+    "label": "Electron spin-half and Pauli matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.orbital_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.stern_gerlach",
+    "key_prerequisites": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ],
+    "label": "Stern-Gerlach quantization and sequential measurement",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.addition_angmom",
+    "key_prerequisites": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ],
+    "label": "Addition of angular momentum and Clebsch-Gordan series",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.identical_particles",
+    "key_prerequisites": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Identical particles, bosons, fermions and Pauli exclusion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.perturbation_nondeg",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ],
+    "label": "Time-independent nondegenerate perturbation theory",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.perturbation_deg",
+    "key_prerequisites": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ],
+    "label": "Degenerate perturbation theory and fine structure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.variational_principle",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ],
+    "label": "Rayleigh-Ritz variational principle",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.wkb_approximation",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ],
+    "label": "WKB semiclassical approximation and quantization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.fermi_golden_rule",
+    "key_prerequisites": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ],
+    "label": "Time-dependent perturbations and Fermi's golden rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.entanglement_bell",
+    "key_prerequisites": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ],
+    "label": "Quantum entanglement and Bell inequalities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
     "domain": "real_analysis",
     "grading_type": "numeric",
     "id": "ra.order.supremum",
@@ -47700,6 +50522,923 @@
       "stat.reg.multiple"
     ],
     "subdomain": "statistics.regression"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.zeroth_temperature",
+    "key_prerequisites": [
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Thermal equilibrium and the zeroth law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.ideal_gas",
+    "key_prerequisites": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ],
+    "label": "Ideal gas equation of state",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.van_der_waals",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas"
+    ],
+    "label": "Real gases and the van der Waals equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.quasistatic_work",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ],
+    "label": "Quasistatic work and indicator diagrams",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_first_law",
+    "key_prerequisites": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ],
+    "label": "Heat, internal energy and the first law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_capacities",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ],
+    "label": "Heat capacities at constant volume and pressure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.isothermal_process",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ],
+    "label": "Isothermal processes and reversible work",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.adiabatic_process",
+    "key_prerequisites": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ],
+    "label": "Adiabatic processes and polytropic relations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.enthalpy_throttling",
+    "key_prerequisites": [
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Enthalpy and Joule-Thomson throttling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_transfer_modes",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ],
+    "label": "Conduction, convection and thermal diffusion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.second_law",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law"
+    ],
+    "label": "Second law of thermodynamics: Kelvin and Clausius",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.carnot_cycle",
+    "key_prerequisites": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process"
+    ],
+    "label": "Carnot cycle and reversible efficiency",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process",
+      "thermo.laws.adiabatic_process"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.refrigerators_pumps",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle"
+    ],
+    "label": "Refrigerators, heat pumps and coefficients of performance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.clausius_theorem",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ],
+    "label": "Clausius inequality and thermodynamic entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.entropy_changes",
+    "key_prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Entropy calculation for ideal gases and mixing",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.irreversibility_exergy",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "label": "Irreversible entropy production and lost work",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.fundamental_relation",
+    "key_prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ],
+    "label": "Fundamental thermodynamic identity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.third_law",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "label": "Nernst heat theorem and the third law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.engine_cycles",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ],
+    "label": "Otto, Diesel and Brayton thermodynamic cycles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.entropy_maximum",
+    "key_prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ],
+    "label": "Maximum entropy and minimum energy principles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.helmholtz",
+    "key_prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ],
+    "label": "Helmholtz free energy and constant-T equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.gibbs",
+    "key_prerequisites": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "label": "Gibbs free energy and constant-T-P equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.maxwell_relations",
+    "key_prerequisites": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ],
+    "label": "Maxwell thermodynamic relations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.thermodynamic_identities",
+    "key_prerequisites": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Response functions and thermodynamic identities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.chemical_potential",
+    "key_prerequisites": [
+      "thermo.pot.gibbs"
+    ],
+    "label": "Chemical potential and diffusive equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.gibbs_duhem",
+    "key_prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Extensivity and the Gibbs-Duhem relation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.phase_coexistence",
+    "key_prerequisites": [
+      "thermo.pot.gibbs_duhem"
+    ],
+    "label": "Phase coexistence and Gibbs phase rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs_duhem"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.clausius_clapeyron",
+    "key_prerequisites": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "label": "Clausius-Clapeyron coexistence slope",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.critical_points",
+    "key_prerequisites": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ],
+    "label": "Phase diagrams, critical points and Maxwell construction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.chemical_equilibrium",
+    "key_prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Law of mass action in chemical thermodynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.kinetic_pressure",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ],
+    "label": "Kinetic theory of ideal gas pressure and temperature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.maxwell_boltzmann",
+    "key_prerequisites": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ],
+    "label": "Maxwell-Boltzmann speed distribution",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.mean_free_path",
+    "key_prerequisites": [
+      "thermo.kin.maxwell_boltzmann"
+    ],
+    "label": "Collision cross section, mean free path and transport",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.maxwell_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.microstates_boltzmann",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ],
+    "label": "Microstates, multiplicity and Boltzmann entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.microcanonical",
+    "key_prerequisites": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "label": "Microcanonical ensemble and phase-space volume",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.canonical_boltzmann",
+    "key_prerequisites": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ],
+    "label": "Canonical ensemble and Boltzmann weights",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.partition_function",
+    "key_prerequisites": [
+      "thermo.kin.canonical_boltzmann"
+    ],
+    "label": "Canonical partition function and free energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.canonical_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.energy_fluctuations",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ],
+    "label": "Energy fluctuations and heat capacity in canonical ensembles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.grand_canonical",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Grand canonical ensemble and grand potential",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.sackur_tetrode",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ],
+    "label": "Classical ideal gas partition function and Gibbs paradox",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.equipartition",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Equipartition theorem and its quantum failure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.density_of_states",
+    "key_prerequisites": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ],
+    "label": "Quantum density of states in momentum space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.quantum_occupations",
+    "key_prerequisites": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ],
+    "label": "Indistinguishable bosons and fermions in grand canonical ensembles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.fermi_dirac",
+    "key_prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Fermi-Dirac statistics and Fermi energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.degenerate_fermi_gas",
+    "key_prerequisites": [
+      "thermo.qstat.fermi_dirac"
+    ],
+    "label": "Degenerate Fermi gas and Sommerfeld expansion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.fermi_dirac"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.bose_einstein",
+    "key_prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Bose-Einstein statistics and chemical potential bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.bec",
+    "key_prerequisites": [
+      "thermo.qstat.bose_einstein"
+    ],
+    "label": "Bose-Einstein condensation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.bose_einstein"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.planck_blackbody",
+    "key_prerequisites": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ],
+    "label": "Photon gas and Planck blackbody radiation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.debye_solids",
+    "key_prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ],
+    "label": "Phonons and the Debye model of solids",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.ising_mean_field",
+    "key_prerequisites": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ],
+    "label": "Ising model and mean-field phase transitions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ],
+    "subdomain": "thermo.quantum_stat"
   },
   {
     "domain": "topology",

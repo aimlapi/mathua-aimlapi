@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Electric dipole radiation and Larmor formula: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Electric dipole radiation and Larmor formula",
+      "Identify the variables, constraints and hypotheses in Electric dipole radiation and Larmor formula",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Electric dipole radiation and Larmor formula: core result",
+    "subgoals": [
+      "Explain the central statement for Electric dipole radiation and Larmor formula in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Electric dipole radiation and Larmor formula: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Electric dipole radiation and Larmor formula",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

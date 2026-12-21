@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Method of images in electrostatics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Method of images in electrostatics",
+      "Identify the variables, constraints and hypotheses in Method of images in electrostatics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Method of images in electrostatics: core result",
+    "subgoals": [
+      "Explain the central statement for Method of images in electrostatics in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Method of images in electrostatics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Method of images in electrostatics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Ohm's law, resistivity and Joule heating: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Ohm's law, resistivity and Joule heating",
+      "Identify the variables, constraints and hypotheses in Ohm's law, resistivity and Joule heating",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Ohm's law, resistivity and Joule heating: core result",
+    "subgoals": [
+      "Explain the central statement for Ohm's law, resistivity and Joule heating in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Ohm's law, resistivity and Joule heating: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Ohm's law, resistivity and Joule heating",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

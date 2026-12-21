@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Otto, Diesel and Brayton thermodynamic cycles: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Otto, Diesel and Brayton thermodynamic cycles",
+      "Identify the variables, constraints and hypotheses in Otto, Diesel and Brayton thermodynamic cycles",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Otto, Diesel and Brayton thermodynamic cycles: core result",
+    "subgoals": [
+      "Explain the central statement for Otto, Diesel and Brayton thermodynamic cycles in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Otto, Diesel and Brayton thermodynamic cycles: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Otto, Diesel and Brayton thermodynamic cycles",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

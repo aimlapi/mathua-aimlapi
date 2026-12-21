@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Finite square well and bound-state parity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Finite square well and bound-state parity",
+      "Identify the variables, constraints and hypotheses in Finite square well and bound-state parity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Finite square well and bound-state parity: core result",
+    "subgoals": [
+      "Explain the central statement for Finite square well and bound-state parity in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Finite square well and bound-state parity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Finite square well and bound-state parity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

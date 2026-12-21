@@ -1,0 +1,2502 @@
+{
+  "wave": 20,
+  "pilot_size": 10,
+  "domain_adds": {
+    "quantum_mechanics": 50
+  },
+  "concepts": [
+    {
+      "id": "qm.wave.traveling_waves",
+      "label": "Traveling waves and the linear wave equation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.simple_harmonic",
+        "ode.pde.wave"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Traveling waves and the linear wave equation: definitions and notation",
+        "Traveling waves and the linear wave equation: core result",
+        "Traveling waves and the linear wave equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Traveling waves and the linear wave equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Traveling waves and the linear wave equation",
+            "Identify the variables, constraints and hypotheses in Traveling waves and the linear wave equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Traveling waves and the linear wave equation: core result",
+          "subgoals": [
+            "Explain the central statement for Traveling waves and the linear wave equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Traveling waves and the linear wave equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Traveling waves and the linear wave equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.traveling_waves.md"
+    },
+    {
+      "id": "qm.wave.standing_waves",
+      "label": "Standing waves and boundary harmonics",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.traveling_waves",
+        "ode.boundary.eigenfunction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Standing waves and boundary harmonics: definitions and notation",
+        "Standing waves and boundary harmonics: core result",
+        "Standing waves and boundary harmonics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Standing waves and boundary harmonics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Standing waves and boundary harmonics",
+            "Identify the variables, constraints and hypotheses in Standing waves and boundary harmonics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Standing waves and boundary harmonics: core result",
+          "subgoals": [
+            "Explain the central statement for Standing waves and boundary harmonics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Standing waves and boundary harmonics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Standing waves and boundary harmonics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.standing_waves.md"
+    },
+    {
+      "id": "qm.wave.superposition_beats",
+      "label": "Wave superposition and beat frequencies",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.traveling_waves"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Wave superposition and beat frequencies: definitions and notation",
+        "Wave superposition and beat frequencies: core result",
+        "Wave superposition and beat frequencies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Wave superposition and beat frequencies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Wave superposition and beat frequencies",
+            "Identify the variables, constraints and hypotheses in Wave superposition and beat frequencies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Wave superposition and beat frequencies: core result",
+          "subgoals": [
+            "Explain the central statement for Wave superposition and beat frequencies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Wave superposition and beat frequencies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Wave superposition and beat frequencies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.superposition_beats.md"
+    },
+    {
+      "id": "qm.wave.doppler_effect",
+      "label": "Acoustic and relativistic Doppler shifts",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.traveling_waves",
+        "mech.osc.lorentz_kinematics"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Acoustic and relativistic Doppler shifts: definitions and notation",
+        "Acoustic and relativistic Doppler shifts: core result",
+        "Acoustic and relativistic Doppler shifts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Acoustic and relativistic Doppler shifts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Acoustic and relativistic Doppler shifts",
+            "Identify the variables, constraints and hypotheses in Acoustic and relativistic Doppler shifts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Acoustic and relativistic Doppler shifts: core result",
+          "subgoals": [
+            "Explain the central statement for Acoustic and relativistic Doppler shifts in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Acoustic and relativistic Doppler shifts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Acoustic and relativistic Doppler shifts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.doppler_effect.md"
+    },
+    {
+      "id": "qm.wave.phase_group_velocity",
+      "label": "Dispersion relations, phase velocity and group velocity",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.superposition_beats",
+        "calc.deriv.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dispersion relations, phase velocity and group velocity: definitions and notation",
+        "Dispersion relations, phase velocity and group velocity: core result",
+        "Dispersion relations, phase velocity and group velocity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dispersion relations, phase velocity and group velocity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dispersion relations, phase velocity and group velocity",
+            "Identify the variables, constraints and hypotheses in Dispersion relations, phase velocity and group velocity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dispersion relations, phase velocity and group velocity: core result",
+          "subgoals": [
+            "Explain the central statement for Dispersion relations, phase velocity and group velocity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dispersion relations, phase velocity and group velocity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dispersion relations, phase velocity and group velocity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.phase_group_velocity.md"
+    },
+    {
+      "id": "qm.wave.geometric_optics",
+      "label": "Fermat's principle, mirrors and thin lenses",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "em.wave.fresnel_reflection"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fermat's principle, mirrors and thin lenses: definitions and notation",
+        "Fermat's principle, mirrors and thin lenses: core result",
+        "Fermat's principle, mirrors and thin lenses: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fermat's principle, mirrors and thin lenses: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fermat's principle, mirrors and thin lenses",
+            "Identify the variables, constraints and hypotheses in Fermat's principle, mirrors and thin lenses",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fermat's principle, mirrors and thin lenses: core result",
+          "subgoals": [
+            "Explain the central statement for Fermat's principle, mirrors and thin lenses in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fermat's principle, mirrors and thin lenses: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fermat's principle, mirrors and thin lenses",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.geometric_optics.md"
+    },
+    {
+      "id": "qm.wave.double_slit",
+      "label": "Coherence and Young's double-slit interference",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.superposition_beats",
+        "em.wave.plane_polarization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coherence and Young's double-slit interference: definitions and notation",
+        "Coherence and Young's double-slit interference: core result",
+        "Coherence and Young's double-slit interference: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coherence and Young's double-slit interference: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coherence and Young's double-slit interference",
+            "Identify the variables, constraints and hypotheses in Coherence and Young's double-slit interference",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coherence and Young's double-slit interference: core result",
+          "subgoals": [
+            "Explain the central statement for Coherence and Young's double-slit interference in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coherence and Young's double-slit interference: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coherence and Young's double-slit interference",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.double_slit.md"
+    },
+    {
+      "id": "qm.wave.thin_films",
+      "label": "Thin-film interference and phase shifts",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.double_slit",
+        "em.wave.fresnel_reflection"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Thin-film interference and phase shifts: definitions and notation",
+        "Thin-film interference and phase shifts: core result",
+        "Thin-film interference and phase shifts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Thin-film interference and phase shifts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Thin-film interference and phase shifts",
+            "Identify the variables, constraints and hypotheses in Thin-film interference and phase shifts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Thin-film interference and phase shifts: core result",
+          "subgoals": [
+            "Explain the central statement for Thin-film interference and phase shifts in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Thin-film interference and phase shifts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Thin-film interference and phase shifts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.thin_films.md"
+    },
+    {
+      "id": "qm.wave.fraunhofer_diffraction",
+      "label": "Single-slit and grating Fraunhofer diffraction",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.double_slit",
+        "ode.transforms.fourier"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Single-slit and grating Fraunhofer diffraction: definitions and notation",
+        "Single-slit and grating Fraunhofer diffraction: core result",
+        "Single-slit and grating Fraunhofer diffraction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Single-slit and grating Fraunhofer diffraction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Single-slit and grating Fraunhofer diffraction",
+            "Identify the variables, constraints and hypotheses in Single-slit and grating Fraunhofer diffraction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Single-slit and grating Fraunhofer diffraction: core result",
+          "subgoals": [
+            "Explain the central statement for Single-slit and grating Fraunhofer diffraction in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Single-slit and grating Fraunhofer diffraction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Single-slit and grating Fraunhofer diffraction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.fraunhofer_diffraction.md"
+    },
+    {
+      "id": "qm.wave.rayleigh_resolution",
+      "label": "Circular apertures and the Rayleigh resolution criterion",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.waves_optics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.wave.fraunhofer_diffraction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Circular apertures and the Rayleigh resolution criterion: definitions and notation",
+        "Circular apertures and the Rayleigh resolution criterion: core result",
+        "Circular apertures and the Rayleigh resolution criterion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Circular apertures and the Rayleigh resolution criterion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Circular apertures and the Rayleigh resolution criterion",
+            "Identify the variables, constraints and hypotheses in Circular apertures and the Rayleigh resolution criterion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Circular apertures and the Rayleigh resolution criterion: core result",
+          "subgoals": [
+            "Explain the central statement for Circular apertures and the Rayleigh resolution criterion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Circular apertures and the Rayleigh resolution criterion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Circular apertures and the Rayleigh resolution criterion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.wave.rayleigh_resolution.md"
+    },
+    {
+      "id": "qm.found.photoelectric",
+      "label": "Quanta of light and the photoelectric effect",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.planck_blackbody",
+        "mech.cons.energy_conservation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quanta of light and the photoelectric effect: definitions and notation",
+        "Quanta of light and the photoelectric effect: core result",
+        "Quanta of light and the photoelectric effect: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quanta of light and the photoelectric effect: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quanta of light and the photoelectric effect",
+            "Identify the variables, constraints and hypotheses in Quanta of light and the photoelectric effect",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quanta of light and the photoelectric effect: core result",
+          "subgoals": [
+            "Explain the central statement for Quanta of light and the photoelectric effect in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quanta of light and the photoelectric effect: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quanta of light and the photoelectric effect",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.photoelectric.md"
+    },
+    {
+      "id": "qm.found.compton_scattering",
+      "label": "Compton scattering and photon momentum",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.photoelectric",
+        "mech.osc.four_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Compton scattering and photon momentum: definitions and notation",
+        "Compton scattering and photon momentum: core result",
+        "Compton scattering and photon momentum: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Compton scattering and photon momentum: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Compton scattering and photon momentum",
+            "Identify the variables, constraints and hypotheses in Compton scattering and photon momentum",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Compton scattering and photon momentum: core result",
+          "subgoals": [
+            "Explain the central statement for Compton scattering and photon momentum in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Compton scattering and photon momentum: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Compton scattering and photon momentum",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.compton_scattering.md"
+    },
+    {
+      "id": "qm.found.de_broglie",
+      "label": "de Broglie matter waves and electron diffraction",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.compton_scattering",
+        "qm.wave.double_slit"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "de Broglie matter waves and electron diffraction: definitions and notation",
+        "de Broglie matter waves and electron diffraction: core result",
+        "de Broglie matter waves and electron diffraction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "de Broglie matter waves and electron diffraction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for de Broglie matter waves and electron diffraction",
+            "Identify the variables, constraints and hypotheses in de Broglie matter waves and electron diffraction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "de Broglie matter waves and electron diffraction: core result",
+          "subgoals": [
+            "Explain the central statement for de Broglie matter waves and electron diffraction in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "de Broglie matter waves and electron diffraction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for de Broglie matter waves and electron diffraction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.de_broglie.md"
+    },
+    {
+      "id": "qm.found.wave_packets",
+      "label": "Gaussian wave packets and dispersion",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.de_broglie",
+        "qm.wave.phase_group_velocity",
+        "ode.transforms.fourier"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gaussian wave packets and dispersion: definitions and notation",
+        "Gaussian wave packets and dispersion: core result",
+        "Gaussian wave packets and dispersion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gaussian wave packets and dispersion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gaussian wave packets and dispersion",
+            "Identify the variables, constraints and hypotheses in Gaussian wave packets and dispersion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gaussian wave packets and dispersion: core result",
+          "subgoals": [
+            "Explain the central statement for Gaussian wave packets and dispersion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gaussian wave packets and dispersion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gaussian wave packets and dispersion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.wave_packets.md"
+    },
+    {
+      "id": "qm.found.heisenberg_uncertainty",
+      "label": "Heisenberg position-momentum uncertainty relation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.wave_packets",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Heisenberg position-momentum uncertainty relation: definitions and notation",
+        "Heisenberg position-momentum uncertainty relation: core result",
+        "Heisenberg position-momentum uncertainty relation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Heisenberg position-momentum uncertainty relation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Heisenberg position-momentum uncertainty relation",
+            "Identify the variables, constraints and hypotheses in Heisenberg position-momentum uncertainty relation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Heisenberg position-momentum uncertainty relation: core result",
+          "subgoals": [
+            "Explain the central statement for Heisenberg position-momentum uncertainty relation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Heisenberg position-momentum uncertainty relation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Heisenberg position-momentum uncertainty relation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.heisenberg_uncertainty.md"
+    },
+    {
+      "id": "qm.found.born_rule",
+      "label": "Wavefunctions and the Born probability interpretation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.wave_packets",
+        "complex.ops.modulus"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Wavefunctions and the Born probability interpretation: definitions and notation",
+        "Wavefunctions and the Born probability interpretation: core result",
+        "Wavefunctions and the Born probability interpretation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Wavefunctions and the Born probability interpretation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Wavefunctions and the Born probability interpretation",
+            "Identify the variables, constraints and hypotheses in Wavefunctions and the Born probability interpretation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Wavefunctions and the Born probability interpretation: core result",
+          "subgoals": [
+            "Explain the central statement for Wavefunctions and the Born probability interpretation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Wavefunctions and the Born probability interpretation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Wavefunctions and the Born probability interpretation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.born_rule.md"
+    },
+    {
+      "id": "qm.found.tdse",
+      "label": "Time-dependent Schrodinger equation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.born_rule",
+        "ode.pde.heat",
+        "complex.adv.exponential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Time-dependent Schrodinger equation: definitions and notation",
+        "Time-dependent Schrodinger equation: core result",
+        "Time-dependent Schrodinger equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Time-dependent Schrodinger equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Time-dependent Schrodinger equation",
+            "Identify the variables, constraints and hypotheses in Time-dependent Schrodinger equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Time-dependent Schrodinger equation: core result",
+          "subgoals": [
+            "Explain the central statement for Time-dependent Schrodinger equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Time-dependent Schrodinger equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Time-dependent Schrodinger equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.tdse.md"
+    },
+    {
+      "id": "qm.found.tise_stationary",
+      "label": "Stationary states and the time-independent Schrodinger equation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.tdse",
+        "linalg.eigen.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Stationary states and the time-independent Schrodinger equation: definitions and notation",
+        "Stationary states and the time-independent Schrodinger equation: core result",
+        "Stationary states and the time-independent Schrodinger equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Stationary states and the time-independent Schrodinger equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Stationary states and the time-independent Schrodinger equation",
+            "Identify the variables, constraints and hypotheses in Stationary states and the time-independent Schrodinger equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Stationary states and the time-independent Schrodinger equation: core result",
+          "subgoals": [
+            "Explain the central statement for Stationary states and the time-independent Schrodinger equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Stationary states and the time-independent Schrodinger equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Stationary states and the time-independent Schrodinger equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.tise_stationary.md"
+    },
+    {
+      "id": "qm.found.probability_current",
+      "label": "Probability current and local conservation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.tdse",
+        "em.diel.current_continuity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Probability current and local conservation: definitions and notation",
+        "Probability current and local conservation: core result",
+        "Probability current and local conservation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Probability current and local conservation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Probability current and local conservation",
+            "Identify the variables, constraints and hypotheses in Probability current and local conservation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Probability current and local conservation: core result",
+          "subgoals": [
+            "Explain the central statement for Probability current and local conservation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Probability current and local conservation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Probability current and local conservation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.probability_current.md"
+    },
+    {
+      "id": "qm.found.ehrenfest",
+      "label": "Expectation values and Ehrenfest's theorem",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.foundations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.tise_stationary",
+        "mech.newt.second_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Expectation values and Ehrenfest's theorem: definitions and notation",
+        "Expectation values and Ehrenfest's theorem: core result",
+        "Expectation values and Ehrenfest's theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Expectation values and Ehrenfest's theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Expectation values and Ehrenfest's theorem",
+            "Identify the variables, constraints and hypotheses in Expectation values and Ehrenfest's theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Expectation values and Ehrenfest's theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Expectation values and Ehrenfest's theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Expectation values and Ehrenfest's theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Expectation values and Ehrenfest's theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.found.ehrenfest.md"
+    },
+    {
+      "id": "qm.oned.infinite_well",
+      "label": "Infinite square well and quantized energies",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.tise_stationary",
+        "qm.wave.standing_waves"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Infinite square well and quantized energies: definitions and notation",
+        "Infinite square well and quantized energies: core result",
+        "Infinite square well and quantized energies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Infinite square well and quantized energies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Infinite square well and quantized energies",
+            "Identify the variables, constraints and hypotheses in Infinite square well and quantized energies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Infinite square well and quantized energies: core result",
+          "subgoals": [
+            "Explain the central statement for Infinite square well and quantized energies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Infinite square well and quantized energies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Infinite square well and quantized energies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.infinite_well.md"
+    },
+    {
+      "id": "qm.oned.finite_well",
+      "label": "Finite square well and bound-state parity",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.infinite_well"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finite square well and bound-state parity: definitions and notation",
+        "Finite square well and bound-state parity: core result",
+        "Finite square well and bound-state parity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finite square well and bound-state parity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finite square well and bound-state parity",
+            "Identify the variables, constraints and hypotheses in Finite square well and bound-state parity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finite square well and bound-state parity: core result",
+          "subgoals": [
+            "Explain the central statement for Finite square well and bound-state parity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finite square well and bound-state parity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finite square well and bound-state parity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.finite_well.md"
+    },
+    {
+      "id": "qm.oned.step_potential",
+      "label": "Step potentials, reflection and transmission",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.probability_current",
+        "qm.oned.finite_well"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Step potentials, reflection and transmission: definitions and notation",
+        "Step potentials, reflection and transmission: core result",
+        "Step potentials, reflection and transmission: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Step potentials, reflection and transmission: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Step potentials, reflection and transmission",
+            "Identify the variables, constraints and hypotheses in Step potentials, reflection and transmission",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Step potentials, reflection and transmission: core result",
+          "subgoals": [
+            "Explain the central statement for Step potentials, reflection and transmission in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Step potentials, reflection and transmission: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Step potentials, reflection and transmission",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.step_potential.md"
+    },
+    {
+      "id": "qm.oned.tunneling",
+      "label": "Potential barriers and quantum tunneling",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.step_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Potential barriers and quantum tunneling: definitions and notation",
+        "Potential barriers and quantum tunneling: core result",
+        "Potential barriers and quantum tunneling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Potential barriers and quantum tunneling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Potential barriers and quantum tunneling",
+            "Identify the variables, constraints and hypotheses in Potential barriers and quantum tunneling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Potential barriers and quantum tunneling: core result",
+          "subgoals": [
+            "Explain the central statement for Potential barriers and quantum tunneling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Potential barriers and quantum tunneling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Potential barriers and quantum tunneling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.tunneling.md"
+    },
+    {
+      "id": "qm.oned.delta_potential",
+      "label": "Delta-function well and barrier potentials",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.finite_well",
+        "qm.found.probability_current"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Delta-function well and barrier potentials: definitions and notation",
+        "Delta-function well and barrier potentials: core result",
+        "Delta-function well and barrier potentials: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Delta-function well and barrier potentials: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Delta-function well and barrier potentials",
+            "Identify the variables, constraints and hypotheses in Delta-function well and barrier potentials",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Delta-function well and barrier potentials: core result",
+          "subgoals": [
+            "Explain the central statement for Delta-function well and barrier potentials in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Delta-function well and barrier potentials: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Delta-function well and barrier potentials",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.delta_potential.md"
+    },
+    {
+      "id": "qm.oned.qho_analytic",
+      "label": "Quantum harmonic oscillator analytic eigenfunctions",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.infinite_well",
+        "mech.osc.simple_harmonic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quantum harmonic oscillator analytic eigenfunctions: definitions and notation",
+        "Quantum harmonic oscillator analytic eigenfunctions: core result",
+        "Quantum harmonic oscillator analytic eigenfunctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quantum harmonic oscillator analytic eigenfunctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quantum harmonic oscillator analytic eigenfunctions",
+            "Identify the variables, constraints and hypotheses in Quantum harmonic oscillator analytic eigenfunctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quantum harmonic oscillator analytic eigenfunctions: core result",
+          "subgoals": [
+            "Explain the central statement for Quantum harmonic oscillator analytic eigenfunctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quantum harmonic oscillator analytic eigenfunctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quantum harmonic oscillator analytic eigenfunctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.qho_analytic.md"
+    },
+    {
+      "id": "qm.oned.qho_ladder",
+      "label": "Creation and annihilation ladder operators",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.qho_analytic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Creation and annihilation ladder operators: definitions and notation",
+        "Creation and annihilation ladder operators: core result",
+        "Creation and annihilation ladder operators: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Creation and annihilation ladder operators: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Creation and annihilation ladder operators",
+            "Identify the variables, constraints and hypotheses in Creation and annihilation ladder operators",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Creation and annihilation ladder operators: core result",
+          "subgoals": [
+            "Explain the central statement for Creation and annihilation ladder operators in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Creation and annihilation ladder operators: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Creation and annihilation ladder operators",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.qho_ladder.md"
+    },
+    {
+      "id": "qm.oned.coherent_states",
+      "label": "Coherent states of the harmonic oscillator",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.qho_ladder"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coherent states of the harmonic oscillator: definitions and notation",
+        "Coherent states of the harmonic oscillator: core result",
+        "Coherent states of the harmonic oscillator: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coherent states of the harmonic oscillator: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coherent states of the harmonic oscillator",
+            "Identify the variables, constraints and hypotheses in Coherent states of the harmonic oscillator",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coherent states of the harmonic oscillator: core result",
+          "subgoals": [
+            "Explain the central statement for Coherent states of the harmonic oscillator in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coherent states of the harmonic oscillator: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coherent states of the harmonic oscillator",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.coherent_states.md"
+    },
+    {
+      "id": "qm.oned.scattering_matrix",
+      "label": "One-dimensional scattering and transfer matrices",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.tunneling",
+        "linalg.matrix.mult"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "One-dimensional scattering and transfer matrices: definitions and notation",
+        "One-dimensional scattering and transfer matrices: core result",
+        "One-dimensional scattering and transfer matrices: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "One-dimensional scattering and transfer matrices: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for One-dimensional scattering and transfer matrices",
+            "Identify the variables, constraints and hypotheses in One-dimensional scattering and transfer matrices",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "One-dimensional scattering and transfer matrices: core result",
+          "subgoals": [
+            "Explain the central statement for One-dimensional scattering and transfer matrices in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "One-dimensional scattering and transfer matrices: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for One-dimensional scattering and transfer matrices",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.scattering_matrix.md"
+    },
+    {
+      "id": "qm.oned.double_well",
+      "label": "Double-well tunneling and level splitting",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.one_d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.tunneling",
+        "qm.oned.finite_well"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Double-well tunneling and level splitting: definitions and notation",
+        "Double-well tunneling and level splitting: core result",
+        "Double-well tunneling and level splitting: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Double-well tunneling and level splitting: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Double-well tunneling and level splitting",
+            "Identify the variables, constraints and hypotheses in Double-well tunneling and level splitting",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Double-well tunneling and level splitting: core result",
+          "subgoals": [
+            "Explain the central statement for Double-well tunneling and level splitting in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Double-well tunneling and level splitting: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Double-well tunneling and level splitting",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.oned.double_well.md"
+    },
+    {
+      "id": "qm.form.dirac_braket",
+      "label": "Hilbert space and Dirac bra-ket notation",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.found.tise_stationary",
+        "linalg.inner_product"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hilbert space and Dirac bra-ket notation: definitions and notation",
+        "Hilbert space and Dirac bra-ket notation: core result",
+        "Hilbert space and Dirac bra-ket notation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hilbert space and Dirac bra-ket notation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hilbert space and Dirac bra-ket notation",
+            "Identify the variables, constraints and hypotheses in Hilbert space and Dirac bra-ket notation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hilbert space and Dirac bra-ket notation: core result",
+          "subgoals": [
+            "Explain the central statement for Hilbert space and Dirac bra-ket notation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hilbert space and Dirac bra-ket notation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hilbert space and Dirac bra-ket notation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.dirac_braket.md"
+    },
+    {
+      "id": "qm.form.hermitian_observables",
+      "label": "Hermitian operators and spectral measurement",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.dirac_braket",
+        "linalg.eigen.diagonalization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hermitian operators and spectral measurement: definitions and notation",
+        "Hermitian operators and spectral measurement: core result",
+        "Hermitian operators and spectral measurement: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hermitian operators and spectral measurement: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hermitian operators and spectral measurement",
+            "Identify the variables, constraints and hypotheses in Hermitian operators and spectral measurement",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hermitian operators and spectral measurement: core result",
+          "subgoals": [
+            "Explain the central statement for Hermitian operators and spectral measurement in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hermitian operators and spectral measurement: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hermitian operators and spectral measurement",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.hermitian_observables.md"
+    },
+    {
+      "id": "qm.form.commutators_uncertainty",
+      "label": "Commutators and generalized uncertainty",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.hermitian_observables",
+        "qm.found.heisenberg_uncertainty"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Commutators and generalized uncertainty: definitions and notation",
+        "Commutators and generalized uncertainty: core result",
+        "Commutators and generalized uncertainty: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Commutators and generalized uncertainty: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Commutators and generalized uncertainty",
+            "Identify the variables, constraints and hypotheses in Commutators and generalized uncertainty",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Commutators and generalized uncertainty: core result",
+          "subgoals": [
+            "Explain the central statement for Commutators and generalized uncertainty in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Commutators and generalized uncertainty: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Commutators and generalized uncertainty",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.commutators_uncertainty.md"
+    },
+    {
+      "id": "qm.form.time_evolution",
+      "label": "Unitary time evolution and Heisenberg picture",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.commutators_uncertainty",
+        "qm.found.tdse"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Unitary time evolution and Heisenberg picture: definitions and notation",
+        "Unitary time evolution and Heisenberg picture: core result",
+        "Unitary time evolution and Heisenberg picture: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Unitary time evolution and Heisenberg picture: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Unitary time evolution and Heisenberg picture",
+            "Identify the variables, constraints and hypotheses in Unitary time evolution and Heisenberg picture",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Unitary time evolution and Heisenberg picture: core result",
+          "subgoals": [
+            "Explain the central statement for Unitary time evolution and Heisenberg picture in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Unitary time evolution and Heisenberg picture: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Unitary time evolution and Heisenberg picture",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.time_evolution.md"
+    },
+    {
+      "id": "qm.form.orbital_angmom",
+      "label": "Orbital angular momentum algebra",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.commutators_uncertainty",
+        "mech.rot.torque_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Orbital angular momentum algebra: definitions and notation",
+        "Orbital angular momentum algebra: core result",
+        "Orbital angular momentum algebra: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Orbital angular momentum algebra: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Orbital angular momentum algebra",
+            "Identify the variables, constraints and hypotheses in Orbital angular momentum algebra",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Orbital angular momentum algebra: core result",
+          "subgoals": [
+            "Explain the central statement for Orbital angular momentum algebra in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Orbital angular momentum algebra: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Orbital angular momentum algebra",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.orbital_angmom.md"
+    },
+    {
+      "id": "qm.form.spherical_harmonics",
+      "label": "Spherical harmonics and angular wavefunctions",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.orbital_angmom",
+        "ode.pde.spherical_harmonics"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Spherical harmonics and angular wavefunctions: definitions and notation",
+        "Spherical harmonics and angular wavefunctions: core result",
+        "Spherical harmonics and angular wavefunctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Spherical harmonics and angular wavefunctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Spherical harmonics and angular wavefunctions",
+            "Identify the variables, constraints and hypotheses in Spherical harmonics and angular wavefunctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Spherical harmonics and angular wavefunctions: core result",
+          "subgoals": [
+            "Explain the central statement for Spherical harmonics and angular wavefunctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Spherical harmonics and angular wavefunctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Spherical harmonics and angular wavefunctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.spherical_harmonics.md"
+    },
+    {
+      "id": "qm.form.central_potentials",
+      "label": "Radial Schrodinger equation in central potentials",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.spherical_harmonics",
+        "mech.rot.central_force"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Radial Schrodinger equation in central potentials: definitions and notation",
+        "Radial Schrodinger equation in central potentials: core result",
+        "Radial Schrodinger equation in central potentials: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Radial Schrodinger equation in central potentials: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Radial Schrodinger equation in central potentials",
+            "Identify the variables, constraints and hypotheses in Radial Schrodinger equation in central potentials",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Radial Schrodinger equation in central potentials: core result",
+          "subgoals": [
+            "Explain the central statement for Radial Schrodinger equation in central potentials in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Radial Schrodinger equation in central potentials: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Radial Schrodinger equation in central potentials",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.central_potentials.md"
+    },
+    {
+      "id": "qm.form.hydrogen_spectrum",
+      "label": "Hydrogen atom energy spectrum and degeneracy",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.central_potentials",
+        "em.estat.electric_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hydrogen atom energy spectrum and degeneracy: definitions and notation",
+        "Hydrogen atom energy spectrum and degeneracy: core result",
+        "Hydrogen atom energy spectrum and degeneracy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hydrogen atom energy spectrum and degeneracy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hydrogen atom energy spectrum and degeneracy",
+            "Identify the variables, constraints and hypotheses in Hydrogen atom energy spectrum and degeneracy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hydrogen atom energy spectrum and degeneracy: core result",
+          "subgoals": [
+            "Explain the central statement for Hydrogen atom energy spectrum and degeneracy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hydrogen atom energy spectrum and degeneracy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hydrogen atom energy spectrum and degeneracy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.hydrogen_spectrum.md"
+    },
+    {
+      "id": "qm.form.hydrogen_wavefunctions",
+      "label": "Hydrogen radial wavefunctions and orbital nodes",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.hydrogen_spectrum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hydrogen radial wavefunctions and orbital nodes: definitions and notation",
+        "Hydrogen radial wavefunctions and orbital nodes: core result",
+        "Hydrogen radial wavefunctions and orbital nodes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hydrogen radial wavefunctions and orbital nodes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hydrogen radial wavefunctions and orbital nodes",
+            "Identify the variables, constraints and hypotheses in Hydrogen radial wavefunctions and orbital nodes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hydrogen radial wavefunctions and orbital nodes: core result",
+          "subgoals": [
+            "Explain the central statement for Hydrogen radial wavefunctions and orbital nodes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hydrogen radial wavefunctions and orbital nodes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hydrogen radial wavefunctions and orbital nodes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.hydrogen_wavefunctions.md"
+    },
+    {
+      "id": "qm.form.landau_levels",
+      "label": "Charged particle in a magnetic field and Landau levels",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.formalism_3d",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.qho_ladder",
+        "em.mag.vector_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Charged particle in a magnetic field and Landau levels: definitions and notation",
+        "Charged particle in a magnetic field and Landau levels: core result",
+        "Charged particle in a magnetic field and Landau levels: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Charged particle in a magnetic field and Landau levels: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Charged particle in a magnetic field and Landau levels",
+            "Identify the variables, constraints and hypotheses in Charged particle in a magnetic field and Landau levels",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Charged particle in a magnetic field and Landau levels: core result",
+          "subgoals": [
+            "Explain the central statement for Charged particle in a magnetic field and Landau levels in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Charged particle in a magnetic field and Landau levels: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Charged particle in a magnetic field and Landau levels",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.form.landau_levels.md"
+    },
+    {
+      "id": "qm.spin.spin_pauli",
+      "label": "Electron spin-half and Pauli matrices",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.orbital_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Electron spin-half and Pauli matrices: definitions and notation",
+        "Electron spin-half and Pauli matrices: core result",
+        "Electron spin-half and Pauli matrices: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Electron spin-half and Pauli matrices: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Electron spin-half and Pauli matrices",
+            "Identify the variables, constraints and hypotheses in Electron spin-half and Pauli matrices",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Electron spin-half and Pauli matrices: core result",
+          "subgoals": [
+            "Explain the central statement for Electron spin-half and Pauli matrices in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Electron spin-half and Pauli matrices: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Electron spin-half and Pauli matrices",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.spin_pauli.md"
+    },
+    {
+      "id": "qm.spin.stern_gerlach",
+      "label": "Stern-Gerlach quantization and sequential measurement",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.spin.spin_pauli",
+        "em.mag.magnetic_dipoles"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Stern-Gerlach quantization and sequential measurement: definitions and notation",
+        "Stern-Gerlach quantization and sequential measurement: core result",
+        "Stern-Gerlach quantization and sequential measurement: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Stern-Gerlach quantization and sequential measurement: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Stern-Gerlach quantization and sequential measurement",
+            "Identify the variables, constraints and hypotheses in Stern-Gerlach quantization and sequential measurement",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Stern-Gerlach quantization and sequential measurement: core result",
+          "subgoals": [
+            "Explain the central statement for Stern-Gerlach quantization and sequential measurement in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Stern-Gerlach quantization and sequential measurement: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Stern-Gerlach quantization and sequential measurement",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.stern_gerlach.md"
+    },
+    {
+      "id": "qm.spin.addition_angmom",
+      "label": "Addition of angular momentum and Clebsch-Gordan series",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.spin.spin_pauli",
+        "qm.form.orbital_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Addition of angular momentum and Clebsch-Gordan series: definitions and notation",
+        "Addition of angular momentum and Clebsch-Gordan series: core result",
+        "Addition of angular momentum and Clebsch-Gordan series: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Addition of angular momentum and Clebsch-Gordan series: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Addition of angular momentum and Clebsch-Gordan series",
+            "Identify the variables, constraints and hypotheses in Addition of angular momentum and Clebsch-Gordan series",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Addition of angular momentum and Clebsch-Gordan series: core result",
+          "subgoals": [
+            "Explain the central statement for Addition of angular momentum and Clebsch-Gordan series in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Addition of angular momentum and Clebsch-Gordan series: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Addition of angular momentum and Clebsch-Gordan series",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.addition_angmom.md"
+    },
+    {
+      "id": "qm.spin.identical_particles",
+      "label": "Identical particles, bosons, fermions and Pauli exclusion",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.spin.addition_angmom",
+        "thermo.qstat.quantum_occupations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Identical particles, bosons, fermions and Pauli exclusion: definitions and notation",
+        "Identical particles, bosons, fermions and Pauli exclusion: core result",
+        "Identical particles, bosons, fermions and Pauli exclusion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Identical particles, bosons, fermions and Pauli exclusion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Identical particles, bosons, fermions and Pauli exclusion",
+            "Identify the variables, constraints and hypotheses in Identical particles, bosons, fermions and Pauli exclusion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Identical particles, bosons, fermions and Pauli exclusion: core result",
+          "subgoals": [
+            "Explain the central statement for Identical particles, bosons, fermions and Pauli exclusion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Identical particles, bosons, fermions and Pauli exclusion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Identical particles, bosons, fermions and Pauli exclusion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.identical_particles.md"
+    },
+    {
+      "id": "qm.spin.perturbation_nondeg",
+      "label": "Time-independent nondegenerate perturbation theory",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.hermitian_observables",
+        "calc.series.power"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Time-independent nondegenerate perturbation theory: definitions and notation",
+        "Time-independent nondegenerate perturbation theory: core result",
+        "Time-independent nondegenerate perturbation theory: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Time-independent nondegenerate perturbation theory: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Time-independent nondegenerate perturbation theory",
+            "Identify the variables, constraints and hypotheses in Time-independent nondegenerate perturbation theory",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Time-independent nondegenerate perturbation theory: core result",
+          "subgoals": [
+            "Explain the central statement for Time-independent nondegenerate perturbation theory in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Time-independent nondegenerate perturbation theory: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Time-independent nondegenerate perturbation theory",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.perturbation_nondeg.md"
+    },
+    {
+      "id": "qm.spin.perturbation_deg",
+      "label": "Degenerate perturbation theory and fine structure",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.spin.perturbation_nondeg",
+        "qm.form.hydrogen_spectrum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Degenerate perturbation theory and fine structure: definitions and notation",
+        "Degenerate perturbation theory and fine structure: core result",
+        "Degenerate perturbation theory and fine structure: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Degenerate perturbation theory and fine structure: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Degenerate perturbation theory and fine structure",
+            "Identify the variables, constraints and hypotheses in Degenerate perturbation theory and fine structure",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Degenerate perturbation theory and fine structure: core result",
+          "subgoals": [
+            "Explain the central statement for Degenerate perturbation theory and fine structure in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Degenerate perturbation theory and fine structure: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Degenerate perturbation theory and fine structure",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.perturbation_deg.md"
+    },
+    {
+      "id": "qm.spin.variational_principle",
+      "label": "Rayleigh-Ritz variational principle",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.hermitian_observables",
+        "calc.deriv.optimization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rayleigh-Ritz variational principle: definitions and notation",
+        "Rayleigh-Ritz variational principle: core result",
+        "Rayleigh-Ritz variational principle: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rayleigh-Ritz variational principle: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rayleigh-Ritz variational principle",
+            "Identify the variables, constraints and hypotheses in Rayleigh-Ritz variational principle",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rayleigh-Ritz variational principle: core result",
+          "subgoals": [
+            "Explain the central statement for Rayleigh-Ritz variational principle in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rayleigh-Ritz variational principle: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rayleigh-Ritz variational principle",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.variational_principle.md"
+    },
+    {
+      "id": "qm.spin.wkb_approximation",
+      "label": "WKB semiclassical approximation and quantization",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.oned.tunneling",
+        "ode.asymptotic.wkb"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "WKB semiclassical approximation and quantization: definitions and notation",
+        "WKB semiclassical approximation and quantization: core result",
+        "WKB semiclassical approximation and quantization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "WKB semiclassical approximation and quantization: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for WKB semiclassical approximation and quantization",
+            "Identify the variables, constraints and hypotheses in WKB semiclassical approximation and quantization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "WKB semiclassical approximation and quantization: core result",
+          "subgoals": [
+            "Explain the central statement for WKB semiclassical approximation and quantization in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "WKB semiclassical approximation and quantization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for WKB semiclassical approximation and quantization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.wkb_approximation.md"
+    },
+    {
+      "id": "qm.spin.fermi_golden_rule",
+      "label": "Time-dependent perturbations and Fermi's golden rule",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.form.time_evolution",
+        "thermo.qstat.density_of_states"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Time-dependent perturbations and Fermi's golden rule: definitions and notation",
+        "Time-dependent perturbations and Fermi's golden rule: core result",
+        "Time-dependent perturbations and Fermi's golden rule: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Time-dependent perturbations and Fermi's golden rule: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Time-dependent perturbations and Fermi's golden rule",
+            "Identify the variables, constraints and hypotheses in Time-dependent perturbations and Fermi's golden rule",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Time-dependent perturbations and Fermi's golden rule: core result",
+          "subgoals": [
+            "Explain the central statement for Time-dependent perturbations and Fermi's golden rule in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Time-dependent perturbations and Fermi's golden rule: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Time-dependent perturbations and Fermi's golden rule",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.fermi_golden_rule.md"
+    },
+    {
+      "id": "qm.spin.entanglement_bell",
+      "label": "Quantum entanglement and Bell inequalities",
+      "domain": "quantum_mechanics",
+      "subdomain": "qm.spin_approx",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "qm.spin.stern_gerlach",
+        "qm.spin.addition_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quantum entanglement and Bell inequalities: definitions and notation",
+        "Quantum entanglement and Bell inequalities: core result",
+        "Quantum entanglement and Bell inequalities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quantum entanglement and Bell inequalities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quantum entanglement and Bell inequalities",
+            "Identify the variables, constraints and hypotheses in Quantum entanglement and Bell inequalities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quantum entanglement and Bell inequalities: core result",
+          "subgoals": [
+            "Explain the central statement for Quantum entanglement and Bell inequalities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quantum entanglement and Bell inequalities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quantum entanglement and Bell inequalities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/qm.spin.entanglement_bell.md"
+    }
+  ]
+}

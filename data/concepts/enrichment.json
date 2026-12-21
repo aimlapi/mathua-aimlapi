@@ -23091,5 +23091,1381 @@
       "diffgeo.lie.killing_form",
       "linalg.eigen.concept"
     ]
+  },
+  {
+    "id": "mech.kin.position_velocity",
+    "encompasses": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ]
+  },
+  {
+    "id": "mech.kin.acceleration_1d",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "mech.kin.projectile_motion",
+    "encompasses": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "mech.kin.circular_motion",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ]
+  },
+  {
+    "id": "mech.kin.polar_velocity",
+    "encompasses": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ]
+  },
+  {
+    "id": "mech.kin.polar_acceleration",
+    "encompasses": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ]
+  },
+  {
+    "id": "mech.kin.relative_velocity",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "mech.kin.intrinsic_coords",
+    "encompasses": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ]
+  },
+  {
+    "id": "mech.kin.dimensional_analysis",
+    "encompasses": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "mech.kin.kinematic_constraints",
+    "encompasses": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "mech.newt.first_law",
+    "encompasses": [
+      "mech.kin.relative_velocity"
+    ]
+  },
+  {
+    "id": "mech.newt.second_law",
+    "encompasses": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "mech.newt.third_law",
+    "encompasses": [
+      "mech.newt.second_law"
+    ]
+  },
+  {
+    "id": "mech.newt.free_body",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ]
+  },
+  {
+    "id": "mech.newt.static_kinetic_friction",
+    "encompasses": [
+      "mech.newt.free_body"
+    ]
+  },
+  {
+    "id": "mech.newt.fluid_drag",
+    "encompasses": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "mech.newt.constrained_pulleys",
+    "encompasses": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ]
+  },
+  {
+    "id": "mech.newt.center_of_mass",
+    "encompasses": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ]
+  },
+  {
+    "id": "mech.newt.particle_systems",
+    "encompasses": [
+      "mech.newt.center_of_mass"
+    ]
+  },
+  {
+    "id": "mech.newt.equilibrium_statics",
+    "encompasses": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ]
+  },
+  {
+    "id": "mech.cons.work_energy",
+    "encompasses": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ]
+  },
+  {
+    "id": "mech.cons.power_efficiency",
+    "encompasses": [
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "mech.cons.conservative_forces",
+    "encompasses": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test",
+      "calc.deriv.gradient"
+    ]
+  },
+  {
+    "id": "mech.cons.energy_conservation",
+    "encompasses": [
+      "mech.cons.conservative_forces"
+    ]
+  },
+  {
+    "id": "mech.cons.stability_equilibria",
+    "encompasses": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ]
+  },
+  {
+    "id": "mech.cons.linear_momentum",
+    "encompasses": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "mech.cons.elastic_collisions",
+    "encompasses": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "mech.cons.inelastic_collisions",
+    "encompasses": [
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "mech.cons.cm_frame_collisions",
+    "encompasses": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ]
+  },
+  {
+    "id": "mech.cons.rocket_equation",
+    "encompasses": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "mech.rot.torque_angmom",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ]
+  },
+  {
+    "id": "mech.rot.moment_of_inertia",
+    "encompasses": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "mech.rot.rolling_motion",
+    "encompasses": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "mech.rot.inertia_tensor",
+    "encompasses": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "mech.rot.euler_equations",
+    "encompasses": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ]
+  },
+  {
+    "id": "mech.rot.noninertial_frames",
+    "encompasses": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "mech.rot.coriolis_effects",
+    "encompasses": [
+      "mech.rot.noninertial_frames"
+    ]
+  },
+  {
+    "id": "mech.rot.newton_gravitation",
+    "encompasses": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "mech.rot.central_force",
+    "encompasses": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "mech.rot.kepler_orbits",
+    "encompasses": [
+      "mech.rot.central_force"
+    ]
+  },
+  {
+    "id": "mech.osc.simple_harmonic",
+    "encompasses": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ]
+  },
+  {
+    "id": "mech.osc.damped_oscillator",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ]
+  },
+  {
+    "id": "mech.osc.driven_resonance",
+    "encompasses": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ]
+  },
+  {
+    "id": "mech.osc.coupled_normal_modes",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ]
+  },
+  {
+    "id": "mech.osc.generalized_coords",
+    "encompasses": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "mech.osc.lagrangian_mechanics",
+    "encompasses": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ]
+  },
+  {
+    "id": "mech.osc.symmetries_cyclic",
+    "encompasses": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ]
+  },
+  {
+    "id": "mech.osc.hamiltonian_phase_space",
+    "encompasses": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ]
+  },
+  {
+    "id": "mech.osc.lorentz_kinematics",
+    "encompasses": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "mech.osc.four_momentum",
+    "encompasses": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "em.estat.coulomb_law",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "em.estat.electric_field",
+    "encompasses": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "em.estat.gauss_law",
+    "encompasses": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "em.estat.electric_potential",
+    "encompasses": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral",
+      "calc.deriv.gradient"
+    ]
+  },
+  {
+    "id": "em.estat.poisson_laplace",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "em.estat.energy_electrostatic",
+    "encompasses": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "em.estat.conductors_shielding",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "em.estat.uniqueness_boundary",
+    "encompasses": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ]
+  },
+  {
+    "id": "em.estat.method_of_images",
+    "encompasses": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ]
+  },
+  {
+    "id": "em.estat.multipole_expansion",
+    "encompasses": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ]
+  },
+  {
+    "id": "em.diel.capacitance",
+    "encompasses": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ]
+  },
+  {
+    "id": "em.diel.polarization_bound",
+    "encompasses": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.diel.displacement_field",
+    "encompasses": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ]
+  },
+  {
+    "id": "em.diel.boundary_conditions",
+    "encompasses": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.diel.current_continuity",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.diel.ohms_law_resistance",
+    "encompasses": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ]
+  },
+  {
+    "id": "em.diel.kirchhoff_laws",
+    "encompasses": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "em.diel.rc_transients",
+    "encompasses": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "em.diel.rlc_oscillations",
+    "encompasses": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ]
+  },
+  {
+    "id": "em.diel.ac_impedance",
+    "encompasses": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "em.mag.lorentz_force",
+    "encompasses": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ]
+  },
+  {
+    "id": "em.mag.force_on_currents",
+    "encompasses": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "em.mag.biot_savart",
+    "encompasses": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "em.mag.ampere_law",
+    "encompasses": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.mag.vector_potential",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.mag.magnetic_dipoles",
+    "encompasses": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ]
+  },
+  {
+    "id": "em.mag.magnetization_bound",
+    "encompasses": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.mag.auxiliary_field_h",
+    "encompasses": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ]
+  },
+  {
+    "id": "em.mag.magnetic_boundary",
+    "encompasses": [
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.mag.ferromagnetism",
+    "encompasses": [
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.edyn.faraday_law",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.edyn.lenz_motional",
+    "encompasses": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ]
+  },
+  {
+    "id": "em.edyn.self_inductance",
+    "encompasses": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "em.edyn.mutual_inductance",
+    "encompasses": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ]
+  },
+  {
+    "id": "em.edyn.displacement_current",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "em.edyn.maxwell_differential",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law",
+      "em.edyn.displacement_current"
+    ]
+  },
+  {
+    "id": "em.edyn.maxwell_integral",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field",
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.edyn.poynting_theorem",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic",
+      "em.edyn.self_inductance"
+    ]
+  },
+  {
+    "id": "em.edyn.em_momentum",
+    "encompasses": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "em.edyn.gauge_potentials",
+    "encompasses": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ]
+  },
+  {
+    "id": "em.wave.wave_equation",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "em.wave.plane_polarization",
+    "encompasses": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "em.wave.fresnel_reflection",
+    "encompasses": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions",
+      "em.mag.magnetic_boundary"
+    ]
+  },
+  {
+    "id": "em.wave.conductors_skin",
+    "encompasses": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ]
+  },
+  {
+    "id": "em.wave.waveguides",
+    "encompasses": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "em.wave.resonant_cavities",
+    "encompasses": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ]
+  },
+  {
+    "id": "em.wave.retarded_potentials",
+    "encompasses": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ]
+  },
+  {
+    "id": "em.wave.dipole_radiation",
+    "encompasses": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ]
+  },
+  {
+    "id": "em.wave.field_tensor",
+    "encompasses": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ]
+  },
+  {
+    "id": "em.wave.covariant_maxwell",
+    "encompasses": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "thermo.laws.zeroth_temperature",
+    "encompasses": [
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "thermo.laws.ideal_gas",
+    "encompasses": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ]
+  },
+  {
+    "id": "thermo.laws.van_der_waals",
+    "encompasses": [
+      "thermo.laws.ideal_gas"
+    ]
+  },
+  {
+    "id": "thermo.laws.quasistatic_work",
+    "encompasses": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_first_law",
+    "encompasses": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_capacities",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ]
+  },
+  {
+    "id": "thermo.laws.isothermal_process",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ]
+  },
+  {
+    "id": "thermo.laws.adiabatic_process",
+    "encompasses": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "thermo.laws.enthalpy_throttling",
+    "encompasses": [
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_transfer_modes",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "thermo.ent.second_law",
+    "encompasses": [
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "thermo.ent.carnot_cycle",
+    "encompasses": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "thermo.ent.refrigerators_pumps",
+    "encompasses": [
+      "thermo.ent.carnot_cycle"
+    ]
+  },
+  {
+    "id": "thermo.ent.clausius_theorem",
+    "encompasses": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ]
+  },
+  {
+    "id": "thermo.ent.entropy_changes",
+    "encompasses": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.ent.irreversibility_exergy",
+    "encompasses": [
+      "thermo.ent.entropy_changes"
+    ]
+  },
+  {
+    "id": "thermo.ent.fundamental_relation",
+    "encompasses": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "thermo.ent.third_law",
+    "encompasses": [
+      "thermo.ent.entropy_changes"
+    ]
+  },
+  {
+    "id": "thermo.ent.engine_cycles",
+    "encompasses": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "thermo.ent.entropy_maximum",
+    "encompasses": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "thermo.pot.helmholtz",
+    "encompasses": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ]
+  },
+  {
+    "id": "thermo.pot.gibbs",
+    "encompasses": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ]
+  },
+  {
+    "id": "thermo.pot.maxwell_relations",
+    "encompasses": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ]
+  },
+  {
+    "id": "thermo.pot.thermodynamic_identities",
+    "encompasses": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.pot.chemical_potential",
+    "encompasses": [
+      "thermo.pot.gibbs"
+    ]
+  },
+  {
+    "id": "thermo.pot.gibbs_duhem",
+    "encompasses": [
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.pot.phase_coexistence",
+    "encompasses": [
+      "thermo.pot.gibbs_duhem"
+    ]
+  },
+  {
+    "id": "thermo.pot.clausius_clapeyron",
+    "encompasses": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ]
+  },
+  {
+    "id": "thermo.pot.critical_points",
+    "encompasses": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ]
+  },
+  {
+    "id": "thermo.pot.chemical_equilibrium",
+    "encompasses": [
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.kin.kinetic_pressure",
+    "encompasses": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ]
+  },
+  {
+    "id": "thermo.kin.maxwell_boltzmann",
+    "encompasses": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ]
+  },
+  {
+    "id": "thermo.kin.mean_free_path",
+    "encompasses": [
+      "thermo.kin.maxwell_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.kin.microstates_boltzmann",
+    "encompasses": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ]
+  },
+  {
+    "id": "thermo.kin.microcanonical",
+    "encompasses": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ]
+  },
+  {
+    "id": "thermo.kin.canonical_boltzmann",
+    "encompasses": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ]
+  },
+  {
+    "id": "thermo.kin.partition_function",
+    "encompasses": [
+      "thermo.kin.canonical_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.kin.energy_fluctuations",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "thermo.kin.grand_canonical",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.kin.sackur_tetrode",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.qstat.equipartition",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.qstat.density_of_states",
+    "encompasses": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "thermo.qstat.quantum_occupations",
+    "encompasses": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ]
+  },
+  {
+    "id": "thermo.qstat.fermi_dirac",
+    "encompasses": [
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "thermo.qstat.degenerate_fermi_gas",
+    "encompasses": [
+      "thermo.qstat.fermi_dirac"
+    ]
+  },
+  {
+    "id": "thermo.qstat.bose_einstein",
+    "encompasses": [
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "thermo.qstat.bec",
+    "encompasses": [
+      "thermo.qstat.bose_einstein"
+    ]
+  },
+  {
+    "id": "thermo.qstat.planck_blackbody",
+    "encompasses": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ]
+  },
+  {
+    "id": "thermo.qstat.debye_solids",
+    "encompasses": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ]
+  },
+  {
+    "id": "thermo.qstat.ising_mean_field",
+    "encompasses": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ]
+  },
+  {
+    "id": "qm.wave.traveling_waves",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "qm.wave.standing_waves",
+    "encompasses": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "qm.wave.superposition_beats",
+    "encompasses": [
+      "qm.wave.traveling_waves"
+    ]
+  },
+  {
+    "id": "qm.wave.doppler_effect",
+    "encompasses": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "qm.wave.phase_group_velocity",
+    "encompasses": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ]
+  },
+  {
+    "id": "qm.wave.geometric_optics",
+    "encompasses": [
+      "em.wave.fresnel_reflection"
+    ]
+  },
+  {
+    "id": "qm.wave.double_slit",
+    "encompasses": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ]
+  },
+  {
+    "id": "qm.wave.thin_films",
+    "encompasses": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ]
+  },
+  {
+    "id": "qm.wave.fraunhofer_diffraction",
+    "encompasses": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "qm.wave.rayleigh_resolution",
+    "encompasses": [
+      "qm.wave.fraunhofer_diffraction"
+    ]
+  },
+  {
+    "id": "qm.found.photoelectric",
+    "encompasses": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "qm.found.compton_scattering",
+    "encompasses": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ]
+  },
+  {
+    "id": "qm.found.de_broglie",
+    "encompasses": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ]
+  },
+  {
+    "id": "qm.found.wave_packets",
+    "encompasses": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "qm.found.heisenberg_uncertainty",
+    "encompasses": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "qm.found.born_rule",
+    "encompasses": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ]
+  },
+  {
+    "id": "qm.found.tdse",
+    "encompasses": [
+      "qm.found.born_rule",
+      "ode.pde.heat",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "qm.found.tise_stationary",
+    "encompasses": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ]
+  },
+  {
+    "id": "qm.found.probability_current",
+    "encompasses": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "qm.found.ehrenfest",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ]
+  },
+  {
+    "id": "qm.oned.infinite_well",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ]
+  },
+  {
+    "id": "qm.oned.finite_well",
+    "encompasses": [
+      "qm.oned.infinite_well"
+    ]
+  },
+  {
+    "id": "qm.oned.step_potential",
+    "encompasses": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ]
+  },
+  {
+    "id": "qm.oned.tunneling",
+    "encompasses": [
+      "qm.oned.step_potential"
+    ]
+  },
+  {
+    "id": "qm.oned.delta_potential",
+    "encompasses": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ]
+  },
+  {
+    "id": "qm.oned.qho_analytic",
+    "encompasses": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ]
+  },
+  {
+    "id": "qm.oned.qho_ladder",
+    "encompasses": [
+      "qm.oned.qho_analytic"
+    ]
+  },
+  {
+    "id": "qm.oned.coherent_states",
+    "encompasses": [
+      "qm.oned.qho_ladder"
+    ]
+  },
+  {
+    "id": "qm.oned.scattering_matrix",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "qm.oned.double_well",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ]
+  },
+  {
+    "id": "qm.form.dirac_braket",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ]
+  },
+  {
+    "id": "qm.form.hermitian_observables",
+    "encompasses": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "qm.form.commutators_uncertainty",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ]
+  },
+  {
+    "id": "qm.form.time_evolution",
+    "encompasses": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ]
+  },
+  {
+    "id": "qm.form.orbital_angmom",
+    "encompasses": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "qm.form.spherical_harmonics",
+    "encompasses": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ]
+  },
+  {
+    "id": "qm.form.central_potentials",
+    "encompasses": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ]
+  },
+  {
+    "id": "qm.form.hydrogen_spectrum",
+    "encompasses": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "qm.form.hydrogen_wavefunctions",
+    "encompasses": [
+      "qm.form.hydrogen_spectrum"
+    ]
+  },
+  {
+    "id": "qm.form.landau_levels",
+    "encompasses": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ]
+  },
+  {
+    "id": "qm.spin.spin_pauli",
+    "encompasses": [
+      "qm.form.orbital_angmom"
+    ]
+  },
+  {
+    "id": "qm.spin.stern_gerlach",
+    "encompasses": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ]
+  },
+  {
+    "id": "qm.spin.addition_angmom",
+    "encompasses": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ]
+  },
+  {
+    "id": "qm.spin.identical_particles",
+    "encompasses": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "qm.spin.perturbation_nondeg",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ]
+  },
+  {
+    "id": "qm.spin.perturbation_deg",
+    "encompasses": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ]
+  },
+  {
+    "id": "qm.spin.variational_principle",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "qm.spin.wkb_approximation",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ]
+  },
+  {
+    "id": "qm.spin.fermi_golden_rule",
+    "encompasses": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ]
+  },
+  {
+    "id": "qm.spin.entanglement_bell",
+    "encompasses": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ]
   }
 ]

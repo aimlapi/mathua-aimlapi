@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Variable-mass systems and the Tsiolkovsky rocket equation: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Variable-mass systems and the Tsiolkovsky rocket equation",
+      "Identify the variables, constraints and hypotheses in Variable-mass systems and the Tsiolkovsky rocket equation",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Variable-mass systems and the Tsiolkovsky rocket equation: core result",
+    "subgoals": [
+      "Explain the central statement for Variable-mass systems and the Tsiolkovsky rocket equation in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Variable-mass systems and the Tsiolkovsky rocket equation: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Variable-mass systems and the Tsiolkovsky rocket equation",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

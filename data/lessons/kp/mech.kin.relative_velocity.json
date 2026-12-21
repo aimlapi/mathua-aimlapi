@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Galilean relative velocity and frames: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Galilean relative velocity and frames",
+      "Identify the variables, constraints and hypotheses in Galilean relative velocity and frames",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Galilean relative velocity and frames: core result",
+    "subgoals": [
+      "Explain the central statement for Galilean relative velocity and frames in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Galilean relative velocity and frames: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Galilean relative velocity and frames",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

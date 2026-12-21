@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Torque and angular momentum of a particle: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Torque and angular momentum of a particle",
+      "Identify the variables, constraints and hypotheses in Torque and angular momentum of a particle",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Torque and angular momentum of a particle: core result",
+    "subgoals": [
+      "Explain the central statement for Torque and angular momentum of a particle in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Torque and angular momentum of a particle: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Torque and angular momentum of a particle",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

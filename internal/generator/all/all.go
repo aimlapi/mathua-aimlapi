@@ -21,11 +21,13 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/arithmetic"
 	"github.com/chuma-beep/mathua/internal/generator/calculus"
 	"github.com/chuma-beep/mathua/internal/generator/categorytheory"
+	"github.com/chuma-beep/mathua/internal/generator/classicalmechanics"
 	"github.com/chuma-beep/mathua/internal/generator/combinatorics"
 	"github.com/chuma-beep/mathua/internal/generator/complex"
 	"github.com/chuma-beep/mathua/internal/generator/differentialgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/discrete"
 	"github.com/chuma-beep/mathua/internal/generator/dsa"
+	"github.com/chuma-beep/mathua/internal/generator/electromagnetism"
 	"github.com/chuma-beep/mathua/internal/generator/fractions"
 	"github.com/chuma-beep/mathua/internal/generator/functionalanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
@@ -40,8 +42,10 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/prealgebra"
 	"github.com/chuma-beep/mathua/internal/generator/precalculus"
 	"github.com/chuma-beep/mathua/internal/generator/probability"
+	"github.com/chuma-beep/mathua/internal/generator/quantummechanics"
 	"github.com/chuma-beep/mathua/internal/generator/realanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/statistics"
+	"github.com/chuma-beep/mathua/internal/generator/thermostatmech"
 	"github.com/chuma-beep/mathua/internal/generator/topology"
 	"github.com/chuma-beep/mathua/internal/generator/trigonometry"
 )
@@ -79,6 +83,10 @@ func Register(reg *generator.Registry) {
 	combinatorics.Register(reg)
 	probability.Register(reg)
 	numerical.Register(reg)
+	classicalmechanics.Register(reg)
+	electromagnetism.Register(reg)
+	thermostatmech.Register(reg)
+	quantummechanics.Register(reg)
 	realanalysis.Register(reg)
 }
 

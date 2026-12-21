@@ -1,0 +1,2502 @@
+{
+  "wave": 17,
+  "pilot_size": 10,
+  "domain_adds": {
+    "classical_mechanics": 50
+  },
+  "concepts": [
+    {
+      "id": "mech.kin.position_velocity",
+      "label": "Position, displacement and velocity in mechanics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "calc.deriv.concept",
+        "linalg.vector.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Position, displacement and velocity in mechanics: definitions and notation",
+        "Position, displacement and velocity in mechanics: core result",
+        "Position, displacement and velocity in mechanics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Position, displacement and velocity in mechanics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Position, displacement and velocity in mechanics",
+            "Identify the variables, constraints and hypotheses in Position, displacement and velocity in mechanics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Position, displacement and velocity in mechanics: core result",
+          "subgoals": [
+            "Explain the central statement for Position, displacement and velocity in mechanics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Position, displacement and velocity in mechanics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Position, displacement and velocity in mechanics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.position_velocity.md"
+    },
+    {
+      "id": "mech.kin.acceleration_1d",
+      "label": "Acceleration and constant-acceleration kinematics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.position_velocity",
+        "calc.integral.definite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Acceleration and constant-acceleration kinematics: definitions and notation",
+        "Acceleration and constant-acceleration kinematics: core result",
+        "Acceleration and constant-acceleration kinematics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Acceleration and constant-acceleration kinematics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Acceleration and constant-acceleration kinematics",
+            "Identify the variables, constraints and hypotheses in Acceleration and constant-acceleration kinematics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Acceleration and constant-acceleration kinematics: core result",
+          "subgoals": [
+            "Explain the central statement for Acceleration and constant-acceleration kinematics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Acceleration and constant-acceleration kinematics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Acceleration and constant-acceleration kinematics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.acceleration_1d.md"
+    },
+    {
+      "id": "mech.kin.projectile_motion",
+      "label": "Projectile motion in uniform gravity",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.acceleration_1d",
+        "linalg.vector.add"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Projectile motion in uniform gravity: definitions and notation",
+        "Projectile motion in uniform gravity: core result",
+        "Projectile motion in uniform gravity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Projectile motion in uniform gravity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Projectile motion in uniform gravity",
+            "Identify the variables, constraints and hypotheses in Projectile motion in uniform gravity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Projectile motion in uniform gravity: core result",
+          "subgoals": [
+            "Explain the central statement for Projectile motion in uniform gravity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Projectile motion in uniform gravity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Projectile motion in uniform gravity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.projectile_motion.md"
+    },
+    {
+      "id": "mech.kin.circular_motion",
+      "label": "Uniform and nonuniform circular motion",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.position_velocity",
+        "calc.deriv.trig"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uniform and nonuniform circular motion: definitions and notation",
+        "Uniform and nonuniform circular motion: core result",
+        "Uniform and nonuniform circular motion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uniform and nonuniform circular motion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uniform and nonuniform circular motion",
+            "Identify the variables, constraints and hypotheses in Uniform and nonuniform circular motion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uniform and nonuniform circular motion: core result",
+          "subgoals": [
+            "Explain the central statement for Uniform and nonuniform circular motion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uniform and nonuniform circular motion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uniform and nonuniform circular motion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.circular_motion.md"
+    },
+    {
+      "id": "mech.kin.polar_velocity",
+      "label": "Velocity in polar and cylindrical coordinates",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.circular_motion",
+        "calc.polar.slope"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Velocity in polar and cylindrical coordinates: definitions and notation",
+        "Velocity in polar and cylindrical coordinates: core result",
+        "Velocity in polar and cylindrical coordinates: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Velocity in polar and cylindrical coordinates: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Velocity in polar and cylindrical coordinates",
+            "Identify the variables, constraints and hypotheses in Velocity in polar and cylindrical coordinates",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Velocity in polar and cylindrical coordinates: core result",
+          "subgoals": [
+            "Explain the central statement for Velocity in polar and cylindrical coordinates in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Velocity in polar and cylindrical coordinates: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Velocity in polar and cylindrical coordinates",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.polar_velocity.md"
+    },
+    {
+      "id": "mech.kin.polar_acceleration",
+      "label": "Acceleration in polar and cylindrical coordinates",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.polar_velocity",
+        "calc.deriv.product_rule"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Acceleration in polar and cylindrical coordinates: definitions and notation",
+        "Acceleration in polar and cylindrical coordinates: core result",
+        "Acceleration in polar and cylindrical coordinates: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Acceleration in polar and cylindrical coordinates: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Acceleration in polar and cylindrical coordinates",
+            "Identify the variables, constraints and hypotheses in Acceleration in polar and cylindrical coordinates",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Acceleration in polar and cylindrical coordinates: core result",
+          "subgoals": [
+            "Explain the central statement for Acceleration in polar and cylindrical coordinates in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Acceleration in polar and cylindrical coordinates: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Acceleration in polar and cylindrical coordinates",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.polar_acceleration.md"
+    },
+    {
+      "id": "mech.kin.relative_velocity",
+      "label": "Galilean relative velocity and frames",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.position_velocity",
+        "linalg.vector.add"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Galilean relative velocity and frames: definitions and notation",
+        "Galilean relative velocity and frames: core result",
+        "Galilean relative velocity and frames: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Galilean relative velocity and frames: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Galilean relative velocity and frames",
+            "Identify the variables, constraints and hypotheses in Galilean relative velocity and frames",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Galilean relative velocity and frames: core result",
+          "subgoals": [
+            "Explain the central statement for Galilean relative velocity and frames in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Galilean relative velocity and frames: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Galilean relative velocity and frames",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.relative_velocity.md"
+    },
+    {
+      "id": "mech.kin.intrinsic_coords",
+      "label": "Tangential and normal acceleration components",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.circular_motion",
+        "calc.vec.curvature"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Tangential and normal acceleration components: definitions and notation",
+        "Tangential and normal acceleration components: core result",
+        "Tangential and normal acceleration components: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Tangential and normal acceleration components: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Tangential and normal acceleration components",
+            "Identify the variables, constraints and hypotheses in Tangential and normal acceleration components",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Tangential and normal acceleration components: core result",
+          "subgoals": [
+            "Explain the central statement for Tangential and normal acceleration components in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Tangential and normal acceleration components: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Tangential and normal acceleration components",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.intrinsic_coords.md"
+    },
+    {
+      "id": "mech.kin.dimensional_analysis",
+      "label": "Dimensional analysis and physical scaling",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.acceleration_1d",
+        "linalg.systems.matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dimensional analysis and physical scaling: definitions and notation",
+        "Dimensional analysis and physical scaling: core result",
+        "Dimensional analysis and physical scaling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dimensional analysis and physical scaling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dimensional analysis and physical scaling",
+            "Identify the variables, constraints and hypotheses in Dimensional analysis and physical scaling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dimensional analysis and physical scaling: core result",
+          "subgoals": [
+            "Explain the central statement for Dimensional analysis and physical scaling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dimensional analysis and physical scaling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dimensional analysis and physical scaling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.dimensional_analysis.md"
+    },
+    {
+      "id": "mech.kin.kinematic_constraints",
+      "label": "Kinematic constraints and degrees of freedom",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.polar_acceleration",
+        "linalg.matrix.rank"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kinematic constraints and degrees of freedom: definitions and notation",
+        "Kinematic constraints and degrees of freedom: core result",
+        "Kinematic constraints and degrees of freedom: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kinematic constraints and degrees of freedom: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kinematic constraints and degrees of freedom",
+            "Identify the variables, constraints and hypotheses in Kinematic constraints and degrees of freedom",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kinematic constraints and degrees of freedom: core result",
+          "subgoals": [
+            "Explain the central statement for Kinematic constraints and degrees of freedom in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kinematic constraints and degrees of freedom: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kinematic constraints and degrees of freedom",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.kin.kinematic_constraints.md"
+    },
+    {
+      "id": "mech.newt.first_law",
+      "label": "Inertia and Newton's first law",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.relative_velocity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inertia and Newton's first law: definitions and notation",
+        "Inertia and Newton's first law: core result",
+        "Inertia and Newton's first law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inertia and Newton's first law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inertia and Newton's first law",
+            "Identify the variables, constraints and hypotheses in Inertia and Newton's first law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inertia and Newton's first law: core result",
+          "subgoals": [
+            "Explain the central statement for Inertia and Newton's first law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inertia and Newton's first law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inertia and Newton's first law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.first_law.md"
+    },
+    {
+      "id": "mech.newt.second_law",
+      "label": "Newton's second law and equation of motion",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.first_law",
+        "mech.kin.acceleration_1d",
+        "ode.first_order.separable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Newton's second law and equation of motion: definitions and notation",
+        "Newton's second law and equation of motion: core result",
+        "Newton's second law and equation of motion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Newton's second law and equation of motion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Newton's second law and equation of motion",
+            "Identify the variables, constraints and hypotheses in Newton's second law and equation of motion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Newton's second law and equation of motion: core result",
+          "subgoals": [
+            "Explain the central statement for Newton's second law and equation of motion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Newton's second law and equation of motion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Newton's second law and equation of motion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.second_law.md"
+    },
+    {
+      "id": "mech.newt.third_law",
+      "label": "Action-reaction pairs and Newton's third law",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Action-reaction pairs and Newton's third law: definitions and notation",
+        "Action-reaction pairs and Newton's third law: core result",
+        "Action-reaction pairs and Newton's third law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Action-reaction pairs and Newton's third law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Action-reaction pairs and Newton's third law",
+            "Identify the variables, constraints and hypotheses in Action-reaction pairs and Newton's third law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Action-reaction pairs and Newton's third law: core result",
+          "subgoals": [
+            "Explain the central statement for Action-reaction pairs and Newton's third law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Action-reaction pairs and Newton's third law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Action-reaction pairs and Newton's third law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.third_law.md"
+    },
+    {
+      "id": "mech.newt.free_body",
+      "label": "Free-body diagrams and force decomposition",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law",
+        "linalg.vector.dot"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Free-body diagrams and force decomposition: definitions and notation",
+        "Free-body diagrams and force decomposition: core result",
+        "Free-body diagrams and force decomposition: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Free-body diagrams and force decomposition: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Free-body diagrams and force decomposition",
+            "Identify the variables, constraints and hypotheses in Free-body diagrams and force decomposition",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Free-body diagrams and force decomposition: core result",
+          "subgoals": [
+            "Explain the central statement for Free-body diagrams and force decomposition in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Free-body diagrams and force decomposition: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Free-body diagrams and force decomposition",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.free_body.md"
+    },
+    {
+      "id": "mech.newt.static_kinetic_friction",
+      "label": "Static and kinetic dry friction",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.free_body"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Static and kinetic dry friction: definitions and notation",
+        "Static and kinetic dry friction: core result",
+        "Static and kinetic dry friction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Static and kinetic dry friction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Static and kinetic dry friction",
+            "Identify the variables, constraints and hypotheses in Static and kinetic dry friction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Static and kinetic dry friction: core result",
+          "subgoals": [
+            "Explain the central statement for Static and kinetic dry friction in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Static and kinetic dry friction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Static and kinetic dry friction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.static_kinetic_friction.md"
+    },
+    {
+      "id": "mech.newt.fluid_drag",
+      "label": "Linear and quadratic fluid drag",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law",
+        "ode.first_order.linear"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear and quadratic fluid drag: definitions and notation",
+        "Linear and quadratic fluid drag: core result",
+        "Linear and quadratic fluid drag: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear and quadratic fluid drag: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear and quadratic fluid drag",
+            "Identify the variables, constraints and hypotheses in Linear and quadratic fluid drag",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear and quadratic fluid drag: core result",
+          "subgoals": [
+            "Explain the central statement for Linear and quadratic fluid drag in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear and quadratic fluid drag: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear and quadratic fluid drag",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.fluid_drag.md"
+    },
+    {
+      "id": "mech.newt.constrained_pulleys",
+      "label": "Atwood machines and constrained dynamics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.free_body",
+        "mech.kin.kinematic_constraints"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Atwood machines and constrained dynamics: definitions and notation",
+        "Atwood machines and constrained dynamics: core result",
+        "Atwood machines and constrained dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Atwood machines and constrained dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Atwood machines and constrained dynamics",
+            "Identify the variables, constraints and hypotheses in Atwood machines and constrained dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Atwood machines and constrained dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Atwood machines and constrained dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Atwood machines and constrained dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Atwood machines and constrained dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.constrained_pulleys.md"
+    },
+    {
+      "id": "mech.newt.center_of_mass",
+      "label": "Center of mass of particle systems",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.third_law",
+        "calc.integral.mass_density"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Center of mass of particle systems: definitions and notation",
+        "Center of mass of particle systems: core result",
+        "Center of mass of particle systems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Center of mass of particle systems: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Center of mass of particle systems",
+            "Identify the variables, constraints and hypotheses in Center of mass of particle systems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Center of mass of particle systems: core result",
+          "subgoals": [
+            "Explain the central statement for Center of mass of particle systems in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Center of mass of particle systems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Center of mass of particle systems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.center_of_mass.md"
+    },
+    {
+      "id": "mech.newt.particle_systems",
+      "label": "Internal forces and many-particle dynamics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.center_of_mass"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Internal forces and many-particle dynamics: definitions and notation",
+        "Internal forces and many-particle dynamics: core result",
+        "Internal forces and many-particle dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Internal forces and many-particle dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Internal forces and many-particle dynamics",
+            "Identify the variables, constraints and hypotheses in Internal forces and many-particle dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Internal forces and many-particle dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Internal forces and many-particle dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Internal forces and many-particle dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Internal forces and many-particle dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.particle_systems.md"
+    },
+    {
+      "id": "mech.newt.equilibrium_statics",
+      "label": "Static equilibrium of rigid assemblies",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.newtonian",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.free_body",
+        "mech.newt.particle_systems"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Static equilibrium of rigid assemblies: definitions and notation",
+        "Static equilibrium of rigid assemblies: core result",
+        "Static equilibrium of rigid assemblies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Static equilibrium of rigid assemblies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Static equilibrium of rigid assemblies",
+            "Identify the variables, constraints and hypotheses in Static equilibrium of rigid assemblies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Static equilibrium of rigid assemblies: core result",
+          "subgoals": [
+            "Explain the central statement for Static equilibrium of rigid assemblies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Static equilibrium of rigid assemblies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Static equilibrium of rigid assemblies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.newt.equilibrium_statics.md"
+    },
+    {
+      "id": "mech.cons.work_energy",
+      "label": "Mechanical work and the work-energy theorem",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law",
+        "calc.vec.line_integral"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mechanical work and the work-energy theorem: definitions and notation",
+        "Mechanical work and the work-energy theorem: core result",
+        "Mechanical work and the work-energy theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mechanical work and the work-energy theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mechanical work and the work-energy theorem",
+            "Identify the variables, constraints and hypotheses in Mechanical work and the work-energy theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mechanical work and the work-energy theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Mechanical work and the work-energy theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mechanical work and the work-energy theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mechanical work and the work-energy theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.work_energy.md"
+    },
+    {
+      "id": "mech.cons.power_efficiency",
+      "label": "Mechanical power and energy transfer rate",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mechanical power and energy transfer rate: definitions and notation",
+        "Mechanical power and energy transfer rate: core result",
+        "Mechanical power and energy transfer rate: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mechanical power and energy transfer rate: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mechanical power and energy transfer rate",
+            "Identify the variables, constraints and hypotheses in Mechanical power and energy transfer rate",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mechanical power and energy transfer rate: core result",
+          "subgoals": [
+            "Explain the central statement for Mechanical power and energy transfer rate in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mechanical power and energy transfer rate: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mechanical power and energy transfer rate",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.power_efficiency.md"
+    },
+    {
+      "id": "mech.cons.conservative_forces",
+      "label": "Conservative forces and potential energy",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.work_energy",
+        "calc.vec.conservative_test",
+        "calc.deriv.gradient"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conservative forces and potential energy: definitions and notation",
+        "Conservative forces and potential energy: core result",
+        "Conservative forces and potential energy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conservative forces and potential energy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conservative forces and potential energy",
+            "Identify the variables, constraints and hypotheses in Conservative forces and potential energy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conservative forces and potential energy: core result",
+          "subgoals": [
+            "Explain the central statement for Conservative forces and potential energy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conservative forces and potential energy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conservative forces and potential energy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.conservative_forces.md"
+    },
+    {
+      "id": "mech.cons.energy_conservation",
+      "label": "Conservation of mechanical energy and turning points",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.conservative_forces"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conservation of mechanical energy and turning points: definitions and notation",
+        "Conservation of mechanical energy and turning points: core result",
+        "Conservation of mechanical energy and turning points: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conservation of mechanical energy and turning points: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conservation of mechanical energy and turning points",
+            "Identify the variables, constraints and hypotheses in Conservation of mechanical energy and turning points",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conservation of mechanical energy and turning points: core result",
+          "subgoals": [
+            "Explain the central statement for Conservation of mechanical energy and turning points in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conservation of mechanical energy and turning points: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conservation of mechanical energy and turning points",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.energy_conservation.md"
+    },
+    {
+      "id": "mech.cons.stability_equilibria",
+      "label": "Equilibria and potential-energy stability",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.energy_conservation",
+        "calc.deriv.applications"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Equilibria and potential-energy stability: definitions and notation",
+        "Equilibria and potential-energy stability: core result",
+        "Equilibria and potential-energy stability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Equilibria and potential-energy stability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Equilibria and potential-energy stability",
+            "Identify the variables, constraints and hypotheses in Equilibria and potential-energy stability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Equilibria and potential-energy stability: core result",
+          "subgoals": [
+            "Explain the central statement for Equilibria and potential-energy stability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Equilibria and potential-energy stability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Equilibria and potential-energy stability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.stability_equilibria.md"
+    },
+    {
+      "id": "mech.cons.linear_momentum",
+      "label": "Linear momentum and impulse",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.particle_systems",
+        "calc.integral.definite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear momentum and impulse: definitions and notation",
+        "Linear momentum and impulse: core result",
+        "Linear momentum and impulse: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear momentum and impulse: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear momentum and impulse",
+            "Identify the variables, constraints and hypotheses in Linear momentum and impulse",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear momentum and impulse: core result",
+          "subgoals": [
+            "Explain the central statement for Linear momentum and impulse in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear momentum and impulse: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear momentum and impulse",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.linear_momentum.md"
+    },
+    {
+      "id": "mech.cons.elastic_collisions",
+      "label": "Elastic collisions in one and two dimensions",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.linear_momentum",
+        "mech.cons.energy_conservation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elastic collisions in one and two dimensions: definitions and notation",
+        "Elastic collisions in one and two dimensions: core result",
+        "Elastic collisions in one and two dimensions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elastic collisions in one and two dimensions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Elastic collisions in one and two dimensions",
+            "Identify the variables, constraints and hypotheses in Elastic collisions in one and two dimensions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elastic collisions in one and two dimensions: core result",
+          "subgoals": [
+            "Explain the central statement for Elastic collisions in one and two dimensions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elastic collisions in one and two dimensions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elastic collisions in one and two dimensions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.elastic_collisions.md"
+    },
+    {
+      "id": "mech.cons.inelastic_collisions",
+      "label": "Inelastic collisions and restitution",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.linear_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inelastic collisions and restitution: definitions and notation",
+        "Inelastic collisions and restitution: core result",
+        "Inelastic collisions and restitution: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inelastic collisions and restitution: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inelastic collisions and restitution",
+            "Identify the variables, constraints and hypotheses in Inelastic collisions and restitution",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inelastic collisions and restitution: core result",
+          "subgoals": [
+            "Explain the central statement for Inelastic collisions and restitution in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inelastic collisions and restitution: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inelastic collisions and restitution",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.inelastic_collisions.md"
+    },
+    {
+      "id": "mech.cons.cm_frame_collisions",
+      "label": "Center-of-mass frame collision analysis",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.elastic_collisions",
+        "mech.newt.center_of_mass"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Center-of-mass frame collision analysis: definitions and notation",
+        "Center-of-mass frame collision analysis: core result",
+        "Center-of-mass frame collision analysis: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Center-of-mass frame collision analysis: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Center-of-mass frame collision analysis",
+            "Identify the variables, constraints and hypotheses in Center-of-mass frame collision analysis",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Center-of-mass frame collision analysis: core result",
+          "subgoals": [
+            "Explain the central statement for Center-of-mass frame collision analysis in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Center-of-mass frame collision analysis: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Center-of-mass frame collision analysis",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.cm_frame_collisions.md"
+    },
+    {
+      "id": "mech.cons.rocket_equation",
+      "label": "Variable-mass systems and the Tsiolkovsky rocket equation",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.linear_momentum",
+        "ode.first_order.separable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Variable-mass systems and the Tsiolkovsky rocket equation: definitions and notation",
+        "Variable-mass systems and the Tsiolkovsky rocket equation: core result",
+        "Variable-mass systems and the Tsiolkovsky rocket equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Variable-mass systems and the Tsiolkovsky rocket equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Variable-mass systems and the Tsiolkovsky rocket equation",
+            "Identify the variables, constraints and hypotheses in Variable-mass systems and the Tsiolkovsky rocket equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Variable-mass systems and the Tsiolkovsky rocket equation: core result",
+          "subgoals": [
+            "Explain the central statement for Variable-mass systems and the Tsiolkovsky rocket equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Variable-mass systems and the Tsiolkovsky rocket equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Variable-mass systems and the Tsiolkovsky rocket equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.cons.rocket_equation.md"
+    },
+    {
+      "id": "mech.rot.torque_angmom",
+      "label": "Torque and angular momentum of a particle",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.newt.second_law",
+        "linalg.vector.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Torque and angular momentum of a particle: definitions and notation",
+        "Torque and angular momentum of a particle: core result",
+        "Torque and angular momentum of a particle: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Torque and angular momentum of a particle: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Torque and angular momentum of a particle",
+            "Identify the variables, constraints and hypotheses in Torque and angular momentum of a particle",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Torque and angular momentum of a particle: core result",
+          "subgoals": [
+            "Explain the central statement for Torque and angular momentum of a particle in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Torque and angular momentum of a particle: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Torque and angular momentum of a particle",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.torque_angmom.md"
+    },
+    {
+      "id": "mech.rot.moment_of_inertia",
+      "label": "Moment of inertia and parallel-axis theorem",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.torque_angmom",
+        "calc.multi.triple_integral_box"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Moment of inertia and parallel-axis theorem: definitions and notation",
+        "Moment of inertia and parallel-axis theorem: core result",
+        "Moment of inertia and parallel-axis theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Moment of inertia and parallel-axis theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Moment of inertia and parallel-axis theorem",
+            "Identify the variables, constraints and hypotheses in Moment of inertia and parallel-axis theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Moment of inertia and parallel-axis theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Moment of inertia and parallel-axis theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Moment of inertia and parallel-axis theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Moment of inertia and parallel-axis theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.moment_of_inertia.md"
+    },
+    {
+      "id": "mech.rot.rolling_motion",
+      "label": "Rigid-body rotation and rolling without slipping",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.moment_of_inertia",
+        "mech.cons.energy_conservation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rigid-body rotation and rolling without slipping: definitions and notation",
+        "Rigid-body rotation and rolling without slipping: core result",
+        "Rigid-body rotation and rolling without slipping: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rigid-body rotation and rolling without slipping: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rigid-body rotation and rolling without slipping",
+            "Identify the variables, constraints and hypotheses in Rigid-body rotation and rolling without slipping",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rigid-body rotation and rolling without slipping: core result",
+          "subgoals": [
+            "Explain the central statement for Rigid-body rotation and rolling without slipping in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rigid-body rotation and rolling without slipping: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rigid-body rotation and rolling without slipping",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.rolling_motion.md"
+    },
+    {
+      "id": "mech.rot.inertia_tensor",
+      "label": "Inertia tensor and principal axes",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.moment_of_inertia",
+        "linalg.eigen.diagonalization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inertia tensor and principal axes: definitions and notation",
+        "Inertia tensor and principal axes: core result",
+        "Inertia tensor and principal axes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inertia tensor and principal axes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inertia tensor and principal axes",
+            "Identify the variables, constraints and hypotheses in Inertia tensor and principal axes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inertia tensor and principal axes: core result",
+          "subgoals": [
+            "Explain the central statement for Inertia tensor and principal axes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inertia tensor and principal axes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inertia tensor and principal axes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.inertia_tensor.md"
+    },
+    {
+      "id": "mech.rot.euler_equations",
+      "label": "Euler equations for rigid-body dynamics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.inertia_tensor",
+        "ode.adv.systems"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Euler equations for rigid-body dynamics: definitions and notation",
+        "Euler equations for rigid-body dynamics: core result",
+        "Euler equations for rigid-body dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Euler equations for rigid-body dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Euler equations for rigid-body dynamics",
+            "Identify the variables, constraints and hypotheses in Euler equations for rigid-body dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Euler equations for rigid-body dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Euler equations for rigid-body dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Euler equations for rigid-body dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Euler equations for rigid-body dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.euler_equations.md"
+    },
+    {
+      "id": "mech.rot.noninertial_frames",
+      "label": "Rotating reference frames and fictitious forces",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.polar_acceleration",
+        "mech.rot.torque_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rotating reference frames and fictitious forces: definitions and notation",
+        "Rotating reference frames and fictitious forces: core result",
+        "Rotating reference frames and fictitious forces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rotating reference frames and fictitious forces: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rotating reference frames and fictitious forces",
+            "Identify the variables, constraints and hypotheses in Rotating reference frames and fictitious forces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rotating reference frames and fictitious forces: core result",
+          "subgoals": [
+            "Explain the central statement for Rotating reference frames and fictitious forces in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rotating reference frames and fictitious forces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rotating reference frames and fictitious forces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.noninertial_frames.md"
+    },
+    {
+      "id": "mech.rot.coriolis_effects",
+      "label": "Coriolis deflection and Foucault motion",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.noninertial_frames"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coriolis deflection and Foucault motion: definitions and notation",
+        "Coriolis deflection and Foucault motion: core result",
+        "Coriolis deflection and Foucault motion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coriolis deflection and Foucault motion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coriolis deflection and Foucault motion",
+            "Identify the variables, constraints and hypotheses in Coriolis deflection and Foucault motion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coriolis deflection and Foucault motion: core result",
+          "subgoals": [
+            "Explain the central statement for Coriolis deflection and Foucault motion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coriolis deflection and Foucault motion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coriolis deflection and Foucault motion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.coriolis_effects.md"
+    },
+    {
+      "id": "mech.rot.newton_gravitation",
+      "label": "Newtonian gravitation and Gauss's law for gravity",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.conservative_forces",
+        "calc.vec.divergence_theorem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Newtonian gravitation and Gauss's law for gravity: definitions and notation",
+        "Newtonian gravitation and Gauss's law for gravity: core result",
+        "Newtonian gravitation and Gauss's law for gravity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Newtonian gravitation and Gauss's law for gravity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Newtonian gravitation and Gauss's law for gravity",
+            "Identify the variables, constraints and hypotheses in Newtonian gravitation and Gauss's law for gravity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Newtonian gravitation and Gauss's law for gravity: core result",
+          "subgoals": [
+            "Explain the central statement for Newtonian gravitation and Gauss's law for gravity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Newtonian gravitation and Gauss's law for gravity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Newtonian gravitation and Gauss's law for gravity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.newton_gravitation.md"
+    },
+    {
+      "id": "mech.rot.central_force",
+      "label": "Central-force reduction and effective potential",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.newton_gravitation",
+        "mech.rot.torque_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Central-force reduction and effective potential: definitions and notation",
+        "Central-force reduction and effective potential: core result",
+        "Central-force reduction and effective potential: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Central-force reduction and effective potential: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Central-force reduction and effective potential",
+            "Identify the variables, constraints and hypotheses in Central-force reduction and effective potential",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Central-force reduction and effective potential: core result",
+          "subgoals": [
+            "Explain the central statement for Central-force reduction and effective potential in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Central-force reduction and effective potential: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Central-force reduction and effective potential",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.central_force.md"
+    },
+    {
+      "id": "mech.rot.kepler_orbits",
+      "label": "Kepler's laws and orbital mechanics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.rotation_gravity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.rot.central_force"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kepler's laws and orbital mechanics: definitions and notation",
+        "Kepler's laws and orbital mechanics: core result",
+        "Kepler's laws and orbital mechanics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kepler's laws and orbital mechanics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kepler's laws and orbital mechanics",
+            "Identify the variables, constraints and hypotheses in Kepler's laws and orbital mechanics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kepler's laws and orbital mechanics: core result",
+          "subgoals": [
+            "Explain the central statement for Kepler's laws and orbital mechanics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kepler's laws and orbital mechanics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kepler's laws and orbital mechanics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.rot.kepler_orbits.md"
+    },
+    {
+      "id": "mech.osc.simple_harmonic",
+      "label": "Simple harmonic oscillator dynamics",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.stability_equilibria",
+        "ode.second_order.homogeneous"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Simple harmonic oscillator dynamics: definitions and notation",
+        "Simple harmonic oscillator dynamics: core result",
+        "Simple harmonic oscillator dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Simple harmonic oscillator dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Simple harmonic oscillator dynamics",
+            "Identify the variables, constraints and hypotheses in Simple harmonic oscillator dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Simple harmonic oscillator dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Simple harmonic oscillator dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Simple harmonic oscillator dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Simple harmonic oscillator dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.simple_harmonic.md"
+    },
+    {
+      "id": "mech.osc.damped_oscillator",
+      "label": "Damped harmonic oscillators",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.simple_harmonic",
+        "mech.newt.fluid_drag"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Damped harmonic oscillators: definitions and notation",
+        "Damped harmonic oscillators: core result",
+        "Damped harmonic oscillators: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Damped harmonic oscillators: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Damped harmonic oscillators",
+            "Identify the variables, constraints and hypotheses in Damped harmonic oscillators",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Damped harmonic oscillators: core result",
+          "subgoals": [
+            "Explain the central statement for Damped harmonic oscillators in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Damped harmonic oscillators: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Damped harmonic oscillators",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.damped_oscillator.md"
+    },
+    {
+      "id": "mech.osc.driven_resonance",
+      "label": "Driven oscillators and resonance",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.damped_oscillator",
+        "ode.second_order.nonhomogeneous"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Driven oscillators and resonance: definitions and notation",
+        "Driven oscillators and resonance: core result",
+        "Driven oscillators and resonance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Driven oscillators and resonance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Driven oscillators and resonance",
+            "Identify the variables, constraints and hypotheses in Driven oscillators and resonance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Driven oscillators and resonance: core result",
+          "subgoals": [
+            "Explain the central statement for Driven oscillators and resonance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Driven oscillators and resonance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Driven oscillators and resonance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.driven_resonance.md"
+    },
+    {
+      "id": "mech.osc.coupled_normal_modes",
+      "label": "Coupled oscillators and normal modes",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.simple_harmonic",
+        "linalg.eigen.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coupled oscillators and normal modes: definitions and notation",
+        "Coupled oscillators and normal modes: core result",
+        "Coupled oscillators and normal modes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coupled oscillators and normal modes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coupled oscillators and normal modes",
+            "Identify the variables, constraints and hypotheses in Coupled oscillators and normal modes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coupled oscillators and normal modes: core result",
+          "subgoals": [
+            "Explain the central statement for Coupled oscillators and normal modes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coupled oscillators and normal modes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coupled oscillators and normal modes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.coupled_normal_modes.md"
+    },
+    {
+      "id": "mech.osc.generalized_coords",
+      "label": "Generalized coordinates and virtual work",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.kinematic_constraints",
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Generalized coordinates and virtual work: definitions and notation",
+        "Generalized coordinates and virtual work: core result",
+        "Generalized coordinates and virtual work: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Generalized coordinates and virtual work: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Generalized coordinates and virtual work",
+            "Identify the variables, constraints and hypotheses in Generalized coordinates and virtual work",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Generalized coordinates and virtual work: core result",
+          "subgoals": [
+            "Explain the central statement for Generalized coordinates and virtual work in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Generalized coordinates and virtual work: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Generalized coordinates and virtual work",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.generalized_coords.md"
+    },
+    {
+      "id": "mech.osc.lagrangian_mechanics",
+      "label": "Lagrangian mechanics for physical systems",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.generalized_coords",
+        "ode.variational.euler_lagrange"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lagrangian mechanics for physical systems: definitions and notation",
+        "Lagrangian mechanics for physical systems: core result",
+        "Lagrangian mechanics for physical systems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lagrangian mechanics for physical systems: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lagrangian mechanics for physical systems",
+            "Identify the variables, constraints and hypotheses in Lagrangian mechanics for physical systems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lagrangian mechanics for physical systems: core result",
+          "subgoals": [
+            "Explain the central statement for Lagrangian mechanics for physical systems in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lagrangian mechanics for physical systems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lagrangian mechanics for physical systems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.lagrangian_mechanics.md"
+    },
+    {
+      "id": "mech.osc.symmetries_cyclic",
+      "label": "Cyclic coordinates and physical conservation laws",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.lagrangian_mechanics",
+        "ode.variational.noether"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cyclic coordinates and physical conservation laws: definitions and notation",
+        "Cyclic coordinates and physical conservation laws: core result",
+        "Cyclic coordinates and physical conservation laws: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cyclic coordinates and physical conservation laws: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cyclic coordinates and physical conservation laws",
+            "Identify the variables, constraints and hypotheses in Cyclic coordinates and physical conservation laws",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cyclic coordinates and physical conservation laws: core result",
+          "subgoals": [
+            "Explain the central statement for Cyclic coordinates and physical conservation laws in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cyclic coordinates and physical conservation laws: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cyclic coordinates and physical conservation laws",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.symmetries_cyclic.md"
+    },
+    {
+      "id": "mech.osc.hamiltonian_phase_space",
+      "label": "Hamiltonian dynamics and phase space",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.lagrangian_mechanics",
+        "ode.variational.hamilton_equations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hamiltonian dynamics and phase space: definitions and notation",
+        "Hamiltonian dynamics and phase space: core result",
+        "Hamiltonian dynamics and phase space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hamiltonian dynamics and phase space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hamiltonian dynamics and phase space",
+            "Identify the variables, constraints and hypotheses in Hamiltonian dynamics and phase space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hamiltonian dynamics and phase space: core result",
+          "subgoals": [
+            "Explain the central statement for Hamiltonian dynamics and phase space in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hamiltonian dynamics and phase space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hamiltonian dynamics and phase space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.hamiltonian_phase_space.md"
+    },
+    {
+      "id": "mech.osc.lorentz_kinematics",
+      "label": "Special relativity and Lorentz transformations",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.relative_velocity",
+        "linalg.matrix.mult"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Special relativity and Lorentz transformations: definitions and notation",
+        "Special relativity and Lorentz transformations: core result",
+        "Special relativity and Lorentz transformations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Special relativity and Lorentz transformations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Special relativity and Lorentz transformations",
+            "Identify the variables, constraints and hypotheses in Special relativity and Lorentz transformations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Special relativity and Lorentz transformations: core result",
+          "subgoals": [
+            "Explain the central statement for Special relativity and Lorentz transformations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Special relativity and Lorentz transformations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Special relativity and Lorentz transformations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.lorentz_kinematics.md"
+    },
+    {
+      "id": "mech.osc.four_momentum",
+      "label": "Relativistic energy and four-momentum",
+      "domain": "classical_mechanics",
+      "subdomain": "mech.oscillations_analytical",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.osc.lorentz_kinematics",
+        "mech.cons.linear_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Relativistic energy and four-momentum: definitions and notation",
+        "Relativistic energy and four-momentum: core result",
+        "Relativistic energy and four-momentum: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Relativistic energy and four-momentum: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Relativistic energy and four-momentum",
+            "Identify the variables, constraints and hypotheses in Relativistic energy and four-momentum",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Relativistic energy and four-momentum: core result",
+          "subgoals": [
+            "Explain the central statement for Relativistic energy and four-momentum in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Relativistic energy and four-momentum: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Relativistic energy and four-momentum",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/mech.osc.four_momentum.md"
+    }
+  ]
+}

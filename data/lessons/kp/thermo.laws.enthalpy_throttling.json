@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Enthalpy and Joule-Thomson throttling: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Enthalpy and Joule-Thomson throttling",
+      "Identify the variables, constraints and hypotheses in Enthalpy and Joule-Thomson throttling",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Enthalpy and Joule-Thomson throttling: core result",
+    "subgoals": [
+      "Explain the central statement for Enthalpy and Joule-Thomson throttling in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Enthalpy and Joule-Thomson throttling: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Enthalpy and Joule-Thomson throttling",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

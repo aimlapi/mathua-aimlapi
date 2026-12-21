@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Coherent states of the harmonic oscillator: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Coherent states of the harmonic oscillator",
+      "Identify the variables, constraints and hypotheses in Coherent states of the harmonic oscillator",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Coherent states of the harmonic oscillator: core result",
+    "subgoals": [
+      "Explain the central statement for Coherent states of the harmonic oscillator in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Coherent states of the harmonic oscillator: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Coherent states of the harmonic oscillator",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

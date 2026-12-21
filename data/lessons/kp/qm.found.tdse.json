@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Time-dependent Schrodinger equation: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Time-dependent Schrodinger equation",
+      "Identify the variables, constraints and hypotheses in Time-dependent Schrodinger equation",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Time-dependent Schrodinger equation: core result",
+    "subgoals": [
+      "Explain the central statement for Time-dependent Schrodinger equation in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Time-dependent Schrodinger equation: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Time-dependent Schrodinger equation",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

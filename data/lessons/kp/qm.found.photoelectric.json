@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Quanta of light and the photoelectric effect: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Quanta of light and the photoelectric effect",
+      "Identify the variables, constraints and hypotheses in Quanta of light and the photoelectric effect",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Quanta of light and the photoelectric effect: core result",
+    "subgoals": [
+      "Explain the central statement for Quanta of light and the photoelectric effect in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Quanta of light and the photoelectric effect: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Quanta of light and the photoelectric effect",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

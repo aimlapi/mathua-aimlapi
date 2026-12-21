@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Canonical partition function and free energy: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Canonical partition function and free energy",
+      "Identify the variables, constraints and hypotheses in Canonical partition function and free energy",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Canonical partition function and free energy: core result",
+    "subgoals": [
+      "Explain the central statement for Canonical partition function and free energy in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Canonical partition function and free energy: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Canonical partition function and free energy",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

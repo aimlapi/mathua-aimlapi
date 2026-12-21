@@ -1,0 +1,2493 @@
+{
+  "wave": 19,
+  "pilot_size": 10,
+  "domain_adds": {
+    "thermodynamics_statmech": 50
+  },
+  "concepts": [
+    {
+      "id": "thermo.laws.zeroth_temperature",
+      "label": "Thermal equilibrium and the zeroth law",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.cons.energy_conservation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Thermal equilibrium and the zeroth law: definitions and notation",
+        "Thermal equilibrium and the zeroth law: core result",
+        "Thermal equilibrium and the zeroth law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Thermal equilibrium and the zeroth law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Thermal equilibrium and the zeroth law",
+            "Identify the variables, constraints and hypotheses in Thermal equilibrium and the zeroth law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Thermal equilibrium and the zeroth law: core result",
+          "subgoals": [
+            "Explain the central statement for Thermal equilibrium and the zeroth law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Thermal equilibrium and the zeroth law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Thermal equilibrium and the zeroth law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.zeroth_temperature.md"
+    },
+    {
+      "id": "thermo.laws.ideal_gas",
+      "label": "Ideal gas equation of state",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.zeroth_temperature",
+        "mech.kin.dimensional_analysis"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ideal gas equation of state: definitions and notation",
+        "Ideal gas equation of state: core result",
+        "Ideal gas equation of state: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ideal gas equation of state: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ideal gas equation of state",
+            "Identify the variables, constraints and hypotheses in Ideal gas equation of state",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ideal gas equation of state: core result",
+          "subgoals": [
+            "Explain the central statement for Ideal gas equation of state in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ideal gas equation of state: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ideal gas equation of state",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.ideal_gas.md"
+    },
+    {
+      "id": "thermo.laws.van_der_waals",
+      "label": "Real gases and the van der Waals equation",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.ideal_gas"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Real gases and the van der Waals equation: definitions and notation",
+        "Real gases and the van der Waals equation: core result",
+        "Real gases and the van der Waals equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Real gases and the van der Waals equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Real gases and the van der Waals equation",
+            "Identify the variables, constraints and hypotheses in Real gases and the van der Waals equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Real gases and the van der Waals equation: core result",
+          "subgoals": [
+            "Explain the central statement for Real gases and the van der Waals equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Real gases and the van der Waals equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Real gases and the van der Waals equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.van_der_waals.md"
+    },
+    {
+      "id": "thermo.laws.quasistatic_work",
+      "label": "Quasistatic work and indicator diagrams",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.ideal_gas",
+        "calc.integral.definite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quasistatic work and indicator diagrams: definitions and notation",
+        "Quasistatic work and indicator diagrams: core result",
+        "Quasistatic work and indicator diagrams: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quasistatic work and indicator diagrams: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quasistatic work and indicator diagrams",
+            "Identify the variables, constraints and hypotheses in Quasistatic work and indicator diagrams",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quasistatic work and indicator diagrams: core result",
+          "subgoals": [
+            "Explain the central statement for Quasistatic work and indicator diagrams in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quasistatic work and indicator diagrams: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quasistatic work and indicator diagrams",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.quasistatic_work.md"
+    },
+    {
+      "id": "thermo.laws.heat_first_law",
+      "label": "Heat, internal energy and the first law",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.quasistatic_work",
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Heat, internal energy and the first law: definitions and notation",
+        "Heat, internal energy and the first law: core result",
+        "Heat, internal energy and the first law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Heat, internal energy and the first law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Heat, internal energy and the first law",
+            "Identify the variables, constraints and hypotheses in Heat, internal energy and the first law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Heat, internal energy and the first law: core result",
+          "subgoals": [
+            "Explain the central statement for Heat, internal energy and the first law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Heat, internal energy and the first law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Heat, internal energy and the first law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.heat_first_law.md"
+    },
+    {
+      "id": "thermo.laws.heat_capacities",
+      "label": "Heat capacities at constant volume and pressure",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_first_law",
+        "calc.deriv.partial"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Heat capacities at constant volume and pressure: definitions and notation",
+        "Heat capacities at constant volume and pressure: core result",
+        "Heat capacities at constant volume and pressure: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Heat capacities at constant volume and pressure: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Heat capacities at constant volume and pressure",
+            "Identify the variables, constraints and hypotheses in Heat capacities at constant volume and pressure",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Heat capacities at constant volume and pressure: core result",
+          "subgoals": [
+            "Explain the central statement for Heat capacities at constant volume and pressure in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Heat capacities at constant volume and pressure: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Heat capacities at constant volume and pressure",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.heat_capacities.md"
+    },
+    {
+      "id": "thermo.laws.isothermal_process",
+      "label": "Isothermal processes and reversible work",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_first_law",
+        "thermo.laws.ideal_gas"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Isothermal processes and reversible work: definitions and notation",
+        "Isothermal processes and reversible work: core result",
+        "Isothermal processes and reversible work: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Isothermal processes and reversible work: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Isothermal processes and reversible work",
+            "Identify the variables, constraints and hypotheses in Isothermal processes and reversible work",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Isothermal processes and reversible work: core result",
+          "subgoals": [
+            "Explain the central statement for Isothermal processes and reversible work in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Isothermal processes and reversible work: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Isothermal processes and reversible work",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.isothermal_process.md"
+    },
+    {
+      "id": "thermo.laws.adiabatic_process",
+      "label": "Adiabatic processes and polytropic relations",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_capacities",
+        "ode.first_order.separable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Adiabatic processes and polytropic relations: definitions and notation",
+        "Adiabatic processes and polytropic relations: core result",
+        "Adiabatic processes and polytropic relations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Adiabatic processes and polytropic relations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Adiabatic processes and polytropic relations",
+            "Identify the variables, constraints and hypotheses in Adiabatic processes and polytropic relations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Adiabatic processes and polytropic relations: core result",
+          "subgoals": [
+            "Explain the central statement for Adiabatic processes and polytropic relations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Adiabatic processes and polytropic relations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Adiabatic processes and polytropic relations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.adiabatic_process.md"
+    },
+    {
+      "id": "thermo.laws.enthalpy_throttling",
+      "label": "Enthalpy and Joule-Thomson throttling",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_capacities"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Enthalpy and Joule-Thomson throttling: definitions and notation",
+        "Enthalpy and Joule-Thomson throttling: core result",
+        "Enthalpy and Joule-Thomson throttling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Enthalpy and Joule-Thomson throttling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Enthalpy and Joule-Thomson throttling",
+            "Identify the variables, constraints and hypotheses in Enthalpy and Joule-Thomson throttling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Enthalpy and Joule-Thomson throttling: core result",
+          "subgoals": [
+            "Explain the central statement for Enthalpy and Joule-Thomson throttling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Enthalpy and Joule-Thomson throttling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Enthalpy and Joule-Thomson throttling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.enthalpy_throttling.md"
+    },
+    {
+      "id": "thermo.laws.heat_transfer_modes",
+      "label": "Conduction, convection and thermal diffusion",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.laws",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_first_law",
+        "ode.pde.heat"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conduction, convection and thermal diffusion: definitions and notation",
+        "Conduction, convection and thermal diffusion: core result",
+        "Conduction, convection and thermal diffusion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conduction, convection and thermal diffusion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conduction, convection and thermal diffusion",
+            "Identify the variables, constraints and hypotheses in Conduction, convection and thermal diffusion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conduction, convection and thermal diffusion: core result",
+          "subgoals": [
+            "Explain the central statement for Conduction, convection and thermal diffusion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conduction, convection and thermal diffusion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conduction, convection and thermal diffusion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.laws.heat_transfer_modes.md"
+    },
+    {
+      "id": "thermo.ent.second_law",
+      "label": "Second law of thermodynamics: Kelvin and Clausius",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.heat_first_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Second law of thermodynamics: Kelvin and Clausius: definitions and notation",
+        "Second law of thermodynamics: Kelvin and Clausius: core result",
+        "Second law of thermodynamics: Kelvin and Clausius: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Second law of thermodynamics: Kelvin and Clausius: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Second law of thermodynamics: Kelvin and Clausius",
+            "Identify the variables, constraints and hypotheses in Second law of thermodynamics: Kelvin and Clausius",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Second law of thermodynamics: Kelvin and Clausius: core result",
+          "subgoals": [
+            "Explain the central statement for Second law of thermodynamics: Kelvin and Clausius in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Second law of thermodynamics: Kelvin and Clausius: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Second law of thermodynamics: Kelvin and Clausius",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.second_law.md"
+    },
+    {
+      "id": "thermo.ent.carnot_cycle",
+      "label": "Carnot cycle and reversible efficiency",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.second_law",
+        "thermo.laws.isothermal_process",
+        "thermo.laws.adiabatic_process"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Carnot cycle and reversible efficiency: definitions and notation",
+        "Carnot cycle and reversible efficiency: core result",
+        "Carnot cycle and reversible efficiency: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Carnot cycle and reversible efficiency: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Carnot cycle and reversible efficiency",
+            "Identify the variables, constraints and hypotheses in Carnot cycle and reversible efficiency",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Carnot cycle and reversible efficiency: core result",
+          "subgoals": [
+            "Explain the central statement for Carnot cycle and reversible efficiency in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Carnot cycle and reversible efficiency: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Carnot cycle and reversible efficiency",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.carnot_cycle.md"
+    },
+    {
+      "id": "thermo.ent.refrigerators_pumps",
+      "label": "Refrigerators, heat pumps and coefficients of performance",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.carnot_cycle"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Refrigerators, heat pumps and coefficients of performance: definitions and notation",
+        "Refrigerators, heat pumps and coefficients of performance: core result",
+        "Refrigerators, heat pumps and coefficients of performance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Refrigerators, heat pumps and coefficients of performance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Refrigerators, heat pumps and coefficients of performance",
+            "Identify the variables, constraints and hypotheses in Refrigerators, heat pumps and coefficients of performance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Refrigerators, heat pumps and coefficients of performance: core result",
+          "subgoals": [
+            "Explain the central statement for Refrigerators, heat pumps and coefficients of performance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Refrigerators, heat pumps and coefficients of performance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Refrigerators, heat pumps and coefficients of performance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.refrigerators_pumps.md"
+    },
+    {
+      "id": "thermo.ent.clausius_theorem",
+      "label": "Clausius inequality and thermodynamic entropy",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.carnot_cycle",
+        "calc.vec.line_integral"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Clausius inequality and thermodynamic entropy: definitions and notation",
+        "Clausius inequality and thermodynamic entropy: core result",
+        "Clausius inequality and thermodynamic entropy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Clausius inequality and thermodynamic entropy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Clausius inequality and thermodynamic entropy",
+            "Identify the variables, constraints and hypotheses in Clausius inequality and thermodynamic entropy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Clausius inequality and thermodynamic entropy: core result",
+          "subgoals": [
+            "Explain the central statement for Clausius inequality and thermodynamic entropy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Clausius inequality and thermodynamic entropy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Clausius inequality and thermodynamic entropy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.clausius_theorem.md"
+    },
+    {
+      "id": "thermo.ent.entropy_changes",
+      "label": "Entropy calculation for ideal gases and mixing",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.clausius_theorem",
+        "thermo.laws.heat_capacities"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Entropy calculation for ideal gases and mixing: definitions and notation",
+        "Entropy calculation for ideal gases and mixing: core result",
+        "Entropy calculation for ideal gases and mixing: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Entropy calculation for ideal gases and mixing: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Entropy calculation for ideal gases and mixing",
+            "Identify the variables, constraints and hypotheses in Entropy calculation for ideal gases and mixing",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Entropy calculation for ideal gases and mixing: core result",
+          "subgoals": [
+            "Explain the central statement for Entropy calculation for ideal gases and mixing in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Entropy calculation for ideal gases and mixing: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Entropy calculation for ideal gases and mixing",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.entropy_changes.md"
+    },
+    {
+      "id": "thermo.ent.irreversibility_exergy",
+      "label": "Irreversible entropy production and lost work",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.entropy_changes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Irreversible entropy production and lost work: definitions and notation",
+        "Irreversible entropy production and lost work: core result",
+        "Irreversible entropy production and lost work: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Irreversible entropy production and lost work: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Irreversible entropy production and lost work",
+            "Identify the variables, constraints and hypotheses in Irreversible entropy production and lost work",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Irreversible entropy production and lost work: core result",
+          "subgoals": [
+            "Explain the central statement for Irreversible entropy production and lost work in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Irreversible entropy production and lost work: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Irreversible entropy production and lost work",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.irreversibility_exergy.md"
+    },
+    {
+      "id": "thermo.ent.fundamental_relation",
+      "label": "Fundamental thermodynamic identity",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.clausius_theorem",
+        "thermo.laws.heat_first_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fundamental thermodynamic identity: definitions and notation",
+        "Fundamental thermodynamic identity: core result",
+        "Fundamental thermodynamic identity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fundamental thermodynamic identity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fundamental thermodynamic identity",
+            "Identify the variables, constraints and hypotheses in Fundamental thermodynamic identity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fundamental thermodynamic identity: core result",
+          "subgoals": [
+            "Explain the central statement for Fundamental thermodynamic identity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fundamental thermodynamic identity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fundamental thermodynamic identity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.fundamental_relation.md"
+    },
+    {
+      "id": "thermo.ent.third_law",
+      "label": "Nernst heat theorem and the third law",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.entropy_changes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Nernst heat theorem and the third law: definitions and notation",
+        "Nernst heat theorem and the third law: core result",
+        "Nernst heat theorem and the third law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Nernst heat theorem and the third law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Nernst heat theorem and the third law",
+            "Identify the variables, constraints and hypotheses in Nernst heat theorem and the third law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Nernst heat theorem and the third law: core result",
+          "subgoals": [
+            "Explain the central statement for Nernst heat theorem and the third law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Nernst heat theorem and the third law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Nernst heat theorem and the third law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.third_law.md"
+    },
+    {
+      "id": "thermo.ent.engine_cycles",
+      "label": "Otto, Diesel and Brayton thermodynamic cycles",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.carnot_cycle",
+        "thermo.laws.adiabatic_process"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Otto, Diesel and Brayton thermodynamic cycles: definitions and notation",
+        "Otto, Diesel and Brayton thermodynamic cycles: core result",
+        "Otto, Diesel and Brayton thermodynamic cycles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Otto, Diesel and Brayton thermodynamic cycles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Otto, Diesel and Brayton thermodynamic cycles",
+            "Identify the variables, constraints and hypotheses in Otto, Diesel and Brayton thermodynamic cycles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Otto, Diesel and Brayton thermodynamic cycles: core result",
+          "subgoals": [
+            "Explain the central statement for Otto, Diesel and Brayton thermodynamic cycles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Otto, Diesel and Brayton thermodynamic cycles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Otto, Diesel and Brayton thermodynamic cycles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.engine_cycles.md"
+    },
+    {
+      "id": "thermo.ent.entropy_maximum",
+      "label": "Maximum entropy and minimum energy principles",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.entropy_engines",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.fundamental_relation",
+        "optim.convex_set"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maximum entropy and minimum energy principles: definitions and notation",
+        "Maximum entropy and minimum energy principles: core result",
+        "Maximum entropy and minimum energy principles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maximum entropy and minimum energy principles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maximum entropy and minimum energy principles",
+            "Identify the variables, constraints and hypotheses in Maximum entropy and minimum energy principles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maximum entropy and minimum energy principles: core result",
+          "subgoals": [
+            "Explain the central statement for Maximum entropy and minimum energy principles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maximum entropy and minimum energy principles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maximum entropy and minimum energy principles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.ent.entropy_maximum.md"
+    },
+    {
+      "id": "thermo.pot.helmholtz",
+      "label": "Helmholtz free energy and constant-T equilibrium",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.fundamental_relation",
+        "ode.variational.legendre"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Helmholtz free energy and constant-T equilibrium: definitions and notation",
+        "Helmholtz free energy and constant-T equilibrium: core result",
+        "Helmholtz free energy and constant-T equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Helmholtz free energy and constant-T equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Helmholtz free energy and constant-T equilibrium",
+            "Identify the variables, constraints and hypotheses in Helmholtz free energy and constant-T equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Helmholtz free energy and constant-T equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Helmholtz free energy and constant-T equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Helmholtz free energy and constant-T equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Helmholtz free energy and constant-T equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.helmholtz.md"
+    },
+    {
+      "id": "thermo.pot.gibbs",
+      "label": "Gibbs free energy and constant-T-P equilibrium",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.helmholtz",
+        "thermo.laws.enthalpy_throttling"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gibbs free energy and constant-T-P equilibrium: definitions and notation",
+        "Gibbs free energy and constant-T-P equilibrium: core result",
+        "Gibbs free energy and constant-T-P equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gibbs free energy and constant-T-P equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gibbs free energy and constant-T-P equilibrium",
+            "Identify the variables, constraints and hypotheses in Gibbs free energy and constant-T-P equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gibbs free energy and constant-T-P equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Gibbs free energy and constant-T-P equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gibbs free energy and constant-T-P equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gibbs free energy and constant-T-P equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.gibbs.md"
+    },
+    {
+      "id": "thermo.pot.maxwell_relations",
+      "label": "Maxwell thermodynamic relations",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.gibbs",
+        "calc.deriv.clairaut"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maxwell thermodynamic relations: definitions and notation",
+        "Maxwell thermodynamic relations: core result",
+        "Maxwell thermodynamic relations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maxwell thermodynamic relations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maxwell thermodynamic relations",
+            "Identify the variables, constraints and hypotheses in Maxwell thermodynamic relations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maxwell thermodynamic relations: core result",
+          "subgoals": [
+            "Explain the central statement for Maxwell thermodynamic relations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maxwell thermodynamic relations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maxwell thermodynamic relations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.maxwell_relations.md"
+    },
+    {
+      "id": "thermo.pot.thermodynamic_identities",
+      "label": "Response functions and thermodynamic identities",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.maxwell_relations",
+        "thermo.laws.heat_capacities"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Response functions and thermodynamic identities: definitions and notation",
+        "Response functions and thermodynamic identities: core result",
+        "Response functions and thermodynamic identities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Response functions and thermodynamic identities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Response functions and thermodynamic identities",
+            "Identify the variables, constraints and hypotheses in Response functions and thermodynamic identities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Response functions and thermodynamic identities: core result",
+          "subgoals": [
+            "Explain the central statement for Response functions and thermodynamic identities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Response functions and thermodynamic identities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Response functions and thermodynamic identities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.thermodynamic_identities.md"
+    },
+    {
+      "id": "thermo.pot.chemical_potential",
+      "label": "Chemical potential and diffusive equilibrium",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.gibbs"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Chemical potential and diffusive equilibrium: definitions and notation",
+        "Chemical potential and diffusive equilibrium: core result",
+        "Chemical potential and diffusive equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Chemical potential and diffusive equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Chemical potential and diffusive equilibrium",
+            "Identify the variables, constraints and hypotheses in Chemical potential and diffusive equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Chemical potential and diffusive equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Chemical potential and diffusive equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Chemical potential and diffusive equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Chemical potential and diffusive equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.chemical_potential.md"
+    },
+    {
+      "id": "thermo.pot.gibbs_duhem",
+      "label": "Extensivity and the Gibbs-Duhem relation",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.chemical_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Extensivity and the Gibbs-Duhem relation: definitions and notation",
+        "Extensivity and the Gibbs-Duhem relation: core result",
+        "Extensivity and the Gibbs-Duhem relation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Extensivity and the Gibbs-Duhem relation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Extensivity and the Gibbs-Duhem relation",
+            "Identify the variables, constraints and hypotheses in Extensivity and the Gibbs-Duhem relation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Extensivity and the Gibbs-Duhem relation: core result",
+          "subgoals": [
+            "Explain the central statement for Extensivity and the Gibbs-Duhem relation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Extensivity and the Gibbs-Duhem relation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Extensivity and the Gibbs-Duhem relation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.gibbs_duhem.md"
+    },
+    {
+      "id": "thermo.pot.phase_coexistence",
+      "label": "Phase coexistence and Gibbs phase rule",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.gibbs_duhem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Phase coexistence and Gibbs phase rule: definitions and notation",
+        "Phase coexistence and Gibbs phase rule: core result",
+        "Phase coexistence and Gibbs phase rule: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Phase coexistence and Gibbs phase rule: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Phase coexistence and Gibbs phase rule",
+            "Identify the variables, constraints and hypotheses in Phase coexistence and Gibbs phase rule",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Phase coexistence and Gibbs phase rule: core result",
+          "subgoals": [
+            "Explain the central statement for Phase coexistence and Gibbs phase rule in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Phase coexistence and Gibbs phase rule: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Phase coexistence and Gibbs phase rule",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.phase_coexistence.md"
+    },
+    {
+      "id": "thermo.pot.clausius_clapeyron",
+      "label": "Clausius-Clapeyron coexistence slope",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.phase_coexistence",
+        "thermo.laws.enthalpy_throttling"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Clausius-Clapeyron coexistence slope: definitions and notation",
+        "Clausius-Clapeyron coexistence slope: core result",
+        "Clausius-Clapeyron coexistence slope: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Clausius-Clapeyron coexistence slope: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Clausius-Clapeyron coexistence slope",
+            "Identify the variables, constraints and hypotheses in Clausius-Clapeyron coexistence slope",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Clausius-Clapeyron coexistence slope: core result",
+          "subgoals": [
+            "Explain the central statement for Clausius-Clapeyron coexistence slope in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Clausius-Clapeyron coexistence slope: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Clausius-Clapeyron coexistence slope",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.clausius_clapeyron.md"
+    },
+    {
+      "id": "thermo.pot.critical_points",
+      "label": "Phase diagrams, critical points and Maxwell construction",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.clausius_clapeyron",
+        "thermo.laws.van_der_waals"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Phase diagrams, critical points and Maxwell construction: definitions and notation",
+        "Phase diagrams, critical points and Maxwell construction: core result",
+        "Phase diagrams, critical points and Maxwell construction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Phase diagrams, critical points and Maxwell construction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Phase diagrams, critical points and Maxwell construction",
+            "Identify the variables, constraints and hypotheses in Phase diagrams, critical points and Maxwell construction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Phase diagrams, critical points and Maxwell construction: core result",
+          "subgoals": [
+            "Explain the central statement for Phase diagrams, critical points and Maxwell construction in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Phase diagrams, critical points and Maxwell construction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Phase diagrams, critical points and Maxwell construction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.critical_points.md"
+    },
+    {
+      "id": "thermo.pot.chemical_equilibrium",
+      "label": "Law of mass action in chemical thermodynamics",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.potentials",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.chemical_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Law of mass action in chemical thermodynamics: definitions and notation",
+        "Law of mass action in chemical thermodynamics: core result",
+        "Law of mass action in chemical thermodynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Law of mass action in chemical thermodynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Law of mass action in chemical thermodynamics",
+            "Identify the variables, constraints and hypotheses in Law of mass action in chemical thermodynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Law of mass action in chemical thermodynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Law of mass action in chemical thermodynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Law of mass action in chemical thermodynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Law of mass action in chemical thermodynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.pot.chemical_equilibrium.md"
+    },
+    {
+      "id": "thermo.kin.kinetic_pressure",
+      "label": "Kinetic theory of ideal gas pressure and temperature",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.laws.ideal_gas",
+        "mech.cons.elastic_collisions"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kinetic theory of ideal gas pressure and temperature: definitions and notation",
+        "Kinetic theory of ideal gas pressure and temperature: core result",
+        "Kinetic theory of ideal gas pressure and temperature: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kinetic theory of ideal gas pressure and temperature: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kinetic theory of ideal gas pressure and temperature",
+            "Identify the variables, constraints and hypotheses in Kinetic theory of ideal gas pressure and temperature",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kinetic theory of ideal gas pressure and temperature: core result",
+          "subgoals": [
+            "Explain the central statement for Kinetic theory of ideal gas pressure and temperature in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kinetic theory of ideal gas pressure and temperature: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kinetic theory of ideal gas pressure and temperature",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.kinetic_pressure.md"
+    },
+    {
+      "id": "thermo.kin.maxwell_boltzmann",
+      "label": "Maxwell-Boltzmann speed distribution",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.kinetic_pressure",
+        "prob.dist.exponential_family"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maxwell-Boltzmann speed distribution: definitions and notation",
+        "Maxwell-Boltzmann speed distribution: core result",
+        "Maxwell-Boltzmann speed distribution: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maxwell-Boltzmann speed distribution: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maxwell-Boltzmann speed distribution",
+            "Identify the variables, constraints and hypotheses in Maxwell-Boltzmann speed distribution",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maxwell-Boltzmann speed distribution: core result",
+          "subgoals": [
+            "Explain the central statement for Maxwell-Boltzmann speed distribution in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maxwell-Boltzmann speed distribution: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maxwell-Boltzmann speed distribution",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.maxwell_boltzmann.md"
+    },
+    {
+      "id": "thermo.kin.mean_free_path",
+      "label": "Collision cross section, mean free path and transport",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.maxwell_boltzmann"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Collision cross section, mean free path and transport: definitions and notation",
+        "Collision cross section, mean free path and transport: core result",
+        "Collision cross section, mean free path and transport: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Collision cross section, mean free path and transport: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Collision cross section, mean free path and transport",
+            "Identify the variables, constraints and hypotheses in Collision cross section, mean free path and transport",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Collision cross section, mean free path and transport: core result",
+          "subgoals": [
+            "Explain the central statement for Collision cross section, mean free path and transport in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Collision cross section, mean free path and transport: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Collision cross section, mean free path and transport",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.mean_free_path.md"
+    },
+    {
+      "id": "thermo.kin.microstates_boltzmann",
+      "label": "Microstates, multiplicity and Boltzmann entropy",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.ent.entropy_changes",
+        "discrete.combinatorics.combinations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Microstates, multiplicity and Boltzmann entropy: definitions and notation",
+        "Microstates, multiplicity and Boltzmann entropy: core result",
+        "Microstates, multiplicity and Boltzmann entropy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Microstates, multiplicity and Boltzmann entropy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Microstates, multiplicity and Boltzmann entropy",
+            "Identify the variables, constraints and hypotheses in Microstates, multiplicity and Boltzmann entropy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Microstates, multiplicity and Boltzmann entropy: core result",
+          "subgoals": [
+            "Explain the central statement for Microstates, multiplicity and Boltzmann entropy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Microstates, multiplicity and Boltzmann entropy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Microstates, multiplicity and Boltzmann entropy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.microstates_boltzmann.md"
+    },
+    {
+      "id": "thermo.kin.microcanonical",
+      "label": "Microcanonical ensemble and phase-space volume",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.microstates_boltzmann",
+        "mech.osc.hamiltonian_phase_space"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Microcanonical ensemble and phase-space volume: definitions and notation",
+        "Microcanonical ensemble and phase-space volume: core result",
+        "Microcanonical ensemble and phase-space volume: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Microcanonical ensemble and phase-space volume: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Microcanonical ensemble and phase-space volume",
+            "Identify the variables, constraints and hypotheses in Microcanonical ensemble and phase-space volume",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Microcanonical ensemble and phase-space volume: core result",
+          "subgoals": [
+            "Explain the central statement for Microcanonical ensemble and phase-space volume in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Microcanonical ensemble and phase-space volume: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Microcanonical ensemble and phase-space volume",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.microcanonical.md"
+    },
+    {
+      "id": "thermo.kin.canonical_boltzmann",
+      "label": "Canonical ensemble and Boltzmann weights",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.microcanonical",
+        "thermo.pot.helmholtz"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Canonical ensemble and Boltzmann weights: definitions and notation",
+        "Canonical ensemble and Boltzmann weights: core result",
+        "Canonical ensemble and Boltzmann weights: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Canonical ensemble and Boltzmann weights: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Canonical ensemble and Boltzmann weights",
+            "Identify the variables, constraints and hypotheses in Canonical ensemble and Boltzmann weights",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Canonical ensemble and Boltzmann weights: core result",
+          "subgoals": [
+            "Explain the central statement for Canonical ensemble and Boltzmann weights in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Canonical ensemble and Boltzmann weights: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Canonical ensemble and Boltzmann weights",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.canonical_boltzmann.md"
+    },
+    {
+      "id": "thermo.kin.partition_function",
+      "label": "Canonical partition function and free energy",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.canonical_boltzmann"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Canonical partition function and free energy: definitions and notation",
+        "Canonical partition function and free energy: core result",
+        "Canonical partition function and free energy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Canonical partition function and free energy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Canonical partition function and free energy",
+            "Identify the variables, constraints and hypotheses in Canonical partition function and free energy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Canonical partition function and free energy: core result",
+          "subgoals": [
+            "Explain the central statement for Canonical partition function and free energy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Canonical partition function and free energy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Canonical partition function and free energy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.partition_function.md"
+    },
+    {
+      "id": "thermo.kin.energy_fluctuations",
+      "label": "Energy fluctuations and heat capacity in canonical ensembles",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.partition_function",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Energy fluctuations and heat capacity in canonical ensembles: definitions and notation",
+        "Energy fluctuations and heat capacity in canonical ensembles: core result",
+        "Energy fluctuations and heat capacity in canonical ensembles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Energy fluctuations and heat capacity in canonical ensembles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Energy fluctuations and heat capacity in canonical ensembles",
+            "Identify the variables, constraints and hypotheses in Energy fluctuations and heat capacity in canonical ensembles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Energy fluctuations and heat capacity in canonical ensembles: core result",
+          "subgoals": [
+            "Explain the central statement for Energy fluctuations and heat capacity in canonical ensembles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Energy fluctuations and heat capacity in canonical ensembles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Energy fluctuations and heat capacity in canonical ensembles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.energy_fluctuations.md"
+    },
+    {
+      "id": "thermo.kin.grand_canonical",
+      "label": "Grand canonical ensemble and grand potential",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.partition_function",
+        "thermo.pot.chemical_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Grand canonical ensemble and grand potential: definitions and notation",
+        "Grand canonical ensemble and grand potential: core result",
+        "Grand canonical ensemble and grand potential: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Grand canonical ensemble and grand potential: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Grand canonical ensemble and grand potential",
+            "Identify the variables, constraints and hypotheses in Grand canonical ensemble and grand potential",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Grand canonical ensemble and grand potential: core result",
+          "subgoals": [
+            "Explain the central statement for Grand canonical ensemble and grand potential in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Grand canonical ensemble and grand potential: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Grand canonical ensemble and grand potential",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.grand_canonical.md"
+    },
+    {
+      "id": "thermo.kin.sackur_tetrode",
+      "label": "Classical ideal gas partition function and Gibbs paradox",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.kinetic_ensembles",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.partition_function",
+        "thermo.kin.microstates_boltzmann"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Classical ideal gas partition function and Gibbs paradox: definitions and notation",
+        "Classical ideal gas partition function and Gibbs paradox: core result",
+        "Classical ideal gas partition function and Gibbs paradox: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Classical ideal gas partition function and Gibbs paradox: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Classical ideal gas partition function and Gibbs paradox",
+            "Identify the variables, constraints and hypotheses in Classical ideal gas partition function and Gibbs paradox",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Classical ideal gas partition function and Gibbs paradox: core result",
+          "subgoals": [
+            "Explain the central statement for Classical ideal gas partition function and Gibbs paradox in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Classical ideal gas partition function and Gibbs paradox: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Classical ideal gas partition function and Gibbs paradox",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.kin.sackur_tetrode.md"
+    },
+    {
+      "id": "thermo.qstat.equipartition",
+      "label": "Equipartition theorem and its quantum failure",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.partition_function",
+        "thermo.laws.heat_capacities"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Equipartition theorem and its quantum failure: definitions and notation",
+        "Equipartition theorem and its quantum failure: core result",
+        "Equipartition theorem and its quantum failure: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Equipartition theorem and its quantum failure: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Equipartition theorem and its quantum failure",
+            "Identify the variables, constraints and hypotheses in Equipartition theorem and its quantum failure",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Equipartition theorem and its quantum failure: core result",
+          "subgoals": [
+            "Explain the central statement for Equipartition theorem and its quantum failure in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Equipartition theorem and its quantum failure: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Equipartition theorem and its quantum failure",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.equipartition.md"
+    },
+    {
+      "id": "thermo.qstat.density_of_states",
+      "label": "Quantum density of states in momentum space",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.microcanonical",
+        "calc.multi.triple_integral_box"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quantum density of states in momentum space: definitions and notation",
+        "Quantum density of states in momentum space: core result",
+        "Quantum density of states in momentum space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quantum density of states in momentum space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quantum density of states in momentum space",
+            "Identify the variables, constraints and hypotheses in Quantum density of states in momentum space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quantum density of states in momentum space: core result",
+          "subgoals": [
+            "Explain the central statement for Quantum density of states in momentum space in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quantum density of states in momentum space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quantum density of states in momentum space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.density_of_states.md"
+    },
+    {
+      "id": "thermo.qstat.quantum_occupations",
+      "label": "Indistinguishable bosons and fermions in grand canonical ensembles",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.grand_canonical",
+        "thermo.qstat.density_of_states"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Indistinguishable bosons and fermions in grand canonical ensembles: definitions and notation",
+        "Indistinguishable bosons and fermions in grand canonical ensembles: core result",
+        "Indistinguishable bosons and fermions in grand canonical ensembles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Indistinguishable bosons and fermions in grand canonical ensembles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Indistinguishable bosons and fermions in grand canonical ensembles",
+            "Identify the variables, constraints and hypotheses in Indistinguishable bosons and fermions in grand canonical ensembles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Indistinguishable bosons and fermions in grand canonical ensembles: core result",
+          "subgoals": [
+            "Explain the central statement for Indistinguishable bosons and fermions in grand canonical ensembles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Indistinguishable bosons and fermions in grand canonical ensembles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Indistinguishable bosons and fermions in grand canonical ensembles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.quantum_occupations.md"
+    },
+    {
+      "id": "thermo.qstat.fermi_dirac",
+      "label": "Fermi-Dirac statistics and Fermi energy",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.quantum_occupations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fermi-Dirac statistics and Fermi energy: definitions and notation",
+        "Fermi-Dirac statistics and Fermi energy: core result",
+        "Fermi-Dirac statistics and Fermi energy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fermi-Dirac statistics and Fermi energy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fermi-Dirac statistics and Fermi energy",
+            "Identify the variables, constraints and hypotheses in Fermi-Dirac statistics and Fermi energy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fermi-Dirac statistics and Fermi energy: core result",
+          "subgoals": [
+            "Explain the central statement for Fermi-Dirac statistics and Fermi energy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fermi-Dirac statistics and Fermi energy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fermi-Dirac statistics and Fermi energy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.fermi_dirac.md"
+    },
+    {
+      "id": "thermo.qstat.degenerate_fermi_gas",
+      "label": "Degenerate Fermi gas and Sommerfeld expansion",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.fermi_dirac"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Degenerate Fermi gas and Sommerfeld expansion: definitions and notation",
+        "Degenerate Fermi gas and Sommerfeld expansion: core result",
+        "Degenerate Fermi gas and Sommerfeld expansion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Degenerate Fermi gas and Sommerfeld expansion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Degenerate Fermi gas and Sommerfeld expansion",
+            "Identify the variables, constraints and hypotheses in Degenerate Fermi gas and Sommerfeld expansion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Degenerate Fermi gas and Sommerfeld expansion: core result",
+          "subgoals": [
+            "Explain the central statement for Degenerate Fermi gas and Sommerfeld expansion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Degenerate Fermi gas and Sommerfeld expansion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Degenerate Fermi gas and Sommerfeld expansion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.degenerate_fermi_gas.md"
+    },
+    {
+      "id": "thermo.qstat.bose_einstein",
+      "label": "Bose-Einstein statistics and chemical potential bounds",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.quantum_occupations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bose-Einstein statistics and chemical potential bounds: definitions and notation",
+        "Bose-Einstein statistics and chemical potential bounds: core result",
+        "Bose-Einstein statistics and chemical potential bounds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bose-Einstein statistics and chemical potential bounds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bose-Einstein statistics and chemical potential bounds",
+            "Identify the variables, constraints and hypotheses in Bose-Einstein statistics and chemical potential bounds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bose-Einstein statistics and chemical potential bounds: core result",
+          "subgoals": [
+            "Explain the central statement for Bose-Einstein statistics and chemical potential bounds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bose-Einstein statistics and chemical potential bounds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bose-Einstein statistics and chemical potential bounds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.bose_einstein.md"
+    },
+    {
+      "id": "thermo.qstat.bec",
+      "label": "Bose-Einstein condensation",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.bose_einstein"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bose-Einstein condensation: definitions and notation",
+        "Bose-Einstein condensation: core result",
+        "Bose-Einstein condensation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bose-Einstein condensation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bose-Einstein condensation",
+            "Identify the variables, constraints and hypotheses in Bose-Einstein condensation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bose-Einstein condensation: core result",
+          "subgoals": [
+            "Explain the central statement for Bose-Einstein condensation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bose-Einstein condensation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bose-Einstein condensation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.bec.md"
+    },
+    {
+      "id": "thermo.qstat.planck_blackbody",
+      "label": "Photon gas and Planck blackbody radiation",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.bose_einstein",
+        "em.wave.resonant_cavities"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Photon gas and Planck blackbody radiation: definitions and notation",
+        "Photon gas and Planck blackbody radiation: core result",
+        "Photon gas and Planck blackbody radiation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Photon gas and Planck blackbody radiation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Photon gas and Planck blackbody radiation",
+            "Identify the variables, constraints and hypotheses in Photon gas and Planck blackbody radiation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Photon gas and Planck blackbody radiation: core result",
+          "subgoals": [
+            "Explain the central statement for Photon gas and Planck blackbody radiation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Photon gas and Planck blackbody radiation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Photon gas and Planck blackbody radiation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.planck_blackbody.md"
+    },
+    {
+      "id": "thermo.qstat.debye_solids",
+      "label": "Phonons and the Debye model of solids",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.qstat.planck_blackbody",
+        "mech.osc.coupled_normal_modes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Phonons and the Debye model of solids: definitions and notation",
+        "Phonons and the Debye model of solids: core result",
+        "Phonons and the Debye model of solids: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Phonons and the Debye model of solids: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Phonons and the Debye model of solids",
+            "Identify the variables, constraints and hypotheses in Phonons and the Debye model of solids",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Phonons and the Debye model of solids: core result",
+          "subgoals": [
+            "Explain the central statement for Phonons and the Debye model of solids in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Phonons and the Debye model of solids: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Phonons and the Debye model of solids",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.debye_solids.md"
+    },
+    {
+      "id": "thermo.qstat.ising_mean_field",
+      "label": "Ising model and mean-field phase transitions",
+      "domain": "thermodynamics_statmech",
+      "subdomain": "thermo.quantum_stat",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.canonical_boltzmann",
+        "thermo.pot.critical_points"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ising model and mean-field phase transitions: definitions and notation",
+        "Ising model and mean-field phase transitions: core result",
+        "Ising model and mean-field phase transitions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ising model and mean-field phase transitions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ising model and mean-field phase transitions",
+            "Identify the variables, constraints and hypotheses in Ising model and mean-field phase transitions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ising model and mean-field phase transitions: core result",
+          "subgoals": [
+            "Explain the central statement for Ising model and mean-field phase transitions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ising model and mean-field phase transitions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ising model and mean-field phase transitions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/thermo.qstat.ising_mean_field.md"
+    }
+  ]
+}

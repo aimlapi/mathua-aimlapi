@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Refrigerators, heat pumps and coefficients of performance: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Refrigerators, heat pumps and coefficients of performance",
+      "Identify the variables, constraints and hypotheses in Refrigerators, heat pumps and coefficients of performance",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Refrigerators, heat pumps and coefficients of performance: core result",
+    "subgoals": [
+      "Explain the central statement for Refrigerators, heat pumps and coefficients of performance in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Refrigerators, heat pumps and coefficients of performance: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Refrigerators, heat pumps and coefficients of performance",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

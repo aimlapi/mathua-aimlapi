@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Extensivity and the Gibbs-Duhem relation: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Extensivity and the Gibbs-Duhem relation",
+      "Identify the variables, constraints and hypotheses in Extensivity and the Gibbs-Duhem relation",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Extensivity and the Gibbs-Duhem relation: core result",
+    "subgoals": [
+      "Explain the central statement for Extensivity and the Gibbs-Duhem relation in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Extensivity and the Gibbs-Duhem relation: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Extensivity and the Gibbs-Duhem relation",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

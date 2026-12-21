@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Coriolis deflection and Foucault motion: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Coriolis deflection and Foucault motion",
+      "Identify the variables, constraints and hypotheses in Coriolis deflection and Foucault motion",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Coriolis deflection and Foucault motion: core result",
+    "subgoals": [
+      "Explain the central statement for Coriolis deflection and Foucault motion in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Coriolis deflection and Foucault motion: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Coriolis deflection and Foucault motion",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

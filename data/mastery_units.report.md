@@ -12,20 +12,20 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3280 |
-| Total units | 191 |
+| Total concepts | 3480 |
+| Total units | 219 |
 | Minimum unit size | 1 |
-| Median unit size | 12 |
+| Median unit size | 11 |
 | Maximum unit size | 82 |
-| Singleton units | 23 |
-| Units with <= 3 concepts | 41 |
+| Singleton units | 27 |
+| Units with <= 3 concepts | 50 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 672 |
+| Cross-unit prerequisite edges (derived) | 808 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 191 assessments cover the corpus, and the
-median is one assessment per 12 concepts. That is the frequency question this report
+If the learner is assessed once per unit, then 219 assessments cover the corpus, and the
+median is one assessment per 11 concepts. That is the frequency question this report
 exists to make concrete.
 
 ## Proposed units
@@ -74,6 +74,13 @@ exists to make concrete.
 | `category_theory.b14` | category_theory | 14 | 13 | 4 | 42–44 |
 | `category_theory.b15` | category_theory | 15 | 18 | 3 | 45–47 |
 | `category_theory.b16` | category_theory | 16 | 4 | 2 | 48–49 |
+| `classical_mechanics.b10` | classical_mechanics | 10 | 2 | 1 | 31–32 |
+| `classical_mechanics.b11` | classical_mechanics | 11 | 2 | 2 | 33–33 |
+| `classical_mechanics.b12` | classical_mechanics | 12 | 12 | 4 | 36–38 |
+| `classical_mechanics.b13` | classical_mechanics | 13 | 21 | 5 | 39–41 |
+| `classical_mechanics.b14` | classical_mechanics | 14 | 10 | 3 | 42–44 |
+| `classical_mechanics.b15` | classical_mechanics | 15 | 1 | 1 | 46–46 |
+| `classical_mechanics.b16` | classical_mechanics | 16 | 2 | 1 | 48–49 |
 | `complex_numbers.b3` | complex_numbers | 3 | 5 | 3 | 10–11 |
 | `complex_numbers.b4` | complex_numbers | 4 | 1 | 1 | 12–12 |
 | `complex_numbers.b6` | complex_numbers | 6 | 1 | 1 | 20–20 |
@@ -105,6 +112,11 @@ exists to make concrete.
 | `discrete_math.b8` | discrete_math | 8 | 9 | 2 | 24–26 |
 | `discrete_math.b9` | discrete_math | 9 | 20 | 4 | 27–29 |
 | `discrete_math.b10` | discrete_math | 10 | 1 | 1 | 30–30 |
+| `electromagnetism.b12` | electromagnetism | 12 | 1 | 1 | 38–38 |
+| `electromagnetism.b13` | electromagnetism | 13 | 10 | 3 | 39–41 |
+| `electromagnetism.b14` | electromagnetism | 14 | 14 | 4 | 42–44 |
+| `electromagnetism.b15` | electromagnetism | 15 | 16 | 4 | 45–47 |
+| `electromagnetism.b16` | electromagnetism | 16 | 9 | 3 | 48–50 |
 | `fractions.b2` | fractions | 2 | 13 | 4 | 6–8 |
 | `fractions.b3` | fractions | 3 | 65 | 10 | 9–11 |
 | `fractions.b4` | fractions | 4 | 38 | 7 | 12–14 |
@@ -198,6 +210,15 @@ exists to make concrete.
 | `probability_theory.b5` | probability_theory | 5 | 48 | 13 | 15–17 |
 | `probability_theory.b6` | probability_theory | 6 | 12 | 5 | 18–20 |
 | `probability_theory.b7` | probability_theory | 7 | 5 | 1 | 21–23 |
+| `quantum_mechanics.b14` | quantum_mechanics | 14 | 4 | 1 | 43–44 |
+| `quantum_mechanics.b15` | quantum_mechanics | 15 | 1 | 1 | 45–45 |
+| `quantum_mechanics.b16` | quantum_mechanics | 16 | 5 | 1 | 48–50 |
+| `quantum_mechanics.b19` | quantum_mechanics | 19 | 2 | 1 | 58–59 |
+| `quantum_mechanics.b20` | quantum_mechanics | 20 | 4 | 1 | 60–62 |
+| `quantum_mechanics.b21` | quantum_mechanics | 21 | 6 | 3 | 63–65 |
+| `quantum_mechanics.b22` | quantum_mechanics | 22 | 14 | 3 | 66–68 |
+| `quantum_mechanics.b23` | quantum_mechanics | 23 | 12 | 3 | 69–71 |
+| `quantum_mechanics.b24` | quantum_mechanics | 24 | 2 | 2 | 72–72 |
 | `real_analysis.b9` | real_analysis | 9 | 7 | 3 | 27–29 |
 | `real_analysis.b10` | real_analysis | 10 | 40 | 5 | 30–32 |
 | `real_analysis.b11` | real_analysis | 11 | 32 | 6 | 33–35 |
@@ -212,6 +233,13 @@ exists to make concrete.
 | `statistics.b6` | statistics | 6 | 12 | 2 | 18–20 |
 | `statistics.b7` | statistics | 7 | 10 | 3 | 21–22 |
 | `statistics.b8` | statistics | 8 | 3 | 2 | 24–26 |
+| `thermodynamics_statmech.b13` | thermodynamics_statmech | 13 | 1 | 1 | 41–41 |
+| `thermodynamics_statmech.b14` | thermodynamics_statmech | 14 | 6 | 2 | 42–44 |
+| `thermodynamics_statmech.b15` | thermodynamics_statmech | 15 | 8 | 3 | 45–47 |
+| `thermodynamics_statmech.b16` | thermodynamics_statmech | 16 | 10 | 3 | 48–50 |
+| `thermodynamics_statmech.b17` | thermodynamics_statmech | 17 | 10 | 3 | 51–53 |
+| `thermodynamics_statmech.b18` | thermodynamics_statmech | 18 | 10 | 3 | 54–56 |
+| `thermodynamics_statmech.b19` | thermodynamics_statmech | 19 | 5 | 1 | 57–58 |
 | `topology.b10` | topology | 10 | 12 | 3 | 30–32 |
 | `topology.b11` | topology | 11 | 35 | 11 | 33–35 |
 | `topology.b12` | topology | 12 | 64 | 12 | 36–38 |
@@ -237,19 +265,19 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 262 | 9 | 56 | 32 | 62 | 34 | 0 |
-| 3 | 191 | 12 | 82 | 23 | 41 | 53 | 0 |
-| 4 | 151 | 16 | 86 | 14 | 28 | 56 | 0 |
-| 5 | 126 | 20 | 104 | 7 | 17 | 53 | 0 |
-| 6 | 115 | 22 | 130 | 8 | 17 | 50 | 0 |
-| 8 | 93 | 28 | 117 | 8 | 15 | 48 | 0 |
-| 10 | 77 | 26 | 145 | 3 | 9 | 41 | 0 |
-| 12 | 74 | 39 | 191 | 2 | 7 | 48 | 0 |
-| 15 | 63 | 43 | 172 | 1 | 2 | 40 | 0 |
-| 20 | 54 | 52 | 145 | 1 | 5 | 37 | 0 |
-| 45 | 36 | 120 | 172 | 0 | 0 | 31 | 0 |
+| 2 | 300 | 8 | 56 | 39 | 79 | 34 | 0 |
+| 3 | 219 | 11 | 82 | 27 | 50 | 53 | 0 |
+| 4 | 174 | 14 | 86 | 16 | 36 | 56 | 0 |
+| 5 | 145 | 17 | 104 | 8 | 23 | 53 | 0 |
+| 6 | 132 | 20 | 130 | 9 | 21 | 53 | 0 |
+| 8 | 108 | 23 | 117 | 9 | 19 | 52 | 0 |
+| 10 | 88 | 26 | 145 | 4 | 11 | 45 | 0 |
+| 12 | 85 | 36 | 191 | 2 | 9 | 52 | 0 |
+| 15 | 72 | 42 | 172 | 1 | 3 | 43 | 0 |
+| 20 | 61 | 48 | 145 | 1 | 6 | 41 | 0 |
+| 45 | 44 | 120 | 172 | 0 | 1 | 34 | 0 |
 
-**No width is clean.** Small widths fragment, at 3 there are 23 singleton units, which is a
+**No width is clean.** Small widths fragment, at 3 there are 27 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
 units too large to assess: at 45 the partition is just the 17 domains themselves, whose
 largest is 128 concepts. The usable widths trade fragmentation against size rather than
@@ -264,7 +292,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**269 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**289 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -395,191 +423,216 @@ Unresolvable subdomains:
 
 `discrete_math.recurrence`
 `discrete_math.sets`
-`fa.banach_algebras`
-`fa.compact_fredholm`
+`em.dielectrics_circuits`
+`em.electrodynamics`
 
+`em.electrostatics`
+`em.magnetostatics`
+`em.waves_relativity`
+`fa.banach_algebras`
+
+`fa.compact_fredholm`
 `fa.distributions_sobolev`
 `fa.spectral_theory`
 `fa.topological_vs`
-`frac.compare`
 
+`frac.compare`
 `frac.div`
 `frac.mixed`
 `frac.mult`
-`frac.sub`
 
+`frac.sub`
 `fractions.addition`
 `fractions.concept`
 `fractions.division`
-`fractions.equivalence`
 
+`fractions.equivalence`
 `fractions.mixed`
 `fractions.multiplication`
 `fractions.subtraction`
-`geometry.basics`
 
+`geometry.basics`
 `geometry.coordinate`
 `geometry.solid`
 `geometry.transform`
-`graph_theory.basics`
 
+`graph_theory.basics`
 `graph_theory.coloring`
 `graph_theory.connectivity`
 `graph_theory.extremal`
-`graph_theory.flows`
 
+`graph_theory.flows`
 `graph_theory.matching`
 `graph_theory.planarity`
 `graph_theory.spectral`
-`linear_algebra.decompositions`
 
+`linear_algebra.decompositions`
 `linear_algebra.determinants`
 `linear_algebra.eigenvalues`
 `linear_algebra.functional`
-`linear_algebra.inner_product`
 
+`linear_algebra.inner_product`
 `linear_algebra.iterative`
 `linear_algebra.matrices`
 `linear_algebra.multilinear`
-`linear_algebra.stability`
 
+`linear_algebra.stability`
 `linear_algebra.systems`
 `linear_algebra.transformations`
 `linear_algebra.vectors`
-`logic.computability_types`
 
+`logic.computability_types`
 `logic.first_order`
 `logic.model_theory`
 `logic.proof_theory`
-`logic.set_theory`
 
+`logic.set_theory`
 `machine_learning.causal`
 `machine_learning.classification`
 `machine_learning.data`
-`machine_learning.evaluation`
 
+`machine_learning.evaluation`
 `machine_learning.kernels`
 `machine_learning.learning_theory`
 `machine_learning.neural_networks`
-`machine_learning.nlp`
 
+`machine_learning.nlp`
 `machine_learning.probabilistic`
 `machine_learning.regression`
 `machine_learning.reinforcement`
-`machine_learning.robustness`
 
+`machine_learning.robustness`
 `machine_learning.trees`
 `machine_learning.unsupervised`
+`mech.conservation`
+
+`mech.kinematics`
+`mech.newtonian`
+`mech.oscillations_analytical`
+`mech.rotation_gravity`
+
 `number_theory.additive`
 `number_theory.advanced`
-
 `number_theory.analytic`
 `number_theory.applications`
+
 `number_theory.basics`
 `number_theory.computational`
-
 `number_theory.diophantine`
 `numerical_analysis.errors`
+
 `numerical_analysis.fourier`
 `numerical_analysis.integration`
-
 `numerical_analysis.pde`
 `numerical_analysis.roots`
+
 `numerical_analysis.sparse`
 `numerical_analysis.stochastic`
-
 `optimization.adaptive`
 `optimization.advanced`
+
 `optimization.conic_apps`
 `optimization.constrained`
-
 `optimization.control`
 `optimization.convex`
+
 `optimization.decomposition`
 `optimization.discrete`
-
 `optimization.foundations`
 `optimization.large_scale`
+
 `optimization.learning`
 `optimization.mip`
-
 `optimization.multiobjective`
 `optimization.nonsmooth`
+
 `optimization.numerical`
 `optimization.saddle`
-
 `optimization.stochastic`
 `optimization.structured`
+
 `optimization.unconstrained`
 `optimization.variance_reduced`
-
 `prealgebra.decimals`
 `prealgebra.equations`
+
 `prealgebra.exponents`
 `prealgebra.inequalities`
-
 `prealgebra.measurement`
 `prealgebra.negatives`
+
 `prealgebra.percentages`
 `prealgebra.ratios`
-
 `prealgebra.variables`
 `precalculus.analytic`
+
 `precalculus.conics`
 `precalculus.discrete`
-
 `precalculus.exponential`
 `precalculus.functions`
+
 `precalculus.parametric`
 `precalculus.polar`
-
 `precalculus.polynomials`
 `precalculus.rational`
+
 `precalculus.sequences`
 `precalculus.systems`
-
 `precalculus.trig`
 `precalculus.vectors`
+
 `probability_theory.characteristic`
 `probability_theory.combinatorial`
-
 `probability_theory.concentration`
 `probability_theory.convergence`
+
 `probability_theory.distributions`
 `probability_theory.foundations`
-
 `probability_theory.information`
 `probability_theory.joint`
+
 `probability_theory.joint_distributions`
 `probability_theory.limits`
-
 `probability_theory.moments`
 `probability_theory.multivariate`
+
 `probability_theory.processes`
 `probability_theory.random_variables`
-
 `probability_theory.reliability`
 `probability_theory.statistics`
-`probability_theory.stochastic_calculus`
-`real_analysis.deriv`
 
+`probability_theory.stochastic_calculus`
+`qm.formalism_3d`
+`qm.foundations`
+`qm.one_d`
+
+`qm.spin_approx`
+`qm.waves_optics`
+`real_analysis.deriv`
 `real_analysis.limit`
+
 `real_analysis.measure`
 `real_analysis.metric`
 `real_analysis.order`
-
 `real_analysis.seq`
+
 `statistics.advanced`
 `statistics.central_tendency`
 `statistics.data_collection`
-
 `statistics.data_representation`
+
 `statistics.distributions`
 `statistics.inference`
 `statistics.probability`
-
 `statistics.regression`
+
 `statistics.spread`
+`thermo.entropy_engines`
+`thermo.kinetic_ensembles`
+`thermo.laws`
+
+`thermo.potentials`
+`thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
 
@@ -610,12 +663,12 @@ Unresolvable subdomains:
 
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3280
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3480
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
 
-- **anomaly** `singleton_units`: 23 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
+- **anomaly** `singleton_units`: 27 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
 
 ## Not decided here
 

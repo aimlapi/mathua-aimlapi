@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Conservation of mechanical energy and turning points: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Conservation of mechanical energy and turning points",
+      "Identify the variables, constraints and hypotheses in Conservation of mechanical energy and turning points",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Conservation of mechanical energy and turning points: core result",
+    "subgoals": [
+      "Explain the central statement for Conservation of mechanical energy and turning points in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Conservation of mechanical energy and turning points: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Conservation of mechanical energy and turning points",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

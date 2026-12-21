@@ -33,6 +33,10 @@ const DOMAIN_COLORS = {
   algebraic_geometry:   '#fb923c',
   functional_analysis:  '#f97316',
   differential_geometry:  '#facc15',
+  classical_mechanics: '#f59e0b',
+  electromagnetism: '#38bdf8',
+  thermodynamics_statmech: '#f97316',
+  quantum_mechanics: '#a855f7',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -66,6 +70,10 @@ const DOMAIN_COLORS_LIGHT = {
   algebraic_geometry:   '#c2410c',
   functional_analysis:  '#c2410c',
   differential_geometry:  '#a16207',
+  classical_mechanics: '#b45309',
+  electromagnetism: '#0369a1',
+  thermodynamics_statmech: '#c2410c',
+  quantum_mechanics: '#7e22ce',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -99,6 +107,10 @@ export const DOMAIN_ORDER = [
   'algebraic_geometry',
   'functional_analysis',
   'differential_geometry',
+  'classical_mechanics',
+  'electromagnetism',
+  'thermodynamics_statmech',
+  'quantum_mechanics',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -132,6 +144,10 @@ export const DOMAIN_LABELS = {
   algebraic_geometry: 'Algebraic Geometry',
   functional_analysis: 'Functional Analysis',
   differential_geometry: 'Differential Geometry',
+  classical_mechanics: 'Classical Mechanics',
+  electromagnetism: 'Electromagnetism',
+  thermodynamics_statmech: 'Thermodynamics & Statistical Mechanics',
+  quantum_mechanics: 'Waves, Optics & Quantum Mechanics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'
