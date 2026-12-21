@@ -215,6 +215,20 @@ function configuredSample(): AdminLiveInfrastructureData {
           },
         ],
         summary: { total: 2, active: 1, suspended: 1, other: 0, min_cu: 0.25, max_cu: 8 },
+        consumption: {
+          configured: true,
+          available: true,
+          error: '',
+          granularity: 'hourly',
+          metric: 'compute_unit_seconds',
+          timeframe_start: '2026-12-19T08:00:00Z',
+          timeframe_end: '2026-12-19T09:00:00Z',
+          compute_unit_seconds: 2700,
+          average_cu: 0.75,
+          max_cu: 8,
+          utilization_permille: 94,
+          data_lag_seconds: 600,
+        },
       },
       upstash: {
         configured: true,
@@ -293,6 +307,12 @@ describe('admin live infrastructure page', () => {
     expect(screen.getAllByText('0.25 to 8 CU').length).toBeGreaterThan(0)
     expect(screen.getByText('300 s')).toBeTruthy()
     expect(screen.getByRole('heading', { name: 'Active endpoints over time' })).toBeTruthy()
+    expect(screen.getByText('Compute utilization')).toBeTruthy()
+    expect(screen.getByText('9.4%')).toBeTruthy()
+    expect(screen.getByText('0.75 CU')).toBeTruthy()
+    expect(screen.getByText('2,700 CU-seconds')).toBeTruthy()
+    expect(screen.getByText('600 s')).toBeTruthy()
+    expect(screen.getByText(/not real-time CPU utilization/)).toBeTruthy()
 
     fireEvent.click(screen.getByRole('tab', { name: 'Upstash Redis' }))
     expect(await screen.findByText('mathua-prod')).toBeTruthy()

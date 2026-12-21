@@ -669,6 +669,44 @@ export default function AdminLiveInfrastructure() {
                 </ChartPanel>
               </section>
 
+              {providers.neon.consumption ? (
+                <Card>
+                  <CardHeader className="pb-3">
+                    <div className="flex flex-wrap items-start justify-between gap-2">
+                      <div>
+                        <CardTitle>Compute utilization</CardTitle>
+                        <p className="mt-1 text-xs text-mathua-muted">Provider-reported hourly compute usage for the selected branches.</p>
+                      </div>
+                      <StatusPill tone={providers.neon.consumption.available ? 'good' : 'warn'}>
+                        {providers.neon.consumption.available ? 'available' : 'unavailable'}
+                      </StatusPill>
+                    </div>
+                  </CardHeader>
+                  <CardContent className="space-y-4">
+                    {!providers.neon.consumption.configured ? (
+                      <ChartEmpty>Neon compute utilization is not configured. Set MATHUA_LIVE_NEON_ORG_ID on the server to read hourly compute consumption.</ChartEmpty>
+                    ) : !providers.neon.consumption.available ? (
+                      <ProviderFailure error={providers.neon.consumption.error} />
+                    ) : (
+                      <>
+                        <dl className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                          <Fact label="Average compute" value={`${providers.neon.consumption.average_cu} CU`} />
+                          <Fact label="Configured maximum" value={`${providers.neon.consumption.max_cu} CU`} />
+                          <Fact label="Utilization of max" value={`${(providers.neon.consumption.utilization_permille / 10).toFixed(1)}%`} />
+                          <Fact label="Compute used" value={`${formatCount(providers.neon.consumption.compute_unit_seconds)} CU-seconds`} />
+                          <Fact label="Timeframe" value={`${formatClock(providers.neon.consumption.timeframe_start)} to ${formatClock(providers.neon.consumption.timeframe_end)}`} />
+                          <Fact label="Data lag" value={`${formatCount(providers.neon.consumption.data_lag_seconds)} s`} />
+                          <Fact label="Metric" value={`${providers.neon.consumption.metric} (${providers.neon.consumption.granularity})`} />
+                        </dl>
+                        <p className="text-xs text-mathua-muted">Hourly provider-reported compute data is delayed. It is not real-time CPU utilization.</p>
+                      </>
+                    )}
+                  </CardContent>
+                </Card>
+              ) : (
+                <ChartEmpty>Neon compute utilization is not configured. Set MATHUA_LIVE_NEON_ORG_ID on the server to read hourly compute consumption.</ChartEmpty>
+              )}
+
               {providers.neon.endpoints.length === 0 ? (
                 <ChartEmpty>No Neon endpoints reported for this filter.</ChartEmpty>
               ) : (

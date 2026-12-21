@@ -3647,6 +3647,21 @@ const AdminLiveNeonSummarySchema = z.object({
 	max_cu: z.number(),
 })
 
+const AdminLiveNeonConsumptionSchema = z.object({
+	configured: z.boolean(),
+	available: z.boolean(),
+	error: z.string(),
+	granularity: z.string(),
+	metric: z.string(),
+	timeframe_start: z.string(),
+	timeframe_end: z.string(),
+	compute_unit_seconds: z.number(),
+	average_cu: z.number(),
+	max_cu: z.number(),
+	utilization_permille: z.number(),
+	data_lag_seconds: z.number(),
+})
+
 const AdminLiveUpstashDatabaseSchema = z.object({
 	name: z.string(),
 	database_type: z.string(),
@@ -3697,6 +3712,7 @@ export const AdminLiveInfrastructureSchema = z.object({
 		scope: z.string(),
 		not_billing: z.string(),
 		credentials: z.string(),
+		consumption: z.string().optional(),
 	}),
 	providers: z.object({
 		fly: z.object({
@@ -3712,6 +3728,7 @@ export const AdminLiveInfrastructureSchema = z.object({
 			error: z.string(),
 			endpoints: z.array(AdminLiveNeonEndpointSchema),
 			summary: AdminLiveNeonSummarySchema,
+			consumption: AdminLiveNeonConsumptionSchema.optional(),
 		}),
 		upstash: z.object({
 			configured: z.boolean(),
