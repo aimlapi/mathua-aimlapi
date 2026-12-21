@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Uniquely decodable and prefix-free codes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Uniquely decodable and prefix-free codes",
+      "Identify the variables, constraints and hypotheses in Uniquely decodable and prefix-free codes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Uniquely decodable and prefix-free codes: core result",
+    "subgoals": [
+      "Explain the central statement for Uniquely decodable and prefix-free codes in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Uniquely decodable and prefix-free codes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Uniquely decodable and prefix-free codes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

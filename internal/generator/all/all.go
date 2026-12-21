@@ -33,6 +33,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/gametheory"
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
 	"github.com/chuma-beep/mathua/internal/generator/graphtheory"
+	"github.com/chuma-beep/mathua/internal/generator/informationtheory"
 	"github.com/chuma-beep/mathua/internal/generator/linalg"
 	"github.com/chuma-beep/mathua/internal/generator/logic"
 	"github.com/chuma-beep/mathua/internal/generator/machinelearning"
@@ -89,6 +90,7 @@ func Register(reg *generator.Registry) {
 	thermostatmech.Register(reg)
 	quantummechanics.Register(reg)
 	gametheory.Register(reg)
+	informationtheory.Register(reg)
 	realanalysis.Register(reg)
 }
 

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Shannon-Fano-Elias and arithmetic coding: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Shannon-Fano-Elias and arithmetic coding",
+      "Identify the variables, constraints and hypotheses in Shannon-Fano-Elias and arithmetic coding",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Shannon-Fano-Elias and arithmetic coding: core result",
+    "subgoals": [
+      "Explain the central statement for Shannon-Fano-Elias and arithmetic coding in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Shannon-Fano-Elias and arithmetic coding: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Shannon-Fano-Elias and arithmetic coding",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

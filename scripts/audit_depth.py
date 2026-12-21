@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "information_theory": "informationtheory",
     "game_theory": "gametheory",
     "quantum_mechanics": "quantummechanics",
     "thermodynamics_statmech": "thermostatmech",

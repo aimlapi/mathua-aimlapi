@@ -24785,5 +24785,336 @@
       "games.mech.myerson_optimal",
       "games.mech.vcg_mechanisms"
     ]
+  },
+  {
+    "id": "info.meas.joint_conditional",
+    "encompasses": [
+      "prob.info.entropy",
+      "discrete.coding.entropy"
+    ]
+  },
+  {
+    "id": "info.meas.chain_rules",
+    "encompasses": [
+      "info.meas.joint_conditional"
+    ]
+  },
+  {
+    "id": "info.meas.mutual_information",
+    "encompasses": [
+      "info.meas.joint_conditional"
+    ]
+  },
+  {
+    "id": "info.meas.conditional_mi",
+    "encompasses": [
+      "info.meas.mutual_information",
+      "info.meas.chain_rules"
+    ]
+  },
+  {
+    "id": "info.meas.kl_gibbs",
+    "encompasses": [
+      "prob.info.kl",
+      "info.meas.mutual_information"
+    ]
+  },
+  {
+    "id": "info.meas.jensen_logsum",
+    "encompasses": [
+      "info.meas.kl_gibbs",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "info.meas.conditioning_reduces",
+    "encompasses": [
+      "info.meas.jensen_logsum"
+    ]
+  },
+  {
+    "id": "info.meas.data_processing",
+    "encompasses": [
+      "info.meas.conditional_mi",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "info.meas.fano_inequality",
+    "encompasses": [
+      "info.meas.data_processing"
+    ]
+  },
+  {
+    "id": "info.meas.entropy_rate",
+    "encompasses": [
+      "info.meas.chain_rules",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "info.src.aep",
+    "encompasses": [
+      "info.meas.entropy_rate",
+      "prob.conv.in_probability"
+    ]
+  },
+  {
+    "id": "info.src.typical_sets",
+    "encompasses": [
+      "info.src.aep"
+    ]
+  },
+  {
+    "id": "info.src.prefix_codes",
+    "encompasses": [
+      "info.src.typical_sets",
+      "discrete.graphs.trees"
+    ]
+  },
+  {
+    "id": "info.src.kraft_mcmillan",
+    "encompasses": [
+      "info.src.prefix_codes"
+    ]
+  },
+  {
+    "id": "info.src.shannon_source",
+    "encompasses": [
+      "info.src.kraft_mcmillan",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.src.huffman_optimality",
+    "encompasses": [
+      "info.src.shannon_source",
+      "discrete.alg.huffman"
+    ]
+  },
+  {
+    "id": "info.src.shannon_fano_elias",
+    "encompasses": [
+      "info.src.shannon_source"
+    ]
+  },
+  {
+    "id": "info.src.lempel_ziv",
+    "encompasses": [
+      "info.src.shannon_fano_elias",
+      "info.meas.entropy_rate"
+    ]
+  },
+  {
+    "id": "info.src.universal_redundancy",
+    "encompasses": [
+      "info.src.lempel_ziv",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.src.shannon_source_markov",
+    "encompasses": [
+      "info.src.shannon_source",
+      "prob.process.transition_matrix"
+    ]
+  },
+  {
+    "id": "info.chan.dmc",
+    "encompasses": [
+      "info.meas.mutual_information",
+      "prob.process.transition_matrix"
+    ]
+  },
+  {
+    "id": "info.chan.bsc_bec",
+    "encompasses": [
+      "info.chan.dmc"
+    ]
+  },
+  {
+    "id": "info.chan.capacity_def",
+    "encompasses": [
+      "info.chan.bsc_bec",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "info.chan.symmetric_channels",
+    "encompasses": [
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.chan.joint_typicality",
+    "encompasses": [
+      "info.src.typical_sets",
+      "info.chan.dmc"
+    ]
+  },
+  {
+    "id": "info.chan.coding_achievability",
+    "encompasses": [
+      "info.chan.joint_typicality"
+    ]
+  },
+  {
+    "id": "info.chan.coding_converse",
+    "encompasses": [
+      "info.chan.coding_achievability",
+      "info.meas.fano_inequality"
+    ]
+  },
+  {
+    "id": "info.chan.feedback_capacity",
+    "encompasses": [
+      "info.chan.coding_converse"
+    ]
+  },
+  {
+    "id": "info.chan.source_channel_sep",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.chan.coding_converse"
+    ]
+  },
+  {
+    "id": "info.chan.error_exponents",
+    "encompasses": [
+      "info.chan.coding_achievability"
+    ]
+  },
+  {
+    "id": "info.cont.differential_entropy",
+    "encompasses": [
+      "info.meas.joint_conditional",
+      "calc.integral.improper"
+    ]
+  },
+  {
+    "id": "info.cont.gaussian_max_ent",
+    "encompasses": [
+      "info.cont.differential_entropy",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.cont.quantization_ent",
+    "encompasses": [
+      "info.cont.differential_entropy"
+    ]
+  },
+  {
+    "id": "info.cont.awgn_channel",
+    "encompasses": [
+      "info.cont.gaussian_max_ent",
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.cont.shannon_hartley",
+    "encompasses": [
+      "info.cont.awgn_channel",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "info.cont.power_bandwidth",
+    "encompasses": [
+      "info.cont.shannon_hartley"
+    ]
+  },
+  {
+    "id": "info.cont.parallel_gaussian",
+    "encompasses": [
+      "info.cont.awgn_channel",
+      "optim.equality_lagrange"
+    ]
+  },
+  {
+    "id": "info.cont.colored_gaussian",
+    "encompasses": [
+      "info.cont.parallel_gaussian"
+    ]
+  },
+  {
+    "id": "info.cont.mimo_capacity",
+    "encompasses": [
+      "info.cont.parallel_gaussian",
+      "linalg.decomp.svd"
+    ]
+  },
+  {
+    "id": "info.cont.epi",
+    "encompasses": [
+      "info.cont.gaussian_max_ent"
+    ]
+  },
+  {
+    "id": "info.adv.rate_distortion",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.adv.rd_binary_gaussian",
+    "encompasses": [
+      "info.adv.rate_distortion",
+      "info.cont.gaussian_max_ent"
+    ]
+  },
+  {
+    "id": "info.adv.blahut_arimoto",
+    "encompasses": [
+      "info.adv.rate_distortion",
+      "optim.alternating_direction"
+    ]
+  },
+  {
+    "id": "info.adv.fisher_debruijn",
+    "encompasses": [
+      "info.cont.epi",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "info.adv.max_entropy_dist",
+    "encompasses": [
+      "info.meas.kl_gibbs",
+      "optim.equality_lagrange"
+    ]
+  },
+  {
+    "id": "info.adv.method_of_types",
+    "encompasses": [
+      "info.src.typical_sets",
+      "discrete.combinatorics.combinations"
+    ]
+  },
+  {
+    "id": "info.adv.sanov_theorem",
+    "encompasses": [
+      "info.adv.method_of_types"
+    ]
+  },
+  {
+    "id": "info.adv.mac_capacity",
+    "encompasses": [
+      "info.chan.coding_achievability"
+    ]
+  },
+  {
+    "id": "info.adv.slepian_wolf",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.adv.mac_capacity"
+    ]
+  },
+  {
+    "id": "info.adv.broadcast_degraded",
+    "encompasses": [
+      "info.adv.mac_capacity"
+    ]
   }
 ]

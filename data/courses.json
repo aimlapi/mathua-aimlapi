@@ -3297,5 +3297,32 @@
       "games.coop.coalition_formation",
       "games.mech.budget_balance_ms"
     ]
+  },
+  {
+    "id": "infotheory",
+    "name": "Information Theory",
+    "grade": "university",
+    "description": "Entropy and mutual information, source coding and universal compression, channel capacity and noisy coding theorems, Gaussian channels, rate-distortion and multi-user information theory.",
+    "targets": [
+      "info.meas.conditioning_reduces",
+      "info.src.huffman_optimality",
+      "info.src.universal_redundancy",
+      "info.src.shannon_source_markov",
+      "info.chan.symmetric_channels",
+      "info.chan.feedback_capacity",
+      "info.chan.source_channel_sep",
+      "info.chan.error_exponents",
+      "info.cont.quantization_ent",
+      "info.cont.power_bandwidth",
+      "info.cont.colored_gaussian",
+      "info.cont.mimo_capacity",
+      "info.adv.rd_binary_gaussian",
+      "info.adv.blahut_arimoto",
+      "info.adv.fisher_debruijn",
+      "info.adv.max_entropy_dist",
+      "info.adv.sanov_theorem",
+      "info.adv.slepian_wolf",
+      "info.adv.broadcast_degraded"
+    ]
   }
 ]

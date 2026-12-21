@@ -1089,18 +1089,22 @@
       "status": "partial_subdomain",
       "existing_domains": [
         "discrete_math",
+        "information_theory",
         "probability_theory"
       ],
       "existing_subdomains": [
         "discrete_math.coding",
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures",
+        "info.source_coding",
         "probability_theory.information"
       ],
       "planned_waves": [
-        22,
         27
       ],
       "planned_domains": [
-        "information_theory",
         "signal_control"
       ],
       "reason": ""
@@ -1323,25 +1327,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 22,
-      "domain": "information_theory",
-      "course": "infotheory",
-      "concepts": 50,
-      "subdomains": [
-        "info.measures",
-        "info.source_coding",
-        "info.channel_capacity",
-        "info.continuous",
-        "info.advanced"
-      ],
-      "msc": [
-        "94"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 23,
       "domain": "continuum_fluid_mechanics",
@@ -1713,6 +1698,25 @@
       ],
       "msc": [
         "91"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 22,
+      "domain": "information_theory",
+      "course": "infotheory",
+      "concepts": 50,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "msc": [
+        "94"
       ],
       "physics_areas": [],
       "kind": "new_domain",

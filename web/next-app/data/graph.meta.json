@@ -1,8 +1,8 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3530,
-  "connectionCount": 4984,
-  "domainCount": 35,
+  "conceptCount": 3580,
+  "connectionCount": 5065,
+  "domainCount": 36,
   "domainCounts": {
     "abstract_algebra": 120,
     "algebra": 171,
@@ -24,6 +24,7 @@
     "game_theory": 50,
     "geometry": 120,
     "graph_theory": 120,
+    "information_theory": 50,
     "linear_algebra": 120,
     "logic": 50,
     "machine_learning": 120,

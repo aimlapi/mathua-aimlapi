@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Bandlimited channels and the Shannon-Hartley theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Bandlimited channels and the Shannon-Hartley theorem",
+      "Identify the variables, constraints and hypotheses in Bandlimited channels and the Shannon-Hartley theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Bandlimited channels and the Shannon-Hartley theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Bandlimited channels and the Shannon-Hartley theorem in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Bandlimited channels and the Shannon-Hartley theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Bandlimited channels and the Shannon-Hartley theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

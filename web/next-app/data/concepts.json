@@ -29408,6 +29408,918 @@
     "subdomain": "graph_theory.planarity"
   },
   {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.joint_conditional",
+    "key_prerequisites": [
+      "prob.info.entropy",
+      "discrete.coding.entropy"
+    ],
+    "label": "Joint and conditional Shannon entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.info.entropy",
+      "discrete.coding.entropy"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.chain_rules",
+    "key_prerequisites": [
+      "info.meas.joint_conditional"
+    ],
+    "label": "Chain rules for entropy and information",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.joint_conditional"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.mutual_information",
+    "key_prerequisites": [
+      "info.meas.joint_conditional"
+    ],
+    "label": "Mutual information and symmetry",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.joint_conditional"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.conditional_mi",
+    "key_prerequisites": [
+      "info.meas.mutual_information",
+      "info.meas.chain_rules"
+    ],
+    "label": "Conditional mutual information and chain rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.mutual_information",
+      "info.meas.chain_rules"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.kl_gibbs",
+    "key_prerequisites": [
+      "prob.info.kl",
+      "info.meas.mutual_information"
+    ],
+    "label": "Kullback-Leibler divergence and Gibbs' inequality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.info.kl",
+      "info.meas.mutual_information"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.jensen_logsum",
+    "key_prerequisites": [
+      "info.meas.kl_gibbs",
+      "optim.convex_set"
+    ],
+    "label": "Jensen and log-sum inequalities in information theory",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.kl_gibbs",
+      "optim.convex_set"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.conditioning_reduces",
+    "key_prerequisites": [
+      "info.meas.jensen_logsum"
+    ],
+    "label": "Conditioning reduces entropy and subadditivity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.jensen_logsum"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.data_processing",
+    "key_prerequisites": [
+      "info.meas.conditional_mi",
+      "prob.process.markov_chain"
+    ],
+    "label": "Markov chains and the data-processing inequality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.conditional_mi",
+      "prob.process.markov_chain"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.fano_inequality",
+    "key_prerequisites": [
+      "info.meas.data_processing"
+    ],
+    "label": "Fano's inequality and error bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.data_processing"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.meas.entropy_rate",
+    "key_prerequisites": [
+      "info.meas.chain_rules",
+      "prob.process.stationary"
+    ],
+    "label": "Entropy rate of stationary stochastic processes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.chain_rules",
+      "prob.process.stationary"
+    ],
+    "subdomain": "info.measures"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.aep",
+    "key_prerequisites": [
+      "info.meas.entropy_rate",
+      "prob.conv.in_probability"
+    ],
+    "label": "Asymptotic equipartition property",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.entropy_rate",
+      "prob.conv.in_probability"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.typical_sets",
+    "key_prerequisites": [
+      "info.src.aep"
+    ],
+    "label": "Typical sets and volume bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.aep"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.prefix_codes",
+    "key_prerequisites": [
+      "info.src.typical_sets",
+      "discrete.graphs.trees"
+    ],
+    "label": "Uniquely decodable and prefix-free codes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.typical_sets",
+      "discrete.graphs.trees"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.kraft_mcmillan",
+    "key_prerequisites": [
+      "info.src.prefix_codes"
+    ],
+    "label": "Kraft and McMillan codeword-length inequalities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.prefix_codes"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.shannon_source",
+    "key_prerequisites": [
+      "info.src.kraft_mcmillan",
+      "info.meas.kl_gibbs"
+    ],
+    "label": "Shannon's noiseless source coding theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.kraft_mcmillan",
+      "info.meas.kl_gibbs"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.huffman_optimality",
+    "key_prerequisites": [
+      "info.src.shannon_source",
+      "discrete.alg.huffman"
+    ],
+    "label": "Optimality and redundancy of Huffman coding",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source",
+      "discrete.alg.huffman"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.shannon_fano_elias",
+    "key_prerequisites": [
+      "info.src.shannon_source"
+    ],
+    "label": "Shannon-Fano-Elias and arithmetic coding",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.lempel_ziv",
+    "key_prerequisites": [
+      "info.src.shannon_fano_elias",
+      "info.meas.entropy_rate"
+    ],
+    "label": "Dictionary parsing and Lempel-Ziv compression",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_fano_elias",
+      "info.meas.entropy_rate"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.universal_redundancy",
+    "key_prerequisites": [
+      "info.src.lempel_ziv",
+      "info.meas.kl_gibbs"
+    ],
+    "label": "Universal source coding and minimax redundancy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.lempel_ziv",
+      "info.meas.kl_gibbs"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.src.shannon_source_markov",
+    "key_prerequisites": [
+      "info.src.shannon_source",
+      "prob.process.transition_matrix"
+    ],
+    "label": "Block source coding for Markov sources",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source",
+      "prob.process.transition_matrix"
+    ],
+    "subdomain": "info.source_coding"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.dmc",
+    "key_prerequisites": [
+      "info.meas.mutual_information",
+      "prob.process.transition_matrix"
+    ],
+    "label": "Discrete memoryless channels and transition matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.mutual_information",
+      "prob.process.transition_matrix"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.bsc_bec",
+    "key_prerequisites": [
+      "info.chan.dmc"
+    ],
+    "label": "Binary symmetric and binary erasure channels",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.dmc"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.capacity_def",
+    "key_prerequisites": [
+      "info.chan.bsc_bec",
+      "optim.convex_set"
+    ],
+    "label": "Information channel capacity optimization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.bsc_bec",
+      "optim.convex_set"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.symmetric_channels",
+    "key_prerequisites": [
+      "info.chan.capacity_def"
+    ],
+    "label": "Weakly symmetric channels and uniform capacity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.capacity_def"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.joint_typicality",
+    "key_prerequisites": [
+      "info.src.typical_sets",
+      "info.chan.dmc"
+    ],
+    "label": "Jointly typical sequences and packing lemma",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.typical_sets",
+      "info.chan.dmc"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.coding_achievability",
+    "key_prerequisites": [
+      "info.chan.joint_typicality"
+    ],
+    "label": "Shannon's noisy-channel coding achievability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.joint_typicality"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.coding_converse",
+    "key_prerequisites": [
+      "info.chan.coding_achievability",
+      "info.meas.fano_inequality"
+    ],
+    "label": "Channel coding converse via Fano's inequality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.coding_achievability",
+      "info.meas.fano_inequality"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.feedback_capacity",
+    "key_prerequisites": [
+      "info.chan.coding_converse"
+    ],
+    "label": "Feedback invariance of memoryless channel capacity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.coding_converse"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.source_channel_sep",
+    "key_prerequisites": [
+      "info.src.shannon_source",
+      "info.chan.coding_converse"
+    ],
+    "label": "Source-channel separation theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source",
+      "info.chan.coding_converse"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.chan.error_exponents",
+    "key_prerequisites": [
+      "info.chan.coding_achievability"
+    ],
+    "label": "Random-coding error exponents and reliability function",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.coding_achievability"
+    ],
+    "subdomain": "info.channel_capacity"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.differential_entropy",
+    "key_prerequisites": [
+      "info.meas.joint_conditional",
+      "calc.integral.improper"
+    ],
+    "label": "Differential entropy of continuous random variables",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.joint_conditional",
+      "calc.integral.improper"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.gaussian_max_ent",
+    "key_prerequisites": [
+      "info.cont.differential_entropy",
+      "info.meas.kl_gibbs"
+    ],
+    "label": "Gaussian maximizes differential entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.differential_entropy",
+      "info.meas.kl_gibbs"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.quantization_ent",
+    "key_prerequisites": [
+      "info.cont.differential_entropy"
+    ],
+    "label": "Uniform quantization and differential entropy limit",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.differential_entropy"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.awgn_channel",
+    "key_prerequisites": [
+      "info.cont.gaussian_max_ent",
+      "info.chan.capacity_def"
+    ],
+    "label": "Additive white Gaussian noise channel",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.gaussian_max_ent",
+      "info.chan.capacity_def"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.shannon_hartley",
+    "key_prerequisites": [
+      "info.cont.awgn_channel",
+      "ode.transforms.fourier"
+    ],
+    "label": "Bandlimited channels and the Shannon-Hartley theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.awgn_channel",
+      "ode.transforms.fourier"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.power_bandwidth",
+    "key_prerequisites": [
+      "info.cont.shannon_hartley"
+    ],
+    "label": "Power-bandwidth tradeoff and Shannon limit",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.shannon_hartley"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.parallel_gaussian",
+    "key_prerequisites": [
+      "info.cont.awgn_channel",
+      "optim.equality_lagrange"
+    ],
+    "label": "Parallel Gaussian channels and water-filling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.awgn_channel",
+      "optim.equality_lagrange"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.colored_gaussian",
+    "key_prerequisites": [
+      "info.cont.parallel_gaussian"
+    ],
+    "label": "Colored Gaussian noise and spectral water-filling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.parallel_gaussian"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.mimo_capacity",
+    "key_prerequisites": [
+      "info.cont.parallel_gaussian",
+      "linalg.decomp.svd"
+    ],
+    "label": "Multi-antenna MIMO Gaussian channels",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.parallel_gaussian",
+      "linalg.decomp.svd"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.cont.epi",
+    "key_prerequisites": [
+      "info.cont.gaussian_max_ent"
+    ],
+    "label": "Entropy power inequality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.gaussian_max_ent"
+    ],
+    "subdomain": "info.continuous"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.rate_distortion",
+    "key_prerequisites": [
+      "info.src.shannon_source",
+      "info.chan.capacity_def"
+    ],
+    "label": "Lossy compression and the rate-distortion function",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source",
+      "info.chan.capacity_def"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.rd_binary_gaussian",
+    "key_prerequisites": [
+      "info.adv.rate_distortion",
+      "info.cont.gaussian_max_ent"
+    ],
+    "label": "Binary and Gaussian rate-distortion curves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.adv.rate_distortion",
+      "info.cont.gaussian_max_ent"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.blahut_arimoto",
+    "key_prerequisites": [
+      "info.adv.rate_distortion",
+      "optim.alternating_direction"
+    ],
+    "label": "Blahut-Arimoto alternating optimization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.adv.rate_distortion",
+      "optim.alternating_direction"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.fisher_debruijn",
+    "key_prerequisites": [
+      "info.cont.epi",
+      "stat.adv.variance"
+    ],
+    "label": "Fisher information and de Bruijn's identity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.cont.epi",
+      "stat.adv.variance"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.max_entropy_dist",
+    "key_prerequisites": [
+      "info.meas.kl_gibbs",
+      "optim.equality_lagrange"
+    ],
+    "label": "Maximum-entropy distributions under moment constraints",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.meas.kl_gibbs",
+      "optim.equality_lagrange"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.method_of_types",
+    "key_prerequisites": [
+      "info.src.typical_sets",
+      "discrete.combinatorics.combinations"
+    ],
+    "label": "Method of types and empirical distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.typical_sets",
+      "discrete.combinatorics.combinations"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.sanov_theorem",
+    "key_prerequisites": [
+      "info.adv.method_of_types"
+    ],
+    "label": "Sanov's theorem and large-deviation exponents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.adv.method_of_types"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.mac_capacity",
+    "key_prerequisites": [
+      "info.chan.coding_achievability"
+    ],
+    "label": "Multiple-access channel capacity region",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.chan.coding_achievability"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.slepian_wolf",
+    "key_prerequisites": [
+      "info.src.shannon_source",
+      "info.adv.mac_capacity"
+    ],
+    "label": "Distributed source coding and Slepian-Wolf theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.src.shannon_source",
+      "info.adv.mac_capacity"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
+    "domain": "information_theory",
+    "grading_type": "numeric",
+    "id": "info.adv.broadcast_degraded",
+    "key_prerequisites": [
+      "info.adv.mac_capacity"
+    ],
+    "label": "Degraded broadcast channels and superposition coding",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "info.adv.mac_capacity"
+    ],
+    "subdomain": "info.advanced"
+  },
+  {
     "domain": "linear_algebra",
     "grading_type": "numeric",
     "id": "linalg.vector.concept",

@@ -14118,5 +14118,205 @@
   {
     "concept_id": "games.mech.budget_balance_ms",
     "source": "authored/games.mech.budget_balance_ms.md"
+  },
+  {
+    "concept_id": "info.meas.joint_conditional",
+    "source": "authored/info.meas.joint_conditional.md"
+  },
+  {
+    "concept_id": "info.meas.chain_rules",
+    "source": "authored/info.meas.chain_rules.md"
+  },
+  {
+    "concept_id": "info.meas.mutual_information",
+    "source": "authored/info.meas.mutual_information.md"
+  },
+  {
+    "concept_id": "info.meas.conditional_mi",
+    "source": "authored/info.meas.conditional_mi.md"
+  },
+  {
+    "concept_id": "info.meas.kl_gibbs",
+    "source": "authored/info.meas.kl_gibbs.md"
+  },
+  {
+    "concept_id": "info.meas.jensen_logsum",
+    "source": "authored/info.meas.jensen_logsum.md"
+  },
+  {
+    "concept_id": "info.meas.conditioning_reduces",
+    "source": "authored/info.meas.conditioning_reduces.md"
+  },
+  {
+    "concept_id": "info.meas.data_processing",
+    "source": "authored/info.meas.data_processing.md"
+  },
+  {
+    "concept_id": "info.meas.fano_inequality",
+    "source": "authored/info.meas.fano_inequality.md"
+  },
+  {
+    "concept_id": "info.meas.entropy_rate",
+    "source": "authored/info.meas.entropy_rate.md"
+  },
+  {
+    "concept_id": "info.src.aep",
+    "source": "authored/info.src.aep.md"
+  },
+  {
+    "concept_id": "info.src.typical_sets",
+    "source": "authored/info.src.typical_sets.md"
+  },
+  {
+    "concept_id": "info.src.prefix_codes",
+    "source": "authored/info.src.prefix_codes.md"
+  },
+  {
+    "concept_id": "info.src.kraft_mcmillan",
+    "source": "authored/info.src.kraft_mcmillan.md"
+  },
+  {
+    "concept_id": "info.src.shannon_source",
+    "source": "authored/info.src.shannon_source.md"
+  },
+  {
+    "concept_id": "info.src.huffman_optimality",
+    "source": "authored/info.src.huffman_optimality.md"
+  },
+  {
+    "concept_id": "info.src.shannon_fano_elias",
+    "source": "authored/info.src.shannon_fano_elias.md"
+  },
+  {
+    "concept_id": "info.src.lempel_ziv",
+    "source": "authored/info.src.lempel_ziv.md"
+  },
+  {
+    "concept_id": "info.src.universal_redundancy",
+    "source": "authored/info.src.universal_redundancy.md"
+  },
+  {
+    "concept_id": "info.src.shannon_source_markov",
+    "source": "authored/info.src.shannon_source_markov.md"
+  },
+  {
+    "concept_id": "info.chan.dmc",
+    "source": "authored/info.chan.dmc.md"
+  },
+  {
+    "concept_id": "info.chan.bsc_bec",
+    "source": "authored/info.chan.bsc_bec.md"
+  },
+  {
+    "concept_id": "info.chan.capacity_def",
+    "source": "authored/info.chan.capacity_def.md"
+  },
+  {
+    "concept_id": "info.chan.symmetric_channels",
+    "source": "authored/info.chan.symmetric_channels.md"
+  },
+  {
+    "concept_id": "info.chan.joint_typicality",
+    "source": "authored/info.chan.joint_typicality.md"
+  },
+  {
+    "concept_id": "info.chan.coding_achievability",
+    "source": "authored/info.chan.coding_achievability.md"
+  },
+  {
+    "concept_id": "info.chan.coding_converse",
+    "source": "authored/info.chan.coding_converse.md"
+  },
+  {
+    "concept_id": "info.chan.feedback_capacity",
+    "source": "authored/info.chan.feedback_capacity.md"
+  },
+  {
+    "concept_id": "info.chan.source_channel_sep",
+    "source": "authored/info.chan.source_channel_sep.md"
+  },
+  {
+    "concept_id": "info.chan.error_exponents",
+    "source": "authored/info.chan.error_exponents.md"
+  },
+  {
+    "concept_id": "info.cont.differential_entropy",
+    "source": "authored/info.cont.differential_entropy.md"
+  },
+  {
+    "concept_id": "info.cont.gaussian_max_ent",
+    "source": "authored/info.cont.gaussian_max_ent.md"
+  },
+  {
+    "concept_id": "info.cont.quantization_ent",
+    "source": "authored/info.cont.quantization_ent.md"
+  },
+  {
+    "concept_id": "info.cont.awgn_channel",
+    "source": "authored/info.cont.awgn_channel.md"
+  },
+  {
+    "concept_id": "info.cont.shannon_hartley",
+    "source": "authored/info.cont.shannon_hartley.md"
+  },
+  {
+    "concept_id": "info.cont.power_bandwidth",
+    "source": "authored/info.cont.power_bandwidth.md"
+  },
+  {
+    "concept_id": "info.cont.parallel_gaussian",
+    "source": "authored/info.cont.parallel_gaussian.md"
+  },
+  {
+    "concept_id": "info.cont.colored_gaussian",
+    "source": "authored/info.cont.colored_gaussian.md"
+  },
+  {
+    "concept_id": "info.cont.mimo_capacity",
+    "source": "authored/info.cont.mimo_capacity.md"
+  },
+  {
+    "concept_id": "info.cont.epi",
+    "source": "authored/info.cont.epi.md"
+  },
+  {
+    "concept_id": "info.adv.rate_distortion",
+    "source": "authored/info.adv.rate_distortion.md"
+  },
+  {
+    "concept_id": "info.adv.rd_binary_gaussian",
+    "source": "authored/info.adv.rd_binary_gaussian.md"
+  },
+  {
+    "concept_id": "info.adv.blahut_arimoto",
+    "source": "authored/info.adv.blahut_arimoto.md"
+  },
+  {
+    "concept_id": "info.adv.fisher_debruijn",
+    "source": "authored/info.adv.fisher_debruijn.md"
+  },
+  {
+    "concept_id": "info.adv.max_entropy_dist",
+    "source": "authored/info.adv.max_entropy_dist.md"
+  },
+  {
+    "concept_id": "info.adv.method_of_types",
+    "source": "authored/info.adv.method_of_types.md"
+  },
+  {
+    "concept_id": "info.adv.sanov_theorem",
+    "source": "authored/info.adv.sanov_theorem.md"
+  },
+  {
+    "concept_id": "info.adv.mac_capacity",
+    "source": "authored/info.adv.mac_capacity.md"
+  },
+  {
+    "concept_id": "info.adv.slepian_wolf",
+    "source": "authored/info.adv.slepian_wolf.md"
+  },
+  {
+    "concept_id": "info.adv.broadcast_degraded",
+    "source": "authored/info.adv.broadcast_degraded.md"
   }
 ]

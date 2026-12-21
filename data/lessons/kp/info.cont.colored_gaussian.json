@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Colored Gaussian noise and spectral water-filling: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Colored Gaussian noise and spectral water-filling",
+      "Identify the variables, constraints and hypotheses in Colored Gaussian noise and spectral water-filling",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Colored Gaussian noise and spectral water-filling: core result",
+    "subgoals": [
+      "Explain the central statement for Colored Gaussian noise and spectral water-filling in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Colored Gaussian noise and spectral water-filling: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Colored Gaussian noise and spectral water-filling",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

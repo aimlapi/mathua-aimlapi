@@ -12,20 +12,20 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3530 |
-| Total units | 223 |
+| Total concepts | 3580 |
+| Total units | 231 |
 | Minimum unit size | 1 |
-| Median unit size | 11 |
+| Median unit size | 10 |
 | Maximum unit size | 82 |
-| Singleton units | 27 |
-| Units with <= 3 concepts | 51 |
+| Singleton units | 29 |
+| Units with <= 3 concepts | 54 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 821 |
+| Cross-unit prerequisite edges (derived) | 850 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 223 assessments cover the corpus, and the
-median is one assessment per 11 concepts. That is the frequency question this report
+If the learner is assessed once per unit, then 231 assessments cover the corpus, and the
+median is one assessment per 10 concepts. That is the frequency question this report
 exists to make concrete.
 
 ## Proposed units
@@ -145,6 +145,14 @@ exists to make concrete.
 | `graph_theory.b6` | graph_theory | 6 | 28 | 6 | 18–20 |
 | `graph_theory.b7` | graph_theory | 7 | 59 | 7 | 21–23 |
 | `graph_theory.b8` | graph_theory | 8 | 21 | 6 | 24–26 |
+| `information_theory.b6` | information_theory | 6 | 1 | 1 | 20–20 |
+| `information_theory.b7` | information_theory | 7 | 9 | 3 | 21–23 |
+| `information_theory.b8` | information_theory | 8 | 8 | 4 | 24–26 |
+| `information_theory.b9` | information_theory | 9 | 12 | 3 | 27–29 |
+| `information_theory.b10` | information_theory | 10 | 1 | 1 | 30–30 |
+| `information_theory.b12` | information_theory | 12 | 8 | 4 | 36–38 |
+| `information_theory.b13` | information_theory | 13 | 8 | 2 | 39–41 |
+| `information_theory.b14` | information_theory | 14 | 3 | 2 | 43–44 |
 | `linear_algebra.b0` | linear_algebra | 0 | 1 | 1 | 2–2 |
 | `linear_algebra.b1` | linear_algebra | 1 | 6 | 2 | 3–5 |
 | `linear_algebra.b2` | linear_algebra | 2 | 2 | 2 | 6–8 |
@@ -269,19 +277,19 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 306 | 8 | 56 | 39 | 80 | 34 | 0 |
-| 3 | 223 | 11 | 82 | 27 | 51 | 53 | 0 |
-| 4 | 178 | 14 | 86 | 16 | 37 | 56 | 0 |
-| 5 | 148 | 17 | 104 | 8 | 23 | 54 | 0 |
-| 6 | 134 | 20 | 130 | 9 | 21 | 54 | 0 |
-| 8 | 110 | 23 | 117 | 9 | 19 | 53 | 0 |
-| 10 | 90 | 26 | 145 | 4 | 11 | 46 | 0 |
-| 12 | 87 | 35 | 191 | 2 | 9 | 53 | 0 |
-| 15 | 74 | 40 | 172 | 1 | 3 | 44 | 0 |
-| 20 | 62 | 49 | 145 | 1 | 6 | 42 | 0 |
-| 45 | 46 | 120 | 172 | 0 | 1 | 35 | 0 |
+| 2 | 317 | 8 | 56 | 41 | 84 | 34 | 0 |
+| 3 | 231 | 10 | 82 | 29 | 54 | 53 | 0 |
+| 4 | 184 | 13 | 86 | 17 | 38 | 56 | 0 |
+| 5 | 153 | 17 | 104 | 9 | 24 | 54 | 0 |
+| 6 | 139 | 19 | 130 | 10 | 23 | 54 | 0 |
+| 8 | 114 | 21 | 117 | 9 | 19 | 53 | 0 |
+| 10 | 93 | 26 | 145 | 4 | 11 | 47 | 0 |
+| 12 | 90 | 34 | 191 | 2 | 9 | 53 | 0 |
+| 15 | 76 | 38 | 172 | 1 | 3 | 45 | 0 |
+| 20 | 64 | 48 | 145 | 1 | 6 | 43 | 0 |
+| 45 | 47 | 88 | 172 | 0 | 1 | 36 | 0 |
 
-**No width is clean.** Small widths fragment, at 3 there are 27 singleton units, which is a
+**No width is clean.** Small widths fragment, at 3 there are 29 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
 units too large to assess: at 45 the partition is just the 17 domains themselves, whose
 largest is 128 concepts. The usable widths trade fragmentation against size rather than
@@ -296,7 +304,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**294 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**299 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -476,209 +484,215 @@ Unresolvable subdomains:
 `graph_theory.planarity`
 
 `graph_theory.spectral`
+`info.advanced`
+`info.channel_capacity`
+`info.continuous`
+
+`info.measures`
+`info.source_coding`
 `linear_algebra.decompositions`
 `linear_algebra.determinants`
-`linear_algebra.eigenvalues`
 
+`linear_algebra.eigenvalues`
 `linear_algebra.functional`
 `linear_algebra.inner_product`
 `linear_algebra.iterative`
-`linear_algebra.matrices`
 
+`linear_algebra.matrices`
 `linear_algebra.multilinear`
 `linear_algebra.stability`
 `linear_algebra.systems`
-`linear_algebra.transformations`
 
+`linear_algebra.transformations`
 `linear_algebra.vectors`
 `logic.computability_types`
 `logic.first_order`
-`logic.model_theory`
 
+`logic.model_theory`
 `logic.proof_theory`
 `logic.set_theory`
 `machine_learning.causal`
-`machine_learning.classification`
 
+`machine_learning.classification`
 `machine_learning.data`
 `machine_learning.evaluation`
 `machine_learning.kernels`
-`machine_learning.learning_theory`
 
+`machine_learning.learning_theory`
 `machine_learning.neural_networks`
 `machine_learning.nlp`
 `machine_learning.probabilistic`
-`machine_learning.regression`
 
+`machine_learning.regression`
 `machine_learning.reinforcement`
 `machine_learning.robustness`
 `machine_learning.trees`
-`machine_learning.unsupervised`
 
+`machine_learning.unsupervised`
 `mech.conservation`
 `mech.kinematics`
 `mech.newtonian`
-`mech.oscillations_analytical`
 
+`mech.oscillations_analytical`
 `mech.rotation_gravity`
 `number_theory.additive`
 `number_theory.advanced`
-`number_theory.analytic`
 
+`number_theory.analytic`
 `number_theory.applications`
 `number_theory.basics`
 `number_theory.computational`
-`number_theory.diophantine`
 
+`number_theory.diophantine`
 `numerical_analysis.errors`
 `numerical_analysis.fourier`
 `numerical_analysis.integration`
-`numerical_analysis.pde`
 
+`numerical_analysis.pde`
 `numerical_analysis.roots`
 `numerical_analysis.sparse`
 `numerical_analysis.stochastic`
-`optimization.adaptive`
 
+`optimization.adaptive`
 `optimization.advanced`
 `optimization.conic_apps`
 `optimization.constrained`
-`optimization.control`
 
+`optimization.control`
 `optimization.convex`
 `optimization.decomposition`
 `optimization.discrete`
-`optimization.foundations`
 
+`optimization.foundations`
 `optimization.large_scale`
 `optimization.learning`
 `optimization.mip`
-`optimization.multiobjective`
 
+`optimization.multiobjective`
 `optimization.nonsmooth`
 `optimization.numerical`
 `optimization.saddle`
-`optimization.stochastic`
 
+`optimization.stochastic`
 `optimization.structured`
 `optimization.unconstrained`
 `optimization.variance_reduced`
-`prealgebra.decimals`
 
+`prealgebra.decimals`
 `prealgebra.equations`
 `prealgebra.exponents`
 `prealgebra.inequalities`
-`prealgebra.measurement`
 
+`prealgebra.measurement`
 `prealgebra.negatives`
 `prealgebra.percentages`
 `prealgebra.ratios`
-`prealgebra.variables`
 
+`prealgebra.variables`
 `precalculus.analytic`
 `precalculus.conics`
 `precalculus.discrete`
-`precalculus.exponential`
 
+`precalculus.exponential`
 `precalculus.functions`
 `precalculus.parametric`
 `precalculus.polar`
-`precalculus.polynomials`
 
+`precalculus.polynomials`
 `precalculus.rational`
 `precalculus.sequences`
 `precalculus.systems`
-`precalculus.trig`
 
+`precalculus.trig`
 `precalculus.vectors`
 `probability_theory.characteristic`
 `probability_theory.combinatorial`
-`probability_theory.concentration`
 
+`probability_theory.concentration`
 `probability_theory.convergence`
 `probability_theory.distributions`
 `probability_theory.foundations`
-`probability_theory.information`
 
+`probability_theory.information`
 `probability_theory.joint`
 `probability_theory.joint_distributions`
 `probability_theory.limits`
-`probability_theory.moments`
 
+`probability_theory.moments`
 `probability_theory.multivariate`
 `probability_theory.processes`
 `probability_theory.random_variables`
-`probability_theory.reliability`
 
+`probability_theory.reliability`
 `probability_theory.statistics`
 `probability_theory.stochastic_calculus`
 `qm.formalism_3d`
-`qm.foundations`
 
+`qm.foundations`
 `qm.one_d`
 `qm.spin_approx`
 `qm.waves_optics`
-`real_analysis.deriv`
 
+`real_analysis.deriv`
 `real_analysis.limit`
 `real_analysis.measure`
 `real_analysis.metric`
-`real_analysis.order`
 
+`real_analysis.order`
 `real_analysis.seq`
 `statistics.advanced`
 `statistics.central_tendency`
-`statistics.data_collection`
 
+`statistics.data_collection`
 `statistics.data_representation`
 `statistics.distributions`
 `statistics.inference`
-`statistics.probability`
 
+`statistics.probability`
 `statistics.regression`
 `statistics.spread`
 `thermo.entropy_engines`
-`thermo.kinetic_ensembles`
 
+`thermo.kinetic_ensembles`
 `thermo.laws`
 `thermo.potentials`
 `thermo.quantum_stat`
-`topology.algebraic`
 
+`topology.algebraic`
 `topology.basics`
 `topology.compact`
 `topology.connected`
-`topology.constructions`
 
+`topology.constructions`
 `topology.covering`
 `topology.differential`
 `topology.dimension`
-`topology.geometric`
 
+`topology.geometric`
 `topology.homological`
 `topology.invariants`
 `topology.knot`
-`topology.manifolds`
 
+`topology.manifolds`
 `topology.metrization`
 `topology.separation`
 `topology.surfaces`
-`trigonometry.advanced`
 
+`trigonometry.advanced`
 `trigonometry.equations`
 `trigonometry.functions`
 `trigonometry.graphs`
-`trigonometry.hyperbolic`
 
+`trigonometry.hyperbolic`
 `trigonometry.identities`
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3530
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3580
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
 
-- **anomaly** `singleton_units`: 27 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
+- **anomaly** `singleton_units`: 29 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
 
 ## Not decided here
 

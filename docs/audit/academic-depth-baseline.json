@@ -261,6 +261,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "information_theory",
+      "generator": "informationtheory",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 511,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "linear_algebra",
       "generator": "linalg",
@@ -457,52 +470,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3530,
-    "domains": 35,
-    "knowledge_points": 10590,
-    "lessons_mapped": 3530
+    "concepts": 3580,
+    "domains": 36,
+    "knowledge_points": 10740,
+    "lessons_mapped": 3580
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 2918
+      "not_applicable": 2968
     },
     "definition": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "derivations": {
-      "adequate": 2558,
+      "adequate": 2608,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "misconceptions": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "notation": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "practice": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "prerequisites": {
-      "adequate": 3530
+      "adequate": 3580
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 2918
+      "not_applicable": 2968
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 2918
+      "not_applicable": 2968
     },
     "worked_examples": {
-      "adequate": 3530
+      "adequate": 3580
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -518,7 +531,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3530
+    "strong": 3580
   },
   "weak_examples": []
 }

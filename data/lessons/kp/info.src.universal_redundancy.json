@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Universal source coding and minimax redundancy: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Universal source coding and minimax redundancy",
+      "Identify the variables, constraints and hypotheses in Universal source coding and minimax redundancy",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Universal source coding and minimax redundancy: core result",
+    "subgoals": [
+      "Explain the central statement for Universal source coding and minimax redundancy in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Universal source coding and minimax redundancy: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Universal source coding and minimax redundancy",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

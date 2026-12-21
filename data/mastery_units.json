@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3530,
-  "unit_count": 223,
+  "concept_count": 3580,
+  "unit_count": 231,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -3748,6 +3748,180 @@
         "graph.tutte"
       ],
       "concept_count": 21
+    },
+    {
+      "id": "information_theory.b6",
+      "title": "Information Theory · Stage 7",
+      "domain": "information_theory",
+      "band": 6,
+      "depth_min": 20,
+      "depth_max": 20,
+      "subdomains": [
+        "info.measures"
+      ],
+      "concept_ids": [
+        "info.meas.joint_conditional"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "information_theory.b7",
+      "title": "Information Theory · Stage 8",
+      "domain": "information_theory",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "info.channel_capacity",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.chan.bsc_bec",
+        "info.chan.dmc",
+        "info.meas.chain_rules",
+        "info.meas.conditional_mi",
+        "info.meas.data_processing",
+        "info.meas.entropy_rate",
+        "info.meas.kl_gibbs",
+        "info.meas.mutual_information",
+        "info.src.aep"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "information_theory.b8",
+      "title": "Information Theory · Stage 9",
+      "domain": "information_theory",
+      "band": 8,
+      "depth_min": 24,
+      "depth_max": 26,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.adv.method_of_types",
+        "info.adv.sanov_theorem",
+        "info.chan.coding_achievability",
+        "info.chan.joint_typicality",
+        "info.meas.fano_inequality",
+        "info.src.kraft_mcmillan",
+        "info.src.prefix_codes",
+        "info.src.typical_sets"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b9",
+      "title": "Information Theory · Stage 10",
+      "domain": "information_theory",
+      "band": 9,
+      "depth_min": 27,
+      "depth_max": 29,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.adv.broadcast_degraded",
+        "info.adv.mac_capacity",
+        "info.adv.slepian_wolf",
+        "info.chan.coding_converse",
+        "info.chan.error_exponents",
+        "info.chan.feedback_capacity",
+        "info.chan.source_channel_sep",
+        "info.src.huffman_optimality",
+        "info.src.lempel_ziv",
+        "info.src.shannon_fano_elias",
+        "info.src.shannon_source",
+        "info.src.shannon_source_markov"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "information_theory.b10",
+      "title": "Information Theory · Stage 11",
+      "domain": "information_theory",
+      "band": 10,
+      "depth_min": 30,
+      "depth_max": 30,
+      "subdomains": [
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.src.universal_redundancy"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "information_theory.b12",
+      "title": "Information Theory · Stage 13",
+      "domain": "information_theory",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures"
+      ],
+      "concept_ids": [
+        "info.adv.rate_distortion",
+        "info.chan.capacity_def",
+        "info.chan.symmetric_channels",
+        "info.cont.differential_entropy",
+        "info.cont.gaussian_max_ent",
+        "info.cont.quantization_ent",
+        "info.meas.conditioning_reduces",
+        "info.meas.jensen_logsum"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b13",
+      "title": "Information Theory · Stage 14",
+      "domain": "information_theory",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "info.advanced",
+        "info.continuous"
+      ],
+      "concept_ids": [
+        "info.adv.fisher_debruijn",
+        "info.adv.max_entropy_dist",
+        "info.adv.rd_binary_gaussian",
+        "info.cont.awgn_channel",
+        "info.cont.colored_gaussian",
+        "info.cont.epi",
+        "info.cont.mimo_capacity",
+        "info.cont.parallel_gaussian"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b14",
+      "title": "Information Theory · Stage 15",
+      "domain": "information_theory",
+      "band": 14,
+      "depth_min": 43,
+      "depth_max": 44,
+      "subdomains": [
+        "info.advanced",
+        "info.continuous"
+      ],
+      "concept_ids": [
+        "info.adv.blahut_arimoto",
+        "info.cont.power_bandwidth",
+        "info.cont.shannon_hartley"
+      ],
+      "concept_count": 3
     },
     {
       "id": "linear_algebra.b0",
