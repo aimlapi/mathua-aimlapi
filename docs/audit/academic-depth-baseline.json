@@ -365,6 +365,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "quantum_mechanics",
+      "generator": "quantummechanics",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 516,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "real_analysis",
       "generator": "realanalysis",
@@ -431,52 +444,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3430,
-    "domains": 33,
-    "knowledge_points": 10290,
-    "lessons_mapped": 3430
+    "concepts": 3480,
+    "domains": 34,
+    "knowledge_points": 10440,
+    "lessons_mapped": 3480
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 2818
+      "not_applicable": 2868
     },
     "definition": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "derivations": {
-      "adequate": 2458,
+      "adequate": 2508,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "misconceptions": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "notation": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "practice": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "prerequisites": {
-      "adequate": 3430
+      "adequate": 3480
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 2818
+      "not_applicable": 2868
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 2818
+      "not_applicable": 2868
     },
     "worked_examples": {
-      "adequate": 3430
+      "adequate": 3480
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -492,7 +505,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3430
+    "strong": 3480
   },
   "weak_examples": []
 }

@@ -1,8 +1,8 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3430,
-  "connectionCount": 4823,
-  "domainCount": 33,
+  "conceptCount": 3480,
+  "connectionCount": 4916,
+  "domainCount": 34,
   "domainCounts": {
     "abstract_algebra": 120,
     "algebra": 171,
@@ -32,6 +32,7 @@
     "prealgebra": 120,
     "precalculus": 120,
     "probability_theory": 120,
+    "quantum_mechanics": 50,
     "real_analysis": 120,
     "statistics": 120,
     "thermodynamics_statmech": 50,

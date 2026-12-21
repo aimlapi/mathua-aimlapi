@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,430 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 33 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 39 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,430 / 3,430 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,430 entries across 3,430 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,480 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 34 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 40 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,480 / 3,480 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,480 entries across 3,480 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,430 files, 10,290 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,430 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,480 files, 10,440 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,480 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 32 of 32 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 33 of 33 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -436,7 +436,7 @@ Wave 18 is complete. It adds 50 concepts in `electromagnetism`, course `em` with
 
 Wave 19 is complete. It adds 50 concepts in `thermodynamics_statmech`, course `thermo` with 16 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/thermostatmech` across 29 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 19 as delivered and `docs/expansion-waves/wave-19-review.md` records the wave review.
 
-- [ ] **Task 4.4 — Wave 20: Waves, Optics & Quantum Mechanics (`quantum_mechanics`, course `qm`, +50 concepts)**
+- [x] **Task 4.4 — Wave 20: Waves, Optics & Quantum Mechanics (`quantum_mechanics`, course `qm`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `qm.waves_optics` — traveling and standing waves, superposition and beats, Doppler effect,
        group vs phase velocity, geometric optics (Snell, mirrors, thin lenses), interference
@@ -456,6 +456,10 @@ Wave 19 is complete. It adds 50 concepts in `thermodynamics_statmech`, course `t
        entanglement/Bell inequalities
   - **Prerequisites:** `linear_algebra`, `complex_numbers`, `differential_equations`,
     `electromagnetism`, `thermodynamics_statmech`.
+
+#### Wave 20 completion record (2026-12-21)
+
+Wave 20 is complete. It adds 50 concepts in `quantum_mechanics`, course `qm` with 17 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/quantummechanics` across 28 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 20 as delivered and `docs/expansion-waves/wave-20-review.md` records the wave review.
 
 ---
 

@@ -13718,5 +13718,205 @@
   {
     "concept_id": "thermo.qstat.ising_mean_field",
     "source": "authored/thermo.qstat.ising_mean_field.md"
+  },
+  {
+    "concept_id": "qm.wave.traveling_waves",
+    "source": "authored/qm.wave.traveling_waves.md"
+  },
+  {
+    "concept_id": "qm.wave.standing_waves",
+    "source": "authored/qm.wave.standing_waves.md"
+  },
+  {
+    "concept_id": "qm.wave.superposition_beats",
+    "source": "authored/qm.wave.superposition_beats.md"
+  },
+  {
+    "concept_id": "qm.wave.doppler_effect",
+    "source": "authored/qm.wave.doppler_effect.md"
+  },
+  {
+    "concept_id": "qm.wave.phase_group_velocity",
+    "source": "authored/qm.wave.phase_group_velocity.md"
+  },
+  {
+    "concept_id": "qm.wave.geometric_optics",
+    "source": "authored/qm.wave.geometric_optics.md"
+  },
+  {
+    "concept_id": "qm.wave.double_slit",
+    "source": "authored/qm.wave.double_slit.md"
+  },
+  {
+    "concept_id": "qm.wave.thin_films",
+    "source": "authored/qm.wave.thin_films.md"
+  },
+  {
+    "concept_id": "qm.wave.fraunhofer_diffraction",
+    "source": "authored/qm.wave.fraunhofer_diffraction.md"
+  },
+  {
+    "concept_id": "qm.wave.rayleigh_resolution",
+    "source": "authored/qm.wave.rayleigh_resolution.md"
+  },
+  {
+    "concept_id": "qm.found.photoelectric",
+    "source": "authored/qm.found.photoelectric.md"
+  },
+  {
+    "concept_id": "qm.found.compton_scattering",
+    "source": "authored/qm.found.compton_scattering.md"
+  },
+  {
+    "concept_id": "qm.found.de_broglie",
+    "source": "authored/qm.found.de_broglie.md"
+  },
+  {
+    "concept_id": "qm.found.wave_packets",
+    "source": "authored/qm.found.wave_packets.md"
+  },
+  {
+    "concept_id": "qm.found.heisenberg_uncertainty",
+    "source": "authored/qm.found.heisenberg_uncertainty.md"
+  },
+  {
+    "concept_id": "qm.found.born_rule",
+    "source": "authored/qm.found.born_rule.md"
+  },
+  {
+    "concept_id": "qm.found.tdse",
+    "source": "authored/qm.found.tdse.md"
+  },
+  {
+    "concept_id": "qm.found.tise_stationary",
+    "source": "authored/qm.found.tise_stationary.md"
+  },
+  {
+    "concept_id": "qm.found.probability_current",
+    "source": "authored/qm.found.probability_current.md"
+  },
+  {
+    "concept_id": "qm.found.ehrenfest",
+    "source": "authored/qm.found.ehrenfest.md"
+  },
+  {
+    "concept_id": "qm.oned.infinite_well",
+    "source": "authored/qm.oned.infinite_well.md"
+  },
+  {
+    "concept_id": "qm.oned.finite_well",
+    "source": "authored/qm.oned.finite_well.md"
+  },
+  {
+    "concept_id": "qm.oned.step_potential",
+    "source": "authored/qm.oned.step_potential.md"
+  },
+  {
+    "concept_id": "qm.oned.tunneling",
+    "source": "authored/qm.oned.tunneling.md"
+  },
+  {
+    "concept_id": "qm.oned.delta_potential",
+    "source": "authored/qm.oned.delta_potential.md"
+  },
+  {
+    "concept_id": "qm.oned.qho_analytic",
+    "source": "authored/qm.oned.qho_analytic.md"
+  },
+  {
+    "concept_id": "qm.oned.qho_ladder",
+    "source": "authored/qm.oned.qho_ladder.md"
+  },
+  {
+    "concept_id": "qm.oned.coherent_states",
+    "source": "authored/qm.oned.coherent_states.md"
+  },
+  {
+    "concept_id": "qm.oned.scattering_matrix",
+    "source": "authored/qm.oned.scattering_matrix.md"
+  },
+  {
+    "concept_id": "qm.oned.double_well",
+    "source": "authored/qm.oned.double_well.md"
+  },
+  {
+    "concept_id": "qm.form.dirac_braket",
+    "source": "authored/qm.form.dirac_braket.md"
+  },
+  {
+    "concept_id": "qm.form.hermitian_observables",
+    "source": "authored/qm.form.hermitian_observables.md"
+  },
+  {
+    "concept_id": "qm.form.commutators_uncertainty",
+    "source": "authored/qm.form.commutators_uncertainty.md"
+  },
+  {
+    "concept_id": "qm.form.time_evolution",
+    "source": "authored/qm.form.time_evolution.md"
+  },
+  {
+    "concept_id": "qm.form.orbital_angmom",
+    "source": "authored/qm.form.orbital_angmom.md"
+  },
+  {
+    "concept_id": "qm.form.spherical_harmonics",
+    "source": "authored/qm.form.spherical_harmonics.md"
+  },
+  {
+    "concept_id": "qm.form.central_potentials",
+    "source": "authored/qm.form.central_potentials.md"
+  },
+  {
+    "concept_id": "qm.form.hydrogen_spectrum",
+    "source": "authored/qm.form.hydrogen_spectrum.md"
+  },
+  {
+    "concept_id": "qm.form.hydrogen_wavefunctions",
+    "source": "authored/qm.form.hydrogen_wavefunctions.md"
+  },
+  {
+    "concept_id": "qm.form.landau_levels",
+    "source": "authored/qm.form.landau_levels.md"
+  },
+  {
+    "concept_id": "qm.spin.spin_pauli",
+    "source": "authored/qm.spin.spin_pauli.md"
+  },
+  {
+    "concept_id": "qm.spin.stern_gerlach",
+    "source": "authored/qm.spin.stern_gerlach.md"
+  },
+  {
+    "concept_id": "qm.spin.addition_angmom",
+    "source": "authored/qm.spin.addition_angmom.md"
+  },
+  {
+    "concept_id": "qm.spin.identical_particles",
+    "source": "authored/qm.spin.identical_particles.md"
+  },
+  {
+    "concept_id": "qm.spin.perturbation_nondeg",
+    "source": "authored/qm.spin.perturbation_nondeg.md"
+  },
+  {
+    "concept_id": "qm.spin.perturbation_deg",
+    "source": "authored/qm.spin.perturbation_deg.md"
+  },
+  {
+    "concept_id": "qm.spin.variational_principle",
+    "source": "authored/qm.spin.variational_principle.md"
+  },
+  {
+    "concept_id": "qm.spin.wkb_approximation",
+    "source": "authored/qm.spin.wkb_approximation.md"
+  },
+  {
+    "concept_id": "qm.spin.fermi_golden_rule",
+    "source": "authored/qm.spin.fermi_golden_rule.md"
+  },
+  {
+    "concept_id": "qm.spin.entanglement_bell",
+    "source": "authored/qm.spin.entanglement_bell.md"
   }
 ]

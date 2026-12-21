@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "quantum_mechanics": "quantummechanics",
     "thermodynamics_statmech": "thermostatmech",
     "electromagnetism": "electromagnetism",
     "classical_mechanics": "classicalmechanics",

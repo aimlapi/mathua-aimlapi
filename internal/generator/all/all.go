@@ -42,6 +42,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/prealgebra"
 	"github.com/chuma-beep/mathua/internal/generator/precalculus"
 	"github.com/chuma-beep/mathua/internal/generator/probability"
+	"github.com/chuma-beep/mathua/internal/generator/quantummechanics"
 	"github.com/chuma-beep/mathua/internal/generator/realanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/statistics"
 	"github.com/chuma-beep/mathua/internal/generator/thermostatmech"
@@ -85,6 +86,7 @@ func Register(reg *generator.Registry) {
 	classicalmechanics.Register(reg)
 	electromagnetism.Register(reg)
 	thermostatmech.Register(reg)
+	quantummechanics.Register(reg)
 	realanalysis.Register(reg)
 }
 

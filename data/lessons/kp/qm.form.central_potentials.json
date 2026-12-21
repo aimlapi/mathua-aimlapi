@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Radial Schrodinger equation in central potentials: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Radial Schrodinger equation in central potentials",
+      "Identify the variables, constraints and hypotheses in Radial Schrodinger equation in central potentials",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Radial Schrodinger equation in central potentials: core result",
+    "subgoals": [
+      "Explain the central statement for Radial Schrodinger equation in central potentials in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Radial Schrodinger equation in central potentials: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Radial Schrodinger equation in central potentials",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

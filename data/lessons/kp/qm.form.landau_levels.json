@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Charged particle in a magnetic field and Landau levels: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Charged particle in a magnetic field and Landau levels",
+      "Identify the variables, constraints and hypotheses in Charged particle in a magnetic field and Landau levels",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Charged particle in a magnetic field and Landau levels: core result",
+    "subgoals": [
+      "Explain the central statement for Charged particle in a magnetic field and Landau levels in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Charged particle in a magnetic field and Landau levels: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Charged particle in a magnetic field and Landau levels",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

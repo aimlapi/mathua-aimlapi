@@ -11,8 +11,8 @@
 [![License](https://img.shields.io/badge/license-MIT-c8a96e?style=flat-square)](LICENSE)
 [![Support](https://img.shields.io/badge/support-Myhappr-c8a96e?style=flat-square)](https://selar.com/showlove/wisddom)
 [![Sponsor](https://img.shields.io/badge/sponsor-GitHub-a8a0f0?style=flat-square)](https://github.com/sponsors/chuma-beep)
-[![Concepts](https://img.shields.io/badge/concepts-3430-a8a0f0?style=flat-square)](#content)
-[![Domains](https://img.shields.io/badge/domains-33-c8a96e?style=flat-square)](#content)
+[![Concepts](https://img.shields.io/badge/concepts-3480-a8a0f0?style=flat-square)](#content)
+[![Domains](https://img.shields.io/badge/domains-34-c8a96e?style=flat-square)](#content)
 
 <br>
 
@@ -22,7 +22,7 @@
 
 ---
 
-Mathua is a local-first adaptive math learning engine inspired by the mastery-gating philosophy of Math Academy. It guides a learner from arithmetic through university math through a checked prerequisite DAG of 3430 atomic concepts and 39 courses, never advancing until the evidence says the prerequisite is mastered. Knowledge is scaffolded into 10290 worked examples (3430 KP shard files × 3 subgoals each) with subgoal labels and 183 dual-coded diagrams. It runs as a Go backend serving a React + Next.js frontend, covering leagues, parent/teacher share links and graph visualisation. Transcripts export as CSV via the API.
+Mathua is a local-first adaptive math learning engine inspired by the mastery-gating philosophy of Math Academy. It guides a learner from arithmetic through university math through a checked prerequisite DAG of 3480 atomic concepts and 40 courses, never advancing until the evidence says the prerequisite is mastered. Knowledge is scaffolded into 10440 worked examples (3480 KP shard files × 3 subgoals each) with subgoal labels and 183 dual-coded diagrams. It runs as a Go backend serving a React + Next.js frontend, covering leagues, parent/teacher share links and graph visualisation. Transcripts export as CSV via the API.
 
 ---
 
@@ -91,7 +91,7 @@ One administrator can demote nobody, including themselves. Promote a second admi
 
 All math knowledge in Mathua is a directed acyclic graph. Each node is an atomic concept, something small enough to fail independently. Each edge is a prerequisite relationship.
 
-The graph contains **3430 concepts** across **33 domains** (3430 KP shard files × 3 = 10290 KPs). It is checked at build time for cycles and orphans (`scripts/validate_graph.go`), so the prerequisite relation is a DAG by construction, not by convention. The scheduler reads your progress and the graph structure to decide what to show next, it will never surface a concept whose prerequisites you have not mastered.
+The graph contains **3480 concepts** across **34 domains** (3480 KP shard files × 3 = 10440 KPs). It is checked at build time for cycles and orphans (`scripts/validate_graph.go`), so the prerequisite relation is a DAG by construction, not by convention. The scheduler reads your progress and the graph structure to decide what to show next, it will never surface a concept whose prerequisites you have not mastered.
 
 ### Mastery gating
 
@@ -165,7 +165,8 @@ Reviews are woven into normal sessions; every 50 XP a mastery-check quiz surface
 | Classical Mechanics | 50 |
 | Electromagnetism | 50 |
 | Thermodynamics & Statistical Mechanics | 50 |
-| **Total** | **3430** |
+| Waves, Optics & Quantum Mechanics | 50 |
+| **Total** | **3480** |
 
 ---
 
@@ -183,7 +184,7 @@ The five-layer architecture, UI, API, Core Engine, Grading, Storage, is fully do
 
 ## Courses and transcripts
 
-39 courses from 4th grade to university are wired through the DAG, including Calculus I/II, Linear Algebra, Discrete Math I/II, Probability & Statistics, Differential Equations, Abstract Algebra I/II, Topology and Machine Learning. Each course shows mastered/total, percent and an estimate of days remaining at your daily XP goal. Transcripts export as CSV via `GET /api/transcript?format=csv` and the read-only share link (Settings → Share) lets a parent or teacher follow along.
+40 courses from 4th grade to university are wired through the DAG, including Calculus I/II, Linear Algebra, Discrete Math I/II, Probability & Statistics, Differential Equations, Abstract Algebra I/II, Topology and Machine Learning. Each course shows mastered/total, percent and an estimate of days remaining at your daily XP goal. Transcripts export as CSV via `GET /api/transcript?format=csv` and the read-only share link (Settings → Share) lets a parent or teacher follow along.
 
 ## Contributing
 
@@ -203,7 +204,7 @@ go test ./...
 
 # Validate the concept graph (no cycles, no orphans)
 go run scripts/validate_graph.go
-python3 scripts/audit_lessons.py  # lessons + KP shards + diagrams + course targets (3430 files ×3 =10290 KPs)
+python3 scripts/audit_lessons.py  # lessons + KP shards + diagrams + course targets (3480 files ×3 =10440 KPs)
 python3 scripts/counts.py --check # docs counts match the data (run --write after a content wave)
 
 # Generator fuzz, 1000 local (make fuzz), 100 lightweight in CI (.github/workflows/ci.yml:27)

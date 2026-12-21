@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Quantum entanglement and Bell inequalities: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Quantum entanglement and Bell inequalities",
+      "Identify the variables, constraints and hypotheses in Quantum entanglement and Bell inequalities",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Quantum entanglement and Bell inequalities: core result",
+    "subgoals": [
+      "Explain the central statement for Quantum entanglement and Bell inequalities in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Quantum entanglement and Bell inequalities: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Quantum entanglement and Bell inequalities",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

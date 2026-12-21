@@ -24124,5 +24124,348 @@
       "thermo.kin.canonical_boltzmann",
       "thermo.pot.critical_points"
     ]
+  },
+  {
+    "id": "qm.wave.traveling_waves",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "qm.wave.standing_waves",
+    "encompasses": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "qm.wave.superposition_beats",
+    "encompasses": [
+      "qm.wave.traveling_waves"
+    ]
+  },
+  {
+    "id": "qm.wave.doppler_effect",
+    "encompasses": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "qm.wave.phase_group_velocity",
+    "encompasses": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ]
+  },
+  {
+    "id": "qm.wave.geometric_optics",
+    "encompasses": [
+      "em.wave.fresnel_reflection"
+    ]
+  },
+  {
+    "id": "qm.wave.double_slit",
+    "encompasses": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ]
+  },
+  {
+    "id": "qm.wave.thin_films",
+    "encompasses": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ]
+  },
+  {
+    "id": "qm.wave.fraunhofer_diffraction",
+    "encompasses": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "qm.wave.rayleigh_resolution",
+    "encompasses": [
+      "qm.wave.fraunhofer_diffraction"
+    ]
+  },
+  {
+    "id": "qm.found.photoelectric",
+    "encompasses": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "qm.found.compton_scattering",
+    "encompasses": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ]
+  },
+  {
+    "id": "qm.found.de_broglie",
+    "encompasses": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ]
+  },
+  {
+    "id": "qm.found.wave_packets",
+    "encompasses": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "qm.found.heisenberg_uncertainty",
+    "encompasses": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "qm.found.born_rule",
+    "encompasses": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ]
+  },
+  {
+    "id": "qm.found.tdse",
+    "encompasses": [
+      "qm.found.born_rule",
+      "ode.pde.heat",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "qm.found.tise_stationary",
+    "encompasses": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ]
+  },
+  {
+    "id": "qm.found.probability_current",
+    "encompasses": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "qm.found.ehrenfest",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ]
+  },
+  {
+    "id": "qm.oned.infinite_well",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ]
+  },
+  {
+    "id": "qm.oned.finite_well",
+    "encompasses": [
+      "qm.oned.infinite_well"
+    ]
+  },
+  {
+    "id": "qm.oned.step_potential",
+    "encompasses": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ]
+  },
+  {
+    "id": "qm.oned.tunneling",
+    "encompasses": [
+      "qm.oned.step_potential"
+    ]
+  },
+  {
+    "id": "qm.oned.delta_potential",
+    "encompasses": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ]
+  },
+  {
+    "id": "qm.oned.qho_analytic",
+    "encompasses": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ]
+  },
+  {
+    "id": "qm.oned.qho_ladder",
+    "encompasses": [
+      "qm.oned.qho_analytic"
+    ]
+  },
+  {
+    "id": "qm.oned.coherent_states",
+    "encompasses": [
+      "qm.oned.qho_ladder"
+    ]
+  },
+  {
+    "id": "qm.oned.scattering_matrix",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "qm.oned.double_well",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ]
+  },
+  {
+    "id": "qm.form.dirac_braket",
+    "encompasses": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ]
+  },
+  {
+    "id": "qm.form.hermitian_observables",
+    "encompasses": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "qm.form.commutators_uncertainty",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ]
+  },
+  {
+    "id": "qm.form.time_evolution",
+    "encompasses": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ]
+  },
+  {
+    "id": "qm.form.orbital_angmom",
+    "encompasses": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "qm.form.spherical_harmonics",
+    "encompasses": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ]
+  },
+  {
+    "id": "qm.form.central_potentials",
+    "encompasses": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ]
+  },
+  {
+    "id": "qm.form.hydrogen_spectrum",
+    "encompasses": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "qm.form.hydrogen_wavefunctions",
+    "encompasses": [
+      "qm.form.hydrogen_spectrum"
+    ]
+  },
+  {
+    "id": "qm.form.landau_levels",
+    "encompasses": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ]
+  },
+  {
+    "id": "qm.spin.spin_pauli",
+    "encompasses": [
+      "qm.form.orbital_angmom"
+    ]
+  },
+  {
+    "id": "qm.spin.stern_gerlach",
+    "encompasses": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ]
+  },
+  {
+    "id": "qm.spin.addition_angmom",
+    "encompasses": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ]
+  },
+  {
+    "id": "qm.spin.identical_particles",
+    "encompasses": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "qm.spin.perturbation_nondeg",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ]
+  },
+  {
+    "id": "qm.spin.perturbation_deg",
+    "encompasses": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ]
+  },
+  {
+    "id": "qm.spin.variational_principle",
+    "encompasses": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "qm.spin.wkb_approximation",
+    "encompasses": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ]
+  },
+  {
+    "id": "qm.spin.fermi_golden_rule",
+    "encompasses": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ]
+  },
+  {
+    "id": "qm.spin.entanglement_bell",
+    "encompasses": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ]
   }
 ]

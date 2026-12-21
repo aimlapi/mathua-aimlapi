@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3430,
-  "unit_count": 210,
+  "concept_count": 3480,
+  "unit_count": 219,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -5915,6 +5915,189 @@
         "prob.stoch.martingale_representation"
       ],
       "concept_count": 5
+    },
+    {
+      "id": "quantum_mechanics.b14",
+      "title": "Quantum Mechanics · Stage 15",
+      "domain": "quantum_mechanics",
+      "band": 14,
+      "depth_min": 43,
+      "depth_max": 44,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.doppler_effect",
+        "qm.wave.standing_waves",
+        "qm.wave.superposition_beats",
+        "qm.wave.traveling_waves"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "quantum_mechanics.b15",
+      "title": "Quantum Mechanics · Stage 16",
+      "domain": "quantum_mechanics",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 45,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.phase_group_velocity"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "quantum_mechanics.b16",
+      "title": "Quantum Mechanics · Stage 17",
+      "domain": "quantum_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "qm.waves_optics"
+      ],
+      "concept_ids": [
+        "qm.wave.double_slit",
+        "qm.wave.fraunhofer_diffraction",
+        "qm.wave.geometric_optics",
+        "qm.wave.rayleigh_resolution",
+        "qm.wave.thin_films"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "quantum_mechanics.b19",
+      "title": "Quantum Mechanics · Stage 20",
+      "domain": "quantum_mechanics",
+      "band": 19,
+      "depth_min": 58,
+      "depth_max": 59,
+      "subdomains": [
+        "qm.foundations"
+      ],
+      "concept_ids": [
+        "qm.found.compton_scattering",
+        "qm.found.photoelectric"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "quantum_mechanics.b20",
+      "title": "Quantum Mechanics · Stage 21",
+      "domain": "quantum_mechanics",
+      "band": 20,
+      "depth_min": 60,
+      "depth_max": 62,
+      "subdomains": [
+        "qm.foundations"
+      ],
+      "concept_ids": [
+        "qm.found.born_rule",
+        "qm.found.de_broglie",
+        "qm.found.heisenberg_uncertainty",
+        "qm.found.wave_packets"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "quantum_mechanics.b21",
+      "title": "Quantum Mechanics · Stage 22",
+      "domain": "quantum_mechanics",
+      "band": 21,
+      "depth_min": 63,
+      "depth_max": 65,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.foundations",
+        "qm.one_d"
+      ],
+      "concept_ids": [
+        "qm.form.dirac_braket",
+        "qm.found.ehrenfest",
+        "qm.found.probability_current",
+        "qm.found.tdse",
+        "qm.found.tise_stationary",
+        "qm.oned.infinite_well"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "quantum_mechanics.b22",
+      "title": "Quantum Mechanics · Stage 23",
+      "domain": "quantum_mechanics",
+      "band": 22,
+      "depth_min": 66,
+      "depth_max": 68,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.one_d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.commutators_uncertainty",
+        "qm.form.hermitian_observables",
+        "qm.form.landau_levels",
+        "qm.form.orbital_angmom",
+        "qm.form.time_evolution",
+        "qm.oned.coherent_states",
+        "qm.oned.delta_potential",
+        "qm.oned.finite_well",
+        "qm.oned.qho_analytic",
+        "qm.oned.qho_ladder",
+        "qm.oned.step_potential",
+        "qm.oned.tunneling",
+        "qm.spin.perturbation_nondeg",
+        "qm.spin.variational_principle"
+      ],
+      "concept_count": 14
+    },
+    {
+      "id": "quantum_mechanics.b23",
+      "title": "Quantum Mechanics · Stage 24",
+      "domain": "quantum_mechanics",
+      "band": 23,
+      "depth_min": 69,
+      "depth_max": 71,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.one_d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.central_potentials",
+        "qm.form.hydrogen_spectrum",
+        "qm.form.spherical_harmonics",
+        "qm.oned.double_well",
+        "qm.oned.scattering_matrix",
+        "qm.spin.addition_angmom",
+        "qm.spin.entanglement_bell",
+        "qm.spin.fermi_golden_rule",
+        "qm.spin.identical_particles",
+        "qm.spin.spin_pauli",
+        "qm.spin.stern_gerlach",
+        "qm.spin.wkb_approximation"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "quantum_mechanics.b24",
+      "title": "Quantum Mechanics · Stage 25",
+      "domain": "quantum_mechanics",
+      "band": 24,
+      "depth_min": 72,
+      "depth_max": 72,
+      "subdomains": [
+        "qm.formalism_3d",
+        "qm.spin_approx"
+      ],
+      "concept_ids": [
+        "qm.form.hydrogen_wavefunctions",
+        "qm.spin.perturbation_deg"
+      ],
+      "concept_count": 2
     },
     {
       "id": "real_analysis.b9",

@@ -3245,5 +3245,30 @@
       "thermo.qstat.debye_solids",
       "thermo.qstat.ising_mean_field"
     ]
+  },
+  {
+    "id": "qm",
+    "name": "Waves, Optics and Quantum Mechanics",
+    "grade": "university",
+    "description": "Mechanical and optical waves, interference and diffraction, quantum foundations, one-dimensional Schrodinger systems, Dirac formalism, hydrogen atom, spin and approximation methods.",
+    "targets": [
+      "qm.wave.doppler_effect",
+      "qm.wave.geometric_optics",
+      "qm.wave.thin_films",
+      "qm.wave.rayleigh_resolution",
+      "qm.found.ehrenfest",
+      "qm.oned.delta_potential",
+      "qm.oned.coherent_states",
+      "qm.oned.scattering_matrix",
+      "qm.oned.double_well",
+      "qm.form.hydrogen_wavefunctions",
+      "qm.form.landau_levels",
+      "qm.spin.identical_particles",
+      "qm.spin.perturbation_deg",
+      "qm.spin.variational_principle",
+      "qm.spin.wkb_approximation",
+      "qm.spin.fermi_golden_rule",
+      "qm.spin.entanglement_bell"
+    ]
   }
 ]

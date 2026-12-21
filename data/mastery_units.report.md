@@ -12,19 +12,19 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3430 |
-| Total units | 210 |
+| Total concepts | 3480 |
+| Total units | 219 |
 | Minimum unit size | 1 |
 | Median unit size | 11 |
 | Maximum unit size | 82 |
-| Singleton units | 26 |
-| Units with <= 3 concepts | 47 |
+| Singleton units | 27 |
+| Units with <= 3 concepts | 50 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 762 |
+| Cross-unit prerequisite edges (derived) | 808 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 210 assessments cover the corpus, and the
+If the learner is assessed once per unit, then 219 assessments cover the corpus, and the
 median is one assessment per 11 concepts. That is the frequency question this report
 exists to make concrete.
 
@@ -210,6 +210,15 @@ exists to make concrete.
 | `probability_theory.b5` | probability_theory | 5 | 48 | 13 | 15–17 |
 | `probability_theory.b6` | probability_theory | 6 | 12 | 5 | 18–20 |
 | `probability_theory.b7` | probability_theory | 7 | 5 | 1 | 21–23 |
+| `quantum_mechanics.b14` | quantum_mechanics | 14 | 4 | 1 | 43–44 |
+| `quantum_mechanics.b15` | quantum_mechanics | 15 | 1 | 1 | 45–45 |
+| `quantum_mechanics.b16` | quantum_mechanics | 16 | 5 | 1 | 48–50 |
+| `quantum_mechanics.b19` | quantum_mechanics | 19 | 2 | 1 | 58–59 |
+| `quantum_mechanics.b20` | quantum_mechanics | 20 | 4 | 1 | 60–62 |
+| `quantum_mechanics.b21` | quantum_mechanics | 21 | 6 | 3 | 63–65 |
+| `quantum_mechanics.b22` | quantum_mechanics | 22 | 14 | 3 | 66–68 |
+| `quantum_mechanics.b23` | quantum_mechanics | 23 | 12 | 3 | 69–71 |
+| `quantum_mechanics.b24` | quantum_mechanics | 24 | 2 | 2 | 72–72 |
 | `real_analysis.b9` | real_analysis | 9 | 7 | 3 | 27–29 |
 | `real_analysis.b10` | real_analysis | 10 | 40 | 5 | 30–32 |
 | `real_analysis.b11` | real_analysis | 11 | 32 | 6 | 33–35 |
@@ -256,19 +265,19 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 288 | 9 | 56 | 38 | 72 | 34 | 0 |
-| 3 | 210 | 11 | 82 | 26 | 47 | 53 | 0 |
-| 4 | 166 | 15 | 86 | 15 | 33 | 56 | 0 |
-| 5 | 138 | 18 | 104 | 8 | 20 | 53 | 0 |
-| 6 | 126 | 20 | 130 | 9 | 19 | 52 | 0 |
-| 8 | 103 | 24 | 117 | 9 | 18 | 51 | 0 |
-| 10 | 84 | 26 | 145 | 4 | 11 | 44 | 0 |
-| 12 | 81 | 38 | 191 | 2 | 8 | 51 | 0 |
-| 15 | 69 | 43 | 172 | 1 | 3 | 42 | 0 |
-| 20 | 59 | 49 | 145 | 1 | 6 | 40 | 0 |
-| 45 | 42 | 120 | 172 | 0 | 1 | 33 | 0 |
+| 2 | 300 | 8 | 56 | 39 | 79 | 34 | 0 |
+| 3 | 219 | 11 | 82 | 27 | 50 | 53 | 0 |
+| 4 | 174 | 14 | 86 | 16 | 36 | 56 | 0 |
+| 5 | 145 | 17 | 104 | 8 | 23 | 53 | 0 |
+| 6 | 132 | 20 | 130 | 9 | 21 | 53 | 0 |
+| 8 | 108 | 23 | 117 | 9 | 19 | 52 | 0 |
+| 10 | 88 | 26 | 145 | 4 | 11 | 45 | 0 |
+| 12 | 85 | 36 | 191 | 2 | 9 | 52 | 0 |
+| 15 | 72 | 42 | 172 | 1 | 3 | 43 | 0 |
+| 20 | 61 | 48 | 145 | 1 | 6 | 41 | 0 |
+| 45 | 44 | 120 | 172 | 0 | 1 | 34 | 0 |
 
-**No width is clean.** Small widths fragment, at 3 there are 26 singleton units, which is a
+**No width is clean.** Small widths fragment, at 3 there are 27 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
 units too large to assess: at 45 the partition is just the 17 domains themselves, whose
 largest is 128 concepts. The usable widths trade fragmentation against size rather than
@@ -283,7 +292,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**284 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**289 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -593,66 +602,73 @@ Unresolvable subdomains:
 `probability_theory.statistics`
 
 `probability_theory.stochastic_calculus`
+`qm.formalism_3d`
+`qm.foundations`
+`qm.one_d`
+
+`qm.spin_approx`
+`qm.waves_optics`
 `real_analysis.deriv`
 `real_analysis.limit`
-`real_analysis.measure`
 
+`real_analysis.measure`
 `real_analysis.metric`
 `real_analysis.order`
 `real_analysis.seq`
-`statistics.advanced`
 
+`statistics.advanced`
 `statistics.central_tendency`
 `statistics.data_collection`
 `statistics.data_representation`
-`statistics.distributions`
 
+`statistics.distributions`
 `statistics.inference`
 `statistics.probability`
 `statistics.regression`
-`statistics.spread`
 
+`statistics.spread`
 `thermo.entropy_engines`
 `thermo.kinetic_ensembles`
 `thermo.laws`
-`thermo.potentials`
 
+`thermo.potentials`
 `thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
-`topology.compact`
 
+`topology.compact`
 `topology.connected`
 `topology.constructions`
 `topology.covering`
-`topology.differential`
 
+`topology.differential`
 `topology.dimension`
 `topology.geometric`
 `topology.homological`
-`topology.invariants`
 
+`topology.invariants`
 `topology.knot`
 `topology.manifolds`
 `topology.metrization`
-`topology.separation`
 
+`topology.separation`
 `topology.surfaces`
 `trigonometry.advanced`
 `trigonometry.equations`
-`trigonometry.functions`
 
+`trigonometry.functions`
 `trigonometry.graphs`
 `trigonometry.hyperbolic`
 `trigonometry.identities`
+
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3430
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3480
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
 
-- **anomaly** `singleton_units`: 26 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
+- **anomaly** `singleton_units`: 27 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
 
 ## Not decided here
 

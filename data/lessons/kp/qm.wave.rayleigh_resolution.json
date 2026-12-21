@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Circular apertures and the Rayleigh resolution criterion: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Circular apertures and the Rayleigh resolution criterion",
+      "Identify the variables, constraints and hypotheses in Circular apertures and the Rayleigh resolution criterion",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Circular apertures and the Rayleigh resolution criterion: core result",
+    "subgoals": [
+      "Explain the central statement for Circular apertures and the Rayleigh resolution criterion in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Circular apertures and the Rayleigh resolution criterion: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Circular apertures and the Rayleigh resolution criterion",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Heisenberg position-momentum uncertainty relation: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Heisenberg position-momentum uncertainty relation",
+      "Identify the variables, constraints and hypotheses in Heisenberg position-momentum uncertainty relation",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Heisenberg position-momentum uncertainty relation: core result",
+    "subgoals": [
+      "Explain the central statement for Heisenberg position-momentum uncertainty relation in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Heisenberg position-momentum uncertainty relation: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Heisenberg position-momentum uncertainty relation",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -46158,6 +46158,940 @@
     "variants": []
   },
   {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.traveling_waves",
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ],
+    "label": "Traveling waves and the linear wave equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "ode.pde.wave"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.standing_waves",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ],
+    "label": "Standing waves and boundary harmonics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves",
+      "ode.boundary.eigenfunction"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.superposition_beats",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves"
+    ],
+    "label": "Wave superposition and beat frequencies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.doppler_effect",
+    "key_prerequisites": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Acoustic and relativistic Doppler shifts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.traveling_waves",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.phase_group_velocity",
+    "key_prerequisites": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ],
+    "label": "Dispersion relations, phase velocity and group velocity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.superposition_beats",
+      "calc.deriv.concept"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.geometric_optics",
+    "key_prerequisites": [
+      "em.wave.fresnel_reflection"
+    ],
+    "label": "Fermat's principle, mirrors and thin lenses",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.fresnel_reflection"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.double_slit",
+    "key_prerequisites": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ],
+    "label": "Coherence and Young's double-slit interference",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.superposition_beats",
+      "em.wave.plane_polarization"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.thin_films",
+    "key_prerequisites": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ],
+    "label": "Thin-film interference and phase shifts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.double_slit",
+      "em.wave.fresnel_reflection"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.fraunhofer_diffraction",
+    "key_prerequisites": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ],
+    "label": "Single-slit and grating Fraunhofer diffraction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.double_slit",
+      "ode.transforms.fourier"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.wave.rayleigh_resolution",
+    "key_prerequisites": [
+      "qm.wave.fraunhofer_diffraction"
+    ],
+    "label": "Circular apertures and the Rayleigh resolution criterion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.wave.fraunhofer_diffraction"
+    ],
+    "subdomain": "qm.waves_optics"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.photoelectric",
+    "key_prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Quanta of light and the photoelectric effect",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.compton_scattering",
+    "key_prerequisites": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ],
+    "label": "Compton scattering and photon momentum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.photoelectric",
+      "mech.osc.four_momentum"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.de_broglie",
+    "key_prerequisites": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ],
+    "label": "de Broglie matter waves and electron diffraction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.compton_scattering",
+      "qm.wave.double_slit"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.wave_packets",
+    "key_prerequisites": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity"
+    ],
+    "label": "Gaussian wave packets and dispersion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.de_broglie",
+      "qm.wave.phase_group_velocity",
+      "ode.transforms.fourier"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.heisenberg_uncertainty",
+    "key_prerequisites": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ],
+    "label": "Heisenberg position-momentum uncertainty relation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.wave_packets",
+      "stat.adv.variance"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.born_rule",
+    "key_prerequisites": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ],
+    "label": "Wavefunctions and the Born probability interpretation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.wave_packets",
+      "complex.ops.modulus"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.tdse",
+    "key_prerequisites": [
+      "qm.found.born_rule",
+      "ode.pde.heat"
+    ],
+    "label": "Time-dependent Schrodinger equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.born_rule",
+      "ode.pde.heat",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.tise_stationary",
+    "key_prerequisites": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ],
+    "label": "Stationary states and the time-independent Schrodinger equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tdse",
+      "linalg.eigen.concept"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.probability_current",
+    "key_prerequisites": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ],
+    "label": "Probability current and local conservation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tdse",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.found.ehrenfest",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ],
+    "label": "Expectation values and Ehrenfest's theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "mech.newt.second_law"
+    ],
+    "subdomain": "qm.foundations"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.infinite_well",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ],
+    "label": "Infinite square well and quantized energies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "qm.wave.standing_waves"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.finite_well",
+    "key_prerequisites": [
+      "qm.oned.infinite_well"
+    ],
+    "label": "Finite square well and bound-state parity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.infinite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.step_potential",
+    "key_prerequisites": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ],
+    "label": "Step potentials, reflection and transmission",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.probability_current",
+      "qm.oned.finite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.tunneling",
+    "key_prerequisites": [
+      "qm.oned.step_potential"
+    ],
+    "label": "Potential barriers and quantum tunneling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.step_potential"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.delta_potential",
+    "key_prerequisites": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ],
+    "label": "Delta-function well and barrier potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.finite_well",
+      "qm.found.probability_current"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.qho_analytic",
+    "key_prerequisites": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ],
+    "label": "Quantum harmonic oscillator analytic eigenfunctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.infinite_well",
+      "mech.osc.simple_harmonic"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.qho_ladder",
+    "key_prerequisites": [
+      "qm.oned.qho_analytic"
+    ],
+    "label": "Creation and annihilation ladder operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_analytic"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.coherent_states",
+    "key_prerequisites": [
+      "qm.oned.qho_ladder"
+    ],
+    "label": "Coherent states of the harmonic oscillator",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_ladder"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.scattering_matrix",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ],
+    "label": "One-dimensional scattering and transfer matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "linalg.matrix.mult"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.oned.double_well",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ],
+    "label": "Double-well tunneling and level splitting",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "qm.oned.finite_well"
+    ],
+    "subdomain": "qm.one_d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.dirac_braket",
+    "key_prerequisites": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ],
+    "label": "Hilbert space and Dirac bra-ket notation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.found.tise_stationary",
+      "linalg.inner_product"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hermitian_observables",
+    "key_prerequisites": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ],
+    "label": "Hermitian operators and spectral measurement",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.dirac_braket",
+      "linalg.eigen.diagonalization"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.commutators_uncertainty",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ],
+    "label": "Commutators and generalized uncertainty",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "qm.found.heisenberg_uncertainty"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.time_evolution",
+    "key_prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ],
+    "label": "Unitary time evolution and Heisenberg picture",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "qm.found.tdse"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.orbital_angmom",
+    "key_prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Orbital angular momentum algebra",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.commutators_uncertainty",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.spherical_harmonics",
+    "key_prerequisites": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ],
+    "label": "Spherical harmonics and angular wavefunctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.orbital_angmom",
+      "ode.pde.spherical_harmonics"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.central_potentials",
+    "key_prerequisites": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ],
+    "label": "Radial Schrodinger equation in central potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.spherical_harmonics",
+      "mech.rot.central_force"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hydrogen_spectrum",
+    "key_prerequisites": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ],
+    "label": "Hydrogen atom energy spectrum and degeneracy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.central_potentials",
+      "em.estat.electric_potential"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.hydrogen_wavefunctions",
+    "key_prerequisites": [
+      "qm.form.hydrogen_spectrum"
+    ],
+    "label": "Hydrogen radial wavefunctions and orbital nodes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hydrogen_spectrum"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.form.landau_levels",
+    "key_prerequisites": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ],
+    "label": "Charged particle in a magnetic field and Landau levels",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.qho_ladder",
+      "em.mag.vector_potential"
+    ],
+    "subdomain": "qm.formalism_3d"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.spin_pauli",
+    "key_prerequisites": [
+      "qm.form.orbital_angmom"
+    ],
+    "label": "Electron spin-half and Pauli matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.orbital_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.stern_gerlach",
+    "key_prerequisites": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ],
+    "label": "Stern-Gerlach quantization and sequential measurement",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.spin_pauli",
+      "em.mag.magnetic_dipoles"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.addition_angmom",
+    "key_prerequisites": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ],
+    "label": "Addition of angular momentum and Clebsch-Gordan series",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.spin_pauli",
+      "qm.form.orbital_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.identical_particles",
+    "key_prerequisites": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Identical particles, bosons, fermions and Pauli exclusion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.addition_angmom",
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.perturbation_nondeg",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ],
+    "label": "Time-independent nondegenerate perturbation theory",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.series.power"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.perturbation_deg",
+    "key_prerequisites": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ],
+    "label": "Degenerate perturbation theory and fine structure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.perturbation_nondeg",
+      "qm.form.hydrogen_spectrum"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.variational_principle",
+    "key_prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ],
+    "label": "Rayleigh-Ritz variational principle",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.hermitian_observables",
+      "calc.deriv.optimization"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.wkb_approximation",
+    "key_prerequisites": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ],
+    "label": "WKB semiclassical approximation and quantization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.oned.tunneling",
+      "ode.asymptotic.wkb"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.fermi_golden_rule",
+    "key_prerequisites": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ],
+    "label": "Time-dependent perturbations and Fermi's golden rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.form.time_evolution",
+      "thermo.qstat.density_of_states"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
+    "domain": "quantum_mechanics",
+    "grading_type": "numeric",
+    "id": "qm.spin.entanglement_bell",
+    "key_prerequisites": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ],
+    "label": "Quantum entanglement and Bell inequalities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "qm.spin.stern_gerlach",
+      "qm.spin.addition_angmom"
+    ],
+    "subdomain": "qm.spin_approx"
+  },
+  {
     "domain": "real_analysis",
     "grading_type": "numeric",
     "id": "ra.order.supremum",
