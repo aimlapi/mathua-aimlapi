@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Zariski topology on affine space: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Zariski topology on affine space",
+      "Identify the spaces, equations and hypotheses in Zariski topology on affine space",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Zariski topology on affine space: core result",
+    "subgoals": [
+      "Explain the central statement for Zariski topology on affine space in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Zariski topology on affine space: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Zariski topology on affine space",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

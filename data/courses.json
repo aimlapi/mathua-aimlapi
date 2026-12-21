@@ -3090,5 +3090,35 @@
       "cat.adjunctions_monads.eilenberg_moore",
       "cat.adjunctions_monads.abelian"
     ]
+  },
+  {
+    "id": "ag",
+    "name": "Algebraic Geometry",
+    "grade": "university",
+    "description": "Affine and projective varieties, local geometry, curves, sheaves, schemes and sheaf cohomology.",
+    "targets": [
+      "ag.affine.zariski",
+      "ag.affine.morphisms",
+      "ag.affine.hypersurface",
+      "ag.affine.linear_variety",
+      "ag.affine.vanishing_ideal",
+      "ag.affine.groebner_geometry",
+      "ag.projective.charts",
+      "ag.projective.projective_subspaces",
+      "ag.projective.homogenization",
+      "ag.projective.bezout",
+      "ag.projective.segre",
+      "ag.projective.veronese",
+      "ag.projective.quadrics",
+      "ag.local_geometry.blowup",
+      "ag.local_geometry.singular_locus",
+      "ag.curves.valuations",
+      "ag.curves.elliptic",
+      "ag.curves.differentials",
+      "ag.curves.singular_curve",
+      "ag.sheaves_schemes.sheafification",
+      "ag.sheaves_schemes.fiber_product",
+      "ag.sheaves_schemes.sheaf_cohomology"
+    ]
   }
 ]

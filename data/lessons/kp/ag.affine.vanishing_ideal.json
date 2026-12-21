@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Vanishing ideals and ideal-variety correspondence: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Vanishing ideals and ideal-variety correspondence",
+      "Identify the spaces, equations and hypotheses in Vanishing ideals and ideal-variety correspondence",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Vanishing ideals and ideal-variety correspondence: core result",
+    "subgoals": [
+      "Explain the central statement for Vanishing ideals and ideal-variety correspondence in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Vanishing ideals and ideal-variety correspondence: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Vanishing ideals and ideal-variety correspondence",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

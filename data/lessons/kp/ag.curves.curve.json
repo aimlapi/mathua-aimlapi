@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Algebraic curves: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Algebraic curves",
+      "Identify the spaces, equations and hypotheses in Algebraic curves",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Algebraic curves: core result",
+    "subgoals": [
+      "Explain the central statement for Algebraic curves in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Algebraic curves: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Algebraic curves",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

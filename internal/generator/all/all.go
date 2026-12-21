@@ -17,6 +17,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator"
 	"github.com/chuma-beep/mathua/internal/generator/abstract"
 	"github.com/chuma-beep/mathua/internal/generator/algebra"
+	"github.com/chuma-beep/mathua/internal/generator/algebraicgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/arithmetic"
 	"github.com/chuma-beep/mathua/internal/generator/calculus"
 	"github.com/chuma-beep/mathua/internal/generator/categorytheory"
@@ -69,6 +70,7 @@ func Register(reg *generator.Registry) {
 	optimization.Register(reg)
 	logic.Register(reg)
 	categorytheory.Register(reg)
+	algebraicgeometry.Register(reg)
 	graphtheory.Register(reg)
 	combinatorics.Register(reg)
 	probability.Register(reg)

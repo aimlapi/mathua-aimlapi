@@ -12518,5 +12518,205 @@
   {
     "concept_id": "cat.adjunctions_monads.abelian",
     "source": "authored/cat.adjunctions_monads.abelian.md"
+  },
+  {
+    "concept_id": "ag.affine.variety",
+    "source": "authored/ag.affine.variety.md"
+  },
+  {
+    "concept_id": "ag.affine.zariski",
+    "source": "authored/ag.affine.zariski.md"
+  },
+  {
+    "concept_id": "ag.affine.coordinate_ring",
+    "source": "authored/ag.affine.coordinate_ring.md"
+  },
+  {
+    "concept_id": "ag.affine.nullstellensatz",
+    "source": "authored/ag.affine.nullstellensatz.md"
+  },
+  {
+    "concept_id": "ag.affine.irreducible",
+    "source": "authored/ag.affine.irreducible.md"
+  },
+  {
+    "concept_id": "ag.affine.morphisms",
+    "source": "authored/ag.affine.morphisms.md"
+  },
+  {
+    "concept_id": "ag.affine.hypersurface",
+    "source": "authored/ag.affine.hypersurface.md"
+  },
+  {
+    "concept_id": "ag.affine.linear_variety",
+    "source": "authored/ag.affine.linear_variety.md"
+  },
+  {
+    "concept_id": "ag.affine.vanishing_ideal",
+    "source": "authored/ag.affine.vanishing_ideal.md"
+  },
+  {
+    "concept_id": "ag.affine.groebner_geometry",
+    "source": "authored/ag.affine.groebner_geometry.md"
+  },
+  {
+    "concept_id": "ag.projective.space",
+    "source": "authored/ag.projective.space.md"
+  },
+  {
+    "concept_id": "ag.projective.charts",
+    "source": "authored/ag.projective.charts.md"
+  },
+  {
+    "concept_id": "ag.projective.projective_subspaces",
+    "source": "authored/ag.projective.projective_subspaces.md"
+  },
+  {
+    "concept_id": "ag.projective.homogeneous_ideal",
+    "source": "authored/ag.projective.homogeneous_ideal.md"
+  },
+  {
+    "concept_id": "ag.projective.projective_variety",
+    "source": "authored/ag.projective.projective_variety.md"
+  },
+  {
+    "concept_id": "ag.projective.homogenization",
+    "source": "authored/ag.projective.homogenization.md"
+  },
+  {
+    "concept_id": "ag.projective.bezout",
+    "source": "authored/ag.projective.bezout.md"
+  },
+  {
+    "concept_id": "ag.projective.segre",
+    "source": "authored/ag.projective.segre.md"
+  },
+  {
+    "concept_id": "ag.projective.veronese",
+    "source": "authored/ag.projective.veronese.md"
+  },
+  {
+    "concept_id": "ag.projective.quadrics",
+    "source": "authored/ag.projective.quadrics.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.function_field",
+    "source": "authored/ag.local_geometry.function_field.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.rational_map",
+    "source": "authored/ag.local_geometry.rational_map.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.blowup",
+    "source": "authored/ag.local_geometry.blowup.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.dimension",
+    "source": "authored/ag.local_geometry.dimension.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.tangent_space",
+    "source": "authored/ag.local_geometry.tangent_space.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.smooth",
+    "source": "authored/ag.local_geometry.smooth.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.local_ring",
+    "source": "authored/ag.local_geometry.local_ring.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.multiplicity",
+    "source": "authored/ag.local_geometry.multiplicity.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.normalization",
+    "source": "authored/ag.local_geometry.normalization.md"
+  },
+  {
+    "concept_id": "ag.local_geometry.singular_locus",
+    "source": "authored/ag.local_geometry.singular_locus.md"
+  },
+  {
+    "concept_id": "ag.curves.curve",
+    "source": "authored/ag.curves.curve.md"
+  },
+  {
+    "concept_id": "ag.curves.valuations",
+    "source": "authored/ag.curves.valuations.md"
+  },
+  {
+    "concept_id": "ag.curves.weil_divisor",
+    "source": "authored/ag.curves.weil_divisor.md"
+  },
+  {
+    "concept_id": "ag.curves.cartier_divisor",
+    "source": "authored/ag.curves.cartier_divisor.md"
+  },
+  {
+    "concept_id": "ag.curves.linear_equivalence",
+    "source": "authored/ag.curves.linear_equivalence.md"
+  },
+  {
+    "concept_id": "ag.curves.genus",
+    "source": "authored/ag.curves.genus.md"
+  },
+  {
+    "concept_id": "ag.curves.riemann_roch",
+    "source": "authored/ag.curves.riemann_roch.md"
+  },
+  {
+    "concept_id": "ag.curves.elliptic",
+    "source": "authored/ag.curves.elliptic.md"
+  },
+  {
+    "concept_id": "ag.curves.differentials",
+    "source": "authored/ag.curves.differentials.md"
+  },
+  {
+    "concept_id": "ag.curves.singular_curve",
+    "source": "authored/ag.curves.singular_curve.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.presheaf",
+    "source": "authored/ag.sheaves_schemes.presheaf.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheaf",
+    "source": "authored/ag.sheaves_schemes.sheaf.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.stalks",
+    "source": "authored/ag.sheaves_schemes.stalks.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheafification",
+    "source": "authored/ag.sheaves_schemes.sheafification.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.ringed_space",
+    "source": "authored/ag.sheaves_schemes.ringed_space.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.spec",
+    "source": "authored/ag.sheaves_schemes.spec.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.scheme",
+    "source": "authored/ag.sheaves_schemes.scheme.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.fiber_product",
+    "source": "authored/ag.sheaves_schemes.fiber_product.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.coherent_sheaves",
+    "source": "authored/ag.sheaves_schemes.coherent_sheaves.md"
+  },
+  {
+    "concept_id": "ag.sheaves_schemes.sheaf_cohomology",
+    "source": "authored/ag.sheaves_schemes.sheaf_cohomology.md"
   }
 ]

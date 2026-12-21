@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Normalization of curves and varieties: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Normalization of curves and varieties",
+      "Identify the spaces, equations and hypotheses in Normalization of curves and varieties",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Normalization of curves and varieties: core result",
+    "subgoals": [
+      "Explain the central statement for Normalization of curves and varieties in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Normalization of curves and varieties: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Normalization of curves and varieties",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

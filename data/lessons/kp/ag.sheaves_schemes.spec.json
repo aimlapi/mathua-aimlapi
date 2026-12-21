@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Spectrum of a ring: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Spectrum of a ring",
+      "Identify the spaces, equations and hypotheses in Spectrum of a ring",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Spectrum of a ring: core result",
+    "subgoals": [
+      "Explain the central statement for Spectrum of a ring in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Spectrum of a ring: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Spectrum of a ring",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

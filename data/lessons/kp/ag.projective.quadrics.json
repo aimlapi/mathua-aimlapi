@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Conics and quadrics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Conics and quadrics",
+      "Identify the spaces, equations and hypotheses in Conics and quadrics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Conics and quadrics: core result",
+    "subgoals": [
+      "Explain the central statement for Conics and quadrics in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Conics and quadrics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Conics and quadrics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

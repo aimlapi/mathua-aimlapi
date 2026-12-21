@@ -1,0 +1,2489 @@
+{
+  "wave": 14,
+  "pilot_size": 10,
+  "domain_adds": {
+    "algebraic_geometry": 50
+  },
+  "concepts": [
+    {
+      "id": "ag.affine.variety",
+      "label": "Affine algebraic sets",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "abstract.rings.polynomial",
+        "topo.basics.spaces"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Affine algebraic sets: definitions and notation",
+        "Affine algebraic sets: core result",
+        "Affine algebraic sets: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Affine algebraic sets: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Affine algebraic sets",
+            "Identify the spaces, equations and hypotheses in Affine algebraic sets",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Affine algebraic sets: core result",
+          "subgoals": [
+            "Explain the central statement for Affine algebraic sets in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Affine algebraic sets: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Affine algebraic sets",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.variety.md"
+    },
+    {
+      "id": "ag.affine.zariski",
+      "label": "Zariski topology on affine space",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Zariski topology on affine space: definitions and notation",
+        "Zariski topology on affine space: core result",
+        "Zariski topology on affine space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Zariski topology on affine space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Zariski topology on affine space",
+            "Identify the spaces, equations and hypotheses in Zariski topology on affine space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Zariski topology on affine space: core result",
+          "subgoals": [
+            "Explain the central statement for Zariski topology on affine space in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Zariski topology on affine space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Zariski topology on affine space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.zariski.md"
+    },
+    {
+      "id": "ag.affine.coordinate_ring",
+      "label": "Coordinate rings of affine varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.variety",
+        "abstract.rings.ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coordinate rings of affine varieties: definitions and notation",
+        "Coordinate rings of affine varieties: core result",
+        "Coordinate rings of affine varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coordinate rings of affine varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coordinate rings of affine varieties",
+            "Identify the spaces, equations and hypotheses in Coordinate rings of affine varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coordinate rings of affine varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Coordinate rings of affine varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coordinate rings of affine varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coordinate rings of affine varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.coordinate_ring.md"
+    },
+    {
+      "id": "ag.affine.nullstellensatz",
+      "label": "Hilbert Nullstellensatz",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hilbert Nullstellensatz: definitions and notation",
+        "Hilbert Nullstellensatz: core result",
+        "Hilbert Nullstellensatz: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hilbert Nullstellensatz: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hilbert Nullstellensatz",
+            "Identify the spaces, equations and hypotheses in Hilbert Nullstellensatz",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hilbert Nullstellensatz: core result",
+          "subgoals": [
+            "Explain the central statement for Hilbert Nullstellensatz in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hilbert Nullstellensatz: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hilbert Nullstellensatz",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.nullstellensatz.md"
+    },
+    {
+      "id": "ag.affine.irreducible",
+      "label": "Irreducible varieties and components",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring",
+        "abstract.rings.prime_ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Irreducible varieties and components: definitions and notation",
+        "Irreducible varieties and components: core result",
+        "Irreducible varieties and components: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Irreducible varieties and components: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Irreducible varieties and components",
+            "Identify the spaces, equations and hypotheses in Irreducible varieties and components",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Irreducible varieties and components: core result",
+          "subgoals": [
+            "Explain the central statement for Irreducible varieties and components in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Irreducible varieties and components: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Irreducible varieties and components",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.irreducible.md"
+    },
+    {
+      "id": "ag.affine.morphisms",
+      "label": "Polynomial maps and morphisms",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring",
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Polynomial maps and morphisms: definitions and notation",
+        "Polynomial maps and morphisms: core result",
+        "Polynomial maps and morphisms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Polynomial maps and morphisms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Polynomial maps and morphisms",
+            "Identify the spaces, equations and hypotheses in Polynomial maps and morphisms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Polynomial maps and morphisms: core result",
+          "subgoals": [
+            "Explain the central statement for Polynomial maps and morphisms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Polynomial maps and morphisms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Polynomial maps and morphisms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.morphisms.md"
+    },
+    {
+      "id": "ag.affine.hypersurface",
+      "label": "Affine hypersurfaces",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Affine hypersurfaces: definitions and notation",
+        "Affine hypersurfaces: core result",
+        "Affine hypersurfaces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Affine hypersurfaces: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Affine hypersurfaces",
+            "Identify the spaces, equations and hypotheses in Affine hypersurfaces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Affine hypersurfaces: core result",
+          "subgoals": [
+            "Explain the central statement for Affine hypersurfaces in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Affine hypersurfaces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Affine hypersurfaces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.hypersurface.md"
+    },
+    {
+      "id": "ag.affine.linear_variety",
+      "label": "Linear varieties and affine subspaces",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear varieties and affine subspaces: definitions and notation",
+        "Linear varieties and affine subspaces: core result",
+        "Linear varieties and affine subspaces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear varieties and affine subspaces: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear varieties and affine subspaces",
+            "Identify the spaces, equations and hypotheses in Linear varieties and affine subspaces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear varieties and affine subspaces: core result",
+          "subgoals": [
+            "Explain the central statement for Linear varieties and affine subspaces in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear varieties and affine subspaces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear varieties and affine subspaces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.linear_variety.md"
+    },
+    {
+      "id": "ag.affine.vanishing_ideal",
+      "label": "Vanishing ideals and ideal-variety correspondence",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.nullstellensatz"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Vanishing ideals and ideal-variety correspondence: definitions and notation",
+        "Vanishing ideals and ideal-variety correspondence: core result",
+        "Vanishing ideals and ideal-variety correspondence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Vanishing ideals and ideal-variety correspondence: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Vanishing ideals and ideal-variety correspondence",
+            "Identify the spaces, equations and hypotheses in Vanishing ideals and ideal-variety correspondence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Vanishing ideals and ideal-variety correspondence: core result",
+          "subgoals": [
+            "Explain the central statement for Vanishing ideals and ideal-variety correspondence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Vanishing ideals and ideal-variety correspondence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Vanishing ideals and ideal-variety correspondence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.vanishing_ideal.md"
+    },
+    {
+      "id": "ag.affine.groebner_geometry",
+      "label": "Groebner bases and normal forms",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.affine",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring",
+        "abstract.rings.groebner"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Groebner bases and normal forms: definitions and notation",
+        "Groebner bases and normal forms: core result",
+        "Groebner bases and normal forms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Groebner bases and normal forms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Groebner bases and normal forms",
+            "Identify the spaces, equations and hypotheses in Groebner bases and normal forms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Groebner bases and normal forms: core result",
+          "subgoals": [
+            "Explain the central statement for Groebner bases and normal forms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Groebner bases and normal forms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Groebner bases and normal forms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.affine.groebner_geometry.md"
+    },
+    {
+      "id": "ag.projective.space",
+      "label": "Projective space",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.variety",
+        "topo.basics.spaces"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Projective space: definitions and notation",
+        "Projective space: core result",
+        "Projective space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Projective space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Projective space",
+            "Identify the spaces, equations and hypotheses in Projective space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Projective space: core result",
+          "subgoals": [
+            "Explain the central statement for Projective space in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Projective space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Projective space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.space.md"
+    },
+    {
+      "id": "ag.projective.charts",
+      "label": "Affine charts of projective space",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.space"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Affine charts of projective space: definitions and notation",
+        "Affine charts of projective space: core result",
+        "Affine charts of projective space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Affine charts of projective space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Affine charts of projective space",
+            "Identify the spaces, equations and hypotheses in Affine charts of projective space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Affine charts of projective space: core result",
+          "subgoals": [
+            "Explain the central statement for Affine charts of projective space in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Affine charts of projective space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Affine charts of projective space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.charts.md"
+    },
+    {
+      "id": "ag.projective.projective_subspaces",
+      "label": "Projective subspaces and incidence",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.space"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Projective subspaces and incidence: definitions and notation",
+        "Projective subspaces and incidence: core result",
+        "Projective subspaces and incidence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Projective subspaces and incidence: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Projective subspaces and incidence",
+            "Identify the spaces, equations and hypotheses in Projective subspaces and incidence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Projective subspaces and incidence: core result",
+          "subgoals": [
+            "Explain the central statement for Projective subspaces and incidence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Projective subspaces and incidence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Projective subspaces and incidence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.projective_subspaces.md"
+    },
+    {
+      "id": "ag.projective.homogeneous_ideal",
+      "label": "Homogeneous ideals and graded coordinate rings",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.space",
+        "abstract.rings.ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Homogeneous ideals and graded coordinate rings: definitions and notation",
+        "Homogeneous ideals and graded coordinate rings: core result",
+        "Homogeneous ideals and graded coordinate rings: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Homogeneous ideals and graded coordinate rings: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Homogeneous ideals and graded coordinate rings",
+            "Identify the spaces, equations and hypotheses in Homogeneous ideals and graded coordinate rings",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Homogeneous ideals and graded coordinate rings: core result",
+          "subgoals": [
+            "Explain the central statement for Homogeneous ideals and graded coordinate rings in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Homogeneous ideals and graded coordinate rings: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Homogeneous ideals and graded coordinate rings",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.homogeneous_ideal.md"
+    },
+    {
+      "id": "ag.projective.projective_variety",
+      "label": "Projective varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.homogeneous_ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Projective varieties: definitions and notation",
+        "Projective varieties: core result",
+        "Projective varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Projective varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Projective varieties",
+            "Identify the spaces, equations and hypotheses in Projective varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Projective varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Projective varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Projective varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Projective varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.projective_variety.md"
+    },
+    {
+      "id": "ag.projective.homogenization",
+      "label": "Homogenization and dehomogenization",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.projective_variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Homogenization and dehomogenization: definitions and notation",
+        "Homogenization and dehomogenization: core result",
+        "Homogenization and dehomogenization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Homogenization and dehomogenization: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Homogenization and dehomogenization",
+            "Identify the spaces, equations and hypotheses in Homogenization and dehomogenization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Homogenization and dehomogenization: core result",
+          "subgoals": [
+            "Explain the central statement for Homogenization and dehomogenization in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Homogenization and dehomogenization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Homogenization and dehomogenization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.homogenization.md"
+    },
+    {
+      "id": "ag.projective.bezout",
+      "label": "Bezout theorem",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.projective_variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bezout theorem: definitions and notation",
+        "Bezout theorem: core result",
+        "Bezout theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bezout theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bezout theorem",
+            "Identify the spaces, equations and hypotheses in Bezout theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bezout theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Bezout theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bezout theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bezout theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.bezout.md"
+    },
+    {
+      "id": "ag.projective.segre",
+      "label": "Segre embeddings",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.space",
+        "ag.projective.homogeneous_ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Segre embeddings: definitions and notation",
+        "Segre embeddings: core result",
+        "Segre embeddings: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Segre embeddings: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Segre embeddings",
+            "Identify the spaces, equations and hypotheses in Segre embeddings",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Segre embeddings: core result",
+          "subgoals": [
+            "Explain the central statement for Segre embeddings in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Segre embeddings: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Segre embeddings",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.segre.md"
+    },
+    {
+      "id": "ag.projective.veronese",
+      "label": "Veronese embeddings",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.space",
+        "ag.projective.homogeneous_ideal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Veronese embeddings: definitions and notation",
+        "Veronese embeddings: core result",
+        "Veronese embeddings: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Veronese embeddings: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Veronese embeddings",
+            "Identify the spaces, equations and hypotheses in Veronese embeddings",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Veronese embeddings: core result",
+          "subgoals": [
+            "Explain the central statement for Veronese embeddings in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Veronese embeddings: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Veronese embeddings",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.veronese.md"
+    },
+    {
+      "id": "ag.projective.quadrics",
+      "label": "Conics and quadrics",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.projective",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.projective_variety",
+        "abstract.rings.polynomial"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conics and quadrics: definitions and notation",
+        "Conics and quadrics: core result",
+        "Conics and quadrics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conics and quadrics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conics and quadrics",
+            "Identify the spaces, equations and hypotheses in Conics and quadrics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conics and quadrics: core result",
+          "subgoals": [
+            "Explain the central statement for Conics and quadrics in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conics and quadrics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conics and quadrics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.projective.quadrics.md"
+    },
+    {
+      "id": "ag.local_geometry.function_field",
+      "label": "Function fields of varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring",
+        "ag.affine.irreducible"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Function fields of varieties: definitions and notation",
+        "Function fields of varieties: core result",
+        "Function fields of varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Function fields of varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Function fields of varieties",
+            "Identify the spaces, equations and hypotheses in Function fields of varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Function fields of varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Function fields of varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Function fields of varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Function fields of varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.function_field.md"
+    },
+    {
+      "id": "ag.local_geometry.rational_map",
+      "label": "Rational maps and birational equivalence",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.function_field"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rational maps and birational equivalence: definitions and notation",
+        "Rational maps and birational equivalence: core result",
+        "Rational maps and birational equivalence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rational maps and birational equivalence: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rational maps and birational equivalence",
+            "Identify the spaces, equations and hypotheses in Rational maps and birational equivalence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rational maps and birational equivalence: core result",
+          "subgoals": [
+            "Explain the central statement for Rational maps and birational equivalence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rational maps and birational equivalence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rational maps and birational equivalence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.rational_map.md"
+    },
+    {
+      "id": "ag.local_geometry.blowup",
+      "label": "Blowing up and exceptional divisors",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.rational_map",
+        "ag.affine.variety"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Blowing up and exceptional divisors: definitions and notation",
+        "Blowing up and exceptional divisors: core result",
+        "Blowing up and exceptional divisors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Blowing up and exceptional divisors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Blowing up and exceptional divisors",
+            "Identify the spaces, equations and hypotheses in Blowing up and exceptional divisors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Blowing up and exceptional divisors: core result",
+          "subgoals": [
+            "Explain the central statement for Blowing up and exceptional divisors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Blowing up and exceptional divisors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Blowing up and exceptional divisors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.blowup.md"
+    },
+    {
+      "id": "ag.local_geometry.dimension",
+      "label": "Dimension of varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.function_field"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dimension of varieties: definitions and notation",
+        "Dimension of varieties: core result",
+        "Dimension of varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dimension of varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dimension of varieties",
+            "Identify the spaces, equations and hypotheses in Dimension of varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dimension of varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Dimension of varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dimension of varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dimension of varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.dimension.md"
+    },
+    {
+      "id": "ag.local_geometry.tangent_space",
+      "label": "Zariski tangent space",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.affine.coordinate_ring",
+        "ag.local_geometry.dimension"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Zariski tangent space: definitions and notation",
+        "Zariski tangent space: core result",
+        "Zariski tangent space: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Zariski tangent space: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Zariski tangent space",
+            "Identify the spaces, equations and hypotheses in Zariski tangent space",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Zariski tangent space: core result",
+          "subgoals": [
+            "Explain the central statement for Zariski tangent space in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Zariski tangent space: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Zariski tangent space",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.tangent_space.md"
+    },
+    {
+      "id": "ag.local_geometry.smooth",
+      "label": "Smooth and singular points",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.tangent_space"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Smooth and singular points: definitions and notation",
+        "Smooth and singular points: core result",
+        "Smooth and singular points: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Smooth and singular points: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Smooth and singular points",
+            "Identify the spaces, equations and hypotheses in Smooth and singular points",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Smooth and singular points: core result",
+          "subgoals": [
+            "Explain the central statement for Smooth and singular points in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Smooth and singular points: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Smooth and singular points",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.smooth.md"
+    },
+    {
+      "id": "ag.local_geometry.local_ring",
+      "label": "Local rings of varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.tangent_space",
+        "abstract.rings.local"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Local rings of varieties: definitions and notation",
+        "Local rings of varieties: core result",
+        "Local rings of varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Local rings of varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Local rings of varieties",
+            "Identify the spaces, equations and hypotheses in Local rings of varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Local rings of varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Local rings of varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Local rings of varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Local rings of varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.local_ring.md"
+    },
+    {
+      "id": "ag.local_geometry.multiplicity",
+      "label": "Intersection multiplicity",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.local_ring"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Intersection multiplicity: definitions and notation",
+        "Intersection multiplicity: core result",
+        "Intersection multiplicity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Intersection multiplicity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Intersection multiplicity",
+            "Identify the spaces, equations and hypotheses in Intersection multiplicity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Intersection multiplicity: core result",
+          "subgoals": [
+            "Explain the central statement for Intersection multiplicity in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Intersection multiplicity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Intersection multiplicity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.multiplicity.md"
+    },
+    {
+      "id": "ag.local_geometry.normalization",
+      "label": "Normalization of curves and varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.smooth",
+        "abstract.rings.integral_closure"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Normalization of curves and varieties: definitions and notation",
+        "Normalization of curves and varieties: core result",
+        "Normalization of curves and varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Normalization of curves and varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Normalization of curves and varieties",
+            "Identify the spaces, equations and hypotheses in Normalization of curves and varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Normalization of curves and varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Normalization of curves and varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Normalization of curves and varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Normalization of curves and varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.normalization.md"
+    },
+    {
+      "id": "ag.local_geometry.singular_locus",
+      "label": "Singular locus and Jacobian ideal",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.local_geometry",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.local_geometry.smooth",
+        "ag.local_geometry.multiplicity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Singular locus and Jacobian ideal: definitions and notation",
+        "Singular locus and Jacobian ideal: core result",
+        "Singular locus and Jacobian ideal: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Singular locus and Jacobian ideal: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Singular locus and Jacobian ideal",
+            "Identify the spaces, equations and hypotheses in Singular locus and Jacobian ideal",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Singular locus and Jacobian ideal: core result",
+          "subgoals": [
+            "Explain the central statement for Singular locus and Jacobian ideal in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Singular locus and Jacobian ideal: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Singular locus and Jacobian ideal",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.local_geometry.singular_locus.md"
+    },
+    {
+      "id": "ag.curves.curve",
+      "label": "Algebraic curves",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.projective.projective_variety",
+        "ag.local_geometry.smooth"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Algebraic curves: definitions and notation",
+        "Algebraic curves: core result",
+        "Algebraic curves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Algebraic curves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Algebraic curves",
+            "Identify the spaces, equations and hypotheses in Algebraic curves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Algebraic curves: core result",
+          "subgoals": [
+            "Explain the central statement for Algebraic curves in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Algebraic curves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Algebraic curves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.curve.md"
+    },
+    {
+      "id": "ag.curves.valuations",
+      "label": "Valuations and local rings on curves",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.curve",
+        "ag.local_geometry.local_ring"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Valuations and local rings on curves: definitions and notation",
+        "Valuations and local rings on curves: core result",
+        "Valuations and local rings on curves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Valuations and local rings on curves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Valuations and local rings on curves",
+            "Identify the spaces, equations and hypotheses in Valuations and local rings on curves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Valuations and local rings on curves: core result",
+          "subgoals": [
+            "Explain the central statement for Valuations and local rings on curves in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Valuations and local rings on curves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Valuations and local rings on curves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.valuations.md"
+    },
+    {
+      "id": "ag.curves.weil_divisor",
+      "label": "Weil divisors",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.curve"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Weil divisors: definitions and notation",
+        "Weil divisors: core result",
+        "Weil divisors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Weil divisors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Weil divisors",
+            "Identify the spaces, equations and hypotheses in Weil divisors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Weil divisors: core result",
+          "subgoals": [
+            "Explain the central statement for Weil divisors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Weil divisors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Weil divisors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.weil_divisor.md"
+    },
+    {
+      "id": "ag.curves.cartier_divisor",
+      "label": "Cartier divisors and line bundles",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.weil_divisor",
+        "abstract.rings.localization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cartier divisors and line bundles: definitions and notation",
+        "Cartier divisors and line bundles: core result",
+        "Cartier divisors and line bundles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cartier divisors and line bundles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cartier divisors and line bundles",
+            "Identify the spaces, equations and hypotheses in Cartier divisors and line bundles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cartier divisors and line bundles: core result",
+          "subgoals": [
+            "Explain the central statement for Cartier divisors and line bundles in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cartier divisors and line bundles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cartier divisors and line bundles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.cartier_divisor.md"
+    },
+    {
+      "id": "ag.curves.linear_equivalence",
+      "label": "Linear equivalence and divisor class groups",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.weil_divisor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear equivalence and divisor class groups: definitions and notation",
+        "Linear equivalence and divisor class groups: core result",
+        "Linear equivalence and divisor class groups: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear equivalence and divisor class groups: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear equivalence and divisor class groups",
+            "Identify the spaces, equations and hypotheses in Linear equivalence and divisor class groups",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear equivalence and divisor class groups: core result",
+          "subgoals": [
+            "Explain the central statement for Linear equivalence and divisor class groups in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear equivalence and divisor class groups: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear equivalence and divisor class groups",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.linear_equivalence.md"
+    },
+    {
+      "id": "ag.curves.genus",
+      "label": "Genus of a curve",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.curve",
+        "ag.curves.linear_equivalence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Genus of a curve: definitions and notation",
+        "Genus of a curve: core result",
+        "Genus of a curve: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Genus of a curve: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Genus of a curve",
+            "Identify the spaces, equations and hypotheses in Genus of a curve",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Genus of a curve: core result",
+          "subgoals": [
+            "Explain the central statement for Genus of a curve in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Genus of a curve: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Genus of a curve",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.genus.md"
+    },
+    {
+      "id": "ag.curves.riemann_roch",
+      "label": "Riemann-Roch theorem",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.genus",
+        "ag.curves.cartier_divisor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Riemann-Roch theorem: definitions and notation",
+        "Riemann-Roch theorem: core result",
+        "Riemann-Roch theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Riemann-Roch theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Riemann-Roch theorem",
+            "Identify the spaces, equations and hypotheses in Riemann-Roch theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Riemann-Roch theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Riemann-Roch theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Riemann-Roch theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Riemann-Roch theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.riemann_roch.md"
+    },
+    {
+      "id": "ag.curves.elliptic",
+      "label": "Elliptic curves as group varieties",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.genus",
+        "ag.curves.riemann_roch"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elliptic curves as group varieties: definitions and notation",
+        "Elliptic curves as group varieties: core result",
+        "Elliptic curves as group varieties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elliptic curves as group varieties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Elliptic curves as group varieties",
+            "Identify the spaces, equations and hypotheses in Elliptic curves as group varieties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elliptic curves as group varieties: core result",
+          "subgoals": [
+            "Explain the central statement for Elliptic curves as group varieties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elliptic curves as group varieties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elliptic curves as group varieties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.elliptic.md"
+    },
+    {
+      "id": "ag.curves.differentials",
+      "label": "Canonical divisors and differentials",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.riemann_roch"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Canonical divisors and differentials: definitions and notation",
+        "Canonical divisors and differentials: core result",
+        "Canonical divisors and differentials: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Canonical divisors and differentials: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Canonical divisors and differentials",
+            "Identify the spaces, equations and hypotheses in Canonical divisors and differentials",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Canonical divisors and differentials: core result",
+          "subgoals": [
+            "Explain the central statement for Canonical divisors and differentials in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Canonical divisors and differentials: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Canonical divisors and differentials",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.differentials.md"
+    },
+    {
+      "id": "ag.curves.singular_curve",
+      "label": "Singular curves and geometric genus",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.curves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.curves.genus",
+        "ag.local_geometry.normalization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Singular curves and geometric genus: definitions and notation",
+        "Singular curves and geometric genus: core result",
+        "Singular curves and geometric genus: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Singular curves and geometric genus: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Singular curves and geometric genus",
+            "Identify the spaces, equations and hypotheses in Singular curves and geometric genus",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Singular curves and geometric genus: core result",
+          "subgoals": [
+            "Explain the central statement for Singular curves and geometric genus in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Singular curves and geometric genus: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Singular curves and geometric genus",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.curves.singular_curve.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.presheaf",
+      "label": "Presheaves on topological spaces",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.contravariant",
+        "topo.basics.open_closed"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Presheaves on topological spaces: definitions and notation",
+        "Presheaves on topological spaces: core result",
+        "Presheaves on topological spaces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Presheaves on topological spaces: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Presheaves on topological spaces",
+            "Identify the spaces, equations and hypotheses in Presheaves on topological spaces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Presheaves on topological spaces: core result",
+          "subgoals": [
+            "Explain the central statement for Presheaves on topological spaces in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Presheaves on topological spaces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Presheaves on topological spaces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.presheaf.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.sheaf",
+      "label": "Sheaves and gluing",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.presheaf"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Sheaves and gluing: definitions and notation",
+        "Sheaves and gluing: core result",
+        "Sheaves and gluing: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Sheaves and gluing: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Sheaves and gluing",
+            "Identify the spaces, equations and hypotheses in Sheaves and gluing",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Sheaves and gluing: core result",
+          "subgoals": [
+            "Explain the central statement for Sheaves and gluing in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Sheaves and gluing: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Sheaves and gluing",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.sheaf.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.stalks",
+      "label": "Stalks and germs",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.sheaf"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Stalks and germs: definitions and notation",
+        "Stalks and germs: core result",
+        "Stalks and germs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Stalks and germs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Stalks and germs",
+            "Identify the spaces, equations and hypotheses in Stalks and germs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Stalks and germs: core result",
+          "subgoals": [
+            "Explain the central statement for Stalks and germs in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Stalks and germs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Stalks and germs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.stalks.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.sheafification",
+      "label": "Sheafification",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.stalks"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Sheafification: definitions and notation",
+        "Sheafification: core result",
+        "Sheafification: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Sheafification: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Sheafification",
+            "Identify the spaces, equations and hypotheses in Sheafification",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Sheafification: core result",
+          "subgoals": [
+            "Explain the central statement for Sheafification in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Sheafification: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Sheafification",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.sheafification.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.ringed_space",
+      "label": "Ringed spaces",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.sheaf",
+        "topo.basics.spaces"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ringed spaces: definitions and notation",
+        "Ringed spaces: core result",
+        "Ringed spaces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ringed spaces: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ringed spaces",
+            "Identify the spaces, equations and hypotheses in Ringed spaces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ringed spaces: core result",
+          "subgoals": [
+            "Explain the central statement for Ringed spaces in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ringed spaces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ringed spaces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.ringed_space.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.spec",
+      "label": "Spectrum of a ring",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "abstract.rings.prime_ideal",
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Spectrum of a ring: definitions and notation",
+        "Spectrum of a ring: core result",
+        "Spectrum of a ring: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Spectrum of a ring: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Spectrum of a ring",
+            "Identify the spaces, equations and hypotheses in Spectrum of a ring",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Spectrum of a ring: core result",
+          "subgoals": [
+            "Explain the central statement for Spectrum of a ring in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Spectrum of a ring: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Spectrum of a ring",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.spec.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.scheme",
+      "label": "Schemes and affine schemes",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.spec",
+        "ag.sheaves_schemes.ringed_space"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Schemes and affine schemes: definitions and notation",
+        "Schemes and affine schemes: core result",
+        "Schemes and affine schemes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Schemes and affine schemes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Schemes and affine schemes",
+            "Identify the spaces, equations and hypotheses in Schemes and affine schemes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Schemes and affine schemes: core result",
+          "subgoals": [
+            "Explain the central statement for Schemes and affine schemes in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Schemes and affine schemes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Schemes and affine schemes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.scheme.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.fiber_product",
+      "label": "Fiber products of schemes",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.scheme",
+        "cat.limits.pullback"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fiber products of schemes: definitions and notation",
+        "Fiber products of schemes: core result",
+        "Fiber products of schemes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fiber products of schemes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fiber products of schemes",
+            "Identify the spaces, equations and hypotheses in Fiber products of schemes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fiber products of schemes: core result",
+          "subgoals": [
+            "Explain the central statement for Fiber products of schemes in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fiber products of schemes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fiber products of schemes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.fiber_product.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.coherent_sheaves",
+      "label": "Coherent sheaves",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.scheme",
+        "abstract.rings.noetherian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coherent sheaves: definitions and notation",
+        "Coherent sheaves: core result",
+        "Coherent sheaves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coherent sheaves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coherent sheaves",
+            "Identify the spaces, equations and hypotheses in Coherent sheaves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coherent sheaves: core result",
+          "subgoals": [
+            "Explain the central statement for Coherent sheaves in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coherent sheaves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coherent sheaves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.coherent_sheaves.md"
+    },
+    {
+      "id": "ag.sheaves_schemes.sheaf_cohomology",
+      "label": "Sheaf cohomology",
+      "domain": "algebraic_geometry",
+      "subdomain": "ag.sheaves_schemes",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ag.sheaves_schemes.coherent_sheaves",
+        "ag.curves.cartier_divisor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Sheaf cohomology: definitions and notation",
+        "Sheaf cohomology: core result",
+        "Sheaf cohomology: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Sheaf cohomology: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Sheaf cohomology",
+            "Identify the spaces, equations and hypotheses in Sheaf cohomology",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Sheaf cohomology: core result",
+          "subgoals": [
+            "Explain the central statement for Sheaf cohomology in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Sheaf cohomology: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Sheaf cohomology",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/ag.sheaves_schemes.sheaf_cohomology.md"
+    }
+  ]
+}

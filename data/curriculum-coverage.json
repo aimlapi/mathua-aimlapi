@@ -153,15 +153,19 @@
     {
       "code": "14",
       "label": "Algebraic geometry",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        14
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "algebraic_geometry"
       ],
+      "existing_subdomains": [
+        "ag.affine",
+        "ag.curves",
+        "ag.local_geometry",
+        "ag.projective",
+        "ag.sheaves_schemes"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1268,25 +1272,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 14,
-      "domain": "algebraic_geometry",
-      "course": "ag",
-      "concepts": 50,
-      "subdomains": [
-        "ag.affine",
-        "ag.projective",
-        "ag.local_geometry",
-        "ag.curves",
-        "ag.sheaves_schemes"
-      ],
-      "msc": [
-        "14"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 15,
       "domain": "functional_analysis",
       "course": "fa",
@@ -1656,6 +1641,25 @@
       ],
       "msc": [
         "18"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 14,
+      "domain": "algebraic_geometry",
+      "course": "ag",
+      "concepts": 50,
+      "subdomains": [
+        "ag.affine",
+        "ag.projective",
+        "ag.local_geometry",
+        "ag.curves",
+        "ag.sheaves_schemes"
+      ],
+      "msc": [
+        "14"
       ],
       "physics_areas": [],
       "kind": "new_domain",

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Riemann-Roch theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Riemann-Roch theorem",
+      "Identify the spaces, equations and hypotheses in Riemann-Roch theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Riemann-Roch theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Riemann-Roch theorem in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Riemann-Roch theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Riemann-Roch theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

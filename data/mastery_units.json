@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3130,
-  "unit_count": 177,
+  "concept_count": 3180,
+  "unit_count": 182,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -511,6 +511,134 @@
         "alg.seq.induction"
       ],
       "concept_count": 13
+    },
+    {
+      "id": "algebraic_geometry.b11",
+      "title": "Algebraic Geometry · Stage 12",
+      "domain": "algebraic_geometry",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 35,
+      "subdomains": [
+        "ag.affine",
+        "ag.projective"
+      ],
+      "concept_ids": [
+        "ag.affine.coordinate_ring",
+        "ag.affine.groebner_geometry",
+        "ag.affine.hypersurface",
+        "ag.affine.irreducible",
+        "ag.affine.linear_variety",
+        "ag.affine.nullstellensatz",
+        "ag.affine.variety",
+        "ag.affine.zariski",
+        "ag.projective.charts",
+        "ag.projective.homogeneous_ideal",
+        "ag.projective.projective_subspaces",
+        "ag.projective.space"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "algebraic_geometry.b12",
+      "title": "Algebraic Geometry · Stage 13",
+      "domain": "algebraic_geometry",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "ag.affine",
+        "ag.local_geometry",
+        "ag.projective"
+      ],
+      "concept_ids": [
+        "ag.affine.vanishing_ideal",
+        "ag.local_geometry.blowup",
+        "ag.local_geometry.dimension",
+        "ag.local_geometry.function_field",
+        "ag.local_geometry.rational_map",
+        "ag.local_geometry.tangent_space",
+        "ag.projective.bezout",
+        "ag.projective.homogenization",
+        "ag.projective.projective_variety",
+        "ag.projective.quadrics",
+        "ag.projective.segre",
+        "ag.projective.veronese"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "algebraic_geometry.b13",
+      "title": "Algebraic Geometry · Stage 14",
+      "domain": "algebraic_geometry",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "ag.affine",
+        "ag.curves",
+        "ag.local_geometry",
+        "ag.sheaves_schemes"
+      ],
+      "concept_ids": [
+        "ag.affine.morphisms",
+        "ag.curves.curve",
+        "ag.curves.valuations",
+        "ag.curves.weil_divisor",
+        "ag.local_geometry.local_ring",
+        "ag.local_geometry.multiplicity",
+        "ag.local_geometry.normalization",
+        "ag.local_geometry.singular_locus",
+        "ag.local_geometry.smooth",
+        "ag.sheaves_schemes.spec"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "algebraic_geometry.b14",
+      "title": "Algebraic Geometry · Stage 15",
+      "domain": "algebraic_geometry",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "ag.curves",
+        "ag.sheaves_schemes"
+      ],
+      "concept_ids": [
+        "ag.curves.cartier_divisor",
+        "ag.curves.genus",
+        "ag.curves.linear_equivalence",
+        "ag.curves.riemann_roch",
+        "ag.curves.singular_curve",
+        "ag.sheaves_schemes.presheaf",
+        "ag.sheaves_schemes.ringed_space",
+        "ag.sheaves_schemes.sheaf",
+        "ag.sheaves_schemes.stalks"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "algebraic_geometry.b15",
+      "title": "Algebraic Geometry · Stage 16",
+      "domain": "algebraic_geometry",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "ag.curves",
+        "ag.sheaves_schemes"
+      ],
+      "concept_ids": [
+        "ag.curves.differentials",
+        "ag.curves.elliptic",
+        "ag.sheaves_schemes.coherent_sheaves",
+        "ag.sheaves_schemes.fiber_product",
+        "ag.sheaves_schemes.scheme",
+        "ag.sheaves_schemes.sheaf_cohomology",
+        "ag.sheaves_schemes.sheafification"
+      ],
+      "concept_count": 7
     },
     {
       "id": "arithmetic.b0",

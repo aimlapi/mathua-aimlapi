@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Rational maps and birational equivalence: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Rational maps and birational equivalence",
+      "Identify the spaces, equations and hypotheses in Rational maps and birational equivalence",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Rational maps and birational equivalence: core result",
+    "subgoals": [
+      "Explain the central statement for Rational maps and birational equivalence in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Rational maps and birational equivalence: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Rational maps and birational equivalence",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

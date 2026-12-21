@@ -4415,6 +4415,916 @@
     "subdomain": "algebra.linear"
   },
   {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.variety",
+    "key_prerequisites": [
+      "abstract.rings.polynomial",
+      "topo.basics.spaces"
+    ],
+    "label": "Affine algebraic sets",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "abstract.rings.polynomial",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.zariski",
+    "key_prerequisites": [
+      "ag.affine.variety"
+    ],
+    "label": "Zariski topology on affine space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.variety"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.coordinate_ring",
+    "key_prerequisites": [
+      "ag.affine.variety",
+      "abstract.rings.ideal"
+    ],
+    "label": "Coordinate rings of affine varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.variety",
+      "abstract.rings.ideal"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.nullstellensatz",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring"
+    ],
+    "label": "Hilbert Nullstellensatz",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.irreducible",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.prime_ideal"
+    ],
+    "label": "Irreducible varieties and components",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.prime_ideal"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.morphisms",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring",
+      "cat.basics.category"
+    ],
+    "label": "Polynomial maps and morphisms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring",
+      "cat.basics.category"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.hypersurface",
+    "key_prerequisites": [
+      "ag.affine.variety"
+    ],
+    "label": "Affine hypersurfaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.variety"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.linear_variety",
+    "key_prerequisites": [
+      "ag.affine.variety"
+    ],
+    "label": "Linear varieties and affine subspaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.variety"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.vanishing_ideal",
+    "key_prerequisites": [
+      "ag.affine.nullstellensatz"
+    ],
+    "label": "Vanishing ideals and ideal-variety correspondence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.nullstellensatz"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.affine.groebner_geometry",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.groebner"
+    ],
+    "label": "Groebner bases and normal forms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.groebner"
+    ],
+    "subdomain": "ag.affine"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.space",
+    "key_prerequisites": [
+      "ag.affine.variety",
+      "topo.basics.spaces"
+    ],
+    "label": "Projective space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.variety",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.charts",
+    "key_prerequisites": [
+      "ag.projective.space"
+    ],
+    "label": "Affine charts of projective space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.space"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.projective_subspaces",
+    "key_prerequisites": [
+      "ag.projective.space"
+    ],
+    "label": "Projective subspaces and incidence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.space"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.homogeneous_ideal",
+    "key_prerequisites": [
+      "ag.projective.space",
+      "abstract.rings.ideal"
+    ],
+    "label": "Homogeneous ideals and graded coordinate rings",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.space",
+      "abstract.rings.ideal"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.projective_variety",
+    "key_prerequisites": [
+      "ag.projective.homogeneous_ideal"
+    ],
+    "label": "Projective varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.homogeneous_ideal"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.homogenization",
+    "key_prerequisites": [
+      "ag.projective.projective_variety"
+    ],
+    "label": "Homogenization and dehomogenization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.projective_variety"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.bezout",
+    "key_prerequisites": [
+      "ag.projective.projective_variety"
+    ],
+    "label": "Bezout theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.projective_variety"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.segre",
+    "key_prerequisites": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ],
+    "label": "Segre embeddings",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.veronese",
+    "key_prerequisites": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ],
+    "label": "Veronese embeddings",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.projective.quadrics",
+    "key_prerequisites": [
+      "ag.projective.projective_variety",
+      "abstract.rings.polynomial"
+    ],
+    "label": "Conics and quadrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.projective_variety",
+      "abstract.rings.polynomial"
+    ],
+    "subdomain": "ag.projective"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.function_field",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring",
+      "ag.affine.irreducible"
+    ],
+    "label": "Function fields of varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring",
+      "ag.affine.irreducible"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.rational_map",
+    "key_prerequisites": [
+      "ag.local_geometry.function_field"
+    ],
+    "label": "Rational maps and birational equivalence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.function_field"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.blowup",
+    "key_prerequisites": [
+      "ag.local_geometry.rational_map",
+      "ag.affine.variety"
+    ],
+    "label": "Blowing up and exceptional divisors",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.rational_map",
+      "ag.affine.variety"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.dimension",
+    "key_prerequisites": [
+      "ag.local_geometry.function_field"
+    ],
+    "label": "Dimension of varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.function_field"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.tangent_space",
+    "key_prerequisites": [
+      "ag.affine.coordinate_ring",
+      "ag.local_geometry.dimension"
+    ],
+    "label": "Zariski tangent space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.affine.coordinate_ring",
+      "ag.local_geometry.dimension"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.smooth",
+    "key_prerequisites": [
+      "ag.local_geometry.tangent_space"
+    ],
+    "label": "Smooth and singular points",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.tangent_space"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.local_ring",
+    "key_prerequisites": [
+      "ag.local_geometry.tangent_space",
+      "abstract.rings.local"
+    ],
+    "label": "Local rings of varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.tangent_space",
+      "abstract.rings.local"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.multiplicity",
+    "key_prerequisites": [
+      "ag.local_geometry.local_ring"
+    ],
+    "label": "Intersection multiplicity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.local_ring"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.normalization",
+    "key_prerequisites": [
+      "ag.local_geometry.smooth",
+      "abstract.rings.integral_closure"
+    ],
+    "label": "Normalization of curves and varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.smooth",
+      "abstract.rings.integral_closure"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.local_geometry.singular_locus",
+    "key_prerequisites": [
+      "ag.local_geometry.smooth",
+      "ag.local_geometry.multiplicity"
+    ],
+    "label": "Singular locus and Jacobian ideal",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.local_geometry.smooth",
+      "ag.local_geometry.multiplicity"
+    ],
+    "subdomain": "ag.local_geometry"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.curve",
+    "key_prerequisites": [
+      "ag.projective.projective_variety",
+      "ag.local_geometry.smooth"
+    ],
+    "label": "Algebraic curves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.projective.projective_variety",
+      "ag.local_geometry.smooth"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.valuations",
+    "key_prerequisites": [
+      "ag.curves.curve",
+      "ag.local_geometry.local_ring"
+    ],
+    "label": "Valuations and local rings on curves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.curve",
+      "ag.local_geometry.local_ring"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.weil_divisor",
+    "key_prerequisites": [
+      "ag.curves.curve"
+    ],
+    "label": "Weil divisors",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.curve"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.cartier_divisor",
+    "key_prerequisites": [
+      "ag.curves.weil_divisor",
+      "abstract.rings.localization"
+    ],
+    "label": "Cartier divisors and line bundles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.weil_divisor",
+      "abstract.rings.localization"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.linear_equivalence",
+    "key_prerequisites": [
+      "ag.curves.weil_divisor"
+    ],
+    "label": "Linear equivalence and divisor class groups",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.weil_divisor"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.genus",
+    "key_prerequisites": [
+      "ag.curves.curve",
+      "ag.curves.linear_equivalence"
+    ],
+    "label": "Genus of a curve",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.curve",
+      "ag.curves.linear_equivalence"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.riemann_roch",
+    "key_prerequisites": [
+      "ag.curves.genus",
+      "ag.curves.cartier_divisor"
+    ],
+    "label": "Riemann-Roch theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.genus",
+      "ag.curves.cartier_divisor"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.elliptic",
+    "key_prerequisites": [
+      "ag.curves.genus",
+      "ag.curves.riemann_roch"
+    ],
+    "label": "Elliptic curves as group varieties",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.genus",
+      "ag.curves.riemann_roch"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.differentials",
+    "key_prerequisites": [
+      "ag.curves.riemann_roch"
+    ],
+    "label": "Canonical divisors and differentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.riemann_roch"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.curves.singular_curve",
+    "key_prerequisites": [
+      "ag.curves.genus",
+      "ag.local_geometry.normalization"
+    ],
+    "label": "Singular curves and geometric genus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.curves.genus",
+      "ag.local_geometry.normalization"
+    ],
+    "subdomain": "ag.curves"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.presheaf",
+    "key_prerequisites": [
+      "cat.functors.contravariant",
+      "topo.basics.open_closed"
+    ],
+    "label": "Presheaves on topological spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "cat.functors.contravariant",
+      "topo.basics.open_closed"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.sheaf",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.presheaf"
+    ],
+    "label": "Sheaves and gluing",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.presheaf"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.stalks",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.sheaf"
+    ],
+    "label": "Stalks and germs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.sheaf"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.sheafification",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.stalks"
+    ],
+    "label": "Sheafification",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.stalks"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.ringed_space",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.sheaf",
+      "topo.basics.spaces"
+    ],
+    "label": "Ringed spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.sheaf",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.spec",
+    "key_prerequisites": [
+      "abstract.rings.prime_ideal",
+      "cat.basics.category"
+    ],
+    "label": "Spectrum of a ring",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "abstract.rings.prime_ideal",
+      "cat.basics.category"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.scheme",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.spec",
+      "ag.sheaves_schemes.ringed_space"
+    ],
+    "label": "Schemes and affine schemes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.spec",
+      "ag.sheaves_schemes.ringed_space"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.fiber_product",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.scheme",
+      "cat.limits.pullback"
+    ],
+    "label": "Fiber products of schemes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.scheme",
+      "cat.limits.pullback"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.coherent_sheaves",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.scheme",
+      "abstract.rings.noetherian"
+    ],
+    "label": "Coherent sheaves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.scheme",
+      "abstract.rings.noetherian"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
+    "domain": "algebraic_geometry",
+    "grading_type": "numeric",
+    "id": "ag.sheaves_schemes.sheaf_cohomology",
+    "key_prerequisites": [
+      "ag.sheaves_schemes.coherent_sheaves",
+      "ag.curves.cartier_divisor"
+    ],
+    "label": "Sheaf cohomology",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ag.sheaves_schemes.coherent_sheaves",
+      "ag.curves.cartier_divisor"
+    ],
+    "subdomain": "ag.sheaves_schemes"
+  },
+  {
     "domain": "arithmetic",
     "grading_type": "numeric",
     "id": "arith.add.single",

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Weil divisors: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Weil divisors",
+      "Identify the spaces, equations and hypotheses in Weil divisors",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Weil divisors: core result",
+    "subgoals": [
+      "Explain the central statement for Weil divisors in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Weil divisors: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Weil divisors",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Linear varieties and affine subspaces: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Linear varieties and affine subspaces",
+      "Identify the spaces, equations and hypotheses in Linear varieties and affine subspaces",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Linear varieties and affine subspaces: core result",
+    "subgoals": [
+      "Explain the central statement for Linear varieties and affine subspaces in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Linear varieties and affine subspaces: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Linear varieties and affine subspaces",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

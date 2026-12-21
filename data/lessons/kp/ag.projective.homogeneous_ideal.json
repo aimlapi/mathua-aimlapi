@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Homogeneous ideals and graded coordinate rings: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Homogeneous ideals and graded coordinate rings",
+      "Identify the spaces, equations and hypotheses in Homogeneous ideals and graded coordinate rings",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Homogeneous ideals and graded coordinate rings: core result",
+    "subgoals": [
+      "Explain the central statement for Homogeneous ideals and graded coordinate rings in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Homogeneous ideals and graded coordinate rings: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Homogeneous ideals and graded coordinate rings",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

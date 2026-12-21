@@ -30,6 +30,7 @@ const DOMAIN_COLORS = {
   optimization:         '#2dd4bf',
   logic:                '#93c5fd',
   category_theory:      '#f472b6',
+  algebraic_geometry:   '#fb923c',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -60,6 +61,7 @@ const DOMAIN_COLORS_LIGHT = {
   optimization:         '#0f766e',
   logic:                '#2563eb',
   category_theory:      '#be185d',
+  algebraic_geometry:   '#c2410c',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -90,6 +92,7 @@ export const DOMAIN_ORDER = [
   'optimization',
   'logic',
   'category_theory',
+  'algebraic_geometry',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -120,6 +123,7 @@ export const DOMAIN_LABELS = {
   optimization: 'Optimization',
   logic: 'Mathematical Logic',
   category_theory: 'Category Theory',
+  algebraic_geometry: 'Algebraic Geometry',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

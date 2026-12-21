@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Polynomial maps and morphisms: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Polynomial maps and morphisms",
+      "Identify the spaces, equations and hypotheses in Polynomial maps and morphisms",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Polynomial maps and morphisms: core result",
+    "subgoals": [
+      "Explain the central statement for Polynomial maps and morphisms in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Polynomial maps and morphisms: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Polynomial maps and morphisms",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

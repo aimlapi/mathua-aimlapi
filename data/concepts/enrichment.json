@@ -1,6 +1,6 @@
 [
   {
-    "heuristic": "trig siblings interfere \u2014 non-trivial group 5 members",
+    "heuristic": "trig siblings interfere — non-trivial group 5 members",
     "interference_group": "trig.basic",
     "members": [
       "trig.basics.radians",
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "heuristic": "abstract group siblings interfere \u2014 normal/lagrange/quotient/action/sylow",
+    "heuristic": "abstract group siblings interfere — normal/lagrange/quotient/action/sylow",
     "interference_group": "abstract.group",
     "members": [
       "abstract.group.normal",
@@ -43,7 +43,7 @@
     ]
   },
   {
-    "heuristic": "ml arch siblings interfere \u2014 cnn/rnn/transformer/gan",
+    "heuristic": "ml arch siblings interfere — cnn/rnn/transformer/gan",
     "interference_group": "ml.arch",
     "members": [
       "ml.arch.cnn",
@@ -63,8 +63,8 @@
     ]
   },
   {
-    "heuristic": "new subdomains for ML beyond 20 \u2014 ml.reinforcement / ml.nlp",
-    "note": "Future ML 20\u219230 will split single subdomain machine_learning.neural_networks into ml.reinforcement and ml.nlp to restore scheduler dissimilarity (scheduler.go:80 NextSmart distinct subdomain filter) \u2014 reserve note, no interference yet"
+    "heuristic": "new subdomains for ML beyond 20 — ml.reinforcement / ml.nlp",
+    "note": "Future ML 20→30 will split single subdomain machine_learning.neural_networks into ml.reinforcement and ml.nlp to restore scheduler dissimilarity (scheduler.go:80 NextSmart distinct subdomain filter) — reserve note, no interference yet"
   },
   {
     "heuristic": "linalg determinant and inverse siblings interfere",
@@ -3284,7 +3284,7 @@
       "alg.func.concept"
     ],
     "heuristic": "calc.encompasses.alg",
-    "note": "calc.* encompasses alg.* \u2014 higher integration encompasses function concept for layering",
+    "note": "calc.* encompasses alg.* — higher integration encompasses function concept for layering",
     "variants": [
       {
         "difficulty": 0.3,
@@ -10339,7 +10339,7 @@
       "ml.regularization",
       "ml.loss.cross_entropy"
     ],
-    "heuristic": "ml dropout variants \u2014 easy/hard",
+    "heuristic": "ml dropout variants — easy/hard",
     "variants": [
       {
         "difficulty": 0.3,
@@ -22074,6 +22074,336 @@
       "cat.yoneda.yoneda_embedding",
       "cat.functors.full",
       "cat.functors.faithful"
+    ]
+  },
+  {
+    "id": "ag.affine.variety",
+    "encompasses": [
+      "abstract.rings.polynomial",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "ag.affine.zariski",
+    "encompasses": [
+      "ag.affine.variety"
+    ]
+  },
+  {
+    "id": "ag.affine.coordinate_ring",
+    "encompasses": [
+      "ag.affine.variety",
+      "abstract.rings.ideal"
+    ]
+  },
+  {
+    "id": "ag.affine.nullstellensatz",
+    "encompasses": [
+      "ag.affine.coordinate_ring"
+    ]
+  },
+  {
+    "id": "ag.affine.irreducible",
+    "encompasses": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.prime_ideal"
+    ]
+  },
+  {
+    "id": "ag.affine.morphisms",
+    "encompasses": [
+      "ag.affine.coordinate_ring",
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "ag.affine.hypersurface",
+    "encompasses": [
+      "ag.affine.variety"
+    ]
+  },
+  {
+    "id": "ag.affine.linear_variety",
+    "encompasses": [
+      "ag.affine.variety"
+    ]
+  },
+  {
+    "id": "ag.affine.vanishing_ideal",
+    "encompasses": [
+      "ag.affine.nullstellensatz"
+    ]
+  },
+  {
+    "id": "ag.affine.groebner_geometry",
+    "encompasses": [
+      "ag.affine.coordinate_ring",
+      "abstract.rings.groebner"
+    ]
+  },
+  {
+    "id": "ag.projective.space",
+    "encompasses": [
+      "ag.affine.variety",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "ag.projective.charts",
+    "encompasses": [
+      "ag.projective.space"
+    ]
+  },
+  {
+    "id": "ag.projective.projective_subspaces",
+    "encompasses": [
+      "ag.projective.space"
+    ]
+  },
+  {
+    "id": "ag.projective.homogeneous_ideal",
+    "encompasses": [
+      "ag.projective.space",
+      "abstract.rings.ideal"
+    ]
+  },
+  {
+    "id": "ag.projective.projective_variety",
+    "encompasses": [
+      "ag.projective.homogeneous_ideal"
+    ]
+  },
+  {
+    "id": "ag.projective.homogenization",
+    "encompasses": [
+      "ag.projective.projective_variety"
+    ]
+  },
+  {
+    "id": "ag.projective.bezout",
+    "encompasses": [
+      "ag.projective.projective_variety"
+    ]
+  },
+  {
+    "id": "ag.projective.segre",
+    "encompasses": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ]
+  },
+  {
+    "id": "ag.projective.veronese",
+    "encompasses": [
+      "ag.projective.space",
+      "ag.projective.homogeneous_ideal"
+    ]
+  },
+  {
+    "id": "ag.projective.quadrics",
+    "encompasses": [
+      "ag.projective.projective_variety",
+      "abstract.rings.polynomial"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.function_field",
+    "encompasses": [
+      "ag.affine.coordinate_ring",
+      "ag.affine.irreducible"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.rational_map",
+    "encompasses": [
+      "ag.local_geometry.function_field"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.blowup",
+    "encompasses": [
+      "ag.local_geometry.rational_map",
+      "ag.affine.variety"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.dimension",
+    "encompasses": [
+      "ag.local_geometry.function_field"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.tangent_space",
+    "encompasses": [
+      "ag.affine.coordinate_ring",
+      "ag.local_geometry.dimension"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.smooth",
+    "encompasses": [
+      "ag.local_geometry.tangent_space"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.local_ring",
+    "encompasses": [
+      "ag.local_geometry.tangent_space",
+      "abstract.rings.local"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.multiplicity",
+    "encompasses": [
+      "ag.local_geometry.local_ring"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.normalization",
+    "encompasses": [
+      "ag.local_geometry.smooth",
+      "abstract.rings.integral_closure"
+    ]
+  },
+  {
+    "id": "ag.local_geometry.singular_locus",
+    "encompasses": [
+      "ag.local_geometry.smooth",
+      "ag.local_geometry.multiplicity"
+    ]
+  },
+  {
+    "id": "ag.curves.curve",
+    "encompasses": [
+      "ag.projective.projective_variety",
+      "ag.local_geometry.smooth"
+    ]
+  },
+  {
+    "id": "ag.curves.valuations",
+    "encompasses": [
+      "ag.curves.curve",
+      "ag.local_geometry.local_ring"
+    ]
+  },
+  {
+    "id": "ag.curves.weil_divisor",
+    "encompasses": [
+      "ag.curves.curve"
+    ]
+  },
+  {
+    "id": "ag.curves.cartier_divisor",
+    "encompasses": [
+      "ag.curves.weil_divisor",
+      "abstract.rings.localization"
+    ]
+  },
+  {
+    "id": "ag.curves.linear_equivalence",
+    "encompasses": [
+      "ag.curves.weil_divisor"
+    ]
+  },
+  {
+    "id": "ag.curves.genus",
+    "encompasses": [
+      "ag.curves.curve",
+      "ag.curves.linear_equivalence"
+    ]
+  },
+  {
+    "id": "ag.curves.riemann_roch",
+    "encompasses": [
+      "ag.curves.genus",
+      "ag.curves.cartier_divisor"
+    ]
+  },
+  {
+    "id": "ag.curves.elliptic",
+    "encompasses": [
+      "ag.curves.genus",
+      "ag.curves.riemann_roch"
+    ]
+  },
+  {
+    "id": "ag.curves.differentials",
+    "encompasses": [
+      "ag.curves.riemann_roch"
+    ]
+  },
+  {
+    "id": "ag.curves.singular_curve",
+    "encompasses": [
+      "ag.curves.genus",
+      "ag.local_geometry.normalization"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.presheaf",
+    "encompasses": [
+      "cat.functors.contravariant",
+      "topo.basics.open_closed"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.sheaf",
+    "encompasses": [
+      "ag.sheaves_schemes.presheaf"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.stalks",
+    "encompasses": [
+      "ag.sheaves_schemes.sheaf"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.sheafification",
+    "encompasses": [
+      "ag.sheaves_schemes.stalks"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.ringed_space",
+    "encompasses": [
+      "ag.sheaves_schemes.sheaf",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.spec",
+    "encompasses": [
+      "abstract.rings.prime_ideal",
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.scheme",
+    "encompasses": [
+      "ag.sheaves_schemes.spec",
+      "ag.sheaves_schemes.ringed_space"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.fiber_product",
+    "encompasses": [
+      "ag.sheaves_schemes.scheme",
+      "cat.limits.pullback"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.coherent_sheaves",
+    "encompasses": [
+      "ag.sheaves_schemes.scheme",
+      "abstract.rings.noetherian"
+    ]
+  },
+  {
+    "id": "ag.sheaves_schemes.sheaf_cohomology",
+    "encompasses": [
+      "ag.sheaves_schemes.coherent_sheaves",
+      "ag.curves.cartier_divisor"
     ]
   }
 ]

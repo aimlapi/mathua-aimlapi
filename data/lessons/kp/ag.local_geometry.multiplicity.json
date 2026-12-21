@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Intersection multiplicity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Intersection multiplicity",
+      "Identify the spaces, equations and hypotheses in Intersection multiplicity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Intersection multiplicity: core result",
+    "subgoals": [
+      "Explain the central statement for Intersection multiplicity in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Intersection multiplicity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Intersection multiplicity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Groebner bases and normal forms: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Groebner bases and normal forms",
+      "Identify the spaces, equations and hypotheses in Groebner bases and normal forms",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Groebner bases and normal forms: core result",
+    "subgoals": [
+      "Explain the central statement for Groebner bases and normal forms in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Groebner bases and normal forms: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Groebner bases and normal forms",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
