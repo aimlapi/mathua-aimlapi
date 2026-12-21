@@ -42,7 +42,7 @@ func Register(reg *generator.Registry) {
 	reg.Register("calc.deriv.trig", &derivTrigGen{})
 	reg.Register("calc.deriv.exp_log", &derivExpLogGen{})
 	reg.Register("calc.deriv.applications", &derivApplicationsGen{})
-	reg.Register("calc.deriv.optimization", &varietyWrap{id: "calc.deriv.optimization", inner: &derivOptimizationGen{}})
+	reg.Register("calc.deriv.optimization", &derivOptimizationGen{})
 
 	reg.Register("calc.integral.indefinite", &integralIndefiniteGen{})
 	reg.Register("calc.integral.power_rule", &integralPowerRuleGen{})
@@ -516,15 +516,172 @@ func (g *derivApplicationsGen) Generate(ctx generator.GeneratorContext) generato
 
 type derivOptimizationGen struct{}
 
-func (g *derivOptimizationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
-	scale := int(1 + ctx.Difficulty*5)
-	perim := (rand.Intn(max(1, scale*2)) + 3) * 4 // 12, 16, 20, 24
-	width := perim / 4
-	area := width * width
+// optQuadratic evaluates a x^2 + b x + c.
+func optQuadratic(a, b, c, x int) int {
+	return a*x*x + b*x + c
+}
+
+// optLinearFactor renders x - r without a double sign when r is negative.
+func optLinearFactor(r int) string {
+	switch {
+	case r == 0:
+		return "x"
+	case r > 0:
+		return fmt.Sprintf("(x-%d)", r)
+	default:
+		return fmt.Sprintf("(x+%d)", -r)
+	}
+}
+
+func derivOptimizationGlobal(ctx generator.GeneratorContext, kp int) generator.Problem {
+	coeffs := []int{-3, -2, -1, 1, 2, 3}
+	a := coeffs[rand.Intn(len(coeffs))]
+	v := randRange(ctx.Difficulty, -3, 3)
+	k := randRange(ctx.Difficulty, -4, 4)
+	b := -2 * a * v
+	c := a*v*v + k
+	w1 := randRange(ctx.Difficulty, 1, 4)
+	w2 := randRange(ctx.Difficulty, 1, 4)
+	l := v - w1
+	r := v + w2
+	if rand.Intn(4) == 0 {
+		if rand.Intn(2) == 0 {
+			l = v + 1
+			r = v + w2 + 1
+		} else {
+			r = v - 1
+			l = v - w1 - 1
+		}
+	}
+	isMax := rand.Intn(2) == 0
+	f := formatPoly([]term{{a, 2}, {b, 1}, {c, 0}})
+	candidates := []struct{ x, y int }{
+		{l, optQuadratic(a, b, c, l)},
+		{r, optQuadratic(a, b, c, r)},
+	}
+	if l <= v && v <= r {
+		candidates = append(candidates, struct{ x, y int }{v, optQuadratic(a, b, c, v)})
+	}
+	best := candidates[0]
+	for _, cand := range candidates[1:] {
+		if (isMax && cand.y > best.y) || (!isMax && cand.y < best.y) {
+			best = cand
+		}
+	}
+	kind := "minimum"
+	if isMax {
+		kind = "maximum"
+	}
+	candidateParts := make([]string, 0, len(candidates))
+	for _, cand := range candidates {
+		candidateParts = append(candidateParts, fmt.Sprintf("\\(f(%d)=%d\\)", cand.x, cand.y))
+	}
+	var bestXs []string
+	for _, cand := range candidates {
+		if cand.y == best.y {
+			bestXs = append(bestXs, fmt.Sprintf("\\(x=%d\\)", cand.x))
+		}
+	}
+	deriv := formatPoly([]term{{2 * a, 1}, {b, 0}})
 	return generator.Problem{
-		Question:    fmt.Sprintf("A rectangle has perimeter %d. What width (in same units) maximizes area?", perim),
-		Answer:      fmt.Sprintf("%d", width),
-		Explanation: fmt.Sprintf("Let width=w, height=%d-w. Area A(w)=w(%d-w)=%dw-w². A'(w)=%d-2w=0 → w=%d. Maximum area = %d.", perim/2, perim/2, perim/2, perim/2, width, area),
+		Question: fmt.Sprintf("What is the global %s value of \\(f(x)=%s\\) on \\([%d,%d]\\)? (enter a number)", kind, f, l, r),
+		Answer:   strconv.Itoa(best.y),
+		Explanation: fmt.Sprintf(
+			"\\(f'(x)=%s\\) is zero at \\(x=%d\\). Compare the endpoints and every critical point inside the interval: %s. The global %s value is %d, attained at %s.",
+			deriv, v, strings.Join(candidateParts, ", "), kind, best.y, strings.Join(bestXs, " and ")),
+		Facts:     map[string]string{"answer": strconv.Itoa(best.y)},
+		KPOrdinal: kp,
+	}
+}
+
+func derivOptimizationLocal(ctx generator.GeneratorContext, kp int) generator.Problem {
+	r1 := randRange(ctx.Difficulty, -4, 2)
+	r2 := r1 + randRange(ctx.Difficulty, 1, 4)
+	s := r1 + r2
+	p := r1 * r2
+	c := randRange(ctx.Difficulty, -3, 3)
+	f := formatPoly([]term{{2, 3}, {-3 * s, 2}, {6 * p, 1}, {c, 0}})
+	fValue := func(x int) int {
+		return 2*x*x*x - 3*s*x*x + 6*p*x + c
+	}
+	askMax := rand.Intn(2) == 0
+	target := r2
+	kind := "minimum"
+	if askMax {
+		target = r1
+		kind = "maximum"
+	}
+	answer := target
+	question := fmt.Sprintf("For \\(f(x)=%s\\), what is the x-coordinate of the local %s? (enter a number)", f, kind)
+	if rand.Intn(2) == 0 {
+		answer = fValue(target)
+		question = fmt.Sprintf("For \\(f(x)=%s\\), what is the value of the local %s? (enter a number)", f, kind)
+	}
+	explanation := fmt.Sprintf(
+		"\\(f'(x)=6%s%s\\). The derivative changes from positive to negative at \\(x=%d\\), so this is the local maximum, and from negative to positive at \\(x=%d\\), so this is the local minimum. The local %s is at \\(x=%d\\) with \\(f(%d)=%d\\).",
+		optLinearFactor(r1), optLinearFactor(r2), r1, r2, kind, target, target, fValue(target))
+	return generator.Problem{
+		Question:    question,
+		Answer:      strconv.Itoa(answer),
+		Explanation: explanation,
+		Facts:       map[string]string{"answer": strconv.Itoa(answer)},
+		KPOrdinal:   kp,
+	}
+}
+
+func derivOptimizationConcavity(ctx generator.GeneratorContext, kp int) generator.Problem {
+	coeffs := []int{-3, -2, -1, 1, 2, 3}
+	a := coeffs[rand.Intn(len(coeffs))]
+	h := randRange(ctx.Difficulty, -4, 4)
+	b := -3 * a * h
+	c := randRange(ctx.Difficulty, -4, 4)
+	d := randRange(ctx.Difficulty, -4, 4)
+	f := formatPoly([]term{{a, 3}, {b, 2}, {c, 1}, {d, 0}})
+	first := formatPoly([]term{{3 * a, 2}, {2 * b, 1}, {c, 0}})
+	second := formatPoly([]term{{6 * a, 1}, {2 * b, 0}})
+	if rand.Intn(2) == 0 {
+		return generator.Problem{
+			Question: fmt.Sprintf("What is the x-coordinate of the inflection point of \\(f(x)=%s\\)? (enter a number)", f),
+			Answer:   strconv.Itoa(h),
+			Explanation: fmt.Sprintf(
+				"\\(f'(x)=%s\\) and \\(f''(x)=%s\\). The second derivative is zero at \\(x=%d\\) and changes sign there, so \\(x=%d\\) is the inflection point.",
+				first, second, h, h),
+			Facts:     map[string]string{"answer": strconv.Itoa(h)},
+			KPOrdinal: kp,
+		}
+	}
+	step := randRange(ctx.Difficulty, 1, 4)
+	p := h + step
+	if rand.Intn(2) == 0 {
+		p = h - step
+	}
+	value := 6 * a * (p - h)
+	comparison := "above"
+	shape := "upward"
+	if value < 0 {
+		comparison = "below"
+		shape = "downward"
+	}
+	return generator.Problem{
+		Question: fmt.Sprintf("For \\(f(x)=%s\\), what is \\(f''(%d)\\)? (enter a number)", f, p),
+		Answer:   strconv.Itoa(value),
+		Explanation: fmt.Sprintf(
+			"\\(f'(x)=%s\\) and \\(f''(x)=%s\\). Thus \\(f''(%d)=%d\\), which is %s zero, so the graph is concave %s at \\(x=%d\\). The concavity changes at \\(x=%d\\).",
+			first, second, p, value, comparison, shape, p, h),
+		Facts:     map[string]string{"answer": strconv.Itoa(value)},
+		KPOrdinal: kp,
+	}
+}
+
+func (g *derivOptimizationGen) Generate(ctx generator.GeneratorContext) generator.Problem {
+	kp := calcKP(ctx)
+	switch kp {
+	case 1:
+		return derivOptimizationGlobal(ctx, kp)
+	case 2:
+		return derivOptimizationLocal(ctx, kp)
+	default:
+		return derivOptimizationConcavity(ctx, kp)
 	}
 }
 
@@ -2902,19 +3059,59 @@ func (g *derivNewtonGen) Generate(ctx generator.GeneratorContext) generator.Prob
 type derivErrorPropGen struct{}
 
 func (g *derivErrorPropGen) Generate(ctx generator.GeneratorContext) generator.Problem {
-	// y=x^n with x measured as x0±dx gives dy = n x0^(n-1) dx.
-	n := randRange(ctx.Difficulty, 2, 3)
-	x0 := randRange(ctx.Difficulty, 2, 5)
-	dx := []float64{0.1, 0.2}[rand.Intn(2)]
-	dy := float64(n*intPow(x0, n-1)) * dx
-	return generator.Problem{
-		Question: fmt.Sprintf("If \\(y=x^{%d}\\) and \\(x=%d\\pm %.1f\\), estimate \\(\\Delta y\\). (enter a decimal)", n, x0, dx),
-		Answer:   decimal(dy, 4),
-		Explanation: fmt.Sprintf(
-			"Subgoal 1: For small changes \\(\\Delta y \\approx dy = f'(x)\\,dx\\).\n"+
-				"Subgoal 2: \\(f'(x)=%d%s\\), so \\(f'(%d)=%d\\).\n"+
-				"Subgoal 3: \\(\\Delta y \\approx %d \\cdot %.1f = %s\\).",
-			n, varPow("x", n-1), x0, n*intPow(x0, n-1), n*intPow(x0, n-1), dx, decimal(dy, 4)),
+	kp := calcKP(ctx)
+	switch kp {
+	case 1:
+		// y=x^n with x measured as x0±dx gives dy = n x0^(n-1) dx.
+		n := randRange(ctx.Difficulty, 2, 3)
+		x0 := randRange(ctx.Difficulty, 2, 5)
+		dx := []float64{0.1, 0.2}[rand.Intn(2)]
+		deriv := n * intPow(x0, n-1)
+		dy := float64(deriv) * dx
+		return generator.Problem{
+			Question: fmt.Sprintf("If \\(y=x^{%d}\\) and \\(x=%d\\pm %.1f\\), estimate \\(\\Delta y\\). (enter a decimal)", n, x0, dx),
+			Answer:   decimal(dy, 4),
+			Explanation: fmt.Sprintf(
+				"Subgoal 1: For small changes \\(\\Delta y \\approx dy = f'(x)\\,dx\\).\n"+
+					"Subgoal 2: \\(f'(x)=%d%s\\), so \\(f'(%d)=%d\\).\n"+
+					"Subgoal 3: \\(\\Delta y \\approx %d \\cdot %.1f = %s\\).",
+				n, varPow("x", n-1), x0, deriv, deriv, dx, decimal(dy, 4)),
+			Facts:     map[string]string{"answer": decimal(dy, 4)},
+			KPOrdinal: kp,
+		}
+	case 2:
+		// y=sqrt(x) at x0=k^2 gives sqrt(x0)=k and dy = dx/(2k).
+		k := randRange(ctx.Difficulty, 2, 10)
+		x0 := k * k
+		dx := []float64{0.1, 0.2}[rand.Intn(2)]
+		dy := dx / (2 * float64(k))
+		return generator.Problem{
+			Question: fmt.Sprintf("If \\(y=\\sqrt{x}\\) and \\(x=%d\\pm %.1f\\), estimate \\(\\Delta y\\). (enter a decimal)", x0, dx),
+			Answer:   decimal(dy, 4),
+			Explanation: fmt.Sprintf(
+				"Subgoal 1: Differentiate \\(y=\\sqrt{x}\\) to get \\(f'(x)=1/(2\\sqrt{x})\\).\n"+
+					"Subgoal 2: Since \\(\\sqrt{%d}=%d\\), \\(f'(%d)=1/(2\\cdot %d)\\).\n"+
+					"Subgoal 3: \\(\\Delta y \\approx 1/(2\\cdot %d) \\cdot %.1f = %s\\).",
+				x0, k, x0, k, k, dx, decimal(dy, 4)),
+			Facts:     map[string]string{"answer": decimal(dy, 4)},
+			KPOrdinal: kp,
+		}
+	default:
+		// y=1/x has |f'(x)|=1/x^2, so the error magnitude is dx/x0^2.
+		x0 := randRange(ctx.Difficulty, 2, 6)
+		dx := []float64{0.1, 0.2}[rand.Intn(2)]
+		dy := dx / float64(x0*x0)
+		return generator.Problem{
+			Question: fmt.Sprintf("If \\(y=1/x\\) and \\(x=%d\\pm %.1f\\), estimate the magnitude \\(|\\Delta y|\\). (enter a decimal)", x0, dx),
+			Answer:   decimal(dy, 4),
+			Explanation: fmt.Sprintf(
+				"Subgoal 1: Differentiate \\(y=1/x\\) to get \\(f'(x)=-1/x^2\\), so the error magnitude uses \\(1/x^2\\).\n"+
+					"Subgoal 2: At \\(x=%d\\), \\(|f'(%d)|=1/%d\\).\n"+
+					"Subgoal 3: \\(|\\Delta y| \\approx %.1f/%d = %s\\).",
+				x0, x0, x0*x0, dx, x0*x0, decimal(dy, 4)),
+			Facts:     map[string]string{"answer": decimal(dy, 4)},
+			KPOrdinal: kp,
+		}
 	}
 }
 

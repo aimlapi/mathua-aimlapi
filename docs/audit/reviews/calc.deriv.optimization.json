@@ -1,0 +1,79 @@
+{
+  "concept_id": "calc.deriv.optimization",
+  "domain": "calc1",
+  "lesson": "algebrica/derivatives/maximum-minimum-and-inflection-points.md",
+  "band": "procedural",
+  "automated_verdict": "strong",
+  "human_verdict": "not reviewed",
+  "reviewer": "automated-review",
+  "reviewed_at": "2026-12-21",
+  "dimensions": {
+    "definition": "strong",
+    "intuition": "adequate",
+    "notation": "adequate",
+    "worked_examples": "strong",
+    "derivations": "adequate",
+    "theorems": "adequate",
+    "proofs": "adequate",
+    "counterexamples": "adequate",
+    "misconceptions": "strong",
+    "practice": "strong",
+    "prerequisites": "adequate",
+    "connections": "adequate"
+  },
+  "evidence": [
+    {
+      "section": "## Global maximum and minimum points",
+      "note": "Defines global maximum and minimum on a domain D and cites Weierstrass for continuous functions on a closed bounded interval. The uniqueness sentence now distinguishes a unique extreme value from multiple points that attain it."
+    },
+    {
+      "section": "## Local maximum and minimum points",
+      "note": "Defines local extrema by a neighborhood condition, states the first-derivative sign-change test and connects stationary points to Fermat's theorem."
+    },
+    {
+      "section": "## Upward and downward concavity",
+      "note": "Defines concave upward and concave downward through the tangent line comparison on a neighborhood."
+    },
+    {
+      "section": "## Example 1",
+      "note": "Works f(x)=x^3-x^2/2 through f'(x)=3x^2-x, sign chart, f(0)=0 and f(1/3)=-1/54; the local maximum and local minimum values are correct."
+    },
+    {
+      "section": "## How to determine the concavity of a function",
+      "note": "States the second-derivative sign criterion for concavity on a neighborhood when the derivatives exist."
+    },
+    {
+      "section": "## Example 2",
+      "note": "Computes f''(x)=6x-1 and the sign intervals; the sign-chart split point is now 1/6 rather than 0."
+    },
+    {
+      "section": "## Theorem (Fermat's rule and the second derivative test)",
+      "note": "States the necessary derivative condition for a local extremum and the second-derivative test for a stationary point."
+    },
+    {
+      "section": "## Proof",
+      "note": "Proves the one-sided difference-quotient argument for Fermat's rule and uses Taylor's formula with Peano remainder for the second-derivative test."
+    },
+    {
+      "section": "### Common mistake",
+      "note": "Shows that a zero derivative is necessary but not sufficient with x^3, and that a zero second derivative leaves x^4 and x^3 unresolved."
+    },
+    {
+      "section": "KP: Global maximum and minimum points",
+      "note": "Points to the matching section and its subgoals name the candidate comparison used by the KP1 global-extremum generator."
+    },
+    {
+      "section": "KP: Local maximum and minimum points",
+      "note": "Points to the matching section and its subgoals name the derivative sign-change classification used by the KP2 local-extremum generator."
+    },
+    {
+      "section": "KP: Upward and downward concavity",
+      "note": "Points to the matching section and its subgoals name the second-derivative sign and concavity interpretation used by the KP3 generator."
+    }
+  ],
+  "deficiencies": [],
+  "mathematical_issues": [],
+  "remediation": [],
+  "prepares_for_practice": "yes",
+  "confidence": "medium"
+}

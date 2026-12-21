@@ -1,0 +1,83 @@
+{
+  "concept_id": "calc.deriv.error_prop",
+  "domain": "calc1",
+  "lesson": "authored/calc.deriv.newton.md",
+  "band": "procedural",
+  "automated_verdict": "strong",
+  "human_verdict": "not reviewed",
+  "reviewer": "automated-review",
+  "reviewed_at": "2026-12-21",
+  "dimensions": {
+    "definition": "strong",
+    "intuition": "strong",
+    "notation": "adequate",
+    "worked_examples": "strong",
+    "derivations": "adequate",
+    "theorems": "adequate",
+    "proofs": "adequate",
+    "counterexamples": "adequate",
+    "misconceptions": "strong",
+    "practice": "strong",
+    "prerequisites": "adequate",
+    "connections": "adequate"
+  },
+  "evidence": [
+    {
+      "section": "## Error propagation with differentials",
+      "note": "Defines the input error, the recorded value and the first-order output estimate, and explains the derivative as the amplification factor."
+    },
+    {
+      "section": "### Definition",
+      "note": "States the differential error formula, the signed and absolute forms, and the relative error form with the condition number and its nonzero denominator hypothesis."
+    },
+    {
+      "section": "### Differential error formula",
+      "note": "Works y=x^2 at x=3±0.1 to get 0.6, checks the negative error sign, and states the power rule amplification for y=x^n."
+    },
+    {
+      "section": "### Root-function errors",
+      "note": "Requires x0>0 for sqrt(x), works x=100±1 to get 0.05 and checks the exact values at 101 and 99."
+    },
+    {
+      "section": "### Reciprocal errors",
+      "note": "Differentiates 1/x to -1/x^2, works x=2±0.1 to get signed -0.025 and magnitude 0.025, and states x0 nonzero."
+    },
+    {
+      "section": "### Counterexample",
+      "note": "Shows the linear estimate fails at a zero derivative and for a large error: x^2 at 0±0.1 gives exact 0.01 against linear 0, and x^2 at 3±1 gives exact 7 against linear 6."
+    },
+    {
+      "section": "### Common mistake",
+      "note": "Distinguishes absolute input error from relative input error and distinguishes signed error from error magnitude."
+    },
+    {
+      "section": "## Theorem (Error propagation through a derivative)",
+      "note": "States twice continuous differentiability, a small error with x0+e in the domain, the Taylor remainder bound and the relative error statement with f(x0) nonzero."
+    },
+    {
+      "section": "## Proof",
+      "note": "Applies Taylor's theorem with Lagrange remainder, bounds the quadratic term by M e^2/2 and derives the relative error form by division."
+    },
+    {
+      "section": "## Related concepts",
+      "note": "Connects the formula to differentials, linear approximation, Newton's method and numerical condition numbers."
+    },
+    {
+      "section": "KP: Differential error formula",
+      "note": "Points to the matching subsection and its three subgoals name the power-rule computation and signed product generated for KP1."
+    },
+    {
+      "section": "KP: Root-function errors",
+      "note": "Points to the matching subsection and its subgoals name the sqrt derivative, positive domain check and product generated for KP2."
+    },
+    {
+      "section": "KP: Reciprocal errors",
+      "note": "Points to the matching subsection and its subgoals name the negative derivative, magnitude and product generated for KP3."
+    }
+  ],
+  "deficiencies": [],
+  "mathematical_issues": [],
+  "remediation": [],
+  "prepares_for_practice": "yes",
+  "confidence": "medium"
+}

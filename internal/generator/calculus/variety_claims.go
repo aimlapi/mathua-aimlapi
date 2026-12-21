@@ -875,40 +875,6 @@ func computedVarietyClaims(id string) []conceptClaim {
 				distractors: []string{fmt.Sprintf("%d", c), fmt.Sprintf("%d", num), "0"},
 			},
 		}
-	case "calc.deriv.optimization":
-		k := 2 + rand.Intn(5)
-		return []conceptClaim{
-			{
-				question:    fmt.Sprintf("A rectangle has perimeter %d. What is its maximum area?", 4*k),
-				correct:     fmt.Sprintf("%d", k*k),
-				reason:      "A square with side k has the largest area for a fixed perimeter.",
-				distractors: []string{fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", 4*k), fmt.Sprintf("%d", k)},
-			},
-			{
-				question:    fmt.Sprintf("A square has area %d. What is its minimum perimeter?", k*k),
-				correct:     fmt.Sprintf("%d", 4*k),
-				reason:      "The side is k, so the perimeter is 4k.",
-				distractors: []string{fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", k*k), fmt.Sprintf("%d", 8*k)},
-			},
-			{
-				question:    fmt.Sprintf("An open box is made from a square sheet of side %d by cutting squares of side x from each corner. What x maximizes the volume?", 6*k),
-				correct:     fmt.Sprintf("%d", k),
-				reason:      "Volume is x(6k-2x)^2, whose maximum is at x=k.",
-				distractors: []string{fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", 3*k), fmt.Sprintf("%d", 6*k)},
-			},
-			{
-				question:    fmt.Sprintf("A fence along a river encloses a rectangle using %d meters of fence on three sides. What is the maximum area?", 4*k),
-				correct:     fmt.Sprintf("%d", 2*k*k),
-				reason:      "If the side along the river is 2k, the other sides are k each.",
-				distractors: []string{fmt.Sprintf("%d", k*k), fmt.Sprintf("%d", 4*k*k), fmt.Sprintf("%d", 2*k)},
-			},
-			{
-				question:    fmt.Sprintf("Two positive numbers sum to %d. What is their maximum product?", 2*k),
-				correct:     fmt.Sprintf("%d", k*k),
-				reason:      "The product is largest when the numbers are equal.",
-				distractors: []string{fmt.Sprintf("%d", 2*k), fmt.Sprintf("%d", 4*k), fmt.Sprintf("%d", k)},
-			},
-		}
 	}
 	return nil
 }

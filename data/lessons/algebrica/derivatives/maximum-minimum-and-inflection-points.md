@@ -11,7 +11,7 @@ Given a function \( y = f(x) \) with domain \( D \), a point \( x_0 \in D \) is 
 
 ![Graph of a function f\(x\) showing a minimum point, where the curve reaches its lowest value at a smooth valley.](/diagrams/algebrica/max-min-2.png)
 
-If the global maximum and global minimum of a function exist, they are unique. By the [Weierstrass’s Theorem](<../weierstrass-theorem/>), if a function is [continuous](<../continuous-functions/>) on a closed and bounded interval \([a, b]\), then it attains both a global maximum and a global minimum on that interval.
+If the global maximum value and the global minimum value of a function exist, each value is unique. A global extreme value can be attained at more than one point, as with \(\sin x\) on \([0,4\pi]\). By the [Weierstrass’s Theorem](<../weierstrass-theorem/>), if a function is [continuous](<../continuous-functions/>) on a closed and bounded interval \([a, b]\), then it attains both a global maximum and a global minimum on that interval.
 
 ## Local maximum and minimum points
 
@@ -49,7 +49,7 @@ then, \( x_0 \) is a point of **local minimum** for the function \( f(x) \). We 
 \( f(x) \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
   
 
-A function can have at most one global maximum and at most one global minimum, but it can have multiple local maxima and local minima within its domain. By [Fermat’s theorem](<../fermat-theorem/>), the relative maximum and minimum points of a differentiable function, located within the domain of the function, are **stationary points**. This implies that the tangent line at a point of a relative maximum or minimum is parallel to the x-axis. In this case, the [derivative](<../derivatives/>) of the function at \(x_0\) is zero, and we have \(f{\prime}(x_0) = 0\).
+A function can have at most one global maximum value and at most one global minimum value, but it can have multiple local maxima and local minima within its domain. By [Fermat’s theorem](<../fermat-theorem/>), the relative maximum and minimum points of a differentiable function, located within the domain of the function, are **stationary points**. This implies that the tangent line at a point of a relative maximum or minimum is parallel to the x-axis. In this case, the [derivative](<../derivatives/>) of the function at \(x_0\) is zero, and we have \(f{\prime}(x_0) = 0\).
 
 ## Upward and downward concavity
 
@@ -171,7 +171,7 @@ Let us now study the sign by imposing:
 
 Let’s represent the sign chart, obtaining the intervals in which the function is concave upward or concave downward.
 
-| | \[0 \]  
+| | \[\dfrac{1}{6} \]
 ---|---|---  
 \( f''(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
 \( f(x) \)| \( \boldsymbol{\bigcup} \)| \( \boldsymbol{\bigcap} \)  

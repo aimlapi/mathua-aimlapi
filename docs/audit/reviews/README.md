@@ -52,6 +52,8 @@ keyword frequency are never evidence on their own.
 
 Allowed values: dimension statuses and `human_verdict` use
 `missing | thin | adequate | strong` or `not_applicable` for dimensions.
+A record written by an automated review before human peer review uses
+`reviewer: automated-review` and `human_verdict: not reviewed`.
 `prepares_for_practice` uses `yes | partly | no`. `confidence` uses
 `high | medium | low`.
 

@@ -1,29 +1,29 @@
 [
   {
     "label": "Differential error formula",
-    "section": "Error propagation with differentials",
+    "section": "Differential error formula",
     "subgoals": [
-      "State Dy approx f'(x) Dx",
-      "Read f'(x) as amplification",
-      "Check x^2 at 3 +- 0.1 gives 0.6"
+      "State the first-order rule Δy ≈ f'(x) Δx",
+      "Compute f'(x0) = n x0^(n-1) for a power y = x^n",
+      "Multiply f'(x0) by Δx to report the signed output error"
     ]
   },
   {
     "label": "Root-function errors",
-    "section": "Error propagation with differentials",
+    "section": "Root-function errors",
     "subgoals": [
-      "Differentiate sqrt(x)",
-      "Evaluate at x = 100 +- 1",
-      "Check the propagated error is 0.05"
+      "Differentiate y = √x to get f'(x) = 1/(2√x)",
+      "Evaluate 1/(2√x0) at the measured positive value",
+      "Multiply by Δx and report the propagated error"
     ]
   },
   {
     "label": "Reciprocal errors",
-    "section": "Error propagation with differentials",
+    "section": "Reciprocal errors",
     "subgoals": [
-      "Differentiate 1/x",
-      "Evaluate at x = 2 +- 0.1",
-      "Report magnitude 0.025"
+      "Differentiate y = 1/x to get f'(x) = -1/x²",
+      "Evaluate the magnitude 1/x0² at the measured nonzero value",
+      "Multiply by Δx and report the positive error magnitude"
     ]
   }
 ]

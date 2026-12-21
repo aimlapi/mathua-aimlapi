@@ -1,30 +1,41 @@
 # Mathua Domains Wave 1 reviewer packet
 
-Status: prepared 2026-12-19 from the live GitHub issue tracker. No task in this
-packet has been reviewed or approved. Human mathematical peer review remains
-required and cannot be supplied by an AI sign-off.
+Status: prepared 2026-12-19 and updated 2026-12-21 from the live GitHub issue
+tracker. No task in this packet has human mathematical peer review or approval.
+Human mathematical peer review remains required and cannot be supplied by an AI
+sign-off.
 
 ## Scope snapshot
 
 Wave 1 covers `probability_theory`, `linear_algebra`, `calc1` and
 `real_analysis`: 480 concepts with paired `track:lesson` and `track:problems`
-tasks. The tracker currently has 964 Wave 1 issues: four domain hubs and 960
-task issues.
+tasks. The tracker has 964 closed Wave 1 issues: four domain hubs and 960 task
+issues.
 
-| Domain | Hub issue | Open lesson tasks | Open problem tasks | Open tasks | Starter tasks | Notes |
+| Domain | Hub issue | Closed lesson tasks | Closed problem tasks | Closed tasks | Starter tasks | Notes |
 |---|---:|---:|---:|---:|---:|---|
-| `calc1` | [#494](https://github.com/mathua-com/mathua/issues/494) | 120 | 120 | 240 | 2 | None closed |
-| `linear_algebra` | [#504](https://github.com/mathua-com/mathua/issues/504) | 120 | 120 | 240 | 8 | None closed |
-| `probability_theory` | [#511](https://github.com/mathua-com/mathua/issues/511) | 120 | 120 | 240 | 2 | None closed |
-| `real_analysis` | [#512](https://github.com/mathua-com/mathua/issues/512) | 120 | 95 | 215 | 0 | 25 problem tasks closed as #1451 through #1475 |
+| `calc1` | [#494](https://github.com/mathua-com/mathua/issues/494) | 120 | 120 | 240 | 2 | Closed not planned on 2026-12-20 |
+| `linear_algebra` | [#504](https://github.com/mathua-com/mathua/issues/504) | 120 | 120 | 240 | 8 | Closed not planned on 2026-12-20 |
+| `probability_theory` | [#511](https://github.com/mathua-com/mathua/issues/511) | 120 | 120 | 240 | 2 | Closed not planned on 2026-12-20 |
+| `real_analysis` | [#512](https://github.com/mathua-com/mathua/issues/512) | 120 | 120 | 240 | 0 | 25 problem tasks completed as #1451 through #1475 on 2026-12-19; 215 tasks closed not planned on 2026-12-20 |
 
-Current issue state totals: 939 open issues (four hubs and 935 tasks) and 25
-closed task issues. Closing an issue is not evidence of mathematical peer
-review; the Project `Review state` field tracks that separately.
+Current issue state totals: 0 open issues. The tracker closed 25 task issues as
+completed and 939 issues as not planned (935 tasks and four domain hubs).
+Closing an issue is not evidence of mathematical peer review; the Project
+`Review state` field tracks that separately.
+
+Repository changes on 2026-12-21 added explicit error-propagation lesson
+sections and distinct 3-KP sections for `calc.deriv.error_prop`, KP-aligned
+optimization generators and tests for `calc.deriv.optimization`, and automated
+review records at `docs/audit/reviews/calc.deriv.error_prop.json` and
+`docs/audit/reviews/calc.deriv.optimization.json`. Those records carry
+`human_verdict: not reviewed`. Human peer review is still required for both
+concepts.
 
 ## First review batch
 
-Start with the 12 `good first issue` tasks, which cover six paired concepts.
+The 12 `good first issue` tasks cover six paired concepts. All 12 are closed on
+the tracker. They remain the historical starter set if the board reopens.
 Review both tracks for a concept together so notation and difficulty stay
 aligned.
 
@@ -132,13 +143,17 @@ concept ID.
 
 ## Open coordination items
 
-- Assign a named domain-qualified reviewer pool for each of the four Wave 1
-  hubs before advertising the queue as actively reviewed.
+- Decide whether Wave 1 reopens. The tracker closed all 964 issues with 25
+  completed and 939 not planned. Open a new wave only after the owner confirms
+  the scope.
+- Assign a named domain-qualified reviewer pool before advertising any queue as
+  actively reviewed.
 - Decide the response expectation for PR reviews and how reviewer disagreements
   are escalated.
-- Confirm whether the 25 closed `real_analysis` problem tasks were completed,
-  replaced or closed administratively before treating their linked lessons as
-  ready for review.
+- Confirm the disposition of the 25 closed `real_analysis` problem tasks,
+  #1451 through #1475, before treating their linked lessons as ready for review.
+- Complete human peer review for the two automated review records added on
+  2026-12-21: `calc.deriv.error_prop` and `calc.deriv.optimization`.
 - Keep the Project `Review state` synchronized with PR labels; issue closure
   alone must not be recorded as peer review.
 - Mark any task reviewed by a single maintainer under the Wave 1 bootstrap
