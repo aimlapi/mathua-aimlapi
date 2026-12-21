@@ -596,6 +596,15 @@ func New(eng *engine.Engine, repo storage.Repository, auth *auth.AuthService, op
 	for _, opt := range opts {
 		opt(s)
 	}
+	// Only database-backed learning API load shedding qualifies for Neon
+	// auto-raise. Only while successful database query latency indicates
+	// capacity pressure. Connection failures and application errors never
+	// contribute to the trigger count.
+	autoRaiseCfg := loadNeonAutoRaiseConfig()
+	SetLoadShedDBClassifier(func(r *http.Request) bool {
+		return isDatabaseBackedLearningPath(r.URL.Path) &&
+			databaseCapacityPressure(storage.PeekDBQueryStats(), autoRaiseCfg.DBLatencyThresholdMS)
+	})
 	// Clean up abandoned diagnostic/quiz sessions, plus expired durable
 	// server_sessions rows (admin logins, study anchors), plus AI counters
 	// whose day has passed.
@@ -1201,6 +1210,7 @@ func (s *Server) Register(mux *http.ServeMux) {
 	mux.HandleFunc("/api/admin/infrastructure/live", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminInfrastructureLive))))
 	mux.HandleFunc("/api/admin/infrastructure/billing", s.logRequest(cors(s.writeLimiter.writeMiddleware(s.requirePermission(admin.Access, s.handleAdminInfrastructureBilling)))))
 	mux.HandleFunc("/api/admin/infrastructure/usage", s.logRequest(cors(s.writeLimiter.writeMiddleware(s.requirePermission(admin.Access, s.handleAdminInfrastructureUsage)))))
+	mux.HandleFunc("/api/admin/infrastructure/neon-autoraise", s.logRequest(cors(s.requirePermission(admin.Access, s.handleAdminInfrastructureNeonAutoRaise))))
 	mux.HandleFunc("/api/admin/audit", s.logRequest(cors(s.requirePermission(admin.AuditRead, s.handleAdminAudit))))
 	mux.HandleFunc("/api/admin/content", s.logRequest(cors(s.requirePermission(admin.ContentRead, s.handleAdminContent))))
 	// Announcements are content. Reading uses content.read; creating and

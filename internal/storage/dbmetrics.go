@@ -4,6 +4,7 @@ import (
 	"context"
 	"database/sql/driver"
 	"errors"
+	"sort"
 	"sync"
 	"time"
 
@@ -27,13 +28,101 @@ func SetDBQueryObserver(fn func(time.Duration)) {
 	dbObserverMu.Unlock()
 }
 
-func observeDBQuery(d time.Duration) {
+// DBQueryStats is a bounded snapshot of successful query latency in the
+// current sampling window. Failed queries are counted separately and excluded
+// from latency percentiles so connection failures and query timeouts cannot
+// masquerade as compute saturation.
+type DBQueryStats struct {
+	Count      int64
+	ErrorCount int64
+	AvgMS      float64
+	P50MS      float64
+	P95MS      float64
+	MaxMS      float64
+}
+
+var (
+	dbStatsMu      sync.Mutex
+	dbStatsSamples []time.Duration
+	dbStatsCount   int64
+	dbStatsErrors  int64
+	dbStatsTotal   time.Duration
+)
+
+func observeDBQuery(d time.Duration) { observeDBQueryResult(d, nil) }
+
+func observeDBQueryResult(d time.Duration, err error) {
 	dbObserverMu.RLock()
 	fn := dbObserver
 	dbObserverMu.RUnlock()
 	if fn != nil {
 		fn(d)
 	}
+	dbStatsMu.Lock()
+	if err != nil {
+		dbStatsErrors++
+	} else {
+		dbStatsCount++
+		dbStatsTotal += d
+		if len(dbStatsSamples) < 4096 {
+			dbStatsSamples = append(dbStatsSamples, d)
+		} else {
+			// Keep the most recent bounded sample set.
+			copy(dbStatsSamples, dbStatsSamples[1:])
+			dbStatsSamples[len(dbStatsSamples)-1] = d
+		}
+	}
+	dbStatsMu.Unlock()
+}
+
+// SnapshotDBQueryStats returns the current window and resets it.
+func SnapshotDBQueryStats() DBQueryStats {
+	dbStatsMu.Lock()
+	samples := append([]time.Duration(nil), dbStatsSamples...)
+	count := dbStatsCount
+	errorsCount := dbStatsErrors
+	total := dbStatsTotal
+	dbStatsSamples = nil
+	dbStatsCount = 0
+	dbStatsErrors = 0
+	dbStatsTotal = 0
+	dbStatsMu.Unlock()
+	return computeDBQueryStats(samples, count, errorsCount, total)
+}
+
+// PeekDBQueryStats returns the current window without resetting it. It is used
+// by the load-shedding classifier between sampler ticks.
+func PeekDBQueryStats() DBQueryStats {
+	dbStatsMu.Lock()
+	samples := append([]time.Duration(nil), dbStatsSamples...)
+	count := dbStatsCount
+	errorsCount := dbStatsErrors
+	total := dbStatsTotal
+	dbStatsMu.Unlock()
+	return computeDBQueryStats(samples, count, errorsCount, total)
+}
+
+func computeDBQueryStats(samples []time.Duration, count, errorsCount int64, total time.Duration) DBQueryStats {
+	out := DBQueryStats{Count: count, ErrorCount: errorsCount}
+	if count == 0 || len(samples) == 0 {
+		return out
+	}
+	out.AvgMS = float64(total.Microseconds()) / 1000 / float64(count)
+	sort.Slice(samples, func(i, j int) bool { return samples[i] < samples[j] })
+	pct := func(p float64) float64 {
+		idx := int(float64(len(samples))*p) - 1
+		if idx < 0 {
+			idx = 0
+		}
+		if idx >= len(samples) {
+			idx = len(samples) - 1
+		}
+		return float64(samples[idx].Microseconds()) / 1000
+	}
+	out.P50MS = pct(0.50)
+	out.P95MS = pct(0.95)
+	out.MaxMS = float64(samples[len(samples)-1].Microseconds()) / 1000
+	return out
 }
 
 // meteredConnector wraps a registered database/sql driver and counts every
@@ -127,7 +216,7 @@ func (c *meteredConn) ExecContext(ctx context.Context, query string, args []driv
 	} else {
 		st, prepErr := c.conn.Prepare(query)
 		if prepErr != nil {
-			observeDBQuery(time.Since(start))
+			observeDBQueryResult(time.Since(start), prepErr)
 			return nil, prepErr
 		}
 		defer st.Close()
@@ -141,7 +230,7 @@ func (c *meteredConn) ExecContext(ctx context.Context, query string, args []driv
 			res, err = st.Exec(vals)
 		}
 	}
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return res, err
 }
 
@@ -162,7 +251,7 @@ func (c *meteredConn) QueryContext(ctx context.Context, query string, args []dri
 	} else {
 		st, prepErr := c.conn.Prepare(query)
 		if prepErr != nil {
-			observeDBQuery(time.Since(start))
+			observeDBQueryResult(time.Since(start), prepErr)
 			return nil, prepErr
 		}
 		defer st.Close()
@@ -176,7 +265,7 @@ func (c *meteredConn) QueryContext(ctx context.Context, query string, args []dri
 			rows, err = st.Query(vals)
 		}
 	}
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return rows, err
 }
 
@@ -197,14 +286,14 @@ func (s *meteredStmt) CheckNamedValue(nv *driver.NamedValue) error {
 func (s *meteredStmt) Exec(args []driver.Value) (driver.Result, error) {
 	start := time.Now()
 	res, err := s.stmt.Exec(args)
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return res, err
 }
 
 func (s *meteredStmt) Query(args []driver.Value) (driver.Rows, error) {
 	start := time.Now()
 	rows, err := s.stmt.Query(args)
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return rows, err
 }
 
@@ -223,7 +312,7 @@ func (s *meteredStmt) ExecContext(ctx context.Context, args []driver.NamedValue)
 		}
 		res, err = s.stmt.Exec(vals)
 	}
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return res, err
 }
 
@@ -242,7 +331,7 @@ func (s *meteredStmt) QueryContext(ctx context.Context, args []driver.NamedValue
 		}
 		rows, err = s.stmt.Query(vals)
 	}
-	observeDBQuery(time.Since(start))
+	observeDBQueryResult(time.Since(start), err)
 	return rows, err
 }
 

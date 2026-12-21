@@ -1522,7 +1522,7 @@ func (s *PostgresStore) ReadDBStats() (sql.DBStats, bool) {
 const (
 	pgSchemaBaselineVersion = 0
 	pgMigrationLockKey      = "mathua:postgres:migrations"
-	pgDataMigrationCount    = 11
+	pgDataMigrationCount    = 12
 )
 
 func (s *PostgresStore) Migrate() error {
@@ -2008,6 +2008,29 @@ func pgAuthMigrateData(db *sql.DB) error {
 				last_action TEXT NOT NULL DEFAULT '',
 				updated_at BIGINT NOT NULL DEFAULT 0
 			)`,
+		},
+		// v12 audit fields, durable lease and database pressure history.
+		12: {
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS lease_owner TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS lease_until BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS budget_accrued_at BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS trigger_count BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS last_qualifying_rejections BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS raise_attempts BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS raise_failures BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS restore_attempts BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS restore_failures BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS observed_min_cu DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS observed_max_cu DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS observed_state TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS observed_at BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN IF NOT EXISTS last_error TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_load_shed_rejected BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_query_count BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_latency_p50_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_latency_p95_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_latency_max_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN IF NOT EXISTS db_pool_utilization_permille BIGINT NOT NULL DEFAULT 0",
 		},
 	}
 	if len(dataMigrations) != pgDataMigrationCount {

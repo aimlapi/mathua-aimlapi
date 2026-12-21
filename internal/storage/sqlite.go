@@ -476,6 +476,29 @@ func authMigrate(db *sql.DB) error {
 				updated_at BIGINT NOT NULL DEFAULT 0
 			)`,
 		},
+		// v12 audit fields, durable lease and database pressure history.
+		12: {
+			"ALTER TABLE neon_autoraise_state ADD COLUMN lease_owner TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN lease_until BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN budget_accrued_at BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN trigger_count BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN last_qualifying_rejections BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN raise_attempts BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN raise_failures BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN restore_attempts BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN restore_failures BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN observed_min_cu DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN observed_max_cu DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN observed_state TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN observed_at BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE neon_autoraise_state ADD COLUMN last_error TEXT NOT NULL DEFAULT ''",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_load_shed_rejected BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_query_count BIGINT NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_latency_p50_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_latency_p95_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_latency_max_ms DOUBLE PRECISION NOT NULL DEFAULT 0",
+			"ALTER TABLE operation_process_samples ADD COLUMN db_pool_utilization_permille BIGINT NOT NULL DEFAULT 0",
+		},
 	}
 	for v := 1; v <= len(dataMigrations); v++ {
 		if err := runOnceSQLite(db, v, dataMigrations[v]); err != nil {
@@ -496,6 +519,12 @@ func runOnceSQLite(db *sql.DB, version int, stmts []string) error {
 	}
 	for _, stmt := range stmts {
 		if _, err := db.Exec(stmt); err != nil {
+			// A migration interrupted after an additive column exists has no
+			// version marker yet. Treat the duplicate column as already applied
+			// so the remaining statements can finish idempotently.
+			if isDuplicateColumn(err) {
+				continue
+			}
 			return fmt.Errorf("apply schema migration %d: %w", version, err)
 		}
 	}

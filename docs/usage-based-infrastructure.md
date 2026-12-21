@@ -298,18 +298,37 @@ and the sampler does not poll providers more often than every 15 minutes.
 The worker includes an optional Neon range controller, disabled unless
 `MATHUA_NEON_AUTORAISE_ENABLED=1` and a write-capable Neon API key are
 configured. It keeps production at `0.25-8` CU normally and temporarily raises
-the endpoint to `8-16` CU only after sustained load-shedding pressure:
+the endpoint to `8-16` CU only after sustained database-capacity pressure.
+Only load-shed rejections for database-backed learning API paths count toward
 `MATHUA_NEON_AUTORAISE_REJECTION_THRESHOLD` rejections in the lookback window,
-defaulting to 25 rejections over 2 minutes.
+defaulting to 25 rejections over 2 minutes. A rejection qualifies only when
+successful database query p95 latency is at least
+`MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS`, defaulting to 100 ms. Failed
+queries, connection pool exhaustion, application errors and unrelated HTTP
+paths do not contribute to the threshold.
 
 The raised range has a hard maximum of 20 minutes, a minimum active period of 2
 minutes, a 5 minute quiet period before early restore, a 10 minute cooldown and
-a 1 hour monthly raised-time budget. State is persisted in
-`neon_autoraise_state` so a worker restart still restores an expired range.
+a 1 hour monthly raised-time budget. State and budget accrual are persisted in
+`neon_autoraise_state` on every controller cycle so a worker restart cannot
+reset the monthly budget or lose an active raise. A durable lease, configured
+with `MATHUA_NEON_AUTORAISE_LEASE_DURATION` and defaulting to 2 minutes,
+serializes controller cycles and rejects stale worker writes. The controller
+reads the Neon endpoint before every decision, verifies every PATCH with a GET,
+and reconciles persisted state against the actual endpoint range after crashes
+or partial transitions. When state or the database is unavailable, the worker
+checks the endpoint directly and restores the default range rather than leaving
+an elevated range unbounded.
+
 The controller uses `MATHUA_NEON_AUTORAISE_API_KEY`,
 `MATHUA_NEON_AUTORAISE_PROJECT_ID` and `MATHUA_NEON_AUTORAISE_ENDPOINT_ID`.
 No secret or provider response body is logged. All thresholds and budgets are
-configurable with `MATHUA_NEON_AUTORAISE_*` environment variables.
+configurable with `MATHUA_NEON_AUTORAISE_*` environment variables. Operators
+can inspect trigger count, qualifying rejections, observed and configured
+ranges, raise and restore outcomes, raised duration, cooldown, remaining monthly
+budget, lease state, database query latency and connection pool utilization at
+`GET /api/admin/infrastructure/neon-autoraise` with admin access. The response
+omits credentials, project IDs and endpoint IDs.
 
 ### Import Neon consumption history
 
