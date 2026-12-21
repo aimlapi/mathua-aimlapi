@@ -49590,6 +49590,923 @@
     "subdomain": "statistics.regression"
   },
   {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.zeroth_temperature",
+    "key_prerequisites": [
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Thermal equilibrium and the zeroth law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.ideal_gas",
+    "key_prerequisites": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ],
+    "label": "Ideal gas equation of state",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.van_der_waals",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas"
+    ],
+    "label": "Real gases and the van der Waals equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.quasistatic_work",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ],
+    "label": "Quasistatic work and indicator diagrams",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_first_law",
+    "key_prerequisites": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ],
+    "label": "Heat, internal energy and the first law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_capacities",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ],
+    "label": "Heat capacities at constant volume and pressure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.isothermal_process",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ],
+    "label": "Isothermal processes and reversible work",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.adiabatic_process",
+    "key_prerequisites": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ],
+    "label": "Adiabatic processes and polytropic relations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.enthalpy_throttling",
+    "key_prerequisites": [
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Enthalpy and Joule-Thomson throttling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.laws.heat_transfer_modes",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ],
+    "label": "Conduction, convection and thermal diffusion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ],
+    "subdomain": "thermo.laws"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.second_law",
+    "key_prerequisites": [
+      "thermo.laws.heat_first_law"
+    ],
+    "label": "Second law of thermodynamics: Kelvin and Clausius",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.heat_first_law"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.carnot_cycle",
+    "key_prerequisites": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process"
+    ],
+    "label": "Carnot cycle and reversible efficiency",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process",
+      "thermo.laws.adiabatic_process"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.refrigerators_pumps",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle"
+    ],
+    "label": "Refrigerators, heat pumps and coefficients of performance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.clausius_theorem",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ],
+    "label": "Clausius inequality and thermodynamic entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.entropy_changes",
+    "key_prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Entropy calculation for ideal gases and mixing",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.irreversibility_exergy",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "label": "Irreversible entropy production and lost work",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.fundamental_relation",
+    "key_prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ],
+    "label": "Fundamental thermodynamic identity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.third_law",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "label": "Nernst heat theorem and the third law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.engine_cycles",
+    "key_prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ],
+    "label": "Otto, Diesel and Brayton thermodynamic cycles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.ent.entropy_maximum",
+    "key_prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ],
+    "label": "Maximum entropy and minimum energy principles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ],
+    "subdomain": "thermo.entropy_engines"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.helmholtz",
+    "key_prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ],
+    "label": "Helmholtz free energy and constant-T equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.gibbs",
+    "key_prerequisites": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "label": "Gibbs free energy and constant-T-P equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.maxwell_relations",
+    "key_prerequisites": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ],
+    "label": "Maxwell thermodynamic relations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.thermodynamic_identities",
+    "key_prerequisites": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Response functions and thermodynamic identities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.chemical_potential",
+    "key_prerequisites": [
+      "thermo.pot.gibbs"
+    ],
+    "label": "Chemical potential and diffusive equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.gibbs_duhem",
+    "key_prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Extensivity and the Gibbs-Duhem relation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.phase_coexistence",
+    "key_prerequisites": [
+      "thermo.pot.gibbs_duhem"
+    ],
+    "label": "Phase coexistence and Gibbs phase rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.gibbs_duhem"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.clausius_clapeyron",
+    "key_prerequisites": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "label": "Clausius-Clapeyron coexistence slope",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.critical_points",
+    "key_prerequisites": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ],
+    "label": "Phase diagrams, critical points and Maxwell construction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.pot.chemical_equilibrium",
+    "key_prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Law of mass action in chemical thermodynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.potentials"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.kinetic_pressure",
+    "key_prerequisites": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ],
+    "label": "Kinetic theory of ideal gas pressure and temperature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.maxwell_boltzmann",
+    "key_prerequisites": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ],
+    "label": "Maxwell-Boltzmann speed distribution",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.mean_free_path",
+    "key_prerequisites": [
+      "thermo.kin.maxwell_boltzmann"
+    ],
+    "label": "Collision cross section, mean free path and transport",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.maxwell_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.microstates_boltzmann",
+    "key_prerequisites": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ],
+    "label": "Microstates, multiplicity and Boltzmann entropy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.microcanonical",
+    "key_prerequisites": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "label": "Microcanonical ensemble and phase-space volume",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.canonical_boltzmann",
+    "key_prerequisites": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ],
+    "label": "Canonical ensemble and Boltzmann weights",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.partition_function",
+    "key_prerequisites": [
+      "thermo.kin.canonical_boltzmann"
+    ],
+    "label": "Canonical partition function and free energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.canonical_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.energy_fluctuations",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ],
+    "label": "Energy fluctuations and heat capacity in canonical ensembles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.grand_canonical",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ],
+    "label": "Grand canonical ensemble and grand potential",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.kin.sackur_tetrode",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ],
+    "label": "Classical ideal gas partition function and Gibbs paradox",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ],
+    "subdomain": "thermo.kinetic_ensembles"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.equipartition",
+    "key_prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ],
+    "label": "Equipartition theorem and its quantum failure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.density_of_states",
+    "key_prerequisites": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ],
+    "label": "Quantum density of states in momentum space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.quantum_occupations",
+    "key_prerequisites": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ],
+    "label": "Indistinguishable bosons and fermions in grand canonical ensembles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.fermi_dirac",
+    "key_prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Fermi-Dirac statistics and Fermi energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.degenerate_fermi_gas",
+    "key_prerequisites": [
+      "thermo.qstat.fermi_dirac"
+    ],
+    "label": "Degenerate Fermi gas and Sommerfeld expansion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.fermi_dirac"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.bose_einstein",
+    "key_prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "label": "Bose-Einstein statistics and chemical potential bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.quantum_occupations"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.bec",
+    "key_prerequisites": [
+      "thermo.qstat.bose_einstein"
+    ],
+    "label": "Bose-Einstein condensation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.bose_einstein"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.planck_blackbody",
+    "key_prerequisites": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ],
+    "label": "Photon gas and Planck blackbody radiation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.debye_solids",
+    "key_prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ],
+    "label": "Phonons and the Debye model of solids",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
+    "domain": "thermodynamics_statmech",
+    "grading_type": "numeric",
+    "id": "thermo.qstat.ising_mean_field",
+    "key_prerequisites": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ],
+    "label": "Ising model and mean-field phase transitions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ],
+    "subdomain": "thermo.quantum_stat"
+  },
+  {
     "domain": "topology",
     "grading_type": "numeric",
     "id": "topo.basics.metric",

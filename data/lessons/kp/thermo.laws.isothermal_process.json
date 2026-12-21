@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Isothermal processes and reversible work: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Isothermal processes and reversible work",
+      "Identify the variables, constraints and hypotheses in Isothermal processes and reversible work",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Isothermal processes and reversible work: core result",
+    "subgoals": [
+      "Explain the central statement for Isothermal processes and reversible work in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Isothermal processes and reversible work: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Isothermal processes and reversible work",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

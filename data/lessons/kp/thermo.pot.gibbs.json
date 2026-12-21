@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Gibbs free energy and constant-T-P equilibrium: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Gibbs free energy and constant-T-P equilibrium",
+      "Identify the variables, constraints and hypotheses in Gibbs free energy and constant-T-P equilibrium",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Gibbs free energy and constant-T-P equilibrium: core result",
+    "subgoals": [
+      "Explain the central statement for Gibbs free energy and constant-T-P equilibrium in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Gibbs free energy and constant-T-P equilibrium: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Gibbs free energy and constant-T-P equilibrium",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

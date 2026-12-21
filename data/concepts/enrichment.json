@@ -23790,5 +23790,339 @@
       "em.wave.field_tensor",
       "mech.osc.lorentz_kinematics"
     ]
+  },
+  {
+    "id": "thermo.laws.zeroth_temperature",
+    "encompasses": [
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "thermo.laws.ideal_gas",
+    "encompasses": [
+      "thermo.laws.zeroth_temperature",
+      "mech.kin.dimensional_analysis"
+    ]
+  },
+  {
+    "id": "thermo.laws.van_der_waals",
+    "encompasses": [
+      "thermo.laws.ideal_gas"
+    ]
+  },
+  {
+    "id": "thermo.laws.quasistatic_work",
+    "encompasses": [
+      "thermo.laws.ideal_gas",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_first_law",
+    "encompasses": [
+      "thermo.laws.quasistatic_work",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_capacities",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "calc.deriv.partial"
+    ]
+  },
+  {
+    "id": "thermo.laws.isothermal_process",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "thermo.laws.ideal_gas"
+    ]
+  },
+  {
+    "id": "thermo.laws.adiabatic_process",
+    "encompasses": [
+      "thermo.laws.heat_capacities",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "thermo.laws.enthalpy_throttling",
+    "encompasses": [
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.laws.heat_transfer_modes",
+    "encompasses": [
+      "thermo.laws.heat_first_law",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "thermo.ent.second_law",
+    "encompasses": [
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "thermo.ent.carnot_cycle",
+    "encompasses": [
+      "thermo.ent.second_law",
+      "thermo.laws.isothermal_process",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "thermo.ent.refrigerators_pumps",
+    "encompasses": [
+      "thermo.ent.carnot_cycle"
+    ]
+  },
+  {
+    "id": "thermo.ent.clausius_theorem",
+    "encompasses": [
+      "thermo.ent.carnot_cycle",
+      "calc.vec.line_integral"
+    ]
+  },
+  {
+    "id": "thermo.ent.entropy_changes",
+    "encompasses": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.ent.irreversibility_exergy",
+    "encompasses": [
+      "thermo.ent.entropy_changes"
+    ]
+  },
+  {
+    "id": "thermo.ent.fundamental_relation",
+    "encompasses": [
+      "thermo.ent.clausius_theorem",
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "thermo.ent.third_law",
+    "encompasses": [
+      "thermo.ent.entropy_changes"
+    ]
+  },
+  {
+    "id": "thermo.ent.engine_cycles",
+    "encompasses": [
+      "thermo.ent.carnot_cycle",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "thermo.ent.entropy_maximum",
+    "encompasses": [
+      "thermo.ent.fundamental_relation",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "thermo.pot.helmholtz",
+    "encompasses": [
+      "thermo.ent.fundamental_relation",
+      "ode.variational.legendre"
+    ]
+  },
+  {
+    "id": "thermo.pot.gibbs",
+    "encompasses": [
+      "thermo.pot.helmholtz",
+      "thermo.laws.enthalpy_throttling"
+    ]
+  },
+  {
+    "id": "thermo.pot.maxwell_relations",
+    "encompasses": [
+      "thermo.pot.gibbs",
+      "calc.deriv.clairaut"
+    ]
+  },
+  {
+    "id": "thermo.pot.thermodynamic_identities",
+    "encompasses": [
+      "thermo.pot.maxwell_relations",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.pot.chemical_potential",
+    "encompasses": [
+      "thermo.pot.gibbs"
+    ]
+  },
+  {
+    "id": "thermo.pot.gibbs_duhem",
+    "encompasses": [
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.pot.phase_coexistence",
+    "encompasses": [
+      "thermo.pot.gibbs_duhem"
+    ]
+  },
+  {
+    "id": "thermo.pot.clausius_clapeyron",
+    "encompasses": [
+      "thermo.pot.phase_coexistence",
+      "thermo.laws.enthalpy_throttling"
+    ]
+  },
+  {
+    "id": "thermo.pot.critical_points",
+    "encompasses": [
+      "thermo.pot.clausius_clapeyron",
+      "thermo.laws.van_der_waals"
+    ]
+  },
+  {
+    "id": "thermo.pot.chemical_equilibrium",
+    "encompasses": [
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.kin.kinetic_pressure",
+    "encompasses": [
+      "thermo.laws.ideal_gas",
+      "mech.cons.elastic_collisions"
+    ]
+  },
+  {
+    "id": "thermo.kin.maxwell_boltzmann",
+    "encompasses": [
+      "thermo.kin.kinetic_pressure",
+      "prob.dist.exponential_family"
+    ]
+  },
+  {
+    "id": "thermo.kin.mean_free_path",
+    "encompasses": [
+      "thermo.kin.maxwell_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.kin.microstates_boltzmann",
+    "encompasses": [
+      "thermo.ent.entropy_changes",
+      "discrete.combinatorics.combinations"
+    ]
+  },
+  {
+    "id": "thermo.kin.microcanonical",
+    "encompasses": [
+      "thermo.kin.microstates_boltzmann",
+      "mech.osc.hamiltonian_phase_space"
+    ]
+  },
+  {
+    "id": "thermo.kin.canonical_boltzmann",
+    "encompasses": [
+      "thermo.kin.microcanonical",
+      "thermo.pot.helmholtz"
+    ]
+  },
+  {
+    "id": "thermo.kin.partition_function",
+    "encompasses": [
+      "thermo.kin.canonical_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.kin.energy_fluctuations",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "thermo.kin.grand_canonical",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.pot.chemical_potential"
+    ]
+  },
+  {
+    "id": "thermo.kin.sackur_tetrode",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.kin.microstates_boltzmann"
+    ]
+  },
+  {
+    "id": "thermo.qstat.equipartition",
+    "encompasses": [
+      "thermo.kin.partition_function",
+      "thermo.laws.heat_capacities"
+    ]
+  },
+  {
+    "id": "thermo.qstat.density_of_states",
+    "encompasses": [
+      "thermo.kin.microcanonical",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "thermo.qstat.quantum_occupations",
+    "encompasses": [
+      "thermo.kin.grand_canonical",
+      "thermo.qstat.density_of_states"
+    ]
+  },
+  {
+    "id": "thermo.qstat.fermi_dirac",
+    "encompasses": [
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "thermo.qstat.degenerate_fermi_gas",
+    "encompasses": [
+      "thermo.qstat.fermi_dirac"
+    ]
+  },
+  {
+    "id": "thermo.qstat.bose_einstein",
+    "encompasses": [
+      "thermo.qstat.quantum_occupations"
+    ]
+  },
+  {
+    "id": "thermo.qstat.bec",
+    "encompasses": [
+      "thermo.qstat.bose_einstein"
+    ]
+  },
+  {
+    "id": "thermo.qstat.planck_blackbody",
+    "encompasses": [
+      "thermo.qstat.bose_einstein",
+      "em.wave.resonant_cavities"
+    ]
+  },
+  {
+    "id": "thermo.qstat.debye_solids",
+    "encompasses": [
+      "thermo.qstat.planck_blackbody",
+      "mech.osc.coupled_normal_modes"
+    ]
+  },
+  {
+    "id": "thermo.qstat.ising_mean_field",
+    "encompasses": [
+      "thermo.kin.canonical_boltzmann",
+      "thermo.pot.critical_points"
+    ]
   }
 ]

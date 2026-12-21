@@ -903,15 +903,18 @@
     {
       "code": "80",
       "label": "Classical thermodynamics, heat transfer",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        19
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "thermodynamics_statmech"
       ],
+      "existing_subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -933,18 +936,20 @@
     {
       "code": "82",
       "label": "Statistical mechanics, structure of matter",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "thermodynamics_statmech"
+      ],
+      "existing_subdomains": [
+        "thermo.quantum_stat"
+      ],
       "planned_waves": [
-        19,
         20,
         30
       ],
       "planned_domains": [
         "mathematical_physics",
-        "quantum_mechanics",
-        "thermodynamics_statmech"
+        "quantum_mechanics"
       ],
       "reason": ""
     },
@@ -1215,14 +1220,20 @@
         "80",
         "82"
       ],
-      "status": "planned",
-      "planned_waves": [
-        19
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "thermodynamics_statmech"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ]
     },
     {
       "id": "waves_optics",
@@ -1297,28 +1308,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 19,
-      "domain": "thermodynamics_statmech",
-      "course": "thermo",
-      "concepts": 50,
-      "subdomains": [
-        "thermo.laws",
-        "thermo.entropy_engines",
-        "thermo.potentials",
-        "thermo.kinetic_ensembles",
-        "thermo.quantum_stat"
-      ],
-      "msc": [
-        "80",
-        "82"
-      ],
-      "physics_areas": [
-        "thermodynamics_statmech"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 20,
       "domain": "quantum_mechanics",
@@ -1688,6 +1677,28 @@
       "physics_areas": [
         "electromagnetism",
         "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 19,
+      "domain": "thermodynamics_statmech",
+      "course": "thermo",
+      "concepts": 50,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "msc": [
+        "80",
+        "82"
+      ],
+      "physics_areas": [
+        "thermodynamics_statmech"
       ],
       "kind": "new_domain",
       "pilot_concepts": 10

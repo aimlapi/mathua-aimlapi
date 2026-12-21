@@ -12,20 +12,20 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3380 |
-| Total units | 203 |
+| Total concepts | 3430 |
+| Total units | 210 |
 | Minimum unit size | 1 |
-| Median unit size | 12 |
+| Median unit size | 11 |
 | Maximum unit size | 82 |
-| Singleton units | 25 |
-| Units with <= 3 concepts | 46 |
+| Singleton units | 26 |
+| Units with <= 3 concepts | 47 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 733 |
+| Cross-unit prerequisite edges (derived) | 762 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 203 assessments cover the corpus, and the
-median is one assessment per 12 concepts. That is the frequency question this report
+If the learner is assessed once per unit, then 210 assessments cover the corpus, and the
+median is one assessment per 11 concepts. That is the frequency question this report
 exists to make concrete.
 
 ## Proposed units
@@ -224,6 +224,13 @@ exists to make concrete.
 | `statistics.b6` | statistics | 6 | 12 | 2 | 18–20 |
 | `statistics.b7` | statistics | 7 | 10 | 3 | 21–22 |
 | `statistics.b8` | statistics | 8 | 3 | 2 | 24–26 |
+| `thermodynamics_statmech.b13` | thermodynamics_statmech | 13 | 1 | 1 | 41–41 |
+| `thermodynamics_statmech.b14` | thermodynamics_statmech | 14 | 6 | 2 | 42–44 |
+| `thermodynamics_statmech.b15` | thermodynamics_statmech | 15 | 8 | 3 | 45–47 |
+| `thermodynamics_statmech.b16` | thermodynamics_statmech | 16 | 10 | 3 | 48–50 |
+| `thermodynamics_statmech.b17` | thermodynamics_statmech | 17 | 10 | 3 | 51–53 |
+| `thermodynamics_statmech.b18` | thermodynamics_statmech | 18 | 10 | 3 | 54–56 |
+| `thermodynamics_statmech.b19` | thermodynamics_statmech | 19 | 5 | 1 | 57–58 |
 | `topology.b10` | topology | 10 | 12 | 3 | 30–32 |
 | `topology.b11` | topology | 11 | 35 | 11 | 33–35 |
 | `topology.b12` | topology | 12 | 64 | 12 | 36–38 |
@@ -249,19 +256,19 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 278 | 9 | 56 | 36 | 69 | 34 | 0 |
-| 3 | 203 | 12 | 82 | 25 | 46 | 53 | 0 |
-| 4 | 161 | 15 | 86 | 15 | 33 | 56 | 0 |
-| 5 | 134 | 18 | 104 | 8 | 20 | 53 | 0 |
-| 6 | 122 | 21 | 130 | 8 | 18 | 52 | 0 |
-| 8 | 100 | 26 | 117 | 9 | 18 | 50 | 0 |
-| 10 | 82 | 26 | 145 | 4 | 11 | 43 | 0 |
-| 12 | 79 | 39 | 191 | 2 | 8 | 50 | 0 |
-| 15 | 67 | 43 | 172 | 1 | 3 | 41 | 0 |
-| 20 | 58 | 49 | 145 | 1 | 6 | 39 | 0 |
-| 45 | 40 | 120 | 172 | 0 | 1 | 32 | 0 |
+| 2 | 288 | 9 | 56 | 38 | 72 | 34 | 0 |
+| 3 | 210 | 11 | 82 | 26 | 47 | 53 | 0 |
+| 4 | 166 | 15 | 86 | 15 | 33 | 56 | 0 |
+| 5 | 138 | 18 | 104 | 8 | 20 | 53 | 0 |
+| 6 | 126 | 20 | 130 | 9 | 19 | 52 | 0 |
+| 8 | 103 | 24 | 117 | 9 | 18 | 51 | 0 |
+| 10 | 84 | 26 | 145 | 4 | 11 | 44 | 0 |
+| 12 | 81 | 38 | 191 | 2 | 8 | 51 | 0 |
+| 15 | 69 | 43 | 172 | 1 | 3 | 42 | 0 |
+| 20 | 59 | 49 | 145 | 1 | 6 | 40 | 0 |
+| 45 | 42 | 120 | 172 | 0 | 1 | 33 | 0 |
 
-**No width is clean.** Small widths fragment, at 3 there are 25 singleton units, which is a
+**No width is clean.** Small widths fragment, at 3 there are 26 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
 units too large to assess: at 45 the partition is just the 17 domains themselves, whose
 largest is 128 concepts. The usable widths trade fragmentation against size rather than
@@ -276,7 +283,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**279 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**284 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -605,41 +612,47 @@ Unresolvable subdomains:
 `statistics.regression`
 `statistics.spread`
 
+`thermo.entropy_engines`
+`thermo.kinetic_ensembles`
+`thermo.laws`
+`thermo.potentials`
+
+`thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
 `topology.compact`
-`topology.connected`
 
+`topology.connected`
 `topology.constructions`
 `topology.covering`
 `topology.differential`
-`topology.dimension`
 
+`topology.dimension`
 `topology.geometric`
 `topology.homological`
 `topology.invariants`
-`topology.knot`
 
+`topology.knot`
 `topology.manifolds`
 `topology.metrization`
 `topology.separation`
-`topology.surfaces`
 
+`topology.surfaces`
 `trigonometry.advanced`
 `trigonometry.equations`
 `trigonometry.functions`
-`trigonometry.graphs`
 
+`trigonometry.graphs`
 `trigonometry.hyperbolic`
 `trigonometry.identities`
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3380
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3430
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
 
-- **anomaly** `singleton_units`: 25 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
+- **anomaly** `singleton_units`: 26 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
 
 ## Not decided here
 

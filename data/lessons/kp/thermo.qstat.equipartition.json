@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Equipartition theorem and its quantum failure: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Equipartition theorem and its quantum failure",
+      "Identify the variables, constraints and hypotheses in Equipartition theorem and its quantum failure",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Equipartition theorem and its quantum failure: core result",
+    "subgoals": [
+      "Explain the central statement for Equipartition theorem and its quantum failure in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Equipartition theorem and its quantum failure: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Equipartition theorem and its quantum failure",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

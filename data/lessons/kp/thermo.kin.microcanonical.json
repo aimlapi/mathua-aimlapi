@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Microcanonical ensemble and phase-space volume: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Microcanonical ensemble and phase-space volume",
+      "Identify the variables, constraints and hypotheses in Microcanonical ensemble and phase-space volume",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Microcanonical ensemble and phase-space volume: core result",
+    "subgoals": [
+      "Explain the central statement for Microcanonical ensemble and phase-space volume in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Microcanonical ensemble and phase-space volume: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Microcanonical ensemble and phase-space volume",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

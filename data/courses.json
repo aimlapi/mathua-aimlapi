@@ -3221,5 +3221,29 @@
       "em.wave.dipole_radiation",
       "em.wave.covariant_maxwell"
     ]
+  },
+  {
+    "id": "thermo",
+    "name": "Thermodynamics and Statistical Mechanics",
+    "grade": "university",
+    "description": "Laws of thermodynamics, heat engines, entropy, thermodynamic potentials, phase transitions, kinetic theory, statistical ensembles and quantum statistical mechanics.",
+    "targets": [
+      "thermo.laws.heat_transfer_modes",
+      "thermo.ent.refrigerators_pumps",
+      "thermo.ent.irreversibility_exergy",
+      "thermo.ent.third_law",
+      "thermo.ent.engine_cycles",
+      "thermo.ent.entropy_maximum",
+      "thermo.pot.thermodynamic_identities",
+      "thermo.pot.chemical_equilibrium",
+      "thermo.kin.mean_free_path",
+      "thermo.kin.energy_fluctuations",
+      "thermo.kin.sackur_tetrode",
+      "thermo.qstat.equipartition",
+      "thermo.qstat.degenerate_fermi_gas",
+      "thermo.qstat.bec",
+      "thermo.qstat.debye_solids",
+      "thermo.qstat.ising_mean_field"
+    ]
   }
 ]

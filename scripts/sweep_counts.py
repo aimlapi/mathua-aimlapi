@@ -245,7 +245,7 @@ def rules(f: dict) -> list:
         # AGENTS.md and CONTRIBUTING.md quote the shards and the knowledge points.
         ("AGENTS.md", r"all \d{3,4} shards", f"all {f['kp_files']} shards", 1),
         ("CONTRIBUTING.md", r"All \d{3,4} shards", f"All {f['kp_files']} shards", 1),
-        ("CONTRIBUTING.md", r"all \d{3,4} shard files × 3 = \d{4} KPs",
+        ("CONTRIBUTING.md", r"all \d{3,4} shard files × 3 = \d{4,5} KPs",
          f"all {f['kp_files']} shard files × 3 = {f['kps']} KPs", 1),
         # The mastery docs and the ADR that describe the partition.
         ("docs/mastery-assessments.md", r"\d{2,3} units, all \d{3,4} concepts",
@@ -279,7 +279,7 @@ def rules(f: dict) -> list:
         # content-expansion.md is the owner of the reach measurement.
         ("docs/content-expansion.md", r"There are \d{3,4} concepts, and there are \d{3,4} KP shard files",
          f"There are {f['concepts']} concepts, and there are {f['kp_files']} KP shard files", 1),
-        ("docs/content-expansion.md", r"holding \d{4} knowledge points",
+        ("docs/content-expansion.md", r"holding \d{4,5} knowledge points",
          f"holding {f['kps']} knowledge points", 1),
         ("docs/content-expansion.md", r"### 4.1 The course catalog reaches \d+ of the \d{3,4} concepts",
          f"### 4.1 The course catalog reaches {f['reach']} of the {f['concepts']} concepts", 1),

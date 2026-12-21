@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3380,
-  "unit_count": 203,
+  "concept_count": 3430,
+  "unit_count": 210,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -6383,6 +6383,163 @@
         "stat.reg.poisson"
       ],
       "concept_count": 3
+    },
+    {
+      "id": "thermodynamics_statmech.b13",
+      "title": "Thermodynamics Statmech · Stage 14",
+      "domain": "thermodynamics_statmech",
+      "band": 13,
+      "depth_min": 41,
+      "depth_max": 41,
+      "subdomains": [
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.laws.zeroth_temperature"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "thermodynamics_statmech.b14",
+      "title": "Thermodynamics Statmech · Stage 15",
+      "domain": "thermodynamics_statmech",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.kin.kinetic_pressure",
+        "thermo.kin.maxwell_boltzmann",
+        "thermo.laws.heat_first_law",
+        "thermo.laws.ideal_gas",
+        "thermo.laws.quasistatic_work",
+        "thermo.laws.van_der_waals"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "thermodynamics_statmech.b15",
+      "title": "Thermodynamics Statmech · Stage 16",
+      "domain": "thermodynamics_statmech",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.laws"
+      ],
+      "concept_ids": [
+        "thermo.ent.carnot_cycle",
+        "thermo.ent.second_law",
+        "thermo.kin.mean_free_path",
+        "thermo.laws.adiabatic_process",
+        "thermo.laws.enthalpy_throttling",
+        "thermo.laws.heat_capacities",
+        "thermo.laws.heat_transfer_modes",
+        "thermo.laws.isothermal_process"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "thermodynamics_statmech.b16",
+      "title": "Thermodynamics Statmech · Stage 17",
+      "domain": "thermodynamics_statmech",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "thermo.entropy_engines",
+        "thermo.kinetic_ensembles",
+        "thermo.potentials"
+      ],
+      "concept_ids": [
+        "thermo.ent.clausius_theorem",
+        "thermo.ent.engine_cycles",
+        "thermo.ent.entropy_changes",
+        "thermo.ent.entropy_maximum",
+        "thermo.ent.fundamental_relation",
+        "thermo.ent.irreversibility_exergy",
+        "thermo.ent.refrigerators_pumps",
+        "thermo.ent.third_law",
+        "thermo.kin.microstates_boltzmann",
+        "thermo.pot.helmholtz"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b17",
+      "title": "Thermodynamics Statmech · Stage 18",
+      "domain": "thermodynamics_statmech",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.kin.canonical_boltzmann",
+        "thermo.kin.microcanonical",
+        "thermo.kin.partition_function",
+        "thermo.pot.chemical_equilibrium",
+        "thermo.pot.chemical_potential",
+        "thermo.pot.gibbs",
+        "thermo.pot.gibbs_duhem",
+        "thermo.pot.maxwell_relations",
+        "thermo.pot.thermodynamic_identities",
+        "thermo.qstat.density_of_states"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b18",
+      "title": "Thermodynamics Statmech · Stage 19",
+      "domain": "thermodynamics_statmech",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "thermo.kinetic_ensembles",
+        "thermo.potentials",
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.kin.energy_fluctuations",
+        "thermo.kin.grand_canonical",
+        "thermo.kin.sackur_tetrode",
+        "thermo.pot.clausius_clapeyron",
+        "thermo.pot.critical_points",
+        "thermo.pot.phase_coexistence",
+        "thermo.qstat.bose_einstein",
+        "thermo.qstat.equipartition",
+        "thermo.qstat.fermi_dirac",
+        "thermo.qstat.quantum_occupations"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "thermodynamics_statmech.b19",
+      "title": "Thermodynamics Statmech · Stage 20",
+      "domain": "thermodynamics_statmech",
+      "band": 19,
+      "depth_min": 57,
+      "depth_max": 58,
+      "subdomains": [
+        "thermo.quantum_stat"
+      ],
+      "concept_ids": [
+        "thermo.qstat.bec",
+        "thermo.qstat.debye_solids",
+        "thermo.qstat.degenerate_fermi_gas",
+        "thermo.qstat.ising_mean_field",
+        "thermo.qstat.planck_blackbody"
+      ],
+      "concept_count": 5
     },
     {
       "id": "topology.b10",

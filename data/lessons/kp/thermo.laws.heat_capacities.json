@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Heat capacities at constant volume and pressure: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Heat capacities at constant volume and pressure",
+      "Identify the variables, constraints and hypotheses in Heat capacities at constant volume and pressure",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Heat capacities at constant volume and pressure: core result",
+    "subgoals": [
+      "Explain the central statement for Heat capacities at constant volume and pressure in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Heat capacities at constant volume and pressure: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Heat capacities at constant volume and pressure",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

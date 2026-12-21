@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Degenerate Fermi gas and Sommerfeld expansion: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Degenerate Fermi gas and Sommerfeld expansion",
+      "Identify the variables, constraints and hypotheses in Degenerate Fermi gas and Sommerfeld expansion",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Degenerate Fermi gas and Sommerfeld expansion: core result",
+    "subgoals": [
+      "Explain the central statement for Degenerate Fermi gas and Sommerfeld expansion in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Degenerate Fermi gas and Sommerfeld expansion: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Degenerate Fermi gas and Sommerfeld expansion",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
