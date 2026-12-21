@@ -920,13 +920,15 @@ func main() {
 			}
 		}()
 		autoRaise := server.NewNeonAutoRaiseController(srv)
-		if autoRaise.Enabled() {
+		if autoRaise.Configured() {
 			historyWG.Add(1)
 			go func() {
 				defer historyWG.Done()
 				autoRaise.Run(historyCtx)
 			}()
-			fmt.Println("neon auto-raise enabled: guarded temporary 8-16 CU range")
+			if autoRaise.Enabled() {
+				fmt.Println("neon auto-raise enabled: guarded temporary 8-16 CU range")
+			}
 		}
 	}
 	mux := http.NewServeMux()

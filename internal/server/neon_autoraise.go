@@ -112,8 +112,8 @@ func NewNeonAutoRaiseController(s *Server) *NeonAutoRaiseController {
 	}
 }
 
-func (c *NeonAutoRaiseController) Enabled() bool {
-	if c == nil || !c.cfg.Enabled || !c.cfg.valid() {
+func (c *NeonAutoRaiseController) Configured() bool {
+	if c == nil || !c.cfg.valid() {
 		return false
 	}
 	_, stateOK := c.repo.(storage.NeonAutoRaiseStore)
@@ -121,8 +121,12 @@ func (c *NeonAutoRaiseController) Enabled() bool {
 	return stateOK && historyOK
 }
 
+func (c *NeonAutoRaiseController) Enabled() bool {
+	return c.Configured() && c.cfg.Enabled
+}
+
 func (c *NeonAutoRaiseController) Run(ctx context.Context) {
-	if !c.Enabled() {
+	if !c.Configured() {
 		return
 	}
 	run := func() {
@@ -200,7 +204,7 @@ func (c *NeonAutoRaiseController) recentRejections(ctx context.Context, now time
 // RunOnce evaluates one controller interval. It is exported for tests and for
 // callers that want to drive the controller on their own schedule.
 func (c *NeonAutoRaiseController) RunOnce(ctx context.Context) error {
-	if !c.Enabled() {
+	if !c.Configured() {
 		return nil
 	}
 	store := c.repo.(storage.NeonAutoRaiseStore)
@@ -258,6 +262,13 @@ func (c *NeonAutoRaiseController) RunOnce(ctx context.Context) error {
 		return nil
 	}
 
+	if !c.cfg.Enabled {
+		if monthChanged {
+			state.UpdatedAt = now.Unix()
+			return store.SaveNeonAutoRaiseState(ctx, state)
+		}
+		return nil
+	}
 	if now.Unix() < state.CooldownUntil || !pressure {
 		if monthChanged {
 			state.UpdatedAt = now.Unix()

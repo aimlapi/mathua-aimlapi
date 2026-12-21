@@ -184,4 +184,21 @@ func TestNeonAutoRaiseHonorsMonthlyBudgetAndDisabledFlag(t *testing.T) {
 	if err := disabled.RunOnce(ctx); err != nil {
 		t.Fatalf("disabled RunOnce: %v", err)
 	}
+	// Disabling auto-raise must still restore an expired raised endpoint.
+	if err := stateStore.SaveNeonAutoRaiseState(ctx, storage.NeonAutoRaiseState{
+		RaisedSince: now.Add(-30 * time.Minute).Unix(),
+		RaisedUntil: now.Add(-time.Minute).Unix(),
+		LastAction:  "raised",
+		BudgetMonth: "2026-12",
+	}); err != nil {
+		t.Fatalf("seed raised state: %v", err)
+	}
+	if err := disabled.RunOnce(ctx); err != nil {
+		t.Fatalf("disabled restore: %v", err)
+	}
+	mu.Lock()
+	if len(*calls) != 1 || (*calls)[0].MinCU != 0.25 || (*calls)[0].MaxCU != 8 {
+		t.Fatalf("disabled restore calls = %+v", *calls)
+	}
+	mu.Unlock()
 }
