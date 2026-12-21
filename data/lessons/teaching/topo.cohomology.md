@@ -100,7 +100,7 @@ since every homomorphism out of a finite group into \(\mathbb{Z}\) is zero.
 
 ## Definition
 
-The **cochain group** is \[ C^k = \operatorname{Hom}(C_k, G), \] and the **coboundary** \(\delta^{k} \colon C^k \to C^{k+1}\) is defined by precomposition with \(\partial_{k+1}\): \[ (\delta\varphi)(c) = \varphi(\partial c) \qquad \text{for } c \in C_{k+1}.
+The **cochain group** is \(C^k = \operatorname{Hom}(C_k, G)\), and the **coboundary** \(\delta^{k} \colon C^k \to C^{k+1}\) is defined by precomposition with \(\partial_{k+1}\): \((\delta\varphi)(c) = \varphi(\partial c)\) for \(c \in C_{k+1}\).
 
 ### Common mistake
 
