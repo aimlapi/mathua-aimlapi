@@ -49,6 +49,7 @@ DOCS = [
     "docs/administration.md",
     "docs/code-defects.md",
     "docs/content-expansion.md",
+    "docs/completeness-roadmap.md",
     "docs/diagram-style.md",
     "docs/efficacy.md",
     "docs/engineering-log-2026-12.md",
@@ -1337,6 +1338,353 @@ def check_design_tokens(rep: Report) -> None:
                           f"`{m.group(1)}` is documented but not defined in globals.css")
 
 
+
+MSC2020_TOP_LEVEL = [
+    "00", "01", "03", "05", "06", "08", "11", "12", "13", "14", "15", "16", "17", "18",
+    "19", "20", "22", "26", "28", "30", "31", "32", "33", "34", "35", "37", "39", "40",
+    "41", "42", "43", "44", "45", "46", "47", "49", "51", "52", "53", "54", "55", "57",
+    "58", "60", "62", "65", "68", "70", "74", "76", "78", "80", "81", "82", "83", "85",
+    "86", "90", "91", "92", "93", "94", "97",
+]
+
+PHYSICS_AREAS = [
+    "classical_mechanics", "electromagnetism", "thermodynamics_statmech", "waves_optics",
+    "quantum_mechanics", "relativity", "mathematical_physics",
+]
+
+
+def check_curriculum_coverage(rep: Report) -> None:
+    """The MSC2020 + Physics ledger must be complete and agree with the live corpus.
+
+    Every existing domain and subdomain is registered in the ledger, every planned wave 12-30
+    maps to valid buckets, and the roadmap baseline table and projection match the live corpus
+    plus the ledger's planned waves. The checker reads the corpus and the roadmap rather than
+    pinning corpus counts.
+    """
+    ledger_path = ROOT / "data/curriculum-coverage.json"
+    if not ledger_path.is_file():
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "the coverage ledger is missing")
+        return
+    try:
+        ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"cannot parse ledger: {exc}")
+        return
+
+    allowed = {"covered", "partial_subdomain", "planned", "out_of_scope_with_reason"}
+    declared = set(ledger.get("allowed_statuses") or [])
+    if declared != allowed:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"allowed_statuses is {sorted(declared)}, expected {sorted(allowed)}")
+
+    # Live corpus facts.
+    held: dict[str, int] = {}
+    live_subdomains: set[str] = set()
+    for f in sorted((ROOT / "data/concepts").glob("*.json")):
+        if f.name == "enrichment.json":
+            continue
+        for c in json.loads(f.read_text(encoding="utf-8")):
+            if "id" not in c:
+                continue
+            held[c["domain"]] = held.get(c["domain"], 0) + 1
+            if c.get("subdomain"):
+                live_subdomains.add(c["subdomain"])
+    if not held:
+        rep.error("data/concepts", "curriculum-coverage",
+                  "no concepts read; cannot verify the ledger")
+        return
+
+    live_domains = set(held)
+    msc_rows = ledger.get("msc2020")
+    if not isinstance(msc_rows, list):
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "msc2020 must be a list")
+        return
+    expected_codes = set(MSC2020_TOP_LEVEL)
+    seen_codes: dict[str, dict] = {}
+    subdomain_owner: dict[str, str] = {}
+    for index, row in enumerate(msc_rows):
+        where = f"data/curriculum-coverage.json/#{index}"
+        if not isinstance(row, dict):
+            rep.error(where, "curriculum-coverage", "entry is not an object")
+            continue
+        code = str(row.get("code", ""))
+        where = f"data/curriculum-coverage.json:msc:{code or index}"
+        if code in seen_codes:
+            rep.error(where, "curriculum-coverage", f"duplicate MSC code {code!r}")
+        seen_codes[code] = row
+        if not str(row.get("label", "")).strip():
+            rep.error(where, "curriculum-coverage", "label is empty")
+        status = row.get("status")
+        if status not in allowed:
+            rep.error(where, "curriculum-coverage",
+                      f"status {status!r} is not in {sorted(allowed)}")
+        existing = row.get("existing_subdomains")
+        planned = row.get("planned_waves")
+        existing_domains = row.get("existing_domains")
+        if (not isinstance(existing, list) or not isinstance(planned, list)
+                or not isinstance(existing_domains, list)):
+            rep.error(where, "curriculum-coverage",
+                      "existing_domains, existing_subdomains and planned_waves must be lists")
+            existing, planned, existing_domains = [], [], []
+        for dom in existing_domains:
+            if dom not in live_domains:
+                rep.error(where, "curriculum-coverage",
+                          f"existing_domains names {dom!r}, which is not a live domain")
+        for sub in existing:
+            if sub not in live_subdomains:
+                rep.error(where, "curriculum-coverage",
+                          f"existing_subdomains names {sub!r}, which is not a live subdomain")
+            if sub in subdomain_owner:
+                rep.error(where, "curriculum-coverage",
+                          f"subdomain {sub!r} is mapped twice: {subdomain_owner[sub]} and {code}")
+            else:
+                subdomain_owner[sub] = code
+        if status == "covered" and not (existing and not planned):
+            rep.error(where, "curriculum-coverage",
+                      "covered requires existing_subdomains and no planned_waves")
+        if status == "partial_subdomain" and not (existing and planned):
+            rep.error(where, "curriculum-coverage",
+                      "partial_subdomain requires existing_subdomains and planned_waves")
+        if status == "planned" and not (planned and not existing):
+            rep.error(where, "curriculum-coverage",
+                      "planned requires planned_waves and no existing_subdomains")
+        if status == "out_of_scope_with_reason":
+            if existing or planned:
+                rep.error(where, "curriculum-coverage",
+                          "out_of_scope_with_reason must not list subdomains or planned waves")
+            if not str(row.get("reason", "")).strip():
+                rep.error(where, "curriculum-coverage",
+                          "out_of_scope_with_reason needs a non-empty reason")
+    listed_domains = {dom for row in seen_codes.values() for dom in (row.get("existing_domains") or [])}
+    missing_domains = sorted(live_domains - listed_domains)
+    if missing_domains:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"live domains missing from ledger: {missing_domains}")
+    if set(seen_codes) != expected_codes:
+        missing = sorted(expected_codes - set(seen_codes))
+        extra = sorted(set(seen_codes) - expected_codes)
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"MSC2020 top-level codes mismatch; missing={missing} extra={extra}")
+    unregistered = sorted(live_subdomains - set(subdomain_owner))
+    if unregistered:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"live subdomains missing from ledger: {unregistered[:20]}")
+
+    physics_rows = ledger.get("physics_areas")
+    if not isinstance(physics_rows, list):
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "physics_areas must be a list")
+        physics_rows = []
+    seen_areas: dict[str, dict] = {}
+    for index, row in enumerate(physics_rows):
+        where = f"data/curriculum-coverage.json:physics:{index}"
+        if not isinstance(row, dict):
+            rep.error(where, "curriculum-coverage", "entry is not an object")
+            continue
+        pid = row.get("id")
+        where = f"data/curriculum-coverage.json:physics:{pid or index}"
+        if pid in seen_areas:
+            rep.error(where, "curriculum-coverage", f"duplicate physics area {pid!r}")
+        seen_areas[pid] = row
+        if not str(row.get("label", "")).strip():
+            rep.error(where, "curriculum-coverage", "label is empty")
+        if row.get("status") not in allowed:
+            rep.error(where, "curriculum-coverage",
+                      f"status {row.get('status')!r} is not allowed")
+        for code in row.get("msc") or []:
+            if code not in expected_codes:
+                rep.error(where, "curriculum-coverage", f"unknown MSC code {code!r}")
+        if not isinstance(row.get("planned_waves"), list):
+            rep.error(where, "curriculum-coverage", "planned_waves must be a list")
+    expected_areas = set(PHYSICS_AREAS)
+    if set(seen_areas) != expected_areas:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"physics areas mismatch; missing={sorted(expected_areas - set(seen_areas))} "
+                  f"extra={sorted(set(seen_areas) - expected_areas)}")
+
+    policy = ledger.get("wave_policy")
+    if not isinstance(policy, dict):
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "wave_policy must be an object")
+        policy = {}
+    for key, want in (("initial_new_domain_concepts", 50), ("pilot_concepts", 10),
+                      ("follow_up_domain_target", 120)):
+        if policy.get(key) != want:
+            rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                      f"wave_policy.{key} must be {want}")
+
+    waves = ledger.get("planned_waves")
+    if not isinstance(waves, list):
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "planned_waves must be a list")
+        waves = []
+    expected_waves = set(range(12, 31))
+    wave_by_number: dict[int, dict] = {}
+    code_waves: dict[str, set[int]] = {code: set() for code in expected_codes}
+    area_waves: dict[str, set[int]] = {pid: set() for pid in expected_areas}
+    planned_domains: set[str] = set()
+    planned_total = 0
+    for index, wave in enumerate(waves):
+        where = f"data/curriculum-coverage.json:wave[{index}]"
+        if not isinstance(wave, dict):
+            rep.error(where, "curriculum-coverage", "wave entry is not an object")
+            continue
+        number = wave.get("wave")
+        where = f"data/curriculum-coverage.json:wave:{number}"
+        if not isinstance(number, int) or number in wave_by_number:
+            rep.error(where, "curriculum-coverage", "wave number must be a unique integer")
+            continue
+        wave_by_number[number] = wave
+        if not str(wave.get("domain", "")).strip():
+            rep.error(where, "curriculum-coverage", "domain is empty")
+        if not str(wave.get("course", "")).strip():
+            rep.error(where, "curriculum-coverage", "course is empty")
+        concepts = wave.get("concepts")
+        if not isinstance(concepts, int) or concepts <= 0:
+            rep.error(where, "curriculum-coverage", "concepts must be a positive integer")
+        else:
+            planned_total += concepts
+        kind = wave.get("kind")
+        if kind not in ("new_domain", "expand_existing", "follow_up"):
+            rep.error(where, "curriculum-coverage",
+                      f"kind {kind!r} must be new_domain, expand_existing or follow_up")
+        if wave.get("pilot_concepts") != 10:
+            rep.error(where, "curriculum-coverage",
+                      "pilot_concepts must be 10 for the mandatory pilot review")
+        if kind == "new_domain" and concepts != 50:
+            rep.error(where, "curriculum-coverage",
+                      "a new-domain initial wave must add exactly 50 concepts")
+        if kind == "expand_existing":
+            if wave.get("domain") in held and concepts is not None:
+                from_concepts = held[wave.get("domain")] + concepts
+                if from_concepts != 120:
+                    rep.error(where, "curriculum-coverage",
+                              f"expansion reaches {from_concepts} concepts, expected 120")
+        if not isinstance(wave.get("subdomains"), list) or not wave.get("subdomains"):
+            rep.error(where, "curriculum-coverage", "subdomains must be a non-empty list")
+        codes = wave.get("msc")
+        if not isinstance(codes, list) or not codes:
+            rep.error(where, "curriculum-coverage", "msc must be a non-empty list")
+            codes = []
+        for code in codes:
+            if code not in expected_codes:
+                rep.error(where, "curriculum-coverage", f"unknown MSC code {code!r}")
+            else:
+                code_waves[code].add(number)
+        areas = wave.get("physics_areas") or []
+        if not isinstance(areas, list):
+            rep.error(where, "curriculum-coverage", "physics_areas must be a list")
+            areas = []
+        for area in areas:
+            if area not in expected_areas:
+                rep.error(where, "curriculum-coverage", f"unknown physics area {area!r}")
+            else:
+                area_waves[area].add(number)
+        if number == 29:
+            for sub in wave.get("subdomains") or []:
+                if not str(sub).startswith(str(wave.get("domain", "")) + "."):
+                    rep.error(where, "curriculum-coverage",
+                              f"subdomain {sub!r} must start with the domain")
+        if wave.get("domain") not in held:
+            planned_domains.add(str(wave.get("domain", "")))
+    if set(wave_by_number) != expected_waves:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"planned waves mismatch; missing={sorted(expected_waves - set(wave_by_number))} "
+                  f"extra={sorted(set(wave_by_number) - expected_waves)}")
+    for code, row in seen_codes.items():
+        planned = set(row.get("planned_waves") or [])
+        if planned != code_waves.get(code, set()):
+            rep.error(f"data/curriculum-coverage.json:msc:{code}", "curriculum-coverage",
+                      f"planned_waves {sorted(planned)} do not match wave mappings "
+                      f"{sorted(code_waves.get(code, set()))}")
+        derived_domains = sorted({str(wave_by_number[w].get("domain", ""))
+                                  for w in planned if w in wave_by_number})
+        if sorted(row.get("planned_domains") or []) != derived_domains:
+            rep.error(f"data/curriculum-coverage.json:msc:{code}", "curriculum-coverage",
+                      f"planned_domains {row.get('planned_domains')} do not match "
+                      f"{derived_domains}")
+    for pid, row in seen_areas.items():
+        planned = set(row.get("planned_waves") or [])
+        if planned != area_waves.get(pid, set()):
+            rep.error(f"data/curriculum-coverage.json:physics:{pid}", "curriculum-coverage",
+                      f"planned_waves {sorted(planned)} do not match wave mappings "
+                      f"{sorted(area_waves.get(pid, set()))}")
+        derived_domains = sorted({str(wave_by_number[w].get("domain", ""))
+                                  for w in planned if w in wave_by_number})
+        if sorted(row.get("planned_domains") or []) != derived_domains:
+            rep.error(f"data/curriculum-coverage.json:physics:{pid}", "curriculum-coverage",
+                      f"planned_domains {row.get('planned_domains')} do not match "
+                      f"{derived_domains}")
+
+    # Roadmap baseline and projection must agree with the live corpus and the ledger.
+    roadmap_rel = "docs/completeness-roadmap.md"
+    roadmap_path = ROOT / roadmap_rel
+    if not roadmap_path.is_file():
+        rep.error(roadmap_rel, "curriculum-coverage", "the roadmap doc is missing")
+        return
+    roadmap = roadmap_path.read_text(encoding="utf-8")
+    courses = len(json.loads(read("data/courses.json")))
+    lesson_rows = json.loads(read("data/lessons/lessons.json"))
+    unique_sources = len({row["source"] for row in lesson_rows})
+    from collections import Counter
+    source_counts = Counter(row["source"] for row in lesson_rows)
+    shared_sources = sum(1 for count in source_counts.values() if count > 1)
+    shared_mappings = len(lesson_rows) - unique_sources
+    for label, want in (
+        ("Concepts", str(sum(held.values()))),
+        ("Subject domains", str(len(held))),
+        ("Courses", str(courses)),
+    ):
+        matches = re.findall(rf"^\|\s*{re.escape(label)}\s*\|\s*([\d,]+)\s*\|", roadmap, re.M)
+        if not matches:
+            rep.error(roadmap_rel, "curriculum-coverage",
+                      f"baseline table row {label!r} is missing")
+        elif any(int(m.replace(",", "")) != int(want) for m in matches):
+            rep.error(roadmap_rel, "curriculum-coverage",
+                      f"baseline table row {label!r} is {matches}, live value is {want}")
+    m = re.search(r"^\|\s*Lesson mappings\s*\|\s*([\d,]+) entries across ([\d,]+) unique source files\s*\|",
+                  roadmap, re.M)
+    if not m:
+        rep.error(roadmap_rel, "curriculum-coverage", "lesson mapping baseline row is missing")
+    elif (int(m.group(1).replace(",", "")) != len(lesson_rows)
+          or int(m.group(2).replace(",", "")) != unique_sources):
+        rep.error(roadmap_rel, "curriculum-coverage",
+                  f"lesson mapping row says {m.group(1)} entries across {m.group(2)} sources, "
+                  f"live is {len(lesson_rows)} across {unique_sources}")
+    m = re.search(r"^\|\s*Shared lesson files\s*\|\s*([\d,]+) source files serving ([\d,]+) extra mappings\s*\|",
+                  roadmap, re.M)
+    if not m:
+        rep.error(roadmap_rel, "curriculum-coverage", "shared lesson baseline row is missing")
+    elif (int(m.group(1).replace(",", "")) != shared_sources
+          or int(m.group(2).replace(",", "")) != shared_mappings):
+        rep.error(roadmap_rel, "curriculum-coverage",
+                  f"shared lesson row says {m.group(1)} sources serving {m.group(2)} mappings, "
+                  f"live is {shared_sources} serving {shared_mappings}")
+    depth_path = ROOT / "docs/audit/academic-depth-baseline.json"
+    if depth_path.is_file():
+        depth = json.loads(depth_path.read_text(encoding="utf-8"))
+        strong = (depth.get("status_counts") or {}).get("strong", 0)
+        m = re.search(r"^\|\s*Academic-depth structural verdicts\s*\|\s*([\d,]+) `strong`",
+                      roadmap, re.M)
+        if not m:
+            rep.error(roadmap_rel, "curriculum-coverage", "depth baseline row is missing")
+        elif int(m.group(1).replace(",", "")) != strong:
+            rep.error(roadmap_rel, "curriculum-coverage",
+                      f"depth baseline row says {m.group(1)} strong, live is {strong}")
+    total_concepts = sum(held.values())
+    final_concepts = total_concepts + planned_total
+    final_domains = len(held) + len(planned_domains)
+    if f"{final_concepts:,}-concept" not in roadmap:
+        rep.error(roadmap_rel, "curriculum-coverage",
+                  f"projection does not state the planned {final_concepts:,}-concept target")
+    if f"{final_domains}-domain" not in roadmap:
+        rep.error(roadmap_rel, "curriculum-coverage",
+                  f"projection does not state the planned {final_domains}-domain structure")
+
+
 def main() -> int:
     rep = Report()
     check_xp_gate(rep)
@@ -1365,6 +1713,7 @@ def main() -> int:
     check_sm2_intervals(rep)
     check_diagram_citations(rep)
     check_design_tokens(rep)
+    check_curriculum_coverage(rep)
 
     for where, rule, msg in rep.errors:
         print(f"ERROR   {where} [{rule}] {msg}", file=sys.stderr)
@@ -1378,7 +1727,7 @@ def main() -> int:
           "ADR refs, links, spelling, tables, "
           "roles, daily goal, removed XP terms, grading timeout, diagnostic bounds, "
           "citations, stub claims, route counts, toolchain, SM-2 intervals, "
-          "diagram citations, design tokens)")
+          "diagram citations, design tokens, curriculum coverage, wave policy)")
     return 0
 
 

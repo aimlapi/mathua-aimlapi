@@ -99,8 +99,9 @@ Every wave proposal must record an explicit overlap boundary against these exist
   chains, martingales, Brownian motion, Ito formula and isometry, Girsanov, Fokker-Planck,
   Kalman filter).
 - **Algorithms inside discrete math** already in `discrete_math.algorithms` (9 concepts:
-  quicksort, merge sort, binary search, Dijkstra, dynamic programming, greedy, Huffman,
-  backtracking, branch-and-bound) alongside `data_structures_algorithms` (15 concepts).
+  quicksort, merge sort, binary search (rather than the diagnostic's info-gain CAT), Dijkstra,
+  dynamic programming, greedy, Huffman, backtracking, branch-and-bound), alongside
+  `data_structures_algorithms` (15 concepts).
 
 ---
 
@@ -187,7 +188,7 @@ All seven Stage 1 tasks are complete and the recorded structural checks pass:
 - `scripts/audit_depth.py` skips `enrichment.json`; the depth baseline reports 25 domains and 3,030 concepts.
 - The 57 shared lesson sources serving 158 concepts were split into 101 new dedicated authored files. Every concept now owns one unique source, the five `stat.prob.*` lessons are distinct concept-specific files, and the three derivative rule lessons are separate focused lessons. Attribution records stay keyed by concept, and `data/expansion-baseline.json` records the intentional Stage 1 remapping.
 - All 31 orphan caption candidates were resolved by converting 29 `Solution` labels to bold headings and removing two stripped graph captions; `docs/lesson-media.md` and `data/lessons/figure-audit.json` now report 0 candidates.
-- Structural depth coverage is complete: the baseline has 0 `missing` and 0 `thin` dimension entries. The audit added orientation intros, explicit definitions, notation sections, concept-specific common mistakes and graph-derived related-concepts sections where needed. `scripts/audit_depth.py` calibration now recognises plural definition and misconception headings, bold-term definitions and procedural theorem or proof evidence; foundation and proof bands mark derivations `not_applicable` per the band rubric, and the rule change is recorded in `docs/academic-depth.md`.
+- Structural depth coverage is complete: the baseline has 0 `missing` and 0 `thin` dimension entries. The audit added orientation intros, explicit definitions, notation sections, concept-specific common mistakes and graph-derived related-concepts sections where needed. `scripts/audit_depth.py` calibration now recognizes plural definition and misconception headings, bold-term definitions and procedural theorem or proof evidence; foundation and proof bands mark derivations `not_applicable` per the band rubric, and the rule change is recorded in `docs/academic-depth.md`.
 - Independent recomputation tests were added to `internal/generator/combinatorics/` and `internal/generator/dsa/`, bringing the corpus to 24 of 24 generator packages with recomputation coverage.
 - The `trig` course now covers all 120 trigonometry concepts, bringing the catalog to 31 courses; README and documentation counts are synchronized.
 
@@ -195,7 +196,7 @@ All seven Stage 1 tasks are complete and the recorded structural checks pass:
 
 ### Stage 2 — Lock the completeness taxonomy and guardrails
 
-- [ ] **Task 2.1 — Build a machine-checked MSC2020 + Physics coverage ledger.**
+- [x] **Task 2.1 — Build a machine-checked MSC2020 + Physics coverage ledger.**
   - Create `data/curriculum-coverage.json` (modeled on
     `web/next-app/scripts/glossary-coverage.json`) listing every MSC2020 top-level mathematics
     classification (00–97) and every Physics subject area (classical mechanics, electromagnetism,
@@ -204,7 +205,7 @@ All seven Stage 1 tasks are complete and the recorded structural checks pass:
   - Map every existing concept/subdomain and every planned wave (Waves 12–30) to its taxonomy
     bucket, with explicit statuses (`covered`, `partial_subdomain`, `planned`, `out_of_scope_with_reason`).
 
-- [ ] **Task 2.2 — Enforce the coverage ledger in CI checks.**
+- [x] **Task 2.2 — Enforce the coverage ledger in CI checks.**
   - Add a validation pass in `scripts/check_docs.py` (or a dedicated script called from
     `Makefile` `validate`) confirming every domain in `data/concepts/*.json` is registered in
     `data/curriculum-coverage.json` and that `docs/completeness-roadmap.md` agrees with live
@@ -212,7 +213,7 @@ All seven Stage 1 tasks are complete and the recorded structural checks pass:
   - Register `docs/completeness-roadmap.md` in `DOCS` inside `scripts/check_docs.py` once Stage 1
     and Stage 2 land.
 
-- [ ] **Task 2.3 — Standardize wave sizing and additive baselines.**
+- [x] **Task 2.3 — Standardize wave sizing and additive baselines.**
   - Keep the **50-concept initial wave** contract per new domain (with a mandatory **10-concept
     pilot review** before authoring the remaining 40).
   - Once a new domain proves a clean defect rate at 50 concepts, authorize a follow-up wave to
@@ -220,6 +221,16 @@ All seven Stage 1 tasks are complete and the recorded structural checks pass:
   - Freeze the post-Stage-1 3,030-concept snapshot in `data/expansion-baseline.json` (or a
     versioned baseline) so `scripts/check_additive.py` guarantees zero regressions across all
     future waves.
+
+---
+
+#### Stage 2 completion record (2026-12-21)
+
+All three Stage 2 tasks are complete:
+
+- `data/curriculum-coverage.json` lists every MSC2020 top-level classification and the seven Physics subject areas, maps every live concept subdomain to one MSC2020 bucket and maps Waves 12–30 to their MSC2020 buckets and physics areas. The 19 planned waves add a 1,005-concept extension across 18 new domains to reach the planned 4,035-concept target across a 43-domain structure.
+- `scripts/check_docs.py` validates the ledger in `check_curriculum_coverage()`, including statuses, live subdomain coverage, bucket and wave consistency, the Physics areas and the roadmap baseline counts and projection. `docs/completeness-roadmap.md` is registered in `DOCS`.
+- `data/curriculum-coverage.json` records the wave policy (`50` initial new-domain concepts, a `10`-concept pilot and a `120`-concept follow-up target). `scripts/scaffold-wave.py` enforces `pilot_size` 10 and the initial 50-concept and follow-up 70-concept contracts for Waves 12 and later. `data/expansion-baseline.json` is frozen at the post-Stage-1 3,030-concept snapshot with 3,030 lessons, and `scripts/check_additive.py` validates future waves against it.
 
 ---
 
@@ -745,6 +756,6 @@ account of any limits.
 | Stage 5 | All 9 Applied Math pillars + DSA expansion | 21–29 | +8 | +505 | 3,985 |
 | Stage 6 | Mathematical Physics capstone | 30 | +1 | +50 | 4,035 |
 
-After Wave 30 reaches **4,035 concepts across 43 domains**, a second expansion pass can lift any
-50-concept domain to the 120-concept depth standard in the same wave cadence, guided by the
-MSC2020 + Physics coverage ledger from Stage 2.
+After Wave 30 reaches the planned **4,035-concept target across a 43-domain structure**, a second
+expansion pass can lift any 50-concept domain to the 120-concept depth standard in the same wave
+cadence, guided by the MSC2020 + Physics coverage ledger from Stage 2.

@@ -1,0 +1,1659 @@
+{
+  "version": 1,
+  "updated": "2026-12-21",
+  "note": "MSC2020 and Physics coverage ledger for the Stage 2 taxonomy. Statuses: covered (existing mapped subdomains and no planned wave), partial_subdomain (existing mapped subdomains plus a planned wave), planned (no existing mapped subdomains, at least one planned wave), out_of_scope_with_reason (no mapped curriculum and no planned wave, with a reason). Existing subdomains map exactly once to an MSC2020 top-level bucket. Planned waves 12-30 map to their MSC2020 buckets and physics areas.",
+  "allowed_statuses": [
+    "covered",
+    "partial_subdomain",
+    "planned",
+    "out_of_scope_with_reason"
+  ],
+  "wave_policy": {
+    "initial_new_domain_concepts": 50,
+    "pilot_concepts": 10,
+    "follow_up_domain_target": 120,
+    "note": "Every new-domain wave in Waves 12-30 opens with 50 concepts after a mandatory 10-concept pilot review. A follow-up wave adds the remaining 70 concepts to reach the 120-concept standard floor only after the 50-concept domain has a clean defect record. Wave 29 expands the existing data_structures_algorithms domain from 15 to 120 concepts."
+  },
+  "msc2020": [
+    {
+      "code": "00",
+      "label": "General and overarching topics; collections",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "General reference collections and overarching topics are not modeled as mastery-gated curriculum concepts; content maps to specific subject classifications instead."
+    },
+    {
+      "code": "01",
+      "label": "History and biography",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "History and biography are not modeled as mastery-gated practice concepts."
+    },
+    {
+      "code": "03",
+      "label": "Mathematical logic and foundations",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "discrete_math"
+      ],
+      "existing_subdomains": [
+        "discrete_math.logic",
+        "discrete_math.proof",
+        "discrete_math.sets"
+      ],
+      "planned_waves": [
+        12
+      ],
+      "planned_domains": [
+        "logic"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "05",
+      "label": "Combinatorics",
+      "status": "covered",
+      "existing_domains": [
+        "discrete_math",
+        "graph_theory"
+      ],
+      "existing_subdomains": [
+        "discrete_math.combinatorics",
+        "discrete_math.graph_theory",
+        "discrete_math.recurrence",
+        "graph_theory.basics",
+        "graph_theory.coloring",
+        "graph_theory.connectivity",
+        "graph_theory.extremal",
+        "graph_theory.flows",
+        "graph_theory.matching",
+        "graph_theory.planarity",
+        "graph_theory.spectral"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "06",
+      "label": "Order, lattices, ordered algebraic structures",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "No dedicated order or lattice wave is planned; order ideas appear only inside prerequisite material."
+    },
+    {
+      "code": "08",
+      "label": "General algebraic systems",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "General algebraic systems are not a separate wave; concrete algebraic structures live in abstract_algebra."
+    },
+    {
+      "code": "11",
+      "label": "Number theory",
+      "status": "covered",
+      "existing_domains": [
+        "number_theory"
+      ],
+      "existing_subdomains": [
+        "number_theory.additive",
+        "number_theory.advanced",
+        "number_theory.analytic",
+        "number_theory.applications",
+        "number_theory.basics",
+        "number_theory.computational",
+        "number_theory.diophantine"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "12",
+      "label": "Field theory and polynomials",
+      "status": "covered",
+      "existing_domains": [
+        "abstract_algebra"
+      ],
+      "existing_subdomains": [
+        "abstract_algebra.fields"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "13",
+      "label": "Commutative algebra",
+      "status": "covered",
+      "existing_domains": [
+        "abstract_algebra"
+      ],
+      "existing_subdomains": [
+        "abstract_algebra.rings"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "14",
+      "label": "Algebraic geometry",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        14
+      ],
+      "planned_domains": [
+        "algebraic_geometry"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "15",
+      "label": "Linear and multilinear algebra; matrix theory",
+      "status": "covered",
+      "existing_domains": [
+        "linear_algebra",
+        "precalculus"
+      ],
+      "existing_subdomains": [
+        "linear_algebra.decompositions",
+        "linear_algebra.determinants",
+        "linear_algebra.eigenvalues",
+        "linear_algebra.inner_product",
+        "linear_algebra.matrices",
+        "linear_algebra.multilinear",
+        "linear_algebra.systems",
+        "linear_algebra.transformations",
+        "linear_algebra.vectors",
+        "precalculus.vectors"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "16",
+      "label": "Associative rings and algebras",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Noncommutative associative ring theory has no dedicated wave; ring topics live in abstract_algebra.rings under MSC 13."
+    },
+    {
+      "code": "17",
+      "label": "Nonassociative rings and algebras",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        16
+      ],
+      "planned_domains": [
+        "differential_geometry"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "18",
+      "label": "Category theory; homological algebra",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "abstract_algebra"
+      ],
+      "existing_subdomains": [
+        "abstract_algebra.structures"
+      ],
+      "planned_waves": [
+        13
+      ],
+      "planned_domains": [
+        "category_theory"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "19",
+      "label": "K-theory",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "K-theory has no dedicated wave; related homological topics remain in topology.homological."
+    },
+    {
+      "code": "20",
+      "label": "Group theory and generalizations",
+      "status": "covered",
+      "existing_domains": [
+        "abstract_algebra"
+      ],
+      "existing_subdomains": [
+        "abstract_algebra.groups",
+        "abstract_algebra.representations"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "22",
+      "label": "Topological groups, Lie groups",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        16
+      ],
+      "planned_domains": [
+        "differential_geometry"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "26",
+      "label": "Real functions",
+      "status": "covered",
+      "existing_domains": [
+        "calc1",
+        "calc2",
+        "calc3",
+        "real_analysis"
+      ],
+      "existing_subdomains": [
+        "calculus.advanced",
+        "calculus.derivatives",
+        "calculus.integrals",
+        "calculus.limits",
+        "calculus.multivariable",
+        "calculus.polar",
+        "real_analysis.deriv",
+        "real_analysis.limit",
+        "real_analysis.order"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "28",
+      "label": "Measure and integration",
+      "status": "covered",
+      "existing_domains": [
+        "real_analysis"
+      ],
+      "existing_subdomains": [
+        "real_analysis.measure"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "30",
+      "label": "Functions of a complex variable",
+      "status": "covered",
+      "existing_domains": [
+        "complex_numbers"
+      ],
+      "existing_subdomains": [
+        "complex_numbers.advanced",
+        "complex_numbers.basics",
+        "complex_numbers.gaussian",
+        "complex_numbers.geometry",
+        "complex_numbers.integral",
+        "complex_numbers.methods",
+        "complex_numbers.polynomials",
+        "complex_numbers.special",
+        "complex_numbers.topology"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "31",
+      "label": "Potential theory",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Potential theory has no dedicated wave; related analysis topics remain in real and complex analysis."
+    },
+    {
+      "code": "32",
+      "label": "Several complex variables and analytic spaces",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Several complex variables have no dedicated wave; the complex_numbers domain covers one complex variable."
+    },
+    {
+      "code": "33",
+      "label": "Special functions",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Special functions appear as tools inside calculus and trigonometry, with no dedicated wave."
+    },
+    {
+      "code": "34",
+      "label": "Ordinary differential equations",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.basics",
+        "differential_equations.boundary",
+        "differential_equations.first_order",
+        "differential_equations.nonlinear",
+        "differential_equations.second_order",
+        "differential_equations.stability",
+        "differential_equations.stiff",
+        "differential_equations.systems"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "35",
+      "label": "Partial differential equations",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.pde",
+        "differential_equations.pde_theory"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "37",
+      "label": "Dynamical systems and ergodic theory",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.dynamical"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "39",
+      "label": "Difference and functional equations",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Difference and functional equations have no dedicated wave; recurrence reasoning lives in discrete_math."
+    },
+    {
+      "code": "40",
+      "label": "Sequences, series, summability",
+      "status": "covered",
+      "existing_domains": [
+        "calc1",
+        "calc2",
+        "calc3",
+        "real_analysis"
+      ],
+      "existing_subdomains": [
+        "calculus.sequences",
+        "calculus.series",
+        "real_analysis.seq"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "41",
+      "label": "Approximations and expansions",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations",
+        "numerical_analysis"
+      ],
+      "existing_subdomains": [
+        "differential_equations.asymptotics",
+        "numerical_analysis.approx"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "42",
+      "label": "Harmonic analysis on Euclidean spaces",
+      "status": "covered",
+      "existing_domains": [
+        "numerical_analysis"
+      ],
+      "existing_subdomains": [
+        "numerical_analysis.fourier"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "43",
+      "label": "Abstract harmonic analysis",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Abstract harmonic analysis has no dedicated wave; foundational Fourier material lives in numerical_analysis and differential_equations."
+    },
+    {
+      "code": "44",
+      "label": "Integral transforms, operational calculus",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.transforms"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "45",
+      "label": "Integral equations",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.integral"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "46",
+      "label": "Functional analysis",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "linear_algebra",
+        "real_analysis"
+      ],
+      "existing_subdomains": [
+        "linear_algebra.functional",
+        "real_analysis.metric"
+      ],
+      "planned_waves": [
+        15
+      ],
+      "planned_domains": [
+        "functional_analysis"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "47",
+      "label": "Operator theory",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        15
+      ],
+      "planned_domains": [
+        "functional_analysis"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "49",
+      "label": "Calculus of variations and optimal control; optimization",
+      "status": "covered",
+      "existing_domains": [
+        "optimization"
+      ],
+      "existing_subdomains": [
+        "optimization.control"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "51",
+      "label": "Geometry",
+      "status": "covered",
+      "existing_domains": [
+        "geometry",
+        "precalculus",
+        "trigonometry"
+      ],
+      "existing_subdomains": [
+        "geometry.basics",
+        "geometry.circles",
+        "geometry.coordinate",
+        "geometry.polygons",
+        "geometry.shapes",
+        "geometry.similar",
+        "geometry.solid",
+        "geometry.transform",
+        "geometry.triangles",
+        "precalculus.conics",
+        "precalculus.parametric",
+        "precalculus.polar",
+        "precalculus.trig",
+        "trigonometry.advanced",
+        "trigonometry.basics",
+        "trigonometry.equations",
+        "trigonometry.functions",
+        "trigonometry.graphs",
+        "trigonometry.hyperbolic",
+        "trigonometry.identities",
+        "trigonometry.spherical"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "52",
+      "label": "Convex and discrete geometry",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Convex and discrete geometry has no dedicated wave; convexity is taught inside optimization and precalculus."
+    },
+    {
+      "code": "53",
+      "label": "Differential geometry",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "calc3",
+        "topology"
+      ],
+      "existing_subdomains": [
+        "calculus.vector",
+        "topology.differential",
+        "topology.manifolds"
+      ],
+      "planned_waves": [
+        16
+      ],
+      "planned_domains": [
+        "differential_geometry"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "54",
+      "label": "General topology",
+      "status": "covered",
+      "existing_domains": [
+        "topology"
+      ],
+      "existing_subdomains": [
+        "topology.basics",
+        "topology.compact",
+        "topology.connected",
+        "topology.constructions",
+        "topology.dimension",
+        "topology.metrization",
+        "topology.separation"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "55",
+      "label": "Algebraic topology",
+      "status": "covered",
+      "existing_domains": [
+        "topology"
+      ],
+      "existing_subdomains": [
+        "topology.algebraic",
+        "topology.covering",
+        "topology.homological",
+        "topology.invariants"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "57",
+      "label": "Manifolds and cell complexes",
+      "status": "covered",
+      "existing_domains": [
+        "topology"
+      ],
+      "existing_subdomains": [
+        "topology.geometric",
+        "topology.knot",
+        "topology.surfaces"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "58",
+      "label": "Global analysis, analysis on manifolds",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        30
+      ],
+      "planned_domains": [
+        "mathematical_physics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "60",
+      "label": "Probability theory and stochastic processes",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "probability_theory"
+      ],
+      "existing_subdomains": [
+        "probability_theory.characteristic",
+        "probability_theory.combinatorial",
+        "probability_theory.concentration",
+        "probability_theory.convergence",
+        "probability_theory.distributions",
+        "probability_theory.foundations",
+        "probability_theory.joint",
+        "probability_theory.joint_distributions",
+        "probability_theory.limits",
+        "probability_theory.moments",
+        "probability_theory.multivariate",
+        "probability_theory.processes",
+        "probability_theory.random_variables",
+        "probability_theory.reliability",
+        "probability_theory.stochastic_calculus"
+      ],
+      "planned_waves": [
+        24
+      ],
+      "planned_domains": [
+        "financial_math"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "62",
+      "label": "Statistics",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "probability_theory",
+        "statistics"
+      ],
+      "existing_subdomains": [
+        "probability_theory.statistics",
+        "statistics.advanced",
+        "statistics.central_tendency",
+        "statistics.data_collection",
+        "statistics.data_representation",
+        "statistics.distributions",
+        "statistics.inference",
+        "statistics.probability",
+        "statistics.regression",
+        "statistics.spread"
+      ],
+      "planned_waves": [
+        25
+      ],
+      "planned_domains": [
+        "actuarial_math"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "65",
+      "label": "Numerical analysis",
+      "status": "covered",
+      "existing_domains": [
+        "differential_equations",
+        "linear_algebra",
+        "numerical_analysis"
+      ],
+      "existing_subdomains": [
+        "differential_equations.numerical",
+        "linear_algebra.iterative",
+        "linear_algebra.stability",
+        "numerical_analysis.diff",
+        "numerical_analysis.eigen",
+        "numerical_analysis.errors",
+        "numerical_analysis.integration",
+        "numerical_analysis.interp",
+        "numerical_analysis.linear",
+        "numerical_analysis.nonlinear",
+        "numerical_analysis.optimization",
+        "numerical_analysis.pde",
+        "numerical_analysis.roots",
+        "numerical_analysis.sparse",
+        "numerical_analysis.stochastic"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    },
+    {
+      "code": "68",
+      "label": "Computer science",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "data_structures_algorithms",
+        "discrete_math",
+        "machine_learning"
+      ],
+      "existing_subdomains": [
+        "data_structures_algorithms.foundations",
+        "data_structures_algorithms.graphs",
+        "data_structures_algorithms.search",
+        "data_structures_algorithms.sorting",
+        "data_structures_algorithms.trees",
+        "discrete_math.algorithms",
+        "discrete_math.automata",
+        "discrete_math.complexity",
+        "machine_learning.causal",
+        "machine_learning.classification",
+        "machine_learning.data",
+        "machine_learning.evaluation",
+        "machine_learning.kernels",
+        "machine_learning.learning_theory",
+        "machine_learning.neural_networks",
+        "machine_learning.nlp",
+        "machine_learning.probabilistic",
+        "machine_learning.regression",
+        "machine_learning.reinforcement",
+        "machine_learning.robustness",
+        "machine_learning.trees",
+        "machine_learning.unsupervised"
+      ],
+      "planned_waves": [
+        29
+      ],
+      "planned_domains": [
+        "data_structures_algorithms"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "70",
+      "label": "Mechanics of particles and systems",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "differential_equations"
+      ],
+      "existing_subdomains": [
+        "differential_equations.variational"
+      ],
+      "planned_waves": [
+        17,
+        30
+      ],
+      "planned_domains": [
+        "classical_mechanics",
+        "mathematical_physics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "74",
+      "label": "Mechanics of deformable solids",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        23
+      ],
+      "planned_domains": [
+        "continuum_fluid_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "76",
+      "label": "Fluid mechanics",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        23
+      ],
+      "planned_domains": [
+        "continuum_fluid_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "78",
+      "label": "Optics, electromagnetic theory",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        18,
+        20
+      ],
+      "planned_domains": [
+        "electromagnetism",
+        "quantum_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "80",
+      "label": "Classical thermodynamics, heat transfer",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        19
+      ],
+      "planned_domains": [
+        "thermodynamics_statmech"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "81",
+      "label": "Quantum theory",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        20,
+        30
+      ],
+      "planned_domains": [
+        "mathematical_physics",
+        "quantum_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "82",
+      "label": "Statistical mechanics, structure of matter",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        19,
+        20,
+        30
+      ],
+      "planned_domains": [
+        "mathematical_physics",
+        "quantum_mechanics",
+        "thermodynamics_statmech"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "83",
+      "label": "Relativity and gravitational theory",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        17,
+        18,
+        30
+      ],
+      "planned_domains": [
+        "classical_mechanics",
+        "electromagnetism",
+        "mathematical_physics"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "85",
+      "label": "Astronomy and astrophysics",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Astronomy and astrophysics are not planned domains; the physics waves stop at the mathematical foundations."
+    },
+    {
+      "code": "86",
+      "label": "Geophysics",
+      "status": "out_of_scope_with_reason",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "Geophysics is not a planned domain; the physics waves stop at the mathematical foundations."
+    },
+    {
+      "code": "90",
+      "label": "Operations research, mathematical programming",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "optimization"
+      ],
+      "existing_subdomains": [
+        "optimization.adaptive",
+        "optimization.advanced",
+        "optimization.conic_apps",
+        "optimization.constrained",
+        "optimization.convex",
+        "optimization.decomposition",
+        "optimization.discrete",
+        "optimization.foundations",
+        "optimization.large_scale",
+        "optimization.learning",
+        "optimization.mip",
+        "optimization.multiobjective",
+        "optimization.nonsmooth",
+        "optimization.numerical",
+        "optimization.saddle",
+        "optimization.stochastic",
+        "optimization.structured",
+        "optimization.unconstrained",
+        "optimization.variance_reduced"
+      ],
+      "planned_waves": [
+        28
+      ],
+      "planned_domains": [
+        "operations_research"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "91",
+      "label": "Game theory, economics, social and behavioral sciences",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        21,
+        24,
+        25
+      ],
+      "planned_domains": [
+        "actuarial_math",
+        "financial_math",
+        "game_theory"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "92",
+      "label": "Biology and other natural sciences",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        26
+      ],
+      "planned_domains": [
+        "math_biology"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "93",
+      "label": "Systems theory; control",
+      "status": "planned",
+      "existing_domains": [],
+      "existing_subdomains": [],
+      "planned_waves": [
+        27
+      ],
+      "planned_domains": [
+        "signal_control"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "94",
+      "label": "Information and communication, circuits",
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "discrete_math",
+        "probability_theory"
+      ],
+      "existing_subdomains": [
+        "discrete_math.coding",
+        "probability_theory.information"
+      ],
+      "planned_waves": [
+        22,
+        27
+      ],
+      "planned_domains": [
+        "information_theory",
+        "signal_control"
+      ],
+      "reason": ""
+    },
+    {
+      "code": "97",
+      "label": "Mathematics education",
+      "status": "covered",
+      "existing_domains": [
+        "algebra",
+        "arithmetic",
+        "fractions",
+        "prealgebra",
+        "precalculus"
+      ],
+      "existing_subdomains": [
+        "algebra.conics",
+        "algebra.equations",
+        "algebra.exponential",
+        "algebra.factoring",
+        "algebra.func",
+        "algebra.functions",
+        "algebra.inequalities",
+        "algebra.linear",
+        "algebra.logarithms",
+        "algebra.poly",
+        "algebra.polynomials",
+        "algebra.quadratics",
+        "algebra.radicals",
+        "algebra.rational",
+        "algebra.sequences",
+        "algebra.systems",
+        "arithmetic.addition",
+        "arithmetic.decimals_intro",
+        "arithmetic.division",
+        "arithmetic.estimation",
+        "arithmetic.exponents",
+        "arithmetic.factors",
+        "arithmetic.multiplication",
+        "arithmetic.negatives",
+        "arithmetic.order_of_operations",
+        "arithmetic.place_value",
+        "arithmetic.subtraction",
+        "arithmetic.word_problems",
+        "frac.compare",
+        "frac.div",
+        "frac.mixed",
+        "frac.mult",
+        "frac.sub",
+        "fractions.addition",
+        "fractions.concept",
+        "fractions.division",
+        "fractions.equivalence",
+        "fractions.mixed",
+        "fractions.multiplication",
+        "fractions.subtraction",
+        "prealgebra.decimals",
+        "prealgebra.equations",
+        "prealgebra.exponents",
+        "prealgebra.inequalities",
+        "prealgebra.measurement",
+        "prealgebra.negatives",
+        "prealgebra.percentages",
+        "prealgebra.ratios",
+        "prealgebra.variables",
+        "precalculus.analytic",
+        "precalculus.discrete",
+        "precalculus.exponential",
+        "precalculus.functions",
+        "precalculus.polynomials",
+        "precalculus.rational",
+        "precalculus.sequences",
+        "precalculus.systems"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": ""
+    }
+  ],
+  "physics_areas": [
+    {
+      "id": "classical_mechanics",
+      "label": "Classical mechanics",
+      "msc": [
+        "70"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        17
+      ],
+      "planned_domains": [
+        "classical_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "electromagnetism",
+      "label": "Electromagnetism",
+      "msc": [
+        "78"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        18
+      ],
+      "planned_domains": [
+        "electromagnetism"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "thermodynamics_statmech",
+      "label": "Thermodynamics and statistical mechanics",
+      "msc": [
+        "80",
+        "82"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        19
+      ],
+      "planned_domains": [
+        "thermodynamics_statmech"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "waves_optics",
+      "label": "Waves and optics",
+      "msc": [
+        "78"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        20
+      ],
+      "planned_domains": [
+        "quantum_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "quantum_mechanics",
+      "label": "Quantum mechanics",
+      "msc": [
+        "81"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        20
+      ],
+      "planned_domains": [
+        "quantum_mechanics"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "relativity",
+      "label": "Relativity",
+      "msc": [
+        "83"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        17,
+        18,
+        30
+      ],
+      "planned_domains": [
+        "classical_mechanics",
+        "electromagnetism",
+        "mathematical_physics"
+      ],
+      "reason": ""
+    },
+    {
+      "id": "mathematical_physics",
+      "label": "Mathematical physics",
+      "msc": [
+        "58",
+        "81",
+        "82",
+        "83"
+      ],
+      "status": "planned",
+      "planned_waves": [
+        30
+      ],
+      "planned_domains": [
+        "mathematical_physics"
+      ],
+      "reason": ""
+    }
+  ],
+  "planned_waves": [
+    {
+      "wave": 12,
+      "domain": "logic",
+      "course": "logic",
+      "concepts": 50,
+      "subdomains": [
+        "logic.first_order",
+        "logic.model_theory",
+        "logic.proof_theory",
+        "logic.set_theory",
+        "logic.computability_types"
+      ],
+      "msc": [
+        "03"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 13,
+      "domain": "category_theory",
+      "course": "cat",
+      "concepts": 50,
+      "subdomains": [
+        "cat.basics",
+        "cat.functors",
+        "cat.yoneda",
+        "cat.limits",
+        "cat.adjunctions_monads"
+      ],
+      "msc": [
+        "18"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 14,
+      "domain": "algebraic_geometry",
+      "course": "ag",
+      "concepts": 50,
+      "subdomains": [
+        "ag.affine",
+        "ag.projective",
+        "ag.local_geometry",
+        "ag.curves",
+        "ag.sheaves_schemes"
+      ],
+      "msc": [
+        "14"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 15,
+      "domain": "functional_analysis",
+      "course": "fa",
+      "concepts": 50,
+      "subdomains": [
+        "fa.topological_vs",
+        "fa.banach_algebras",
+        "fa.compact_fredholm",
+        "fa.spectral_theory",
+        "fa.distributions_sobolev"
+      ],
+      "msc": [
+        "46",
+        "47"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 16,
+      "domain": "differential_geometry",
+      "course": "diffgeo",
+      "concepts": 50,
+      "subdomains": [
+        "diffgeo.manifolds",
+        "diffgeo.riemannian",
+        "diffgeo.curvature",
+        "diffgeo.bundles",
+        "diffgeo.lie"
+      ],
+      "msc": [
+        "53",
+        "22",
+        "17"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 17,
+      "domain": "classical_mechanics",
+      "course": "mech",
+      "concepts": 50,
+      "subdomains": [
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.conservation",
+        "mech.rotation_gravity",
+        "mech.oscillations_analytical"
+      ],
+      "msc": [
+        "70",
+        "83"
+      ],
+      "physics_areas": [
+        "classical_mechanics",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 18,
+      "domain": "electromagnetism",
+      "course": "em",
+      "concepts": 50,
+      "subdomains": [
+        "em.electrostatics",
+        "em.dielectrics_circuits",
+        "em.magnetostatics",
+        "em.electrodynamics",
+        "em.waves_relativity"
+      ],
+      "msc": [
+        "78",
+        "83"
+      ],
+      "physics_areas": [
+        "electromagnetism",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 19,
+      "domain": "thermodynamics_statmech",
+      "course": "thermo",
+      "concepts": 50,
+      "subdomains": [
+        "thermo.laws",
+        "thermo.entropy_engines",
+        "thermo.potentials",
+        "thermo.kinetic_ensembles",
+        "thermo.quantum_stat"
+      ],
+      "msc": [
+        "80",
+        "82"
+      ],
+      "physics_areas": [
+        "thermodynamics_statmech"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 20,
+      "domain": "quantum_mechanics",
+      "course": "qm",
+      "concepts": 50,
+      "subdomains": [
+        "qm.waves_optics",
+        "qm.foundations",
+        "qm.one_d",
+        "qm.formalism_3d",
+        "qm.spin_approx"
+      ],
+      "msc": [
+        "81",
+        "78",
+        "82"
+      ],
+      "physics_areas": [
+        "quantum_mechanics",
+        "waves_optics"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 21,
+      "domain": "game_theory",
+      "course": "games",
+      "concepts": 50,
+      "subdomains": [
+        "games.normal_form",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.cooperative",
+        "games.mechanisms_auctions"
+      ],
+      "msc": [
+        "91"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 22,
+      "domain": "information_theory",
+      "course": "infotheory",
+      "concepts": 50,
+      "subdomains": [
+        "info.measures",
+        "info.source_coding",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.advanced"
+      ],
+      "msc": [
+        "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 23,
+      "domain": "continuum_fluid_mechanics",
+      "course": "fluids",
+      "concepts": 50,
+      "subdomains": [
+        "fluids.kinematics",
+        "fluids.conservation",
+        "fluids.elasticity",
+        "fluids.inviscid_viscous",
+        "fluids.boundary_turbulence"
+      ],
+      "msc": [
+        "74",
+        "76"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 24,
+      "domain": "financial_math",
+      "course": "finmath",
+      "concepts": 50,
+      "subdomains": [
+        "finmath.fixed_income",
+        "finmath.portfolio",
+        "finmath.discrete_derivatives",
+        "finmath.black_scholes",
+        "finmath.rates_risk"
+      ],
+      "msc": [
+        "91",
+        "60"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 25,
+      "domain": "actuarial_math",
+      "course": "actuarial",
+      "concepts": 50,
+      "subdomains": [
+        "act.survival",
+        "act.life_contingencies",
+        "act.premiums_reserves",
+        "act.loss_models",
+        "act.credibility_ruin"
+      ],
+      "msc": [
+        "91",
+        "62"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 26,
+      "domain": "math_biology",
+      "course": "mathbio",
+      "concepts": 50,
+      "subdomains": [
+        "bio.populations",
+        "bio.interacting",
+        "bio.epidemiology",
+        "bio.biochem_neuro",
+        "bio.spatial_evolution"
+      ],
+      "msc": [
+        "92"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 27,
+      "domain": "signal_control",
+      "course": "sigctrl",
+      "concepts": 50,
+      "subdomains": [
+        "sigctrl.lti",
+        "sigctrl.transforms",
+        "sigctrl.sampling_filters",
+        "sigctrl.classical_control",
+        "sigctrl.state_space"
+      ],
+      "msc": [
+        "93",
+        "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 28,
+      "domain": "operations_research",
+      "course": "or",
+      "concepts": 50,
+      "subdomains": [
+        "or.network_flows",
+        "or.inventory_supply",
+        "or.queueing",
+        "or.mdp_dp",
+        "or.reliability_sim"
+      ],
+      "msc": [
+        "90"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 29,
+      "domain": "data_structures_algorithms",
+      "course": "dsa1+dsa2",
+      "concepts": 105,
+      "subdomains": [
+        "data_structures_algorithms.data_structures",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
+        "data_structures_algorithms.strings",
+        "data_structures_algorithms.graph_flow",
+        "data_structures_algorithms.geometry_advanced"
+      ],
+      "msc": [
+        "68"
+      ],
+      "physics_areas": [],
+      "kind": "expand_existing",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 30,
+      "domain": "mathematical_physics",
+      "course": "mathphys",
+      "concepts": 50,
+      "subdomains": [
+        "mathphys.symplectic",
+        "mathphys.quantum_spectral",
+        "mathphys.symmetry_reps",
+        "mathphys.statmech_rigorous",
+        "mathphys.relativity_gauge"
+      ],
+      "msc": [
+        "58",
+        "70",
+        "81",
+        "82",
+        "83"
+      ],
+      "physics_areas": [
+        "mathematical_physics",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    }
+  ]
+}

@@ -1,6 +1,7 @@
-"""Check that the 2,000-concept expansion is additive.
+"""Check that curriculum expansion is additive.
 
-The 1,500-concept corpus is frozen in `data/expansion-baseline.json`. A wave may add concepts, but
+The post-Stage-1 3,030-concept snapshot is frozen in `data/expansion-baseline.json`. A wave may add
+concepts, but
 it may not remove an existing concept, change its domain, drop a prerequisite edge, or remap its
 lesson. The three quality baselines may only shrink: a new exemption in
 `section_alignment_baseline.json` or `scripts/audit_baseline.json`, or a lower floor in
@@ -63,7 +64,8 @@ def read_audit() -> dict[str, list[str]]:
 def freeze() -> dict:
     return {
         "version": 1,
-        "frozen_at": "2026-11-08",
+        "frozen_at": "2026-12-21",
+        "stage": "post-Stage-1",
         "concept_count": len(read_concepts()),
         "concepts": read_concepts(),
         "lessons": read_lessons(),

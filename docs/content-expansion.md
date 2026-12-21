@@ -449,12 +449,18 @@ ten concepts are reviewed before the remaining forty. The candidates and the rev
 before authoring. Waves 2-11 add 50 each and are not authorized until the pilot has been measured
 against the gates in section 6. Wave 11 creates the Optimization domain and is the last wave.
 
+**Stage 2 wave sizing.** Every new-domain wave in Waves 12-30 opens with 50 concepts after a
+mandatory 10-concept pilot review. A follow-up wave may add the remaining 70 concepts to reach the
+120-concept standard floor only after the initial 50 concepts have a clean defect record.
+`data/curriculum-coverage.json` records each planned wave and its taxonomy buckets, and
+`scripts/check_docs.py` validates the ledger, wave policy and roadmap counts.
+
 **The expansion is additive.** Existing generators, lesson mappings and prerequisite edges must keep
 passing unchanged. No question-diversity floor may fall, no section-alignment requirement may be
 weakened, and no concept may be added to `section_alignment_baseline.json` or `audit_baseline.json`.
 A baseline is never widened to hide a new failure. `scripts/check_additive.py` freezes the
-1,500-concept corpus in `data/expansion-baseline.json` and fails on any removal, remap or relaxed
-floor, so these are acceptance conditions for every wave, not aspirations.
+post-Stage-1 3,030-concept snapshot in `data/expansion-baseline.json` and fails on any removal,
+remap or relaxed floor, so these are acceptance conditions for every wave, not aspirations.
 
 **The `Now` column had drifted, and this is the correction.** The table was drawn when the corpus held
 703 concepts, and the batches since have grown it to 819. `scripts/sweep_counts.py` keeps the sentence

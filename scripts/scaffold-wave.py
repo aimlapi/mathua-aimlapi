@@ -91,6 +91,9 @@ def validate(manifest: dict, by_id: dict[str, dict], labels: dict[str, list[str]
     if not isinstance(concepts, list) or not concepts:
         return ["concepts must be a non-empty list"]
 
+    if manifest.get("wave", 0) >= 12:
+        if manifest.get("pilot_size") != 10:
+            failures.append("waves 12 and later require pilot_size 10 before the remaining 40")
     adds = manifest.get("domain_adds")
     if not isinstance(adds, dict) or not adds:
         failures.append("domain_adds must be a non-empty object")
@@ -212,6 +215,15 @@ def validate(manifest: dict, by_id: dict[str, dict], labels: dict[str, list[str]
             failures.append(
                 f"domain_adds promises {count} for {domain}, above the remaining "
                 f"{target - now} before the target"
+            )
+        if manifest.get("wave", 0) >= 12 and now == 0 and count != 50:
+            failures.append(
+                f"{domain}: an initial new-domain wave must add exactly 50 concepts "
+                f"(10-concept pilot then 40)"
+            )
+        if manifest.get("wave", 0) >= 12 and target == 120 and now == 50 and count != 70:
+            failures.append(
+                f"{domain}: a follow-up wave to 120 must add exactly 70 concepts after the 50-concept pilot"
             )
     for domain, count in sorted(counts.items()):
         if domain not in adds:
