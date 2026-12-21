@@ -3149,5 +3149,31 @@
       "fa.distributions_sobolev.lax_milgram",
       "fa.distributions_sobolev.semigroups_hille_yosida"
     ]
+  },
+  {
+    "id": "diffgeo",
+    "name": "Differential Geometry",
+    "grade": "university",
+    "description": "Smooth manifolds, Riemannian metrics, curvature, vector bundles and Lie theory, with intrinsic geometric constructions.",
+    "targets": [
+      "diffgeo.manifolds.submanifolds",
+      "diffgeo.manifolds.partitions_unity",
+      "diffgeo.manifolds.tensor_forms",
+      "diffgeo.manifolds.frobenius",
+      "diffgeo.riemannian.musical_iso",
+      "diffgeo.riemannian.hopf_rinow",
+      "diffgeo.curvature.scalar",
+      "diffgeo.curvature.bianchi",
+      "diffgeo.curvature.minimal",
+      "diffgeo.curvature.comparison",
+      "diffgeo.bundles.sections_frames",
+      "diffgeo.bundles.associated",
+      "diffgeo.bundles.holonomy",
+      "diffgeo.bundles.chern_classes",
+      "diffgeo.bundles.euler_class",
+      "diffgeo.lie.lies_theorems",
+      "diffgeo.lie.bch",
+      "diffgeo.lie.root_systems"
+    ]
   }
 ]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Scalar curvature: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Scalar curvature",
+      "Identify the spaces, equations and hypotheses in Scalar curvature",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Scalar curvature: core result",
+    "subgoals": [
+      "Explain the central statement for Scalar curvature in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Scalar curvature: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Scalar curvature",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -22734,5 +22734,362 @@
       "fa.spectral_theory.unbounded_operators",
       "ra.measure.dominated_convergence"
     ]
+  },
+  {
+    "id": "diffgeo.manifolds.smooth_atlas",
+    "encompasses": [
+      "topo.diff.tangent_bundle",
+      "topo.manifolds.boundary"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.smooth_maps",
+    "encompasses": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.degree"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.tangent_map",
+    "encompasses": [
+      "diffgeo.manifolds.smooth_maps",
+      "calc.vec.parametric_derivative"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.immersions_submersions",
+    "encompasses": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.multi.inverse_function",
+      "topo.diff.transversality"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.submanifolds",
+    "encompasses": [
+      "diffgeo.manifolds.immersions_submersions",
+      "calc.multi.implicit_function"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.partitions_unity",
+    "encompasses": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.tubular",
+      "topo.compact"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.cotangent_bundle",
+    "encompasses": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.vec.differential_form"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.tensor_forms",
+    "encompasses": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.tensor_space",
+      "calc.vec.pullback"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.lie_derivative",
+    "encompasses": [
+      "diffgeo.manifolds.tangent_map",
+      "topo.diff.flow"
+    ]
+  },
+  {
+    "id": "diffgeo.manifolds.frobenius",
+    "encompasses": [
+      "diffgeo.manifolds.lie_derivative",
+      "calc.vec.closed_exact",
+      "topo.diff.transversality"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.metric",
+    "encompasses": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.bilinear_rank"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.musical_iso",
+    "encompasses": [
+      "diffgeo.riemannian.metric"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.length_distance",
+    "encompasses": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.arc_length"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.levi_civita",
+    "encompasses": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.christoffel",
+      "calc.vec.covariant_derivative"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.parallel_transport",
+    "encompasses": [
+      "diffgeo.riemannian.levi_civita",
+      "topo.diff.flow"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.geodesics",
+    "encompasses": [
+      "diffgeo.riemannian.parallel_transport",
+      "calc.vec.geodesic"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.exponential_map",
+    "encompasses": [
+      "diffgeo.riemannian.geodesics",
+      "calc.multi.inverse_function"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.normal_coordinates",
+    "encompasses": [
+      "diffgeo.riemannian.exponential_map",
+      "diffgeo.riemannian.metric"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.completeness",
+    "encompasses": [
+      "diffgeo.riemannian.length_distance",
+      "ra.metric.complete"
+    ]
+  },
+  {
+    "id": "diffgeo.riemannian.hopf_rinow",
+    "encompasses": [
+      "diffgeo.riemannian.completeness",
+      "diffgeo.riemannian.normal_coordinates",
+      "topo.compact"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.tensor",
+    "encompasses": [
+      "diffgeo.riemannian.levi_civita",
+      "calc.vec.riemann_tensor"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.sectional",
+    "encompasses": [
+      "diffgeo.curvature.tensor",
+      "linalg.ml.bilinear_rank"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.ricci",
+    "encompasses": [
+      "diffgeo.curvature.tensor"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.scalar",
+    "encompasses": [
+      "diffgeo.curvature.ricci"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.bianchi",
+    "encompasses": [
+      "diffgeo.curvature.tensor",
+      "calc.vec.identities"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.jacobi",
+    "encompasses": [
+      "diffgeo.riemannian.geodesics",
+      "diffgeo.curvature.tensor"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.second_fundamental",
+    "encompasses": [
+      "diffgeo.manifolds.immersions_submersions",
+      "diffgeo.riemannian.metric"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.minimal",
+    "encompasses": [
+      "diffgeo.curvature.second_fundamental",
+      "calc.vec.minimal_surface"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.gauss_bonnet",
+    "encompasses": [
+      "diffgeo.curvature.sectional",
+      "calc.vec.greens_theorem",
+      "topo.diff.degree"
+    ]
+  },
+  {
+    "id": "diffgeo.curvature.comparison",
+    "encompasses": [
+      "diffgeo.curvature.jacobi",
+      "diffgeo.curvature.ricci",
+      "topo.compact"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.vector_bundles",
+    "encompasses": [
+      "diffgeo.manifolds.tangent_map",
+      "diffgeo.manifolds.cotangent_bundle"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.sections_frames",
+    "encompasses": [
+      "diffgeo.bundles.vector_bundles"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.principal",
+    "encompasses": [
+      "diffgeo.bundles.vector_bundles",
+      "abstract.group.quotient_group"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.associated",
+    "encompasses": [
+      "diffgeo.bundles.principal",
+      "abstract.rep.representation"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.connection",
+    "encompasses": [
+      "diffgeo.bundles.principal",
+      "diffgeo.manifolds.tangent_map"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.curvature_form",
+    "encompasses": [
+      "diffgeo.bundles.connection",
+      "calc.vec.connection_form"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.holonomy",
+    "encompasses": [
+      "diffgeo.riemannian.parallel_transport",
+      "diffgeo.bundles.curvature_form"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.characteristic_classes",
+    "encompasses": [
+      "diffgeo.bundles.principal",
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.chern_classes",
+    "encompasses": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.bundles.curvature_form",
+      "complex.adv.analytic"
+    ]
+  },
+  {
+    "id": "diffgeo.bundles.euler_class",
+    "encompasses": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.curvature.gauss_bonnet"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.matrix_groups",
+    "encompasses": [
+      "abstract.group.def",
+      "linalg.matrix.concept",
+      "diffgeo.manifolds.smooth_atlas"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.groups",
+    "encompasses": [
+      "diffgeo.lie.matrix_groups",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.exponential_group",
+    "encompasses": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.homomorphisms",
+    "encompasses": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras",
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.lies_theorems",
+    "encompasses": [
+      "diffgeo.lie.homomorphisms",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.algebras",
+    "encompasses": [
+      "diffgeo.lie.matrix_groups",
+      "abstract.group.def"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.bch",
+    "encompasses": [
+      "diffgeo.lie.exponential_group",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.adjoint",
+    "encompasses": [
+      "diffgeo.lie.algebras",
+      "abstract.rep.representation"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.killing_form",
+    "encompasses": [
+      "diffgeo.lie.adjoint",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "diffgeo.lie.root_systems",
+    "encompasses": [
+      "diffgeo.lie.killing_form",
+      "linalg.eigen.concept"
+    ]
   }
 ]

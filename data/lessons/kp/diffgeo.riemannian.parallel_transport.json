@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Parallel transport: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Parallel transport",
+      "Identify the spaces, equations and hypotheses in Parallel transport",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Parallel transport: core result",
+    "subgoals": [
+      "Explain the central statement for Parallel transport in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Parallel transport: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Parallel transport",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

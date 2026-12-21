@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3230,
-  "unit_count": 186,
+  "concept_count": 3280,
+  "unit_count": 191,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -2128,6 +2128,137 @@
         "ode.variational.noether"
       ],
       "concept_count": 3
+    },
+    {
+      "id": "differential_geometry.b12",
+      "title": "Differential Geometry · Stage 13",
+      "domain": "differential_geometry",
+      "band": 12,
+      "depth_min": 37,
+      "depth_max": 38,
+      "subdomains": [
+        "diffgeo.lie",
+        "diffgeo.manifolds"
+      ],
+      "concept_ids": [
+        "diffgeo.lie.matrix_groups",
+        "diffgeo.manifolds.partitions_unity",
+        "diffgeo.manifolds.smooth_atlas",
+        "diffgeo.manifolds.smooth_maps"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "differential_geometry.b13",
+      "title": "Differential Geometry · Stage 14",
+      "domain": "differential_geometry",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "diffgeo.bundles",
+        "diffgeo.lie",
+        "diffgeo.lie_algebras",
+        "diffgeo.manifolds",
+        "diffgeo.riemannian"
+      ],
+      "concept_ids": [
+        "diffgeo.bundles.vector_bundles",
+        "diffgeo.lie.adjoint",
+        "diffgeo.lie.algebras",
+        "diffgeo.lie.bch",
+        "diffgeo.lie.exponential_group",
+        "diffgeo.lie.groups",
+        "diffgeo.lie.homomorphisms",
+        "diffgeo.lie.killing_form",
+        "diffgeo.manifolds.cotangent_bundle",
+        "diffgeo.manifolds.frobenius",
+        "diffgeo.manifolds.immersions_submersions",
+        "diffgeo.manifolds.lie_derivative",
+        "diffgeo.manifolds.submanifolds",
+        "diffgeo.manifolds.tangent_map",
+        "diffgeo.manifolds.tensor_forms",
+        "diffgeo.riemannian.metric"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "differential_geometry.b14",
+      "title": "Differential Geometry · Stage 15",
+      "domain": "differential_geometry",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "diffgeo.bundles",
+        "diffgeo.curvature",
+        "diffgeo.lie",
+        "diffgeo.lie_algebras",
+        "diffgeo.riemannian"
+      ],
+      "concept_ids": [
+        "diffgeo.bundles.associated",
+        "diffgeo.bundles.characteristic_classes",
+        "diffgeo.bundles.connection",
+        "diffgeo.bundles.principal",
+        "diffgeo.bundles.sections_frames",
+        "diffgeo.curvature.minimal",
+        "diffgeo.curvature.second_fundamental",
+        "diffgeo.curvature.tensor",
+        "diffgeo.lie.lies_theorems",
+        "diffgeo.lie.root_systems",
+        "diffgeo.riemannian.completeness",
+        "diffgeo.riemannian.length_distance",
+        "diffgeo.riemannian.levi_civita",
+        "diffgeo.riemannian.musical_iso",
+        "diffgeo.riemannian.parallel_transport"
+      ],
+      "concept_count": 15
+    },
+    {
+      "id": "differential_geometry.b15",
+      "title": "Differential Geometry · Stage 16",
+      "domain": "differential_geometry",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "diffgeo.bundles",
+        "diffgeo.curvature",
+        "diffgeo.riemannian"
+      ],
+      "concept_ids": [
+        "diffgeo.bundles.chern_classes",
+        "diffgeo.bundles.curvature_form",
+        "diffgeo.bundles.euler_class",
+        "diffgeo.bundles.holonomy",
+        "diffgeo.curvature.bianchi",
+        "diffgeo.curvature.comparison",
+        "diffgeo.curvature.gauss_bonnet",
+        "diffgeo.curvature.jacobi",
+        "diffgeo.curvature.ricci",
+        "diffgeo.curvature.scalar",
+        "diffgeo.curvature.sectional",
+        "diffgeo.riemannian.exponential_map",
+        "diffgeo.riemannian.geodesics",
+        "diffgeo.riemannian.normal_coordinates"
+      ],
+      "concept_count": 14
+    },
+    {
+      "id": "differential_geometry.b16",
+      "title": "Differential Geometry · Stage 17",
+      "domain": "differential_geometry",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 48,
+      "subdomains": [
+        "diffgeo.riemannian"
+      ],
+      "concept_ids": [
+        "diffgeo.riemannian.hopf_rinow"
+      ],
+      "concept_count": 1
     },
     {
       "id": "discrete_math.b1",

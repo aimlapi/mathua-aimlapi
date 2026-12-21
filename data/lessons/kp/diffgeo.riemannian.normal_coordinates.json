@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Normal coordinates and Gauss lemma: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Normal coordinates and Gauss lemma",
+      "Identify the spaces, equations and hypotheses in Normal coordinates and Gauss lemma",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Normal coordinates and Gauss lemma: core result",
+    "subgoals": [
+      "Explain the central statement for Normal coordinates and Gauss lemma in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Normal coordinates and Gauss lemma: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Normal coordinates and Gauss lemma",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

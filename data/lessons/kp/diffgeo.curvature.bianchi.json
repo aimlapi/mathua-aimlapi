@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Bianchi identities: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Bianchi identities",
+      "Identify the spaces, equations and hypotheses in Bianchi identities",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Bianchi identities: core result",
+    "subgoals": [
+      "Explain the central statement for Bianchi identities in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Bianchi identities: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Bianchi identities",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

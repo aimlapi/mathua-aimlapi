@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Levi-Civita connection: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Levi-Civita connection",
+      "Identify the spaces, equations and hypotheses in Levi-Civita connection",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Levi-Civita connection: core result",
+    "subgoals": [
+      "Explain the central statement for Levi-Civita connection in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Levi-Civita connection: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Levi-Civita connection",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

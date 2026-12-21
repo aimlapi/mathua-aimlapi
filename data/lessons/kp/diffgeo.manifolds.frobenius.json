@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Frobenius theorem and distributions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Frobenius theorem and distributions",
+      "Identify the spaces, equations and hypotheses in Frobenius theorem and distributions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Frobenius theorem and distributions: core result",
+    "subgoals": [
+      "Explain the central statement for Frobenius theorem and distributions in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Frobenius theorem and distributions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Frobenius theorem and distributions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

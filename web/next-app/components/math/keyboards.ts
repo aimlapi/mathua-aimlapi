@@ -94,6 +94,7 @@ const DOMAIN_MODES: Record<string, MathKeyboardMode> = {
   category_theory: 'algebra',
   algebraic_geometry: 'algebra',
   functional_analysis: 'algebra',
+  differential_geometry: 'algebra',
 }
 
 export const DEFAULT_KEYBOARD_MODE: MathKeyboardMode = 'algebra'

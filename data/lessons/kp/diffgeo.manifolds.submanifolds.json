@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Embedded submanifolds and level sets: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Embedded submanifolds and level sets",
+      "Identify the spaces, equations and hypotheses in Embedded submanifolds and level sets",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Embedded submanifolds and level sets: core result",
+    "subgoals": [
+      "Explain the central statement for Embedded submanifolds and level sets in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Embedded submanifolds and level sets: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Embedded submanifolds and level sets",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

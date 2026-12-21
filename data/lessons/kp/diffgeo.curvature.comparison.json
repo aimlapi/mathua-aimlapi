@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Comparison theorems and Bonnet-Myers: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Comparison theorems and Bonnet-Myers",
+      "Identify the spaces, equations and hypotheses in Comparison theorems and Bonnet-Myers",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Comparison theorems and Bonnet-Myers: core result",
+    "subgoals": [
+      "Explain the central statement for Comparison theorems and Bonnet-Myers in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Comparison theorems and Bonnet-Myers: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Comparison theorems and Bonnet-Myers",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

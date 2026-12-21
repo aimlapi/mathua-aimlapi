@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lie's three theorems: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lie's three theorems",
+      "Identify the spaces, equations and hypotheses in Lie's three theorems",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lie's three theorems: core result",
+    "subgoals": [
+      "Explain the central statement for Lie's three theorems in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lie's three theorems: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lie's three theorems",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

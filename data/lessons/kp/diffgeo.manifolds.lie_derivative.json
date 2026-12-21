@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lie derivative and flows: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lie derivative and flows",
+      "Identify the spaces, equations and hypotheses in Lie derivative and flows",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lie derivative and flows: core result",
+    "subgoals": [
+      "Explain the central statement for Lie derivative and flows in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lie derivative and flows: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lie derivative and flows",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

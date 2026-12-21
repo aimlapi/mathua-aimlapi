@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Tangent maps and differentials: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Tangent maps and differentials",
+      "Identify the spaces, equations and hypotheses in Tangent maps and differentials",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Tangent maps and differentials: core result",
+    "subgoals": [
+      "Explain the central statement for Tangent maps and differentials in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Tangent maps and differentials: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Tangent maps and differentials",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

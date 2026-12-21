@@ -17506,6 +17506,959 @@
     "variants": []
   },
   {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.smooth_atlas",
+    "key_prerequisites": [
+      "topo.diff.tangent_bundle",
+      "topo.manifolds.boundary"
+    ],
+    "label": "Smooth atlases and transition maps",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "topo.diff.tangent_bundle",
+      "topo.manifolds.boundary"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.smooth_maps",
+    "key_prerequisites": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.degree"
+    ],
+    "label": "Smooth maps and diffeomorphisms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.degree"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.tangent_map",
+    "key_prerequisites": [
+      "diffgeo.manifolds.smooth_maps",
+      "calc.vec.parametric_derivative"
+    ],
+    "label": "Tangent maps and differentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.smooth_maps",
+      "calc.vec.parametric_derivative"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.immersions_submersions",
+    "key_prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.multi.inverse_function"
+    ],
+    "label": "Immersions and submersions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.multi.inverse_function",
+      "topo.diff.transversality"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.submanifolds",
+    "key_prerequisites": [
+      "diffgeo.manifolds.immersions_submersions",
+      "calc.multi.implicit_function"
+    ],
+    "label": "Embedded submanifolds and level sets",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.immersions_submersions",
+      "calc.multi.implicit_function"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.partitions_unity",
+    "key_prerequisites": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.tubular"
+    ],
+    "label": "Smooth partitions of unity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.smooth_atlas",
+      "topo.diff.tubular",
+      "topo.compact"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.cotangent_bundle",
+    "key_prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.vec.differential_form"
+    ],
+    "label": "Cotangent bundle",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "calc.vec.differential_form"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.tensor_forms",
+    "key_prerequisites": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.tensor_space"
+    ],
+    "label": "Tensor bundles and differential forms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.tensor_space",
+      "calc.vec.pullback"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.lie_derivative",
+    "key_prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "topo.diff.flow"
+    ],
+    "label": "Lie derivative and flows",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "topo.diff.flow"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.manifolds.frobenius",
+    "key_prerequisites": [
+      "diffgeo.manifolds.lie_derivative",
+      "calc.vec.closed_exact"
+    ],
+    "label": "Frobenius theorem and distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.lie_derivative",
+      "calc.vec.closed_exact",
+      "topo.diff.transversality"
+    ],
+    "subdomain": "diffgeo.manifolds"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.metric",
+    "key_prerequisites": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.bilinear_rank"
+    ],
+    "label": "Riemannian metrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.cotangent_bundle",
+      "linalg.ml.bilinear_rank"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.musical_iso",
+    "key_prerequisites": [
+      "diffgeo.riemannian.metric"
+    ],
+    "label": "Musical isomorphisms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.metric"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.length_distance",
+    "key_prerequisites": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.arc_length"
+    ],
+    "label": "Length and distance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.arc_length"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.levi_civita",
+    "key_prerequisites": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.christoffel"
+    ],
+    "label": "Levi-Civita connection",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.metric",
+      "calc.vec.christoffel",
+      "calc.vec.covariant_derivative"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.parallel_transport",
+    "key_prerequisites": [
+      "diffgeo.riemannian.levi_civita",
+      "topo.diff.flow"
+    ],
+    "label": "Parallel transport",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.levi_civita",
+      "topo.diff.flow"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.geodesics",
+    "key_prerequisites": [
+      "diffgeo.riemannian.parallel_transport",
+      "calc.vec.geodesic"
+    ],
+    "label": "Geodesics on Riemannian manifolds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.parallel_transport",
+      "calc.vec.geodesic"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.exponential_map",
+    "key_prerequisites": [
+      "diffgeo.riemannian.geodesics",
+      "calc.multi.inverse_function"
+    ],
+    "label": "Exponential map of a Riemannian manifold",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.geodesics",
+      "calc.multi.inverse_function"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.normal_coordinates",
+    "key_prerequisites": [
+      "diffgeo.riemannian.exponential_map",
+      "diffgeo.riemannian.metric"
+    ],
+    "label": "Normal coordinates and Gauss lemma",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.exponential_map",
+      "diffgeo.riemannian.metric"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.completeness",
+    "key_prerequisites": [
+      "diffgeo.riemannian.length_distance",
+      "ra.metric.complete"
+    ],
+    "label": "Metric completeness of Riemannian manifolds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.length_distance",
+      "ra.metric.complete"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.riemannian.hopf_rinow",
+    "key_prerequisites": [
+      "diffgeo.riemannian.completeness",
+      "diffgeo.riemannian.normal_coordinates"
+    ],
+    "label": "Hopf-Rinow theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.completeness",
+      "diffgeo.riemannian.normal_coordinates",
+      "topo.compact"
+    ],
+    "subdomain": "diffgeo.riemannian"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.tensor",
+    "key_prerequisites": [
+      "diffgeo.riemannian.levi_civita",
+      "calc.vec.riemann_tensor"
+    ],
+    "label": "Curvature tensor on a manifold",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.levi_civita",
+      "calc.vec.riemann_tensor"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.sectional",
+    "key_prerequisites": [
+      "diffgeo.curvature.tensor",
+      "linalg.ml.bilinear_rank"
+    ],
+    "label": "Sectional curvature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.tensor",
+      "linalg.ml.bilinear_rank"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.ricci",
+    "key_prerequisites": [
+      "diffgeo.curvature.tensor"
+    ],
+    "label": "Ricci curvature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.tensor"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.scalar",
+    "key_prerequisites": [
+      "diffgeo.curvature.ricci"
+    ],
+    "label": "Scalar curvature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.ricci"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.bianchi",
+    "key_prerequisites": [
+      "diffgeo.curvature.tensor",
+      "calc.vec.identities"
+    ],
+    "label": "Bianchi identities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.tensor",
+      "calc.vec.identities"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.jacobi",
+    "key_prerequisites": [
+      "diffgeo.riemannian.geodesics",
+      "diffgeo.curvature.tensor"
+    ],
+    "label": "Jacobi fields",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.geodesics",
+      "diffgeo.curvature.tensor"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.second_fundamental",
+    "key_prerequisites": [
+      "diffgeo.manifolds.immersions_submersions",
+      "diffgeo.riemannian.metric"
+    ],
+    "label": "Second fundamental form",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.immersions_submersions",
+      "diffgeo.riemannian.metric"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.minimal",
+    "key_prerequisites": [
+      "diffgeo.curvature.second_fundamental",
+      "calc.vec.minimal_surface"
+    ],
+    "label": "Minimal submanifolds and mean curvature",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.second_fundamental",
+      "calc.vec.minimal_surface"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.gauss_bonnet",
+    "key_prerequisites": [
+      "diffgeo.curvature.sectional",
+      "calc.vec.greens_theorem"
+    ],
+    "label": "Gauss-Bonnet theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.sectional",
+      "calc.vec.greens_theorem",
+      "topo.diff.degree"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.curvature.comparison",
+    "key_prerequisites": [
+      "diffgeo.curvature.jacobi",
+      "diffgeo.curvature.ricci"
+    ],
+    "label": "Comparison theorems and Bonnet-Myers",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.curvature.jacobi",
+      "diffgeo.curvature.ricci",
+      "topo.compact"
+    ],
+    "subdomain": "diffgeo.curvature"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.vector_bundles",
+    "key_prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "diffgeo.manifolds.cotangent_bundle"
+    ],
+    "label": "Vector bundles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.tangent_map",
+      "diffgeo.manifolds.cotangent_bundle"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.sections_frames",
+    "key_prerequisites": [
+      "diffgeo.bundles.vector_bundles"
+    ],
+    "label": "Sections and local frames",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.vector_bundles"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.principal",
+    "key_prerequisites": [
+      "diffgeo.bundles.vector_bundles",
+      "abstract.group.quotient_group"
+    ],
+    "label": "Principal G-bundles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.vector_bundles",
+      "abstract.group.quotient_group"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.associated",
+    "key_prerequisites": [
+      "diffgeo.bundles.principal",
+      "abstract.rep.representation"
+    ],
+    "label": "Associated bundles and representations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.principal",
+      "abstract.rep.representation"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.connection",
+    "key_prerequisites": [
+      "diffgeo.bundles.principal",
+      "diffgeo.manifolds.tangent_map"
+    ],
+    "label": "Ehresmann connections on principal bundles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.principal",
+      "diffgeo.manifolds.tangent_map"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.curvature_form",
+    "key_prerequisites": [
+      "diffgeo.bundles.connection",
+      "calc.vec.connection_form"
+    ],
+    "label": "Curvature forms on bundles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.connection",
+      "calc.vec.connection_form"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.holonomy",
+    "key_prerequisites": [
+      "diffgeo.riemannian.parallel_transport",
+      "diffgeo.bundles.curvature_form"
+    ],
+    "label": "Holonomy of connections",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.parallel_transport",
+      "diffgeo.bundles.curvature_form"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.characteristic_classes",
+    "key_prerequisites": [
+      "diffgeo.bundles.principal",
+      "cat.functors.functor"
+    ],
+    "label": "Characteristic classes introduction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.principal",
+      "cat.functors.functor"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.chern_classes",
+    "key_prerequisites": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.bundles.curvature_form"
+    ],
+    "label": "Chern classes and Chern-Weil theory",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.bundles.curvature_form",
+      "complex.adv.analytic"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.bundles.euler_class",
+    "key_prerequisites": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.curvature.gauss_bonnet"
+    ],
+    "label": "Euler class and Gauss-Bonnet",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.characteristic_classes",
+      "diffgeo.curvature.gauss_bonnet"
+    ],
+    "subdomain": "diffgeo.bundles"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.matrix_groups",
+    "key_prerequisites": [
+      "abstract.group.def",
+      "linalg.matrix.concept"
+    ],
+    "label": "Matrix Lie groups",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "abstract.group.def",
+      "linalg.matrix.concept",
+      "diffgeo.manifolds.smooth_atlas"
+    ],
+    "subdomain": "diffgeo.lie"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.groups",
+    "key_prerequisites": [
+      "diffgeo.lie.matrix_groups",
+      "topo.basics.spaces"
+    ],
+    "label": "Abstract Lie groups",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.matrix_groups",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "diffgeo.lie"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.exponential_group",
+    "key_prerequisites": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Exponential map of a Lie group",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "diffgeo.lie"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.homomorphisms",
+    "key_prerequisites": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Lie group homomorphisms and Lie functor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.groups",
+      "diffgeo.lie.algebras",
+      "cat.functors.functor"
+    ],
+    "subdomain": "diffgeo.lie"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.lies_theorems",
+    "key_prerequisites": [
+      "diffgeo.lie.homomorphisms",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Lie's three theorems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.homomorphisms",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "diffgeo.lie"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.algebras",
+    "key_prerequisites": [
+      "diffgeo.lie.matrix_groups",
+      "abstract.group.def"
+    ],
+    "label": "Lie algebras and Lie bracket",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.matrix_groups",
+      "abstract.group.def"
+    ],
+    "subdomain": "diffgeo.lie_algebras"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.bch",
+    "key_prerequisites": [
+      "diffgeo.lie.exponential_group",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Baker-Campbell-Hausdorff formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.exponential_group",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "diffgeo.lie_algebras"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.adjoint",
+    "key_prerequisites": [
+      "diffgeo.lie.algebras",
+      "abstract.rep.representation"
+    ],
+    "label": "Adjoint and coadjoint representations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.algebras",
+      "abstract.rep.representation"
+    ],
+    "subdomain": "diffgeo.lie_algebras"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.killing_form",
+    "key_prerequisites": [
+      "diffgeo.lie.adjoint",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Killing form and semisimple Lie algebras",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.adjoint",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "diffgeo.lie_algebras"
+  },
+  {
+    "domain": "differential_geometry",
+    "grading_type": "numeric",
+    "id": "diffgeo.lie.root_systems",
+    "key_prerequisites": [
+      "diffgeo.lie.killing_form",
+      "linalg.eigen.concept"
+    ],
+    "label": "Root systems and Cartan matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.lie.killing_form",
+      "linalg.eigen.concept"
+    ],
+    "subdomain": "diffgeo.lie_algebras"
+  },
+  {
     "domain": "discrete_math",
     "grading_type": "numeric",
     "id": "discrete.logic.propositions",

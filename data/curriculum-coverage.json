@@ -205,15 +205,15 @@
     {
       "code": "17",
       "label": "Nonassociative rings and algebras",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        16
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "differential_geometry"
       ],
+      "existing_subdomains": [
+        "diffgeo.lie_algebras"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -264,15 +264,15 @@
     {
       "code": "22",
       "label": "Topological groups, Lie groups",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        16
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "differential_geometry"
       ],
+      "existing_subdomains": [
+        "diffgeo.lie"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -611,22 +611,23 @@
     {
       "code": "53",
       "label": "Differential geometry",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "calc3",
+        "differential_geometry",
         "topology"
       ],
       "existing_subdomains": [
         "calculus.vector",
+        "diffgeo.bundles",
+        "diffgeo.curvature",
+        "diffgeo.manifolds",
+        "diffgeo.riemannian",
         "topology.differential",
         "topology.manifolds"
       ],
-      "planned_waves": [
-        16
-      ],
-      "planned_domains": [
-        "differential_geometry"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1273,27 +1274,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 16,
-      "domain": "differential_geometry",
-      "course": "diffgeo",
-      "concepts": 50,
-      "subdomains": [
-        "diffgeo.manifolds",
-        "diffgeo.riemannian",
-        "diffgeo.curvature",
-        "diffgeo.bundles",
-        "diffgeo.lie"
-      ],
-      "msc": [
-        "53",
-        "22",
-        "17"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 17,
       "domain": "classical_mechanics",
       "course": "mech",
@@ -1661,6 +1641,28 @@
       "msc": [
         "46",
         "47"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 16,
+      "domain": "differential_geometry",
+      "course": "diffgeo",
+      "concepts": 50,
+      "subdomains": [
+        "diffgeo.bundles",
+        "diffgeo.curvature",
+        "diffgeo.lie",
+        "diffgeo.lie_algebras",
+        "diffgeo.manifolds",
+        "diffgeo.riemannian"
+      ],
+      "msc": [
+        "53",
+        "22",
+        "17"
       ],
       "physics_areas": [],
       "kind": "new_domain",

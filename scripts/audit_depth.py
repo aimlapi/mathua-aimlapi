@@ -47,7 +47,7 @@ FOUNDATIONS = {
     "arithmetic", "fractions", "prealgebra",
 }
 PROOF = {
-    "real_analysis", "abstract_algebra", "topology", "logic", "category_theory", "functional_analysis", "algebraic_geometry",
+    "real_analysis", "abstract_algebra", "topology", "logic", "category_theory", "functional_analysis", "algebraic_geometry", "differential_geometry",
 }
 # Procedural concepts whose treatment is proof by nature. Kept explicit rather
 # than guessed from a title, so promoting one is a reviewable edit.
@@ -90,6 +90,7 @@ DOMAIN_GENERATOR = {
     "category_theory": "categorytheory",
     "functional_analysis": "functionalanalysis",
     "algebraic_geometry": "algebraicgeometry",
+    "differential_geometry": "differentialgeometry",
 }
 
 

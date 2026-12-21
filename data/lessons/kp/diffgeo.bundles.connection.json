@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Ehresmann connections on principal bundles: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Ehresmann connections on principal bundles",
+      "Identify the spaces, equations and hypotheses in Ehresmann connections on principal bundles",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Ehresmann connections on principal bundles: core result",
+    "subgoals": [
+      "Explain the central statement for Ehresmann connections on principal bundles in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Ehresmann connections on principal bundles: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Ehresmann connections on principal bundles",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
