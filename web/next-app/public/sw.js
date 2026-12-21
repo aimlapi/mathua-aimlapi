@@ -44,41 +44,92 @@ function isUnexpectedHtmlAsset(request, response) {
   }
 }
 
+// Cache Storage can fail on a corrupt Chromium profile: open, match and put
+// throw UnknownError and a service worker that lets the rejection escape turns
+// every stylesheet, script, font and icon into net::ERR_FAILED even while the
+// network is healthy. Every cache operation is therefore best effort. A broken
+// cache must fall through to the network and must never block install,
+// activation or a fetch response.
+async function openCache(cacheName) {
+  try {
+    return await caches.open(cacheName)
+  } catch {
+    return null
+  }
+}
+
+async function matchCache(cache, request) {
+  if (!cache) return undefined
+  try {
+    return await cache.match(request)
+  } catch {
+    return undefined
+  }
+}
+
+async function matchAnyCache(request) {
+  try {
+    return await caches.match(request)
+  } catch {
+    return undefined
+  }
+}
+
+function putCache(cache, request, response) {
+  if (!cache) return
+  try {
+    cache.put(request, response.clone()).catch(() => {})
+  } catch {
+    // A broken cache is a cache miss, not a failed request.
+  }
+}
+
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches
-      .open(SHELL_CACHE)
-      .then(cache => cache.addAll(PRECACHE_URLS))
-      .then(() => self.skipWaiting())
+    (async () => {
+      const cache = await openCache(SHELL_CACHE)
+      if (cache) {
+        try {
+          await cache.addAll(PRECACHE_URLS)
+        } catch {
+          // Precache is optional. Activation must still replace an older
+          // worker that may be attached to a corrupt cache.
+        }
+      }
+      await self.skipWaiting()
+    })()
   )
 })
 
 self.addEventListener('activate', event => {
   event.waitUntil(
-    caches
-      .keys()
-      .then(keys =>
-        Promise.all(
+    (async () => {
+      try {
+        const keys = await caches.keys()
+        await Promise.all(
           keys
             .filter(key => ![SHELL_CACHE, ASSET_CACHE].includes(key))
-            .map(key => caches.delete(key))
+            .map(key => caches.delete(key).catch(() => false))
         )
-      )
-      .then(() => self.clients.claim())
+      } catch {
+        // A broken cache store must not keep an old worker active.
+      }
+      await self.clients.claim()
+    })()
   )
 })
 
 async function networkFirst(request, cacheName, fallbackUrls) {
-  const cache = await caches.open(cacheName)
+  const cache = await openCache(cacheName)
   try {
     const response = await fetch(request)
-    if (response.ok) cache.put(request, response.clone())
+    if (response.ok) putCache(cache, request, response)
     return response
   } catch (err) {
-    const cached = await cache.match(request)
+    const cached = await matchCache(cache, request)
     if (cached) return cached
     for (const url of fallbackUrls ?? []) {
-      const fallback = await caches.match(url)
+      const fallback = await matchAnyCache(url)
       if (fallback) return fallback
     }
     throw err
@@ -110,29 +161,29 @@ async function hasChallengeToken(response) {
 }
 
 async function navigationNetworkFirst(request) {
-  const cache = await caches.open(SHELL_CACHE)
+  const cache = await openCache(SHELL_CACHE)
   try {
     const response = await fetch(request)
     if (response.ok && !(await hasChallengeToken(response))) {
-      cache.put(request, response.clone())
+      putCache(cache, request, response)
     }
     return response
   } catch (err) {
-    const cached = await cache.match(request)
+    const cached = await matchCache(cache, request)
     if (cached && !(await hasChallengeToken(cached))) return cached
-    const offline = await caches.match('/offline')
+    const offline = await matchAnyCache('/offline')
     if (offline) return offline
     throw err
   }
 }
 
 async function cacheFirst(request, cacheName) {
-  const cache = await caches.open(cacheName)
-  const cached = await cache.match(request)
+  const cache = await openCache(cacheName)
+  const cached = await matchCache(cache, request)
   if (cached && !isUnexpectedHtmlAsset(request, cached)) return cached
   const response = await fetch(request)
   if (response.ok && !isUnexpectedHtmlAsset(request, response)) {
-    cache.put(request, response.clone())
+    putCache(cache, request, response)
   }
   return response
 }

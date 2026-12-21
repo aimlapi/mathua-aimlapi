@@ -8,6 +8,7 @@ const source = readFileSync(resolve(__dirname, '../public/sw.js'), 'utf8')
 
 interface Harness {
   dispatchFetch: (request: unknown) => Promise<Response>
+  dispatchLifecycle: (name: 'install' | 'activate') => Promise<void>
   dispatchPush: (payload: unknown) => Promise<void>
   dispatchNotificationClick: (data: { href?: string; notification_id?: string } | undefined) => Promise<void>
   puts: Array<{ request: unknown; response: Response }>
@@ -19,9 +20,22 @@ interface Harness {
   closed: number
 }
 
+interface CacheFailures {
+  open?: boolean
+  match?: boolean
+  put?: boolean
+  keys?: boolean
+  delete?: boolean
+  addAll?: boolean
+}
+
+const brokenCache = () =>
+  new Error("Failed to execute 'match' on 'Cache': Unexpected internal error.")
+
 function loadWorker(
   fetchImpl: (req: unknown) => Promise<Response>,
   windows: Array<{ url: string }> = [{ url: 'https://mathua.com/learn' }],
+  failures: CacheFailures = {},
 ): Harness {
   const listeners: Record<string, (event: unknown) => void> = {}
   const puts: Array<{ request: unknown; response: Response }> = []
@@ -37,18 +51,36 @@ function loadWorker(
 
   const cache = {
     put: async (request: unknown, response: Response) => {
+      if (failures.put) throw brokenCache()
       puts.push({ request, response })
       store.set(keyOf(request), response)
     },
-    match: async (request: unknown) => store.get(keyOf(request)),
-    addAll: async () => undefined,
+    match: async (request: unknown) => {
+      if (failures.match) throw brokenCache()
+      return store.get(keyOf(request))
+    },
+    addAll: async () => {
+      if (failures.addAll) throw brokenCache()
+    },
   }
 
   const caches = {
-    open: async () => cache,
-    match: async (request: unknown) => store.get(keyOf(request)),
-    keys: async () => [],
-    delete: async () => true,
+    open: async () => {
+      if (failures.open) throw brokenCache()
+      return cache
+    },
+    match: async (request: unknown) => {
+      if (failures.match) throw brokenCache()
+      return store.get(keyOf(request))
+    },
+    keys: async () => {
+      if (failures.keys) throw brokenCache()
+      return []
+    },
+    delete: async () => {
+      if (failures.delete) throw brokenCache()
+      return true
+    },
   }
 
   const windowClients = windows.map(client => ({
@@ -104,6 +136,16 @@ function loadWorker(
       })
       if (!settled) throw new Error('fetch event was not handled')
       return settled
+    },
+    dispatchLifecycle: async (name: 'install' | 'activate') => {
+      let settled: Promise<unknown> | undefined
+      listeners[name]({
+        waitUntil: (p: Promise<unknown>) => {
+          settled = p
+        },
+      })
+      if (!settled) throw new Error(`${name} event was not handled`)
+      await settled
     },
     dispatchPush: async (payload: unknown) => {
       let settled: Promise<unknown> | undefined
@@ -228,6 +270,49 @@ describe('the service worker and Cloudflare-injected pages', () => {
     const res = await worker.dispatchFetch(nav)
 
     expect(await res.text()).toContain('cached learn')
+  })
+})
+
+describe('the service worker on a corrupt Cache Storage', () => {
+  it('serves static assets from the network when cache.match throws', async () => {
+    const fetchImpl = vi.fn(async () =>
+      new Response('console.log("ok")', {
+        status: 200,
+        headers: { 'content-type': 'text/javascript' },
+      }),
+    )
+    const worker = loadWorker(fetchImpl, undefined, { match: true })
+    const request = {
+      method: 'GET',
+      mode: 'cors',
+      url: 'https://mathua.com/_next/static/chunks/app.js',
+    }
+
+    const res = await worker.dispatchFetch(request)
+
+    expect(await res.text()).toContain('console.log')
+    expect(fetchImpl).toHaveBeenCalledTimes(1)
+  })
+
+  it('serves a navigation from the network when opening the cache throws', async () => {
+    const fetchImpl = vi.fn(async () => htmlResponse('<html><body>home</body></html>'))
+    const worker = loadWorker(fetchImpl, undefined, { open: true, match: true })
+
+    const res = await worker.dispatchFetch(nav)
+
+    expect(await res.text()).toContain('home')
+    expect(fetchImpl).toHaveBeenCalledTimes(1)
+  })
+
+  it('still installs and activates when cache operations fail', async () => {
+    const worker = loadWorker(async () => htmlResponse('ok'), undefined, {
+      open: true,
+      keys: true,
+      addAll: true,
+    })
+
+    await expect(worker.dispatchLifecycle('install')).resolves.toBeUndefined()
+    await expect(worker.dispatchLifecycle('activate')).resolves.toBeUndefined()
   })
 })
 
