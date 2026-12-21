@@ -34,7 +34,9 @@ func TestBackfillWeeklyXP_RestoresTheWeekFromRealAttempts(t *testing.T) {
 		t.Fatalf("guest session: %v", err)
 	}
 
-	now := time.Now().UTC()
+	// Fixed midweek timestamp: a wall-clock run just after Monday 00:00 UTC
+	// would put the attempt one hour ago in the previous week.
+	now := time.Date(2026, 12, 16, 12, 0, 0, 0, time.UTC)
 	record := func(session, student, source string, correct bool, at time.Time) {
 		t.Helper()
 		if _, err := repo.RecordAttempt(storage.AttemptEntry{

@@ -293,6 +293,24 @@ retains 7 days. History rows contain only aggregate counts and state. They do
 not store credentials, resource IDs, learner identity or raw provider payloads,
 and the sampler does not poll providers more often than every 15 minutes.
 
+### Guarded Neon auto-raise
+
+The worker includes an optional Neon range controller, disabled unless
+`MATHUA_NEON_AUTORAISE_ENABLED=1` and a write-capable Neon API key are
+configured. It keeps production at `0.25-8` CU normally and temporarily raises
+the endpoint to `8-16` CU only after sustained load-shedding pressure:
+`MATHUA_NEON_AUTORAISE_REJECTION_THRESHOLD` rejections in the lookback window,
+defaulting to 25 rejections over 2 minutes.
+
+The raised range has a hard maximum of 20 minutes, a minimum active period of 2
+minutes, a 5 minute quiet period before early restore, a 10 minute cooldown and
+a 1 hour monthly raised-time budget. State is persisted in
+`neon_autoraise_state` so a worker restart still restores an expired range.
+The controller uses `MATHUA_NEON_AUTORAISE_API_KEY`,
+`MATHUA_NEON_AUTORAISE_PROJECT_ID` and `MATHUA_NEON_AUTORAISE_ENDPOINT_ID`.
+No secret or provider response body is logged. All thresholds and budgets are
+configurable with `MATHUA_NEON_AUTORAISE_*` environment variables.
+
 ### Import Neon consumption history
 
 `scripts/import_neon_usage.py` imports daily Neon project consumption for

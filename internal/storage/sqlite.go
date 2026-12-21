@@ -462,6 +462,20 @@ func authMigrate(db *sql.DB) error {
 			)`,
 			`CREATE INDEX IF NOT EXISTS idx_infra_inventory_samples_time ON infra_inventory_samples(sampled_at)`,
 		},
+		// v11 persistent state for the guarded Neon auto-raise controller.
+		11: {
+			`CREATE TABLE IF NOT EXISTS neon_autoraise_state (
+				id INTEGER PRIMARY KEY,
+				raised_since BIGINT NOT NULL DEFAULT 0,
+				raised_until BIGINT NOT NULL DEFAULT 0,
+				cooldown_until BIGINT NOT NULL DEFAULT 0,
+				last_pressure_at BIGINT NOT NULL DEFAULT 0,
+				raised_seconds BIGINT NOT NULL DEFAULT 0,
+				budget_month TEXT NOT NULL DEFAULT '',
+				last_action TEXT NOT NULL DEFAULT '',
+				updated_at BIGINT NOT NULL DEFAULT 0
+			)`,
+		},
 	}
 	for v := 1; v <= len(dataMigrations); v++ {
 		if err := runOnceSQLite(db, v, dataMigrations[v]); err != nil {

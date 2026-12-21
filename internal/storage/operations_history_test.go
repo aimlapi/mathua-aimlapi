@@ -83,3 +83,53 @@ func TestOperationsHistoryPostgresRoundTrip(t *testing.T) {
 	store := testPostgresMigrationStore(t)
 	exerciseOperationsHistory(t, store)
 }
+
+func exerciseNeonAutoRaiseState(t *testing.T, store interface {
+	NeonAutoRaiseStore
+	Close() error
+}) {
+	t.Helper()
+	ctx := context.Background()
+	initial, err := store.GetNeonAutoRaiseState(ctx)
+	if err != nil || initial.RaisedSince != 0 {
+		t.Fatalf("initial state = %+v, err=%v", initial, err)
+	}
+	want := NeonAutoRaiseState{
+		RaisedSince: 100, RaisedUntil: 200, CooldownUntil: 300, LastPressureAt: 90,
+		RaisedSeconds: 42, BudgetMonth: "2026-12", LastAction: "raised", UpdatedAt: 101,
+	}
+	if err := store.SaveNeonAutoRaiseState(ctx, want); err != nil {
+		t.Fatalf("save state: %v", err)
+	}
+	got, err := store.GetNeonAutoRaiseState(ctx)
+	if err != nil || got != want {
+		t.Fatalf("state = %+v, want %+v, err=%v", got, want, err)
+	}
+	want.RaisedSince = 0
+	want.RaisedUntil = 0
+	want.LastAction = "restored"
+	if err := store.SaveNeonAutoRaiseState(ctx, want); err != nil {
+		t.Fatalf("update state: %v", err)
+	}
+	got, err = store.GetNeonAutoRaiseState(ctx)
+	if err != nil || got != want {
+		t.Fatalf("updated state = %+v, want %+v, err=%v", got, want, err)
+	}
+}
+
+func TestNeonAutoRaiseStateSQLiteRoundTrip(t *testing.T) {
+	store, err := NewSQLiteStore(":memory:")
+	if err != nil {
+		t.Fatalf("sqlite store: %v", err)
+	}
+	defer store.Close()
+	exerciseNeonAutoRaiseState(t, store)
+}
+
+func TestNeonAutoRaiseStatePostgresRoundTrip(t *testing.T) {
+	if strings.TrimSpace(os.Getenv("TEST_POSTGRES_DSN")) == "" {
+		t.Skip("TEST_POSTGRES_DSN is not set")
+	}
+	store := testPostgresMigrationStore(t)
+	exerciseNeonAutoRaiseState(t, store)
+}
