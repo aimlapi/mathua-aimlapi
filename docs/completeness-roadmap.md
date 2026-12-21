@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,180 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 28 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 34 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,180 / 3,180 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,180 entries across 3,180 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,230 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 29 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 35 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,230 / 3,230 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,230 entries across 3,230 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,180 files, 9,540 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,180 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,230 files, 9,690 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,230 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 27 of 27 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 28 of 28 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -308,7 +308,7 @@ Wave 13 is complete. It adds the `category_theory` domain with 50 concepts acros
 
 Wave 14 is complete. It adds the `algebraic_geometry` domain with 50 concepts across five subdomains, the `ag` course with 22 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/algebraicgeometry`, 45 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests, the enrichment overlay publishes `encompasses` links for the 50 new concepts and the generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 14 as delivered and `docs/expansion-waves/wave-14-review.md` records the wave review.
 
-- [ ] **Task 3.4 — Wave 15: Functional Analysis & Operator Theory (`functional_analysis`, course `fa`, +50 concepts)**
+- [x] **Task 3.4 — Wave 15: Functional Analysis & Operator Theory (`functional_analysis`, course `fa`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `fa.topological_vs` — locally convex spaces, seminorms, Frechet spaces, dual pairs,
        weak and weak-* topologies, Banach-Alaoglu, Krein-Milman, reflexive spaces
@@ -328,6 +328,10 @@ Wave 14 is complete. It adds the `algebraic_geometry` domain with 50 concepts ac
   - **Overlap boundary:** Keep Hahn-Banach, Open Mapping, Closed Graph, Uniform Boundedness,
     Banach/Hilbert basics and Lp inequalities inside `real_analysis.metric`; `functional_analysis`
     starts strictly above them.
+
+#### Wave 15 completion record (2026-12-21)
+
+Wave 15 is complete. It adds the `functional_analysis` domain with 50 concepts across five subdomains, the `fa` course with 21 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/functionalanalysis` across 27 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests, the enrichment overlay publishes `encompasses` links for the 50 new concepts and the generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 15 as delivered and `docs/expansion-waves/wave-15-review.md` records the wave review.
 
 - [ ] **Task 3.5 — Wave 16: Differential Geometry & Lie Theory (`differential_geometry`, course `diffgeo`, +50 concepts)**
   - **Subdomains (10 concepts each):**

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Locally convex spaces: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Locally convex spaces",
+      "Identify the spaces, equations and hypotheses in Locally convex spaces",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Locally convex spaces: core result",
+    "subgoals": [
+      "Explain the central statement for Locally convex spaces in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Locally convex spaces: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Locally convex spaces",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

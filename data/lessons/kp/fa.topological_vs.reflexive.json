@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Reflexive Banach spaces: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Reflexive Banach spaces",
+      "Identify the spaces, equations and hypotheses in Reflexive Banach spaces",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Reflexive Banach spaces: core result",
+    "subgoals": [
+      "Explain the central statement for Reflexive Banach spaces in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Reflexive Banach spaces: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Reflexive Banach spaces",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

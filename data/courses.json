@@ -3120,5 +3120,34 @@
       "ag.sheaves_schemes.fiber_product",
       "ag.sheaves_schemes.sheaf_cohomology"
     ]
+  },
+  {
+    "id": "fa",
+    "name": "Functional Analysis",
+    "grade": "university",
+    "description": "Locally convex spaces, Banach algebras, compact and Fredholm operators, spectral theory, distributions and Sobolev spaces.",
+    "targets": [
+      "fa.topological_vs.frechet",
+      "fa.topological_vs.weak_topology",
+      "fa.topological_vs.extreme_points",
+      "fa.topological_vs.reflexive",
+      "fa.banach_algebras.resolvent",
+      "fa.banach_algebras.spectral_radius",
+      "fa.banach_algebras.functional_calculus",
+      "fa.banach_algebras.gelfand_naimark",
+      "fa.compact_fredholm.finite_rank",
+      "fa.compact_fredholm.riesz_schauder",
+      "fa.compact_fredholm.fredholm_index",
+      "fa.compact_fredholm.schatten_classes",
+      "fa.compact_fredholm.compact_svd",
+      "fa.spectral_theory.unitary_operators",
+      "fa.spectral_theory.symmetric_domain",
+      "fa.spectral_theory.spectral_normal",
+      "fa.spectral_theory.stone_theorem",
+      "fa.distributions_sobolev.fourier_tempered",
+      "fa.distributions_sobolev.rellich_kondrachov",
+      "fa.distributions_sobolev.lax_milgram",
+      "fa.distributions_sobolev.semigroups_hille_yosida"
+    ]
   }
 ]

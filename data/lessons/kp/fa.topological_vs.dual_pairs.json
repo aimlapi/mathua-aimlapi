@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Dual pairs: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Dual pairs",
+      "Identify the spaces, equations and hypotheses in Dual pairs",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Dual pairs: core result",
+    "subgoals": [
+      "Explain the central statement for Dual pairs in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Dual pairs: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Dual pairs",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

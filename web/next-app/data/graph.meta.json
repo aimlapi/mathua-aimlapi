@@ -1,8 +1,8 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3180,
-  "connectionCount": 4354,
-  "domainCount": 28,
+  "conceptCount": 3230,
+  "connectionCount": 4433,
+  "domainCount": 29,
   "domainCounts": {
     "abstract_algebra": 120,
     "algebra": 171,
@@ -17,6 +17,7 @@
     "differential_equations": 120,
     "discrete_math": 120,
     "fractions": 120,
+    "functional_analysis": 50,
     "geometry": 120,
     "graph_theory": 120,
     "linear_algebra": 120,

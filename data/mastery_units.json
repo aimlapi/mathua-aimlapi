@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3180,
-  "unit_count": 182,
+  "concept_count": 3230,
+  "unit_count": 186,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -2590,6 +2590,123 @@
         "frac.mixed.borrow_twice",
         "frac.mixed.word",
         "frac.word.remaining_two_step"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "functional_analysis.b12",
+      "title": "Functional Analysis · Stage 13",
+      "domain": "functional_analysis",
+      "band": 12,
+      "depth_min": 38,
+      "depth_max": 38,
+      "subdomains": [
+        "fa.distributions_sobolev"
+      ],
+      "concept_ids": [
+        "fa.distributions_sobolev.test_functions"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "functional_analysis.b13",
+      "title": "Functional Analysis · Stage 14",
+      "domain": "functional_analysis",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "fa.banach_algebras",
+        "fa.compact_fredholm",
+        "fa.distributions_sobolev",
+        "fa.spectral_theory",
+        "fa.topological_vs"
+      ],
+      "concept_ids": [
+        "fa.banach_algebras.banach_algebra",
+        "fa.banach_algebras.cstar_algebra",
+        "fa.banach_algebras.units_group",
+        "fa.compact_fredholm.compact_operators",
+        "fa.distributions_sobolev.distributional_derivative",
+        "fa.distributions_sobolev.distributions",
+        "fa.distributions_sobolev.fourier_tempered",
+        "fa.distributions_sobolev.sobolev_spaces",
+        "fa.distributions_sobolev.tempered_distributions",
+        "fa.spectral_theory.adjoint_operator",
+        "fa.topological_vs.dual_pairs",
+        "fa.topological_vs.locally_convex",
+        "fa.topological_vs.seminorms"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "functional_analysis.b14",
+      "title": "Functional Analysis · Stage 15",
+      "domain": "functional_analysis",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "fa.banach_algebras",
+        "fa.compact_fredholm",
+        "fa.distributions_sobolev",
+        "fa.spectral_theory",
+        "fa.topological_vs"
+      ],
+      "concept_ids": [
+        "fa.banach_algebras.characters",
+        "fa.banach_algebras.functional_calculus",
+        "fa.banach_algebras.gelfand_transform",
+        "fa.banach_algebras.resolvent",
+        "fa.banach_algebras.spectral_radius",
+        "fa.banach_algebras.spectrum",
+        "fa.compact_fredholm.compact_svd",
+        "fa.compact_fredholm.essential_spectrum",
+        "fa.compact_fredholm.finite_rank",
+        "fa.compact_fredholm.fredholm_operators",
+        "fa.compact_fredholm.hilbert_schmidt",
+        "fa.compact_fredholm.riesz_schauder",
+        "fa.compact_fredholm.schatten_classes",
+        "fa.compact_fredholm.trace_class",
+        "fa.distributions_sobolev.lax_milgram",
+        "fa.distributions_sobolev.rellich_kondrachov",
+        "fa.distributions_sobolev.semigroups_hille_yosida",
+        "fa.distributions_sobolev.sobolev_embedding",
+        "fa.spectral_theory.normal_operators",
+        "fa.spectral_theory.projection_valued",
+        "fa.spectral_theory.self_adjoint",
+        "fa.spectral_theory.spectral_normal",
+        "fa.spectral_theory.spectral_self_adjoint",
+        "fa.spectral_theory.symmetric_domain",
+        "fa.spectral_theory.unbounded_operators",
+        "fa.spectral_theory.unitary_operators",
+        "fa.topological_vs.alaoglu",
+        "fa.topological_vs.frechet",
+        "fa.topological_vs.krein_milman",
+        "fa.topological_vs.reflexive",
+        "fa.topological_vs.weak_star_topology",
+        "fa.topological_vs.weak_topology"
+      ],
+      "concept_count": 32
+    },
+    {
+      "id": "functional_analysis.b15",
+      "title": "Functional Analysis · Stage 16",
+      "domain": "functional_analysis",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 45,
+      "subdomains": [
+        "fa.banach_algebras",
+        "fa.compact_fredholm",
+        "fa.spectral_theory",
+        "fa.topological_vs"
+      ],
+      "concept_ids": [
+        "fa.banach_algebras.gelfand_naimark",
+        "fa.compact_fredholm.fredholm_index",
+        "fa.spectral_theory.stone_theorem",
+        "fa.topological_vs.extreme_points"
       ],
       "concept_count": 4
     },

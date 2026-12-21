@@ -26,6 +26,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/discrete"
 	"github.com/chuma-beep/mathua/internal/generator/dsa"
 	"github.com/chuma-beep/mathua/internal/generator/fractions"
+	"github.com/chuma-beep/mathua/internal/generator/functionalanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
 	"github.com/chuma-beep/mathua/internal/generator/graphtheory"
 	"github.com/chuma-beep/mathua/internal/generator/linalg"
@@ -71,6 +72,7 @@ func Register(reg *generator.Registry) {
 	logic.Register(reg)
 	categorytheory.Register(reg)
 	algebraicgeometry.Register(reg)
+	functionalanalysis.Register(reg)
 	graphtheory.Register(reg)
 	combinatorics.Register(reg)
 	probability.Register(reg)

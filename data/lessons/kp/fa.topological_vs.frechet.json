@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Frechet spaces: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Frechet spaces",
+      "Identify the spaces, equations and hypotheses in Frechet spaces",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Frechet spaces: core result",
+    "subgoals": [
+      "Explain the central statement for Frechet spaces in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Frechet spaces: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Frechet spaces",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

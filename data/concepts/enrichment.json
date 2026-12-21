@@ -1,6 +1,6 @@
 [
   {
-    "heuristic": "trig siblings interfere — non-trivial group 5 members",
+    "heuristic": "trig siblings interfere \u2014 non-trivial group 5 members",
     "interference_group": "trig.basic",
     "members": [
       "trig.basics.radians",
@@ -21,7 +21,7 @@
     ]
   },
   {
-    "heuristic": "abstract group siblings interfere — normal/lagrange/quotient/action/sylow",
+    "heuristic": "abstract group siblings interfere \u2014 normal/lagrange/quotient/action/sylow",
     "interference_group": "abstract.group",
     "members": [
       "abstract.group.normal",
@@ -43,7 +43,7 @@
     ]
   },
   {
-    "heuristic": "ml arch siblings interfere — cnn/rnn/transformer/gan",
+    "heuristic": "ml arch siblings interfere \u2014 cnn/rnn/transformer/gan",
     "interference_group": "ml.arch",
     "members": [
       "ml.arch.cnn",
@@ -63,8 +63,8 @@
     ]
   },
   {
-    "heuristic": "new subdomains for ML beyond 20 — ml.reinforcement / ml.nlp",
-    "note": "Future ML 20→30 will split single subdomain machine_learning.neural_networks into ml.reinforcement and ml.nlp to restore scheduler dissimilarity (scheduler.go:80 NextSmart distinct subdomain filter) — reserve note, no interference yet"
+    "heuristic": "new subdomains for ML beyond 20 \u2014 ml.reinforcement / ml.nlp",
+    "note": "Future ML 20\u219230 will split single subdomain machine_learning.neural_networks into ml.reinforcement and ml.nlp to restore scheduler dissimilarity (scheduler.go:80 NextSmart distinct subdomain filter) \u2014 reserve note, no interference yet"
   },
   {
     "heuristic": "linalg determinant and inverse siblings interfere",
@@ -3284,7 +3284,7 @@
       "alg.func.concept"
     ],
     "heuristic": "calc.encompasses.alg",
-    "note": "calc.* encompasses alg.* — higher integration encompasses function concept for layering",
+    "note": "calc.* encompasses alg.* \u2014 higher integration encompasses function concept for layering",
     "variants": [
       {
         "difficulty": 0.3,
@@ -10339,7 +10339,7 @@
       "ml.regularization",
       "ml.loss.cross_entropy"
     ],
-    "heuristic": "ml dropout variants — easy/hard",
+    "heuristic": "ml dropout variants \u2014 easy/hard",
     "variants": [
       {
         "difficulty": 0.3,
@@ -22404,6 +22404,335 @@
     "encompasses": [
       "ag.sheaves_schemes.coherent_sheaves",
       "ag.curves.cartier_divisor"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.locally_convex",
+    "encompasses": [
+      "ra.metric.banach",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.seminorms",
+    "encompasses": [
+      "fa.topological_vs.locally_convex"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.frechet",
+    "encompasses": [
+      "fa.topological_vs.seminorms",
+      "ra.metric.complete"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.dual_pairs",
+    "encompasses": [
+      "linalg.func.dual",
+      "fa.topological_vs.locally_convex"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.weak_topology",
+    "encompasses": [
+      "fa.topological_vs.dual_pairs",
+      "ra.metric.weak_convergence"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.weak_star_topology",
+    "encompasses": [
+      "fa.topological_vs.dual_pairs"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.alaoglu",
+    "encompasses": [
+      "fa.topological_vs.weak_star_topology",
+      "topo.compact.tychonoff"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.krein_milman",
+    "encompasses": [
+      "fa.topological_vs.alaoglu",
+      "topo.basics.spaces"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.extreme_points",
+    "encompasses": [
+      "fa.topological_vs.krein_milman"
+    ]
+  },
+  {
+    "id": "fa.topological_vs.reflexive",
+    "encompasses": [
+      "fa.topological_vs.alaoglu",
+      "ra.metric.banach"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.banach_algebra",
+    "encompasses": [
+      "ra.metric.banach",
+      "abstract.rings.def"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.units_group",
+    "encompasses": [
+      "fa.banach_algebras.banach_algebra"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.spectrum",
+    "encompasses": [
+      "fa.banach_algebras.units_group"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.resolvent",
+    "encompasses": [
+      "fa.banach_algebras.spectrum"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.spectral_radius",
+    "encompasses": [
+      "fa.banach_algebras.spectrum"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.gelfand_transform",
+    "encompasses": [
+      "fa.banach_algebras.banach_algebra",
+      "fa.banach_algebras.spectrum"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.characters",
+    "encompasses": [
+      "fa.banach_algebras.gelfand_transform",
+      "abstract.rings.prime_ideal"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.functional_calculus",
+    "encompasses": [
+      "fa.banach_algebras.gelfand_transform",
+      "complex.adv.analytic"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.cstar_algebra",
+    "encompasses": [
+      "fa.banach_algebras.banach_algebra",
+      "complex.ops.conjugate"
+    ]
+  },
+  {
+    "id": "fa.banach_algebras.gelfand_naimark",
+    "encompasses": [
+      "fa.banach_algebras.cstar_algebra",
+      "fa.banach_algebras.characters"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.compact_operators",
+    "encompasses": [
+      "ra.metric.bounded_operator"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.finite_rank",
+    "encompasses": [
+      "fa.compact_fredholm.compact_operators"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.riesz_schauder",
+    "encompasses": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.open_mapping"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.essential_spectrum",
+    "encompasses": [
+      "fa.compact_fredholm.compact_operators",
+      "fa.banach_algebras.spectrum"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.fredholm_operators",
+    "encompasses": [
+      "fa.compact_fredholm.essential_spectrum"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.fredholm_index",
+    "encompasses": [
+      "fa.compact_fredholm.fredholm_operators"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.hilbert_schmidt",
+    "encompasses": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.trace_class",
+    "encompasses": [
+      "fa.compact_fredholm.hilbert_schmidt"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.schatten_classes",
+    "encompasses": [
+      "fa.compact_fredholm.trace_class"
+    ]
+  },
+  {
+    "id": "fa.compact_fredholm.compact_svd",
+    "encompasses": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.adjoint_operator",
+    "encompasses": [
+      "ra.metric.bounded_operator",
+      "linalg.func.adjoint"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.self_adjoint",
+    "encompasses": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.symmetric.spectral"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.normal_operators",
+    "encompasses": [
+      "fa.spectral_theory.self_adjoint"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.unitary_operators",
+    "encompasses": [
+      "fa.spectral_theory.normal_operators",
+      "complex.adv.polar"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.symmetric_domain",
+    "encompasses": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.func.invariant"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.spectral_self_adjoint",
+    "encompasses": [
+      "fa.spectral_theory.self_adjoint",
+      "ra.metric.hilbert"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.spectral_normal",
+    "encompasses": [
+      "fa.spectral_theory.normal_operators"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.projection_valued",
+    "encompasses": [
+      "fa.spectral_theory.spectral_self_adjoint"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.unbounded_operators",
+    "encompasses": [
+      "fa.spectral_theory.adjoint_operator"
+    ]
+  },
+  {
+    "id": "fa.spectral_theory.stone_theorem",
+    "encompasses": [
+      "fa.spectral_theory.projection_valued",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.test_functions",
+    "encompasses": [
+      "ra.measure.lebesgue",
+      "calc.multi.weak_derivative"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.distributions",
+    "encompasses": [
+      "fa.distributions_sobolev.test_functions"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.distributional_derivative",
+    "encompasses": [
+      "fa.distributions_sobolev.distributions"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.tempered_distributions",
+    "encompasses": [
+      "fa.distributions_sobolev.distributions",
+      "calc.multi.fourier"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.fourier_tempered",
+    "encompasses": [
+      "fa.distributions_sobolev.tempered_distributions"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.sobolev_spaces",
+    "encompasses": [
+      "calc.multi.sobolev",
+      "fa.distributions_sobolev.distributional_derivative"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.sobolev_embedding",
+    "encompasses": [
+      "fa.distributions_sobolev.sobolev_spaces"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.rellich_kondrachov",
+    "encompasses": [
+      "fa.distributions_sobolev.sobolev_embedding",
+      "topo.compact"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.lax_milgram",
+    "encompasses": [
+      "fa.distributions_sobolev.sobolev_spaces",
+      "ra.metric.riesz_representation"
+    ]
+  },
+  {
+    "id": "fa.distributions_sobolev.semigroups_hille_yosida",
+    "encompasses": [
+      "fa.spectral_theory.unbounded_operators",
+      "ra.measure.dominated_convergence"
     ]
   }
 ]

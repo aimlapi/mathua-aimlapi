@@ -516,35 +516,36 @@
     {
       "code": "46",
       "label": "Functional analysis",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "functional_analysis",
         "linear_algebra",
         "real_analysis"
       ],
       "existing_subdomains": [
+        "fa.banach_algebras",
+        "fa.distributions_sobolev",
+        "fa.topological_vs",
         "linear_algebra.functional",
         "real_analysis.metric"
       ],
-      "planned_waves": [
-        15
-      ],
-      "planned_domains": [
-        "functional_analysis"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "47",
       "label": "Operator theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        15
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "functional_analysis"
       ],
+      "existing_subdomains": [
+        "fa.compact_fredholm",
+        "fa.spectral_theory"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1272,26 +1273,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 15,
-      "domain": "functional_analysis",
-      "course": "fa",
-      "concepts": 50,
-      "subdomains": [
-        "fa.topological_vs",
-        "fa.banach_algebras",
-        "fa.compact_fredholm",
-        "fa.spectral_theory",
-        "fa.distributions_sobolev"
-      ],
-      "msc": [
-        "46",
-        "47"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 16,
       "domain": "differential_geometry",
       "course": "diffgeo",
@@ -1660,6 +1641,26 @@
       ],
       "msc": [
         "14"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 15,
+      "domain": "functional_analysis",
+      "course": "fa",
+      "concepts": 50,
+      "subdomains": [
+        "fa.topological_vs",
+        "fa.banach_algebras",
+        "fa.compact_fredholm",
+        "fa.spectral_theory",
+        "fa.distributions_sobolev"
+      ],
+      "msc": [
+        "46",
+        "47"
       ],
       "physics_areas": [],
       "kind": "new_domain",

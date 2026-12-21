@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Tempered distributions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Tempered distributions",
+      "Identify the spaces, equations and hypotheses in Tempered distributions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Tempered distributions: core result",
+    "subgoals": [
+      "Explain the central statement for Tempered distributions in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Tempered distributions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Tempered distributions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

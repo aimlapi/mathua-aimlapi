@@ -21178,6 +21178,914 @@
     "subdomain": "fractions.mixed"
   },
   {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.locally_convex",
+    "key_prerequisites": [
+      "ra.metric.banach",
+      "topo.basics.spaces"
+    ],
+    "label": "Locally convex spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ra.metric.banach",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.seminorms",
+    "key_prerequisites": [
+      "fa.topological_vs.locally_convex"
+    ],
+    "label": "Seminorms and gauges",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.locally_convex"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.frechet",
+    "key_prerequisites": [
+      "fa.topological_vs.seminorms",
+      "ra.metric.complete"
+    ],
+    "label": "Frechet spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.seminorms",
+      "ra.metric.complete"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.dual_pairs",
+    "key_prerequisites": [
+      "linalg.func.dual",
+      "fa.topological_vs.locally_convex"
+    ],
+    "label": "Dual pairs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "linalg.func.dual",
+      "fa.topological_vs.locally_convex"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.weak_topology",
+    "key_prerequisites": [
+      "fa.topological_vs.dual_pairs",
+      "ra.metric.weak_convergence"
+    ],
+    "label": "Weak topology",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.dual_pairs",
+      "ra.metric.weak_convergence"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.weak_star_topology",
+    "key_prerequisites": [
+      "fa.topological_vs.dual_pairs"
+    ],
+    "label": "Weak-star topology",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.dual_pairs"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.alaoglu",
+    "key_prerequisites": [
+      "fa.topological_vs.weak_star_topology",
+      "topo.compact.tychonoff"
+    ],
+    "label": "Banach-Alaoglu theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.weak_star_topology",
+      "topo.compact.tychonoff"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.krein_milman",
+    "key_prerequisites": [
+      "fa.topological_vs.alaoglu",
+      "topo.basics.spaces"
+    ],
+    "label": "Krein-Milman theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.alaoglu",
+      "topo.basics.spaces"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.extreme_points",
+    "key_prerequisites": [
+      "fa.topological_vs.krein_milman"
+    ],
+    "label": "Extreme points and faces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.krein_milman"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.topological_vs.reflexive",
+    "key_prerequisites": [
+      "fa.topological_vs.alaoglu",
+      "ra.metric.banach"
+    ],
+    "label": "Reflexive Banach spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.topological_vs.alaoglu",
+      "ra.metric.banach"
+    ],
+    "subdomain": "fa.topological_vs"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.banach_algebra",
+    "key_prerequisites": [
+      "ra.metric.banach",
+      "abstract.rings.def"
+    ],
+    "label": "Banach algebras",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ra.metric.banach",
+      "abstract.rings.def"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.units_group",
+    "key_prerequisites": [
+      "fa.banach_algebras.banach_algebra"
+    ],
+    "label": "Invertible group of a Banach algebra",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.banach_algebra"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.spectrum",
+    "key_prerequisites": [
+      "fa.banach_algebras.units_group"
+    ],
+    "label": "Spectrum of an element",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.units_group"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.resolvent",
+    "key_prerequisites": [
+      "fa.banach_algebras.spectrum"
+    ],
+    "label": "Resolvent set and resolvent",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.spectrum"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.spectral_radius",
+    "key_prerequisites": [
+      "fa.banach_algebras.spectrum"
+    ],
+    "label": "Spectral radius formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.spectrum"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.gelfand_transform",
+    "key_prerequisites": [
+      "fa.banach_algebras.banach_algebra",
+      "fa.banach_algebras.spectrum"
+    ],
+    "label": "Gelfand transform",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.banach_algebra",
+      "fa.banach_algebras.spectrum"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.characters",
+    "key_prerequisites": [
+      "fa.banach_algebras.gelfand_transform",
+      "abstract.rings.prime_ideal"
+    ],
+    "label": "Characters and maximal ideals",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.gelfand_transform",
+      "abstract.rings.prime_ideal"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.functional_calculus",
+    "key_prerequisites": [
+      "fa.banach_algebras.gelfand_transform",
+      "complex.adv.analytic"
+    ],
+    "label": "Holomorphic functional calculus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.gelfand_transform",
+      "complex.adv.analytic"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.cstar_algebra",
+    "key_prerequisites": [
+      "fa.banach_algebras.banach_algebra",
+      "complex.ops.conjugate"
+    ],
+    "label": "C-star algebras",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.banach_algebra",
+      "complex.ops.conjugate"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.banach_algebras.gelfand_naimark",
+    "key_prerequisites": [
+      "fa.banach_algebras.cstar_algebra",
+      "fa.banach_algebras.characters"
+    ],
+    "label": "Gelfand-Naimark theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.banach_algebras.cstar_algebra",
+      "fa.banach_algebras.characters"
+    ],
+    "subdomain": "fa.banach_algebras"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.compact_operators",
+    "key_prerequisites": [
+      "ra.metric.bounded_operator"
+    ],
+    "label": "Compact operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ra.metric.bounded_operator"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.finite_rank",
+    "key_prerequisites": [
+      "fa.compact_fredholm.compact_operators"
+    ],
+    "label": "Finite-rank approximation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.compact_operators"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.riesz_schauder",
+    "key_prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.open_mapping"
+    ],
+    "label": "Riesz-Schauder theory",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.open_mapping"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.essential_spectrum",
+    "key_prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "fa.banach_algebras.spectrum"
+    ],
+    "label": "Essential spectrum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "fa.banach_algebras.spectrum"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.fredholm_operators",
+    "key_prerequisites": [
+      "fa.compact_fredholm.essential_spectrum"
+    ],
+    "label": "Fredholm operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.essential_spectrum"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.fredholm_index",
+    "key_prerequisites": [
+      "fa.compact_fredholm.fredholm_operators"
+    ],
+    "label": "Fredholm index",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.fredholm_operators"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.hilbert_schmidt",
+    "key_prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ],
+    "label": "Hilbert-Schmidt operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.trace_class",
+    "key_prerequisites": [
+      "fa.compact_fredholm.hilbert_schmidt"
+    ],
+    "label": "Trace-class operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.hilbert_schmidt"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.schatten_classes",
+    "key_prerequisites": [
+      "fa.compact_fredholm.trace_class"
+    ],
+    "label": "Schatten classes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.trace_class"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.compact_fredholm.compact_svd",
+    "key_prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ],
+    "label": "Singular value decomposition of compact operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.compact_fredholm.compact_operators",
+      "ra.metric.hilbert"
+    ],
+    "subdomain": "fa.compact_fredholm"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.adjoint_operator",
+    "key_prerequisites": [
+      "ra.metric.bounded_operator",
+      "linalg.func.adjoint"
+    ],
+    "label": "Adjoint operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ra.metric.bounded_operator",
+      "linalg.func.adjoint"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.self_adjoint",
+    "key_prerequisites": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.symmetric.spectral"
+    ],
+    "label": "Self-adjoint operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.symmetric.spectral"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.normal_operators",
+    "key_prerequisites": [
+      "fa.spectral_theory.self_adjoint"
+    ],
+    "label": "Normal operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.self_adjoint"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.unitary_operators",
+    "key_prerequisites": [
+      "fa.spectral_theory.normal_operators",
+      "complex.adv.polar"
+    ],
+    "label": "Unitary operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.normal_operators",
+      "complex.adv.polar"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.symmetric_domain",
+    "key_prerequisites": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.func.invariant"
+    ],
+    "label": "Symmetric operators and domain conditions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.adjoint_operator",
+      "linalg.func.invariant"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.spectral_self_adjoint",
+    "key_prerequisites": [
+      "fa.spectral_theory.self_adjoint",
+      "ra.metric.hilbert"
+    ],
+    "label": "Spectral theorem for bounded self-adjoint operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.self_adjoint",
+      "ra.metric.hilbert"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.spectral_normal",
+    "key_prerequisites": [
+      "fa.spectral_theory.normal_operators"
+    ],
+    "label": "Spectral theorem for normal operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.normal_operators"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.projection_valued",
+    "key_prerequisites": [
+      "fa.spectral_theory.spectral_self_adjoint"
+    ],
+    "label": "Projection-valued measures",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.spectral_self_adjoint"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.unbounded_operators",
+    "key_prerequisites": [
+      "fa.spectral_theory.adjoint_operator"
+    ],
+    "label": "Unbounded operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.adjoint_operator"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.spectral_theory.stone_theorem",
+    "key_prerequisites": [
+      "fa.spectral_theory.projection_valued",
+      "complex.adv.exponential"
+    ],
+    "label": "Stone's theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.projection_valued",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "fa.spectral_theory"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.test_functions",
+    "key_prerequisites": [
+      "ra.measure.lebesgue",
+      "calc.multi.weak_derivative"
+    ],
+    "label": "Test functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "ra.measure.lebesgue",
+      "calc.multi.weak_derivative"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.distributions",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.test_functions"
+    ],
+    "label": "Distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.test_functions"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.distributional_derivative",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.distributions"
+    ],
+    "label": "Distributional derivatives",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.distributions"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.tempered_distributions",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.distributions",
+      "calc.multi.fourier"
+    ],
+    "label": "Tempered distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.distributions",
+      "calc.multi.fourier"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.fourier_tempered",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.tempered_distributions"
+    ],
+    "label": "Fourier transform of tempered distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.tempered_distributions"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.sobolev_spaces",
+    "key_prerequisites": [
+      "calc.multi.sobolev",
+      "fa.distributions_sobolev.distributional_derivative"
+    ],
+    "label": "Sobolev spaces on domains",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "calc.multi.sobolev",
+      "fa.distributions_sobolev.distributional_derivative"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.sobolev_embedding",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.sobolev_spaces"
+    ],
+    "label": "Sobolev embedding theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.sobolev_spaces"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.rellich_kondrachov",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.sobolev_embedding",
+      "topo.compact"
+    ],
+    "label": "Rellich-Kondrachov theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.sobolev_embedding",
+      "topo.compact"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.lax_milgram",
+    "key_prerequisites": [
+      "fa.distributions_sobolev.sobolev_spaces",
+      "ra.metric.riesz_representation"
+    ],
+    "label": "Lax-Milgram theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.distributions_sobolev.sobolev_spaces",
+      "ra.metric.riesz_representation"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
+    "domain": "functional_analysis",
+    "grading_type": "numeric",
+    "id": "fa.distributions_sobolev.semigroups_hille_yosida",
+    "key_prerequisites": [
+      "fa.spectral_theory.unbounded_operators",
+      "ra.measure.dominated_convergence"
+    ],
+    "label": "Strongly continuous semigroups and Hille-Yosida",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.unbounded_operators",
+      "ra.measure.dominated_convergence"
+    ],
+    "subdomain": "fa.distributions_sobolev"
+  },
+  {
     "domain": "geometry",
     "grading_type": "multiple_choice",
     "id": "geo.basic.points_lines",

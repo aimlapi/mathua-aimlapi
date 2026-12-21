@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Schatten classes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Schatten classes",
+      "Identify the spaces, equations and hypotheses in Schatten classes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Schatten classes: core result",
+    "subgoals": [
+      "Explain the central statement for Schatten classes in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Schatten classes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Schatten classes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

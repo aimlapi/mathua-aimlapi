@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Fredholm operators: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Fredholm operators",
+      "Identify the spaces, equations and hypotheses in Fredholm operators",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Fredholm operators: core result",
+    "subgoals": [
+      "Explain the central statement for Fredholm operators in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Fredholm operators: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Fredholm operators",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
