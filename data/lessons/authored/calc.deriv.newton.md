@@ -66,7 +66,7 @@ The domain condition \(x_{0} > 0\) is essential. At \(x_{0} = 0\) the derivative
 
 \[\Delta y \approx 0.05(1) = 0.05,\]
 
-so \(\sqrt{x} \approx 10 \pm 0.05\). The exact values are \(\sqrt{101} \approx 10.049875\) and \(\sqrt{99} \approx 9.949874\), so each actual change in magnitude is within \(0.0002\) of \(0.05\).
+so \(\sqrt{x} \approx 10 \pm 0.05\). The exact values are \(\sqrt{101} \approx 10.049875\) and \(\sqrt{99} \approx 9.949874\), so each actual change in magnitude is within 0.0002 of 0.05.
 
 ### Reciprocal errors
 
@@ -80,15 +80,15 @@ The negative sign means that an increase in \(x\) decreases \(1/x\). The error m
 
 \[\Delta y \approx -0.25(0.1) = -0.025.\]
 
-The magnitude is \(0.025\), and \(1/x \approx 0.5 \pm 0.025\). The exact values \(1/2.1 \approx 0.476190\) and \(1/1.9 \approx 0.526316\) differ from \(0.5\) by about \(0.023810\) and \(0.026316\), on either side of the linear magnitude.
+The magnitude is 0.025, and \(1/x \approx 0.5 \pm 0.025\). The exact values \(1/2.1 \approx 0.476190\) and \(1/1.9 \approx 0.526316\) differ from 0.5 by about 0.023810 and 0.026316, on either side of the linear magnitude.
 
 ### Counterexample
 
-The linear estimate is not exact, and it can vanish while the true error does not. For \(y = x^{2}\) at \(x = 0\) with input error \(e = 0.1\), \(f'(0) = 0\) predicts \(\Delta y = 0\), but the exact output error is \((0.1)^{2} = 0.01\). For \(x = 3\) and a large error \(e = 1\), the exact change is \((3+1)^{2} - 3^{2} = 7\), while the linear formula gives \(6\). The theorem below is therefore local: it needs a small error and a bound on the second derivative near the measured value.
+The linear estimate is not exact, and it can vanish while the true error does not. For \(y = x^{2}\) at \(x = 0\) with input error \(e = 0.1\), \(f'(0) = 0\) predicts \(\Delta y = 0\), but the exact output error is \((0.1)^{2} = 0.01\). For \(x = 3\) and a large error \(e = 1\), the exact change is \((3+1)^{2} - 3^{2} = 7\), while the linear formula gives 6. The theorem below is therefore local: it needs a small error and a bound on the second derivative near the measured value.
 
 ### Common mistake
 
-A frequent error is to substitute relative input error into the absolute formula. For \(y = x^{2}\) at \(x = 3 \pm 0.1\), the relative input error is \(0.1/3\), not \(0.1\). The relative output error is about \(2(0.1/3) \approx 6.67\%\), while the absolute output error is about \(0.6\) out of \(9\). Another error is to drop the sign of \(f'(x_{0})\) when the question asks for signed error, or to keep the sign when the question asks for error magnitude.
+A frequent error is to substitute relative input error into the absolute formula. For \(y = x^{2}\) at \(x = 3 \pm 0.1\), the relative input error is \(0.1/3\), not 0.1. The relative output error is about \(2(0.1/3) \approx 6.67\%\), while the absolute output error is about 0.6 out of 9. Another error is to drop the sign of \(f'(x_{0})\) when the question asks for signed error, or to keep the sign when the question asks for error magnitude.
 
 ## Theorem (Error propagation through a derivative)
 
