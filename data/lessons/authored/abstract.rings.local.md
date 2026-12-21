@@ -2,6 +2,8 @@
 
 A local ring has a unique maximal ideal. Localising at a prime produces one, and local information often determines global behaviour.
 
+This lesson develops Local rings in abstract algebra. It brings together Definition, Localisation and Residue field and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A ring is local when it has exactly one maximal ideal, which then contains every non-unit.
@@ -45,3 +47,11 @@ Show $\mathbb{Z}_{(p)}$ is local.
 ### Counterexample
 
 Finitely many maximal ideals do not make a ring local, and the distinction matters for Nakayama-type arguments. The ring $\mathbb{Z}/6\mathbb{Z}$ has exactly two maximal ideals, $(2)$ and $(3)$, so it is semilocal but not local. An element such as 2 is neither a unit nor in a single maximal ideal, and the nonunits $\{0,2,3,4\}$ do not form an ideal since $2 + 3 = 5$ is a unit.
+
+### Common mistake
+
+A common mistake when working with Local rings is to skip the step "Count maximal ideals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Prime and maximal ideals and provides the foundation for Completions of rings.

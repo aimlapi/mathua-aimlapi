@@ -2,6 +2,8 @@
 
 A counterfactual asks what would have happened to a unit under a treatment it did not receive. It is a unit-level quantity, not an average.
 
+This lesson develops Counterfactuals in machine learning. It brings together Potential outcomes, The individual effect and Assumptions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Potential outcomes
 
 Each unit has one outcome under treatment and one under control. Only one is observed, which is the fundamental problem of causal inference.
@@ -41,3 +43,11 @@ Consistency says the observed outcome is the potential outcome corresponding to 
 ### Common mistake
 
 ignoring spillovers in a marketplace experiment; treating units as independent when they interact biases every estimate.
+
+## Definition
+
+It is a unit-level quantity, not an average.
+
+## Related concepts
+
+This lesson builds on The do-calculus and provides the foundation for Average treatment effects.

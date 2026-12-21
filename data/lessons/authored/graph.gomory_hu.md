@@ -2,6 +2,8 @@
 
 A Gomory-Hu tree compresses all pairwise minimum cuts of an undirected graph into a single weighted tree.
 
+This lesson develops Gomory-Hu trees in graph theory. It brings together The tree, Construction cost and Cuts on the tree and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The tree
 
 A Gomory-Hu tree has the same vertices as the graph and \(n-1\) weighted edges. The minimum cut between any two vertices equals the minimum edge weight on the tree path joining them.
@@ -41,3 +43,11 @@ Start with all vertices in one set and repeatedly split a set by a minimum cut b
 ### Common mistake
 
 reading the tree edge weight as the cut value of that edge in the graph; it is the value of a cut separating the two sides of the split, not an edge capacity.
+
+## Definition
+
+Each computation splits a current component, so the total is polynomial and independent of the number of vertex pairs.
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and Vertex and edge connectivity and applies them to Gomory-Hu trees.

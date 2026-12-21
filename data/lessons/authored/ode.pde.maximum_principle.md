@@ -43,3 +43,11 @@ Take $u(x,y)=x$ on the unit disc.
 ### Common mistake
 
 Expecting the maximum principle for $u=x^2+y^2$, which is subharmonic with an interior minimum, or for a solution of a non-elliptic equation such as the wave equation.
+
+## Definition
+
+At an interior maximum in space and time, the time derivative is non-negative and the second spatial derivative is non-positive.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Laplace equation and applies them to The parabolic maximum principle.

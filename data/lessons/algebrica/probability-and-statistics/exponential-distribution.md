@@ -1,3 +1,5 @@
+This lesson develops Exponential distribution in statistics. It brings together What is the exponential probability distribution, Key features and Expected value and variance of the exponential distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the exponential probability distribution
 
 The **exponential distribution** characterizes the time elapsed between random, independent events occurring at a constant average rate. It is often applied to model waiting times, such as the [interval](<../intervals/>) before the next customer arrives or a machine experiences a failure, providing a simple and intuitive way to describe processes governed by randomness and continuity over time. In formal terms, given a random variable \( X \) and a positive real parameter \( \lambda \), the exponential distribution is defined by the following probability density function:

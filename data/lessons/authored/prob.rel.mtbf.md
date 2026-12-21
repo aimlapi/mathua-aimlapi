@@ -2,6 +2,8 @@
 
 Mean time between failures is the expected operating time between consecutive failures of a repairable system.
 
+This lesson develops Mean time between failures in probability theory. It brings together Constant hazard, Repair and Distinction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Constant hazard
 
 For an exponential lifetime with rate \(\lambda\), the mean time between failures is \(1/\lambda\).
@@ -60,3 +62,11 @@ A=\frac{100}{104}\approx0.9615.
 ### Common mistake
 
 Mean time between failures is not the mean lifetime of a component. For a repairable system it includes the repair time, so it is the mean time to failure plus the mean time to repair. For a non-repairable component the corresponding quantity is the mean time to failure, with no repair term.
+
+## Definition
+
+Mean time between failures is the expected operating time between consecutive failures of a repairable system.
+
+## Related concepts
+
+This lesson builds on Reliability functions and applies them to Mean time between failures.

@@ -61,3 +61,7 @@ Solve $y'=xy$ with $y(0)=2$.
 ### Common mistake
 
 Losing the equilibrium $y\equiv0$ by dividing by $y$ without comment. It is a genuine solution whenever $g(0)=0$, and an initial condition $y(0)=0$ selects it.
+
+## Related concepts
+
+This lesson builds on What is a differential equation and U-substitution and provides the foundation for First-order linear ODEs, Euler's method, Solving an initial value problem and The logistic equation.

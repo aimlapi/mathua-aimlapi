@@ -2,6 +2,8 @@
 
 The beta function is a ratio of gamma values, and at positive integers it is a ratio of factorials.
 
+This lesson develops Euler integrals of the first kind in complex numbers. It brings together Definition, Integer values and Symmetry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(B(p,q)=\Gamma(p)\Gamma(q)/\Gamma(p+q)\) for positive real parts.
@@ -45,3 +47,7 @@ Compute $B(3,2)$ two ways.
 ### Common mistake
 
 Forgetting the normalising $\Gamma(p+q)$. The raw product $\Gamma(p)\Gamma(q)$ is not the Beta integral; for $p=3,q=2$ that product is 2, six times too large.
+
+## Related concepts
+
+This lesson builds on The gamma function at half-integers and applies them to Euler integrals of the first kind.

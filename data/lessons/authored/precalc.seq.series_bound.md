@@ -47,3 +47,11 @@ Bound the error of $\sum_{k=0}^{5}\left(\tfrac12\right)^k$ against the infinite 
 ### Common mistake
 
 Using the first omitted term alone as the bound (here $\frac{1}{64}$), which is too small by the factor $\frac{1}{1-r}=2$.
+
+## Definition
+
+A convergent series can be approximated by a partial sum, and the error is bounded by the size of the remaining tail.
+
+## Related concepts
+
+This lesson builds on Infinite geometric series convergence and sum and applies them to Bounds on series remainders.

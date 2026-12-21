@@ -41,3 +41,7 @@ for some \(c\), hence \(|\sin a-\sin b|\le|a-b|\).
 ### Common mistake
 
 The mean value theorem needs continuity on the closed interval and differentiability on the open interval. Applying it to \(f(x)=|x|\) on \([-1,1]\) fails: \(f\) is not differentiable at 0, and no \(c\) satisfies \(f'(c)=0\). Another error is to conclude \(f\) is constant from \(f'=0\) at a single point.
+
+## Related concepts
+
+This lesson builds on Mean value theorem (Lagrange) and applies them to Mean value theorem applications.

@@ -1,3 +1,5 @@
+This lesson develops Logarithmic inequalities in algebra. It brings together Introduction, Solve with the base in mind and Check the domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Logarithmic inequalities are inequalities that involve one or more [logarithmic](<../logarithms>) expressions, in which the unknown \(x\) appears either in the argument of the logarithm or, in some cases, in the base itself. Before tackling logarithmic inequalities, it is essential to have a solid understanding of logarithms, their fundamental properties, and the standard methods used to solve [logarithmic equations](<../logarithmic-inequalities/>), as these tools are crucial for approaching and resolving such inequalities correctly.
@@ -17,7 +19,7 @@ Moreover, for the inequality to be well defined, the following conditions must b
 \[\begin{cases} f(x) > 0\\\\[0.6em] g(x) > 0\\\\[0.6em] \end{cases} \]
 
 
-An inequality that contains a logarithmic expression in which the unknown variable does not appear in either the argument or the base of the logarithm is not a logarithmic inequality. In other words, an inequality such as: \[\log_3(9) - 3x > 0 \] is not a logarithmic inequality, since the logarithmic term is a constant. By contrast,  
+An inequality that contains a logarithmic expression in which the unknown variable does not appear in either the argument or the base of the logarithm is not a logarithmic inequality. In other words, an inequality such as: \[\log_3(9) - 3x > 0 \] is not a logarithmic inequality, since the logarithmic term is a constant. By contrast,
 \[\log_3(9x) - 3x > 0 \] is a logarithmic inequality, because the variable \(x\) appears inside the argument of the logarithm and directly affects its domain and behavior.
 
 ## How to solve logarithmic inequalities
@@ -53,13 +55,13 @@ We begin by determining the domain of the inequality. The arguments of the logar
 
 Using a graphical representation and considering the solution intervals of the [linear inequalities](<../linear-inequalities/>) in the previous system, we find that their intersection, which determines the domain of the logarithmic inequality, is precisely given by \(x > 1/2\).
 
-| \[-3\]| \[\frac{1}{2}\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-3\]| \[\frac{1}{2}\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 Therefore, the domain \(D\) of the original inequality is given by the following interval: \[\left(-\frac{1}{2}, +\infty\right) \]
 
 
@@ -84,13 +86,13 @@ We begin by determining the [domain](<../determining-the-domain-of-a-function/>)
 
 Using a graphical representation and considering the solution intervals of the linear inequalities in the previous system, we find that their intersection is given by \( -1 < x < 2\).
 
-| \[-1\]| \[2\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-1\]| \[2\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 Therefore, the domain \(D\) of the original inequality is given by the following interval: \[(-1, 2) \]
 
 
@@ -143,3 +145,11 @@ Solve $\log_2(x-1)<3$.
 ### Common mistake
 
 Forgetting the domain, which admits $x\le1$ where the logarithm is undefined.
+
+## Definition
+
+Logarithmic inequalities are inequalities that involve one or more [logarithmic](<../logarithms>) expressions, in which the unknown \(x\) appears either in the argument of the logarithm or, in some cases, in the base itself.
+
+## Related concepts
+
+This lesson builds on Properties of logarithms and Solve multi-step inequalities and applies them to Logarithmic inequalities.

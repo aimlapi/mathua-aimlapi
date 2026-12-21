@@ -41,3 +41,7 @@ Split every vertex $v\notin\{s,t\}$ into $v^-\to v^+$ with capacity 1, keep the 
 ### Common mistake
 
 using edge-disjoint paths where the theorem is about internally vertex-disjoint ones, which is strictly stronger.
+
+## Related concepts
+
+This lesson builds on Vertex and edge connectivity and provides the foundation for Max-flow min-cut and Edge-disjoint paths.

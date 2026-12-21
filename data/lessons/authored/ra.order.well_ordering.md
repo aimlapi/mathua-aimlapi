@@ -41,3 +41,15 @@ Well order $\mathbb{N}$ and note what changes for $\mathbb{Z}$.
 ### Counterexample
 
 The usual order on $\mathbb{R}$ is not a well order: $(0,1)$ has no least element, and neither does $\{1/n : n \ge 1\}$. This is not an accident of the ordering but a symptom of density, and any well order of $\mathbb{R}$ must therefore disagree with the usual order on every interval, which is why no explicit well order of $\mathbb{R}$ can be written down.
+
+## Definition
+
+The statement is equivalent to the axiom of choice, so it is a theorem about the reach of that axiom rather than a construction anyone performs by hand.
+
+### Common mistake
+
+A common mistake when working with The well-ordering theorem is to skip the step "Check every nonempty subset has a least element" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Zorn's lemma and applies them to The well-ordering theorem.

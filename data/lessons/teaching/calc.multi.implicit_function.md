@@ -40,3 +40,7 @@ The unit circle is $F(x,y)=x^2+y^2-1=0$.
 ### Common mistake
 
 Applying the formula at $(1,0)$, where $F_y=0$, is invalid: the circle is vertical there, the tangent has infinite slope, and no function $y=\phi(x)$ describes the curve in a neighbourhood of that point.
+
+## Related concepts
+
+This lesson builds on Implicit differentiation and applies them to The implicit function theorem.

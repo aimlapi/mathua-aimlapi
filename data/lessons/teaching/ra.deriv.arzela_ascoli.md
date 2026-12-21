@@ -1,5 +1,7 @@
 # The Arzela-Ascoli Theorem
 
+This lesson develops The Arzela-Ascoli theorem in real analysis. It brings together Equicontinuity, Uniform boundedness and The compactness conclusion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equicontinuity
 
 A family of functions is equicontinuous when one modulus of continuity works for every member of the family. For every positive epsilon there is a positive delta such that inputs within delta produce outputs within epsilon, uniformly over the family. This is stronger than continuity of each individual function.
@@ -43,3 +45,15 @@ Apply the theorem to $f_n(x) = x^n$ on $[0, 1/2]$.
 ### Counterexample
 
 Boundedness alone does not give a convergent subsequence. The functions $f_n(x) = \sin(nx)$ on $[0, 2\pi]$ are uniformly bounded by 1 but not equicontinuous: at $x = 0$ the derivative is $n$, so points $h$ and 0 with $h = \pi/(2n)$ have $|f_n(h) - f_n(0)| = 1$ regardless of how small $h$ is. No subsequence converges uniformly, and the equicontinuity hypothesis is exactly what fails.
+
+## Definition
+
+A family of functions is equicontinuous when one modulus of continuity works for every member of the family.
+
+### Common mistake
+
+A common mistake when working with The Arzela-Ascoli theorem is to skip the step "Explain the main idea of equicontinuity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform convergence, Compactness and Completeness and applies them to The Arzela-Ascoli theorem.

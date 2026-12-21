@@ -2,6 +2,8 @@
 
 The Krull dimension is the supremum of lengths of chains of prime ideals. It measures the algebraic size of a ring.
 
+This lesson develops Krull dimension in abstract algebra. It brings together Definition, Examples and Local rings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A chain of prime ideals has length equal to the number of strict inclusions, and the dimension is the supremum of those lengths.
@@ -45,3 +47,11 @@ Apply the theorem to $k[x,y]/(xy)$.
 ### Counterexample
 
 The theorem is false without Noetherianity. In the ring of algebraic integers of an infinite algebraic extension, an element can lie in a chain of primes of length greater than one despite generating a principal ideal, because the height of a prime over $(x)$ is not bounded by the number of generators. Krull's theorem is a genuine Noetherian phenomenon, and dropping the hypothesis removes the bound.
+
+### Common mistake
+
+A common mistake when working with Krull dimension is to skip the step "Build a chain" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Noetherian rings and Hilbert basis theorem and applies them to Krull dimension.

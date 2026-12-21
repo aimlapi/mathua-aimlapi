@@ -2,6 +2,8 @@
 
 A revenue problem multiplies price by quantity. A linear demand curve makes revenue a quadratic in price.
 
+This lesson develops Optimization: revenue in calc1. It brings together Demand and revenue, The revenue-maximizing price and Quantity and maximum revenue and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Demand and revenue
 
 Demand \(q=a-bp\) falls as price rises. Revenue is \(R=pq=p(a-bp)\).
@@ -59,3 +61,11 @@ The critical price is \(p=25\), giving \(q=50\) and \(R=1250\). At that price \(
 ### Common mistake
 
 Revenue is not maximised by the highest price: at \(p=49\) the revenue is only 98. It is also wrong to maximise \(q(p)\) instead of \(p\,q(p)\), which would push the price to zero.
+
+## Definition
+
+The revenue function is a downward parabola in \(p\).
+
+## Related concepts
+
+This lesson builds on Optimization problems and applies them to Optimization: revenue.

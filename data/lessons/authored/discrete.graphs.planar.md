@@ -49,3 +49,11 @@ Check the cube graph and then $K_{3,3}$.
 ### Common mistake
 
 Applying the bound with the wrong face count, or to a disconnected graph, breaks the argument: Euler's formula needs a connected drawing, and for $c$ components it reads $V-E+F=1+c$. A second mistake is concluding planarity from $E\le3V-6$, which is necessary but not sufficient.
+
+## Definition
+
+A graph is **planar** when it can be drawn in the plane with no edges crossing.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and Trees and spanning trees and provides the foundation for Kuratowski's theorem, Graph genus, Outerplanar graphs and Planar dual graphs.

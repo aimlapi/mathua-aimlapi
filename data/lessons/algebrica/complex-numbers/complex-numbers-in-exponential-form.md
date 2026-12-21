@@ -2,6 +2,8 @@
 
 ![Complex plane representation](/diagrams/algebrica/complex-plane.svg)
 
+This lesson develops Exponential form of complex numbers (Euler's formula) in complex numbers. It brings together Introduction, Properties of the exponential form and Roots in exponential form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 While the algebraic form \( z = a + bi \) is the most familiar representation of complex numbers, an alternative and often more powerful way to express them is through their exponential form:

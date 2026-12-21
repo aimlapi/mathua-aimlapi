@@ -39,3 +39,7 @@ Drawing two labels independently, the probability they agree is $\sum_kp_k^2$, s
 ### Common mistake
 
 using Gini impurity and information gain interchangeably; they rank splits similarly but not identically, and the values are on different scales.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and Train/validation split and cross-validation and provides the foundation for Bagging and random forests.

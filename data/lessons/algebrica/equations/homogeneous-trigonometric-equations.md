@@ -1,3 +1,5 @@
+This lesson develops Homogeneous trigonometric equations in trigonometry. It brings together What are homogeneous trigonometric equations, Homogeneous trigonometric equations and Homogeneous trigonometric equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are homogeneous trigonometric equations
 
 Homogeneous trigonometric equations are [equations](<../equations>) in which all terms involve trigonometric functions, such as [sine and cosine](<../sine-and-cosine>), [raised](<../powers>) to the same degree. A first-degree homogeneous trigonometric equation is generally represented by the form:
@@ -107,3 +109,15 @@ Solve $\sin^2\theta - 3\sin\theta\cos\theta + 2\cos^2\theta = 0$.
 ### Counterexample
 
 Dividing by $\cos^2\theta$ silently discards the case $\cos\theta = 0$, and that case can be a solution. For the equation $\sin^2\theta - \cos^2\theta = 0$ the division gives $\tan^2\theta = 1$, missing nothing because the equation is not satisfied at $\cos\theta = 0$; but for $\sin\theta\cos\theta = 0$ the division would lose every $\theta = \pi/2 + k\pi$. The excluded case must be checked, not assumed away.
+
+## Definition
+
+Homogeneous trigonometric equations are [equations](<../equations>) in which all terms involve trigonometric functions, such as [sine and cosine](<../sine-and-cosine>), [raised](<../powers>) to the same degree.
+
+### Common mistake
+
+A common mistake when working with Homogeneous trigonometric equations is to skip the step "Check every term shares degree n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and applies them to Homogeneous trigonometric equations.

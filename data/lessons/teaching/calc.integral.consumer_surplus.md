@@ -2,6 +2,8 @@
 
 **Consumer surplus:** the area between the demand curve and the market price, the total benefit to buyers beyond what they pay.
 
+This lesson develops Consumer surplus in calc2. It brings together Reading the area, A linear demand example and Producer surplus and welfare and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reading the area
 
 Demand says how much buyers would take at each price. At the market price the quantity sold is the point where the demand curve reaches that price. Buyers would have paid more for every unit to the left of that quantity, so the area between the demand curve and the price line up to the quantity sold measures their gain, called the consumer surplus. It is the integral of the demand curve from zero to the quantity sold, minus the rectangle of the price times that quantity.
@@ -25,3 +27,11 @@ which converges to
 $$CS=\int_0^{q^*}\big(D(q)-p^*\big)\,dq=\int_0^{q^*}D(q)\,dq-p^*q^*.$$
 
 The surplus is the area between the demand curve and the horizontal price line. For a linear demand $D(q)=a-bq$, the integral is $aq^*-bq^{*2}/2$, and subtracting $p^*q^*=(a-bq^*)q^*$ leaves $bq^{*2}/2$, the triangle above the price. Producer surplus is the mirror computation between the price line and the supply curve. Both are applications of the area-between-curves formula, with price as the height and quantity as the horizontal coordinate.
+
+### Common mistake
+
+A common mistake when working with Consumer surplus is to skip the step "Find the quantity where demand equals price" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area between two curves and applies them to Consumer surplus.

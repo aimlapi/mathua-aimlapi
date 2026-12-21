@@ -2,6 +2,8 @@
 
 **Noetherian ring:** Every ascending chain of ideals stabilizes, equivalently, every ideal is finitely generated. Noetherian means ideal theory stays finite: no infinite strictly-growing towers.
 
+This lesson develops Noetherian rings and Hilbert basis theorem in abstract algebra. It brings together Worked: the failing chain in k[x_1, x_2, ...], Worked: (6, 10) = (2) in Z and Hilbert basis and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: the failing chain in k[x_1, x_2, ...]
 
 Build $(x_1) \subset (x_1, x_2) \subset (x_1, x_2, x_3) \subset \cdots$:
@@ -49,3 +51,11 @@ Show $\mathbb{Z}$ is Noetherian.
 ### Counterexample
 
 Polynomial rings in infinitely many variables are not Noetherian, which is why finiteness of the generating set matters. In $k[x_1, x_2, \ldots]$ the ideal $(x_1, x_2, \ldots)$ is not finitely generated: any finite set of generators involves only finitely many variables, so a later variable is missing from the generated ideal. The chain $(x_1) \subsetneq (x_1,x_2) \subsetneq \cdots$ never stabilises.
+
+### Common mistake
+
+A common mistake when working with Noetherian rings and Hilbert basis theorem is to skip the step "Add one fresh variable per step" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Localization of rings and provides the foundation for Dedekind domains, Krull dimension and Artinian rings.

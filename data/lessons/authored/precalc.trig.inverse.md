@@ -2,6 +2,8 @@
 
 Inverse trigonometric functions return an angle for a given ratio. Each has a restricted range so that it is one-to-one.
 
+This lesson develops Inverse trigonometric functions in precalculus. It brings together Principal ranges, Composition and Solving equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Principal ranges
 
 Arcsine returns angles from minus pi over two to pi over two, arccosine from zero to pi and arctangent from minus pi over two to pi over two.
@@ -43,3 +45,11 @@ Evaluate $\arccos\left(-\frac12\right)$ and $\arcsin\left(\sin\frac{5\pi}{6}\rig
 ### Common mistake
 
 Concluding $\arcsin\left(\sin\frac{5\pi}{6}\right)=\frac{5\pi}{6}$. That value is outside the range of arcsine; the answer must lie in $\left[-\frac{\pi}{2},\frac{\pi}{2}\right]$, and it is $\frac{\pi}{6}$.
+
+## Definition
+
+Each has a restricted range so that it is one-to-one.
+
+## Related concepts
+
+This lesson builds on The unit circle and Inverse functions and applies them to Inverse trigonometric functions.

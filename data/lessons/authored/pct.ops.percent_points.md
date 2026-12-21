@@ -37,3 +37,15 @@ A rate rises from 4% to 5%. Describe the change both ways.
 ### Common mistake
 
 Calling a change from 4% to 5% "a 1% increase" mixes the units. It is one percentage point, and the relative increase is 25%; the word percent in the wrong place understates the change by a factor of twenty-five. Name the unit explicitly.
+
+## Definition
+
+A percentage point is the unit of the difference between two percentages, while a percent is a relative change.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Percentage as parts per hundred and applies them to Percentage points.

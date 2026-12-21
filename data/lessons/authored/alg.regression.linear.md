@@ -2,6 +2,8 @@
 
 A least-squares line summarizes a set of points by minimizing the sum of squared vertical distances from the points to the line.
 
+This lesson develops Least-squares regression line in algebra. It brings together The least-squares line, The intercept and the mean point and Using the line and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The least-squares line
 
 The line has the form \(\hat y=mx+b\). The slope measures the predicted change in \(y\) for a one-unit increase in \(x\).
@@ -46,3 +48,11 @@ Fit $(1,2)$, $(2,3)$, $(3,5)$.
 ### Common mistake
 
 Averaging the pairwise slopes of consecutive points; that fits a different line unless the data are exactly linear.
+
+## Definition
+
+The least-squares slope is not simply the slope between the first and last points.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Exponential regression, Quadratic regression, Power regression and Logarithmic regression.

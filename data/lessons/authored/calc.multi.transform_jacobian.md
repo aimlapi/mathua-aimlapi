@@ -1,5 +1,7 @@
 # The Jacobian of a linear change of variables
 
+This lesson develops The Jacobian of a linear change of variables in calc3. It brings together The determinant, Area scaling and Composition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The determinant
 
 A linear change of variables \(x = au + bv\), \(y = cu + dv\) has a constant matrix of partials, and its determinant
@@ -46,3 +48,11 @@ $$\text{area}=\iint_S |J|\,du\,dv=\tfrac12\cdot 1=\tfrac12.$$
 ### Common mistake
 
 Forgetting the absolute value. With $J=-\tfrac12$ the signed factor is negative; the area is $\int |J|$, never $\int J$, which would give a negative area.
+
+## Definition
+
+is the factor by which the transformation multiplies every area.
+
+## Related concepts
+
+This lesson builds on The Jacobian as a change of measure and provides the foundation for Volume elements in cylindrical and spherical coordinates and Surface measure.

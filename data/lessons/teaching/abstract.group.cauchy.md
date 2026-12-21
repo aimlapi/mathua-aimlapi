@@ -51,3 +51,15 @@ Use Cauchy to show a group of order 6 has elements of orders 2 and 3.
 ### Counterexample
 
 Cauchy's theorem is special to primes. A divisor of $|G|$ that is composite need not be realised: $A_4$ has order 12 and no element of order 6, even though 6 divides 12. A hypothetical element of order 6 would be a 6-cycle, which is odd, so it cannot lie in $A_4$; the prime case survives because the proof uses only the cyclic action of $C_p$.
+
+## Definition
+
+Cauchy's theorem for groups is part of the abstract algebra curriculum.
+
+### Common mistake
+
+A common mistake when working with Cauchy's theorem for groups is to skip the step "Explain the theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lagrange's theorem and Cyclic groups and applies them to Cauchy's theorem for groups.

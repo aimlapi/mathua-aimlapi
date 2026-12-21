@@ -362,7 +362,7 @@ Which is the better buy, the liquid or the powder detergent?
 
 #### Solution
 
-To compare the prices, we first find the unit price for each type of detergent.  
+To compare the prices, we first find the unit price for each type of detergent.
 
 |  |  |  |
 |----|----|----|
@@ -454,3 +454,11 @@ A car travels 240 km in 3 hours. Find the rate and its unit.
 ### Common mistake
 
 A rate's unit is the quotient, and inverting the division changes it. Computing 3/240 gives 0.0125 h/km, a valid but different rate. Decide which quantity is per which before dividing.
+
+## Definition
+
+The word per signals the division, and the unit of the rate is the quotient of the two units.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and provides the foundation for Rate word problems, Scale drawings and maps, Compare unit prices to find the better buy and Convert customary units.

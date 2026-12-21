@@ -39,3 +39,11 @@ For linear maps the objective is $\|x-DEx\|^2$, minimised over all rank-$k$ fact
 ### Common mistake
 
 adding nonlinearities and still expecting the latent space to be interpretable like PCA; the nonlinear map has no orthogonality guarantee.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on Backpropagation in neural networks and applies them to Autoencoders.

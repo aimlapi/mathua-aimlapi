@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Aligning the tens partial product under the ones, which shifts it one place too far left.
+
+## Definition
+
+A three-digit by two-digit product is three partial products, each shifted by its place.
+
+## Related concepts
+
+This lesson builds on Multiply two two-digit numbers and applies them to Multiplying a three-digit number by a two-digit number.

@@ -2,6 +2,8 @@
 
 The wedge product combines vectors into alternating multivectors. A wedge of k vectors is nonzero exactly when they are linearly independent.
 
+This lesson develops Wedge products of vectors in linear algebra. It brings together Construction, Independence and Grading and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 The wedge product is bilinear and alternating. In coordinates the components of a wedge are the minors of the matrix whose columns are the vectors.
@@ -45,3 +47,11 @@ In $\mathbb R^2$ compute $(\alpha\wedge\beta)(e_1,e_2)$ with $\alpha=dx$, $\beta
 ### Common mistake
 
 Forgetting the sign when exchanging forms of odd degree, which produces the wrong sign in volume and determinant formulas.
+
+## Definition
+
+A wedge of k vectors is nonzero exactly when they are linearly independent.
+
+## Related concepts
+
+This lesson builds on Exterior squares and provides the foundation for Alternating multilinear forms.

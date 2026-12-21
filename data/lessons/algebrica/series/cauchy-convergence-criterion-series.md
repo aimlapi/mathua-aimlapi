@@ -1,5 +1,7 @@
 # Cauchy's Convergence Criterion
 
+This lesson develops Cauchy's convergence criterion for series in real analysis. It brings together Introduction, Cauchy’s convergence criterion and Glossary and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 **Cauchy’s criterion** is a useful tool for proving that a [series](<../series>) converges without needing to know its sum. Rather than computing the exact value of the series, the criterion checks whether the partial sums eventually become arbitrarily close to one another. If this condition holds, we can conclude that the series converges even if the actual [limit](<../limits>) remains unknown.
@@ -146,3 +148,15 @@ Use the criterion to show $\sum_{n \ge 1} 2^{-n}$ converges without summing it.
 ### Counterexample
 
 The criterion cannot be weakened to "the terms tend to zero". For the harmonic series $a_n = 1/n$ the blocks satisfy $\sum_{k=n+1}^{2n} 1/k \ge n \cdot \frac{1}{2n} = \frac12$, so with $\varepsilon = 1/2$ no $N$ works however large. The terms do tend to zero, which is why the individual-term test is necessary but not sufficient; the Cauchy criterion is what detects the divergence, and it does so by measuring a block rather than a single term.
+
+## Definition
+
+**Cauchy’s criterion** is a useful tool for proving that a [series](<../series>) converges without needing to know its sum.
+
+### Common mistake
+
+A common mistake when working with Cauchy's convergence criterion for series is to skip the step "Bound tail sums |sum_{k=n}^m a_k| < eps" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for The Cauchy criterion for series.

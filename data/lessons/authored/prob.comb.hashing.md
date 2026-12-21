@@ -2,6 +2,8 @@
 
 Hashing maps keys to buckets. Collisions are unavoidable, and their number is an occupancy problem in disguise.
 
+This lesson develops Hashing collisions in probability theory. It brings together Expected collisions, Load factor and Universal hashing and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Expected collisions
 
 With \(m\) keys and \(n\) buckets, the expected number of colliding pairs is \(\binom{m}{2}/n\).
@@ -65,3 +67,11 @@ A universal family does not prevent collisions. It guarantees that each pair
 collides with probability at most \(1/n\), which bounds the average bucket length,
 not the worst case. Two particular keys may still collide with certainty, and some
 bucket may be long; universality controls expectation.
+
+## Definition
+
+Collisions are unavoidable, and their number is an occupancy problem in disguise.
+
+## Related concepts
+
+This lesson builds on Occupancy problems and applies them to Hashing collisions.

@@ -1,5 +1,7 @@
 # The Wronskian
 
+This lesson develops The Wronskian in differential equations. It brings together A determinant that tests independence, The two powers case and A non-zero value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A determinant that tests independence
 
 The Wronskian of two functions is the determinant of the matrix of the functions and their derivatives. It is non-zero at a point exactly when the two are independent there, so a single number answers a question about independence.
@@ -45,3 +47,11 @@ For $y''+y=0$ take $y_1=\cos t$, $y_2=\sin t$.
 ### Common mistake
 
 Concluding dependence from $W(t_1)=0$ at a single point. Abel's identity shows that for solutions of a linear homogeneous equation a single zero forces $W\equiv0$, but for arbitrary functions a pointwise zero proves nothing.
+
+## Definition
+
+The Wronskian of two functions is the determinant of the matrix of the functions and their derivatives.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and applies them to The Wronskian.

@@ -58,3 +58,7 @@ Compute $2P$ on $E:y^2=x^3-2$ for $P=(3,5)$.
 ### Common mistake
 
 Treating $E(\mathbb Q)$ as finite or as a free abelian group with no torsion. Curves such as $y^2=x^3-x$ have rank 0 and torsion $\mathbb Z/2\times\mathbb Z/2$ from $(0,0),(1,0),(-1,0)$, so rank and torsion are separate invariants.
+
+## Related concepts
+
+This lesson builds on Dirichlet's theorem on arithmetic progressions and provides the foundation for Elliptic curve cryptography and Mordell equations.

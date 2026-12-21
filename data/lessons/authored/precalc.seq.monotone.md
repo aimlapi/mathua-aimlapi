@@ -2,6 +2,8 @@
 
 A monotone sequence always moves in one direction. A bounded monotone sequence converges, which is the main reason monotonicity matters.
 
+This lesson develops Monotonicity of sequences in precalculus. It brings together Increasing and decreasing, Boundedness and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Increasing and decreasing
 
 Compare consecutive terms. If every term is at least the one before, the sequence is increasing; if at most, it is decreasing.
@@ -47,3 +49,11 @@ so the sequence is strictly increasing.
 ### Common mistake
 
 Declaring convergence from the first few terms. The sequence $a_n = \sin(n)$ sampled at $n = 1, 2, 3$ looks orderly yet does not converge; and $a_n = n$ has $a_{n+1} > a_n$ but no upper bound, so monotonicity alone proves nothing. Both hypotheses, monotone and bounded, are needed.
+
+## Definition
+
+A bounded monotone sequence converges, which is the main reason monotonicity matters.
+
+## Related concepts
+
+This lesson builds on Explicit formulas for sequences and applies them to Monotonicity of sequences.

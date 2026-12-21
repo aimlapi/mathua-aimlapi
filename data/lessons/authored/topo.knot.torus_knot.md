@@ -66,3 +66,15 @@ $\min\{2\cdot 2, 3\cdot 1\} = 3$, the trefoil.
 $T(2,2)$ is not a knot at all: with $p = q = 2$ the two strands of the 2-braid $\sigma_1^2$ are
 parallel circles, so the closure is a two-component link, the Hopf link. The coprime hypothesis is
 what makes the closure one component, and dropping it changes the object rather than its genus.
+
+## Definition
+
+The crossing number is \(pq - \max(p,q)\).
+
+### Common mistake
+
+A common mistake when working with Torus knots is to skip the step "Read the two winding numbers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and applies them to Torus knots.

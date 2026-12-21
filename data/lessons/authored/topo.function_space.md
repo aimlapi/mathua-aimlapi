@@ -53,3 +53,15 @@ Let $X = [0,1]$, $Y = \mathbb{R}$, $Z = [0,1]$, and consider a continuous $f : [
 ### Counterexample
 
 Local compactness of $Y$ cannot be dropped. Take $Y = \mathbb{Q}$ and $X = \{*\}$, $Z = \mathbb{Q}$. Then $C(X,\mathbb{Q}) \cong \mathbb{Q}$ and the exponential map would say $C(\mathbb{Q},\mathbb{Q}) \cong C(\mathbb{Q}, C(\{*\},\mathbb{Q})) \cong C(\mathbb{Q},\mathbb{Q})$, which is fine, but the evaluation map $e : C(\mathbb{Q},\mathbb{Q}) \times \mathbb{Q} \to \mathbb{Q}$ fails to be continuous: the identity function in the first factor paired with a sequence of rationals converging to an irrational has no continuous control, since $C(\mathbb{Q},\mathbb{Q})$ with the compact-open topology is not locally compact and the neighbourhood argument above breaks.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with The compact-open topology is to skip the step "State the relation behind the compact-open topology" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity in topological spaces and applies them to The compact-open topology.

@@ -1,5 +1,7 @@
 # Continuity of Functions of Several Variables
 
+This lesson develops Continuity of functions of several variables in calc3. It brings together Continuity at a Point, Paths and Limits and Continuous Functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Continuity at a Point
 
 A function of two variables is continuous at a point when its limit there equals its value there. The definition is the same as in one variable, but the limit must agree along every path that approaches the point. Checking only the \(x\)-axis and the \(y\)-axis is not enough, because a function can behave differently along a diagonal or a curve.
@@ -43,3 +45,11 @@ Let $f(x,y)=\dfrac{x^2y}{x^2+y^2}$ for $(x,y)\neq(0,0)$ and $f(0,0)=0$.
 ### Common mistake
 
 Assuming that identical limits along the axes and along $y=x$ prove continuity. Those three paths are evidence only; a proof needs a bound or the sequential criterion, and $g(x,y)=xy/(x^2+y^2)$ shows why, since it equals 0 on both axes yet $\tfrac12$ on $y=x$.
+
+## Definition
+
+A function of two variables is continuous at a point when its limit there equals its value there.
+
+## Related concepts
+
+This lesson builds on Functions of several variables and Continuity and types of discontinuity and applies them to Continuity of functions of several variables.

@@ -69,3 +69,11 @@ The minimax rule need not be a pure action. Here action 1 has worst-case risk
 1 and action 2 has worst-case risk 2, while the mixture \(q=2/3\) lowers the
 worst-case risk to \(2/3\). Randomisation is what equalises the risk across states,
 and a search restricted to pure actions misses the minimax value.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Bayes risk and applies them to Minimax decision rules.

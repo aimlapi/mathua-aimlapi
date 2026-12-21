@@ -25,3 +25,11 @@ Take \(25\%\) of \(\frac{3}{4}\). Write the rate as \(\frac{25}{100} = \frac{1}{
 ### Common mistake
 
 \(25\%\) of \(\frac{3}{4}\) is \(\frac{3}{16}\), not \(\frac{75}{4}\): the rate is \(\frac{25}{100}\), so the division by 100 is part of the multiplication. Dropping that division is the usual slip, and it makes the answer a hundred times too large.
+
+## Definition
+
+A percentage of a fraction is the product of the percentage rate and the fraction.
+
+## Related concepts
+
+This lesson builds on A fraction of a whole number and Find X percent of a number and applies them to A percentage of a fraction.

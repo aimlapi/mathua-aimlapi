@@ -2,6 +2,8 @@
 
 A root of multiplicity k accounts for k factors, and the multiplicities sum to the degree.
 
+This lesson develops Roots and multiplicity in complex numbers. It brings together Multiplicity, Distinct roots and Degree count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Multiplicity
 
 The multiplicity is the largest \(k\) such that \((z-r)^{k}\) divides the polynomial.
@@ -47,3 +49,11 @@ Find the multiplicity of $w = 1$ as a root of $p(z) = z^4 - 2z^3 + 2z - 1$.
 ### Common mistake
 
 Testing only $p(w) = 0$ and $p'(w) = 0$ and concluding multiplicity two. Here $p''$ also vanishes, so the multiplicity is three; the test must continue until a nonzero derivative.
+
+## Definition
+
+The multiplicity is the largest \(k\) such that \((z-r)^{k}\) divides the polynomial.
+
+## Related concepts
+
+This lesson builds on The fundamental theorem for complex polynomials and applies them to Roots and multiplicity.

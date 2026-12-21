@@ -115,3 +115,7 @@ Between any two rationals there is an irrational and between any two irrationals
 ### Common mistake
 
 concluding continuity from the fact that both rationals and irrationals are dense; density is exactly what destroys continuity.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and applies them to Dirichlet function and pathological functions.

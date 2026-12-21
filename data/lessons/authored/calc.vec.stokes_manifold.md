@@ -2,6 +2,8 @@
 
 Stokes' theorem on manifolds says the integral of an exact form over a region equals the integral over its boundary.
 
+This lesson develops Stokes' theorem on manifolds in calc3. It brings together The boundary operator, The general statement and A worked boundary integral and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The boundary operator
 
 The boundary of a region is a manifold of one lower dimension, which inherits an orientation.
@@ -55,3 +57,11 @@ Let $M$ be the upper unit hemisphere $x^2 + y^2 + z^2 = 1$, $z \ge 0$, oriented 
 ### Common mistake
 
 Measuring a 3-form on a 2-dimensional surface. On a surface there is no nonzero 3-form, so an expression such as $3\,dx\wedge dy\wedge dz$ cannot be the $d\omega$ of a form restricted to it; the correct $d\omega$ has degree one less than the dimension of $M$.
+
+## Definition
+
+The boundary of a region is a manifold of one lower dimension, which inherits an orientation.
+
+## Related concepts
+
+This lesson builds on Integrating differential forms and Generalized Stokes' theorem and provides the foundation for The de Rham cohomology.

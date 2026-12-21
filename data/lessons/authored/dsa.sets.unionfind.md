@@ -33,3 +33,7 @@ Path compression makes each `find` reset the parent pointers along the path to t
 ### Common mistake
 
 Path compression alone, without union by rank, does not give the inverse-Ackermann bound; a bad union order can build a chain first. The two optimisations are usually stated together because each one alone leaves a worse bound or a worse constant.
+
+## Related concepts
+
+This lesson builds on Cost models and asymptotic notation and Disjoint-set union and provides the foundation for Kruskal's and Prim's minimum spanning trees.

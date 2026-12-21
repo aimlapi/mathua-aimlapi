@@ -1,3 +1,5 @@
+This lesson develops Asymptotes of functions in calc1. It brings together Horizontal asymptotes, Vertical asymptotes and Oblique asymptotes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Horizontal asymptotes
 
 Asymptotes are a fundamental concept in mathematical analysis. They are [lines](<../lines>) that a [function](<../functions>) approaches indefinitely without ever reaching, which helps to characterise the function’s behaviour, particularly near infinity or at points of discontinuity. Asymptotes play a fundamental role in the [analysis of functions](<../analyzing-the-graphs-of-functions/>), as their definition inherently relies on the concept of [limits](<../limits/>).
@@ -109,12 +111,12 @@ Therefore, the equation of the oblique asymptote is given by:
 
 ## Summary
 
-|   
----|---  
-Horizontal| \[\lim_{x \to \pm\infty} f(x) = L \]  
-Vertical| \[\lim_{x \to x_0^\pm} f(x) = \pm\infty \]  
-Oblique| \[\lim_{x \to \pm\infty} [f(x) - (px+q)] = 0 \]  
-  
+|
+---|---
+Horizontal| \[\lim_{x \to \pm\infty} f(x) = L \]
+Vertical| \[\lim_{x \to x_0^\pm} f(x) = \pm\infty \]
+Oblique| \[\lim_{x \to \pm\infty} [f(x) - (px+q)] = 0 \]
+
 ## Key properties of asymptotes
 
 Asymptotes come in different forms and follow specific rules that are worth keeping in mind. Some of these properties are immediately intuitive, while others become clear only after working through a few examples. The following points summarize the most important facts about asymptotes and how they relate to a function’s behavior.
@@ -141,3 +143,7 @@ If the displayed limit is zero, then the vertical distance between the graph and
 ### Common mistake
 
 An asymptote is a statement about the tail or about a blow-up, not a line the graph may not cross. The curve \(y=\sin x/x\) crosses its horizontal asymptote \(y=0\) infinitely often, and \(y=x+\sin x/x\) crosses its oblique asymptote repeatedly. A second error is to call \(x=a\) a vertical asymptote when \(f\) merely has a removable hole there: \(x=1\) is not an asymptote of \((x^2-1)/(x-1)\), because the function tends to 2, not to infinity.
+
+## Related concepts
+
+This lesson builds on Limits at infinity and provides the foundation for Curve sketching with derivatives and asymptotes and Infinite limits and vertical asymptotes.

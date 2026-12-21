@@ -2,6 +2,8 @@
 
 Fourier analysis on a finite group expands functions in matrix coefficients of irreducible representations. For abelian groups it reduces to characters.
 
+This lesson develops Fourier analysis on finite groups in abstract algebra. It brings together Expansion, Abelian case and Inversion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Expansion
 
 A function on a finite group is a linear combination of matrix coefficients of its irreducibles.
@@ -45,3 +47,15 @@ Compute the Fourier transform of the delta function at 0 on $\mathbb{Z}_n$.
 ### Counterexample
 
 The theory requires commutativity, and nonabelian groups need matrix-valued Fourier coefficients. For $S_3$ the characters do not separate the elements, since the transpositions all have the same character values, and a function supported on one transposition cannot be recovered from scalar character sums. The nonabelian transform uses the irreducible representations as matrix coefficients, with dimension-squared weights.
+
+## Definition
+
+A function on a finite group is a linear combination of matrix coefficients of its irreducibles.
+
+### Common mistake
+
+A common mistake when working with Fourier analysis on finite groups is to skip the step "Choose coefficients" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Characters of group representations and applies them to Fourier analysis on finite groups.

@@ -2,6 +2,8 @@
 
 A Householder reflection mirrors a vector across the hyperplane perpendicular to a chosen direction. It is orthogonal, symmetric and has determinant minus 1.
 
+This lesson develops Householder reflections in linear algebra. It brings together Reflection formula, Determinant and Symmetry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reflection formula
 
 The Householder matrix is the identity minus 2 v v transpose divided by v transpose v. Applying it to x reflects x across the hyperplane perpendicular to v. The formula preserves lengths and angles.
@@ -41,3 +43,11 @@ Reflect $x=(3,4)$ onto the first axis.
 ### Common mistake
 
 Forgetting the factor 2 or using $v=x+\|x\|e_1$ without adjusting the sign for numerical stability; the two choices differ by a sign and the safer one avoids cancellation when $x_1>0$.
+
+## Definition
+
+It is orthogonal, symmetric and has determinant minus 1.
+
+## Related concepts
+
+This lesson builds on Projection onto a subspace and provides the foundation for QR decomposition.

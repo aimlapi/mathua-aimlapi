@@ -2,6 +2,8 @@
 
 A Mordell equation writes y squared as x cubed plus a constant. It defines an elliptic curve, and its integer points are finite by Siegel's theorem.
 
+This lesson develops Mordell equations in number theory. It brings together The curve, The discriminant and Integral points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The curve
 
 The equation y squared equals x cubed plus k is an elliptic curve when the right side has distinct roots. The constant k controls the shape and the discriminant.
@@ -37,3 +39,11 @@ $x=3$: $27-2=25=5^2$, so $(3,5)$ and $(3,-5)$ are solutions. Test neighbours: $x
 ### Common mistake
 
 Assuming a finite solution set comes from a bound rather than from arithmetic in a ring of integers. Uniqueness of factorisation in $\mathbb Z[\sqrt{-2}]$ is the whole content; without it the same manipulation proves nothing.
+
+## Definition
+
+It defines an elliptic curve, and its integer points are finite by Siegel's theorem.
+
+## Related concepts
+
+This lesson builds on Elliptic curves and BSD and applies them to Mordell equations.

@@ -37,3 +37,11 @@ If there were only finitely many primes, Euclid's construction applied to the co
 Written out, suppose the primes are exactly $p_1,\dots,p_k$, and let $N=p_1\cdots p_k+1$. Every prime divides the product, so none divides $N$, yet $N>1$ has a prime divisor. The divisor is a prime that is not one of the $p_i$, contradicting the assumption that the list was complete. The hypothesis is therefore false, which is the theorem.
 
 Two neighbouring facts are worth separating from this one. The argument gives no bound on the smallest prime outside a given list, and in fact the first prime larger than $p_k$ can be much smaller than $N$. And the sum of the reciprocals of the primes diverges, which is a stronger statement than infinitude: it says the primes are dense enough that their reciprocals accumulate, not merely that there are unboundedly many of them. Euclid's proof does not reach that conclusion, and Euler's proof, which does, is a different argument about products over primes.
+
+### Common mistake
+
+A common mistake when working with Infinitude of primes is to skip the step "Multiply the listed primes together" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for Prime number theorem, Prime gaps and the next prime, Bertrand's postulate and Mersenne numbers and primes.

@@ -2,6 +2,8 @@
 
 The closed graph theorem gives continuity from a closedness condition on the graph. It applies to operators between Banach spaces.
 
+This lesson develops The closed graph theorem in real analysis. It brings together Closed graphs, Continuity from closedness and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Closed graphs
 
 The graph of \(T\) is the set of pairs \((x, Tx)\). It is closed when \(x_n \to x\) and \(T x_n \to y\) together force \(y = Tx\). For a bounded operator the graph is closed, since continuity gives \(T x_n \to Tx\).
@@ -41,3 +43,15 @@ Show that a linear $T : \mathbb{R}^2 \to \mathbb{R}^2$ with closed graph is boun
 ### Counterexample
 
 Completeness of the domain cannot be dropped. Take $X = C^1[0,1]$ with the supremum norm, which is incomplete, and $T = d/dt$. Its graph is closed: if $f_n \to f$ uniformly and $f_n' \to g$ uniformly, then $f$ is differentiable with $f' = g$. Yet $T$ is unbounded, since $\|t^n\|_\infty = 1$ while $\|(t^n)'\|_\infty = n$. Closed graph does not imply continuity without completeness.
+
+## Definition
+
+The graph of \(T\) is the set of pairs \((x, Tx)\).
+
+### Common mistake
+
+A common mistake when working with The closed graph theorem is to skip the step "Define the graph of an operator" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Banach spaces and applies them to The closed graph theorem.

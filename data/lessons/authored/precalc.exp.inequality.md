@@ -47,3 +47,11 @@ Dividing through by a power with base below 1 and keeping the inequality directi
 ## Theorem (a sum of exponentials compares by its dominant term)
 
 For $a>b>0$ and $x\to+\infty$, $a^{x}+b^{x}$ lies between $a^{x}$ and $2a^{x}$, so it is asymptotic to $a^{x}$; as $x\to-\infty$ it is asymptotic to $b^{x}$.
+
+## Definition
+
+An exponential inequality compares powers and is solved by matching bases or taking logarithms.
+
+## Related concepts
+
+This lesson builds on Solving exponential equations and Solving logarithmic equations and applies them to Exponential inequalities.

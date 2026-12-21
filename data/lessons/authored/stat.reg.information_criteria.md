@@ -2,6 +2,8 @@
 
 Information criteria compare models by balancing fit against complexity.
 
+This lesson develops Information criteria for model selection in statistics. It brings together Compute AIC, Compute BIC and Compare two models and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Compute AIC
 
 AIC is twice the negative log-likelihood plus twice the number of parameters. A smaller AIC is better. The penalty discourages an unnecessarily large model.
@@ -43,3 +45,15 @@ $$BIC = -2\log L + k\ln n.$$
 With a penalty that grows with the sample, BIC is consistent for choosing the true model when it is among the candidates. AIC tends to do better at prediction when no candidate is exactly true.
 
 Both are relative: constants that are common to the compared models cancel, and the response and the observations must be identical. Comparing AIC across different transformations of $y$ is meaningless unless the likelihood is adjusted for the Jacobian.
+
+## Definition
+
+AIC is twice the negative log-likelihood plus twice the number of parameters.
+
+### Common mistake
+
+A common mistake when working with Information criteria for model selection is to skip the step "State the governing relation for information criteria for model selection" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Multiple regression and The coefficient of determination and applies them to Information criteria for model selection.

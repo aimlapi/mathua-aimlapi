@@ -2,6 +2,8 @@
 
 Sample complexity counts the samples needed to reach a target accuracy. It separates the statistical cost from the computational one.
 
+This lesson develops Sample complexity in optimization. It brings together The convex rate, The batch trade and The nonconvex rate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The convex rate
 
 For a strongly convex objective with bounded variance the sample cost to reach an accuracy is proportional to one over the accuracy. The constant holds the condition number and the variance.
@@ -41,3 +43,11 @@ Statistical and optimisation error add: total error is bounded by a term in \(1/
 ### Common mistake
 
 Scaling the sample size with the dimension blindly. The dependence is through the variance and curvature, and benign directions cost almost nothing.
+
+## Definition
+
+For a strongly convex objective with bounded variance the sample cost to reach an accuracy is proportional to one over the accuracy.
+
+## Related concepts
+
+This lesson builds on Gradient noise and applies them to Sample complexity.

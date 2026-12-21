@@ -1,5 +1,7 @@
 # Power of a point
 
+This lesson develops Power of a point in geometry. It brings together Intersecting chords, Tangent and secant and Two secants and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Intersecting chords
 
 The power of a point is a product built from the distances along chords, secants or tangents through one point. If two chords cross inside a circle, the products of their segments are equal. When one chord is split into 3 and 8 and the other into 4 and x, the equation is 3 x 8 = 4x. The missing segment is 24 / 4 = 6. The two products are equal because both measure the same power of the intersection point.
@@ -23,3 +25,19 @@ Every such line gives a constant product by the secant and tangent theorems, and
 ## Worked example
 
 Find the power of a point 5 from the centre of a circle of radius 3. **Step 1.** d² − r² = 25 − 9. **Step 2.** That is 16. **Step 3.** A secant through the point has segments whose product is 16. **Answer.** 16. **Check.** The tangent length is √16 = 4, and 4² = 16, matching.
+
+## Definition
+
+The power of a point is a product built from the distances along chords, secants or tangents through one point.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Power of a point is to skip the step "State that the products of the chord segments are equal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Segments in intersecting chords and provides the foundation for The radical axis, Orthogonal circles and Circle inversion.

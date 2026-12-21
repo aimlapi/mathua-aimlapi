@@ -37,3 +37,11 @@ Solve 2(x + 3) = 2x + 5.
 ### Common mistake
 
 A false statement after simplification means no solution, not x = 0. Reading 6 = 5 and concluding the solution is zero confuses "no value works" with "zero works". If the variable disappears and the remaining statement is true, every number solves the equation.
+
+## Definition
+
+Some equations have no solution because the variable cancels and leaves a false statement, while others are identities true for every value.
+
+## Related concepts
+
+This lesson builds on Equations with variables on both sides and applies them to Equations with no solution or infinitely many solutions.

@@ -35,3 +35,11 @@ For \(61 \times 47\), the rounded factors are 60 and 50, so the estimate is 3000
 ### Common mistake
 
 Rounding only one factor and keeping the other exact, then reporting the result as an estimate of the product.
+
+## Definition
+
+Estimating a product means rounding each factor to a friendly number and multiplying the rounded pair, then judging how far off that is.
+
+## Related concepts
+
+This lesson builds on Round to nearest 10, Times tables 1 to 12 and Multiply and divide by powers of ten and applies them to Estimate products by rounding.

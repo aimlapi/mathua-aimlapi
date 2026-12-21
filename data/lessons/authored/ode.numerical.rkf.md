@@ -2,6 +2,8 @@
 
 Runge-Kutta-Fehlberg methods compute two approximations of different order from the same stages. Their difference estimates the local error.
 
+This lesson develops Runge-Kutta-Fehlberg methods in differential equations. It brings together Compute the embedded pair, Estimate the local error and Choose the next step and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Compute the embedded pair
 
 The method evaluates several stages and combines them into a fourth-order and a fifth-order estimate. The two estimates share the stage values. The higher-order estimate is usually the one carried forward.
@@ -41,3 +43,11 @@ The Fehlberg 4(5) pair on $y'=y$, $y(0)=1$, $h=0.1$.
 ### Common mistake
 
 Treating the embedded difference as the global error. It estimates one step's local error; the accumulated error is larger, and the controller must still be conservative.
+
+## Definition
+
+The higher-order estimate is usually the one carried forward.
+
+## Related concepts
+
+This lesson builds on Runge-Kutta 4th order method and provides the foundation for Step-size control.

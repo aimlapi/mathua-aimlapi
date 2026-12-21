@@ -2,6 +2,8 @@
 
 Jordan's lemma bounds the semicircular part of a contour integral when the integrand carries e^{iz} and the denominator has larger degree.
 
+This lesson develops Jordan's lemma in complex numbers. It brings together Degree gap, Semicircle and Half-plane poles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Degree gap
 
 The semicircular contribution vanishes as the radius grows when the denominator degree exceeds the numerator degree by at least one and the exponential decays in the upper half-plane.
@@ -48,3 +50,11 @@ Compute $\displaystyle\int_{-\infty}^{\infty}\frac{\cos x}{1+x^2}\,dx$.
 ### Common mistake
 
 Putting $\cos z$ inside the contour. $|\cos z|^2 = \cos^2 x + \sinh^2 y$ grows exponentially in the upper half-plane, so the arc does not vanish; only $e^{iz}$ decays there, and the real part is recovered at the end.
+
+## Definition
+
+The bound is uniform in the radius, so the arc integral tends to zero even though its length grows.
+
+## Related concepts
+
+This lesson builds on Real integrals by residues and applies them to Jordan's lemma.

@@ -2,6 +2,8 @@
 
 Two non-parallel lines meet in exactly one point. Solving their equations together gives the coordinates of that point.
 
+This lesson develops Intersecting lines in geometry. It brings together The system, Parallel lines and The determinant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The system
 
 Two linear equations in two unknowns have a unique solution when the coefficient determinant is nonzero.
@@ -31,3 +33,19 @@ Subtracting the equations eliminates one variable when the slopes differ, giving
 ## Worked example
 
 Find where y = 2x + 1 and y = −x + 7 meet. **Step 1.** 2x + 1 = −x + 7. **Step 2.** 3x = 6, x = 2. **Step 3.** y = 5. **Answer.** (2,5). **Check.** Both equations give 5 at x = 2.
+
+## Definition
+
+Two linear equations in two unknowns have a unique solution when the coefficient determinant is nonzero.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Intersecting lines is to skip the step "Write both equations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lines in the coordinate plane and applies them to Intersecting lines.

@@ -1,5 +1,7 @@
 # Sketching Polynomial Graphs
 
+This lesson develops Sketching polynomial graphs in precalculus. It brings together End behavior, Zeros and multiplicity and Turning points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## End behavior
 
 The degree controls what happens far to the left and far to the right.
@@ -49,3 +51,11 @@ Dividing by $x^n$ shows $p(x)/x^n\to a_n$ as $|x|\to\infty$, so the sign of $p$ 
 ### Common mistake
 
 Reading the ends from the degree alone. Degree parity decides whether the two ends agree; the sign of the leading coefficient decides whether they point up or down.
+
+## Definition
+
+The leading term dominates once |x| is large, so the other terms cannot change the eventual direction.
+
+## Related concepts
+
+This lesson builds on End behavior of a polynomial and The multiplicity of a zero and provides the foundation for Increasing and decreasing intervals and End behavior.

@@ -2,6 +2,8 @@
 
 Backtracking explores a decision tree depth first and abandons a branch as soon as its partial assignment violates a constraint. It is exhaustive search with early pruning.
 
+This lesson develops Backtracking in discrete math. It brings together The search tree, Pruning and N queens and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The search tree
 
 Each level fixes one decision. A node is a partial assignment, and a leaf is either a complete solution or a dead end.
@@ -49,3 +51,11 @@ Place four queens on a $4\times4$ board so that no two share a row, column or di
 ### Common mistake
 
 Undoing the state on the way out of a branch is part of backtracking: a solver that marks a column as used but never clears it will report too few solutions. Pruning a partial assignment that does not yet violate a constraint loses solutions, which is the opposite error.
+
+## Definition
+
+It is exhaustive search with early pruning.
+
+## Related concepts
+
+This lesson builds on Dynamic programming and applies them to Backtracking.

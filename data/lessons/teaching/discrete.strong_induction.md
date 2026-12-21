@@ -51,3 +51,7 @@ Prove every integer $n\ge 2$ is a product of primes.
 ### Common mistake
 
 Using ordinary induction where the step needs a smaller value that is not $n-1$. Product-of-primes is the standard case: the factors are smaller but arbitrary.
+
+## Related concepts
+
+This lesson builds on Mathematical induction and Recurrence relations and provides the foundation for Generating functions and Structural induction.

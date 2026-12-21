@@ -1,5 +1,7 @@
 # Solving Equations with Identities
 
+This lesson develops Solving equations with identities in trigonometry. It brings together Replace Before Solving, Factoring and Solving and Checking in the Original and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Replace Before Solving
 
 Use a Pythagorean, sum or double-angle identity to rewrite the equation in a single trigonometric function.
@@ -49,3 +51,15 @@ Solve $2\sin^2\theta = 3\cos\theta$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 Rewriting through an identity can enlarge the domain and admit false solutions. Squaring an equation is the standard trap: from $\sin\theta = \cos\theta$ squaring gives $\sin^2\theta = \cos^2\theta$, whose solutions include $\theta = 3\pi/4$, where the original sides have opposite signs. An equivalence-preserving rewrite never does this; squaring is not such a rewrite.
+
+## Definition
+
+Choose the replacement that leaves the simplest equation; both directions are valid but one may factor more easily.
+
+### Common mistake
+
+A common mistake when working with Solving equations with identities is to skip the step "Use a Pythagorean, sum or double-angle identity to rewrite the equation in a single trigonometric function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean identity sin²θ + cos²θ = 1 and Sum and difference formulas and provides the foundation for Conditional trigonometric identities.

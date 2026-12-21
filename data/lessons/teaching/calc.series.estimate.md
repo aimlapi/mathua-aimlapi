@@ -1,5 +1,7 @@
 # Estimating the sum of a series
 
+This lesson develops Estimating the sum of a series in calc2. It brings together The alternating remainder, The integral remainder and Choosing enough terms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The alternating remainder
 
 
@@ -55,3 +57,15 @@ Group consecutive pairs:
 R_N=(-1)^{N+1}\left[(a_{N+1}-a_{N+2})+(a_{N+3}-a_{N+4})+\cdots\right].
 \]
 Each bracket is nonnegative because \(a_n\) decreases, so the bracket lies between its first term \(a_{N+1}\) and the full alternating tail, which is at most \(a_{N+1}\). Hence \(|R_N|\le a_{N+1}\), and its sign is \((-1)^{N+1}\). The bound is the first omitted term, and the true sum lies between consecutive partial sums. For a series with a positive remainder after the alternating part, add the size of that remainder to the error bound.
+
+## Definition
+
+For an alternating series the remainder is bounded by the next term.
+
+### Common mistake
+
+A common mistake when working with Estimating the sum of a series is to skip the step "For an alternating series the remainder is bounded by the next term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion, Alternating series remainder estimate and Taylor remainder and error bounds and applies them to Estimating the sum of a series.

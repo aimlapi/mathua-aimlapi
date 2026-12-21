@@ -45,3 +45,11 @@ Take $\ddot x+x+\varepsilon x^3=0$ with $x(0)=1$, $\dot x(0)=0$.
 ### Common mistake
 
 Averaging the solution instead of the equation, or forgetting that a nonzero mean of the right side would produce drift of order $t$.
+
+## Definition
+
+The averaged system is autonomous, and its equilibria and stability describe the slow drift of the original.
+
+## Related concepts
+
+This lesson builds on The method of multiple scales and Bifurcations in nonlinear ODEs and provides the foundation for Adiabatic invariants.

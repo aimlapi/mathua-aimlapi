@@ -54,3 +54,11 @@ Two angles are complementary when their measures sum to 90° and supplementary w
 ## Derivation
 
 Uniqueness follows from subtraction: the complement of x is 90° − x and the supplement 180° − x, each determined. A pair sums to a right or straight angle, and neither can be negative, so complements exist only for angles below 90°.
+
+### Common mistake
+
+A common mistake when working with Complementary and supplementary angles is to skip the step "Add two angles to 90 degrees for complementary" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measuring angles in degrees and provides the foundation for Vertical angles and parallel lines.

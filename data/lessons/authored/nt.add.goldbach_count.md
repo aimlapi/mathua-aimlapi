@@ -2,6 +2,8 @@
 
 A Goldbach partition writes an even number as a sum of two primes. Counting them turns Goldbach's conjecture into a quantitative statement.
 
+This lesson develops Counting Goldbach partitions in number theory. It brings together The count, Small values and The asymptotic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The count
 
 The number of Goldbach partitions of n counts unordered pairs of primes summing to n. It is zero exactly when Goldbach fails for n.
@@ -45,3 +47,11 @@ Compare $r(100)$ and $r(1000)$.
 ### Common mistake
 
 Believing the asymptotic is proved. It is conditional on unproved input about zeros of Dirichlet $L$-functions and on the binary problem being out of reach; only the ternary (three-prime) case is settled.
+
+## Definition
+
+It is zero exactly when Goldbach fails for n.
+
+## Related concepts
+
+This lesson builds on Goldbach partitions and The prime-counting function and applies them to Counting Goldbach partitions.

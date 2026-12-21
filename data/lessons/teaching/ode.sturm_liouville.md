@@ -49,3 +49,7 @@ Solve $-y''=\lambda y$ on $(0,1)$ with $y(0)=y(1)=0$.
 ### Common mistake
 
 Treating the weight as 1 without checking it. When $w\neq1$ the orthogonality integral is $\int w y_ny_m$, and forgetting $w$ makes the computed norms wrong.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and provides the foundation for Boundary value problems, Separation in polar coordinates, The second variation and Eigenfunction expansions.

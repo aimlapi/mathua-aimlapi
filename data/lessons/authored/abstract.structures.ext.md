@@ -43,3 +43,15 @@ Classify extensions of $\mathbb{Z}/2$ by $\mathbb{Z}/2$ over $\mathbb{Z}$.
 ### Counterexample
 
 Extensions are not classified by the middle group alone, and non-isomorphic extensions can share it. Both $C_4$ and $C_2\times C_2$ have order 4, but the classification is by equivalence classes of short exact sequences, not by the isomorphism type of $E$; two different classes could in principle produce isomorphic middles with different embeddings. The invariant is the class, and reading it as the middle group loses information.
+
+## Definition
+
+Ext and Tor are the two derived functors of Hom and tensor.
+
+### Common mistake
+
+A common mistake when working with Ext and Tor is to skip the step "State the relation for ext and tor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exact sequences and Module homomorphisms and provides the foundation for Derived functors.

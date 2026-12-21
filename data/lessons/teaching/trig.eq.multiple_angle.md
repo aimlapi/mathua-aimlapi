@@ -1,5 +1,7 @@
 # Solving Multiple-Angle Equations
 
+This lesson develops Solving multiple-angle equations in trigonometry. It brings together The Double-Angle Form, Working Within an Interval and Checking Solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Double-Angle Form
 
 An equation such as sin(2x) = 0 is solved by first treating 2x as a single angle. The general solution for that angle is then divided by two.
@@ -49,3 +51,15 @@ Solve $\cos 3\theta = 0$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 Dividing the period without increasing the count of solutions loses roots. For $\cos 3\theta = 0$ on $[0,2\pi)$ there are six solutions, and writing only $\theta = \pi/6$ and $\theta = \pi/6 + \pi$ misses four of them. The number of solutions in a fundamental interval equals the original count times $n$, and the bookkeeping must reflect it.
+
+## Definition
+
+An equation such as sin(2x) = 0 is solved by first treating 2x as a single angle.
+
+### Common mistake
+
+A common mistake when working with Solving multiple-angle equations is to skip the step "An equation such as sin(2x) = 0 is solved by first treating 2x as a single angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The double-angle formula and General solutions of trigonometric equations and provides the foundation for Equations with mixed angles.

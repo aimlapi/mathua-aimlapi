@@ -44,3 +44,11 @@ The relaxation is the dual of a semidefinite program whose feasible set is the e
 ### Common mistake
 
 Assuming the relaxation is exact for bipartite graphs and therefore always equal to the cut. It is exact for bipartite graphs, since a rank-one optimum exists, but not in general; the triangle above is the smallest counterexample.
+
+## Definition
+
+Max cut is written as a quadratic over signs, and its semidefinite relaxation replaces the signs with unit vectors.
+
+## Related concepts
+
+This lesson builds on Semidefinite relaxations and applies them to The max-cut relaxation.

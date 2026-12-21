@@ -1,3 +1,5 @@
+This lesson develops Bounded sequences in calc2. It brings together Bounded sequences, Convergence forces boundedness and Bounded but divergent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Behavior of a sequence
 
 We introduced [sequences](<../sequences>) as an ordered collection of elements, each assigned to a specific position indexed by a [natural number](<../types-of-numbers>). To every sequence \( (a_n)_{n \in \mathbb{N}} \), there is an associated behavior of its terms \( a_n \) that describes how they evolve as the index \( n \) increases. Analyzing this behavior helps determine whether the sequence converges to a finite [limit](<../limits>), diverges to infinity, or exhibits an oscillating pattern.
@@ -59,11 +61,11 @@ From this point onward, every term of the sequence stays within a distance \( \v
 
 A sequence \( (a_n)_{n \in \mathbb{N}} \) is said to be **divergent** if it does not converge to a finite limit. This can happen in the following ways.
 
-A sequence diverges to \( +\infty \) if, for every \( M > 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that  
+A sequence diverges to \( +\infty \) if, for every \( M > 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that
 \[a_n > M \quad \text{for all } n \geq n_0 \] In this case, we write: \[\lim_{n \to +\infty} a_n = +\infty \quad \text{or} \quad a_n \to +\infty \text{ as } n \to +\infty \]
 
 
-A sequence diverges to \( -\infty \) if, for every \( M < 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that  
+A sequence diverges to \( -\infty \) if, for every \( M < 0 \), there exists an index \( n_0 \in \mathbb{N} \) such that
 \[a_n < M \quad \text{for all } n \geq n_0 \] In this case, we write: \[\lim_{n \to +\infty} a_n = -\infty \quad \text{or} \quad a_n \to -\infty \text{ as } n \to +\infty \]
 
 ## Bounded sequence
@@ -123,3 +125,7 @@ If \(a_n\to L\), any subsequence inherits the same eventual bound, so it converg
 ### Common mistake
 
 Boundedness alone does not give convergence: \((-1)^n\) is bounded and divergent. Monotonicity alone does not either: \(a_n=n\) is increasing and unbounded. A third error is to conclude convergence from the existence of one convergent subsequence, which only shows the sequence has a cluster point; the whole sequence may still oscillate between two such points.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Limit of a sequence, Subsequences and the Bolzano-Weierstrass theorem and The Bolzano-Weierstrass theorem.

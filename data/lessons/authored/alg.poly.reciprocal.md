@@ -65,3 +65,11 @@ Take $p(x)=x^2-5x+6$ with roots 2 and 3.
 ### Common mistake
 
 Reversing the coefficients but forgetting that a zero constant term makes the reciprocal polynomial have lower degree, losing a root at infinity.
+
+## Definition
+
+If \(P(x) = a_4x^4 + a_3x^3 + a_2x^2 + a_1x + a_0\), then its reciprocal polynomial is \[ Q(x) = x^4P(1/x) = a_0x^4 + a_1x^3 + a_2x^2 + a_3x + a_4.
+
+## Related concepts
+
+This lesson builds on Vieta's formulas and applies them to Reciprocal polynomials.

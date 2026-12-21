@@ -43,3 +43,15 @@ Compute the inverse of the ideal $(2, 1+\sqrt{-5})$ in $\mathbb{Z}[\sqrt{-5}]$.
 ### Counterexample
 
 Integral ideals need not be invertible outside Dedekind domains, so the group structure can fail. In $k[x,y]$ the ideal $(x,y)$ satisfies $(x,y)^2 = (x^2, xy, y^2)$, and $(x,y)(x,y)^{-1}$ would have to be $R$ if the inverse existed; but any $f$ with $fx, fy \in R$ must be a unit times 1, since $f = a/b$ with $bx, by \in R$ forces $b$ to be a unit, so the inverse is $R$ itself and the product is $(x,y) \ne R$. The ring has dimension 2, and invertibility is lost.
+
+## Definition
+
+Fractional ideals studies a fractional ideal is a localised ideal that can be inverted and multiplied.
+
+### Common mistake
+
+A common mistake when working with Fractional ideals is to skip the step "State the relation behind fractional ideals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ideals in rings and provides the foundation for Dedekind domains.

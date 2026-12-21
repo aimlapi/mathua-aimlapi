@@ -58,9 +58,12 @@ so a shared file is improved once and serves every concept mapped to it.
 ## Outcome
 
 Every mapped concept in the corpus now scores strong under `scripts/audit_depth.py`: 3030
-concepts across 26 domains and 9090 knowledge points, verified by a fresh `--quiet`
-regeneration and `--check` on 2026-12-02. The smallest domain is `enrichment` at one concept,
-the largest is `optimization` at 200. Nothing is blocked by the rubric, so no concept is
+concepts across 25 domains and 9090 knowledge points, verified by a fresh regeneration and
+`--check` on 2026-12-21. The Stage 1 completion pass also closed every per-dimension
+`missing` or `thin` entry: all applicable dimensions are `adequate` and derivations are
+`not_applicable` for the 722 foundations and proof-band concepts. The detection calibration
+and the shared-lesson split are recorded in `docs/academic-depth.md` and
+`docs/completeness-roadmap.md`. The largest domain is `optimization` at 200 concepts. Nothing is blocked by the rubric, so no concept is
 waiting on a figure, an interactive, a new lesson or a missing prerequisite. The campaign
 changed lesson prose only: it added no figure, no interactive and no new lesson file.
 
@@ -70,18 +73,17 @@ score.
 
 ## Honest limits recorded so far
 
-- Several arithmetic lessons are the same OpenStax section copied onto different concept
-  ids, so introductions and examples now differ while bodies overlap.
+- The Stage 1 split on 2026-12-21 gave every concept its own lesson source, including the
+  arithmetic and shared Algebrica families. Earlier campaign batches had improved shared
+  files once for several ids; those concepts now have dedicated copies with scoped sections
+  and concept-specific orientation, definitions, mistakes and related concepts.
 - The base-five arithmetic lesson is superseded by open community PR 481.
 - Sparse topics in a lesson can hide behind a rich one that shares its file; the band
   verdict is per concept, but the file may serve a narrower idea than some of its ids.
-- Five statistics probability concepts (`stat.prob.basic`, `stat.prob.complement`,
-  `stat.prob.compound`, `stat.prob.counting`, `stat.prob.sample_space`) are mapped to five
-  byte-identical copies of OpenStax Prealgebra section 5.5, which covers mean, median, mode and
-  a basic probability definition but says nothing about sample spaces, complements, compound
-  events or counting rules. Concept-specific sections now carry that content; the duplicate
-  source mapping itself is still present in `data/lessons/lessons.json` and should be replaced
-  with genuinely distinct sources in a later pass.
+- The five statistics probability concepts (`stat.prob.basic`, `stat.prob.complement`,
+  `stat.prob.compound`, `stat.prob.counting`, `stat.prob.sample_space`) now have distinct
+  concept-specific lesson files. The Stage 1 check confirmed that no two mapped lesson files
+  in the corpus are byte-identical.
 - In calculus II, `example` and `derivation` presence is measured file-wide, so one appended
   section lifts every concept mapped to the same source. The shared files are the improper
   integral family, numerical integration, the Leibniz remainder, power series and radius,

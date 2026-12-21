@@ -39,3 +39,7 @@ Necessity: each odd component must export a matched edge to $S$, and distinct co
 ### Common mistake
 
 checking only $S=\emptyset$; that case just says the total vertex count is even, which is far weaker.
+
+## Related concepts
+
+This lesson builds on Perfect matchings and applies them to Tutte's theorem.

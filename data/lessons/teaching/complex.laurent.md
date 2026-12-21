@@ -56,3 +56,7 @@ Find the Laurent series of $f(z) = \dfrac{1}{z(z-1)}$ on $1 < |z| < \infty$ and 
 ### Common mistake
 
 Using the Taylor expansion $1/(1-z) = \sum z^n$ outside the unit disc. It diverges there; the annulus decides which geometric ratio is small, and that choice determines the sign of the exponents.
+
+## Related concepts
+
+This lesson builds on Analytic functions and provides the foundation for Contour integration, The Casorati-Weierstrass theorem, Elliptic functions and The Mittag-Leffler theorem.

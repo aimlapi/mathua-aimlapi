@@ -2,6 +2,8 @@
 
 The hazard rate is the instantaneous failure rate conditional on survival to the current time. It describes ageing directly.
 
+This lesson develops The hazard rate in probability theory. It brings together Definition, From survival and Shapes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The hazard is the density divided by the survival function, \(h(t)=f(t)/S(t)\).
@@ -78,3 +80,7 @@ t=\sqrt{\ln2}\approx0.8326.
 ### Common mistake
 
 The hazard rate is not a probability and need not lie below one. It has units of inverse time, and here \(h(1)=2\) per unit time. Only quantities such as \(h(t)\,dt\) for a small interval, or a probability computed from \(S\), are bounded by one.
+
+## Related concepts
+
+This lesson builds on The probability density function and provides the foundation for Survival functions.

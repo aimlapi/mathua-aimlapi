@@ -47,3 +47,11 @@ Factor $p(z)=z^4+4$ over the reals and over the complex numbers.
 ### Common mistake
 
 Real coefficients do not force every root to be real, only that non-real roots occur in conjugate pairs, and a real root has no partner. The polynomial $z^2+1$ has the conjugate pair $\pm i$ and no real root, while $z^2-1$ has the two real roots $\pm1$, which are their own conjugates and must not be double counted.
+
+## Definition
+
+The reason is that conjugation commutes with real arithmetic, and it forces the non-real roots to appear in pairs.
+
+## Related concepts
+
+This lesson builds on Complex conjugate and Roots of a polynomial and provides the foundation for Conjugate pairs.

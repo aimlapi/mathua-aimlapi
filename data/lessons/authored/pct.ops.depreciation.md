@@ -37,3 +37,11 @@ A machine worth 12000 loses 15% of its value each year. Find its value after 3 y
 ### Common mistake
 
 Subtracting the same percentage of the original each year gives straight-line depreciation, not percentage depreciation. Three years at 15% of 12000 would remove 5400 and leave 6600, while compounding leaves 7369.50. The rate applies to the current value, not to the original.
+
+## Definition
+
+Repeated depreciation compounds, so the multiplier is raised to the number of periods.
+
+## Related concepts
+
+This lesson builds on Percentage increase and decrease and applies them to Depreciation as a percent decrease.

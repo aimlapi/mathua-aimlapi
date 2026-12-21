@@ -54,3 +54,15 @@ Infima are the mirror image: reverse every inequality and replace "least upper" 
 ### Counterexample
 
 In $\mathbb{Q}$ the completeness axiom fails, and the failure is exactly the missing supremum. Let $S = \{q \in \mathbb{Q} : q \ge 0,\ q^2 < 2\}$. It is nonempty and has rational upper bounds, for instance 2, since $2^2 = 4 > 2$. If a least rational upper bound $s$ existed, then $s^2 = 2$ by the usual argument: $s^2 < 2$ would make $s + \varepsilon$ still in $S$ for small rational $\varepsilon$, and $s^2 > 2$ would make some smaller rational an upper bound. No rational squares to 2, so the least upper bound does not exist in $\mathbb{Q}$, although it does in $\mathbb{R}$, where it is $\sqrt2$. The same set shows that a bounded set need not have a rational supremum and that completeness is a property of the field, not of the set.
+
+## Definition
+
+A set of real numbers can fail to have a largest element and still have a sharp upper edge: \((0,1)\) has no maximum, yet nothing above 1 is needed to bound it.
+
+### Common mistake
+
+A common mistake when working with Supremum and infimum is to skip the step "Separate an upper bound from the least upper bound" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Concept of a limit and provides the foundation for Supremum and infimum.

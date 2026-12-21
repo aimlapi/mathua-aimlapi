@@ -43,3 +43,11 @@ Decide whether the three-state DFA over $\{0,1\}$ with states $q_0,q_1,q_2$, sta
 ### Common mistake
 
 Decidability is about an algorithm that always halts, not about knowing the answer. A procedure that simulates a non-deterministic machine by trying all runs may not terminate if runs can be infinite, which is why the DFA case, with exactly $|w|$ steps, is decidable in a way that the Turing machine case is not.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Turing machines and applies them to Decidable and undecidable languages.

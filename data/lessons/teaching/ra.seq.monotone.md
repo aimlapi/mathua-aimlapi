@@ -2,6 +2,8 @@
 
 **Monotone convergence theorem:** an increasing sequence that is bounded above converges to its supremum, and a decreasing sequence bounded below converges to its infimum.
 
+This lesson develops Monotone convergence in real analysis. It brings together Bounded monotone sequences converge, Worked: a square-root recurrence and Why it is useful and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Bounded monotone sequences converge
 
 Let a sequence increase and stay below some upper bound. The set of its terms is nonempty and bounded above, so by completeness it has a least upper bound. Given a positive epsilon, some term is above the supremum minus epsilon, because otherwise the supremum minus epsilon would be a smaller upper bound. Monotonicity then keeps every later term between that one and the supremum, so the tail is within epsilon of the limit. The same argument runs downward for a decreasing sequence.
@@ -39,3 +41,11 @@ Show $x_n = \sum_{k=0}^{n} 2^{-k}$ converges and find the limit.
 ### Counterexample
 
 Monotonicity is essential and cannot be replaced by boundedness. The sequence $x_n = (-1)^n$ is bounded but neither nondecreasing nor nonincreasing, and it does not converge: its even terms are 1 and its odd terms are $-1$. Bounded oscillation is the standard obstruction, and the monotone convergence theorem works precisely because monotonicity removes the oscillation.
+
+### Common mistake
+
+A common mistake when working with Monotone convergence is to skip the step "Use completeness to get a supremum" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergence of sequences and Monotone sequences and provides the foundation for Monotone functions.

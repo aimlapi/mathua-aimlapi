@@ -47,3 +47,7 @@ Substituting $p=\sigma(z)$ and differentiating: $\frac{d\ell}{dz}=-\frac{y}{\sig
 ### Common mistake
 
 clipping probabilities to avoid $\log0$ without noting the change; the clipped model is no longer the same likelihood.
+
+## Related concepts
+
+This lesson builds on Mean squared error loss and provides the foundation for Regularization (L2 weight decay), Logistic regression and Log loss and proper scoring rules.

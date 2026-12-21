@@ -76,7 +76,7 @@ $$
 Since 5 is between 4 and 9, then $\sqrt{5}$ must be somewhere between 2 and 3. There are no whole numbers between 2 and 3, so $\sqrt{5}$ must be some number with decimal places. If the decimal places eventually stopped, then squaring it would give you another number with decimal places that stop further out. But squaring it gives you 5 with no decimal places. So the only possibility is that $\sqrt{5}$ is a decimal between 2 and 3 that goes on forever. With a calculator, we can see:
 
 $$
- \sqrt{5}\approx2.236 
+ \sqrt{5}\approx2.236
 $$
 
 Actually the decimal will not terminate, and that is why we used the $\approx$ symbol instead of an equal sign. To get 2.236 we rounded down slightly from the true value of $\sqrt{5}$. With a calculator, we can check that $2.236^2=4.999696$, a little shy of 5.
@@ -121,3 +121,7 @@ If you are confronted with an expression like $\sqrt{-25}$, or any other square 
 ### Common mistake: taking the root of the digits rather than the number
 
 The square root of 144 is 12, not 14 minus something or the root of one followed by the root of forty-four. The square root asks which number times itself gives the whole number. Check by squaring the answer before accepting it.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and provides the foundation for Completing the square, Rational exponents, Simplify square roots and Estimate square roots between integers.

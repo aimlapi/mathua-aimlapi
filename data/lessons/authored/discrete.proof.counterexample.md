@@ -45,3 +45,11 @@ Disprove: "for every integer $n\ge 0$, the number $n^2+n+41$ is prime".
 ### Common mistake
 
 Offering an example that satisfies the claim and calling it a counterexample, or testing many cases and declaring the universal statement proved. Examples confirm, counterexamples refute; neither substitutes for the other.
+
+## Definition
+
+A universal claim \(\forall x\, P(x)\) is disproved by a single \(x\) with \(\lnot P(x)\).
+
+## Related concepts
+
+This lesson builds on Quantifiers: universal and existential and provides the foundation for Proof by cases.

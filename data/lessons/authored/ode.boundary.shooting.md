@@ -2,6 +2,8 @@
 
 The shooting method turns a boundary-value problem into an initial-value problem with an unknown initial slope.
 
+This lesson develops The shooting method in differential equations. It brings together Choose an initial slope, Integrate to the boundary and Update the slope and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Choose an initial slope
 
 Replace the missing initial derivative by a parameter m. Solve the initial-value problem from the left boundary. The computed value at the right boundary is a function of m.
@@ -39,3 +41,11 @@ Solve $y''=-y$, $y(0)=0$, $y(\pi/2)=1$ by shooting.
 ### Common mistake
 
 Iterating on the boundary value directly without re-solving the initial problem each time. Each trial slope needs a full integration; using a stale trajectory makes the secant update meaningless.
+
+## Definition
+
+The computed value at the right boundary is a function of m.
+
+## Related concepts
+
+This lesson builds on Boundary value problems and applies them to The shooting method.

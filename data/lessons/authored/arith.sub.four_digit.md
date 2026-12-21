@@ -27,3 +27,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Borrowing one from the next column but leaving that column unchanged, which adds ten without removing ten.
+
+## Definition
+
+An estimate gives a target size, so a borrow error that changes the thousands is caught at once.
+
+## Related concepts
+
+This lesson builds on Subtraction with borrowing and applies them to Four-digit subtraction.

@@ -1,5 +1,6 @@
 # The Synthetic Division Method
 
+This lesson develops Synthetic division method in algebra. It brings together Introduction, Rational root theorem and The method and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -262,3 +263,15 @@ Polynomial long division has a higher complexity of \(O(n^2)\). At each step you
 Polynomial factorization is harder. For polynomials with integer coefficients, no polynomial-time algorithm is currently known, and in practice the process combines several techniques, like testing candidate roots. In this case synthetic division plays a key role: once a root is found, it removes the corresponding factor and leaves a simpler polynomial.
 
 The expressions \(O(n)\) and \(O(n^2)\) use Big-O notation, the standard way of describing how the number of operations of an algorithm scales with the size of the input.
+
+## Definition
+
+The synthetic division (or Ruffini's rule) is a method for dividing a polynomial by a binomial of the form \((x - a)\).
+
+### Common mistake
+
+A common mistake when working with Synthetic division method is to skip the step "Recognize when synthetic division applies" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polynomial division and applies them to Synthetic division method.

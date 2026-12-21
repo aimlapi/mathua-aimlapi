@@ -44,3 +44,11 @@ Minimise $J[y]=\int_0^1\bigl(y'^2+y\bigr)dx$ with $y(0)=0$, $y(1)=1$.
 ### Common mistake
 
 Integrating once and forgetting the second constant, or imposing the boundary conditions before solving the second-order equation. Two data are needed because the Euler–Lagrange equation is second order in $y$.
+
+## Definition
+
+It is the differential equation every smooth extremal must satisfy, and its order equals the order of the Lagrangian's derivatives.
+
+## Related concepts
+
+This lesson builds on Functionals and variations and provides the foundation for Natural boundary conditions, The Legendre transform, Geodesic equations and The brachistochrone.

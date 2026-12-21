@@ -41,3 +41,7 @@ The Hamiltonian is the Legendre transform of the Lagrangian with respect to \(\d
 ### Common mistake
 
 Treating the Hamiltonian as the instantaneous cost. It is a transformed quantity that includes the price of the state, and its constancy is a diagnostic of optimality, not an objective to minimise pointwise.
+
+## Related concepts
+
+This lesson builds on Optimal control problems and Equality-constrained optimization and provides the foundation for The Hamilton-Jacobi-Bellman equation, Costate equations and Bang-bang control.

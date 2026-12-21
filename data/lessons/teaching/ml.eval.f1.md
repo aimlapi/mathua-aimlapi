@@ -39,3 +39,7 @@ The harmonic mean of $P$ and $R$ is $2PR/(P+R)$; substituting $P=TP/(TP+FP)$ and
 ### Common mistake
 
 using the arithmetic mean and reporting it as F1; the arithmetic mean of 0.9 and 0.1 is 0.5 while the harmonic mean is 0.18.
+
+## Related concepts
+
+This lesson builds on Precision and Recall and applies them to The F1 score.

@@ -2,6 +2,8 @@
 
 A net is a generalised sequence indexed by a directed set. It converges when it is eventually inside every neighbourhood of a point.
 
+This lesson develops Nets and convergence in topology. It brings together Directed sets, Convergence and Cluster points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Directed sets
 
 A directed set is a partially ordered set in which every two elements have an upper bound. The finite subsets of a finite set ordered by inclusion form a directed set. A net assigns a value to every element of the directed set.
@@ -41,3 +43,15 @@ Take $X=[0,1]$ and the net indexed by $n \in \mathbb{N}$ with $x_n = (-1)^n$.
 ### Counterexample
 
 In $X=(0,1]$ the net $x_n = 1/n$ converges in $\mathbb{R}$ to 0, and $0 \notin X$. No subnet can converge inside $X$, because a subnet is eventually within any neighbourhood of any $x \in X$ and $|1/n - x| \ge x/2$ for large $n$. So a bounded net in a non-compact space can fail to have a convergent subnet; the hypothesis is compactness, not boundedness.
+
+## Definition
+
+A net is a generalised sequence indexed by a directed set.
+
+### Common mistake
+
+A common mistake when working with Nets and convergence is to skip the step "State the relation for nets and convergence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Topological spaces and provides the foundation for Filters and ultrafilters.

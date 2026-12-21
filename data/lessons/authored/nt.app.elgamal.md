@@ -2,6 +2,8 @@
 
 ElGamal encryption randomises a Diffie-Hellman exchange. The sender creates a fresh ephemeral exponent, and the receiver's private key removes it.
 
+This lesson develops ElGamal encryption in number theory. It brings together The public key, The ciphertext and Decryption and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The public key
 
 The receiver publishes a prime, a generator and the generator raised to the private exponent. Recovering the exponent is the discrete logarithm problem.
@@ -50,3 +52,11 @@ Take $p=23$, $g=5$, private key $x=6$, message $m=7$, random $k=3$.
 ### Common mistake
 
 Reusing the ephemeral $k$ for two messages. Then $c_1$ repeats, and an attacker forms the ratio $c_2/c_2'=m/m'$, recovering the plaintext ratio without any discrete logarithm. Randomness per message is not a detail; it is the security.
+
+## Definition
+
+Recovering the exponent is the discrete logarithm problem.
+
+## Related concepts
+
+This lesson builds on Diffie-Hellman key exchange and Primitive roots and provides the foundation for Zero-knowledge proofs.

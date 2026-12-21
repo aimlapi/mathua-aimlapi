@@ -2,6 +2,8 @@
 
 A Gram matrix collects all pairwise kernel values on a data set. It is square and symmetric, and it is positive semidefinite for every valid kernel.
 
+This lesson develops Gram matrices in machine learning. It brings together Size and symmetry, Positive semidefiniteness and Rank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Size and symmetry
 
 For \(n\) points the matrix has \(n^2\) entries. Symmetry leaves \(n(n+1)/2\) entries to store.
@@ -41,3 +43,11 @@ Symmetry is the symmetry of $k$. For any $c$, $c^{\mathsf T}Kc=\sum_{i,j}c_ic_jk
 ### Common mistake
 
 inverting the Gram matrix without a nugget term; a singular or nearly singular $K$ makes the solve unstable.
+
+## Definition
+
+It is square and symmetric, and it is positive semidefinite for every valid kernel.
+
+## Related concepts
+
+This lesson builds on The kernel trick and provides the foundation for Mercer's theorem.

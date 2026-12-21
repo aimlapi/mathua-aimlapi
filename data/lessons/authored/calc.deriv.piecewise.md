@@ -2,6 +2,8 @@
 
 A piecewise function can have a derivative on each piece, but differentiability at the join requires more than matching slopes.
 
+This lesson develops Derivatives of piecewise functions in calc1. It brings together One-sided derivatives, Differentiability at the join and Choosing a parameter and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One-sided derivatives
 
 Differentiate each branch separately. The left-hand derivative at the join uses the left branch, and the right-hand derivative uses the right branch.
@@ -58,3 +60,11 @@ is differentiable at 1. Continuity gives \(1=a+b\). The left derivative at 1 is 
 ### Common mistake
 
 Matching only the values gives continuity but leaves a corner, for example \(a=1\) and \(b=0\). Matching only the slopes gives a jump, for example \(a=2\) and \(b=3\). Both conditions are needed for differentiability.
+
+## Definition
+
+The function is continuous there but not differentiable.
+
+## Related concepts
+
+This lesson builds on Differentiability implies continuity and provides the foundation for Derivatives of floor and ceiling functions and Derivatives of sign functions.

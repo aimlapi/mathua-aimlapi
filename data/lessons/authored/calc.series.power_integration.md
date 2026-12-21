@@ -64,3 +64,15 @@ The radius of the integrated series is unchanged, because
 =\limsup_{n\to\infty}|a_n|^{1/n}
 \]
 using \((n+1)^{-1/n}\to 1\). Differentiating the result recovers \(f\) by the fundamental theorem of calculus, since the integrated series is differentiable inside the radius and its derivative is the original series. Endpoint behaviour can change in either direction, because the factor \(n+1\) may turn a conditionally convergent endpoint into an absolutely convergent one.
+
+## Definition
+
+The resulting series has the same radius of convergence, and its coefficients are the old coefficients divided by the new exponent.
+
+### Common mistake
+
+A common mistake when working with Integrating power series is to skip the step "Integrate one term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and applies them to Integrating power series.

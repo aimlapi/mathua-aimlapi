@@ -25,3 +25,11 @@ A \$48 jacket has 25 percent off. The discount is \(0.25 \times 48 = 12\), so th
 ### Common mistake
 
 Subtracting the percentage as an amount, so 48 minus 25 becomes 23 instead of 36.
+
+## Definition
+
+A discount is a percentage of the original price, subtracted from that price.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and Read and write decimals to hundredths and applies them to Calculating a discount.

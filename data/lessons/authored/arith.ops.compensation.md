@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Correcting in the same direction as the adjustment, which doubles the error instead of removing it.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and applies them to Compensation in addition and subtraction.

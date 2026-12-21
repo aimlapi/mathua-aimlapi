@@ -1,5 +1,7 @@
 # Finite State Machines
 
+This lesson develops Finite state machines in discrete math. It brings together States and Transitions, Running a Machine and Counting States and Strings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## States and Transitions
 
 A finite state machine has a finite set of states, an input alphabet and a transition function that maps a state and an input symbol to a new state. Some states are designated as accepting.
@@ -49,3 +51,11 @@ Let $M_1$ accept binary words with an even number of 1s (states $e,o$, start $e$
 ### Common mistake
 
 Complementing by swapping states is valid only for deterministic automata. For an NFA a word may have several runs, and swapping accepting states accepts words that have a rejecting run somewhere, which is not the complement.
+
+## Definition
+
+Some states are designated as accepting.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and Truth tables and provides the foundation for Nondeterministic finite automata and Regular expressions and finite automata.

@@ -42,3 +42,7 @@ Take $n=360=2^{3}\cdot 3^{2}\cdot 5$ and $a=7$.
 ### Common mistake
 
 Using Euler's $\varphi$ where $\lambda$ is required, which overstates the exponent by a factor of 8 in this example; or forgetting that $\lambda(2^{k})=2^{k-2}$ only from $k=3$ onward.
+
+## Related concepts
+
+This lesson builds on Euler's totient function and applies them to The Carmichael function.

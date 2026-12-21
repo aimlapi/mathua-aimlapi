@@ -39,3 +39,11 @@ Show $x_n = 1 + (-1)^n/n$ converges.
 ### Counterexample
 
 Over $\mathbb{Q}$ the same argument stops at the first line: the tail suprema need not exist. The sequence of decimal truncations of $\sqrt{2}$, namely $1, 1.4, 1.41, 1.414, \ldots$, is Cauchy in $\mathbb{Q}$ with $|x_n - x_m| \le 10^{-\min(m,n)}$, yet it has no rational limit, because its limit would satisfy $x^2 = 2$ and no rational does.
+
+### Common mistake
+
+A common mistake when working with The completeness axiom is to skip the step "Start from an ordered field" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Supremum and infimum and provides the foundation for The Archimedean property, Nested intervals, Zorn's lemma and Sets of measure zero.

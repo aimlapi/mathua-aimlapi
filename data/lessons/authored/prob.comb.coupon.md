@@ -2,6 +2,8 @@
 
 The coupon collector collects one of \(n\) equally likely coupons per draw. The expected time to complete the set grows like \(n\log n\).
 
+This lesson develops The coupon collector in probability theory. It brings together Expected time, Tail and Variants and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Expected time
 
 The waiting time for the \(k\)-th new coupon is geometric with success probability \((n-k+1)/n\), so the expectations sum to \(nH_n\).
@@ -72,3 +74,11 @@ The expected time is not about \(n\) on the grounds that most draws bring a new
 coupon. Early phases are short, but the last coupon alone needs \(n\) draws on
 average. The phase means rise from 1 to \(n\), and the final phase dominates the
 harmonic sum.
+
+## Definition
+
+The waiting time for the \(k\)-th new coupon is geometric with success probability \((n-k+1)/n\), so the expectations sum to \(nH_n\).
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and applies them to The coupon collector.

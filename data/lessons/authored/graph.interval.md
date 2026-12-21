@@ -41,3 +41,11 @@ Colour the intervals $[1,3]$, $[2,4]$, $[5,6]$.
 ### Common mistake
 
 Colouring by right endpoints; the left-endpoint order is what makes the forbidden colours a clique.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Chordal graphs and applies them to Interval graphs.

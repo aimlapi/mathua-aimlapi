@@ -37,3 +37,11 @@ A function is convex exactly when its epigraph is a convex set, and every sublev
 ### Common mistake
 
 Concluding convexity from convex sublevel sets. The function \(f(x)=x^3\) has convex sublevel sets on the line and is not convex, so the implication runs only one way.
+
+## Definition
+
+The epigraph of a function is the set of points above its graph, and the sublevel set is the set of points where the function is at most a value.
+
+## Related concepts
+
+This lesson builds on Convex sets and Convexity and concavity of functions and provides the foundation for Slater's condition.

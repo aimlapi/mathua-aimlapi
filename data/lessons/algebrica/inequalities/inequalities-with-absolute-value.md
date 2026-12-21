@@ -66,13 +66,13 @@ To isolate \(x\), one adds 3 to all three members of the compound inequality. Th
 
 Representing the values obtained on the real line gives the following picture:
 
-| \[-2\]| \[8\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-2\]| \[8\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 The highlighted row represents the intersection of the two conditions: the solution is the set of values of \(x\) for which both inequalities are simultaneously satisfied. The solution is therefore the closed interval \([-2,\, 8]\).
 
 The solution is therefore the closed interval \([-2,\, 8]\).
@@ -93,13 +93,13 @@ Resolving the second condition in the same way and subtracting 1 gives \(2x > 2\
 
 Representing the values obtained on the real line gives the following picture:
 
-| \[-2\]| \[1\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-2\]| \[1\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 As in the case seen previously, the highlighted row represents the union of the two conditions: the solution is the set of values of \(x\) for which at least one of the two inequalities is satisfied.
 
 The solution is therefore the union of open intervals \((-\infty,\, -2) \cup (1,\, +\infty)\).
@@ -154,13 +154,13 @@ Intersecting with \(x \geq 2\): since \(\frac{5}{2} > 2\), the effective conditi
 
 Collecting the contributions from all three cases, the partial solutions obtained on each region of the real line are plotted below.
 
-| \[-\frac{3}{2}\]| \[\frac{5}{2}\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-\frac{3}{2}\]| \[\frac{5}{2}\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 The union of the two open half-lines gives the complete solution set.
 
 The solution of the inequality is therefore:
@@ -193,13 +193,13 @@ Adding 1 to both sides of each condition yields the following:
 
 Representing the solution on the real line gives the following picture:
 
-| \[1-k\]| \[1+k\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[1-k\]| \[1+k\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 Note that as \(k \to 0^+\) the two boundary points \(1 - k\) and \(1 + k\) approach 1 from opposite sides, and the solution set approaches \(\mathbb{R} \setminus \\{1\\}\), consistently with case \(k = 0\).
 
 The solution is therefore the union of two open intervals: \[\left(-\infty,\, 1-k\right) \cup \left(1+k,\, +\infty\right)\]
@@ -224,14 +224,14 @@ The right-hand side \(g(x) = 2x - 3\) is positive only when \(x > \frac{3}{2}\).
 
 The left inequality \(-(2x - 3) \leq x - 1\) simplifies to \(-2x + 3 \leq x - 1\), that is \(4 \leq 3x\), yielding \(x \geq \frac{4}{3}\). The right inequality \(x - 1 \leq 2x - 3\) simplifies to \(2 \leq x\), yielding \(x \geq 2\). Since \(\frac{4}{3} < \frac{3}{2} < 2\), the condition \(x \geq \frac{4}{3}\) is already implied by the requirement \(x > \frac{3}{2}\), and the binding constraint among all three is \(x \geq 2\). Representing the solution on the real line gives the following picture.
 
-| \[\frac{4}{3}\]| \[\frac{3}{2}\]| \[2\]|   
----|---|---|---|---  
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-  
+| \[\frac{4}{3}\]| \[\frac{3}{2}\]| \[2\]|
+---|---|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
 The three critical values appearing in the graph reflect the three independent conditions derived during the solution: the threshold \(\frac{4}{3}\) from the left inequality, the threshold \(\frac{3}{2}\) from the positivity requirement on \(g(x)\), and the threshold 2 from the right inequality. Since each condition is more restrictive than the previous one, the effective solution is determined entirely by the rightmost bound.
 
 The solution is therefore the interval \([2, +\infty)\).
@@ -261,3 +261,7 @@ Solve $|2x-1|\le5$.
 ### Common mistake
 
 Solving only $2x-1\le5$ and dropping the lower bound, which loses the left half of the interval.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and provides the foundation for Absolute-value inequalities on a number line.

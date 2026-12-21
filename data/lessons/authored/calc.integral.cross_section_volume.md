@@ -1,5 +1,7 @@
 # Volumes from known cross-sections
 
+This lesson develops Volumes from known cross-sections in calc3. It brings together Slicing the solid, The integral of the area and Choosing the axis and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Slicing the solid
 
 When every cross-section perpendicular to an axis is known, the volume is the integral of that area along the axis:
@@ -61,3 +63,11 @@ $$ V=\int_0^4\frac{9}{16}y^2dy=\frac{9}{16}\cdot\frac{64}{3}=12 . $$
 Using the full base area at every height, which gives $A\cdot h=9\cdot4=36$
 and describes a prism, not a pyramid. The cross-section must scale with the
 distance to the apex.
+
+## Definition
+
+When every cross-section perpendicular to an axis is known, the volume is the integral of that area along the axis:.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Volumes from known cross-sections.

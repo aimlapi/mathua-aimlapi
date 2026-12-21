@@ -2,6 +2,8 @@
 
 The Gaussian gcd is produced by the Euclidean algorithm and is unique up to multiplication by a unit.
 
+This lesson develops The Gaussian gcd in complex numbers. It brings together Euclidean steps, Common divisors and Coprime pairs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euclidean steps
 
 Each step replaces \(z,w\) by \(w,r\) with \(r=z-qw\). The final nonzero remainder is a gcd.
@@ -41,3 +43,15 @@ For $z, w \in \mathbb{Z}[i]$ not both zero, the Euclidean algorithm terminates w
 ## Derivation
 
 Each step replaces $(z, w)$ by $(w, r)$ with $N(r) < N(w)$, and a strictly decreasing sequence of nonnegative integers is finite, so the algorithm stops at a zero remainder. The last nonzero remainder divides every earlier remainder by back-substitution, hence divides $z$ and $w$; conversely any common divisor of $z$ and $w$ divides every remainder, so it divides $d$. Tracking the quotients through the same back-substitution produces $s$ and $t$. The gcd is unique only up to a unit, since multiplying by $i$ preserves divisibility.
+
+## Definition
+
+The Gaussian gcd is produced by the Euclidean algorithm and is unique up to multiplication by a unit.
+
+### Common mistake
+
+A common mistake when working with The Gaussian gcd is to skip the step "Run one Euclidean step" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Division in the Gaussian integers and provides the foundation for Gaussian primes.

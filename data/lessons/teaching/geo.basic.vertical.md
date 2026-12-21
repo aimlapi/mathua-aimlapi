@@ -79,3 +79,15 @@ Two lines cross and one of the four angles is 115°. Find the other three.
 **Answer.** 65°, 115° and 65°.
 
 **Check.** The four angles sum to 115 + 65 + 115 + 65 = 360°, a full turn.
+
+## Definition
+
+When two lines intersect, four angles are formed.
+
+### Common mistake
+
+A common mistake when working with Vertical angles and parallel lines is to skip the step "Pair opposite angles at one intersection" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Complementary and supplementary angles and provides the foundation for Transversals and angle pairs.

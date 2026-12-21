@@ -2,6 +2,8 @@
 
 **Complete metric space:** one in which every Cauchy sequence converges to a point of the space; completeness is what the rationals lack and the reals have.
 
+This lesson develops Completeness in real analysis. It brings together Completeness as an axiom, Completions and subspaces and Uses and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Completeness as an axiom
 
 A metric space is complete when every Cauchy sequence in it converges to a point of the space. Completeness is not a topological property: two equivalent metrics can give the same open sets while one is complete and the other is not, since the metric itself, not just its topology, decides which sequences are Cauchy. On the line completeness is equivalent to the least upper bound property, and the real line with the usual metric is complete. The rationals with the usual metric are not, which is why they are enlarged to the reals.
@@ -39,3 +41,11 @@ Show $[0,1]$ is complete.
 ### Counterexample
 
 Completeness is a property of the space, not of the sequence, and a closed subset of an incomplete space need not be complete either. In $\mathbb{Q}$, the set $\{q : q^2 < 2, q > 0\}$ is closed in $\mathbb{Q}$ and bounded, but it is not complete: its decimal truncations form a Cauchy sequence with no rational limit.
+
+### Common mistake
+
+A common mistake when working with Completeness is to skip the step "Require every Cauchy sequence to converge" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cauchy sequences and provides the foundation for The contraction mapping principle, Baire's category theorem, Total boundedness and The Arzela-Ascoli theorem.

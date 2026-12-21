@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Accepting an answer because the digits look plausible, without comparing its size to an estimate.
+
+## Definition
+
+A reasonableness check compares an answer with a quick estimate, and it is the cheapest way to catch a place-value slip.
+
+## Related concepts
+
+This lesson builds on Estimate sums and differences and applies them to Checking reasonableness of a sum.

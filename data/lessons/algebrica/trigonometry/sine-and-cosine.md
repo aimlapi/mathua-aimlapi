@@ -1,5 +1,6 @@
 # Sine and Cosine
 
+This lesson develops Sine and cosine definitions in right triangles in trigonometry. It brings together Introduction, Definition of sine and cosine and Fundamental trigonometric identity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -233,3 +234,11 @@ Evaluate the pair at $\theta = \pi/3$ and check the identity.
 ### Counterexample
 
 The identity $\sin(\alpha + \beta) = \sin\alpha + \sin\beta$ is false, and a single pair exposes it. At $\alpha = \beta = \pi/2$ the left side is $\sin\pi = 0$ while the right side is $1 + 1 = 2$. Sine is not additive, which is why the addition formula has a cross term $\sin\alpha\cos\beta + \cos\alpha\sin\beta$.
+
+### Common mistake
+
+A common mistake when working with Sine and cosine definitions in right triangles is to skip the step "Place angle theta on the unit circle x^2 + y^2 = 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean theorem and What is a fraction and provides the foundation for Polar coordinates: conversion between polar and rectangular, Parametric equations: converting between parametric and rectangular, Vectors: magnitude and direction and Dot product and angle between vectors.

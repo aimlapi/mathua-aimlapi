@@ -2,6 +2,8 @@
 
 **Binomial series:** the expansion of one plus the variable raised to a power, whose coefficient of the k-th power is the generalised binomial coefficient.
 
+This lesson develops The binomial series in calc2. It brings together The generalised coefficients, Convergence and the radius and Where it is used and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The generalised coefficients
 
 The binomial series expands one plus the variable raised to a real exponent as a power series whose coefficient of the k-th power is the product of the exponent and all integers below it down to the exponent minus k plus one, divided by k factorial. For a nonnegative integer exponent the product hits zero after finitely many factors, so the series is the ordinary binomial expansion and terminates. For other exponents the series continues forever and must be justified by convergence. The coefficients are read off one at a time by the same pattern.
@@ -41,3 +43,11 @@ the generalised binomial coefficient. For the radius, the ratio of consecutive c
 \left|\frac{c_{k+1}}{c_k}\right|=\frac{|\alpha-k|}{k+1}\to 1,
 \]
 so the series converges for \(|x|<1\) and diverges for \(|x|>1\), whatever the exponent. When \(\alpha\) is a nonnegative integer a factor \(\alpha-k\) vanishes, the series terminates and the radius statement is vacuous because the polynomial converges everywhere. The identity holds inside the radius because the coefficients satisfy the same first-order equation as \((1+x)^\alpha\) and both sides equal one at \(x=0\).
+
+### Common mistake
+
+A common mistake when working with The binomial series is to skip the step "Form the falling product of the exponent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and applies them to The binomial series.

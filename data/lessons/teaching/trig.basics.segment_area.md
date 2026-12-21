@@ -1,5 +1,7 @@
 # Areas of Circular Segments
 
+This lesson develops Areas of circular segments in trigonometry. It brings together Sector and Triangle, Computing a Segment and Recovering a Radius and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sector and Triangle
 
 A circular segment is the region between a chord and its arc. It is the sector minus the triangle formed by the two radii and the chord.
@@ -49,3 +51,15 @@ Find the area of the segment for $r = 4$ and $\theta = \pi/2$.
 ### Counterexample
 
 The formula is only valid for $\theta \le 2\pi$ and for the minor segment unless interpreted carefully. For $\theta$ close to $2\pi$ the expression is positive and large, giving the area of the region outside the chord rather than the small sliver; taking the wrong side of the chord returns the complement. The geometry, not just the algebra, determines which segment is meant.
+
+## Definition
+
+A circular segment is the region between a chord and its arc.
+
+### Common mistake
+
+A common mistake when working with Areas of circular segments is to skip the step "A circular segment is the region between a chord and its arc" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sector area and Right triangle trigonometry and applies them to Areas of circular segments.

@@ -1,5 +1,7 @@
 # Diffie-Hellman Key Exchange
 
+This lesson develops Diffie-Hellman key exchange in number theory. It brings together Public and Private Values, The Shared Secret and Choosing Parameters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Public and Private Values
 
 Diffie-Hellman key exchange lets two parties agree on a shared secret over a public channel. They agree on a large prime p and a generator g modulo p. Each party chooses a private exponent, publishes g raised to that exponent modulo p, and keeps the exponent secret.
@@ -43,3 +45,11 @@ Take $p=23$, $g=5$, Alice's $a=6$ and Bob's $b=15$.
 ### Common mistake
 
 Believing the shared secret is $g^{a}+g^{b}$ or $g^{ab}$ computed as $(g^{a})^{b}$ with ordinary rather than modular exponentiation. The other real failure is choosing a small subgroup: if $g$ is not a generator, or $p-1$ is smooth, the discrete logarithm falls to Pohlig–Hellman and the exchange provides no security.
+
+## Definition
+
+The shared secret is the other party's public value raised to one's own private exponent.
+
+## Related concepts
+
+This lesson builds on Discrete logarithms and Introduction to RSA cryptography and provides the foundation for ElGamal encryption.

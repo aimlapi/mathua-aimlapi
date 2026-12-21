@@ -53,3 +53,11 @@ Compute $F_7$ and check the sum identity.
 ### Common mistake
 
 Starting the recurrence at $F_0=0$ while indexing $F_1=1$ in a formula, which shifts every value by one place.
+
+## Definition
+
+The Fibonacci sequence begins with two ones, and every later term is the sum of the two before it.
+
+## Related concepts
+
+This lesson builds on Recursively defined sequences and applies them to Fibonacci and Binet's formula.

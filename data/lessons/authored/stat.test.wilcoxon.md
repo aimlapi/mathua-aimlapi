@@ -2,6 +2,8 @@
 
 The Wilcoxon signed-rank test compares paired differences without assuming normality.
 
+This lesson develops The Wilcoxon signed-rank test in statistics. It brings together Rank the absolute differences, Sum the signed ranks and Read the test conclusion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rank the absolute differences
 
 Discard zero differences. Rank the remaining absolute differences from smallest to largest. Tied ranks receive the average rank.
@@ -39,3 +41,15 @@ $$E[W^+] = \frac{n(n+1)}{4}, \qquad \operatorname{Var}(W^+) = \frac{n(n+1)(2n+1)
 The exact distribution is obtained by enumerating the $2^n$ sign patterns, which is feasible for small $n$; for larger $n$ the standardised $W^+$ is approximately normal, with a continuity correction of 0.5.
 
 Zero differences are discarded, which reduces $n$. Ties among absolute values receive average ranks, and the variance needs a correction for them. The test assumes symmetry of the difference distribution, not normality, and it is sensitive to the median of the differences rather than the mean. It is the paired analogue of the Mann-Whitney test and the rank analogue of the paired t test.
+
+## Definition
+
+The test statistic is usually the smaller of the two sums.
+
+### Common mistake
+
+A common mistake when working with The Wilcoxon signed-rank test is to skip the step "State the governing relation for the wilcoxon signed-rank test" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Nonparametric tests and The paired t test and applies them to The Wilcoxon signed-rank test.

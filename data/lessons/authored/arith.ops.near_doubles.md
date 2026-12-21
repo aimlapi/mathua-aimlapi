@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding two instead of one to the double, or doubling the larger number and forgetting the adjustment.
+
+## Definition
+
+A near double is a double plus or minus one, which turns a fact you know into the fact you need.
+
+## Related concepts
+
+This lesson builds on Single-digit addition and applies them to Near doubles.

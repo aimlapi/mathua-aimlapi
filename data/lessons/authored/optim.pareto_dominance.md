@@ -2,6 +2,8 @@
 
 Pareto dominance compares two feasible points without choosing a trade-off. It is the partial order that multiobjective optimisation works with.
 
+This lesson develops Pareto dominance in optimization. It brings together The definition, Weak dominance and A test on two points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 One point dominates another when no objective is worse and at least one objective is strictly better. A dominated point can be discarded without any preference between objectives.
@@ -39,3 +41,7 @@ Dominance is a partial order: it is transitive and antisymmetric, and it is not 
 ### Common mistake
 
 Treating an incomparable pair as a tie. Two designs that trade off are not equal, and any final choice between them embeds a preference that dominance cannot supply.
+
+## Related concepts
+
+This lesson builds on Anatomy of an optimization problem and provides the foundation for The Pareto front, Multiobjective KKT conditions and Non-dominated sorting.

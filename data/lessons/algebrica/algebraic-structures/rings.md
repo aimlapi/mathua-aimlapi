@@ -1,5 +1,6 @@
 # Rings
 
+This lesson develops Rings and fields in abstract algebra. It brings together Definition, Properties and Algebraic hierarchy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -127,3 +128,11 @@ Verify the identities in $\mathbb{Z}_6$.
 ### Counterexample
 
 The usual sign rule depends on distributivity and fails in a structure lacking it. Take the set $\mathbb{R}$ with $a \oplus b = a + b$ and $a \otimes b = |ab|$. The product is commutative and has identity 1, but $(-1)\otimes 1 = 1 \ne -1$, so negation does not distribute as a ring requires: in fact $(-1)\otimes(1 \oplus 1) = 2$ while $(-1)\otimes 1 \oplus (-1)\otimes1 = 2$ here, but $(-1)\otimes(-2) = 2$ while $-((-1)\otimes 2) = -2$, so the sign rule breaks and distributivity with it.
+
+### Common mistake
+
+A common mistake when working with Rings and fields is to skip the step "Add inside the abelian group (R,+)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subgroups and cosets and Factor difference of two squares and provides the foundation for Fields: definition, examples, and properties, Ideals in rings, Zero divisors and cancellation and Integral domains.

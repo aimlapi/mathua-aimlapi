@@ -1,5 +1,7 @@
 # Vector Components
 
+This lesson develops Vector components from magnitude and direction in trigonometry. It brings together Breaking a Vector Apart, From Components to Magnitude and Using Components and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Breaking a Vector Apart
 
 A vector with magnitude r and direction theta has horizontal component r cos(theta) and vertical component r sin(theta).
@@ -49,3 +51,15 @@ Resolve a force of 50 N at $120^\circ$ into components.
 ### Counterexample
 
 Using the reference angle instead of the actual angle loses the signs, and the vector points the wrong way. A force at $120^\circ$ has reference angle $60^\circ$, whose cosine is positive; using it gives $(25, 43.30)$, a different direction. The components require the quadrant, not just the magnitude of the angle.
+
+## Definition
+
+The components form a right triangle whose hypotenuse is the magnitude.
+
+### Common mistake
+
+A common mistake when working with Vector components from magnitude and direction is to skip the step "A vector with magnitude r and direction theta has horizontal component r cos(theta) and vertical component r sin(theta)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Right triangle trigonometry and Radians and degrees conversion and applies them to Vector components from magnitude and direction.

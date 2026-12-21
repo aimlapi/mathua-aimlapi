@@ -1,3 +1,5 @@
+This lesson develops Cosine function: properties, derivatives, and integrals in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the cosine function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The geometric construction of the cosine from the unit circle is developed in sine and cosine. Here the cosine is treated as a real function of a real variable.
@@ -90,3 +92,15 @@ Solve $\cos x = -0.3$ for $x$ in $[0,\pi]$.
 ### Counterexample
 
 The range of $\arccos$ is $[0,\pi]$, not $[-\pi/2,\pi/2]$, and using the wrong range loses solutions. The equation $\cos x = 0.5$ has solutions $\pm\pi/3$ plus periods; the principal value $\arccos(0.5) = \pi/3$ is only one of them, and restricting to $[-\pi/2,\pi/2]$ would wrongly exclude $-\pi/3$.
+
+## Definition
+
+The geometric construction of the cosine from the unit circle is developed in sine and cosine.
+
+### Common mistake
+
+A common mistake when working with Cosine function: properties, derivatives, and integrals is to skip the step "Read the period 2pi and amplitude 1 off the wave graph" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine function: properties, derivatives, and integrals and provides the foundation for Secant function: reciprocal properties and calculus, Higher derivatives of sine and cosine and Taylor series of sine and cosine.

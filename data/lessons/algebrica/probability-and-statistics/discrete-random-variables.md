@@ -1,3 +1,5 @@
+This lesson develops Discrete random variables in statistics. It brings together Definition of a discrete random variable, Discrete probability distribution and Joint probability distributions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition of a discrete random variable
 
 A **discrete random variable** is a function that assigns a real number to each element of a discrete sample space. In other words, it maps the possible outcomes of a random experiment to numerical values that can be analyzed statistically. Formally, a discrete random variable is a function:
@@ -11,10 +13,10 @@ where \(\Omega\) is a discrete sample space.
 
 To illustrate the concept in a simple way, consider an experiment where a single die is rolled twice, and let the random variable \(X\) represent the number of sixes obtained. The possible values of \(X\) are 0, 1, and 2 where 0 means that no six appears in the two rolls, 1 means that exactly one six appears, and 2 means that both rolls show a six.
 
-\(x\)| 0| 1| 2  
----|---|---|---  
-\[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]  
-  
+\(x\)| 0| 1| 2
+---|---|---|---
+\[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]
+
 where \(x\) represents the possible outcomes of the random variable \(X\) and \(f(x)\) represents the probability associated with each outcome. The probabilities satisfy:
 
 \[\sum f(x) = 1 \]
@@ -27,19 +29,19 @@ Since probability calculations can be tricky at first, the following shows how t
 \[\begin{aligned} P(X = 0) &= \left(\frac{5}{6}\right)^2 = \frac{25}{36} \\\\[1em] P(X = 1) &= 2 \cdot \frac{1}{6} \cdot \frac{5}{6} = \frac{10}{36} \\\\[1em] P(X = 2) &= \left(\frac{1}{6}\right)^2 = \frac{1}{36} \end{aligned} \]
 
   * In the case of \(x = 0\), both dice show numbers other than six. Since the probability of not getting a six on a single roll is \(\tfrac{5}{6}\), the probability that this happens twice in a row is \(\left(\tfrac{5}{6}\right)^2\).
-  * In the case of \(x = 1\), exactly one six appears in the two rolls. There are two possible ways this can happen: the first die shows a six and the second does not,  
+  * In the case of \(x = 1\), exactly one six appears in the two rolls. There are two possible ways this can happen: the first die shows a six and the second does not,
 or the first does not show a six and the second does. Each event has a probability of \(\tfrac{1}{6} \cdot \tfrac{5}{6}\), so the total probability is \(2 \cdot \tfrac{1}{6} \cdot \tfrac{5}{6}\).
   * Finally, in the case of \(x = 2\), both dice show a six. Since the probability of rolling a six on a single die is \(\tfrac{1}{6}\), the probability that this occurs twice in a row is \(\left(\tfrac{1}{6}\right)^2\).
 
 
 ## Discrete probability distribution
 
-A discrete random variable has a certain probability of taking each of its possible values.  
+A discrete random variable has a certain probability of taking each of its possible values.
 This probability is described by a function \(f(x)\), called the probability mass function or **discrete probability distribution**. For such a distribution, the following conditions must hold:
 
 \[\begin{aligned} & f(x) \ge 0 \\\\[8pt] & \sum_x f(x) = 1 \\\\[5pt] & P(X = x) = f(x) \end{aligned} \]
 
-These conditions ensure that all probabilities are non-negative, that their total equals one,  
+These conditions ensure that all probabilities are non-negative, that their total equals one,
 and that the probability of a specific value \(x\) is exactly given by its corresponding \(f(x)\).
 
 
@@ -49,17 +51,17 @@ When dealing with a discrete random variable \(X\), it is often useful to descri
 
 The function \(F(x)\) expresses the total probability accumulated up to \(x\). It is defined for all real values of \(x\) and increases step by step as new probability mass is added. Being cumulative by nature, \(F(x)\) is always non-decreasing and never exceeds 1. To better illustrate the concept, let us return to the example of rolling two dice and show how the cumulative distribution function is constructed. The random variable \(X\) represents the number of sixes obtained. Its probability mass function is:
 
-\(x\)| 0| 1| 2  
----|---|---|---  
-\[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]  
-  
-The cumulative distribution function (F(x)) is obtained by adding the probabilities  
+\(x\)| 0| 1| 2
+---|---|---|---
+\[f(x)\]| \[\frac{25}{36}\]| \[\frac{10}{36}\]| \[\frac{1}{36}\]
+
+The cumulative distribution function (F(x)) is obtained by adding the probabilities
 up to each value of \(x\):
 
-\(x\)| 0| 1| 2  
----|---|---|---  
-\[F(x)\]| \[\frac{25}{36}\]| \[\frac{35}{36}\]| \[1\]  
-  
+\(x\)| 0| 1| 2
+---|---|---|---
+\[F(x)\]| \[\frac{25}{36}\]| \[\frac{35}{36}\]| \[1\]
+
 In fact, we have:
 
 \[\begin{aligned} F(0) &= P(X \le 0) = f(0) = \tfrac{25}{36} \\\\[6pt] F(1) &= P(X \le 1) = f(0) + f(1) = \tfrac{25}{36} + \tfrac{10}{36} = \tfrac{35}{36} \\\\[6pt] F(2) &= P(X \le 2) = f(0) + f(1) + f(2) = 1 \end{aligned} \]
@@ -127,3 +129,11 @@ For the variance, expand the square around $\mu = E[X]$:
 $$\operatorname{Var}(X) = \sum_x (x-\mu)^2 p(x) = \sum_x x^2 p(x) - 2\mu\sum_x x p(x) + \mu^2\sum_x p(x) = E[X^2] - \mu^2.$$
 
 The second form is usually the faster one to compute, but it can suffer cancellation when the values are large and the spread is small.
+
+### Common mistake
+
+A common mistake when working with Discrete random variables is to skip the step "Map die-roll outcomes to X = 0, 1, 2 sixes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and provides the foundation for Random variables, Expected value of a random variable and Bernoulli distribution.

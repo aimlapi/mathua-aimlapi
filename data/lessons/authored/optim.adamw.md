@@ -69,3 +69,11 @@ Decoupled decay multiplies the weight by \(1-\eta\lambda\) before the adaptive s
 ### Common mistake
 
 Tuning the coupled weight decay as if it were a penalty coefficient. Its effect depends on the adaptive denominator, so the same value is not comparable across runs.
+
+## Definition
+
+Adam adds weight decay to the gradient, so the decay is divided by the adaptive denominator along with everything else.
+
+## Related concepts
+
+This lesson builds on Adam and Adaptive step sizes and provides the foundation for Weight decay as a constraint.

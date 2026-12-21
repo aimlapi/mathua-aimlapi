@@ -43,3 +43,7 @@ Take $a=2$ and $n=15=3\cdot 5$.
 ### Common mistake
 
 Treating $\left(\frac{a}{n}\right)=1$ as a certificate that $a$ is a square. Only $-1$ is decisive; $+1$ is inconclusive for composite $n$.
+
+## Related concepts
+
+This lesson builds on Legendre symbol and applies them to The Jacobi symbol.

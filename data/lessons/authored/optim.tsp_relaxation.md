@@ -43,3 +43,11 @@ The TSP polytope is the convex hull of incidence vectors of Hamiltonian cycles. 
 ### Common mistake
 
 Treating the degree constraints as sufficient. A solution of the degree LP can be a collection of disjoint cycles, which is not a tour; the subtour cuts are what rule that out.
+
+## Definition
+
+The assignment relaxation is easy and its bound is usually weak.
+
+## Related concepts
+
+This lesson builds on Branch and cut and LP relaxation and applies them to Travelling salesman relaxations.

@@ -2,6 +2,8 @@
 
 The dominated convergence theorem lets a limit pass through an integral when a single integrable function dominates the sequence.
 
+This lesson develops The dominated convergence theorem in real analysis. It brings together Limit of integrals, The dominating function and Indicator sequence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Limit of integrals
 
 If the functions converge pointwise and are dominated by an integrable function, the integrals converge to the integral of the limit. The dominating function prevents mass from escaping.
@@ -43,3 +45,15 @@ Compute $\lim_n \int_0^1 \frac{n x}{1 + n^2 x^2}\,dx$.
 ### Counterexample
 
 A dominating integrable function cannot be dropped. On $(0,1)$ let $f_n = n\mathbf{1}_{(0,1/n)}$, which converges pointwise to 0 while every integral is 1. The least dominating function is essentially $1/x$, which is not integrable, so the theorem does not apply and the conclusion is false.
+
+## Definition
+
+If the functions converge pointwise and are dominated by an integrable function, the integrals converge to the integral of the limit.
+
+### Common mistake
+
+A common mistake when working with The dominated convergence theorem is to skip the step "Write the governing relation for the dominated convergence theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Lebesgue integral and provides the foundation for The Radon-Nikodym theorem.

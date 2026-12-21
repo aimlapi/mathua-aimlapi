@@ -22,3 +22,7 @@ Every whole number can be written as a fraction, but writing it does not change 
 The whole number 5 equals \(15/3\), not \(5/5\), and not \(5/3\). The test is whether
 the denominator divides the numerator exactly: \(6/2 = 3\) is a whole number, \(7/2 = 3.5\)
 is not.
+
+## Related concepts
+
+This lesson builds on What is a fraction and applies them to Whole numbers written as fractions.

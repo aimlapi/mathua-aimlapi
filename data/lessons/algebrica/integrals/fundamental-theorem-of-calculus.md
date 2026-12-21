@@ -1,5 +1,6 @@
 # Fundamental Theorem of Calculus
 
+This lesson develops Fundamental Theorem of Calculus in calc1. It brings together Introduction, The First Fundamental Theorem of Calculus and Extension to variable limits of integration and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -272,3 +273,15 @@ This is precisely the setting of the First Fundamental Theorem: if \( F(x) = \in
 The result follows immediately from the theorem, with no integration required.
 
 > The derivative of the accumulation function recovers the integrand evaluated at \( x \). Note that \( e^{-t^2} \) has no closed-form antiderivative in terms of elementary functions, yet the First Fundamental Theorem allows us to differentiate the integral without ever computing it explicitly.
+
+## Definition
+
+Differentiation describes instantaneous variation, while integration measures accumulated quantity.
+
+### Common mistake
+
+A common mistake when working with Fundamental Theorem of Calculus is to skip the step "Contrast instantaneous variation with accumulated quantity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Derivative as slope of tangent line and provides the foundation for Accumulation functions, Differentiation under the integral sign, Net change theorem and Differentiation of integrals with variable limits.

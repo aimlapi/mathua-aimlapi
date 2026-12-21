@@ -45,3 +45,11 @@ Rate $1/2$, constraint length $K=3$, generators $g_1=1+D+D^2$ and $g_2=1+D^2$; i
 ### Common mistake
 
 Forgetting the zero flush bits truncates the last input bit's contribution, because the encoder still holds $K-1$ bits of memory; a trellis that stops early loses the tail of the codeword.
+
+## Definition
+
+The encoder is a shift register, and the decoder searches a trellis for the most likely path.
+
+## Related concepts
+
+This lesson builds on Linear codes and applies them to Convolutional codes.

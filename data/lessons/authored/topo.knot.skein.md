@@ -2,6 +2,8 @@
 
 A skein relation computes an invariant by comparing three diagrams that differ at one crossing. The Alexander, Jones and HOMFLY polynomials each satisfy their own relation.
 
+This lesson develops Skein relations in topology. It brings together The three diagrams, The normalization and The crossing count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three diagrams
 
 A skein relation involves three links: a positive crossing, a negative crossing and the smoothed diagram. Each relation therefore has three terms.
@@ -67,3 +69,15 @@ matrix $\begin{pmatrix}-1&1\\0&-1\end{pmatrix}$ by a different route.
 The skein relation alone cannot distinguish links with the same polynomial. Every split link has
 $\nabla = 0$, and so do many non-split links, so a vanishing polynomial is not evidence of
 splitting. The relation computes an invariant; it does not decide knot type.
+
+## Definition
+
+The unknot is assigned the value one.
+
+### Common mistake
+
+A common mistake when working with Skein relations is to skip the step "Count the diagrams" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Alexander polynomial and applies them to Skein relations.

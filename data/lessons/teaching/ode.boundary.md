@@ -49,3 +49,7 @@ Compare $y(0)=0$, $y(\pi)=0$: then $C_2\sin\pi=0$ for every $C_2$, so the soluti
 ### Common mistake
 
 Assuming every boundary value problem has a unique solution. The interval length relative to the natural frequency decides it, and at a resonant length the data must be compatible.
+
+## Related concepts
+
+This lesson builds on Sturm-Liouville theory and provides the foundation for The shooting method, Finite-difference methods for boundary-value problems, Well-posed problems and Boundary layers.

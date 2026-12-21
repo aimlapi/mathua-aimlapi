@@ -2,6 +2,8 @@
 
 **Trapezoid rule:** estimate the integral over one interval by the area of the trapezoid under the straight line joining the two endpoint values.
 
+This lesson develops The trapezoid rule in numerical analysis. It brings together Replacing the curve by a chord, Worked: the square over an interval and When it is exact and when it is not and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Replacing the curve by a chord
 
 The integral is the area under the curve. The trapezoid rule replaces the curve on the interval by the chord joining its endpoints and takes the area of the resulting trapezoid, which is the width times the average of the two endpoint values. It is exact for straight lines and is the simplest of all quadrature rules.
@@ -36,3 +38,7 @@ The rule is the integral of the linear interpolant. The interpolation error on $
 ### Common mistake
 
 using the rule with $h$ as the number of subintervals rather than the width, which scales the answer by a factor of $n$.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for The midpoint rule and Simpson's rule.

@@ -19,3 +19,11 @@ The unknown addend is the gap between the known part and the total.
 ### Common mistake
 
 The unknown is found by subtracting the known addend from the total, not the total from the known addend. From $x + \frac{3}{8} = \frac{7}{8}$ the answer is $\frac{7}{8} - \frac{3}{8} = \frac{1}{2}$. Reversing the order gives $\frac{3}{8} - \frac{7}{8} = -\frac{1}{2}$, which does not satisfy the equation. Substitute the result back to settle the order.
+
+## Definition
+
+A missing addend is the number that completes a given total.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and applies them to Finding a missing addend.

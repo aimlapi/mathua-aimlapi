@@ -1,5 +1,7 @@
 # Bernoulli numbers
 
+This lesson develops Bernoulli numbers in calc2. It brings together The generating function, The first Bernoulli numbers and Odd terms vanish and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The generating function
 
 The Bernoulli numbers are the coefficients in \(x/(e^x-1) = \sum B_n x^n/n!\). Expanding both factors around zero fixes them one at a time: \(B_0 = 1\) from the constant term, then \(B_1 = -1/2\) from the coefficient of \(x\). The series converges for \(|x| < 2\pi\), the distance to the nearest pole.
@@ -49,3 +51,15 @@ This triangular system solves for \(B_m\) because the \(k=m\) term has coefficie
 \frac{x}{e^x-1}+\frac{x}{2}=\frac{x}{2}\coth\frac{x}{2},
 \]
 which is an even function, so the coefficients of odd powers above the first vanish. The series converges for \(|x|<2\pi\), the distance from zero to the nearest pole at \(x=\pm 2\pi i\).
+
+## Definition
+
+The Bernoulli numbers are the coefficients in \(x/(e^x-1) = \sum B_n x^n/n!\).
+
+### Common mistake
+
+A common mistake when working with Bernoulli numbers is to skip the step "Write the generating function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and Power series and applies them to Bernoulli numbers.

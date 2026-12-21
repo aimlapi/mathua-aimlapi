@@ -43,3 +43,11 @@ Give a composition series of $S_4$ and its factors.
 ### Counterexample
 
 Composition series do not see the extension structure, so groups with the same factors can differ. Both $C_4$ and $C_2 \times C_2$ have order 4; the first has a composition series with factors $C_2, C_2$ and the second the same factors, yet the groups are not isomorphic. Jordan–Hölder gives an invariant, not a classification.
+
+### Common mistake
+
+A common mistake when working with Composition series is to skip the step "Start from a normal series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Simple groups and Quotient groups and isomorphism theorems and applies them to Composition series.

@@ -49,3 +49,11 @@ The cost is one linear solve with the inner Hessian, or one Hessian-vector produ
 ### Common mistake
 
 Ignoring the term \(\partial w/\partial\lambda\) and using only the explicit derivative. That is correct only when the inner problem is constrained so that \(w\) cannot move, which is never the case for an unconstrained inner objective.
+
+## Definition
+
+The linear system is the Hessian of the training loss, so one hypergradient needs one Hessian-vector product solve.
+
+## Related concepts
+
+This lesson builds on Meta-gradients and Implicit differentiation of layers and applies them to Hyperparameter gradients.

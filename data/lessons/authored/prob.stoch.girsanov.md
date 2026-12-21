@@ -2,6 +2,8 @@
 
 Girsanov's theorem changes the drift of a Brownian motion by reweighting the probability measure with an exponential martingale.
 
+This lesson develops Girsanov's theorem in probability theory. It brings together The density, Effect on drift and Condition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The density
 
 The Radon-Nikodym density is the exponential of a stochastic integral minus half its quadratic variation.
@@ -61,3 +63,11 @@ Completing the square in the Gaussian integral gives \(\Phi(-1+1)=\Phi(0)=\tfrac
 ### Common mistake
 
 The density is not \(\exp(-\int\theta\,dB+\tfrac12\int\theta^2)\). The sign of the quadratic term is fixed by \(\mathbb{E}[Z_T]=1\); with a plus sign the expectation is \(e^{\int\theta^2}\), which is not one except in the trivial case.
+
+## Definition
+
+The Radon-Nikodym density is the exponential of a stochastic integral minus half its quadratic variation.
+
+## Related concepts
+
+This lesson builds on The Ito isometry and applies them to Girsanov's theorem.

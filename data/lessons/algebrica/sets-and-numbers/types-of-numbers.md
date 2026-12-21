@@ -151,3 +151,11 @@ Classify 0, −5, 3/4 and π by the smallest set containing each.
 ### Common mistake
 
 The sets are nested, so a number belongs to all larger sets too. Saying "3/4 is only rational and not real" is false, and saying "0 is not a whole number" contradicts the definition. Name the smallest set that fits and note the nesting.
+
+## Definition
+
+Number types nest: natural numbers are whole numbers, whole numbers include zero, integers add negatives, rationals add ratios and reals add the irrationals.
+
+## Related concepts
+
+This lesson builds on Real numbers and the number line and applies them to Types of numbers.

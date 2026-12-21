@@ -15,7 +15,7 @@ denominator turns the question into comparing numerators.
 
 A \(\frac{7}{10}\) liter bottle holds more than a \(\frac{2}{3}\) liter one?
 Benchmark against \(\frac{1}{2}\): \(\frac{7}{10} > \frac{1}{2}\) but
-\(\frac{2}{3} > \frac{1}{2}\) too, so compare directly, 
+\(\frac{2}{3} > \frac{1}{2}\) too, so compare directly,
 \(\frac{21}{30}\) against \(\frac{20}{30}\) means the first bottle holds more.
 Benchmarks settle easy cases; a common denominator settles every case.
 
@@ -50,3 +50,11 @@ The larger numerator does not by itself name the larger fraction when the denomi
 differ: \(\frac{5}{6}\) has the smaller numerator but a larger denominator, and it is smaller than
 \(\frac{7}{8}\). Also, "how much more" asks for a difference; answering only "Tariq" leaves half the
 question unanswered.
+
+## Definition
+
+Comparison word problems with fractions ask which is more: "did Ana or Ben eat more pizza?" or "which container holds more?" The arithmetic is always a comparison between two fractions, so the real work is reading: extract both quantities, then compare them on the same scale.
+
+## Related concepts
+
+This lesson builds on Compare fractions: which is larger and Benchmark fractions: closer to 0, 1/2, or 1 and applies them to Fraction comparison word problems.

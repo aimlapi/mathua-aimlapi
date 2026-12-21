@@ -57,3 +57,11 @@ The smallest fixed point in \([0,1]\) is \(1/3\).
 ### Common mistake
 
 A mean offspring count above one does not make survival certain. It makes survival possible: here the process dies out with probability \(1/3\) and survives with probability \(2/3\). Certain survival needs \(m>1\) together with a smallest fixed point of 0, which happens only in degenerate cases.
+
+## Definition
+
+The mean offspring count is p1 plus twice p2.
+
+## Related concepts
+
+This lesson builds on Markov chains and applies them to Branching processes.

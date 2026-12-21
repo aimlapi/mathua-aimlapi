@@ -37,3 +37,15 @@ Simplify 3(x + 2) + 4(x − 1).
 ### Common mistake
 
 Only like terms combine; x terms and constants stay separate. Writing 7x + 2 as 9x treats 2 as an x-term and overcounts by 2x for every x. Track the two families separately until the end.
+
+## Definition
+
+Doing them in that order prevents the common error of adding terms that are not alike.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Distributive property and applies them to Distributing and simplifying.

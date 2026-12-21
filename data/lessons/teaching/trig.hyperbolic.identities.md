@@ -2,6 +2,8 @@
 
 **Hyperbolic identity:** an identity among the hyperbolic functions, mirroring a trigonometric identity with occasional sign changes that come from the minus sign in the defining difference.
 
+This lesson develops Hyperbolic identities in trigonometry. It brings together The basic identity, The divided forms and Addition formulas and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The basic identity
 
 The hyperbolic cosine squared minus the hyperbolic sine squared equals one, for every real input. The identity follows directly from the definitions in terms of exponentials, because the product of the two exponential terms cancels in the difference and leaves one. This is the hyperbolic analogue of the Pythagorean identity, and every other hyperbolic identity is derived from it by division, exactly as the trigonometric variants are.
@@ -39,3 +41,11 @@ Compute $\sinh(x + y)$ for $\sinh x = 3/5$, $\cosh x = 4/5$, $\sinh y = 5/13$, $
 ### Counterexample
 
 The hyperbolic cosine of a sum has a plus sign on the cross term, unlike the circular case, and using the circular sign gives a false identity. For small $x = y = 0.1$ the correct $\cosh 0.2 \approx 1.0201$ while the circular-style formula would give a smaller value. The sign difference comes from the minus in the Pythagorean analogue.
+
+### Common mistake
+
+A common mistake when working with Hyperbolic identities is to skip the step "Write both functions with exponentials" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic sine and cosine functions and Pythagorean identity sin²θ + cos²θ = 1 and provides the foundation for Addition formulas for hyperbolic functions.

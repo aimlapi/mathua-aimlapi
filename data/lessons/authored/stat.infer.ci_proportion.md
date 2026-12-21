@@ -73,3 +73,11 @@ covers \(p\) with probability close to the nominal level when \(n\hat{p}\) and \
 ### Common mistake
 
 The interval is not the range of plausible values for the next poll. A new poll has its own sampling error, and the spread of repeated poll results is wider than the confidence interval for the proportion.
+
+## Definition
+
+A proportion is a mean in disguise.
+
+## Related concepts
+
+This lesson builds on Standard error of a proportion and applies them to Confidence interval for a proportion.

@@ -1,5 +1,7 @@
 # The ridge penalty
 
+This lesson develops The ridge penalty in machine learning. It brings together The L2 term, Why shrink the weights and Ridge against lasso and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The L2 term
 
 Ridge regression adds a penalty to the loss:
@@ -45,3 +47,11 @@ The Lagrangian of the constrained problem is the penalised objective with a mult
 ### Common mistake
 
 standardising the features before penalising; otherwise the penalty falls unequally on columns measured in different units.
+
+## Definition
+
+The penalty grows with the square of each weight, so the training step is pulled toward smaller weights, and the strength \(\lambda\) decides how much.
+
+## Related concepts
+
+This lesson builds on Regularization (L2 weight decay) and provides the foundation for Lasso regression and Elastic net.

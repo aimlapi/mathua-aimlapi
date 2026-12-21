@@ -2,6 +2,8 @@
 
 Sample complexity is the number of examples needed to meet an error and confidence target. It converts a learning guarantee into a data requirement.
 
+This lesson develops Sample complexity of learning in machine learning. It brings together The growth, Finite classes and Infinite classes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The growth
 
 The bound grows with the capacity and with \(1/\epsilon\). The confidence enters through a logarithm of \(1/\delta\).
@@ -43,3 +45,11 @@ Combine Sauer's bound $\Pi_{\mathcal H}(m)\le(em/d)^d$ with the union-bound argu
 ### Common mistake
 
 quoting the sample complexity without the constants and treating it as an exact requirement; it is an upper bound with unspecified constants.
+
+## Definition
+
+Sample complexity is the number of examples needed to meet an error and confidence target.
+
+## Related concepts
+
+This lesson builds on PAC learning and applies them to Sample complexity of learning.

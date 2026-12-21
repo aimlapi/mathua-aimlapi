@@ -9,7 +9,7 @@ Imagine gathering donations to pay for a $$\$10{,}000$$ medical procedure you ca
 To reach $$\$10{,}000$$, altogether you'd need to have
 
 $$
- 20x+100y=10000 
+ 20x+100y=10000
 $$
 
 This is an example of a line equation in *standard form*.
@@ -21,7 +21,7 @@ Standard Form
 It is always possible to write an equation for a line in the form
 
 $$
- Ax+By=C 
+ Ax+By=C
 $$
 
 where $A$, $B$, and $C$ are three numbers (each of which might be 0, although at least one of $A$ and $B$ must be nonzero). This form of a line equation is called *standard form*. In the context of an application, the meaning of $A$, $B$, and $C$ depends on that context. This equation is called "standard" form perhaps because *any* line can be written this way, even vertical lines, which do not have slope and therefore cannot be written using slope-intercept or point-slope form.
@@ -31,7 +31,7 @@ where $A$, $B$, and $C$ are three numbers (each of which might be 0, although at
 Returning to the example with donations for the medical procedure, let's examine the equation
 
 $$
- 20x+100y=10000 
+ 20x+100y=10000
 $$
 
 . What units are attached to each part of this equation? The 10000 is in dollars. Both $x$ and $y$ are numbers of people. Both the 20 and the 100 are in dollars per person. So the terms $20x$ and $100y$ are ultimately in dollars. Note how both sides of the equation are in dollars.
@@ -51,7 +51,7 @@ What is the $y$-intercept? Since we've already converted the equation into slope
 What does a graph for this line look like? We've already converted into slope-intercept form, and we could use that to make the graph. But when given a line in standard form, there is another approach that may be preferable. Returning to
 
 $$
- 20x+100y=10000 
+ 20x+100y=10000
 $$
 
 , let's calculate the $y$-intercept and the $x$-intercept from scratch. Recall that these are *points* where the line crosses the $y$-axis and $x$-axis. To be on the $y$-axis means that $x=0$, and to be on the $x$-axis means that $y=0$. All these "0"s make the resulting algebra easy to finish:
@@ -73,7 +73,7 @@ James owns a restaurant that uses about 32 lb of flour every day. He just purcha
 Since the rate of change is constant ($-32$ lb every day), and we know the initial value, we can model the amount of flour at the restaurant with a  slope-intercept form  equation:
 
 $$
- y=-32x+1200 
+ y=-32x+1200
 $$
 
 where $x$ represents the number of days passed since the initial purchase, and $y$ represents the amount of flour left (in lb).
@@ -133,7 +133,7 @@ With both intercepts' coordinates, we can graph the line:
 There is a slope triangle from the $x$-intercept to the origin up to the $y$-intercept. It tells us that the slope is
 
 $$
- m=\frac{\Delta y}{\Delta x}=\frac{2}{3} 
+ m=\frac{\Delta y}{\Delta x}=\frac{2}{3}
 $$
 
 .
@@ -215,7 +215,7 @@ Write the equation $y=\frac{2}{3}x+2$ in standard form.
 Once we subtract $\frac{2}{3}x$ on both sides of the equation, we have
 
 $$
- -\frac{2}{3}x+y=2 
+ -\frac{2}{3}x+y=2
 $$
 
 Technically, this equation is already in standard form $Ax+By=C$. However, you might like to end up with an equation that has no fractions, so you could multiply each side by 3:
@@ -265,3 +265,7 @@ Find the intercepts and slope of $3x+4y=12$.
 ### Common mistake
 
 Reading the slope as $A/B$ rather than $-A/B$, which reports the wrong sign.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for x- and y-intercepts of a line.

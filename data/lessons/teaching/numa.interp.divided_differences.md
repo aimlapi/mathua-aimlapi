@@ -36,3 +36,7 @@ The recursion is exactly the coefficient condition that makes the Newton form re
 ### Common mistake
 
 subtracting in the wrong order within a divided difference, which flips every sign in the table.
+
+## Related concepts
+
+This lesson builds on Lagrange interpolation and provides the foundation for Cubic splines and Hermite interpolation.

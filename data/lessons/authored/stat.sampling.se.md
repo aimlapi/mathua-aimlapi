@@ -1,5 +1,7 @@
 # The standard error
 
+This lesson develops The standard error in statistics. It brings together The precision of an estimate, The square root of the sample size and Comparing with the standard deviation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The precision of an estimate
 
 The standard error is the standard deviation of the sample mean, and it measures how precisely the mean has been estimated rather than how spread out the data is. A second sample would give a different mean, and the standard error is the typical size of that difference.
@@ -41,3 +43,15 @@ The square root is what makes precision improve slowly: the standard error is pr
 When $\sigma$ is unknown it is replaced by $s$, and the ratio $(\bar{X} - \mu)/(s/\sqrt{n})$ follows a t distribution rather than a normal one. For a proportion, the analogous result is $SE(\hat{p}) = \sqrt{\hat{p}(1-\hat{p})/n}$, obtained from the variance of a Bernoulli variable. For a nonlinear transformation of an estimate, the delta method gives $SE(g(\hat{\theta})) \approx |g'(\hat{\theta})|\,SE(\hat{\theta})$.
 
 With sampling without replacement from a finite population, the variance is multiplied by $(N-n)/(N-1)$, which is close to one when the population is much larger than the sample. The bootstrap estimates the standard error by resampling when no formula is available, at the cost of relying on the sample as a stand-in for the population.
+
+## Definition
+
+The standard error is the standard deviation of the sample mean, and it measures how precisely the mean has been estimated rather than how spread out the data is.
+
+### Common mistake
+
+A common mistake when working with The standard error is to skip the step "Define the standard error" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sampling distributions and Calculate the mean and provides the foundation for The one-sample z statistic, Standard error of a proportion and Bootstrap confidence intervals.

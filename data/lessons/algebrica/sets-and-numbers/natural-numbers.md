@@ -1,5 +1,6 @@
 # Natural Numbers
 
+This lesson develops Euler's totient function in number theory. It brings together Introduction, The Peano axioms and Set-theoretic construction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -161,3 +162,7 @@ Among $1,\dots,n$, the numbers not coprime to $n$ are those divisible by some $p
 ### Common mistake
 
 Multiplying the fractions but forgetting to multiply back by $n$, which gives $8/30$. The totient of 360 is 96, an integer well below 360 but far above 1.
+
+## Related concepts
+
+This lesson builds on Fermat's little theorem and Prime factorization and provides the foundation for Introduction to RSA cryptography, Primitive roots, Möbius function and inversion and The Carmichael function.

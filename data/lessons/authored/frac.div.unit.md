@@ -22,3 +22,11 @@ Dividing by \(\frac{1}{n}\) multiplies the dividend by \(n\); it does not divide
 \(n\). The value of \(\frac{3}{4} \div \frac{1}{8}\) is \(\frac{3}{4} \times 8 = 6\), not
 \(\frac{3}{32}\). The quotient counts eighths, so it must be larger than \(\frac{3}{4}\), not
 smaller.
+
+## Definition
+
+The answer is the dividend multiplied by \(n\), so the operation enlarges any positive value.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Dividing by a unit fraction.

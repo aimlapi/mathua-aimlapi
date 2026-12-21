@@ -27,3 +27,11 @@ When the total is known and one addend is known, the missing value is the total 
 ## Worked example
 
 \(7 + \square = 15\). Subtract the known addend: \(15 - 7 = 8\). Check by adding back: \(7 + 8 = 15\). A missing addend is always the whole minus the part you know.
+
+## Definition
+
+Solving it uses subtraction, which is why the two operations belong together.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and Two-digit subtraction and applies them to Missing addends.

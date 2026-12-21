@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Using 100 minutes to the hour, which turns 150 minutes into 1 hour 50 minutes.
+
+## Definition
+
+Hours and minutes are not decimal, so converting between them uses sixty rather than ten.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and applies them to Converting hours and minutes.

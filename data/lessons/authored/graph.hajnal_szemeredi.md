@@ -2,6 +2,8 @@
 
 The Hajnal-Szemeredi theorem guarantees an equitable colouring with one more colour than the maximum degree.
 
+This lesson develops The Hajnal-Szemeredi theorem in graph theory. It brings together Equitable colouring, Class sizes and Sharpness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equitable colouring
 
 An equitable \(k\)-colouring partitions the vertices into \(k\) independent classes whose sizes differ by at most one. The theorem says every graph with maximum degree \(\Delta\) has an equitable \((\Delta+1)\)-colouring.
@@ -39,3 +41,11 @@ Induct on $n$. Choose a set $S$ of $r$ vertices whose removal keeps the maximum 
 ### Common mistake
 
 dropping the divisibility of $n$ by $r$; the equitable partition asks for equal class sizes, which is impossible otherwise.
+
+## Definition
+
+One colour beyond the maximum degree is always enough, and the class sizes can always be balanced.
+
+## Related concepts
+
+This lesson builds on Edge coloring and applies them to The Hajnal-Szemeredi theorem.

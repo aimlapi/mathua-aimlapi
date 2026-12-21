@@ -2,6 +2,8 @@
 
 Push-relabel works with a preflow that may violate conservation, and repairs it with local push and relabel operations.
 
+This lesson develops The push-relabel algorithm in graph theory. It brings together Preflow and labels, Push and relabel and The complexity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Preflow and labels
 
 The algorithm saturates every edge out of the source, then maintains a height label on each vertex. Flow may enter a vertex faster than it leaves, so conservation is temporarily violated.
@@ -41,3 +43,11 @@ The labelling invariant makes $h$ a lower bound on the residual distance to $t$,
 ### Common mistake
 
 allowing a push to a vertex of equal label; the invariant needs $h(u)=h(v)+1$ for a push along $u	o v$.
+
+## Definition
+
+Flow may enter a vertex faster than it leaves, so conservation is temporarily violated.
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to The push-relabel algorithm.

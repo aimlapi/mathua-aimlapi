@@ -41,3 +41,11 @@ Every nonzero satisfies $|i-j|\le\max(p,q)$, so only $p+q+1$ diagonals can be no
 ### Common mistake
 
 storing a banded matrix densely and then complaining about memory; the sparsity is structural and known before the numbers are read.
+
+## Definition
+
+Banded elimination costs O(n p squared) when p and q are comparable.
+
+## Related concepts
+
+This lesson builds on The Thomas algorithm and applies them to Banded storage.

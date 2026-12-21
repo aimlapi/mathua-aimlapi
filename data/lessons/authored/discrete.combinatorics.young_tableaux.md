@@ -43,3 +43,11 @@ Count the standard Young tableaux of shape $\lambda=(3,2)$, so $n=5$.
 ### Common mistake
 
 Using the product of the row lengths instead of the hook lengths overcounts. A second error is drawing the diagram with the columns before the rows, which changes which cells are corners and breaks the recursion even though the shape is transposed.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Integer partitions and applies them to Standard Young tableaux.

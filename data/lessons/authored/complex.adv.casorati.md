@@ -2,6 +2,8 @@
 
 Near an essential singularity an analytic function comes arbitrarily close to every complex value.
 
+This lesson develops The Casorati-Weierstrass theorem in complex numbers. It brings together Identify an essential singularity, Describe the local image and Apply Casorati-Weierstrass and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify an essential singularity
 
 Look at the Laurent series at the point. An essential singularity has infinitely many negative-power terms. A pole has only finitely many.
@@ -45,3 +47,11 @@ Take $f(z)=e^{1/z}$ near $z_0=0$ and the target $w=-3$.
 ### Common mistake
 
 Density does not mean surjectivity or that every value is attained near the singularity. The function $e^{1/z}$ never takes the value 0, since $e^{u}\ne0$ for every $u$, yet 0 is a limit point of its values near 0; concluding that $e^{1/z}=0$ has solutions near the origin confuses density with hitting.
+
+## Definition
+
+The theorem rules out a removable singularity or a pole when the image is not dense.
+
+## Related concepts
+
+This lesson builds on Laurent series and Residues and the residue theorem and applies them to The Casorati-Weierstrass theorem.

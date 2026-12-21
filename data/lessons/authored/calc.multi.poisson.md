@@ -2,6 +2,8 @@
 
 The Poisson equation prescribes the Laplacian of an unknown function. It models steady heat flow with sources, electrostatics and potential flow.
 
+This lesson develops The Poisson equation in calc3. It brings together The Laplacian, A particular solution and Compatibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Laplacian
 
 For a quadratic function, the Laplacian is constant. The coefficients determine the source strength. A positive Laplacian means a source and a negative Laplacian means a sink.
@@ -45,3 +47,11 @@ Take $f(\theta) = \cos\theta$ and evaluate at $r = \tfrac12$, $\theta = 0$.
 ### Common mistake
 
 The kernel normalises to one, so a nonzero constant boundary data $f \equiv c$ gives $u \equiv c$ everywhere. Forgetting the normalisation produces an answer scaled by $2\pi$.
+
+## Definition
+
+For a quadratic function, the Laplacian is constant.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and provides the foundation for The Dirichlet problem, The Neumann problem and The fundamental solution.

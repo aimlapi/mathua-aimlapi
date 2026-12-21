@@ -2,6 +2,8 @@
 
 Bessel functions solve Bessel's equation and have simple values at the origin.
 
+This lesson develops Bessel functions of complex order in complex numbers. It brings together At zero, Parity and Series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## At zero
 
 \(J_{0}(0)=1\) and \(J_{n}(0)=0\) for every nonzero integer \(n\).
@@ -48,3 +50,11 @@ Compute $J_0(1)$ from the series to four decimals.
 ### Common mistake
 
 Assuming $J_\nu$ is a polynomial for integer $\nu$. It is an infinite series with infinitely many real zeros; only the generating function expansion in powers of a parameter truncates.
+
+## Definition
+
+The leading term of \(J_{n}\) is \(z^{n}/(2^{n}n!)\), which fixes the behaviour near the origin.
+
+## Related concepts
+
+This lesson builds on Hyperbolic functions on imaginary arguments and provides the foundation for Airy functions.

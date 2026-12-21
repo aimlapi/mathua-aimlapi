@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Missing the hundreds partial product, which drops 21,300 from the total.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Multiply two two-digit numbers and applies them to Multiplying two three-digit numbers.

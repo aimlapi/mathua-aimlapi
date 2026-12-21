@@ -2,6 +2,8 @@
 
 A highly composite number has more divisors than every smaller positive integer. These record-setters concentrate prime factors into small exponents.
 
+This lesson develops Highly composite numbers in number theory. It brings together Divisor counts, The highly composite test and Finding the next record and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Divisor counts
 
 The divisor count of n is the product of one more than each exponent in its prime factorisation. Factoring first is faster than testing every divisor. The count is also written tau of n.
@@ -41,3 +43,11 @@ Show that 360 beats every smaller number on divisor count.
 ### Common mistake
 
 Assuming the highly composite numbers are simply the smallest numbers with many divisors chosen greedily by multiplying by 2. The exponents must stay ordered, so $2^{4}\cdot 3\cdot 5=240$ beats $2^{3}\cdot 3^{2}\cdot 5=360$ in size but loses on divisor count; both are records at their own size.
+
+## Definition
+
+The divisor count of n is the product of one more than each exponent in its prime factorisation.
+
+## Related concepts
+
+This lesson builds on Counting divisors and applies them to Highly composite numbers.

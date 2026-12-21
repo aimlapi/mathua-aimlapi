@@ -56,3 +56,15 @@ The inner sum is evaluated by the negative binomial identity
 \sum_{k\ge j}\binom{k}{j}x^k=\frac{x^j}{(1-x)^{j+1}},
 \]
 which at \(x=1/2\) gives 2. Including the factor \(1/2\) outside the inner sum, the coefficient of \((-1)^ja_j\) is 1, so the transformed series equals the original. The manipulation is valid when the original series converges, and the transformed series often converges faster because its terms carry \(2^{-k}\). For a geometric sequence \(a_n=r^n\) the differences are \(\Delta^ka_0=(1-r)^k\), and the transform is a geometric series with ratio \((1-r)/2\), which converges faster than the original whenever \(r>0\).
+
+## Definition
+
+For a sequence \(a_n\), the forward difference is \(\Delta a_n=a_n-a_{n+1}\).
+
+### Common mistake
+
+A common mistake when working with Euler's transformation of series is to skip the step "Compute the first difference" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion and applies them to Euler's transformation of series.

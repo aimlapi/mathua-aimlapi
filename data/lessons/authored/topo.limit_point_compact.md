@@ -45,3 +45,15 @@ Take $X = [0,1]$ and the sequence $x_n = (-1)^n(1 + 1/n)$ truncated to $[0,1]$, 
 ### Counterexample
 
 In a non-metrizable space the three notions diverge. Let $X = \{0,1\}^{[0,1]}$ with the product topology; it is compact, hence limit point compact, by Tychonoff. The sequence of coordinate functions $e_n$ has no convergent subsequence, because two distinct coordinates can be separated by an open set and a convergent subsequence would have to stabilise on each coordinate, which a subsequence of $e_n$ can do on only countably many coordinates at once. So compactness does not give sequential compactness outside metric spaces.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Limit point compactness is to skip the step "State the relation behind limit point compactness" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compact sets and applies them to Limit point compactness.

@@ -1,5 +1,7 @@
 # The Quadratic Formula in Standard Form
 
+This lesson develops The quadratic formula in standard form in algebra. It brings together Standard Form, Applying the Formula and Reading the Solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Standard Form
 
 The quadratic formula solves any equation that can be written in standard form ax^2 + bx + c = 0 with a not zero. The solutions are x = (-b +/- sqrt(b^2 - 4ac)) / (2a). Standard form matters because the formula reads the coefficients directly, and a term moved to the wrong side or a missing sign changes the answer. Always write the equation with zero on one side and collect like terms before identifying a, b and c, including the signs.
@@ -35,3 +37,11 @@ Solve $x^2-5x+6=0$.
 ### Common mistake
 
 Computing $b^2+4ac$ or forgetting to divide the whole numerator by $2a$.
+
+## Definition
+
+The solutions are x = (-b +/- sqrt(b^2 - 4ac)) / (2a).
+
+## Related concepts
+
+This lesson builds on Completing the square and Quadratic formula and applies them to The quadratic formula in standard form.

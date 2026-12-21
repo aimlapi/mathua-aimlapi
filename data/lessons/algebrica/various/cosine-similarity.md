@@ -1,3 +1,5 @@
+This lesson develops Cosine similarity between vectors in linear algebra. It brings together What is cosine similarity, Distance between vectors and its limitations and The angle between vectors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is cosine similarity
 
 When working with large collections of text, it becomes necessary to have tools that allow a computer to evaluate how similar two documents are to each other. One of the most widely used approaches in this context is cosine similarity, a measure rooted in linear algebra that quantifies the relationship between two vectors in terms of the angle they form.
@@ -62,12 +64,12 @@ A preliminary inspection suggests that sentences \(x\) and \(y\) share a common 
 
 The first step consists in transforming each sentence into a vector by extracting all distinct words and recording their frequency of occurrence. Before doing so, we remove words that carry little semantic content, such as the conjunction “of”, the pronoun “I”, and the verb “to be”. This filtering step, known as stop-word removal, is standard practice in text analysis, particularly when working with large corpora, as it ensures that the resulting vectors reflect only the most meaningful lexical elements.
 
-| arrived| fond| late| novels| prefer| reading| thriller| yesterday  
----|---|---|---|---|---|---|---|---  
-\(V_x\)| 0| 1| 0| 1| 0| 1| 1| 0  
-\(V_y\)| 0| 0| 0| 1| 1| 1| 1| 0  
-\(V_z\)| 1| 0| 1| 0| 0| 0| 0| 1  
-  
+| arrived| fond| late| novels| prefer| reading| thriller| yesterday
+---|---|---|---|---|---|---|---|---
+\(V_x\)| 0| 1| 0| 1| 0| 1| 1| 0
+\(V_y\)| 0| 0| 0| 1| 1| 1| 1| 0
+\(V_z\)| 1| 0| 1| 0| 0| 0| 0| 1
+
 The result of this process is the previous term-document matrix, where each entry indicates whether a given word is present in the corresponding sentence. The values are binary in this case because each meaningful word appears at most once in each sentence; in general, the entries can also represent raw word frequencies or weighted values such as TF-IDF scores. The vector representation of the three sentences is therefore the following:
 
   * \(V_x = [0, 1, 0, 1, 0, 1, 1, 0]\)
@@ -114,8 +116,8 @@ Since the numerator of the cosine similarity formula is equal to zero, the cosin
 ## Python implementation
 
 Below is an example of Python code for calculating the cosine similarity of vectors \(V_x\) and \(V_y\). It needs only NumPy, so it runs in any Python environment with `numpy` installed.
-    
-    
+
+
     import numpy as np
     # Define the vectors
     Vx = np.array([0, 1, 0, 1, 0, 1, 1, 0])
@@ -133,12 +135,12 @@ Below is an example of Python code for calculating the cosine similarity of vect
     # Calculate and print the cosine similarity
     similarity = cosine_similarity(Vx, Vy)
     print(f"Cosine similarity (Vx,Vy): {similarity}")
-    
+
 
 > Having removed some words from the original example sentences to make the evaluation more precise, the sentences have been directly inserted as vectors in the code, returning a cosine similarity value of 0.75. For a complete example that starts from the raw sentences, the following code can be considered instead. In this case, the cosine similarity value between \(V_x\) and \(V_y\) will be approximately 0.48.
 
-    
-    
+
+
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.metrics.pairwise import cosine_similarity
     sentences = [
@@ -153,7 +155,7 @@ Below is an example of Python code for calculating the cosine similarity of vect
     # Compute the cosine similarity matrix
     cosine_sim = cosine_similarity(tfidf_matrix, tfidf_matrix)
     print("Cosine Similarity Matrix:\n", cosine_sim)
-    
+
 
 ## Conclusions
 
@@ -202,3 +204,7 @@ Compare $u=(1,2)$ and $v=(3,4)$.
 ### Common mistake
 
 Applying it to vectors of different scale and reading a high cosine as numerical closeness. Cosine measures direction only; $(1,2)$ and $(1000,2000)$ have cosine 1 despite being far apart.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and applies them to Cosine similarity between vectors.

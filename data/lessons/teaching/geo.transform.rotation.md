@@ -37,3 +37,19 @@ Points at distance r from the centre move along the circle of radius r through a
 ## Worked example
 
 Rotate (2,0) about the origin by 90°. **Step 1.** The point is distance 2 on the x-axis. **Step 2.** A quarter turn sends it to the y-axis. **Step 3.** The image is (0,2). **Answer.** (0,2). **Check.** The distance to the origin is still 2, and the angle from the positive x-axis is 90°, as intended.
+
+## Definition
+
+Turning About a Centre is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Rotations is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Dilations and Plot points on the coordinate plane and provides the foundation for Composition of transformations.

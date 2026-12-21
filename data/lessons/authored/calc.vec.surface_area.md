@@ -1,5 +1,7 @@
 # Surface area of a graph
 
+This lesson develops Surface area of a graph in calc3. It brings together The area element, A tilted plane and When the factor varies and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The area element
 
 For a surface given as \(z = f(x,y)\) above a region in the plane, a small rectangle \(dx\,dy\) in the plane covers a tilted patch whose area is larger by a factor of
@@ -57,3 +59,11 @@ $z=\pm\sqrt{1-x^2-y^2}$ gives $\iint 2/\sqrt{1-x^2-y^2}\,dA=4\pi$ as well.
 Integrating $|r_u|\,|r_v|$ instead of $|r_u\times r_v|$. The two agree only when the parameter
 curves are perpendicular; for the sphere the naive product is $R^2\sin\theta$ too, which is why the
 error goes unnoticed there, but for a sheared parametrisation it overcounts.
+
+## Definition
+
+For a surface given as \(z = f(x,y)\) above a region in the plane, a small rectangle \(dx\,dy\) in the plane covers a tilted patch whose area is larger by a factor of.
+
+## Related concepts
+
+This lesson builds on Double integrals over a general region and Partial derivatives and provides the foundation for Parametric surface area.

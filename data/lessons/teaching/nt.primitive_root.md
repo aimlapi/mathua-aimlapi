@@ -54,3 +54,7 @@ Take $p=7$ and test $g=3$.
 ### Common mistake
 
 Assuming every unit is primitive, or expecting a primitive root modulo 8: $(\mathbb Z/8)^\times=\{1,3,5,7\}$ has exponent 2, not 4, so no element has order 4.
+
+## Related concepts
+
+This lesson builds on Order modulo n and Euler's totient function and provides the foundation for Dirichlet's theorem on arithmetic progressions, Discrete logarithms, ElGamal encryption and Pratt certificates.

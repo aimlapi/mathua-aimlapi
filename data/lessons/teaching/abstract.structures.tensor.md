@@ -49,3 +49,11 @@ Compute $\mathbb{Z}/2\mathbb{Z} \otimes_{\mathbb{Z}} \mathbb{Z}/3\mathbb{Z}$.
 ### Counterexample
 
 The tensor product is right exact but not left exact, which is why flatness is a distinct notion. Tensoring the injection $\mathbb{Z} \xrightarrow{2} \mathbb{Z}$ with $\mathbb{Z}/2$ gives the zero map $\mathbb{Z}/2 \to \mathbb{Z}/2$, which is not injective; the sequence $0 \to \mathbb{Z} \to \mathbb{Z} \to \mathbb{Z}/2 \to 0$ loses exactness on the left. This failure is exactly the obstruction measured by Tor.
+
+### Common mistake
+
+A common mistake when working with Tensor products of modules is to skip the step "Compute gcd(6, 4)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modules: definition, examples, and properties and Localization of rings and provides the foundation for Exact sequences, Exterior algebra, Symmetric algebras and Flat modules.

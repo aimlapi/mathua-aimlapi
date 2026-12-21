@@ -1,3 +1,5 @@
+This lesson develops Geometric sequences in algebra. It brings together What is a geometric sequence, Sum of n terms and Limit behavior and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a geometric sequence
 
 A [sequence](<../sequences>) \( a_n \) is called a **geometric sequence** (or geometric progression) if it consists of numbers arranged in such a way that the ratio between any term and the one before it is constant. It is characterized by terms of the form:
@@ -45,7 +47,7 @@ This formula allows you to compute any term in the sequence directly, without kn
 
 The key difference between the explicit form and the recursive form of a sequence lies in how each term is defined:
 
-  * In the explicit form, each term \( a_n \) is directly defined as a function of \( n \).  
+  * In the explicit form, each term \( a_n \) is directly defined as a function of \( n \).
 You can compute any term independently, without needing the previous ones.
 
   * In the recursive form, each term \( a_n \) is defined based on one or more previous terms in the sequence. To compute a given term, you must first know the preceding ones.
@@ -144,3 +146,11 @@ Dividing by $r-1 \ne 0$ and multiplying numerator and denominator by $-1$ gives 
 ### Common mistake
 
 Using the formula when $r = 1$, which divides by zero. For $5, 5, 5, 5$ the formula is undefined and the sum is $n a_1 = 20$. A second slip is measuring the exponent from the wrong place: with $n$ terms the highest power is $r^{n-1}$, not $r^{n}$.
+
+## Definition
+
+A [sequence](<../sequences>) \( a_n \) is called a **geometric sequence** (or geometric progression) if it consists of numbers arranged in such a way that the ratio between any term and the one before it is constant.
+
+## Related concepts
+
+This lesson builds on Arithmetic sequences and Exponential functions: growth and decay and provides the foundation for Sum of geometric series, Recursively defined sequences, Geometric means between terms and Concept of a limit.

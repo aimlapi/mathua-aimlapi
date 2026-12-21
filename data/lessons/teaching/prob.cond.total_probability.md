@@ -2,6 +2,8 @@
 
 **Law of total probability:** If the events $B_1, \dots, B_n$ partition the sample space, then $P(A) = \sum P(A \mid B_i) P(B_i)$.
 
+This lesson develops The law of total probability in probability theory. It brings together Partitioning the sample space, Worked: two boxes and The denominator of Bayes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partitioning the sample space
 
 A partition is a family of disjoint events whose union is the whole space, so every outcome lies in exactly one part. The event $A$ is then the disjoint union of its pieces $A \cap B_i$, and countable additivity makes the pieces add. Writing each piece as $P(A \mid B_i)P(B_i)$ turns that sum into a weighted average of the conditional probabilities, with the prior probabilities as the weights.
@@ -39,3 +41,7 @@ Machine 1 makes 60% of the output with a 2% defect rate, machine 2 makes 40% wit
 ### Common mistake
 
 ignoring the base rate and answering $P(D\mid M_1)=0.02$ when the question asks for $P(M_1\mid D)$.
+
+## Related concepts
+
+This lesson builds on Conditional probability of an event and provides the foundation for Bayes' theorem with priors.

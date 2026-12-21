@@ -1,3 +1,5 @@
+This lesson develops Root test for series convergence in calc2. It brings together What is the root test, Proof and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the root test
 
 The root test is a method used to determine whether an infinite [series](<../series>) converges or diverges. It is particularly useful when each term of the series involves an expression raised to the \( n \)-th [power](<../powers>), such as [exponentials](<../exponential-function>) or [roots](<../radicals>). Suppose we have a series with positive terms of the form:
@@ -124,3 +126,15 @@ The tail of $\sum|a_n|$ is then dominated by the geometric tail $\sum q^n$, whic
 If $L>1$, choose $q$ with $1<q<L$. Infinitely many $n$ satisfy $|a_n|^{1/n}\ge q$, hence $|a_n|\ge q^n>1$ along that subsequence. The terms do not tend to zero, so the series diverges.
 
 If $L=1$ the test gives no information: $\sum1/n$ and $\sum1/n^2$ both have $L=1$, and the first diverges while the second converges. The root test is stronger than the ratio test when the ratio limit fails, because the limit superior of the $n$-th roots always exists in the extended sense while the ratio need not converge.
+
+## Definition
+
+The root test is a method used to determine whether an infinite [series](<../series>) converges or diverges.
+
+### Common mistake
+
+A common mistake when working with Root test for series convergence is to skip the step "Compute lim sup |a_n|^(1/n) = L" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and applies them to Root test for series convergence.

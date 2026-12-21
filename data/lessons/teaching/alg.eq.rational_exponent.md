@@ -1,5 +1,7 @@
 # Equations with Rational Exponents
 
+This lesson develops Equations with rational exponents in algebra. It brings together Rational Powers, Solving by Raising and Checking Solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rational Powers
 
 An equation with a rational exponent has the unknown inside a power such as x^(m/n). The exponent means the nth root of the mth power, so the equation can be rewritten with a radical. Solving usually means isolating the power and then raising both sides to the reciprocal n/m. For example, x^(2/3) = 4 is solved by raising both sides to the 3/2 power, giving x = 4^(3/2) = 8.
@@ -37,3 +39,11 @@ Solve $x^{2/3}=9$.
 ### Common mistake
 
 Discarding the negative solution when the denominator of the exponent is odd, or keeping it when the denominator is even and the radicand is negative.
+
+## Definition
+
+The exponent means the nth root of the mth power, so the equation can be rewritten with a radical.
+
+## Related concepts
+
+This lesson builds on Rational exponents and Exponential equations and applies them to Equations with rational exponents.

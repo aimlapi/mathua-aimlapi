@@ -1,5 +1,6 @@
 # Linear Equations with Parameters
 
+This lesson develops Literal equations: solve for a variable in algebra. It brings together Definition, Classification of cases and Verify against a numeric case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -53,9 +54,9 @@ A compact summary of the three fundamental situations can be written as follows.
 a x + b = c
 \quad\rightarrow\quad
 \begin{cases}
-a = 0,\\; b = c 
+a = 0,\\; b = c
 & \\; x \in \mathbb{R} \\\\[10pt]
-a = 0,\\; b \neq c 
+a = 0,\\; b \neq c
 & \\; \varnothing \\\\[5pt]
 a \neq 0, \\; \forall \\; b, c
 & \\; x = \dfrac{c - b}{a}
@@ -78,19 +79,19 @@ Before analysing its solutions, we observe that the right-hand side is defined o
 (a - 1)x = \frac{1}{c}
 \quad\rightarrow\quad
 \begin{cases}
-c = 0 
+c = 0
 & \\text{undefined} \\\\[10pt]
-c \neq 0,\\; a = 1 
+c \neq 0,\\; a = 1
 & \varnothing \\\\[10pt]
-c \neq 0,\\; a \neq 1 
+c \neq 0,\\; a \neq 1
 & x = \dfrac{1}{c(a - 1)}
 \end{cases}
 \]
 
 From the analysis of the possible cases, we obtain:
 
-+ If \(c = 0\), the quantity \(1/c\) is not defined and the equation loses meaning.  
-+ If \(c \neq 0\) and \(a = 1\), the coefficient of \(x\) vanishes and the equation becomes the false statement \(0 = 1/c\).  
++ If \(c = 0\), the quantity \(1/c\) is not defined and the equation loses meaning.
++ If \(c \neq 0\) and \(a = 1\), the coefficient of \(x\) vanishes and the equation becomes the false statement \(0 = 1/c\).
 + If \(c \neq 0\) and \(a \neq 1\), the equation remains linear and admits a single solution.
 
 This example highlights how changing the parameters can alter the nature of the equation itself, showing how a linear relation may shift from being undefined to impossible or uniquely solvable depending on their values.
@@ -131,9 +132,9 @@ Therefore, in this case no real value of \(x\) can satisfy the equation. Summari
 
 \[
 \begin{cases}
-k = \tfrac{3}{2} 
+k = \tfrac{3}{2}
 & \varnothing \\\\[8pt]
-k \neq \tfrac{3}{2} 
+k \neq \tfrac{3}{2}
 & x = \dfrac{3 - k}{2k - 3}
 \end{cases}
 \]
@@ -178,9 +179,9 @@ In summary we have:
 
 \[
 \begin{cases}
-k = -4 
+k = -4
 & \varnothing \\\\[8pt]
-k \neq -4 
+k \neq -4
 & x = \dfrac{2k - 1}{k + 4}\\;\in\\;\mathbb{R}
 \end{cases}
 \]
@@ -210,3 +211,7 @@ Solve $P=2l+2w$ for $w$, then for $l$.
 ### Common mistake
 
 Dividing only one term by 2, writing $w=P/2-2l$ instead of dividing the whole difference.
+
+## Related concepts
+
+This lesson builds on Variables on both sides of an equation and applies them to Literal equations: solve for a variable.

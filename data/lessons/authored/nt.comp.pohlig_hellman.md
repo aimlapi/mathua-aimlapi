@@ -2,6 +2,8 @@
 
 Pohlig-Hellman solves a discrete logarithm one prime factor of the group order at a time. A smooth group order makes the problem easy.
 
+This lesson develops The Pohlig-Hellman algorithm in number theory. It brings together The reduction, The cost and The defence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The reduction
 
 The exponent is recovered modulo each prime power dividing the group order. The Chinese remainder theorem then combines the residues.
@@ -47,3 +49,11 @@ Solve $3^{x}\equiv 13\pmod{31}$.
 ### Common mistake
 
 Running the small searches in the full group instead of the prime-power subgroups, which throws away the speedup and can also produce the wrong residue.
+
+## Definition
+
+The exponent is recovered modulo each prime power dividing the group order.
+
+## Related concepts
+
+This lesson builds on Baby-step giant-step and applies them to The Pohlig-Hellman algorithm.

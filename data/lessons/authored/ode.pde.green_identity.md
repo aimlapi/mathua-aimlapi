@@ -44,3 +44,11 @@ Take the unit disc with $u=r^2$ and $v=\log r$.
 ### Common mistake
 
 Using the outward normal for one function and the inward for the other, or forgetting that $\Delta\log r=2\pi\delta_0$ in the distributional sense so the origin cannot be included carelessly.
+
+## Definition
+
+Green's identities are integration by parts for the Laplacian.
+
+## Related concepts
+
+This lesson builds on Laplace equation and Green's functions and provides the foundation for The harmonic mean value property and Weak solutions.

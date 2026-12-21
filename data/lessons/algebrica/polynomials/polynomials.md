@@ -1,5 +1,6 @@
 # Polynomials
 
+This lesson develops What is a polynomial: terms and degree in algebra. It brings together Definition, Degree and Interpolation and degree and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -65,7 +66,7 @@ Second-degree polynomials, also known as quadratic polynomials, have a graph tha
 the position of the vertex, and \(c\) represents the y-intercept. The graph shows the equation of the parabola \( y = x^2 + 4x - 4.\) In this case, the parabola opens upward since the coefficient of \( x^2 \) is positive.
 
 
-Third-degree polynomials, also known as cubic polynomials, have a graph that corresponds to a cubic curve of the form:  
+Third-degree polynomials, also known as cubic polynomials, have a graph that corresponds to a cubic curve of the form:
 \[y = ax^3 + bx^2 + cx + d \]
 where \( a \) determines the overall shape and orientation of the curve, \( b \) and \( c \) influence the curvature and inflection points, and \( d \) represents the y-intercept.
 
@@ -185,8 +186,8 @@ Dividing two polynomials is a more complex process compared to their addition or
 
 \[P(x) = Q(x) D(x) + R(x) \]
 
-- \( Q(x) \) is the quotient of the division.  
-- \( R(x) \) is the remainder.  
+- \( Q(x) \) is the quotient of the division.
+- \( R(x) \) is the remainder.
 - The degree of \( R(x) \) is strictly less than the degree of \( D(x) \)
 
 > This result is known as the polynomial division algorithm, or polynomial long division. It provides a systematic procedure for dividing any polynomial by a nonzero polynomial of lower or equal degree, guaranteeing that the remainder is either zero or of strictly lower degree than the divisor.
@@ -277,3 +278,7 @@ Both statements follow because sums and products of terms $a_ix^i$ are again of 
 ### Common mistake
 
 reading the degree from the number of terms or from the constant term rather than the highest nonzero exponent.
+
+## Related concepts
+
+This lesson builds on Identify and collect like terms and provides the foundation for Add and subtract polynomials, Polynomial division, Roots of a polynomial and End behavior of a polynomial.

@@ -2,6 +2,8 @@
 
 Graph energy is the sum of the absolute values of the adjacency eigenvalues, a spectral measure of how far the graph is from being empty.
 
+This lesson develops Graph energy in graph theory. It brings together The definition, Complete graphs and Bipartite graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The energy of a graph is \(E(G)=\sum_i|\lambda_i|\), where the sum runs over the adjacency eigenvalues. It is always nonnegative and equals zero only for the empty graph.
@@ -41,3 +43,7 @@ The adjacency matrix is symmetric, so its eigenvalues are real and the sum of ab
 ### Common mistake
 
 summing the eigenvalues instead of their absolute values, which gives the trace and is always zero for a loopless graph.
+
+## Related concepts
+
+This lesson builds on Spectral radius and applies them to Graph energy.

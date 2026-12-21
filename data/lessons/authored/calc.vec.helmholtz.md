@@ -49,3 +49,11 @@ Take $F = (x, y, 0)$.
 ### Common mistake
 
 Claiming the decomposition is unique. The gradient part is unique under the decay hypothesis, but $A$ is determined only up to a gradient: adding $\nabla\chi$ changes nothing. Uniqueness needs a gauge condition such as $\nabla\cdot A = 0$.
+
+## Definition
+
+On a simply connected domain the decomposition is unique up to a harmonic term.
+
+## Related concepts
+
+This lesson builds on Vector potentials and Divergence and applies them to Helmholtz decomposition.

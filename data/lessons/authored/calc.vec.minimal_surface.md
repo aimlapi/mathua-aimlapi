@@ -2,6 +2,8 @@
 
 A minimal surface is a surface whose area is stationary under small deformations. Its mean curvature is zero.
 
+This lesson develops Minimal surfaces in calc3. It brings together Area functional, The minimal-surface equation and The catenoid check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Area functional
 
 The area of a graph is the integral of the square root of one plus the squared partial derivatives. For a plane, the integrand is constant. The area is the plane's slope factor times the domain area.
@@ -47,3 +49,11 @@ Show $f(x,y)=\ln\dfrac{\cos x}{\cos y}$ is minimal on the square $|x|,|y|<\pi/2$
 ### Common mistake
 
 Assuming a minimal surface is the one of least area among all surfaces with the same boundary. A minimal surface is only stationary, and a large piece of a catenoid can have more area than the two spanning discs; the comparison needs the second variation.
+
+## Definition
+
+A minimal surface is a surface whose area is stationary under small deformations.
+
+## Related concepts
+
+This lesson builds on The first variation and applies them to Minimal surfaces.

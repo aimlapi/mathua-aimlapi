@@ -2,6 +2,8 @@
 
 The number field sieve is the fastest known classical factorisation method for large numbers. It replaces the quadratic polynomial with a number field.
 
+This lesson develops The number field sieve in number theory. It brings together The idea, The complexity and The record and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Two polynomials with a common root modulo n produce pairs of smooth values in two different rings. The pairs combine into a congruence of squares.
@@ -45,3 +47,11 @@ Estimate the two exponents for a 100-digit $n$.
 ### Common mistake
 
 Comparing the two only by the constant 1.923 without the exponent class. The improvement is in the power of $\log n$, not in the constant alone.
+
+## Definition
+
+The number field sieve is the fastest known classical factorisation method for large numbers.
+
+## Related concepts
+
+This lesson builds on The quadratic sieve and applies them to The number field sieve.

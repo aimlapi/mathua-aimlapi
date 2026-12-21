@@ -81,3 +81,7 @@ Factor $A=\begin{pmatrix}2&1\\4&3\end{pmatrix}$.
 ### Common mistake
 
 Storing the multipliers with the wrong sign, so that $L$ satisfies $L^{-1}A=U$ instead of $A=LU$; the entries are the positive ratios when the pivot row is subtracted.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and Identity matrix and matrix inverses and provides the foundation for QR decomposition and Growth factors.

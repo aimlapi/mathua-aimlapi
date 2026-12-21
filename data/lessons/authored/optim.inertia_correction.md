@@ -45,3 +45,11 @@ A symmetric indefinite factorisation exists for every nonsingular symmetric matr
 ### Common mistake
 
 Using a fixed small \(\delta\) and trusting the factorisation. If \(\delta\) is too small the inertia test fails and the direction may not be a descent direction; the correction must be driven by the observed inertia, not chosen once.
+
+## Definition
+
+The step is a descent step only when the reduced Hessian has the expected inertia.
+
+## Related concepts
+
+This lesson builds on KKT linear solvers and The trust-region subproblem and provides the foundation for Regularised Newton systems.

@@ -45,3 +45,11 @@ with \(H = \nabla^2 L(\theta^\star)\). This influence function measures how much
 ### Common mistake
 
 Using the gradient instead of the inverse-Hessian-scaled gradient. A point with a large gradient may have little influence if the loss is very curved in that direction; the curvature is what converts a gradient into a parameter change.
+
+## Definition
+
+The change in parameters is approximately the negative inverse Hessian applied to the gradient of the perturbed point.
+
+## Related concepts
+
+This lesson builds on Implicit differentiation of layers and The interior-point Newton system and applies them to Influence functions.

@@ -1,5 +1,7 @@
 # Liouville's Theorem
 
+This lesson develops Liouville's theorem in complex numbers. It brings together Bounded entire functions, The proof and Polynomial growth and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Bounded entire functions
 
 Liouville's theorem states that a bounded entire function is constant. An entire function is analytic on the whole complex plane, and bounded means that its modulus is at most some fixed number everywhere. The theorem is surprising because real differentiable functions can be bounded and nonconstant, such as sine and cosine.
@@ -53,3 +55,11 @@ The bound holds for every $r > 0$. Letting $r \to \infty$ forces $f'(a) = 0$. Si
 ### Common mistake
 
 Assuming a function that is bounded on every circle but has a pole inside still counts as bounded entire. The pole is exactly the point the hypothesis forbids.
+
+## Definition
+
+Liouville's theorem states that a bounded entire function is constant.
+
+## Related concepts
+
+This lesson builds on Cauchy integral formula and Analytic functions and provides the foundation for Picard's theorem and Elliptic functions.

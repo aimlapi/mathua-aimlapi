@@ -1,5 +1,6 @@
 # Polynomial Division
 
+This lesson develops Polynomial division in algebra. It brings together Division algorithm, Polynomial long division and Remainder and factor theorems and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## The division algorithm
 
@@ -347,3 +348,11 @@ The sequence terminates when a remainder \(R_n(x) = 0\) is reached. The last non
 The Euclidean algorithm for polynomials provides a constructive method for testing whether two polynomials share a common factor, for simplifying rational expressions, and for verifying coprimality. Two polynomials \(P(x)\) and \(D(x)\) are coprime in \(\mathbb{R}[x]\) when \(\gcd(P, D)\) is a nonzero constant.
 
 > The Euclidean algorithm extends to a stronger result known as Bézout's identity: given \(P(x)\) and \(D(x)\) in \(\mathbb{R}[x]\), there exist polynomials \(A(x)\) and \(B(x)\) such that \(A(x) P(x) + B(x) D(x) = \gcd(P, D)\). The polynomials \(A(x)\) and \(B(x)\) can be reconstructed by tracking the coefficients through the successive divisions of the algorithm.
+
+### Common mistake
+
+A common mistake when working with Polynomial division is to skip the step "Set up the division" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree and provides the foundation for Synthetic division method and Partial fraction decomposition.

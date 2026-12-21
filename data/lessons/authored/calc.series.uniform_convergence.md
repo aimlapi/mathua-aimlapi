@@ -45,3 +45,15 @@ If each \(f_n\) is continuous and \(f_n\to f\) uniformly on \(S\), then \(f\) is
 |f(x)-f(x_0)|\le|f(x)-f_N(x)|+|f_N(x)-f_N(x_0)|+|f_N(x_0)-f(x_0)|<\varepsilon.
 \]
 The Weierstrass M-test gives a practical sufficient condition: if \(|f_n(x)|\le M_n\) for all \(x\in S\) and \(\sum M_n\) converges, then \(\sum f_n\) converges uniformly on \(S\), because the tail is bounded by the tail of a convergent numerical series.
+
+## Definition
+
+\] The supremum is taken before the limit.
+
+### Common mistake
+
+A common mistake when working with Uniform convergence on a set is to skip the step "Write the supremum criterion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series of functions and applies them to Uniform convergence on a set.

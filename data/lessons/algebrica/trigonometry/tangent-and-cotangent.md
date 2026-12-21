@@ -1,5 +1,6 @@
 # Tangent and Cotangent
 
+This lesson develops Tangent definition and ratio identity in trigonometry. It brings together Introduction, Tangent and Common values of the tangent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -205,3 +206,11 @@ Compute $\tan(\pi/4)$ and $\cot(\pi/6)$.
 ### Counterexample
 
 Tangent is not defined at $\pi/2$, and treating it as a large finite value is wrong. As $\theta \to \pi/2^-$ the tangent tends to $+\infty$ while from the right it tends to $-\infty$, so no value exists at the point and the graph has a genuine asymptote. A formula that assumed $\tan(\pi/2) = 0$ from $\sin(\pi/2) = 1$ and $\cos(\pi/2) = 0$ would divide by zero.
+
+### Common mistake
+
+A common mistake when working with Tangent definition and ratio identity is to skip the step "Divide sin(theta) by cos(theta) for tan(theta)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and provides the foundation for Related rates: angle of elevation, Reciprocal trig functions: csc, sec, cot, Tangent function: asymptotes, derivative, and integral and The tangent triple-angle formula.

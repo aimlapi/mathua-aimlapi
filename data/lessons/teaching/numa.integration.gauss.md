@@ -37,3 +37,7 @@ Let $q$ be the degree-$(n-1)$ interpolant of $f$ at the $n$ nodes and write $f=q
 ### Common mistake
 
 using equally spaced nodes with Gauss weights, which destroys both the exactness and the convergence order.
+
+## Related concepts
+
+This lesson builds on Simpson's rule and provides the foundation for Gauss-Kronrod quadrature and Finite elements.

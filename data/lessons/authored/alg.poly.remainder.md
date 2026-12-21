@@ -41,3 +41,11 @@ Write $p(x)=(x-r)q(x)+p(r)$ from the division algorithm with a constant remainde
 ### Common mistake
 
 reading the last synthetic entry as the value of the quotient.
+
+## Definition
+
+The remainder theorem says the remainder is \(f(a)\), the value of the polynomial at the number that makes the divisor zero.
+
+## Related concepts
+
+This lesson builds on Special products: difference of squares and perfect squares and applies them to The remainder theorem.

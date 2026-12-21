@@ -2,6 +2,8 @@
 
 Two sets have the same cardinal when a bijection joins them. Cardinal arithmetic studies the operations of disjoint union and Cartesian product on these sizes.
 
+This lesson develops Cardinal arithmetic in real analysis. It brings together Cardinal numbers, Sums and products and Counting the continuum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cardinal numbers
 
 The cardinal of a finite set is its number of elements. The cardinal of the natural numbers is \(\aleph_0\), and the evens also have cardinal \(\aleph_0\) because \(n \mapsto 2n\) is a bijection. A set is countable exactly when it is finite or has cardinal \(\aleph_0\).
@@ -41,3 +43,15 @@ Take $A = \{1,2,3\}$ and the map $f(a) = \{a\}$ followed by every set containing
 ### Counterexample
 
 The temptation is to read the argument as a statement about a universal set, and that fails: there is no set $V$ of all sets, because $\mathcal{P}(V)$ would have to be a subset of $V$ while Cantor's theorem gives $|\mathcal{P}(V)| > |V|$. Russell's paradox is the same failure in membership form: $\{x : x \notin x\}$ cannot exist.
+
+## Definition
+
+The cardinal of a finite set is its number of elements.
+
+### Common mistake
+
+A common mistake when working with Cardinal arithmetic is to skip the step "Define equipotence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The uncountability of the reals and applies them to Cardinal arithmetic.

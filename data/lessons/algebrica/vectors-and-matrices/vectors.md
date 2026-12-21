@@ -1,5 +1,6 @@
 # Vectors
 
+This lesson develops Vector addition and scalar multiplication in linear algebra. It brings together Geometric representation, Components and coordinate representation and Vector operations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Geometric representation
 
@@ -201,3 +202,7 @@ Adding the components, $3+(-4)=-1$, is not a length. The magnitude adds squares,
 
 For nonzero $\mathbf u,\mathbf v$ with angle $\theta$ between them,
 $$\mathbf u\cdot\mathbf v=|\mathbf u||\mathbf v|\cos\theta .$$
+
+## Related concepts
+
+This lesson builds on Vectors: magnitude and direction and provides the foundation for Dot product of two vectors, Matrices: rows, columns, and entries, Span and linear independence and Vector spaces and their axioms.

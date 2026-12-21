@@ -37,3 +37,11 @@ Sensitivity ranges are computed from the reduced costs and the ratio test on the
 ### Common mistake
 
 Applying a range beyond its basis. A range describes one optimal basis, and the optimal value can remain linear or change slope once a different basis takes over.
+
+## Definition
+
+A sensitivity range is the interval over which one data change leaves the optimal basis unchanged.
+
+## Related concepts
+
+This lesson builds on Shadow prices and provides the foundation for Decomposition and Column generation.

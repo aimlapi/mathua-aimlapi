@@ -2,6 +2,8 @@
 
 A circulation is a flow with no source and no sink. Every vertex conserves flow, and the feasible circulations form a cone.
 
+This lesson develops Circulations in graph theory. It brings together Conservation, Lower bounds and Cycle decomposition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conservation
 
 At every vertex the inflow equals the outflow. A circulation can carry flow around a cycle without any external supply, and the zero flow is always feasible.
@@ -41,3 +43,11 @@ Subtract the lower bounds to get a flow problem with capacities $u-l$ and demand
 ### Common mistake
 
 checking only the upper bounds; the lower bounds create demands that must be balanced somewhere else.
+
+## Definition
+
+A circulation is a flow with no source and no sink.
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to Circulations.

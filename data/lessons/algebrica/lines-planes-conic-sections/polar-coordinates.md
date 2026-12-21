@@ -1,3 +1,5 @@
+This lesson develops Polar coordinates: conversion between polar and rectangular in precalculus. It brings together Radial–angular description of a point, Determining the angle \\(\theta\\) and Non-uniqueness of polar representation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Radial–angular description of a point
 
 The Cartesian coordinate system describes a point in the plane by projecting it onto two perpendicular axes. This representation privileges horizontal and vertical directions. There are situations, however, in which distance from a fixed point and direction relative to a fixed ray are more natural geometric descriptors. This leads to the polar coordinate system. Fix in the plane:
@@ -179,14 +181,14 @@ where \( D' \) denotes the corresponding region in the \( (\rho,\theta) \)-plane
 
 ## Summary
 
-Property| Plane| Space  
----|---|---  
-Coordinates| \( (\rho,\ \theta) \)| \( (\rho,\ \theta,\ \psi) \)  
-Radial distance| \( \rho = \sqrt{x^2 + y^2} \)| \( \rho = \sqrt{x^2 + y^2 + z^2} \)  
-From polar to Cartesian| \( x = \rho\cos\theta \) \( y = \rho\sin\theta \)| \( x = \rho\sin\psi\cos\theta \) \( y = \rho\sin\psi\sin\theta \) \( z = \rho\cos\psi \)  
-Angular constraint| \( \theta \in [0, 2\pi) \)| \( \theta \in [0, 2\pi),\ \psi \in [0, \pi] \)  
-Canonical form| \( \rho \ge 0,\ \theta \in [0, 2\pi) \)| \( \rho \ge 0,\ \theta \in [0, 2\pi),\ \psi \in [0,\pi] \)  
-  
+Property| Plane| Space
+---|---|---
+Coordinates| \( (\rho,\ \theta) \)| \( (\rho,\ \theta,\ \psi) \)
+Radial distance| \( \rho = \sqrt{x^2 + y^2} \)| \( \rho = \sqrt{x^2 + y^2 + z^2} \)
+From polar to Cartesian| \( x = \rho\cos\theta \) \( y = \rho\sin\theta \)| \( x = \rho\sin\psi\cos\theta \) \( y = \rho\sin\psi\sin\theta \) \( z = \rho\cos\psi \)
+Angular constraint| \( \theta \in [0, 2\pi) \)| \( \theta \in [0, 2\pi),\ \psi \in [0, \pi] \)
+Canonical form| \( \rho \ge 0,\ \theta \in [0, 2\pi) \)| \( \rho \ge 0,\ \theta \in [0, 2\pi),\ \psi \in [0,\pi] \)
+
 ## Selected references
 
   * **MIT, S. Widnall, J. Peraire**. [Other Coordinate Systems: Polar, Cylindrical and Spherical](https://ocw.mit.edu/courses/16-07-dynamics-fall-2009/57081b546fff23e6b88dbac0ab859c7d_MIT16_07F09_Lec05.pdf)
@@ -208,3 +210,15 @@ The definitions are the components of a vector of length r at angle θ. Negative
 ## Worked example
 
 Convert (−3, 3√3) to polar. **Step 1.** r = √(9+27) = 6. **Step 2.** Reference angle arctan(√3) = π/3, second quadrant so 2π/3. **Step 3.** The point is (6, 2π/3). **Answer.** r = 6, θ = 2π/3. **Check.** 6cos(2π/3) = −3 and 6sin(2π/3) = 3√3.
+
+## Definition
+
+The Cartesian coordinate system describes a point in the plane by projecting it onto two perpendicular axes.
+
+### Common mistake
+
+A common mistake when working with Polar coordinates: conversion between polar and rectangular is to skip the step "Fix the pole O, the polar axis, and CCW orientation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion, Sine and cosine definitions in right triangles and Plot points on the coordinate plane and provides the foundation for Area in polar coordinates, The slope of a polar curve, Graphing polar equations and Polar equations of conics.

@@ -2,6 +2,8 @@
 
 A companion matrix turns a monic polynomial into a matrix whose characteristic polynomial is that polynomial.
 
+This lesson develops Companion matrices in linear algebra. It brings together Companion matrix, Trace and Characteristic polynomial and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Companion matrix
 
 For a monic quadratic with coefficients b and c, the companion matrix has first row 0 and 1 and second row minus c and minus b. Its characteristic polynomial is lambda squared plus b lambda plus c. The construction generalises to any degree.
@@ -45,3 +47,11 @@ Take $p(t)=t^3-6t^2+11t-6=(t-1)(t-2)(t-3)$.
 ### Common mistake
 
 Putting the coefficients in the wrong order, or placing them in the first row instead of the last column, which produces a different polynomial.
+
+## Definition
+
+A companion matrix turns a monic polynomial into a matrix whose characteristic polynomial is that polynomial.
+
+## Related concepts
+
+This lesson builds on The Cayley-Hamilton theorem and applies them to Companion matrices.

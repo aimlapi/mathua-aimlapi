@@ -2,6 +2,8 @@
 
 Circular colouring replaces the discrete palette by a circle of circumference \(k\), with adjacent vertices required to be far apart.
 
+This lesson develops Circular coloring in graph theory. It brings together The definition, Chromatic interpolation and Cycles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A \((k,d)\)-colouring maps the vertices to points of a circle of circumference \(k\) so that adjacent vertices are at circular distance at least \(d\). The circular chromatic number \(\chi_c(G)\) is the infimum of \(k/d\) over such colourings.
@@ -43,3 +45,7 @@ Compute $\chi_c(C_5)$.
 ### Common mistake
 
 Assuming $\chi_c=\chi$ always; the circular number can be strictly between $\chi-1$ and $\chi$, as $C_5$ shows.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and applies them to Circular coloring.

@@ -68,3 +68,7 @@ The derivative is a limit of slopes, not the slope of a particular
 secant. Choosing \(h=0.01\) gives 6.01, which is close to but not equal to
 \(f'(3)\). Also \(f'(3)\) is a rate, not the value \(f(3)=9\); the two numbers
 answer different questions.
+
+## Related concepts
+
+This lesson builds on Difference quotient and Concept of a limit and provides the foundation for Derivatives of absolute value functions.

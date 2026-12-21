@@ -2,6 +2,8 @@
 
 The Fokker-Planck equation describes how the density of a diffusion evolves in time. It is the forward equation dual to the backward generator.
 
+This lesson develops The Fokker-Planck equation in probability theory. It brings together The equation, Interpretation and Stationary case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The equation
 
 The density satisfies \(\partial_t p=-\partial_x(b p)+\tfrac12\partial_{xx}(\sigma^2 p)\), with drift \(b\) and diffusion \(\sigma\).
@@ -60,3 +62,11 @@ Collecting terms gives \(\theta-\sigma^2/(2v)=0\) for the constant part and \(-\
 ### Common mistake
 
 The drift term is not \(\partial_x(bp)\) with the wrong sign. A positive drift pushes mass to the right, so \(\partial_t p\) must be negative where \(bp\) increases; writing \(+\partial_x(bp)\) reverses the flow.
+
+## Definition
+
+The Fokker-Planck equation describes how the density of a diffusion evolves in time.
+
+## Related concepts
+
+This lesson builds on The Ito formula and applies them to The Fokker-Planck equation.

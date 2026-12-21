@@ -41,3 +41,15 @@ Verify the first step numerically.
 ### Counterexample
 
 The rapid convergence of the series for $\arctan(1/5)$ does not make the identity exact under floating point, and truncating early gives digits that look right but are not certified. The Machin formula is used with rigorous interval arithmetic for exactly this reason; a naive summation can produce a value of $\pi$ wrong in the last digits while appearing consistent.
+
+## Definition
+
+Its numerator and denominator are simple combinations of the two inputs, but the quadrant needs care.
+
+### Common mistake
+
+A common mistake when working with The arctangent addition formula is to skip the step "State the relation for the arctangent addition formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arctangent and arccotangent functions and Sum and difference formulas and provides the foundation for Machin's formula.

@@ -31,3 +31,15 @@ After a 20% increase a price is 96. Find the original price.
 ### Common mistake
 
 Subtracting 20% of the new value does not undo a 20% increase. Taking 20% of 96 gives 76.8, not 80, because the percentage must be applied to the original. Undo a percentage change by dividing by the multiplier, never by repeating the operation in reverse.
+
+## Definition
+
+Recovering an original value from a percentage change means dividing by the multiplier rather than adding or subtracting the percentage back.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Percent change from old and new values and applies them to Finding the original amount.

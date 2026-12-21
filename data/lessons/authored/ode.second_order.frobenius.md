@@ -2,6 +2,8 @@
 
 The Frobenius method finds a series solution near a regular singular point. The indicial equation gives the possible exponents.
 
+This lesson develops The Frobenius method in differential equations. It brings together Find the indicial roots, Build the recurrence and State the solution near the singularity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Find the indicial roots
 
 Substitute a series with exponent r into the differential equation. The lowest power of x gives the indicial equation. Its roots r1 and r2 are the possible leading exponents.
@@ -41,3 +43,11 @@ Solve $4xy''+2y'+y=0$ for $x>0$.
 ### Common mistake
 
 Assuming both roots always give ordinary series. When they differ by an integer the smaller root generally needs $y_1\ln x$ added, and the coefficient of the logarithm can be zero, which is a coincidence rather than the rule.
+
+## Definition
+
+Its roots r1 and r2 are the possible leading exponents.
+
+## Related concepts
+
+This lesson builds on Power-series solutions and applies them to The Frobenius method.

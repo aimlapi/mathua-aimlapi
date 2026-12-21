@@ -39,3 +39,11 @@ Stratified sampling is unbiased and its variance is at most that of simple rando
 ### Common mistake
 
 Allocating equally across strata regardless of size. Equal allocation over-samples small strata and under-samples the large ones, which raises the variance.
+
+## Definition
+
+A population can be split into groups whose internal variation is small.
+
+## Related concepts
+
+This lesson builds on Importance sampling and applies them to Stratified sampling.

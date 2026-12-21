@@ -2,6 +2,8 @@
 
 This lesson develops symmetry and definite integrals through three connected ideas. Work through the sections in order and check each example before moving on.
 
+This lesson develops Symmetry and definite integrals in calc1. It brings together Even functions, Odd functions and Combining even and odd parts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Even functions
 
 An even function is symmetric about the vertical axis. The area on the left of the axis equals the area on the right, so the integral over a symmetric interval is twice the integral over half of it.
@@ -53,3 +55,11 @@ The total is \(16/3\).
 ### Common mistake
 
 Symmetry applies only to a symmetric interval. Also, an even integrand doubles rather than vanishes: \(\int_{-1}^{1}|x|\,dx=1\), not 0. A function need not be even or odd, in which case neither shortcut applies.
+
+## Definition
+
+An even function is symmetric about the vertical axis.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Properties of definite integrals and applies them to Symmetry and definite integrals.

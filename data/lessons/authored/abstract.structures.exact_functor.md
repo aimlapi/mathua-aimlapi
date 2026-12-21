@@ -2,6 +2,8 @@
 
 An exact functor preserves short exact sequences. Left exact functors preserve kernels and right exact functors preserve cokernels.
 
+This lesson develops Exact functors in abstract algebra. It brings together Definition, One-sided and Terms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A functor is exact when it sends every short exact sequence to a short exact sequence.
@@ -45,3 +47,11 @@ Apply $\operatorname{Hom}(\mathbb{Z}/2, -)$ to $0 \to \mathbb{Z} \xrightarrow{2}
 ### Counterexample
 
 Not every additive functor is exact, and the failure is the interesting part. The functor $-\otimes \mathbb{Z}/2$ applied to $0 \to \mathbb{Z} \xrightarrow{2}\mathbb{Z} \to \mathbb{Z}/2 \to 0$ gives $0 \to \mathbb{Z}/2 \xrightarrow{0} \mathbb{Z}/2 \to \mathbb{Z}/2 \to 0$, which is not exact at the first spot since the map is zero. Preserving cokernels does not give preserving kernels, and the two exactness notions are genuinely different.
+
+### Common mistake
+
+A common mistake when working with Exact functors is to skip the step "Apply the functor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Module homomorphisms and applies them to Exact functors.

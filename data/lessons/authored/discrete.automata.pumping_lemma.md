@@ -43,3 +43,11 @@ Show that $L=\{0^n1^n:n\ge0\}$ is not regular.
 ### Common mistake
 
 Choosing a decomposition yourself proves nothing: the lemma says some decomposition exists and you must show every admissible one fails. A second slip is pumping a word where $|xy|\le p$ forces $y$ to straddle both letters, which cannot happen here and must be justified rather than assumed.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Nondeterministic finite automata and applies them to The pumping lemma for regular languages.

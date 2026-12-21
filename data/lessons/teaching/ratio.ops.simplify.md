@@ -362,7 +362,7 @@ Which is the better buy, the liquid or the powder detergent?
 
 #### Solution
 
-To compare the prices, we first find the unit price for each type of detergent.  
+To compare the prices, we first find the unit price for each type of detergent.
 
 |  |  |  |
 |----|----|----|
@@ -454,3 +454,11 @@ Simplify 45 : 60.
 ### Common mistake
 
 Subtracting the same amount from both parts is not simplifying. 45 − 15 : 60 − 15 gives 30 : 45, a different ratio; only division by a common factor preserves the comparison. Check by converting to a fraction.
+
+## Definition
+
+The simplified ratio is not a smaller quantity; it is the same relationship in lowest terms.
+
+## Related concepts
+
+This lesson builds on What is a ratio and Greatest common factor and provides the foundation for Solve a proportion and Mixing paint in a given ratio.

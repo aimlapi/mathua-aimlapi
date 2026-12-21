@@ -1,5 +1,7 @@
 # The interior-angle sum of a polygon
 
+This lesson develops The interior-angle sum of a polygon in geometry. It brings together Triangulating the polygon, The formula and Regular polygons and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Triangulating the polygon
 
 Drawing all the diagonals from one vertex cuts a polygon with \(n\) sides into \(n-2\) triangles. Each triangle's angles sum to 180 degrees, and together they account for every interior angle of the polygon exactly once.
@@ -35,3 +37,15 @@ Triangulate the polygon from one vertex into n − 2 triangles, whose angle sums
 ## Worked example
 
 Find each interior angle of a regular octagon. **Step 1.** Sum = 6·180° = 1080°. **Step 2.** Divide by 8: 135°. **Step 3.** Each exterior angle is 45°. **Answer.** 135°. **Check.** The exterior angles sum to 8·45° = 360°.
+
+## Definition
+
+For a pentagon that is \(180 \times 3 = 540\).
+
+### Common mistake
+
+A common mistake when working with The interior-angle sum of a polygon is to skip the step "Draw the diagonals from one vertex" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of quadrilaterals and provides the foundation for Exterior angles of a regular polygon, Areas of regular polygons, Symmetry of plane figures and Counting polygon diagonals.

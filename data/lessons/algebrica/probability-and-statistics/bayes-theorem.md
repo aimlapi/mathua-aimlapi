@@ -1,3 +1,5 @@
+This lesson develops Bayes' theorem in statistics. It brings together What it is and what Bayes’ Theorem is used for, Example and Glossary and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What it is and what Bayes’ Theorem is used for
 
 Bayes’ Theorem is a fundamental result in probability theory that describes how to compute the conditional probability of a hypothesis given observed evidence. It provides a formal mechanism for updating prior beliefs in light of new data, by relating the posterior probability to the prior probability and the likelihood of the observed evidence.
@@ -95,3 +97,15 @@ Therefore, it is concluded that given that the email contains the word “discou
   * Conditional probability: the probability of an event occurring given that another event has already occurred.
 
   * Joint probability \(P(A \cap B)\): the probability that two events \(A\) and \(B\) both occur.
+
+## Definition
+
+Bayes’ Theorem is a fundamental result in probability theory that describes how to compute the conditional probability of a hypothesis given observed evidence.
+
+### Common mistake
+
+A common mistake when working with Bayes' theorem is to skip the step "Multiply likelihood P(B|A) by prior P(A)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and provides the foundation for Bayes' theorem with priors and Bayesian credible intervals.

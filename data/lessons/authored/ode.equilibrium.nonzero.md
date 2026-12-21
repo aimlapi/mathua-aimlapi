@@ -1,5 +1,7 @@
 # Equilibrium points
 
+This lesson develops Equilibrium points in differential equations. It brings together Where the rate is zero, Reading the roots off the factors and Which equilibrium is interesting and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where the rate is zero
 
 An equilibrium of an autonomous equation is a value where the rate of change is zero, so a solution starting there stays there. Finding them means solving the right-hand side for zero, not integrating anything.
@@ -41,3 +43,11 @@ $r=0.5$, $K=4$, $x_0=1$.
 ### Common mistake
 
 Calling every equilibrium with $f'<0$ globally attracting. That needs a trapping argument; in systems with several stable equilibria the basin matters, as in the bistable cubic $x'=x-x^3$.
+
+## Definition
+
+An equilibrium of an autonomous equation is a value where the rate of change is zero, so a solution starting there stays there.
+
+## Related concepts
+
+This lesson builds on Stability of equilibria and applies them to Equilibrium points.

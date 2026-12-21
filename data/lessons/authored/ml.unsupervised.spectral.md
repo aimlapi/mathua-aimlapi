@@ -1,5 +1,7 @@
 # Spectral clustering
 
+This lesson develops Spectral clustering in machine learning. It brings together The Fiedler vector, Signs and clusters and Normalized cuts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Fiedler vector
 
 Spectral clustering uses the eigenvectors of a graph Laplacian. The Fiedler vector is the eigenvector for the second-smallest eigenvalue. Its entries give a one-dimensional embedding of the vertices.
@@ -41,3 +43,11 @@ For a graph with $k$ disconnected components the Laplacian has eigenvalue 0 with
 ### Common mistake
 
 building the graph with a fixed $k$-nearest-neighbour rule on data with very different densities; the graph then connects the sparse region poorly and the embedding is misleading.
+
+## Definition
+
+The Fiedler vector is the eigenvector for the second-smallest eigenvalue.
+
+## Related concepts
+
+This lesson builds on k-means clustering and applies them to Spectral clustering.

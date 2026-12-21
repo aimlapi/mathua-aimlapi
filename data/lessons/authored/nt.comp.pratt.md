@@ -45,3 +45,11 @@ Certify $p=31$.
 ### Common mistake
 
 Checking only $g^{p-1}\equiv 1$. That holds for many composite moduli via Fermat liars; the order must be exactly $p-1$.
+
+## Definition
+
+For each prime factor q, the prover also gives a certificate that q is prime.
+
+## Related concepts
+
+This lesson builds on Primitive roots and Primality certificates and applies them to Pratt certificates.

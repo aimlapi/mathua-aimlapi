@@ -37,3 +37,19 @@ The polygon splits into n isosceles triangles of base s and height a, each of ar
 ## Worked example
 
 Find the area of a regular hexagon of side 4. **Step 1.** Apothem 2√3. **Step 2.** Perimeter 24. **Step 3.** Area ½·2√3·24 = 24√3. **Answer.** 24√3 ≈ 41.57. **Check.** Six equilateral triangles of side 4 each have area 4√3, total 24√3.
+
+## Definition
+
+Centre and Apothem is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Areas of regular polygons is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The interior-angle sum of a polygon and Area of a triangle and provides the foundation for Apothem and area.

@@ -41,3 +41,7 @@ $$\int_0^{2\pi}\!\!\int_0^{\pi/2}\cos\varphi\sin\varphi\,d\varphi\,d\theta=2\pi\
 ### Common mistake
 
 Using $dA$ from the projection instead of $dS$. Projecting the hemisphere onto the disc gives $\iint z\,dA$ over the unit disc, which is 0 by symmetry, whereas the true integral is $\pi$; the projection loses the tilt factor $1/\cos$ of the surface to the plane.
+
+## Related concepts
+
+This lesson builds on Surface area of solids of revolution and applies them to Scalar surface integrals.

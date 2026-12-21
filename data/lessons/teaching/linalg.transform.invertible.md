@@ -43,3 +43,7 @@ Compare two matrices.
 ### Common mistake
 
 Checking only that the determinant is small. A tiny but nonzero determinant means invertible and ill-conditioned, not singular; the condition number is the right measure of trouble.
+
+## Related concepts
+
+This lesson builds on Kernel and image of a linear map and Identity matrix and matrix inverses and applies them to Injective, surjective and invertible maps.

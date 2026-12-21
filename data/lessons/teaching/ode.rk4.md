@@ -52,3 +52,7 @@ $y'=y$, $y(0)=1$, $h=0.1$, one step.
 ### Common mistake
 
 Using $k_3$ evaluated at $t_n+h$ rather than $t_n+h/2$, or weighting the stages equally. Both drop the method to lower order without any warning sign.
+
+## Related concepts
+
+This lesson builds on Euler's method and provides the foundation for Runge-Kutta-Fehlberg methods and Symplectic integrators.

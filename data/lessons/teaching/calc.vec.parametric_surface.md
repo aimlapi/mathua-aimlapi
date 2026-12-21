@@ -2,6 +2,8 @@
 
 **Parametric surface:** a surface described by a map of two parameters, with area element the length of the cross product of the two tangent vectors.
 
+This lesson develops Parametric surface area in calc3. It brings together The two tangent vectors, The area element and integration and Choosing a parametrisation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two tangent vectors
 
 A parametric surface is the image of a rectangle in the parameter plane under a map of two variables. Holding one parameter fixed gives a curve on the surface, and its velocity is one tangent vector; holding the other fixed gives the other tangent vector. The two tangents span the tangent plane at the point, and a tiny rectangle in the parameter plane maps to a tiny parallelogram on the surface whose sides are the two tangents scaled by the parameter steps. The local area is the length of the cross product of the tangents.
@@ -44,3 +46,7 @@ $$r_u \times r_v = \begin{vmatrix} i & j & k \\ 1 & 0 & 2u \\ 0 & 1 & 2v\end{vma
 ### Common mistake
 
 Using $|r_u|\,|r_v|$ for the area element. That product equals $|r_u \times r_v|$ only when the parameter directions are perpendicular; for this paraboloid at $(1,1)$ it gives $\sqrt5 \cdot \sqrt5 = 5$ instead of 3, overstating the area by two thirds.
+
+## Related concepts
+
+This lesson builds on Surface area of a graph and provides the foundation for Tangent planes to parameterized surfaces, Orientation of surfaces and Surface measure.

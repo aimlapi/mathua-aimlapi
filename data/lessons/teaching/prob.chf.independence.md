@@ -41,3 +41,7 @@ Let $X$ and $Y$ be independent Bernoulli variables with $P(1)=1/2$. Find the law
 ### Common mistake
 
 assuming the product rule for dependent variables. If $X$ and $Y$ are equal and Bernoulli with $P(1)=1/2$, the sum takes only the values 0 and 2, and its transform is $\tfrac12(1+e^{2it})$, not $\tfrac14(1+e^{it})^2$.
+
+## Related concepts
+
+This lesson builds on Characteristic functions and applies them to Characteristic functions of sums.

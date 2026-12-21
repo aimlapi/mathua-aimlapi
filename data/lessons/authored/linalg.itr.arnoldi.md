@@ -2,6 +2,8 @@
 
 The Arnoldi process builds an orthonormal basis of a Krylov subspace. Each new vector is orthogonalised against all previous ones.
 
+This lesson develops Arnoldi basis construction in linear algebra. It brings together Step, Hessenberg and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Step
 
 Multiply the last basis vector by the matrix, then orthogonalise against the existing basis. The norm of the remainder gives the next basis vector.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $q=(1,0)$.
 ### Common mistake
 
 Skipping reorthogonalisation for large $k$; classical Arnoldi then loses orthogonality and the Hessenberg eigenvalues drift.
+
+## Definition
+
+Each new vector is orthogonalised against all previous ones.
+
+## Related concepts
+
+This lesson builds on Krylov subspaces and provides the foundation for GMRES.

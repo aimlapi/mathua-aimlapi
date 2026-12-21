@@ -1,5 +1,7 @@
 # Accuracy
 
+This lesson develops Accuracy in machine learning. It brings together The fraction correct, What accuracy hides and When accuracy is the wrong metric and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The fraction correct
 
 Accuracy is the fraction of predictions the model got right:
@@ -45,3 +47,11 @@ Counting the correct predictions and dividing by the total gives the formula. If
 ### Common mistake
 
 optimising accuracy on imbalanced data; the gradient pushes every prediction to the majority class.
+
+## Definition
+
+Accuracy is the fraction of predictions the model got right:.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and provides the foundation for Precision, Recall, Class imbalance and Adversarial examples.

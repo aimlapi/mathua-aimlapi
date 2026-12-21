@@ -1,5 +1,7 @@
 # Arithmetico-geometric series
 
+This lesson develops Arithmetico-geometric series in calc2. It brings together The standard form, The summation formula and A worked total and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The standard form
 
 An arithmetico-geometric series multiplies an arithmetic progression by a geometric one: \(\sum_{n \ge 1} (a + (n-1)d) r^{n-1}\) with \(|r| < 1\). Taking \(a = 1\), \(d = 1\) and \(r = 1/2\) gives \(1 + 1 + 0.75 + 0.5 + \cdots\). The first four terms total 3.25. The ratio \(r\) controls the decay while the arithmetic factor grows, so convergence needs \(|r| < 1\).
@@ -33,3 +35,15 @@ Splitting the original sum gives
 $$S=a\sum_{n=0}^\infty r^n+d\sum_{n=0}^\infty nr^n=\frac{a}{1-r}+\frac{dr}{(1-r)^2}.$$
 
 The same result follows without calculus by subtracting $rS$ from $S$: the arithmetic progression differences become a constant, and the remainder is a geometric series. The convergence requires $|r|<1$; at $|r|\ge1$ the terms do not tend to zero. The formula is the generating function of an arithmetic progression and is the standard tool for sums of the form $\sum n r^n$.
+
+## Definition
+
+The sum is \(a/(1-r) + dr/(1-r)^2\).
+
+### Common mistake
+
+A common mistake when working with Arithmetico-geometric series is to skip the step "Write the standard form" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Geometric series and its sum and Operations on series and applies them to Arithmetico-geometric series.

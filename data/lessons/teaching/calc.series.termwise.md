@@ -44,3 +44,15 @@ For integration, uniform convergence and continuity give
 =\sum_{n\ge0}\frac{a_n}{n+1}x^{n+1}.
 \]
 Both new series have the same radius as the original, because the factors \(n\) and \(1/(n+1)\) have \(n\)th roots tending to one. The operations hold on the open interval of convergence, and the endpoints must be checked separately because uniform convergence can fail there.
+
+## Definition
+
+For \(f(x)=1+x+2x^2+3x^3\), the derivative is \(1+4x+9x^2\).
+
+### Common mistake
+
+A common mistake when working with Termwise differentiation and integration is to skip the step "Differentiate a power series term by term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Series of functions and applies them to Termwise differentiation and integration.

@@ -53,3 +53,15 @@ Summing over \(k\) from 0 to \(K\) and dropping the first term,
 \frac12\sum_{k=1}^{K+1}2^ka_{2^k}\le \sum_{n=1}^{2^{K+1}-1}a_n\le \sum_{k=0}^{K}2^ka_{2^k}.
 \]
 The middle sum is the partial sum of \(\sum a_n\) over a range that ends at \(2^{K+1}-1\); the partial sums increase because the terms are nonnegative. The right inequality shows that a convergent condensed series bounds every partial sum, so \(\sum a_n\) converges. The left inequality, written with \(k\) shifted, shows that a divergent condensed series forces the partial sums of \(\sum a_n\) to grow without bound. Hence the two series converge or diverge together, and the test says nothing about their sums.
+
+## Definition
+
+The sparse series is often geometric, so a convergence question becomes an algebra question about one ratio.
+
+### Common mistake
+
+A common mistake when working with Cauchy condensation test is to skip the step "State the condensation criterion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and applies them to Cauchy condensation test.

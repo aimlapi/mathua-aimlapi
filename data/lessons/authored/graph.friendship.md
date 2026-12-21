@@ -2,6 +2,8 @@
 
 The friendship theorem says that a graph in which every two vertices have exactly one common neighbour is a windmill of triangles sharing one vertex.
 
+This lesson develops The friendship theorem in graph theory. It brings together The windmill, The conclusion and Counting the pairs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The windmill
 
 The windmill \(F_k\) consists of \(k\) triangles sharing a single common vertex. It has \(2k+1\) vertices, \(3k\) edges and \(k\) triangles.
@@ -39,3 +41,11 @@ Let $A$ be the adjacency matrix. The hypothesis says $A^2=J+D-I$ where $D$ is di
 ### Common mistake
 
 concluding that the graph must be a single triangle; the windmill of any number of triangles also satisfies the hypothesis.
+
+## Definition
+
+The friendship theorem says that a graph in which every two vertices have exactly one common neighbour is a windmill of triangles sharing one vertex.
+
+## Related concepts
+
+This lesson builds on Clique number and applies them to The friendship theorem.

@@ -39,3 +39,11 @@ Compute $\sup$ and $\inf$ of $S = \mathbb{N}$ in $\overline{\mathbb{R}}$.
 ### Counterexample
 
 The price of adjoining the infinities is that the order becomes complete while the arithmetic stops being total. The expression $(+\infty) + (-\infty)$ has no value: taking $a_n = n$ and $b_n = -n$, both $a_n + b_n = 0$ and the rearrangement $a_n + (b_n + 1) = 1$ are limits of the same pair of extended values, so no single sum is forced. Similarly $\sup \emptyset = -\infty$ while $\inf \emptyset = +\infty$, which is why many texts exclude the empty set from supremum statements.
+
+### Common mistake
+
+A common mistake when working with The extended real line is to skip the step "Adjoin the two symbols" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Supremum and infimum and provides the foundation for Zorn's lemma.

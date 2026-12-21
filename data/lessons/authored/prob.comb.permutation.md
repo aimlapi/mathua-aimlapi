@@ -2,6 +2,8 @@
 
 A uniformly random permutation has a cycle structure described by the Stirling numbers and a typical number of cycles near \(\log n\).
 
+This lesson develops Random permutations in probability theory. It brings together Cycles, Fixed points and Longest cycle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cycles
 
 The number of permutations of \(n\) elements with \(k\) cycles is the unsigned Stirling number of the first kind.
@@ -70,3 +72,11 @@ An expectation of 1 fixed point does not mean a typical permutation has exactly
 one. The fixed-point count is approximately Poisson\((1)\), so
 \(\Pr(0)\approx\Pr(1)\approx0.368\); neither value is a majority. The mean is the
 centre of the distribution, not its mode in any decisive sense.
+
+## Definition
+
+The number of permutations of \(n\) elements with \(k\) cycles is the unsigned Stirling number of the first kind.
+
+## Related concepts
+
+This lesson builds on Records of a sequence and applies them to Random permutations.

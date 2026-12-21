@@ -2,6 +2,8 @@
 
 Bellman-Ford relaxes every edge repeatedly and tolerates negative edge weights. A further improvement after n minus 1 passes reveals a negative cycle.
 
+This lesson develops Bellman-Ford shortest paths in graph theory. It brings together Relaxation, Negative cycles and Path length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Relaxation
 
 Start the source at distance 0 and every other vertex at infinity. For each edge, replace the distance to its head when the path through its tail is shorter. Repeat the full pass n minus 1 times.
@@ -37,3 +39,11 @@ A shortest walk without repeated vertices has at most $n-1$ edges, so after $k$ 
 ### Common mistake
 
 running only one or two passes for a long chain; the number of passes needed is the number of edges in the longest shortest path.
+
+## Definition
+
+For each edge, replace the distance to its head when the path through its tail is shorter.
+
+## Related concepts
+
+This lesson builds on Shortest path algorithms and applies them to Bellman-Ford shortest paths.

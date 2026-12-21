@@ -45,3 +45,11 @@ Decide whether $(0,1]$ with the usual metric is complete.
 ### Counterexample
 
 $\mathbb{Q}$ with the usual metric is not complete, and the failure is not exotic. The decimal truncations $1,\,1.4,\,1.41,\,1.414,\dots$ are Cauchy and converge in $\mathbb{R}$ to $\sqrt{2}$, which is irrational. Completeness is a property of the space, not of the metric formula: the same distance function on a larger set can be complete.
+
+### Common mistake
+
+A common mistake when working with Completeness and Cauchy sequences is to skip the step "Check pairs of terms beyond N" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergence in metric spaces and applies them to Completeness and Cauchy sequences.

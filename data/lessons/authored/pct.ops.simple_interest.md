@@ -47,3 +47,11 @@ Find the simple interest on 1500 at 4% for 3 years, and the total amount.
 ### Common mistake
 
 Simple interest is not compounded, and applying the rate to the growing balance gives compound interest instead. For 3 years at 4% on 1500, compounding gives 1687.30, not 1680. The formula uses the principal only, so no power of the multiplier appears.
+
+## Definition
+
+Simple interest is computed on the principal alone, so the interest is the principal times the annual rate times the number of years.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number, Multiply decimals and Evaluate expression at given value of x and applies them to Simple interest.

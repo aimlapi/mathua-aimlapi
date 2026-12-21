@@ -2,6 +2,8 @@
 
 The gamma function extends the factorial to non-integer arguments through an integral that converges for positive real part.
 
+This lesson develops The gamma function and its integral in calc3. It brings together The integral definition, The functional equation and Values at half-integers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The integral definition
 
 The definition is the integral from 0 to infinity of \(t^{z-1}e^{-t}\). The exponential makes the upper end converge. The power makes the lower end converge when the real part of \(z\) is positive.
@@ -78,3 +80,7 @@ $\Gamma(z)=z\Gamma(z)$ or $\Gamma(z-1)=z\Gamma(z)$. The correct direction is
 $\Gamma(z+1)=z\Gamma(z)$; going down you divide, so
 $\Gamma(1/2)=\Gamma(3/2)/(1/2)=2\Gamma(3/2)$. A second error is writing
 $\Gamma(z)=z!$ for non-integers; only $\Gamma(n+1)=n!$ holds.
+
+## Related concepts
+
+This lesson builds on The gamma function and The beta-gamma relation and provides the foundation for Asymptotic expansions.

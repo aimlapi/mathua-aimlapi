@@ -1,3 +1,5 @@
+This lesson develops Sign function in algebra. It brings together Introduction, Properties and Limits at infinity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The sign function assigns to each real number its sign, disregarding its magnitude. The function is defined as follows:
@@ -130,3 +132,7 @@ Let $f(x)=x^{2}$ for $x<1$ and $f(x)=2x-1$ for $x\ge 1$.
 ### Common mistake
 
 Deciding the branch by the value rather than by the input. At $x=1$ the rule is the one whose interval contains 1 under the stated inequality, not the one that happens to give the smaller output; and a piecewise function is not automatically continuous at a breakpoint just because both pieces are polynomials.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and applies them to Sign function.

@@ -2,6 +2,8 @@
 
 **Characteristic function:** the function $\varphi(t) = E[e^{itX}]$ of the real parameter $t$, the Fourier transform of the distribution of $X$.
 
+This lesson develops Characteristic functions in probability theory. It brings together Definition and existence, Reading off familiar laws and Why they are used and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition and existence
 
 The modulus of the exponential is one for every real $t$, so the expectation is finite for every distribution, discrete or continuous, light-tailed or heavy-tailed. This universal existence is the great advantage over the moment generating function, which may fail to be finite. The function is bounded by one and uniformly continuous.
@@ -41,3 +43,7 @@ Let $X$ be Bernoulli with $P(X=1)=P(X=0)=1/2$. Evaluate its characteristic funct
 ### Common mistake
 
 confusing the characteristic function with the moment generating function and claiming it may be infinite. The factor $e^{itX}$ has modulus one, so the characteristic function always exists; it is $E[e^{tX}]$ that can diverge.
+
+## Related concepts
+
+This lesson builds on Moment generating functions and provides the foundation for The continuity theorem, Characteristic functions of sums and Moments from the characteristic function.

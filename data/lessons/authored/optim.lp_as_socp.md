@@ -43,3 +43,11 @@ Indeed \(t \ge |u|\) reads \((x_i+1)/2 \ge |x_i-1|/2\), which holds exactly when
 ### Common mistake
 
 Assuming the reformulation needs a square root of the objective. An LP becomes an SOCP by rewriting the orthant, not by adding the norm \(\|x\|_2\): that would change the feasible set and with it the optimum.
+
+## Definition
+
+A linear program is already conic: its variables live in a cone whose only member is a ray.
+
+## Related concepts
+
+This lesson builds on Second-order cone programs and Linear programming standard form and applies them to Linear programs as cone programs.

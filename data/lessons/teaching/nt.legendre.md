@@ -58,3 +58,7 @@ Take $p=13$ and $a=3$.
 ### Common mistake
 
 Applying the criterion when $p\mid a$ (then $a^{(p-1)/2}\equiv 0$, not $\pm1$), or using it with a composite modulus, where no such criterion holds.
+
+## Related concepts
+
+This lesson builds on Wilson's theorem and provides the foundation for Quadratic reciprocity, Dirichlet's theorem on arithmetic progressions, Quadratic residues and The Jacobi symbol.

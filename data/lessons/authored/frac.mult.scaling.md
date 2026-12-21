@@ -21,3 +21,11 @@ A product can be predicted from the multiplier alone, before any arithmetic.
 Scaling by \(\frac{k}{b}\) multiplies by \(k\) and divides by \(b\); it does not
 add \(k\) or subtract \(b\). A scale factor between 0 and 1 shrinks a positive quantity, a factor
 above 1 grows it, and the direction reverses only for a negative factor.
+
+## Definition
+
+For a positive quantity \(q\) and a fraction \(\frac{a}{b}\), the product \(\frac{a}{b}q\) is smaller than \(q\) when \(a < b\), equal when \(a = b\) and larger when \(a > b\).
+
+## Related concepts
+
+This lesson builds on A fraction of a whole number and applies them to Multiplication as scaling.

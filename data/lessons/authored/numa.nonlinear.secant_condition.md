@@ -41,3 +41,11 @@ The error recursion is $e_{k+1}=(I-B_k^{-1}J(x^*))e_k+O(\|e_k\|^2)$ to first ord
 ### Common mistake
 
 using the same secant slope for a vector problem without a rank-one update; a scalar secant applied coordinate by coordinate ignores the coupling.
+
+## Definition
+
+It is one equation for a whole matrix, so many updates satisfy it.
+
+## Related concepts
+
+This lesson builds on Broyden's method and applies them to The secant condition.

@@ -35,3 +35,7 @@ For a random pivot, two elements are compared exactly when the first pivot chose
 ### Common mistake
 
 The average-case claim is over the algorithm's own randomness, not over "typical" inputs. A deterministic pivot on already sorted data is quadratic even though the input looks easy, and a random pivot repairs that without any assumption about the data.
+
+## Related concepts
+
+This lesson builds on Merge sort: merging, stability and recurrence, Cost models and asymptotic notation and Quicksort and applies them to Quicksort: partitioning and expected time.

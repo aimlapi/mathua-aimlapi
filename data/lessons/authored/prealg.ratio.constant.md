@@ -37,3 +37,15 @@ A car uses 6 L per 100 km. Find the constant of proportionality between fuel and
 ### Common mistake
 
 The constant of proportionality depends on which quantity is on top. Distance per fuel is 100/6 ≈ 16.7 km/L, the reciprocal of 0.06 L/km. Both are correct statements about the same relationship, and mixing them changes every prediction.
+
+## Definition
+
+Two quantities are in a proportional relationship when their ratio is constant, so one is a fixed multiple of the other.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and applies them to The constant of proportionality.

@@ -2,6 +2,8 @@
 
 **Algebraic connectivity:** The algebraic connectivity of a connected graph is the second-smallest eigenvalue $\lambda_2$ of its Laplacian. The smallest eigenvalue is always zero.
 
+This lesson develops Algebraic connectivity in graph theory. It brings together The second-smallest eigenvalue, Worked: the cycle C_6 and Connectivity and expansion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The second-smallest eigenvalue
 
 Because the Laplacian is positive semidefinite, its eigenvalues can be ordered $0 = \lambda_1 \le \lambda_2 \le \cdots \le \lambda_n$. The graph is connected exactly when $\lambda_2 > 0$, and the size of $\lambda_2$ measures how hard it is to cut the graph into two large pieces. A small $\lambda_2$ means a bottleneck: two dense regions joined by few edges.
@@ -35,3 +37,7 @@ The variational characterisation $\lambda_2=\min\{x^{\mathsf T}Lx/\|x\|^2: x\per
 ### Common mistake
 
 reading $\lambda_2$ as the edge connectivity; it bounds connectivity from below but is not equal to it in general.
+
+## Related concepts
+
+This lesson builds on Laplacian matrix and Eigenvalues and eigenvectors concept and provides the foundation for The expander mixing lemma and Cheeger's inequality.

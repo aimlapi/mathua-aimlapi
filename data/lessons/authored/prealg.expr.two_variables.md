@@ -39,3 +39,15 @@ Evaluate 3a − 2b for a = −1 and b = 4.
 ### Common mistake
 
 Each value belongs to its own variable, and swapping them changes the answer. Evaluating 3a − 2b with a = 4 and b = −1 gives 14, not −11. Write the substitution under each letter or in brackets before computing.
+
+## Definition
+
+An expression in two variables is evaluated by substituting both values, each in brackets, and following the order of operations.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Evaluate expression at given value of x and applies them to Evaluating expressions with two variables.

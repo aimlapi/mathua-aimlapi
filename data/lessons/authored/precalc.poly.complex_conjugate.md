@@ -1,5 +1,7 @@
 # The conjugate-root theorem
 
+This lesson develops The conjugate-root theorem in precalculus. It brings together Why the pairs appear, Building the quadratic factor and What it implies for odd degrees and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why the pairs appear
 
 If a polynomial has real coefficients and \(a + bi\) is a root, then \(a - bi\) is also a root. The reason is that conjugation commutes with the arithmetic: conjugating every coefficient of an equation whose right-hand side is zero leaves the right-hand side at zero, and the coefficients do not change because they are real.
@@ -49,3 +51,11 @@ If $p(z)=0$ then $p(\bar z) = \overline{0} = 0$. Multiplying $(x-z)(x-\bar z) = 
 ### Common mistake
 
 Listing $1+2i$ as a root without its conjugate, which leaves a polynomial with non-real coefficients, or expecting an odd number of non-real roots in a real polynomial.
+
+## Definition
+
+If a polynomial has real coefficients and \(a + bi\) is a root, then \(a - bi\) is also a root.
+
+## Related concepts
+
+This lesson builds on The remainder and factor theorems and provides the foundation for Factoring over the complex numbers.

@@ -66,3 +66,15 @@ The inequality in the theorem is genuinely one-sided. Whether $u$ is additive un
 is a famous open problem: it is not known whether $u(K_1 \# K_2) = u(K_1) + u(K_2)$ for all knots.
 So no argument may upgrade $\le$ to $=$; for the trefoil sum one only knows $u(T \# T) \le 2$ and,
 by other means, $u(T \# T) \ge 2$ is not available from this theorem alone.
+
+## Definition
+
+The unknotting number is the minimum number of crossing changes needed to turn a knot into the unknot.
+
+### Common mistake
+
+A common mistake when working with Unknotting numbers is to skip the step "Change one crossing" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Crossing numbers and applies them to Unknotting numbers.

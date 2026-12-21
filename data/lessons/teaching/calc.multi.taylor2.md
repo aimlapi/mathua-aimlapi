@@ -49,3 +49,7 @@ Expand $f(x,y)=e^x\cos y$ at the origin.
 ### Common mistake
 
 Dropping the cross term. For $f=xy$ the Hessian is $\begin{pmatrix}0&1\\1&0\end{pmatrix}$, so the quadratic part is $h_1h_2$, not zero; the mixed partial carries real curvature along the diagonal.
+
+## Related concepts
+
+This lesson builds on The tangent plane and linear approximation and Higher-order partial derivatives and applies them to Second-order Taylor approximation.

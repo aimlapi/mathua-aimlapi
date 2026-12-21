@@ -37,3 +37,15 @@ Divide 0.75 by 0.25.
 ### Common mistake
 
 Scaling changes the written numbers but not the quotient, so no further correction is needed. After moving both points, learners sometimes move the quotient's point again, dividing by an extra power of ten. Once the division is done, the result is final.
+
+## Definition
+
+When both the dividend and the divisor are decimals, the division is performed by scaling until the divisor is an integer.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Divide decimals and applies them to Dividing by a decimal.

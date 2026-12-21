@@ -41,3 +41,15 @@ Identify the prime ideals of $\mathbb{Z}$.
 ### Counterexample
 
 Prime need not imply maximal, and the distinction is exactly the failure of the quotient to be a field. In $k[x,y]$ the ideal $(x)$ is prime, since the quotient is $k[y]$, a domain, but it is not maximal: $(x) \subsetneq (x,y)$, and the quotient by $(x,y)$ is $k$, a field. The containment chain shows maximality fails while primeness holds.
+
+## Definition
+
+Throughout this lesson $R$ is a commutative ring with identity.
+
+### Common mistake
+
+A common mistake when working with Prime and maximal ideals is to skip the step "Compute (a + P)(b + P)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ideals in rings, Quotient rings and Integral domains and provides the foundation for Primary decomposition, Regular local rings and Local rings.

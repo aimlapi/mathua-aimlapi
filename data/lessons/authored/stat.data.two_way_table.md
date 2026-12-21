@@ -2,6 +2,8 @@
 
 A two-way table classifies every case by two categorical variables at once, so each cell counts the cases holding one level of each variable.
 
+This lesson develops Two-way tables in statistics. It brings together Reading the cells, Row and column totals and A worked table and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reading the cells
 
 Each interior cell counts the cases that satisfy one level of each variable. Its position names both levels. A table of 60 commuters by mode and trip length puts 14 people in the bus cell for trips over 30 minutes. Those 14 are bus riders with long trips, not all bus riders. Saying both labels before quoting a cell prevents the error.
@@ -49,3 +51,11 @@ sums the squared relative departures, and under independence it is approximately
 ### Common mistake
 
 Independence is not the same as a causal relation. An association between sex and car ownership can be produced by a third variable such as income, and the table alone cannot separate the explanations.
+
+## Definition
+
+Those 14 are bus riders with long trips, not all bus riders.
+
+## Related concepts
+
+This lesson builds on Read data from tables and charts and applies them to Two-way tables.

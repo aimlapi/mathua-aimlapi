@@ -21,3 +21,11 @@ A difference estimate is useful when it comes with a bracket.
 An estimate is not the difference. Round to convenient benchmarks, subtract
 them, and report the result as approximate: \(\frac{5}{6}-\frac{2}{5}\) is near \(1-\frac{1}{2} =\frac{1}{2}\), while the exact difference is \(\frac{13}{30}\approx 0.433\). Writing \(1/2\) as the
 answer drops the rounding error the estimate was meant to expose.
+
+## Definition
+
+It tells whether the answer is near zero, near one half or near a whole.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and applies them to Estimating a difference of fractions.

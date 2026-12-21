@@ -41,3 +41,11 @@ Take $q=7$, $n=6$ with points 1,2,3,4,5,6, and $k=2$ with $f(x)=3+2x$.
 ### Common mistake
 
 Reed–Solomon decoding is not "average the values"; it is interpolation with error positions as unknowns (Berlekamp–Welch), which is what limits correctable errors to $\lfloor (n-k)/2\rfloor$. Using $n-k$ errors is possible only with list decoding.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Linear codes and applies them to Reed-Solomon codes.

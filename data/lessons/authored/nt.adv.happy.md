@@ -2,6 +2,8 @@
 
 A happy number reaches 1 under the map that sums the squares of the digits. Unhappy numbers eventually enter a cycle.
 
+This lesson develops Happy numbers in number theory. It brings together The digit-square map, The happiness test and Searching forward and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The digit-square map
 
 Replace a number by the sum of the squares of its decimal digits. Repeat the operation. The map is deterministic, so the sequence is fixed once the starting number is chosen.
@@ -45,3 +47,11 @@ Decide whether 19 is happy.
 ### Common mistake
 
 Applying the map to the sum of digits rather than the sum of squared digits. With squares, $13\to10\to1$; with plain digits, $13\to4$ and the same start would be misclassified; also 4 is the small attractor, so a run that reaches 4 is unhappy, not happy.
+
+## Definition
+
+The map is deterministic, so the sequence is fixed once the starting number is chosen.
+
+## Related concepts
+
+This lesson builds on Digital roots and casting out nines and applies them to Happy numbers.

@@ -45,3 +45,7 @@ Take $\varphi=(x)\wedge(\neg x)$ over one variable.
 ### Common mistake
 
 coNP is not "the complement of NP" in the sense of being disjoint from it; P sits in both, and whether NP equals coNP is open. A second mistake is calling TAUT NP-complete: a tautology has no short certificate in the way a satisfiable formula has a satisfying assignment.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to coNP.

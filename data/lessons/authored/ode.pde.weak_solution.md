@@ -45,3 +45,11 @@ Check that $u(t,x)=e^{-t}\sin x$ is a weak solution on $(0,\pi)$ with $u_0=\sin 
 ### Common mistake
 
 Requiring test functions to vanish only at the spatial boundary. They must be compactly supported in the open time interval as well, or the initial condition contributes a boundary term.
+
+## Definition
+
+A test function is smooth and vanishes outside a compact set inside the space-time domain.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Green's identities for the Laplacian and applies them to Weak solutions.

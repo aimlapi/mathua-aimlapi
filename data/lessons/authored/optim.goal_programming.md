@@ -2,6 +2,8 @@
 
 Goal programming measures how far a solution falls from targets and minimises those deviations. It is a multiobjective method built from preferences.
 
+This lesson develops Goal programming in optimization. It brings together Goals and deviations, Weighted deviations and Lexicographic order and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Goals and deviations
 
 Each objective has a target and two deviation variables, one for falling short and one for overshooting. The objective is a weighted sum of the deviations.
@@ -41,3 +43,11 @@ Weighted goal programming is a weighted-sum method on the deviation variables, s
 ### Common mistake
 
 Treating the weights as objective weights. They weight deviations from targets, and a goal that is already met contributes nothing further.
+
+## Definition
+
+It is a multiobjective method built from preferences.
+
+## Related concepts
+
+This lesson builds on Weighted-sum scalarisation and applies them to Goal programming.

@@ -41,3 +41,11 @@ Let $h^*$ minimise the true risk. Then $R(\hat h)\le\hat R_n(\hat h)+\varepsilon
 ### Common mistake
 
 bounding the ERM risk by the empirical risk plus $\varepsilon$ only once; that misses the comparison with the best hypothesis.
+
+## Definition
+
+The empirical risk is a sum of losses divided by the sample size.
+
+## Related concepts
+
+This lesson builds on Mean squared error loss and applies them to Empirical risk minimisation.

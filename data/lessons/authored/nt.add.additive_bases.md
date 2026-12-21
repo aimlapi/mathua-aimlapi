@@ -49,3 +49,11 @@ Write 23 as a sum of four squares.
 ### Common mistake
 
 Assuming the greedy choice of the largest square always works. It can strand a remainder that no single square fits, as the fourth step above shows.
+
+## Definition
+
+An additive basis of order h represents every positive integer as a sum of h elements of the set.
+
+## Related concepts
+
+This lesson builds on Sumsets and applies them to Additive bases.

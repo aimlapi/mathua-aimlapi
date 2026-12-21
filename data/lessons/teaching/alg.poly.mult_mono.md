@@ -67,13 +67,13 @@ Whether we're multiplying a monomial with a polynomial or two larger polynomials
 We know we can distribute the 3 in $(x+2)3$ to obtain $(x+2)\multiplyright{3}=x\multiplyright{3}+2\multiplyright{3}$. We can actually distribute *anything* across $(x+2)$ if it is multiplied. For example:
 
 $$
- (x+2)\cat=x\cdot \cat + 2\cdot \cat 
+ (x+2)\cat=x\cdot \cat + 2\cdot \cat
 $$
 
 Keeping this in mind, we can multiply $(x+2)(x+3)$ by distributing the $(x+3)$ across $(x+2)$. Think of $(x+3)$ as the cat.
 
 $$
- (x+2)\highlight{(x+3)} = x\highlight{(x+3)} + 2\highlight{(x+3)} 
+ (x+2)\highlight{(x+3)} = x\highlight{(x+3)} + 2\highlight{(x+3)}
 $$
 
 To continue, distribure more:
@@ -250,3 +250,11 @@ The product of powers of the same base adds exponents by definition of $x^{m+n}$
 ### Common mistake
 
 multiplying the exponents instead of adding them.
+
+## Definition
+
+And in  the section , we learned how to add and subtract polynomials even when there is more than one term (such as $(4x^2-3x)+(5x^2+x-2)$).
+
+## Related concepts
+
+This lesson builds on Add and subtract polynomials and Distributive property and provides the foundation for Multiply two binomials using FOIL, Factor out the greatest common factor and Binomial theorem and Pascal's triangle.

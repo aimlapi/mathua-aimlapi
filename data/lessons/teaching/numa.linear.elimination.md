@@ -2,6 +2,8 @@
 
 **Gaussian elimination:** solve a linear system by using each equation to eliminate one unknown from the equations below it, then back-substitute.
 
+This lesson develops Gaussian elimination in numerical analysis. It brings together Clearing below the pivot, Worked: a two-by-two system and Cost and the back substitution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Clearing below the pivot
 
 Elimination takes the first unknown and uses the first equation as a pivot to remove it from every equation below. The same is then done for the second unknown with the second equation, and so on, until the system is upper triangular. Each step subtracts a multiple of the pivot row, chosen so that the target entry becomes zero.
@@ -35,3 +37,7 @@ Each elimination step is a rank-one update whose rounding error is bounded by $\
 ### Common mistake
 
 dividing by a pivot that is zero without exchanging rows, which aborts a solvable system.
+
+## Related concepts
+
+This lesson builds on Solving systems with matrices and provides the foundation for Partial pivoting, LU factorization, The Jacobi method and Gauss-Jordan elimination.

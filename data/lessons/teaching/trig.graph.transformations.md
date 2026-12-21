@@ -39,3 +39,11 @@ Transform $y = \sin x$ into $y = 2\sin(3x - \pi) - 1$.
 ### Counterexample
 
 Reading left to right as the order of operations is wrong for the horizontal part. Applying the shift $\pi$ before the compression by 3 would put the zero at $\pi$, three times too far. The argument must be factored before the shift is read off, and skipping that step is the standard transformation error.
+
+### Common mistake
+
+A common mistake when working with Transformations of sinusoidal graphs is to skip the step "Read the outside coefficient as amplitude" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Amplitude, period, and phase shift and Amplitude of a graph and provides the foundation for Sinusoidal models, Frequency and period of trigonometric graphs and Damped sinusoidal graphs.

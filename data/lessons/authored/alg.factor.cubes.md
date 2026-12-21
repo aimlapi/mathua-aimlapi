@@ -65,3 +65,11 @@ Factor $8x^3-27$.
 ### Common mistake
 
 Writing the quadratic factor as $a^2+2ab+b^2$, which is the square of $a+b$ and gives the wrong expansion.
+
+## Definition
+
+The patterns are similar but not identical, and the sign inside the quadratic is the part that is easy to get wrong.
+
+## Related concepts
+
+This lesson builds on Special products: difference of squares and perfect squares and Factor difference of two squares and applies them to Sum and difference of cubes.

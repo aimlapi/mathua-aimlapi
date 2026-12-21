@@ -2,6 +2,8 @@
 
 Separation of variables turns a partial differential equation into ordinary equations by assuming a product solution.
 
+This lesson develops Separation of variables in calc3. It brings together Splitting the variables, Boundary conditions and The separated solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting the variables
 
 Write \(u(t,x)=T(t)X(x)\) for \(u_{t}=u_{xx}\), which gives \(T'X=TX''\) on substitution.
@@ -51,3 +53,11 @@ Solve $u_t=u_{xx}$ on $(0,1)$ with zero ends and $u(x,0)=\sin 2\pi x$.
 ### Common mistake
 
 Matching the initial data to eigenfunctions of the wrong interval. With ends at 0 and $L$ the eigenvalues are $(n\pi/L)^2$; using $n\pi$ with $L\ne1$ gives the wrong decay rate and violates the boundary conditions.
+
+## Definition
+
+The result is \(T'=-\lambda T\) and \(X''=-\lambda X\).
+
+## Related concepts
+
+This lesson builds on The wave equation in one dimension and The Dirichlet problem and provides the foundation for Sturm-Liouville problems.

@@ -2,6 +2,8 @@
 
 Gibbs sampling updates one coordinate at a time from its full conditional distribution. Every proposal is accepted, so no acceptance ratio is needed.
 
+This lesson develops Gibbs sampling in numerical analysis. It brings together The sweep, Relation to Metropolis and Limitations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The sweep
 
 One sweep replaces each coordinate in turn with a draw from its conditional given the others. The stationary distribution of the chain is the joint target.
@@ -41,3 +43,11 @@ The Gibbs kernel is a composition of coordinate-wise kernels, each of which sati
 ### Common mistake
 
 updating coordinates from conditionals that are not the full conditionals, such as conditioning on only some of the other coordinates; the invariant distribution is then wrong.
+
+## Definition
+
+Every proposal is accepted, so no acceptance ratio is needed.
+
+## Related concepts
+
+This lesson builds on Metropolis-Hastings and applies them to Gibbs sampling.

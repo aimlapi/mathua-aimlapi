@@ -41,3 +41,15 @@ Compute $\limsup$ of $x_n = (-1)^n + 1/n$.
 ### Counterexample
 
 Boundedness is required. For $x_n = n$ the tail suprema are all $+\infty$, so $\limsup x_n = +\infty$ in the extended reals, and no cluster point exists. Taking a limit superior does not manufacture convergence: it records the highest accumulation level, and for an unbounded sequence that level is not a real number.
+
+## Definition
+
+The limit superior is the largest value that a subsequence can approach.
+
+### Common mistake
+
+A common mistake when working with The limit superior of a sequence is to skip the step "Write the governing relation for the limit superior of a sequence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subsequences and applies them to The limit superior of a sequence.

@@ -41,3 +41,11 @@ The eigenvectors are the sine modes, and applying the second difference to $\sin
 ### Common mistake
 
 using the condition number of the mass matrix, which stays bounded, to argue the problem is well conditioned; it is the stiffness matrix that governs the linear algebra.
+
+## Definition
+
+It is symmetric positive semidefinite, and with a mass matrix it forms the discrete operator.
+
+## Related concepts
+
+This lesson builds on Finite elements and applies them to The stiffness matrix.

@@ -2,6 +2,8 @@
 
 Correlation summarises the direction and strength of a straight-line association between two quantitative variables.
 
+This lesson develops Correlation coefficient in statistics. It brings together Association and sign, The correlation coefficient and Correlation is not causation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Association and sign
 
 A positive association means that larger values of $x$ tend to go with larger values of $y$. A negative association means that larger values of $x$ tend to go with smaller values of $y$.
@@ -51,3 +53,15 @@ $$|S_{xy}| \le \sqrt{S_{xx}}\sqrt{S_{yy}},$$
 so $-1 \le r \le 1$. Equality holds exactly when the centred vectors are proportional, which means the points lie on a line. The sign of the proportionality is the sign of $r$, so a perfect negative line gives $r = -1$.
 
 In a simple regression the slope and correlation are linked by $b_1 = r\,s_y/s_x$, and the coefficient of determination is $R^2 = r^2$. Correlation is unchanged by shifting or rescaling either variable, except that multiplying one variable by a negative number flips the sign of $r$.
+
+## Definition
+
+A positive association means that larger values of $x$ tend to go with larger values of $y$.
+
+### Common mistake
+
+A common mistake when working with Correlation coefficient is to skip the step "Read direction from the scatterplot" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Variance and covariance of random variables and Standard deviation and provides the foundation for The least-squares regression line and Inference for the regression slope.

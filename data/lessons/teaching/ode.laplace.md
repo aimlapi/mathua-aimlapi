@@ -2,6 +2,8 @@
 
 The **Laplace transform** converts a differential equation into an algebraic equation. It is especially useful for initial value problems and discontinuous forcing functions.
 
+This lesson develops Laplace transforms in differential equations. It brings together Definition, Key Transforms and Transform of Derivatives and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 $$\mathcal{L}\{f(t)\} = F(s) = \int_0^{\infty} e^{-st} f(t) dt$$
@@ -73,3 +75,7 @@ Compute $\mathcal L\{1\}$, $\mathcal L\{t\}$ and $\mathcal L\{e^{at}\}$.
 ### Common mistake
 
 Ignoring the region of convergence. The transform of $e^{at}$ exists only for $\Re s>\Re a$, and the initial-value rule uses $f(0^+)$ from the right, not $f(0^-)$.
+
+## Related concepts
+
+This lesson builds on Non-homogeneous second-order ODEs and Integration by parts and provides the foundation for Convolution and Laplace transforms, Sturm-Liouville theory, Evaluating a Laplace transform and Heaviside steps and impulses.

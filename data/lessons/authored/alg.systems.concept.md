@@ -1,0 +1,85 @@
+# Systems of linear equations: introduction
+
+This lesson focuses on Systems of linear equations: introduction in the algebra domain. It develops What is a linear system; Matrix form; Example and connects the key ideas through worked steps and checks. By the end you should be able to Count m equations in n unknowns x_1..x_n; Stack coefficients into matrix A confidently.
+
+## What is a linear system?
+
+Linear systems model problems where multiple conditions must be satisfied at the same time. They form the basis of many solution methods in algebra and applied mathematics. Given \( n \) variables \( x_1, x_2, \dots, x_n \), a system is called linear if all the equations are [linear equations](<../linear-equations>), meaning each variable appears to the first power, with no products between variables. The standard form of a linear system with \( m \) equations and \( n \) unknowns is written as:
+
+\[\begin{cases} a_{11}x_1 + a_{12}x_2 + \dots + a_{1n}x_n = b_1 \\\\[0.5em] a_{21}x_1 + a_{22}x_2 + \dots + a_{2n}x_n = b_2 \\\\[0.5em] \quad\vdots \\\\[0.5em] a_{m1}x_1 + a_{m2}x_2 + \dots + a_{mn}x_n = b_m \end{cases} \]
+
+In a linear system written in standard form, the coefficients \( a_{ij} \) represent the value multiplying the variable \( x_j \) in the \( i \)-th equation.
+
+## Why is the matrix form important?
+
+Solving systems of linear equations can become challenging, especially as the number of equations and variables increases. While we’ll explore various solution methods, it’s worth noting that rewriting a system in matrix form is particularly useful. It provides a more compact representation and often simplifies the process of finding solutions.
+
+## Example
+
+Let’s solve a relatively simple example: a linear system with 3 equations in 3 unknowns, where \( n = m \).
+
+\[\begin{cases} x_1 + x_2 + x_3 = 3 \\\\[0.5em] 2x_1 + x_2 + x_3 = 4 \\\\[0.5em] 2x_1 + x_2 + 3x_3 = 8 \end{cases} \]
+
+
+First, let’s determine the coefficient matrix \( A \) and compute the determinant:
+
+\[A = \begin{bmatrix} 1 & 1 & 1 \\\ 2 & 1 & 1 \\\ 2 & 1 & 3 \end{bmatrix} \quad \det(A) = -2 \]
+
+##### Refer to the section on [computing the determinant](<../determinant/>) of a square matrix for a clearer understanding of the method.
+
+
+Since the determinant of the matrix is nonzero, the matrix is non-singular and its inverse can be computed.
+
+\[A^{-1} = \begin{bmatrix} -\dfrac{1}{2} & -\dfrac{1}{2} & \dfrac{1}{2} \\\ 0 & -\dfrac{1}{2} & \dfrac{1}{2} \\\ \dfrac{1}{2} & 1 & -\dfrac{1}{2} \end{bmatrix} \]
+
+##### Refer to the section on computing the [inverse matrix](<../inverse-matrix>) for all the steps.
+
+
+We now express the system as \( X = A^{-1}B \) in order to determine the unknown variables:
+
+\[\begin{bmatrix} x_1 \\\ x_2 \\\ x_3 \end{bmatrix} = \begin{bmatrix} -\dfrac{1}{2} & -\dfrac{1}{2} & \dfrac{1}{2} \\\ 0 & -\dfrac{1}{2} & \dfrac{1}{2} \\\ \dfrac{1}{2} & 1 & -\dfrac{1}{2} \end{bmatrix} \cdot \begin{bmatrix} 3 \\\ 4 \\\ 8 \end{bmatrix} \]
+
+
+We now compute the values of \( x_1 \), \( x_2 \), and \( x_3 \) from the matrix equation.
+
+\[\begin{aligned} x_1 &= -\dfrac{1}{2} \cdot 3 - \dfrac{1}{2} \cdot 4 + \dfrac{1}{2} \cdot 8 = \dfrac{1}{2} \\\\[0.5em] x_2 &= 0 \cdot 3 - \dfrac{1}{2} \cdot 4 + \dfrac{1}{2} \cdot 8 = 2 \\\\[0.5em] x_3 &= \dfrac{1}{2} \cdot 3 + 1 \cdot 4 - \dfrac{1}{2} \cdot 8 = \dfrac{3}{2} \end{aligned} \]
+
+Therefore, the solutions of the system are:
+
+\[x_1 = \dfrac{1}{2} \quad\quad x_2 = 2 \quad\quad x_3 = \dfrac{3}{2} \]
+
+## Theorem (substitution for a line and a conic)
+
+The intersection points of $y=mx+b$ with a conic satisfy a single quadratic in $x$ after substitution, so there are at most two intersection points, and the discriminant decides whether there are two, one (tangency) or none.
+
+## Proof
+
+Substituting $y=mx+b$ into the conic's equation of degree two produces a polynomial of degree at most two in $x$. A real quadratic has at most two real roots, counted by the discriminant $\Delta=b^2-4ac$; each root gives exactly one $y$ through the line, so the number of real solutions is two, one or zero.
+
+## Worked example
+
+Solve $y=x+1$ and $y=x^2-1$.
+
+**Step 1.** Substitute: $x+1=x^2-1$.
+
+**Step 2.** Rearrange: $x^2-x-2=0$.
+
+**Step 3.** Factor: $(x-2)(x+1)=0$, so $x=2$ or $x=-1$.
+
+**Step 4.** $y=x+1$ gives $y=3$ and $y=0$.
+
+**Answer.** The solutions are $(2,3)$ and $(-1,0)$.
+
+**Check.** Both points satisfy the parabola: $2^2-1=3$ and $(-1)^2-1=0$.
+
+### Common mistake
+
+Solving only for $x$ and reporting $(2,0)$ or dropping the second pair. Each $x$ needs its own $y$ from the line, and both coordinates must satisfy both equations.
+
+## Definition
+
+Given \( n \) variables \( x_1, x_2, \dots, x_n \), a system is called linear if all the equations are [linear equations](<../linear-equations>), meaning each variable appears to the first power, with no products between variables.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and provides the foundation for Gaussian elimination for solving linear systems.

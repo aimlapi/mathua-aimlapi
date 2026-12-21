@@ -2,6 +2,8 @@
 
 Distinct linear factors give constant numerators, and the coefficients are residues.
 
+This lesson develops Partial fractions in complex numbers. It brings together Form, Coefficients and Sum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Form
 
 A proper rational function with distinct poles splits as \(\sum A_{k}/(z-c_{k})\) with constant numerators.
@@ -47,3 +49,11 @@ Decompose $f(z) = \dfrac{z^2+1}{z(z-1)}$.
 ### Common mistake
 
 Omitting the polynomial part when $\deg P \ge \deg Q$. Without the leading 1, the terms $-1/z + 2/(z-1)$ tend to 0 at infinity and cannot represent a function tending to 1.
+
+## Definition
+
+Distinct linear factors give constant numerators, and the coefficients are residues.
+
+## Related concepts
+
+This lesson builds on Residues from the derivative formula and applies them to Partial fractions.

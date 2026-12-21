@@ -1,5 +1,7 @@
 # Connected components
 
+This lesson develops Connected components in topology. It brings together Components as Equivalence Classes, Counting Components and Components and Continuity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Components as Equivalence Classes
 
 Declare two points equivalent when some connected subset contains both. The relation is reflexive because a singleton is connected, symmetric by definition, and transitive because the union of two connected sets that meet is connected. The equivalence classes are the connected components.
@@ -51,3 +53,15 @@ Let $X = \mathbb{R} \setminus \{0\}$ with the subspace topology.
 ### Counterexample
 
 Components need not be open, and a component need not be a single point of a discrete space. In $X = \mathbb{Q}$ with the subspace topology, the only connected subsets are single points: if $p < q$ are rational, choose an irrational $r$ with $p < r < q$, and then $(-\infty, r) \cap \mathbb{Q}$ and $(r, \infty) \cap \mathbb{Q}$ separate $\{p, q\}$. So every component of $\mathbb{Q}$ is a singleton, yet no singleton is open in $\mathbb{Q}$, because every interval around a rational contains another rational.
+
+## Definition
+
+The relation is reflexive because a singleton is connected, symmetric by definition, and transitive because the union of two connected sets that meet is connected.
+
+### Common mistake
+
+A common mistake when working with Connected components is to skip the step "Explain components as equivalence classes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Connected spaces and The subspace topology and applies them to Connected components.

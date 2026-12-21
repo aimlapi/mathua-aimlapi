@@ -1,3 +1,5 @@
+This lesson develops Weierstrass substitution (tangent half-angle) in calc2. It brings together The class of integrals we want to handle, The substitution \\( t = \tan(x/2) \\) and Translating sine, cosine, and the differential and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The class of integrals we want to handle
 
 Many integrals that appear in elementary calculus involve a [rational function](<../rational-functions>) whose variable is itself a combination of sine and cosine. Expressions such as:
@@ -165,3 +167,7 @@ A useful guideline is therefore the following. If the integrand is a true ration
 Technique
 
 The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+
+## Related concepts
+
+This lesson builds on U-substitution and applies them to Weierstrass substitution (tangent half-angle).

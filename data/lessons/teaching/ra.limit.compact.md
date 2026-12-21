@@ -39,3 +39,11 @@ Decide whether $S = \{(x,y) : x^2 + y^2 \le 1\} \cup \{(2,0)\}$ is compact.
 ### Counterexample
 
 Both hypotheses are needed. The set $(0,1)$ is bounded but not closed, and it is not compact: $x_n = 1/n$ has no convergent subsequence inside it. The set $\mathbb{Z}$ is closed but unbounded, and it is not compact: the sequence $1, 2, 3, \ldots$ has no convergent subsequence. In $\mathbb{R}^n$ these are the only two ways to fail.
+
+### Common mistake
+
+A common mistake when working with Compactness and Heine-Borel is to skip the step "Take an arbitrary open cover" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The extreme value theorem and provides the foundation for Compactness.

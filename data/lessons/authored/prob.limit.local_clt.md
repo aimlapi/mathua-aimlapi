@@ -68,3 +68,11 @@ The local theorem estimates a point probability, so it carries the factor
 \(1/(\sigma\sqrt n)\). The ordinary central limit theorem estimates a distribution
 function and has no such factor; applying the density value directly as if it were a
 probability is the usual error.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on The central limit theorem and applies them to The local central limit theorem.

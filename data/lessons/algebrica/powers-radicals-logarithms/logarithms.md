@@ -1,5 +1,6 @@
 # Logarithms
 
+This lesson develops What is a logarithm in algebra. It brings together Definition, Basic identities and Logarithmic function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -149,31 +150,31 @@ This process converts the multiplicative structure, characterised by products an
 
 ## Example 1
 
-Let's simplify the following logarithmic expression using the properties of logarithms:  
+Let's simplify the following logarithmic expression using the properties of logarithms:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right)
 \]
 
-First, we apply the quotient rule, which states that the logarithm of a quotient is the difference between the logarithms of the numerator and the denominator:  
+First, we apply the quotient rule, which states that the logarithm of a quotient is the difference between the logarithms of the numerator and the denominator:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right) = \log_a(x^3 \cdot y) - \log_a(z^2)
 \]
 
-Next, we apply the product rule, which tells us that the logarithm of a product is the sum of the logarithms of the factors:  
+Next, we apply the product rule, which tells us that the logarithm of a product is the sum of the logarithms of the factors:
 
 \[
 \log_a(x^3 \cdot y) = \log_a(x^3) + \log_a(y)
 \]
 
-Thus, the expression becomes:  
+Thus, the expression becomes:
 
 \[
 \log_a \left( \frac{x^3 \cdot y}{z^2} \right) = \log_a(x^3) + \log_a(y) - \log_a(z^2)
 \]
 
-Now, we apply the power rule, which states that the logarithm of a power is the exponent times the logarithm of the base:  
+Now, we apply the power rule, which states that the logarithm of a power is the exponent times the logarithm of the base:
 
 \[
 \log_a(x^3) = 3 \log_a(x) \quad \text{and} \quad \log_a(z^2) = 2 \log_a(z)
@@ -311,3 +312,7 @@ For positive $x,y$ and base $b>0$, $b\neq1$: $\log_b(xy)=\log_bx+\log_by$, $\log
 ## Theorem (evaluating logarithms exactly)
 
 Exact values come from writing the argument as a power of the base; $\log_b b=1$, $\log_b1=0$, and $\log_b(b^k)=k$.
+
+## Related concepts
+
+This lesson builds on Evaluate exponential expressions and provides the foundation for Evaluate logarithms, The natural base e, Domain of logarithmic functions and Evaluating logarithms.

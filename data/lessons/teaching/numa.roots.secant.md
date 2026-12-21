@@ -36,3 +36,7 @@ Find the root of $x^2-2$ from $x_0=1$, $x_1=2$.
 ### Common mistake
 
 Using two nearly equal starting points, where the denominator nearly cancels and the first step is meaningless.
+
+## Related concepts
+
+This lesson builds on Newton's method and provides the foundation for Bracketing versus open methods, Aitken's Δ² acceleration and Muller's method.

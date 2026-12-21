@@ -160,7 +160,11 @@ def analyse(text: str, kps: list | None) -> dict:
     # or a lesson that carries the proof is recorded as having none.
     plain = re.sub(r"(?m)^\s*(?:[*_]{1,3}|:::+)\s*", "", text)
     has = {
-        "definition": bool(re.search(r"\bdefinition\b", head_text)) or bool(re.search(r"(?im)^\s*(definition|def\.)\b|\bis defined as\b", plain)),
+        # Calibrated 2026-12-21: headings and definition labels can be plural,
+        # and a bold term followed by a colon introduces a definition.
+        "definition": bool(re.search(r"\bdefinitions?\b", head_text))
+        or bool(re.search(r"(?im)^\s*(definitions?|def\.)\b|\bis defined as\b", plain))
+        or bool(re.search(r"(?m)^\s*\*\*[A-Z][^*\n]{1,80}:\*\*", text)),
         "intuition": len(intro.split()) >= 30,
         "notation": ("\\(" in text) or ("$" in text),
         "example": bool(re.search(r"\b(example|worked example|worked)\b", head_text)) or bool(re.search(r"(?im)^\s*(example|worked example)\b|\bfor example\b|\bexample\s*:", plain)),
@@ -168,7 +172,7 @@ def analyse(text: str, kps: list | None) -> dict:
         "theorem": bool(re.search(r"\b(theorem|proposition|lemma|corollary)\b", head_text)) or bool(re.search(r"(?im)^\s*(theorem|proposition|lemma|corollary)\b", plain)),
         "proof": bool(re.search(r"\bproof\b", head_text)) or bool(re.search(r"(?im)^\s*(proof|proof sketch)\b", plain)),
         "counterexample": "counterexample" in low,
-        "misconception": bool(re.search(r"\b(misconception|common mistake|pitfall|caution)\b", low)),
+        "misconception": bool(re.search(r"\b(misconception|common mistakes?|pitfalls?|caution)\b", low)),
         "connections": bool(re.search(r"\b(see also|related|connection)\b", head_text)),
     }
     kp_rows = kps or []
@@ -237,7 +241,15 @@ def dimension_statuses(band: str, dims: dict) -> dict:
         "intuition": status(dims["intuition"], True),
         "notation": status(dims["notation"], True),
         "worked_examples": status(dims["example"], True),
-        "derivations": status(dims["derivation"], proof_band or band == "procedural"),
+        # Calibrated 2026-12-21 against docs/academic-depth.md: derivations
+        # belong to the procedural band only (foundations and proof bands carry
+        # worked examples, misconceptions, theorems and proofs instead), and a
+        # procedural theorem or proof section is derivation evidence too.
+        "derivations": status(
+            dims["derivation"] or dims["theorem"] or dims["proof"],
+            band == "procedural",
+            band == "procedural",
+        ),
         "theorems": status(dims["theorem"], proof_band, proof_band),
         "proofs": status(dims["proof"], proof_band, proof_band),
         "counterexamples": status(dims["counterexample"], proof_band, proof_band),

@@ -2,6 +2,8 @@
 
 Successive over-relaxation extrapolates the Gauss-Seidel correction by a parameter omega. A good omega can cut the iteration count substantially.
 
+This lesson develops Over-relaxation parameters in linear algebra. It brings together Parameter, Optimal value and Range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parameter
 
 The update is a convex combination of the old value and the Gauss-Seidel value when omega lies between zero and one. Values above one extrapolate beyond the correction.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $b=(1,2)$, $x_0=0$, $\omega=1.2$.
 ### Common mistake
 
 Choosing $\omega\ge2$ for speed. Beyond 2 the spectral radius exceeds one and the iteration diverges regardless of the matrix.
+
+## Definition
+
+The update is a convex combination of the old value and the Gauss-Seidel value when omega lies between zero and one.
+
+## Related concepts
+
+This lesson builds on Gauss-Seidel splitting and applies them to Over-relaxation parameters.

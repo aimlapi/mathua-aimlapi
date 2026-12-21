@@ -41,3 +41,11 @@ A measurement of 9.6 g is made for a true mass of 10.0 g. Find the percentage er
 ### Common mistake
 
 The denominator is the accepted value, not the measurement. Dividing 0.4 by 9.6 gives 4.17%, which is the relative error against the measurement. Percentage error measures the mistake against the truth, and the direction of the division follows from the definition.
+
+## Definition
+
+Percentage error compares the size of a measurement error to the accepted value, so it is the absolute difference divided by the accepted value, expressed as a percentage.
+
+## Related concepts
+
+This lesson builds on Percent change from old and new values, Subtract decimals and Absolute value and applies them to Percent error.

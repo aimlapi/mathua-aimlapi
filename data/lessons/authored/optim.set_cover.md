@@ -35,3 +35,11 @@ The integer program is \(\min\sum c_Sx_S\) subject to \(\sum_{S\ni e}x_S\ge1\) f
 ### Common mistake
 
 Assuming the greedy choice by coverage is optimal. The set that covers most elements can crowd out two cheaper sets that cover the rest.
+
+## Definition
+
+It is an integer program with a binary variable per set and one covering constraint per element.
+
+## Related concepts
+
+This lesson builds on Integer programming and Vertex covers and provides the foundation for The integrality gap and Facility location.

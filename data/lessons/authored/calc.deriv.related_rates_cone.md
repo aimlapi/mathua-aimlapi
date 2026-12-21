@@ -2,6 +2,8 @@
 
 Water in a cone relates volume, depth and radius. A fixed shape ratio reduces the volume formula to one variable.
 
+This lesson develops Related rates: conical tank in calc1. It brings together The shape ratio, The volume relation and Solving the rate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The shape ratio
 
 If the surface radius is half the depth, then \(r=h/2\) at every water level. Similar triangles keep the ratio constant.
@@ -63,3 +65,11 @@ A cone has \(H=10\) m and \(R=4\) m. Water enters at \(Q=3\ \text{m}^3/\text{min
 ### Common mistake
 
 Treating the cone as a cylinder of constant radius \(R\) ignores the taper and underestimates the rate at low depths. A second error is to differentiate \(V=\frac13\pi r^2h\) while treating \(r\) as constant; both \(r\) and \(h\) depend on \(t\), though the similarity relation removes one of them.
+
+## Definition
+
+If the surface radius is half the depth, then \(r=h/2\) at every water level.
+
+## Related concepts
+
+This lesson builds on Related rates and applies them to Related rates: conical tank.

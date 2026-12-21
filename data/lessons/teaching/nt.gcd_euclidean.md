@@ -60,3 +60,7 @@ Each step satisfies $\gcd(r_{i-1},r_i)=\gcd(r_i,r_{i+1})$, because any common di
 ### Common mistake
 
 Stopping at the first remainder instead of running until the remainder is zero, which reports 147 or 21 depending on where the loop is cut.
+
+## Related concepts
+
+This lesson builds on Greatest common factor and Division with remainders and provides the foundation for Linear Diophantine equations, Bézout's identity, Primitive Pythagorean triples and Fundamental theorem of arithmetic.

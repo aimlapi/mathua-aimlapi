@@ -39,3 +39,11 @@ Sum the geometric series $\sum_{n=0}^{\infty} 2^{-n}$.
 ### Counterexample
 
 The converse is false, and the harmonic series is the standard witness: $1/n \to 0$ but $\sum 1/n$ diverges. Grouping terms in blocks of length $2^k$ gives partial sums exceeding $1 + k/2$, which is unbounded. So the vanishing of the terms is necessary and not sufficient, and no convergence test can rest on it alone.
+
+### Common mistake
+
+A common mistake when working with Series and partial sums is to skip the step "Define the partial sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Geometric series and its sum and provides the foundation for Double series.

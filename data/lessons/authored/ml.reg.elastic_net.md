@@ -39,3 +39,11 @@ The objective is strictly convex when $\lambda_2>0$, which makes the solution un
 ### Common mistake
 
 tuning $\lambda_1$ and $\lambda_2$ independently on the same validation set and reporting the best of many combinations; the score is then optimistically biased.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on Lasso regression and The ridge penalty and applies them to Elastic net.

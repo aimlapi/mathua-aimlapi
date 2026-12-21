@@ -2,6 +2,8 @@
 
 Toroidal graphs embed on a surface with one handle, which admits the complete graph on seven vertices.
 
+This lesson develops Toroidal graphs in graph theory. It brings together The surface, Edge bound and Complete graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The surface
 
 The torus is orientable with genus one, so an embedding of a connected graph satisfies \(n-m+f=0\). A graph that embeds there is toroidal, and every planar graph is toroidal.
@@ -41,3 +43,11 @@ Genus is monotone under subgraphs and the torus has genus 1, so any subgraph of 
 ### Common mistake
 
 Believing every nonplanar graph fits the torus, which fails from $K_8$ upwards.
+
+## Definition
+
+The torus is orientable with genus one, so an embedding of a connected graph satisfies \(n-m+f=0\).
+
+## Related concepts
+
+This lesson builds on Graph genus and Kuratowski's theorem and applies them to Toroidal graphs.

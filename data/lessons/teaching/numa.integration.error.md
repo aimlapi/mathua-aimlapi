@@ -35,3 +35,7 @@ Write $I_h=I+ch^p$ and $I_{h/2}=I+c(h/2)^p$. Subtracting, $I_{h/2}-I_h=c h^p(2^{
 ### Common mistake
 
 comparing $I_h$ with $I_{h/2}$ and declaring convergence when the difference is small, without dividing by $2^p-1$ to see the actual error size.
+
+## Related concepts
+
+This lesson builds on Simpson's rule and provides the foundation for Adaptive quadrature.

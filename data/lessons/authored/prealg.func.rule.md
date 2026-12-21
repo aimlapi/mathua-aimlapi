@@ -37,3 +37,11 @@ A function adds 5 and then doubles. Write its rule and find the output for 3.
 ### Common mistake
 
 The order of the operations changes the rule. Doubling then adding 5 gives 2x + 5, which produces 11 at x = 3 instead of 16. Read the description as a sequence of operations and write the expression in that order.
+
+## Definition
+
+The defining property is uniqueness of the output, not the form of the description.
+
+## Related concepts
+
+This lesson builds on Function tables and applies them to Writing a function rule from a table.

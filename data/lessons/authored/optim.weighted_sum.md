@@ -2,6 +2,8 @@
 
 A weighted sum turns several objectives into one by giving each a weight. Minimising the sum returns a point on the front.
 
+This lesson develops Weighted-sum scalarisation in optimization. It brings together The scalarisation, Supported points and Weights and trade-offs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The scalarisation
 
 The combined objective is the sum of each weight times its objective. Minimising it for positive weights returns a Pareto optimal point.
@@ -41,3 +43,11 @@ Minimising a positive weighted sum yields a Pareto optimal point when the weight
 ### Common mistake
 
 Believing weights explore the whole front. A nonconvex front has unsupported points that no weighted sum can reach, and the epsilon-constraint method is the standard remedy.
+
+## Definition
+
+The combined objective is the sum of each weight times its objective.
+
+## Related concepts
+
+This lesson builds on The Pareto front and provides the foundation for Goal programming.

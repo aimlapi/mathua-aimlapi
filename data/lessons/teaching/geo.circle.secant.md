@@ -37,3 +37,19 @@ Join the near and far intersection points to form two triangles that share an an
 ## Worked example
 
 A point outside a circle has secants with external parts 4 and whole length 12, and another with external part 6. Find the second whole length. **Step 1.** 4·12 = 6·x. **Step 2.** 48 = 6x. **Step 3.** x = 8. **Answer.** 8. **Check.** Both products are 48.
+
+## Definition
+
+Secants from a Point is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Secants and tangent-secant segments is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent lines from a point and Chords and the perpendicular from the centre and applies them to Secants and tangent-secant segments.

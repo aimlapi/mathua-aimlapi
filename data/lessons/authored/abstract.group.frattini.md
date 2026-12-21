@@ -2,6 +2,8 @@
 
 The Frattini subgroup is the intersection of all maximal subgroups. Its elements are the non-generators, which no minimal generating set can contain.
 
+This lesson develops The Frattini subgroup in abstract algebra. It brings together Definition, Non-generators and Quotient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(\Phi(G)\) is normal, and for a finite \(p\)-group it equals \(G^p[G,G]\).
@@ -45,3 +47,11 @@ Compute $\Phi(G)$ for a finite $p$-group and check the nongenerator property.
 ### Counterexample
 
 The nongenerator description fails for infinite groups, where it can be vacuous. In $(\mathbb{Z}, +)$ the maximal subgroups are the subgroups $p\mathbb{Z}$ for primes $p$, whose intersection is $\{0\}$, so $\Phi = \{0\}$; but the element 6 is a nongenerator in the sense that $\langle 6, S\rangle = \mathbb{Z}$ can hold with $S$ not generating, since $\langle 6, 35\rangle = \mathbb{Z}$ and neither alone does. Finiteness is what makes the maximal-subgroup argument work.
+
+### Common mistake
+
+A common mistake when working with The Frattini subgroup is to skip the step "Intersect maximals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on p-groups and applies them to The Frattini subgroup.

@@ -47,3 +47,7 @@ Predicting a masked token from both sides means the representation of position $
 ### Common mistake
 
 fine-tuning with a large learning rate; the pretrained representations are destroyed and the advantage over training from scratch disappears.
+
+## Related concepts
+
+This lesson builds on Transformers for NLP and provides the foundation for Word embeddings.

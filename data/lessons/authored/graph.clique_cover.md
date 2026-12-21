@@ -1,5 +1,7 @@
 # Clique covers
 
+This lesson develops Clique covers in graph theory. It brings together Cliques, Covers and Complement colouring and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cliques
 
 A clique is a set of vertices in which every pair is adjacent. A clique cover partitions the vertices into cliques. The minimum number of cliques is the clique cover number.
@@ -41,3 +43,11 @@ A partition into cliques of $G$ is a partition into independent sets of $\bar G$
 ### Common mistake
 
 confusing a clique cover with edge clique cover, which counts cliques covering edges rather than vertices.
+
+## Definition
+
+A clique is a set of vertices in which every pair is adjacent.
+
+## Related concepts
+
+This lesson builds on Clique number and applies them to Clique covers.

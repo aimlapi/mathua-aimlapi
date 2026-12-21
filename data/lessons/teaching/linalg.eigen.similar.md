@@ -1,5 +1,7 @@
 # Similar Matrices
 
+This lesson develops Similar matrices in linear algebra. It brings together The similarity relation, Invariants under similarity and Diagonalisation as similarity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The similarity relation
 
 Two square matrices A and B are similar when B = P inverse A P for some invertible matrix P. The matrix P represents a change of basis, so similar matrices describe the same linear transformation in different coordinate systems.
@@ -55,3 +57,11 @@ Take $A=\begin{pmatrix}2&1\\0&3\end{pmatrix}$ and $P=\begin{pmatrix}1&1\\0&1\end
 ### Common mistake
 
 Assuming similar matrices are equal, or that any two matrices with the same eigenvalues are similar. $\begin{pmatrix}2&1\\0&2\end{pmatrix}$ and $\begin{pmatrix}2&0\\0&2\end{pmatrix}$ share the eigenvalue 2 but are not similar.
+
+## Definition
+
+Two square matrices A and B are similar when B = P inverse A P for some invertible matrix P.
+
+## Related concepts
+
+This lesson builds on Matrix diagonalization and Coordinates and change of basis and applies them to Similar matrices.

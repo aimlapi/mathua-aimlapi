@@ -47,3 +47,11 @@ Test $n=11$.
 ### Common mistake
 
 Concluding from $2^{p}-1$ composite that $p$ is composite. The implication runs one way only: composite exponent forces composite Mersenne number, never the converse.
+
+## Definition
+
+When it is prime, it is tied to an even perfect number by Euclid's construction.
+
+## Related concepts
+
+This lesson builds on Infinitude of primes and applies them to Mersenne numbers and primes.

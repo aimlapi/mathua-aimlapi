@@ -40,3 +40,7 @@ For the right inequality, deleting all $\delta(G)$ edges at a vertex of minimum 
 ### Common mistake
 
 assuming the three numbers always agree; the bridged triangles show a strict gap at the top.
+
+## Related concepts
+
+This lesson builds on Cut vertices and provides the foundation for Menger's theorem, Random graph thresholds, Strong connectivity and Disjoint-set union.

@@ -2,6 +2,8 @@
 
 A rational function can cross its oblique asymptote. The crossing points are the finite solutions of a polynomial equation.
 
+This lesson develops Intersections with an oblique asymptote in precalculus. It brings together The oblique asymptote, Solving the intersection and When intersections are absent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The oblique asymptote
 
 Divide the numerator by the denominator to find the linear part. That line is the oblique asymptote. The remainder controls the approach at infinity.
@@ -44,3 +46,11 @@ Dividing numerator and denominator by $x^n$ gives $f(x)\to a_n/b_n$ as $|x|\to\i
 ### Common mistake
 
 Believing the graph never touches a horizontal asymptote. That is true for a strictly positive remainder such as $1/x^2$, but when the remainder changes sign the curve crosses.
+
+## Definition
+
+The crossing points are the finite solutions of a polynomial equation.
+
+## Related concepts
+
+This lesson builds on Oblique asymptotes and applies them to Intersections with an oblique asymptote.

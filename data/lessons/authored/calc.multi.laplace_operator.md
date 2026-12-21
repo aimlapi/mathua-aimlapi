@@ -2,6 +2,8 @@
 
 The Laplacian of a scalar field is the sum of its pure second partial derivatives.
 
+This lesson develops The Laplacian in calc3. It brings together The sum of second partials, The Laplacian in polar coordinates and A worked computation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The sum of second partials
 
 The two-dimensional Laplacian is \(f_{xx}+f_{yy}\), written \(\Delta f\), with a third term \(f_{zz}\) in three dimensions.
@@ -57,3 +59,11 @@ Test the formula on $u = r^2$ and on $u = \log r$.
 ### Common mistake
 
 The middle term $\frac{1}{r}u_r$ is the one most often dropped. Without it $r^2$ would appear harmonic, because $u_{rr} = 2$ and $u_{\theta\theta} = 0$.
+
+## Definition
+
+The Laplacian of a scalar field is the sum of its pure second partial derivatives.
+
+## Related concepts
+
+This lesson builds on Higher-order partial derivatives and Divergence and provides the foundation for Green functions for the Laplacian.

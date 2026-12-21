@@ -2,6 +2,8 @@
 
 Conjugate gradients solves a symmetric positive definite system by minimising the quadratic form along mutually conjugate directions. It needs one matrix-vector product per step.
 
+This lesson develops Conjugate gradients in linear algebra. It brings together Directions, Short recurrence and Finite termination and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Directions
 
 Search directions are chosen to be conjugate with respect to the matrix. Each step is optimal along its direction and never spoils earlier directions.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $b=(1,2)$, $x_0=0$.
 ### Common mistake
 
 Using CG on a symmetric indefinite or non-symmetric system, where the $A$-norm is not an inner product and the theory collapses.
+
+## Definition
+
+Search directions are chosen to be conjugate with respect to the matrix.
+
+## Related concepts
+
+This lesson builds on Krylov subspaces and Quadratic forms and definiteness and provides the foundation for Preconditioned iterations.

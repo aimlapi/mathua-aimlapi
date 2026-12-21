@@ -51,3 +51,7 @@ Prove there are infinitely many primes.
 ### Common mistake
 
 Confusing contradiction with contrapositive, and deriving a falsehood from a false premise that was never the negation of the goal.
+
+## Related concepts
+
+This lesson builds on Logical equivalence, De Morgan and normal forms and provides the foundation for Proof by contrapositive, Countable and uncountable sets and Proof by cases.

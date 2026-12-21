@@ -545,7 +545,7 @@ $$
 
 ### Example 4.73
 
-Simplify:  
+Simplify:
 
 1.  (a)$- \frac{1}{4} + \frac{1}{6}$
 2.  (b)$- \frac{1}{4} \div \frac{1}{6}$
@@ -617,7 +617,7 @@ Simplify each expression:
 
 ### Example 4.74
 
-Simplify:  
+Simplify:
 
 1.  (a)$\frac{5x}{6} - \frac{3}{10}$
 2.  (b)$\frac{5x}{6} \cdot \frac{3}{10}$
@@ -644,14 +644,14 @@ Simplify:
 
 ### Try It 4.147
 
-Simplify:  
+Simplify:
 
 1.  (a)$\frac{3a}{4} - \frac{8}{9}$
 2.  (b)$\frac{3a}{4} \cdot \frac{8}{9}$
 
 ### Try It 4.148
 
-Simplify:  
+Simplify:
 
 1.  (a)$\frac{4k}{5} + \frac{5}{6}$
 2.  (b)$\frac{4k}{5} \div \frac{5}{6}$
@@ -729,7 +729,7 @@ We have evaluated expressions before, but now we can also evaluate expressions w
 
 ### Example 4.77
 
-Evaluate $x + \frac{1}{3}$ when  
+Evaluate $x + \frac{1}{3}$ when
 
 1.  (a)$x = - \frac{1}{3}$
 2.  (b)$x = - \frac{3}{4}.$
@@ -756,14 +756,14 @@ Evaluate $x + \frac{1}{3}$ when
 
 ### Try It 4.153
 
-Evaluate: $x + \frac{3}{4}$ when  
+Evaluate: $x + \frac{3}{4}$ when
 
 1.  (a) $x = - \frac{7}{4}$
 2.  (b) $x = - \frac{5}{4}$
 
 ### Try It 4.154
 
-Evaluate: $y + \frac{1}{2}$ when  
+Evaluate: $y + \frac{1}{2}$ when
 
 1.  (a) $y = \frac{2}{3}$
 2.  (b) $y = - \frac{3}{4}$
@@ -844,3 +844,7 @@ Evaluate: $\frac{x + y}{z}$ when $x = 9,y = -18,\text{and}\ z = -6.$
 ### Common mistake
 
 A frequent error is to add numerators and denominators when the fractions describe the same whole, for example writing \(\tfrac14+\tfrac14=\tfrac28\). The two quarters make one half, not two eighths. In a word problem, restate the answer in the unit the question uses and check that it is sensible in the situation.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and provides the foundation for Multi-step fraction word problems.

@@ -1,5 +1,7 @@
 # The mass of a lamina
 
+This lesson develops The mass of a lamina in calc3. It brings together Density times area, When the density varies and Reading the units and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density times area
 
 A flat plate with a uniform density has a mass equal to the density multiplied by its area. The units multiply the same way: mass per unit area times area leaves mass.
@@ -47,3 +49,11 @@ $$m=\iint_D 1\,dA+\iint_D x\,dA=\pi+\iint_D x\,dA.$$
 ### Common mistake
 
 Assuming $\rho=1+x$ makes the disc heavier on average than $\rho=1$. It does not: the heavier half and the lighter half balance exactly, and the mass equals the uniform case.
+
+## Definition
+
+That is the whole computation when the density is constant, and it is the case worth recognising so that the calculus is reserved for the cases that need it.
+
+## Related concepts
+
+This lesson builds on Double integrals over a rectangle and provides the foundation for Moments and centers of mass in three dimensions.

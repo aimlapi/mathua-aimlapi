@@ -2,6 +2,8 @@
 
 The logistic function maps a real input into the interval between zero and one. Its inverse is the logit, which returns the original input.
 
+This lesson develops The inverse logistic function in precalculus. It brings together The logit, Inverting the logistic and The restricted range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The logit
 
 The logit of p is ln of p divided by one minus p. It is defined only for probabilities strictly between zero and one. The logit is positive above one half and negative below it.
@@ -51,3 +53,11 @@ Dropping the factor $A$, which yields $t=\frac1k\ln\frac{N}{L-N}=5.49$ instead o
 For the logistic $N=L/(1+Ae^{-kt})$ with $0<N<L$,
 $$\ln\frac{N}{L-N}=kt-\ln A,$$
 so a plot of the logit against $t$ is a straight line of slope $k$.
+
+## Definition
+
+Its inverse is the logit, which returns the original input.
+
+## Related concepts
+
+This lesson builds on Logistic growth models and Solving logarithmic equations and applies them to The inverse logistic function.

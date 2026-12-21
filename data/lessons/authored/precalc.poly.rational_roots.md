@@ -1,5 +1,7 @@
 # The rational-root theorem
 
+This lesson develops The rational-root theorem in precalculus. It brings together Where the candidates come from, Counting the candidates and What it is and is not and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where the candidates come from
 
 If a polynomial with whole-number coefficients has a rational root, then in lowest terms that root has the form
@@ -47,3 +49,11 @@ Substitute and clear denominators: $a_n r^n + a_{n-1}r^{n-1}s + \cdots + a_0 s^n
 ### Common mistake
 
 Testing only integer candidates and declaring the polynomial irreducible. With a leading coefficient of 2 the fraction $\tfrac32$ is a genuine root, and it only appears when the divisors of $a_n$ are included.
+
+## Definition
+
+Both the numerator and the denominator are constrained, which is what makes the list finite.
+
+## Related concepts
+
+This lesson builds on The remainder and factor theorems and provides the foundation for Asymptotes of a rational function, Descartes' rule of signs and Factoring over the complex numbers.

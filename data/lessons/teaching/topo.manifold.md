@@ -2,6 +2,8 @@
 
 **Topological manifold:** A Hausdorff, second-countable space that is locally Euclidean: every point has a neighbourhood homeomorphic to $\mathbb{R}^n$. The dimension $n$ is a topological invariant.
 
+This lesson develops Topological manifolds in topology. It brings together Worked: the circle as a 1-manifold, Worked: the sphere as a 2-manifold and When local Euclideanness fails and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: the circle as a 1-manifold
 
 Cover $S^1$ by Euclidean neighbourhoods:
@@ -66,3 +68,11 @@ Cover $S^2$ by the two stereographic charts. From the north pole $N = (0,0,1)$,
 ### Counterexample
 
 The line with two origins is locally homeomorphic to $\mathbb{R}$ at every point, but the two origins have no disjoint neighbourhoods, so it is not Hausdorff and therefore not a manifold. The figure-eight curve fails differently: a small punctured neighbourhood of the crossing point has four components, while a punctured disc has one, so no neighbourhood there is homeomorphic to $\mathbb{R}$.
+
+### Common mistake
+
+A common mistake when working with Topological manifolds is to skip the step "Delete a point and project stereographically" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and Product topology and provides the foundation for Riemann sphere and stereographic projection, Orientability of manifolds, Fiber bundles and Genus of a surface.

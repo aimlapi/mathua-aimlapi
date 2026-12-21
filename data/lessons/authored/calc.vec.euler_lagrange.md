@@ -2,6 +2,8 @@
 
 The Euler-Lagrange equation is the stationary condition for a functional. It turns an optimisation over curves into a differential equation.
 
+This lesson develops The Euler-Lagrange equation in calc3. It brings together Functional derivative, Solving the equation and Straight-line check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Functional derivative
 
 The first variation of an integral with Lagrangian L produces the Euler-Lagrange equation. For L equal to half y prime squared plus a y, the equation is y double prime equals a. The coefficient a is the derivative of the potential term.
@@ -55,3 +57,11 @@ Minimise $J[y]=\int_0^2\left(y'^2+y\right)dx$ with $y(0)=0$ and $y(2)=1$.
 ### Common mistake
 
 Forgetting that $L$ may depend on $x$ explicitly. When it does, the correct equation still has the total derivative $\frac{d}{dx}$, not the partial one; using $\partial/\partial x$ of $\partial L/\partial y'$ silently drops the terms through $y$ and $y'$.
+
+## Definition
+
+The Euler-Lagrange equation is the stationary condition for a functional.
+
+## Related concepts
+
+This lesson builds on Lagrange multipliers and Arc length of a parametrised curve and provides the foundation for The first variation.

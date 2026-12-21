@@ -47,3 +47,11 @@ Describe the locus $x^2+y^2-6x+4y-12=0$.
 ### Common mistake
 
 Adding the completed squares to the right side but forgetting the constants already moved there. Both $-\frac{D^2}{4}$ and $-\frac{E^2}{4}$ must be added back, along with $F$.
+
+## Definition
+
+The constant on the right is the square of the radius, so the radius is its positive square root.
+
+## Related concepts
+
+This lesson builds on The circle in general form and applies them to Completing the square for circles.

@@ -41,3 +41,11 @@ A dual feasible point whose value equals a primal feasible value certifies both 
 ### Common mistake
 
 Calling any feasible dual point a certificate of optimality. A certificate needs the matching primal value, or it only proves a bound.
+
+## Definition
+
+A dual certificate is a dual feasible point whose value proves a bound on the primal optimum.
+
+## Related concepts
+
+This lesson builds on Weak duality and provides the foundation for Infeasibility certificates and Checking a dual certificate.

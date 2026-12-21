@@ -2,6 +2,8 @@
 
 A homogeneous system has the form \(A\mathbf{x}=\mathbf{0}\). The zero vector always solves it, so the interesting question is whether there are other solutions.
 
+This lesson develops Homogeneous linear systems in linear algebra. It brings together Trivial and Nontrivial Solutions, Free Variables and the Null Space and Solving with Row Reduction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Trivial and Nontrivial Solutions
 
 The solution \(\mathbf{x}=\mathbf{0}\) is called the trivial solution. A nontrivial solution exists exactly when the columns of \(A\) are linearly dependent. For a square matrix this happens precisely when \(\det A=0\).
@@ -59,3 +61,11 @@ Solve $x+2y+3z=0$.
 ### Common mistake
 
 Describing the solutions of $x+2y+3z=6$ as a subspace. That set is an affine plane not through the origin, and it fails closure since 0 is not a solution.
+
+## Definition
+
+The zero vector always solves it, so the interesting question is whether there are other solutions.
+
+## Related concepts
+
+This lesson builds on Row reduction and echelon forms and The rank-nullity theorem and provides the foundation for Leontief input-output models.

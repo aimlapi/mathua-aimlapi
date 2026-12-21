@@ -2,6 +2,8 @@
 
 The monotone convergence theorem says the integral of an increasing sequence of nonnegative functions converges to the integral of the pointwise limit.
 
+This lesson develops The monotone convergence theorem in real analysis. It brings together Increasing integrals, Indicator sequence and Finite measure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Increasing integrals
 
 If the functions increase pointwise, their integrals increase. The limit of the integrals is the integral of the limit. No domination is needed because the functions are nonnegative and monotone.
@@ -41,3 +43,15 @@ Compute $\lim_n \int_0^1 n\mathbf{1}_{(0,1/n)}$.
 ### Counterexample
 
 Monotonicity is essential, as the moving bump shows: the mass escapes to a point. Fatou's lemma is the correct substitute, giving only $\int \liminf f_n \le \liminf \int f_n$, which here reads $0 \le 1$ and permits the strict inequality.
+
+## Definition
+
+The limit of the integrals is the integral of the limit.
+
+### Common mistake
+
+A common mistake when working with The monotone convergence theorem is to skip the step "Write the governing relation for the monotone convergence theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Lebesgue integral and provides the foundation for Fatou's lemma.

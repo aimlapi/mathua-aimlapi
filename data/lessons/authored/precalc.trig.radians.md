@@ -43,3 +43,11 @@ Convert $150^\circ$ to radians and find the arc it cuts on a circle of radius 4.
 ### Common mistake
 
 Using degrees where radians are required: writing $s=4\cdot150=600$. The formula $s=r\theta$ holds only in radians, and the same angle gives 10.47, not 600.
+
+## Definition
+
+A radian is the angle that subtends an arc equal to the radius.
+
+## Related concepts
+
+This lesson builds on Periodic functions and provides the foundation for The unit circle.

@@ -111,7 +111,7 @@ The slopes of two perpendicular lines have a special relationship too. The figur
 When the first line below has slope $m$, the second has slope
 
 $$
- \frac{\Delta y}{\Delta x}=\frac{-1}{m}=-\frac{1}{m} 
+ \frac{\Delta y}{\Delta x}=\frac{-1}{m}=-\frac{1}{m}
 $$
 
 .
@@ -191,3 +191,11 @@ Find the line through $(2,5)$ perpendicular to $y=\tfrac23x+1$.
 ### Common mistake
 
 Using the negative reciprocal of the intercept instead of the slope, or forgetting the sign reversal.
+
+## Definition
+
+The equations of horizontal and vertical lines are special and distinguished from the equations other lines.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Loci in the complex plane.

@@ -48,3 +48,11 @@ Divide $x^3 + 2x^2 + 1$ by $x + 1$ over $\mathbb{Z}$.
 ### Counterexample
 
 Degree is not additive over a ring with zero divisors. In $\mathbb{Z}_6[x]$ take $f = 2x + 1$ and $g = 3x + 1$, both of degree 1. Then $fg = 6x^2 + 5x + 1 = 5x + 1$, of degree 1, not 2. The leading coefficients multiply to zero, and the domain hypothesis is exactly what prevents this collapse.
+
+### Common mistake
+
+A common mistake when working with Polynomial rings and field extensions is to skip the step "Evaluate at 0 to see the kernel" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ideals in rings and Fields: definition, examples, and properties and provides the foundation for Unique factorization domains, Euclidean domains, Algebraic and transcendental elements and Irreducible polynomials.

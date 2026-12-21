@@ -110,9 +110,9 @@ Model: $3\  \times \ 8.$
 
 #### Solution
 
-To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.  
+To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.
 
-The other factor is 3, so we’ll make 3 rows of 8 counters.  
+The other factor is 3, so we’ll make 3 rows of 8 counters.
 
 Now we can count the result. There are 24 counters in all.
 
@@ -514,7 +514,7 @@ Multiply: $(354)(438).$
 
 #### Solution
 
-There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.  
+There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.
 
 ### Try It 1.95
 
@@ -530,7 +530,7 @@ Multiply: $(896)201.$
 
 #### Solution
 
-There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.  
+There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.
 
 Notice that the second partial product of all zeros doesn’t really affect the result. We can place a zero as a placeholder in the tens place and then proceed directly to multiplying by the 2 in the hundreds place, as shown.
 
@@ -752,3 +752,11 @@ Rene’s driveway is a rectangle 45 feet long by 20 feet wide. What is the area 
 ### Common mistake: memorising facts without the zero and one cases
 
 Zero times any number is zero, and one times any number leaves it unchanged. Learners who drill only the harder facts often stumble on these under pressure, and the same gap appears when multiplying by ten. Learn the pattern, not just the products.
+
+## Definition
+
+The times tables are facts recalled from memory, and fluency with them is what frees attention for the method in longer multiplication.
+
+## Related concepts
+
+This lesson builds on Times tables 2, 5 and 10 and provides the foundation for Multiply two-digit numbers, Basic division without remainder, Find factors of a number and Exponents: base and power.

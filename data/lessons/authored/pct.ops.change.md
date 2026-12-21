@@ -43,3 +43,11 @@ A price falls from 80 to 68. Find the percentage change.
 ### Common mistake
 
 The denominator is the original value, not the new one. Dividing 12 by 68 gives 17.6%, which overstates the fall because the base has changed. Percentage change is always measured against where you started.
+
+## Definition
+
+The formula is change divided by original, converted to a percentage, and the sign tells whether the quantity rose or fell.
+
+## Related concepts
+
+This lesson builds on What percentage is A of B and Subtract decimals and provides the foundation for Percent error, Finding the original amount and Successive percentage changes.

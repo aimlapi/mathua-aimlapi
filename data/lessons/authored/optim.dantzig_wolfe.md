@@ -2,6 +2,8 @@
 
 Dantzig-Wolfe writes each block as a convex combination of its extreme points. The master then chooses the weights and the pricing problem is a block optimisation.
 
+This lesson develops Dantzig-Wolfe decomposition in optimization. It brings together Convex combination, Master bound and Duality gap and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Extreme points as columns
 
 Any point of a bounded block is a convex combination of its extreme points. The master's variables are the weights of those combinations.
@@ -41,3 +43,11 @@ Dantzig-Wolfe applies the representation theorem: a bounded polyhedron is the co
 ### Common mistake
 
 Forgetting the convexity rows \(\sum_j \lambda_{ij} = 1\). Without them the master can pick an unbounded ray or a fractional mixture that no single facility configuration realises, producing a value the original problem cannot attain.
+
+## Definition
+
+The master then chooses the weights and the pricing problem is a block optimisation.
+
+## Related concepts
+
+This lesson builds on Column generation and applies them to Dantzig-Wolfe decomposition.

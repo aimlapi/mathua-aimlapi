@@ -2,6 +2,8 @@
 
 Mertens theorems describe the average behaviour of the Möbius function. They say that cancellations are strong enough to keep the summatory function small.
 
+This lesson develops Mertens theorems in number theory. It brings together The summatory function, The square-root bound and Squarefree density and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The summatory function
 
 The Mertens function sums the Möbius function up to n. Its value records the imbalance between integers with an even and an odd number of prime factors.
@@ -46,3 +48,11 @@ Expecting $\sum1/p$ to converge because $\sum1/p^2$ does: the first power diverg
 **Answer.** The sum is 1.8028, above the prediction by 0.0141, which is the expected $o(1)$ error at this size.
 
 **Check.** At $x=1000$ the sum grows to 2.1981 while $\log\log1000+0.2615=1.9326+0.2615=2.1941$, so the gap narrows to 0.004.
+
+## Definition
+
+They say that cancellations are strong enough to keep the summatory function small.
+
+## Related concepts
+
+This lesson builds on Möbius function and inversion and applies them to Mertens theorems.

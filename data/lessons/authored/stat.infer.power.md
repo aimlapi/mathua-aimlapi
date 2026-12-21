@@ -70,3 +70,11 @@ The formula shows the three levers: a larger effect \(\delta\) lowers the requir
 ### Common mistake
 
 A non-significant result from an underpowered study is not evidence of no effect. It may simply mean the study was too small to detect the effect it was looking for.
+
+## Definition
+
+Power is the probability that a test rejects a null hypothesis when that hypothesis is false.
+
+## Related concepts
+
+This lesson builds on Type I and II errors and power and applies them to Power of a hypothesis test.

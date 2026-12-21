@@ -25,3 +25,11 @@ Tiles 18 cm by 24 cm are cut into equal squares with no waste. The largest squar
 ### Common mistake
 
 Using the LCM for a largest-common-piece question, or the GCF for a next-time-they-meet question.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Greatest common factor and Least common multiple and applies them to GCF and LCM word problems.

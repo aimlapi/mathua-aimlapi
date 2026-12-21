@@ -1,5 +1,6 @@
 # Notable Products
 
+This lesson develops Special products: difference of squares and perfect squares in algebra. It brings together Introduction, Square of a binomial and Difference of two squares and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -241,3 +242,15 @@ The factorisation can be verified by expanding the right-hand side:
 | \[a^4 + b^4\] | \[(a^2 + \sqrt{2}\\,ab + b^2)(a^2 - \sqrt{2}\\,ab + b^2)\] |
 | \[(a + b + c)^2\] | \[a^2 + b^2 + c^2 + 2(ab + ac + bc)\] |
 | \[(a + b + c)^3\] | \[a^3 + b^3 + c^3 + 3(a^2b + a^2c + b^2a + b^2c + c^2a + c^2b) + 6abc\] |
+
+## Definition
+
+Notable products are identities describing the expansion or factorisation of polynomials such as binomials or trinomials.
+
+### Common mistake
+
+A common mistake when working with Special products: difference of squares and perfect squares is to skip the step "Identify a notable product pattern" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Multiply two binomials using FOIL and provides the foundation for Factor difference of two squares, Sum and difference of cubes, The remainder theorem and The binomial theorem.

@@ -31,3 +31,15 @@ Solve P = 2l + 2w for w.
 ### Common mistake
 
 Dividing only one term by 2 leaves the formula wrong: writing w = P/2 − 2l mishandles the second term. The whole side must be divided, giving P/2 − l. Use parentheses while rearranging, then simplify.
+
+## Definition
+
+A literal equation is solved for a named variable by the same inverse operations, treating the other letters as fixed numbers.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and Evaluate a formula and applies them to Solving a formula for a variable.

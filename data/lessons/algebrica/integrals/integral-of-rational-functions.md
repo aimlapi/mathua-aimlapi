@@ -1,5 +1,6 @@
 # Integral of Rational Functions
 
+This lesson develops Integration by partial fractions in calc2. It brings together Integration of rational functions with polynomial division, Integrals with linear denominators and Partial fraction decomposition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Integration of rational functions with polynomial division
 
@@ -14,7 +15,7 @@ where \(N(x)\) and \(D(x)\) are polynomials with real coefficients, and \(D(x)\)
 
 From the general properties of polynomials, we know that it is always possible to perform the division of a polynomial \(N(x)\) by a non-zero polynomial \(D(x)\). The result of this operation consists of two polynomials:
 
-- A quotient polynomial \( Q(x) \).  
+- A quotient polynomial \( Q(x) \).
 - A remainder polynomial \( R(x) \), where the degree of \( R(x) \) is strictly less than the degree of \( D(x) \).
 
 This process leads us to obtain a polynomial in the form:
@@ -27,13 +28,13 @@ If we compute the integral, we obtain:
 \[\int\frac{N(x)}{D(x)}\\,dx = \int Q(x)\\,dx + \int \frac{R(x)}{D(x)}\\,dx \]
 
 
-What guides the choice of method is the comparison between the degrees of the numerator and 
-the denominator. If \(\deg N(x) \geq \deg D(x)\), the rational function is improper and 
-must first be reduced by polynomial long division. Only after this preliminary step does the 
+What guides the choice of method is the comparison between the degrees of the numerator and
+the denominator. If \(\deg N(x) \geq \deg D(x)\), the rational function is improper and
+must first be reduced by polynomial long division. Only after this preliminary step does the
 integral take a manageable form.
 
-If instead \(\deg N(x) < \deg D(x)\), the rational function is already proper, and 
-attention shifts to the factorization of the denominator. Its algebraic structure dictates 
+If instead \(\deg N(x) < \deg D(x)\), the rational function is already proper, and
+attention shifts to the factorization of the denominator. Its algebraic structure dictates
 the technique:
 
 + when the denominator is a single linear factor, a simple substitution typically settles the integral immediately;
@@ -139,7 +140,7 @@ Returning to the original variable by substituting \(t = 6x + 1\), we obtain the
 \frac{1}{3} \ln|6x + 1| + c
 \]
 
-## Partial fraction decomposition 
+## Partial fraction decomposition
 
 In many situations, the integral of a rational function cannot be computed directly by inspection. Even when the expression appears relatively simple, algebraic manipulations may not reveal an immediate antiderivative. In such cases, the method of partial fraction decomposition provides a systematic way to rewrite the function as a sum of elementary terms whose integrals are well known. By decomposing the rational function into simpler components, we obtain a representation that is far more suitable for integration. To illustrate the idea in a setting different from the earlier examples, consider the integral:
 
@@ -288,9 +289,9 @@ The final expression shows how the two distinct powers of the factor \(x - 1\) g
 
 ## Irreducible quadratic factors in the denominator
 
-Not every polynomial splits into linear factors over the real numbers. A quadratic expression \(ax^2 + bx + c\) whose discriminant satisfies \(b^2 - 4ac < 0\) has no real roots. In concrete terms, this means it cannot be written as \((x - r_1)(x - r_2)\) with \(r_1, r_2 \in \mathbb{R}\). 
+Not every polynomial splits into linear factors over the real numbers. A quadratic expression \(ax^2 + bx + c\) whose discriminant satisfies \(b^2 - 4ac < 0\) has no real roots. In concrete terms, this means it cannot be written as \((x - r_1)(x - r_2)\) with \(r_1, r_2 \in \mathbb{R}\).
 
-Over the real field, such a quadratic is said to be irreducible. When a factor of this type appears in the denominator of a rational function, the strategy for partial fraction decomposition changes slightly. In the linear case, each factor \((x - r)\) gives rise to a term of the form: 
+Over the real field, such a quadratic is said to be irreducible. When a factor of this type appears in the denominator of a rational function, the strategy for partial fraction decomposition changes slightly. In the linear case, each factor \((x - r)\) gives rise to a term of the form:
 
 \[\frac{A}{x - r}\]
 
@@ -424,3 +425,15 @@ $$A=\lim_{x\to a}(x-a)\frac{P(x)}{Q(x)}=\frac{P(a)}{Q'(a)},$$
 where the second equality uses $Q(a)=0$ and the definition of the derivative. This cover-up rule computes each coefficient without solving a system.
 
 For a repeated factor $(x-a)^k$, the decomposition includes $A_1/(x-a)+\dots+A_k/(x-a)^k$; multiplying by $(x-a)^k$ and differentiating $k-j$ times at $x=a$ isolates $A_j$. For an irreducible quadratic factor, the numerator is linear, and the term is integrated by completing the square or by splitting off the derivative of the quadratic. The decomposition is unique because the difference of two decompositions would be a rational function with zero principal parts at every pole, hence a polynomial that vanishes at infinity.
+
+## Definition
+
+A rational function is the quotient of two polynomials, and the corresponding indefinite integral takes the general form:.
+
+### Common mistake
+
+A common mistake when working with Integration by partial fractions is to skip the step "Divide when deg P >= deg Q first" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integration by parts and Factor trinomials of the form x² + bx + c and applies them to Integration by partial fractions.

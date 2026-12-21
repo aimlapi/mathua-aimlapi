@@ -37,3 +37,15 @@ Solve $z^2 - (3 + i)z + (2 + 2i) = 0$.
 ## Derivation
 
 Completing the square works over any field of characteristic not 2: $z^2 + bz + c = (z + b/2)^2 + c - b^2/4$, so the roots are $-b/2 \pm \sqrt{b^2/4 - c}$. The only step that needs care in $\mathbb{C}$ is extracting the square root of the discriminant, which always exists because every complex number has two square roots, found by writing $w = re^{i\phi}$ and taking $\sqrt r\, e^{i\phi/2}$. For polynomials of degree above two there is no radical formula in general by Abel–Ruffini, and the fundamental theorem of algebra guarantees roots without producing them.
+
+## Definition
+
+An equation like \((a+bi)z = c+di\) is solved the same way as its real analogue: divide both sides by the coefficient.
+
+### Common mistake
+
+A common mistake when working with Linear equations over the complex numbers is to skip the step "Divide both sides by the coefficient" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Divide complex numbers and Complex conjugate and applies them to Linear equations over the complex numbers.

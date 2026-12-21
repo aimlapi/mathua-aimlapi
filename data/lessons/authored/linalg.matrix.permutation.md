@@ -2,6 +2,8 @@
 
 A permutation matrix has exactly one 1 in each row and column. Multiplying by it permutes coordinates, and its determinant is the sign of the permutation.
 
+This lesson develops Permutation matrices in linear algebra. It brings together The permutation-matrix shape, Sign and inversions and Acting on a vector and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The permutation-matrix shape
 
 Start with the identity and permute its rows. The result has one 1 in each row and column and zeros elsewhere. It is an orthogonal matrix, so its inverse is its transpose.
@@ -41,3 +43,11 @@ Take $\sigma=(1\,2\,3)$, so $P$ sends row 1 to position 2.
 ### Common mistake
 
 Reading the sign from the cycle type alone: a 3-cycle is even, but a transposition is odd, and the inversion count is the reliable route.
+
+## Definition
+
+Multiplying by it permutes coordinates, and its determinant is the sign of the permutation.
+
+## Related concepts
+
+This lesson builds on Properties of determinants and Identity matrix and matrix inverses and applies them to Permutation matrices.

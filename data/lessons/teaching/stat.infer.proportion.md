@@ -40,3 +40,11 @@ The sample proportion is the mean of \(n\) independent Bernoulli variables with 
 SE(\hat{p})=\sqrt{\frac{p(1-p)}{n}}.
 \]
 Replacing the unknown \(p\) by \(\hat{p}\) gives the estimated standard error. The function \(p(1-p)\) is a downward parabola with maximum \(1/4\) at \(p=1/2\), so the standard error is largest near a tied race and smaller near the extremes. This is why a poll near 50 percent needs the largest sample for a given margin. The normal approximation to the sampling distribution follows from the central limit theorem and is adequate when \(n\hat{p}\) and \(n(1-\hat{p})\) are both at least about ten.
+
+### Common mistake
+
+A common mistake when working with Standard error of a proportion is to skip the step "Write a proportion as a mean of zeros and ones" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Confidence intervals and The standard error and provides the foundation for The one-proportion z test and Confidence interval for a proportion.

@@ -2,6 +2,8 @@
 
 The dot product multiplies matching components and adds the products. It measures how much two displacements point the same way.
 
+This lesson develops The plane dot product in geometry. It brings together The formula, Perpendicularity and The cosine and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 For vectors (a,b) and (c,d), the dot product is ac+bd, a single number rather than a vector.
@@ -31,3 +33,19 @@ Apply the law of cosines to the triangle formed by u, v and u − v, then expand
 ## Worked example
 
 Find the angle between (1,2) and (3,−1). **Step 1.** Dot 3 − 2 = 1. **Step 2.** Magnitudes √5 and √10. **Step 3.** cosθ = 1/√50, θ ≈ 81.9°. **Answer.** About 81.9°. **Check.** A small positive dot product gives an angle just under 90°, as found.
+
+## Definition
+
+For vectors (a,b) and (c,d), the dot product is ac+bd, a single number rather than a vector.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The plane dot product is to skip the step "Multiply matching components" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Vectors in the plane and provides the foundation for The normal form of a line.

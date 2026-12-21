@@ -31,3 +31,19 @@ At each vertex at least three faces meet, and the angles must sum to less than 3
 ## Worked example
 
 Confirm no regular hexagonal solid exists. **Step 1.** Interior angle of a regular hexagon is 120°. **Step 2.** Three meet at 360°, flat. **Step 3.** Fewer than three cannot form a vertex. **Answer.** No such solid. **Check.** The same angle sum rules out any n-gon with n ≥ 6.
+
+## Definition
+
+There are exactly five Platonic solids: the tetrahedron, cube, octahedron, dodecahedron and icosahedron.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Platonic solids is to skip the step "List the solids" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler formula for polyhedra and applies them to Platonic solids.

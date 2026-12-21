@@ -45,3 +45,15 @@ Convert 90 minutes to hours.
 ### Common mistake
 
 The factor must be oriented so the old unit cancels. Multiplying by 60 min/h instead of 1 h/60 min leaves minutes squared and produces 5400. Write the factor as a fraction and check which unit disappears.
+
+## Definition
+
+Converting between units means multiplying by a conversion factor written as a fraction equal to one, arranged so the unwanted unit cancels.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Multiply decimals and Unit rates and provides the foundation for Dimensional analysis, Converting units of time and Converting units of capacity.

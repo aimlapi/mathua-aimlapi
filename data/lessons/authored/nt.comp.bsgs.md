@@ -2,6 +2,8 @@
 
 Baby-step giant-step solves a discrete logarithm by trading memory for time. It meets in the middle at the square root of the group order.
 
+This lesson develops Baby-step giant-step in number theory. It brings together The split, The tables and The cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The split
 
 Write the unknown exponent as i m plus j, where m is the ceiling of the square root of the order. The equation separates the two unknowns.
@@ -47,3 +49,11 @@ Solve $2^{x}\equiv 13\pmod{23}$.
 ### Common mistake
 
 Forgetting to reduce $g^{-m}$ modulo the modulus before multiplying, which makes the giant steps grow without bound.
+
+## Definition
+
+Write the unknown exponent as i m plus j, where m is the ceiling of the square root of the order.
+
+## Related concepts
+
+This lesson builds on Discrete logarithms and provides the foundation for The Pohlig-Hellman algorithm.

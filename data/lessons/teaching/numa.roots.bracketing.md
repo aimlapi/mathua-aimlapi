@@ -36,3 +36,7 @@ Bracket a root of $f(x)=x^3-x-2$.
 ### Common mistake
 
 Accepting a sign change without checking continuity, or claiming uniqueness when the function wiggles.
+
+## Related concepts
+
+This lesson builds on The bisection method and The secant method and applies them to Bracketing versus open methods.

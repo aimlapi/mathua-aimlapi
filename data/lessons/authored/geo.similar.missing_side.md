@@ -1,5 +1,7 @@
 # Finding a missing side by proportionality
 
+This lesson develops Finding a missing side by proportionality in geometry. It brings together Setting up the proportion, Solving for the unknown and Choosing the corresponding sides and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Setting up the proportion
 
 A missing side in similar figures is found by writing the ratios of corresponding sides as a proportion and solving it. If two triangles are similar and the sides of the smaller are 3 and 4 while the corresponding side of the larger is 9, the proportion is
@@ -31,3 +33,15 @@ Similarity gives equal angles and proportional sides, so any two corresponding p
 ## Worked example
 
 Two similar triangles have corresponding sides 6 and 9, and another side 8. Find its corresponding side. **Step 1.** Ratio 9/6 = 1.5. **Step 2.** 8 × 1.5 = 12. **Step 3.** The sides correspond in the same order. **Answer.** 12. **Check.** 8/12 = 2/3 = 6/9, matching the similarity ratio.
+
+## Definition
+
+A missing side in similar figures is found by writing the ratios of corresponding sides as a proportion and solving it.
+
+### Common mistake
+
+A common mistake when working with Finding a missing side by proportionality is to skip the step "Write the ratios of corresponding sides" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Similar figures and scale factors and applies them to Finding a missing side by proportionality.

@@ -2,6 +2,8 @@
 
 A space is sequentially compact when every sequence has a convergent subsequence. In metric spaces this is equivalent to compactness.
 
+This lesson develops Sequential compactness in topology. It brings together Subsequences, Metric spaces and Counterexamples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Subsequences
 
 A subsequence chooses infinitely many terms of a sequence while keeping their order. A space is sequentially compact when every sequence has a subsequence that converges inside the space. A sequence that cycles through finitely many values has one subsequential limit per value.
@@ -45,3 +47,15 @@ $X = [0,1]$ with the usual metric.
 ### Counterexample
 
 The ordinal space $[0,\omega_1)$ with the order topology is sequentially compact: every sequence has a countable set of indices, whose supremum is a countable ordinal below $\omega_1$, so the sequence is bounded and has a convergent subsequence. It is not compact, because the cover by $[0,\alpha)$ for countable $\alpha$ has no finite subcover. Hence sequential compactness does not imply compactness outside metric spaces. The space $\{0,1\}^{[0,1]}$ is compact by Tychonoff but not sequentially compact, so compactness does not imply sequential compactness either.
+
+## Definition
+
+A space is sequentially compact when every sequence has a convergent subsequence.
+
+### Common mistake
+
+A common mistake when working with Sequential compactness is to skip the step "State the relation for sequential compactness" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compact sets and applies them to Sequential compactness.

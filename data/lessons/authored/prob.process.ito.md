@@ -61,3 +61,11 @@ The middle term is \(2T\int_0^{T}s\,ds=T^{3}\), and the last term is \(T^{3}/3\)
 ### Common mistake
 
 The Ito integral is not a path-by-path Riemann-Stieltjes integral. Brownian paths have infinite variation, so the Riemann sums do not converge along every path, and the value depends on where the integrand is evaluated on each interval. The Ito integral fixes the left endpoint, which is what makes the mean zero. The Stratonovich integral uses the midpoint and has a different value.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Brownian motion and provides the foundation for Stochastic differential equations.

@@ -2,6 +2,8 @@
 
 **p-series:** the series of reciprocal powers; it converges exactly when the exponent exceeds one, and it is the reference for the comparison tests.
 
+This lesson develops The p-series in calc2. It brings together The threshold, Why the boundary differs and Comparison and the tests and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The threshold
 
 The p-series has terms equal to the reciprocal of the exponent-th power of the index. It converges exactly when the exponent exceeds one and diverges otherwise, including at the exponent one, where it is the harmonic series and diverges even though its terms tend to zero. The proof uses the integral test, comparing the series with the integral of the reciprocal power, which converges to a finite number only when the exponent exceeds one. The threshold is strict, so the exponent one is the boundary case that diverges.
@@ -29,3 +31,15 @@ For \(p>0\) the function \(x^{-p}\) is positive and decreasing on \([1,\infty)\)
 \int_1^{N+1}x^{-p}\,dx\le\sum_{n=1}^{N}n^{-p}\le1+\int_1^{N}x^{-p}\,dx.
 \]
 For \(p\ne1\) the integral is \(\left[x^{1-p}/(1-p)\right]_1^N\), which stays bounded as \(N\to\infty\) exactly when \(p>1\). For \(p=1\) it is \(\ln N\), which is unbounded. Hence the series converges for \(p>1\) and diverges for \(0<p\le1\). Cauchy condensation gives the same threshold in one line: the condensed series is \(\sum 2^{k(1-p)}\), a geometric series with ratio \(2^{1-p}\), which converges exactly when \(p>1\). The value at \(p=2\) is Euler's \(\pi^2/6\), and at \(p=4\) it is \(\pi^4/90\); the exact sums require Fourier methods, but convergence needs only the integral comparison.
+
+## Definition
+
+**p-series:** the series of reciprocal powers; it converges exactly when the exponent exceeds one, and it is the reference for the comparison tests.
+
+### Common mistake
+
+A common mistake when working with The p-series is to skip the step "Set the exponent above one for convergence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integral test for series convergence and provides the foundation for Bertrand's test and The Riemann zeta function as a series.

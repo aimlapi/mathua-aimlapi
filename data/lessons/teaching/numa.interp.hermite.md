@@ -1,5 +1,7 @@
 # Hermite Interpolation
 
+This lesson develops Hermite interpolation in numerical analysis. It brings together Matching Values and Slopes, Divided Differences with Repetition and Error and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Matching Values and Slopes
 
 Hermite interpolation matches both the value and the derivative of a function at each node. Two nodes therefore supply four conditions, enough to determine a cubic polynomial uniquely.
@@ -45,3 +47,11 @@ Count the conditions: $n+1$ nodes give $2n+2$ data, and a polynomial of degree $
 ### Common mistake
 
 matching the values but not the slopes, which gives the interpolating cubic rather than the Hermite one and loses the tangency.
+
+## Definition
+
+That is why Hermite curves look smooth at joins in computer graphics and in motion planning.
+
+## Related concepts
+
+This lesson builds on Newton's divided differences and Derivative as slope of tangent line and applies them to Hermite interpolation.

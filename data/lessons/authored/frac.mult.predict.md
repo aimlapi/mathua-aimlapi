@@ -21,3 +21,11 @@ The multiplier alone tells the direction and the division confirms it.
 A product of fractions is not always smaller than both factors. Multiplying by a
 factor above 1 enlarges: \(\frac{3}{4}\times 2=\frac{3}{2}\). Only a factor strictly between 0
 and 1 shrinks the other factor, so predict the direction from the size of the multiplier.
+
+## Definition
+
+A product can be predicted before it is computed by comparing the multiplier with 1.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Predicting whether a product is larger or smaller.

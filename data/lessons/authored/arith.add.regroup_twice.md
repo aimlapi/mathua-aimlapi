@@ -29,3 +29,11 @@ The three sections form one chain. The first names the two carries, the second a
 ### Common mistake
 
 Writing the carry beside the column instead of adding it to the next one, which turns 13 into 3 and loses ten.
+
+## Definition
+
+Regrouping twice means the carry crosses two columns in a row, and that chain is where many four-digit sums go wrong.
+
+## Related concepts
+
+This lesson builds on Addition with carrying and applies them to Addition with regrouping in two columns.

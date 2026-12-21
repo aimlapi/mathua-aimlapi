@@ -51,3 +51,11 @@ Fit $(-1,2)$, $(0,1)$, $(1,4)$.
 ### Common mistake
 
 Using the least-squares formulas for a line on three points, which reports a best fit rather than the exact interpolant.
+
+## Definition
+
+The three coefficients are chosen so that the squared vertical distances from the points to the curve are as small as possible.
+
+## Related concepts
+
+This lesson builds on Least-squares regression line and applies them to Quadratic regression.

@@ -37,3 +37,11 @@ At an interior local minimum of a differentiable function, the gradient vanishes
 ### Common mistake
 
 Treating a zero gradient as proof of a minimum. It is a candidate, and the second-order test or the global picture decides which kind of candidate it is.
+
+## Definition
+
+At an interior local minimum of a differentiable function, the gradient is zero.
+
+## Related concepts
+
+This lesson builds on Local and global minima and Gradient of a multivariable function and provides the foundation for Second-order optimality and saddle points, A gradient descent step and Least-squares objectives.

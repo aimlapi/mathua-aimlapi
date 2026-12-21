@@ -41,3 +41,11 @@ At a smooth Pareto point satisfying a constraint qualification, there are nonneg
 ### Common mistake
 
 Concluding optimality from one zero combination. The condition is necessary; a point that satisfies it can still be dominated when the problem is nonconvex.
+
+## Definition
+
+The multipliers are the weights that make the point optimal for a weighted sum.
+
+## Related concepts
+
+This lesson builds on Pareto dominance and Karush-Kuhn-Tucker conditions and applies them to Multiobjective KKT conditions.

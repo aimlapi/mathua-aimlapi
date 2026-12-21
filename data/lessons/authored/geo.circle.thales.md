@@ -31,3 +31,19 @@ The central angle on a diameter is 180°, so any inscribed angle on the same arc
 ## Worked example
 
 A circle has diameter AB with A = (−2,0) and B = (4,0). Is P = (1,3) on the circle such that angle APB is right? **Step 1.** The centre is (1,0) and the radius 3. **Step 2.** P is distance 3 from the centre. **Step 3.** So P lies on the circle and angle APB = 90°. **Answer.** Yes. **Check.** PA² = 9 + 9 = 18 and PB² = 9 + 9 = 18, and AB² = 36 = 18 + 18, confirming the right angle.
+
+## Definition
+
+An angle inscribed in a semicircle is right.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Thales' theorem is to skip the step "State the right angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inscribed and central angles and applies them to Thales' theorem.

@@ -2,6 +2,8 @@
 
 Dirichlet's test proves convergence of a series whose factors play different roles. One factor has bounded partial sums and the other decreases to zero.
 
+This lesson develops Dirichlet's test for series in real analysis. It brings together Partial summation, Bounded partial sums and Conditional examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partial summation
 
 Summation by parts rewrites \(\sum_{n=1}^N a_n b_n\) as \(A_N b_N + \sum_{n=1}^{N-1} A_n (b_n - b_{n+1})\), where \(A_n\) is the \(n\)-th partial sum of the \(a_n\). The identity is the discrete analogue of integration by parts. It moves the variation from the \(a_n\) onto the \(b_n\).
@@ -41,3 +43,15 @@ Show $\sum_{n=1}^{\infty} \frac{\sin n}{n}$ converges.
 ### Counterexample
 
 Bounded partial sums of $b_n$ alone are not enough; the decay of $a_n$ matters. With $a_n = 1$ and $b_n = \sin n$ the partial sums stay bounded yet the terms do not tend to zero, so $\sum \sin n$ diverges. Dirichlet's test is exactly the statement that bounded oscillation times decay is summable.
+
+## Definition
+
+Summation by parts rewrites \(\sum_{n=1}^N a_n b_n\) as \(A_N b_N + \sum_{n=1}^{N-1} A_n (b_n - b_{n+1})\), where \(A_n\) is the \(n\)-th partial sum of the \(a_n\).
+
+### Common mistake
+
+A common mistake when working with Dirichlet's test for series is to skip the step "Write the summation by parts identity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Absolute and conditional convergence and applies them to Dirichlet's test for series.

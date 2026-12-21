@@ -13,7 +13,7 @@ You might recognize that this is a "rate" scenario like we explored in  the sect
 Each additional minute of time gives us 15 more gallons of water. So after $t$ minutes, we've added "15 times $t$" gallons of water to the 5 gallons that we started with. So after $t$ minutes, we have $15t+5$ gallons. To find when the tank will be full with 140 gallons, we can write the equation
 
 $$
- 15t+5=140 
+ 15t+5=140
 $$
 
 This is the same equation we would get if we apply  the rate model formula .
@@ -55,7 +55,7 @@ Ahmed has $$\$2500$$ in his savings account and is going to start saving $$\$550
 Ahmed saves $$\$550$$ per month, so he can save $550t$ dollars in $t$ months. With the $$\$2500$$ he started with, after $t$ months he has $550t + 2500$ dollars. Similarly, after $t$ months, Julia has $250t + 4600$ dollars. To find when those two accounts will have the same amount of money, we write the equation
 
 $$
- 550t + 2500 = 250t + 4600 
+ 550t + 2500 = 250t + 4600
 $$
 
 Each side is simplified, but unlike earlier examples, we have the variable $t$ on *both* side of the equation. But we can still use  properties of equality  to have only one $t$-term. We can start by subtracting $250t$ from each side.
@@ -143,7 +143,7 @@ We have an initial amount of water ($2.5\,\text{ft}^{3}$), a rate at which the a
 We should clearly identify the variable first though. The solution is supposed to represent an amount of time. So a reasonable variable to use is $t$. Let $t$ be the amount of time, in minutes, that it takes for the tub to reach $6.25\,\text{ft}^{3}$. And we have the equation:
 
 $$
- 2.5 + 1.75t = 6.25 
+ 2.5 + 1.75t = 6.25
 $$
 
 Now we have the skills to solve this equation.
@@ -165,13 +165,13 @@ As soon as you understand that the solution will be Jakobi's salary from last ye
 To set up the equation, we need to think about how he arrived at this year's salary. His employer took last year's salary and added $4\%$ to that. In words, we have:
 
 $$
- (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary}) 
+ (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary})
 $$
 
 We represent "$4\%$ of last year's salary" with $0.04S$ since 0.04 is the decimal equivalent to $4\%$. So out equation is:
 
 $$
- S + 0.04S = 73290 
+ S + 0.04S = 73290
 $$
 
 Now we have the skills to solve this equation.
@@ -273,3 +273,11 @@ Classify $2(x+3)=2x+6$, then $2x+1=2x+3$.
 ### Common mistake
 
 Concluding "no solution" from cancelling variables in an identity, or a unique answer when the variables cancel.
+
+## Definition
+
+A tap is turned on, pouring 15 gallons of water into the tank every minute.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and provides the foundation for Equations word problems: two offers, Literal equations: solve for a variable, Implicit differentiation and Non-homogeneous second-order ODEs.

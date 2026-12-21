@@ -37,3 +37,19 @@ Applying the same displacement to every point is the definition, and the displac
 ## Worked example
 
 Translate the triangle (0,0), (3,0), (0,4) by (2,−1). **Step 1.** Add to each vertex: (2,−1), (5,−1), (2,3). **Step 2.** Side lengths are unchanged. **Step 3.** Orientation is preserved. **Answer.** The translated vertices. **Check.** The original side lengths 3, 4, 5 recur, so the triangles are congruent.
+
+## Definition
+
+Sliding a Figure is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Translations is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Plot points on the coordinate plane and Dilations and provides the foundation for Composition of transformations.

@@ -41,3 +41,11 @@ Take $B = (y, z, x)$ and $A = \left(\tfrac{z^2}{2},\ \tfrac{x^2}{2} - yz,\ 0\rig
 ### Common mistake
 
 Assuming a vector potential always exists. On $\mathbb{R}^3 \setminus \{0\}$ the field $B = (x,y,z)/r^3$ is divergence-free but has flux $4\pi$ through the unit sphere, so no global $A$ can exist: a curl field has zero flux through every closed surface.
+
+## Definition
+
+A vector potential is a vector field whose curl is a prescribed field.
+
+## Related concepts
+
+This lesson builds on Testing a field for a potential and provides the foundation for Helmholtz decomposition and Gauge transformations.

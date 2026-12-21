@@ -1,3 +1,5 @@
+This lesson develops Integration strategies (method selection) in calc2. It brings together The composite power rule, The logarithmic derivative and Choosing an integration method and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Recognising the form of an integrand
 
 At first, integration often seems more difficult than differentiation. The notation is unfamiliar, the definition uses a limit of sums over partitions, and an exercise usually requires a choice before the calculation begins. Most integrals in a calculus course, however, use a small table of antiderivatives, a few general methods and the ability to recognise the form of the integrand.
@@ -912,3 +914,15 @@ $$\int_{0}^{+\infty} \frac{\sin x}{x} \ dx = \lim_{b \to 0^+} \left(\frac{\pi}{2
 Both operations require justification. On every half-line $b\geq b_0>0,$ the derivative in $b$ is dominated by the integrable function $e^{-b_0x}.$ For the limit $b\to 0^+,$ dominated convergence applies on every finite interval. On the remaining tail, Dirichlet's estimate is uniform for $b\geq 0,$ which gives continuity at $b=0.$ The integral at $b=0$ is only conditionally convergent.
 
 The factor $e^{-bx}$ works because differentiation in $b$ removes $1/x,$ while exponential decay controls the improper integral for $b>0.$ A parameter method requires a family whose derivative is simpler than the original integrand, so it is less systematic than the preceding strategies.
+
+## Definition
+
+The notation is unfamiliar, the definition uses a limit of sums over partitions, and an exercise usually requires a choice before the calculation begins.
+
+### Common mistake
+
+A common mistake when working with Integration strategies (method selection) is to skip the step "Spot f(x)^n times f'(x) up to a constant factor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integration by parts and applies them to Integration strategies (method selection).

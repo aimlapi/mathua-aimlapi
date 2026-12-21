@@ -1,3 +1,5 @@
+This lesson develops Points of non-differentiability in calc1. It brings together What are non differentiable points, Inflection point with vertical tangent and Cusps and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are non differentiable points
 
 In the entry on [derivatives](<../derivatives>), we saw that if a function \( f(x) \) is differentiable at a point \( c \), then the function is [continuous](<../continuous-functions/>) at that point. However, there are cases where a function is continuous at \( c \) but not differentiable. More generally, the **non-differentiable points** of a function \( f(x) \) occur when:
@@ -78,3 +80,11 @@ which tends to \(+\infty\) as \(h\to0^+\) and to \(-\infty\) as \(h\to0^-\). Bot
 ### Common mistake
 
 Continuity does not imply differentiability. A function can be continuous with a corner, a cusp or a vertical tangent. It is also wrong to call a vertical tangent a derivative: the derivative must be a finite number, and an infinite slope only describes the shape of the graph.
+
+## Definition
+
+In the entry on [derivatives](<../derivatives>), we saw that if a function \( f(x) \) is differentiable at a point \( c \), then the function is [continuous](<../continuous-functions/>) at that point.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Differentiability implies continuity.

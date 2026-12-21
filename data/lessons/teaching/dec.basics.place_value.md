@@ -43,3 +43,15 @@ Name the place and value of the digit 7 in 3.472.
 ### Common mistake
 
 The first digit after the point is tenths, not ones. Writing 3.472 as "three and four hundred seventy-two thousandths" is correct, but calling the 4 the ones digit or the 7 the tenths digit shifts every value by a factor of ten. Count places from the point outward, starting at tenths.
+
+## Definition
+
+Place value is the system that gives each digit in a decimal a size determined by its position.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and Multiply and divide by powers of ten and provides the foundation for Expanded form of decimals.

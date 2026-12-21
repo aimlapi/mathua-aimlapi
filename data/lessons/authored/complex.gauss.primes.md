@@ -41,3 +41,15 @@ A rational prime $p$ factors in $\mathbb{Z}[i]$ as follows: $p = 2$ ramifies, $2
 ## Derivation
 
 If $p = \pi\gamma$ nontrivially then $N(\pi) = p$, so $p = a^2 + b^2$. A sum of two squares is never $3 \bmod 4$ because squares are 0 or $1 \bmod 4$, so $p \equiv 3 \pmod 4$ cannot split. For $p \equiv 1 \pmod 4$, Wilson's theorem or the existence of a square root of $-1$ modulo $p$ gives $m^2 \equiv -1$, hence $p \mid (m + i)(m - i)$ while $p$ divides neither factor, so $p$ is not prime in $\mathbb{Z}[i]$ and must split. The case $p = 2$ is the single ramified prime because $2 = (1+i)(1-i)$ and $1 - i = -i(1+i)$, so the two factors are associates.
+
+## Definition
+
+An ordinary prime p stays prime when p is 3 mod 4, splits when p is 1 mod 4, and ramifies when p is 2.
+
+### Common mistake
+
+A common mistake when working with Gaussian primes is to skip the step "Name the split case" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Gaussian gcd and provides the foundation for The two-squares theorem.

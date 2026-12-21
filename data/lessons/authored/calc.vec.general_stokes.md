@@ -45,3 +45,11 @@ Let $D$ be the closed unit disc with counterclockwise boundary and $\omega = x\,
 ### Common mistake
 
 Using the counterclockwise orientation on an inner boundary. For a region with a hole the induced orientation traverses the inner boundary clockwise; using counterclockwise there turns a correct $3\pi$ into $5\pi$.
+
+## Definition
+
+The boundary orientation is chosen so that the interior lies to the left of the boundary direction.
+
+## Related concepts
+
+This lesson builds on Stokes' theorem and The exterior derivative and provides the foundation for Stokes' theorem on manifolds.

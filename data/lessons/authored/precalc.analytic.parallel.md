@@ -2,6 +2,8 @@
 
 Parallel lines never meet and share a slope. Perpendicular lines meet at a right angle and have slopes whose product is minus one.
 
+This lesson develops Line parallelism and perpendicularity in precalculus. It brings together Parallel test, Perpendicular test and Building a line and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parallel test
 
 Two non-vertical lines are parallel exactly when their slopes are equal. Vertical lines are parallel to each other.
@@ -45,3 +47,11 @@ Decide whether $3x-2y=5$ and $6x-4y=11$ are parallel, and find the slope of a li
 ### Common mistake
 
 Concluding that equal slopes mean the same line. Equal slopes mean parallel; identical intercepts are needed for the lines to coincide.
+
+## Definition
+
+Perpendicular lines meet at a right angle and have slopes whose product is minus one.
+
+## Related concepts
+
+This lesson builds on Slope and inclination and applies them to Line parallelism and perpendicularity.

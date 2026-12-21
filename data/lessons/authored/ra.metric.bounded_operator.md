@@ -2,6 +2,8 @@
 
 A bounded linear operator maps bounded sets to bounded sets. Its operator norm is the smallest constant that bounds the ratio of output to input.
 
+This lesson develops Bounded linear operators in real analysis. It brings together Operator norm, Boundedness test and Matrix example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Operator norm
 
 For a diagonal operator, the operator norm is the largest absolute diagonal entry. The operator stretches each coordinate independently. The maximum stretch is the norm.
@@ -43,3 +45,15 @@ Bound the operator norm of $T(x_1, x_2) = (2x_1 + x_2, x_1 - x_2)$ on $\mathbb{R
 ### Counterexample
 
 Linear maps between normed spaces need not be bounded, which is why the theorem is about a hypothesis rather than a tautology. On the space of polynomials with the supremum norm on $[0,1]$, differentiation is linear and unbounded: the polynomial $p_n(t) = t^n$ has $\|p_n\| = 1$ while $\|p_n'\| = n$. No constant $C$ dominates $n$ for all $n$, so differentiation is discontinuous, and the space is incomplete.
+
+## Definition
+
+Its operator norm is the smallest constant that bounds the ratio of output to input.
+
+### Common mistake
+
+A common mistake when working with Bounded linear operators is to skip the step "Write the governing relation for bounded linear operators" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Banach spaces and provides the foundation for The Hahn-Banach theorem and Weak convergence.

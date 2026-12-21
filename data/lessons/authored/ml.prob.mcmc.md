@@ -41,3 +41,11 @@ The ergodic theorem for Markov chains gives the almost-sure convergence, and the
 ### Common mistake
 
 reporting the raw draw count as the sample size; the autocorrelation can make the effective size an order of magnitude smaller.
+
+## Definition
+
+Markov chain Monte Carlo draws correlated samples whose long-run distribution is the target posterior.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem with priors and provides the foundation for Hamiltonian Monte Carlo.

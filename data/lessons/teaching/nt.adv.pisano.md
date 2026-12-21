@@ -39,3 +39,7 @@ Compute $\pi(10)$.
 ### Common mistake
 
 Assuming $\pi(n)=n$; for $n=10$ the period is 60, and for $n=6$ it is 24, far larger than $n$. Another error is ignoring that the very first repeat of a single term need not align with the pair.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and applies them to Pisano periods.

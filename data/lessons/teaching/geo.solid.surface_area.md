@@ -69,3 +69,15 @@ Each solid's surface consists of flat or curved pieces whose areas are known sep
 ## Worked example
 
 Find the total surface area of a cylinder with radius 2 and height 7. **Step 1.** Lateral 2π·2·7 = 28π. **Step 2.** Two discs 8π. **Step 3.** Total 36π. **Answer.** 36π square units. **Check.** The lateral area dominates because the height exceeds the radius, as the numbers show.
+
+## Definition
+
+The **surface area** of a solid is the total area of all its faces, the amount of wrapping paper needed to cover it exactly.
+
+### Common mistake
+
+A common mistake when working with Surface area of rectangular prism is to skip the step "Pair top-bottom as 2lw and front-back as 2lh" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of rectangular prism and provides the foundation for Curved surface areas.

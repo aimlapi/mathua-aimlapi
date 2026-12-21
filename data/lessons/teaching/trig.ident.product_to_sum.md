@@ -2,6 +2,8 @@
 
 **Product-to-sum:** identities that rewrite a product of sines and cosines as a sum or difference of sines and cosines, trading multiplication for addition.
 
+This lesson develops Product-to-sum formulas in trigonometry. It brings together The three products, Reading the formulas and Where they are used and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three products
 
 Three identities cover every product of two trigonometric factors. The product of a sine and a cosine is half the sum of the sine of the sum and the sine of the difference. The product of two cosines is half the sum of the cosine of the difference and the cosine of the sum. The product of two sines is half the cosine of the difference minus the cosine of the sum. Each is read directly from the sum and difference formulas by adding or subtracting them, which is why the factors of one half appear.
@@ -39,3 +41,11 @@ Convert $\sin 75^\circ\cos 15^\circ$ to a sum.
 ### Counterexample
 
 The product-to-sum identity is not the addition formula, and confusing the two loses a factor. $\sin A\cos B \ne \sin A + \sin B$: at $A = B = \pi/2$ the product is 0 while the sum is 2. The conversion goes through a sum of two sine terms with a factor $\frac12$, and dropping either detail changes the value.
+
+### Common mistake
+
+A common mistake when working with Product-to-sum formulas is to skip the step "Add or subtract the sum and difference formulas" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sum and difference formulas and Trigonometric identities and provides the foundation for The envelope of a modulated wave.

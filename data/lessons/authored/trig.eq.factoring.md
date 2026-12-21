@@ -2,6 +2,8 @@
 
 Factoring turns a trigonometric equation into a product of ratios whose zeros are read off one factor at a time.
 
+This lesson develops Solving trigonometric equations by factoring in trigonometry. It brings together The zero-product step, Removing common factors and Checking every branch and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The zero-product step
 
 A product is zero only when one of its factors is zero. Write \(2\sin x\cos x - \sin x = 0\) as
@@ -51,3 +53,15 @@ Solve $\tan\theta\sin\theta = \tan\theta$.
 ### Counterexample
 
 Cancelling removes solutions, and the loss is invisible afterwards. Dividing $\sin\theta\cos\theta = \cos\theta$ by $\cos\theta$ gives $\sin\theta = 1$, discarding $\theta = \pi/2$ and $3\pi/2$ where the cosine is zero and the original holds. Factoring preserves those roots, and cancellation is only valid where the divisor is known to be nonzero.
+
+## Definition
+
+Factoring turns a trigonometric equation into a product of ratios whose zeros are read off one factor at a time.
+
+### Common mistake
+
+A common mistake when working with Solving trigonometric equations by factoring is to skip the step "Collect the terms on one side" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and Trigonometric identities and applies them to Solving trigonometric equations by factoring.

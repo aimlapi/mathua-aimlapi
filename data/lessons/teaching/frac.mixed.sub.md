@@ -548,3 +548,11 @@ Subtract: $10\frac{3}{7} - 22\frac{4}{9}.$
 ### Common mistake
 
 \(5\frac{1}{4} - 2\frac{3}{4} = 4\frac{5}{4} - 2\frac{3}{4} = 2\frac{1}{2}\), not \(3\frac{1}{2}\). Subtracting the whole numbers without borrowing ignores that \(\frac{1}{4}\) is smaller than \(\frac{3}{4}\), so one whole must first become \(\frac{4}{4}\).
+
+## Definition
+
+Subtract the whole parts and the fraction parts separately, and when the upper fraction is too small, borrow one whole and rewrite it as a fraction with the same denominator.
+
+## Related concepts
+
+This lesson builds on Add mixed numbers and provides the foundation for Mixed number word problems and Borrowing with mixed numbers.

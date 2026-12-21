@@ -2,6 +2,8 @@
 
 **Beta function:** the two-argument integral whose value at positive integers is a ratio of factorials, closely related to the gamma function and to binomial coefficients.
 
+This lesson develops The beta function in calc2. It brings together The definition and the factorial form, The gamma relation and Where it is used and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition and the factorial form
 
 The beta function is defined by an integral over the unit interval of the argument powers, and for positive integer arguments it equals the product of the factorials of one less than each argument, divided by the factorial of the sum of the arguments minus one. Reading it as a ratio of factorials makes it computable by hand for small integers and explains its symmetry: it does not change when the two arguments are swapped, because the definition and the factorial form are symmetric. It is the continuous analogue of the reciprocal of a binomial coefficient.
@@ -49,3 +51,11 @@ Dividing by $\Gamma(p+q)$ gives the relation. For positive integers, $\Gamma(n)=
 $$B(m,n)=\frac{(m-1)!(n-1)!}{(m+n-1)!},$$
 
 which is the reciprocal of $(m+n-1)$ times the binomial coefficient $\binom{m+n-2}{m-1}$.
+
+### Common mistake
+
+A common mistake when working with The beta function is to skip the step "Integrate the argument powers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and provides the foundation for The beta-gamma relation.

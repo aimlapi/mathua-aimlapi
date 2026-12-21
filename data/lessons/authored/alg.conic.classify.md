@@ -52,3 +52,11 @@ Classify $4x^2+9y^2-16x+18y-11=0$.
 ### Common mistake
 
 Using $B^2-4AC$ with $B$ taken as the full cross coefficient when the equation is written with $2Bxy$; then the discriminant is $4(B^2-AC)$.
+
+## Definition
+
+A conic section is a circle, an ellipse, a parabola or a hyperbola.
+
+## Related concepts
+
+This lesson builds on Equation and graph of a circle, Equation and graph of an ellipse, Parabola: equation and graph and Hyperbola: equation and graph and provides the foundation for Tangent lines to conics.

@@ -2,6 +2,8 @@
 
 The bootstrap estimates the sampling distribution of a statistic by resampling the observed data.
 
+This lesson develops Bootstrap confidence intervals in statistics. It brings together Resample a statistic, Build a percentile interval and Estimate the standard error and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Resample a statistic
 
 Draw a sample with replacement from the observed data. Compute the statistic on the resample. Repeat many times to build the bootstrap distribution.
@@ -33,3 +35,11 @@ The bootstrap treats the observed sample as a stand-in for the population. The e
 ### Common mistake
 
 The bootstrap does not create new information. With five observations the resampling distribution can take only a few hundred distinct shapes, so the interval is coarse and its coverage is approximate. It also fails for statistics that depend on extreme order statistics, such as the maximum, because no resample can exceed the observed maximum.
+
+## Definition
+
+The interval between them is the percentile confidence interval.
+
+## Related concepts
+
+This lesson builds on Confidence intervals and The standard error and applies them to Bootstrap confidence intervals.

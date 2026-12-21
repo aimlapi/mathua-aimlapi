@@ -39,3 +39,11 @@ Each linkage defines a dissimilarity between clusters that is monotone under mer
 ### Common mistake
 
 cutting the dendrogram at a height chosen after seeing the labels; the cut is a modelling decision and must be validated.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on k-means clustering and applies them to Hierarchical clustering.

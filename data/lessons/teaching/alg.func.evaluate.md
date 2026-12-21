@@ -50,7 +50,7 @@ Function Notation
 The standard notation for referring to functions involves giving the function itself a name, and then writing:
 
 $$
- \begin{matrix} \text{name}\\ \text{of}\\ \text{function} \end{matrix} \left( \begin{matrix} \\ \text{input}\\ \\ \end{matrix} \right) 
+ \begin{matrix} \text{name}\\ \text{of}\\ \text{function} \end{matrix} \left( \begin{matrix} \\ \text{input}\\ \\ \end{matrix} \right)
 $$
 
 **Example**
@@ -168,7 +168,7 @@ It is common to refer to the graph of $f$ as the *graph of the equation $y=f(x)$
 While it is important to be able to make a graph of a function $f$, we also need to be capable of looking at a graph and reading it well. A graph of $f$ provides us with helpful specific information about $f$; it tells us what $f$ does to its input values. When we were making graphs, we plotted points of the form
 
 $$
- (\text{input},\text{output}) 
+ (\text{input},\text{output})
 $$
 
 Now given a graph of $f$, we interpret coordinates in the same way.
@@ -231,7 +231,7 @@ Once we have a table for $f$, we can make a graph for $f$ as in  Figure , using 
 Lastly, we must find a formula for $f$. This means we need to write an algebraic expression that says the same thing about $f$ as the verbal description, the table, and the graph. For this example, we can focus on the verbal description. Since $f$ takes its input, squares it, and adds 1, we have that
 
 $$
- f(x)=x^2+1 
+ f(x)=x^2+1
 $$
 
 .
@@ -247,7 +247,7 @@ Once a table is established, making a graph by plotting points is a simple matte
 To find a formula for $F$, the verbal definition is not of much direct help. But $F$'s graph does seem to be a straight line. And linear equations are familiar to us. This line has a $y$-intercept at $(0,32)$ and a slope we can calculate: $\frac{212-32}{100-0}=\frac{180}{100}=\frac{9}{5}$. So the equation of this line is $y=\frac{9}{5}C+32$. On the other hand, the equation of this graph is $y=F(C)$, since it is a graph of the function $F$. So evidently,
 
 $$
- F(C)=\frac{9}{5}C+32 
+ F(C)=\frac{9}{5}C+32
 $$
 
 .
@@ -285,3 +285,7 @@ For a function defined by an expression, $f(a)$ is obtained by replacing every o
 ### Common mistake
 
 Squaring the minus sign away incorrectly, writing $-4$ for $(-2)^2$, which shifts every value.
+
+## Related concepts
+
+This lesson builds on Function notation f(x) and provides the foundation for Linear functions and their graphs, Exponential functions: growth and decay, Power functions x^a and Evaluating a piecewise function.

@@ -90,7 +90,7 @@ Write $\frac{43}{22}$ as a decimal.
 
 #### Solution
 
-Divide 43 by 22.  
+Divide 43 by 22.
 
 Notice that the differences of 120 and 100 repeat, so there is a repeat in the digits of the quotient; 54 will repeat endlessly. The first decimal place in the quotient, 9, is not part of the pattern. So,
 
@@ -300,7 +300,7 @@ If we want the exact circumference or area of a circle, we leave the symbol $\pi
 
 ### Properties of Circles
 
-  
+
 $$
 \begin{array}{l}
 {r\ \text{is the length of the radius.}} \\
@@ -448,3 +448,11 @@ Convert 3/8 to a decimal.
 ### Common mistake
 
 Not every fraction terminates, so dividing and rounding is not a conversion. 1/3 becomes 0.333... forever, unlike 3/8; the rule is that the denominator must have no prime factors other than 2 and 5. Rounding a non-terminating decimal and calling it exact changes the value.
+
+## Definition
+
+The conversion is exact, not an approximation, and the number of decimal places equals the power needed.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and Long division and provides the foundation for Convert terminating decimal to fraction.

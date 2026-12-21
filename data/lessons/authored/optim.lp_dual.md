@@ -39,3 +39,11 @@ Multiply each primal constraint by its multiplier and sum: \(y_1(x_1+x_2)+y_2(x_
 ### Common mistake
 
 Reversing the inequality direction. A "minimise" primal with "at least" constraints gives "maximise" dual with "at most" constraints; flipping either one breaks the bound.
+
+## Definition
+
+Weak duality says every dual-feasible value bounds every primal-feasible value, which is the source of certificates of optimality.
+
+## Related concepts
+
+This lesson builds on Linear programming standard form and provides the foundation for The Lagrange dual function, Dual coordinate ascent, Dual decomposition and Zero-sum games.

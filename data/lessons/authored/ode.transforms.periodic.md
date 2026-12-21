@@ -2,6 +2,8 @@
 
 A periodic function has a Laplace transform determined by one period. The transform is a geometric series of shifted copies.
 
+This lesson develops Laplace transforms of periodic functions in differential equations. It brings together Compute a periodic transform, Identify the period and Invert the periodic response and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Compute a periodic transform
 
 Integrate the function over one period and divide by one minus the exponential of minus s times the period. The numerator is the transform of the first period. The denominator sums the repeated periods.
@@ -40,3 +42,11 @@ Take the square wave equal to 1 on $[0,1)$ and 0 on $[1,2)$, period $T=2$.
 ### Common mistake
 
 Using only the first period. The factor $1/(1-e^{-sT})$ is the geometric repetition; omitting it leaves the transform of the truncated one-period pulse.
+
+## Definition
+
+The transform is a geometric series of shifted copies.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and Heaviside steps and impulses and applies them to Laplace transforms of periodic functions.

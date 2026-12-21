@@ -2,6 +2,8 @@
 
 Rouché's theorem counts the zeros of a sum by comparing the two terms on a contour.
 
+This lesson develops Rouché's theorem in complex numbers. It brings together Compare two functions on a contour, Count zeros and Apply the conclusion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Compare two functions on a contour
 
 On the contour, one term must be strictly smaller than the other. Then the sum has the same number of zeros inside as the dominant term. The comparison is an inequality on the boundary, not inside.
@@ -47,3 +49,11 @@ The strict inequality $4 < 5$ holds, so Rouché applies.
 ### Common mistake
 
 Choosing the dominant term only near the centre of the region where the zeros are expected. Rouché's inequality is tested on the contour, and it is the contour that decides the count.
+
+## Definition
+
+The comparison is an inequality on the boundary, not inside.
+
+## Related concepts
+
+This lesson builds on The argument principle and Residues and the residue theorem and applies them to Rouché's theorem.

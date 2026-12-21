@@ -2,6 +2,8 @@
 
 A recursive sequence is analysed by finding its fixed points and then proving the iteration approaches one. Monotonicity and boundedness usually supply the proof.
 
+This lesson develops Limits of recursive sequences in calc1. It brings together Halving, Averaging and A linear map and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Halving
 
 If \(x_{n+1}=x_{n}/2\), every step halves the distance to zero. Starting from \(k\), the number of steps needed to drop below one is the number of halvings that fit into \(k\).
@@ -51,3 +53,11 @@ so the sequence decreases and is bounded below. A decreasing sequence bounded be
 ### Common mistake
 
 A fixed point equation does not prove convergence. For \(a_{n+1} = 2a_{n}\) the only fixed point is 0, yet the sequence diverges from every nonzero start. One must first show the sequence converges, for example by monotonicity and a bound.
+
+## Definition
+
+A recursive sequence is analysed by finding its fixed points and then proving the iteration approaches one.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and applies them to Limits of recursive sequences.

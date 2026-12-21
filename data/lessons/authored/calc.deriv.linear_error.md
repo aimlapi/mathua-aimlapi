@@ -54,3 +54,11 @@ The relative error is about \(3(0.02/5)=0.012\), that is 1.2 percent.
 ### Common mistake
 
 The error in \(r^3\) is not three times the error in \(r\); the relative errors scale by the exponent, so \(\Delta V/V\approx 3\,\Delta r/r\). Another error is to add the absolute errors of radius and volume, which mixes units.
+
+## Definition
+
+The bound is half the curvature times the square of the distance from the base point.
+
+## Related concepts
+
+This lesson builds on Linear approximation of functions and applies them to The error in linear approximation.

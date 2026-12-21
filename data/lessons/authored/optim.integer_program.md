@@ -35,3 +35,11 @@ An integer program with a bounded feasible set is solved exactly by enumeration,
 ### Common mistake
 
 Rounding the LP solution. Rounding \(x=2.17\) down to 2 is feasible here, but rounding up is not, and rounding in general can land outside the feasible set or far from the optimum.
+
+## Definition
+
+An integer program is a linear program whose variables may only take integer values.
+
+## Related concepts
+
+This lesson builds on Linear programming standard form and provides the foundation for LP relaxation, Branch and bound, Cutting planes and The knapsack problem.

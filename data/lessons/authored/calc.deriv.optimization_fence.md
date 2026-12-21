@@ -2,6 +2,8 @@
 
 A fencing problem fixes the amount of fence and asks for the largest enclosed area. The constraint reduces the problem to one variable.
 
+This lesson develops Optimization: fencing in calc1. It brings together Writing the constraint, The area function and The optimal dimensions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Writing the constraint
 
 A pen against a river needs fence on three sides. If the two perpendicular sides have length \(x\), the parallel side has length \(P-2x\).
@@ -57,3 +59,11 @@ With \(L=100\) m, the optimal pen has \(x=25\) m and \(y=50\) m, with area \(125
 ### Common mistake
 
 Using the four-sided perimeter formula \(2x+2y=L\) ignores the river and gives the wrong optimum. Another error is to set \(A'=0\) without checking the endpoints or the sign of \(A''\), which here is needed to distinguish a maximum from a minimum.
+
+## Definition
+
+The constraint is the total fence length.
+
+## Related concepts
+
+This lesson builds on Optimization problems and applies them to Optimization: fencing.

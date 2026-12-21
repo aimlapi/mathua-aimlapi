@@ -2,6 +2,8 @@
 
 Minkowski's inequality is the triangle inequality for Lp norms. It says the norm of a sum is at most the sum of the norms.
 
+This lesson develops Minkowski's inequality in real analysis. It brings together The triangle inequality, Norm of a sum and Equality case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The triangle inequality
 
 For two vectors, the norm of their sum is at most the sum of their norms. On Euclidean space this is the ordinary triangle inequality. The inequality is what makes Lp a normed space.
@@ -43,3 +45,15 @@ Verify Minkowski for $p = 2$ with $f = (1,1)$ and $g = (1,-2)$.
 ### Counterexample
 
 The hypothesis $p \ge 1$ is essential. For $p = 1/2$ and the same vectors, $\|f\|_{1/2} = (1 + 1)^2 = 4$ and $\|g\|_{1/2} = (1 + 2)^2 = 9$, while $\|f+g\|_{1/2} = (2 + 1)^2 = 9$. Then $9 \le 4 + 9$ holds here, but taking $f = (1,0)$, $g = (0,1)$ gives $\|f+g\|_{1/2} = 4$ against $\|f\|_{1/2} + \|g\|_{1/2} = 2$, so the inequality fails, and for $p < 1$ the functional is not a norm at all.
+
+## Definition
+
+Minkowski's inequality is the triangle inequality for Lp norms.
+
+### Common mistake
+
+A common mistake when working with Minkowski's inequality is to skip the step "Write the governing relation for minkowski's inequality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lp spaces and applies them to Minkowski's inequality.

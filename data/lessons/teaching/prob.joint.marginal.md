@@ -39,3 +39,7 @@ A joint mass puts 0.1,0.2,0.3 on $(0,0),(0,1),(1,0)$ and 0.4 on $(1,1)$. Find th
 ### Common mistake
 
 assuming that matching marginals determine the joint. Here marginals 0.3,0.7 and 0.4,0.6 could also come from the independent table with entries 0.12,0.18,0.28,0.42.
+
+## Related concepts
+
+This lesson builds on Joint probability mass functions and provides the foundation for Conditional expectation, Independent random variables and Markov chains.

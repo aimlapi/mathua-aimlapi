@@ -2,6 +2,8 @@
 
 The Thomas algorithm solves a tridiagonal system in linear time by eliminating the lower diagonal and then substituting backward.
 
+This lesson develops The Thomas algorithm in numerical analysis. It brings together Tridiagonal structure, Forward elimination and Back substitution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Tridiagonal structure
 
 Each equation involves only its own variable and its immediate neighbours. The matrix has one main diagonal and two off-diagonals.
@@ -47,3 +49,11 @@ The recurrence is exactly one step of Gaussian elimination specialised to three 
 ### Common mistake
 
 applying the recurrence when the matrix is not diagonally dominant, where a zero pivot can appear and the algorithm divides by zero.
+
+## Definition
+
+The first and last equations have only one neighbour, so their off-diagonal entries are zero.
+
+## Related concepts
+
+This lesson builds on LU factorization and provides the foundation for Banded storage.

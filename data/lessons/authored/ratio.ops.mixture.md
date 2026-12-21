@@ -37,3 +37,11 @@ Mix paint in the ratio 3 : 5 to make 40 L. Find each amount.
 ### Common mistake
 
 The ratio numbers are parts, not amounts. Taking 3 L and 5 L from a 40 L batch ignores the shares entirely; each part is the total divided by the sum of the ratio numbers. Add the parts first.
+
+## Definition
+
+Mixture problems combine parts with a fixed ratio, and the total is divided into parts proportional to the ratio numbers.
+
+## Related concepts
+
+This lesson builds on Simplify a ratio and applies them to Mixing paint in a given ratio.

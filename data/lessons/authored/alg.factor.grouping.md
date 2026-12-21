@@ -57,3 +57,11 @@ Factor $x^3+2x^2+3x+6$.
 ### Common mistake
 
 Grouping terms whose pairs do not share a binomial, then concluding the polynomial does not factor.
+
+## Definition
+
+The shared binomial is then one factor, and the leftover parts combine into the other.
+
+## Related concepts
+
+This lesson builds on Factor out the greatest common factor and Multiply two binomials using FOIL and applies them to Factoring four-term polynomials by grouping.

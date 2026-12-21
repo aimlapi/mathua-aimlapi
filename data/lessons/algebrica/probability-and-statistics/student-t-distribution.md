@@ -1,3 +1,5 @@
+This lesson develops Student's t-distribution in statistics. It brings together Introduction to the student’s \\(t\\) distribution, Key features and Symmetry of the student’s \\(t\\) distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the student’s \(t\) distribution
 
 In statistical inference, when the goal is to draw conclusions about the mean of a normally distributed population but the [variance](<../variance/>) is unknown and must be estimated from the sample, the [standard normal distribution](<../normal-distribution/>) \(\mathcal{N}(x; 0, 1) \) is no longer the correct reference model. In such situations, the **student’s \(t\) distribution** is used because it incorporates the additional variability introduced by estimating the population variance. The student’s \(t\) [continuous random variable](<../continuous-random-variables/>) is defined as:
@@ -70,14 +72,14 @@ Suppose we want to determine the value of the \(t\) statistic with \( k = 12 \) 
 
 To find the needed value, we use te T-table and look up the row corresponding to \( k = 12 \) and the column for a tail probability of 0.01. The intersection in the is shown below:
 
-\(k\)| 0.10| 0.05| 0.025| 0.01| …  
----|---|---|---|---|---  
-10| 1.372| 1.812| 2.228| 2.764| …  
-11| 1.363| 1.796| 2.201| 2.718| …  
-12| 1.356| 1.782| 2.179| **2.681**|  …  
-13| 1.350| 1.771| 2.160| 2.650| …  
-…| …| …| …| …| …  
-  
+\(k\)| 0.10| 0.05| 0.025| 0.01| …
+---|---|---|---|---|---
+10| 1.372| 1.812| 2.228| 2.764| …
+11| 1.363| 1.796| 2.201| 2.718| …
+12| 1.356| 1.782| 2.179| **2.681**|  …
+13| 1.350| 1.771| 2.160| 2.650| …
+…| …| …| …| …| …
+
 From the table we obtain:
 
 \[-t_{0.01} = -2.681 \]
@@ -117,3 +119,11 @@ f(t)=\frac{\Gamma\left(\frac{k+1}{2}\right)}{\sqrt{k\pi}\,\Gamma\left(\frac{k}{2
 \left(1+\frac{t^2}{k}\right)^{-\frac{k+1}{2}}.
 \]
 The tails decay like \(|t|^{-(k+1)}\), so for \(k=1\) the decay is \(|t|^{-2}\) and the distribution is Cauchy, with no mean; for \(k=2\) the mean exists but the variance does not; for \(k>2\) the variance is \(k/(k-2)\), which exceeds 1 and falls toward 1 as \(k\) grows. As \(k\to\infty\) the factor \(\sqrt{V/k}\) concentrates at 1 and the density converges to the standard normal, which is why the critical values approach 1.96.
+
+### Common mistake
+
+A common mistake when working with Student's t-distribution is to skip the step "Divide Z by sqrt(V/k) for unknown variance" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and provides the foundation for The one-sample t statistic and Confidence interval for a mean with t.

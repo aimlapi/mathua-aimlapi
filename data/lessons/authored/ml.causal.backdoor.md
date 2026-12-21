@@ -41,3 +41,11 @@ Blocking the backdoor paths removes the non-causal association, so within each l
 ### Common mistake
 
 adjusting for a collider on a path; that opens a new association and creates bias where none existed.
+
+## Definition
+
+The backdoor criterion is the graph-theoretic test for a valid adjustment set.
+
+## Related concepts
+
+This lesson builds on Confounding and applies them to The backdoor criterion.

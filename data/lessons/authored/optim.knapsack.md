@@ -37,3 +37,11 @@ The recurrence \(V(c)=\max\{V(c),v_i+V(c-w_i)\}\) considers each item once and e
 ### Common mistake
 
 Using the greedy ratio. The value-to-weight ratio ordering fails on this instance: taking weight 2 then weight 4 fills 6 and blocks the better combination.
+
+## Definition
+
+It is the standard integer program with a single constraint, and its fractional relaxation is solved by taking items in value-per-weight order.
+
+## Related concepts
+
+This lesson builds on Integer programming and Dynamic programming and provides the foundation for The integrality gap.

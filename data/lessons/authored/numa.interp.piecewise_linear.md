@@ -2,6 +2,8 @@
 
 Piecewise linear interpolation joins consecutive data points with straight segments. It is simple, local and easy to evaluate.
 
+This lesson develops Piecewise linear interpolation in numerical analysis. It brings together Between two nodes, Slope on a segment and Finding the interval and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Between two nodes
 
 On an interval between \((x_0,y_0)\) and \((x_1,y_1)\), the interpolant is the straight line through the endpoints.
@@ -48,3 +50,11 @@ On one interval write $f(t)=p(t)+\frac{f''(\xi_t)}{2}(t-x_i)(t-x_{i+1})$ by the 
 ### Common mistake
 
 assuming the error is first order in $h$; the factor $h^2$ is what makes refinement worthwhile.
+
+## Definition
+
+It is simple, local and easy to evaluate.
+
+## Related concepts
+
+This lesson builds on Lagrange interpolation and applies them to Piecewise linear interpolation.

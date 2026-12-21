@@ -2,6 +2,8 @@
 
 Chernoff bounds turn a moment generating function into an exponential tail bound. The exponent is then optimised to make the bound as small as possible.
 
+This lesson develops Chernoff bounds in probability theory. It brings together The moment generating function, Optimising the exponent and The tail bound and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The moment generating function
 
 The moment generating function of X is the expectation of e to the tX. For a Bernoulli variable with success probability p, it is one minus p plus p e to the t. Its derivatives at zero give the moments.
@@ -72,3 +74,11 @@ A Chernoff bound is an upper bound, not an estimate of the tail probability. Her
 the true value is about \(10^{-11}\), so the bound is loose by many orders of
 magnitude. Its purpose is to certify exponential decay, not to report a numerical
 probability.
+
+## Definition
+
+The exponent is then optimised to make the bound as small as possible.
+
+## Related concepts
+
+This lesson builds on Moment generating functions and provides the foundation for Hoeffding's inequality.

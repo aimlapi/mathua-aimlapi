@@ -2,6 +2,8 @@
 
 An apex graph becomes planar after deleting one vertex, so a single vertex carries every obstruction to planarity.
 
+This lesson develops Apex graphs in graph theory. It brings together One vertex away from planar, The edge budget and Obstructions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One vertex away from planar
 
 A graph is apex when some vertex \(v\) has \(G-v\) planar. Every planar graph is apex because deleting any vertex keeps it planar, and \(K_5\) is apex because deleting one vertex leaves \(K_4\), which is planar.
@@ -39,3 +41,11 @@ Deleting all but five vertices leaves at most $K_5$ on five vertices, which is p
 ### Common mistake
 
 Assuming one deletion always suffices, which fails as soon as two disjoint copies of a forbidden minor are present.
+
+## Definition
+
+A graph is apex when some vertex \(v\) has \(G-v\) planar.
+
+## Related concepts
+
+This lesson builds on Graph minors and applies them to Apex graphs.

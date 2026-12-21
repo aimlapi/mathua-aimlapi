@@ -2,6 +2,8 @@
 
 **Inverse hyperbolic function:** the inverse of a hyperbolic function, defined by a logarithm because the hyperbolic functions are built from exponentials.
 
+This lesson develops Inverse hyperbolic functions in trigonometry. It brings together Why a logarithm appears, Domains and ranges and Worked reading and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why a logarithm appears
 
 The hyperbolic functions are combinations of exponentials, so solving for the input of a hyperbolic function means solving an equation in an exponential, and the answer is a logarithm. The inverse hyperbolic sine of a value is the logarithm of that value plus the square root of the value squared plus one, and the inverse hyperbolic cosine is the logarithm of the value plus the square root of the value squared minus one. The inverse hyperbolic tangent is half the logarithm of one plus the value over one minus the value.
@@ -39,3 +41,11 @@ Compute $\operatorname{arsinh} 1$ exactly.
 ### Counterexample
 
 The logarithmic form of arsinh has no real issue, but artanh diverges at $|x| = 1$, and using it beyond that range takes the logarithm of a negative number. At $x = 2$ the expression $\frac12\ln(-3)$ is undefined over the reals, matching the fact that $\tanh$ never equals 2. The domain $(-1,1)$ is forced by the range of the hyperbolic tangent.
+
+### Common mistake
+
+A common mistake when working with Inverse hyperbolic functions is to skip the step "Set the hyperbolic function equal to the value" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic sine and cosine functions and Hyperbolic tangent and cotangent functions and applies them to Inverse hyperbolic functions.

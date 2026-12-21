@@ -2,6 +2,8 @@
 
 SMOTE creates synthetic minority examples by interpolating between a minority point and one of its nearest minority neighbours.
 
+This lesson develops Synthetic minority oversampling in machine learning. It brings together The synthetic point, Neighbour count and Class balance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The synthetic point
 
 Choose a minority point and one of its k nearest minority neighbours. Pick a random interpolation weight between zero and one. The synthetic point is the weighted average of the two coordinates.
@@ -38,3 +40,11 @@ Sampling $\lambda$ uniformly on the segment gives a point whose distribution is 
 ### Common mistake
 
 applying SMOTE to a minority class with very few points; the neighbours are then unrepresentative and the synthetic points amplify noise.
+
+## Definition
+
+The synthetic point is the weighted average of the two coordinates.
+
+## Related concepts
+
+This lesson builds on Class imbalance and Nearest-neighbour distance and applies them to Synthetic minority oversampling.

@@ -15,3 +15,11 @@ The gap from 2 to 3 is 1, and every later gap is even because every prime beyond
 ## Large gaps and the prime number theorem
 
 The prime number theorem says the number of primes up to $x$ is asymptotic to $x/\log x$, so the average gap near $x$ is about $\log x$. It does not control individual gaps, and the largest known gaps are found by searching constrained patterns. Bounded gaps between primes, on the other hand, are the subject of recent breakthroughs.
+
+### Common mistake
+
+A common mistake when working with Prime gaps and the next prime is to skip the step "Test candidates above p" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Infinitude of primes and provides the foundation for Twin primes.

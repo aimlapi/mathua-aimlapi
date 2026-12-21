@@ -1,5 +1,7 @@
 # A definite integral by substitution
 
+This lesson develops A definite integral by substitution in calc3. It brings together Changing the limits, Why the factor has to be there and Checking by differentiating and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Changing the limits
 
 A definite integral by substitution changes the limits along with the variable: when the variable is replaced, the limits are expressed in the new variable too. So a limit of zero in x becomes the corresponding value of the substituted expression, and the two need not match.
@@ -57,3 +59,11 @@ $x$-limits after substituting. The two must agree: either evaluate in $u$ with
 $u$-limits, or convert the antiderivative back to $x$ and use $x$-limits. A
 second slip is dropping $du$ and integrating $e^{u}dx$, which is not the same
 thing at all.
+
+## Definition
+
+A definite integral by substitution changes the limits along with the variable: when the variable is replaced, the limits are expressed in the new variable too.
+
+## Related concepts
+
+This lesson builds on U-substitution and Definite integrals and area and applies them to A definite integral by substitution.

@@ -1,5 +1,7 @@
 # Volumes of similar solids
 
+This lesson develops Volumes of similar solids in geometry. It brings together Volumes scale by the cube, Area and volume together and Checking a claim and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Volumes scale by the cube
 
 Two similar solids with a length ratio of \(k\) have volumes in the ratio \(k^3\). A model at half scale holds one eighth of the volume, and one at one tenth scale holds one thousandth.
@@ -29,3 +31,11 @@ Every length scales by k, so every area by k² and every volume by k³. The resu
 ## Worked example
 
 Two similar cones have heights 4 and 6. The smaller volume is 32. Find the larger. **Step 1.** Scale 6/4 = 1.5. **Step 2.** Volume ratio 1.5³ = 3.375. **Step 3.** 32·3.375 = 108. **Answer.** 108 cubic units. **Check.** The surface areas are in ratio 2.25, and the volumes in ratio 3.375, as the powers require.
+
+## Definition
+
+The cube appears because volume is built from three lengths multiplied, so the ratio is applied once per dimension.
+
+## Related concepts
+
+This lesson builds on The volume of a prism and Similar figures and scale factors and applies them to Volumes of similar solids.

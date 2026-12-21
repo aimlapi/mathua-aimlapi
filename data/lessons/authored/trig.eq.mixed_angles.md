@@ -50,3 +50,15 @@ Solve $\sin 2\theta = \sin\theta$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 The equation is not solved by dividing by $\sin\theta$, because that factor vanishes at solutions. Dividing gives $2\cos\theta = 1$ and loses $\theta = 0$ and $\theta = \pi$. The mixed-angle reduction is correct, but the subsequent algebraic step must preserve the zeros of every factor.
+
+## Definition
+
+The double-angle identity is what removes the mismatch.
+
+### Common mistake
+
+A common mistake when working with Equations with mixed angles is to skip the step "Expand the double angle into products" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Solving multiple-angle equations and Sum and difference formulas and applies them to Equations with mixed angles.

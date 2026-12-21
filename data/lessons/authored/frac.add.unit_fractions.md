@@ -19,3 +19,11 @@ The denominators multiply and only the numerators add.
 ### Common mistake
 
 Unit fractions do not add by adding their denominators. The sum $\frac{1}{2} + \frac{1}{3}$ is $\frac{5}{6}$, not $\frac{1}{5}$ and not $\frac{2}{5}$. Both proposed values lie below $\frac{1}{2}$, although the true sum exceeds either addend. Multiply the denominators to obtain a common denominator, then add the cross products.
+
+## Definition
+
+The sum of \(\frac{1}{a}\) and \(\frac{1}{b}\) is rarely a unit fraction, so the result needs its own reduction.
+
+## Related concepts
+
+This lesson builds on Add fractions with same denominator and applies them to Sums of unit fractions.

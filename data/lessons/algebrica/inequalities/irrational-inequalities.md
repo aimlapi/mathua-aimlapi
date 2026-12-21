@@ -109,14 +109,14 @@ Expanding the right-hand side of the third inequality gives \((x-2)^2 = x^2 - 4x
 
 Intersecting all three conditions: the first two require \(x \geq 2\), and the third requires \(x \leq 1\) or \(x \geq 5\). Within the region \(x \geq 2\), only the part \(x \geq 5\) survives. Representing the conditions on the real line gives the following picture.
 
-| \[\dfrac{1}{2}\]| \[1\]| \[2\]| \[5\]|   
----|---|---|---|---|---  
-| | | | |   
-| | | | |   
-| | | | |   
-| | | | |   
-| | | | |   
-  
+| \[\dfrac{1}{2}\]| \[1\]| \[2\]| \[5\]|
+---|---|---|---|---|---
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
 The highlighted row represents the intersection of the conditions: the solution is the set of values of \(x\) for which both inequalities are simultaneously satisfied.
 
 The solution is therefore the interval \([5, +\infty)\).
@@ -135,14 +135,14 @@ The second case is \(x - 1 \geq 0\), that is \(x \geq 1\). Both sides are non-ne
 
 Collecting the two sub-cases, the complete solution is \((-\infty, 0]\). Representing the conditions on the real line gives the following picture.
 
-| \[0\]| \[1\]| \[3\]|   
----|---|---|---|---  
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-  
+| \[0\]| \[1\]| \[3\]|
+---|---|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
 The highlighted row represents the intersection of the conditions: the solution is the set of values of \(x\) for which both inequalities are simultaneously satisfied.
 
 The solution is therefore the interval \((-\infty, 0]\).
@@ -165,15 +165,15 @@ Since \(\sqrt{41} \approx 6.40\), the roots are approximately \(x \approx -1.70\
 
 Representing the conditions on the real line gives the following picture.
 
-| \[-2\]| \[\frac{3-\sqrt{41}}{2}\]| \[-1\]| \[3\]| \[\frac{3+\sqrt{41}}{2}\]|   
----|---|---|---|---|---|---  
-| | | | | |   
-| | | | | |   
-| | | | | |   
-| | | | | |   
-| | | | | |   
-| | | | | |   
-  
+| \[-2\]| \[\frac{3-\sqrt{41}}{2}\]| \[-1\]| \[3\]| \[\frac{3+\sqrt{41}}{2}\]|
+---|---|---|---|---|---|---
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
 The highlighted row represents the intersection of the conditions: the solution is the set of values of \(x\) for which both inequalities are simultaneously satisfied.
 
 The solution is therefore the closed interval:
@@ -198,12 +198,12 @@ If \(k > 0\), both sides are non-negative and squaring is admissible. The inequa
 
 This interval is non-empty whenever \(k^2 - 4 \geq -4\), that is whenever \(k^2 \geq 0\), which is always true. Representing the solution on the real line for the case \(k > 0\) gives the following picture.
 
-| \[-4\]| \[k^2-4\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-  
+| \[-4\]| \[k^2-4\]|
+---|---|---|---
+| | |
+| | |
+| | |
+
 Note that as \(k \to 0^+\) the right endpoint \(k^2 - 4\) approaches \(-4\) from the right, and the interval shrinks to the single point \({-4}\), consistently with the case \(k = 0\).
 
 The solution is therefore the closed interval:
@@ -243,3 +243,7 @@ Solve $\sqrt{x+3}<x-1$.
 ### Common mistake
 
 Squaring without the condition $x-1>0$, which admits points where the right side is negative and the inequality is false.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and applies them to Irrational inequalities.

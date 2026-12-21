@@ -362,7 +362,7 @@ Which is the better buy, the liquid or the powder detergent?
 
 #### Solution
 
-To compare the prices, we first find the unit price for each type of detergent.  
+To compare the prices, we first find the unit price for each type of detergent.
 
 |  |  |  |
 |----|----|----|
@@ -454,3 +454,11 @@ On a map with scale 1 : 50000, two towns are 4 cm apart. Find the real distance 
 ### Common mistake
 
 The scale applies to lengths, and areas scale by its square. A 1 : 50000 map shows areas at 1 : 2.5 × 10⁹, not 1 : 50000. Convert only lengths with the linear factor, and square it for area.
+
+## Definition
+
+Map scales are usually written as a ratio, such as 1 : 50000, meaning one unit on the map represents 50000 of the same unit on the ground.
+
+## Related concepts
+
+This lesson builds on Unit rates and applies them to Scale drawings and maps.

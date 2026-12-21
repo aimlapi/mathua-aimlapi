@@ -2,6 +2,8 @@
 
 The inverse Laplace transform recovers a time function from its transform. Linearity and a short table cover most elementary cases.
 
+This lesson develops Inverse Laplace transforms in differential equations. It brings together Match a transform pair, Invert a linear combination and Invert a shifted transform and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Match a transform pair
 
 Recognise a transform that appears in the standard table. The inverse is the corresponding time function. Constants and powers of s are the most common entries.
@@ -41,3 +43,11 @@ Invert $F(s)=\frac{1}{s^2+3s+2}$.
 ### Common mistake
 
 Inverting a sum term by term after failing to check properness. If $\deg P\ge\deg Q$, divide first, because the polynomial part inverts to impulses.
+
+## Definition
+
+The inverse is the corresponding time function.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and applies them to Inverse Laplace transforms.

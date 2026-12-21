@@ -38,3 +38,7 @@ Approximate $e^{0.1}$ by $1+x+x^2/2$.
 ### Common mistake
 
 Quoting the next omitted term's value at $a$ while the true error is evaluated at $\xi$; the bound needs the maximum of the derivative over the interval.
+
+## Related concepts
+
+This lesson builds on Absolute and relative error and provides the foundation for Padé approximants and Finite differences for numerical derivatives.

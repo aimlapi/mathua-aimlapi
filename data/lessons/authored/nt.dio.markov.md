@@ -37,3 +37,11 @@ Start at $(1,1,1)$: $1+1+1=3=3\cdot1\cdot1\cdot1$. Replace the largest entry by 
 ### Common mistake
 
 Assuming any symmetric-looking triple works. $(3,3,3)$ fails the equation, and the descent only applies to genuine solutions with distinct ordered entries.
+
+## Definition
+
+Every solution has positive entries, and the smallest is one, one, one.
+
+## Related concepts
+
+This lesson builds on Binary quadratic forms and applies them to The Markov equation.

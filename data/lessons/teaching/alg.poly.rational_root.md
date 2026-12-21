@@ -35,3 +35,7 @@ Substituting and multiplying by $s^n$ gives $a_np^n+\cdots+a_0s^n=0$. Reducing m
 ### Common mistake
 
 testing only integer divisors of the constant term and omitting those of the leading coefficient.
+
+## Related concepts
+
+This lesson builds on Roots of a polynomial and applies them to The rational root theorem.

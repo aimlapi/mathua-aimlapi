@@ -1,5 +1,7 @@
 # Tangent Planes to Parameterized Surfaces
 
+This lesson develops Tangent planes to parameterized surfaces in calc3. It brings together The Normal Vector, The Tangent Plane and Parameterized Surfaces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Normal Vector
 
 For a surface given as a graph \(z=f(x,y)\), a normal vector is \(\langle f_x,f_y,-1\rangle\). The first two components describe how the surface tilts in the coordinate directions, and the last component fixes the vertical scale. At a point \((x_0,y_0)\), substitute the point into the partial derivatives to obtain a numerical normal vector.
@@ -46,3 +48,11 @@ Find the tangent plane to $z = x^2 + y^2$ at $(1, 1, 2)$.
 ### Common mistake
 
 Setting the plane to $\nabla F \cdot (x,y,z) = 0$ and forgetting to translate to $P$, which produces a parallel plane through the origin. Also note the gradient of $z - x^2 - y^2$ is the negative of the one used here; both give the same plane once the right-hand side is computed from $P$.
+
+## Definition
+
+For a surface given as a graph \(z=f(x,y)\), a normal vector is \(\langle f_x,f_y,-1\rangle\).
+
+## Related concepts
+
+This lesson builds on The tangent plane and linear approximation and Parametric surface area and applies them to Tangent planes to parameterized surfaces.

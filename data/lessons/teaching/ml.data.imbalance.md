@@ -37,3 +37,7 @@ The weighted objective multiplies the minority term by $w$, so the classifier mi
 ### Common mistake
 
 resampling the training set and then evaluating on a resampled test set; the reported precision no longer reflects deployment.
+
+## Related concepts
+
+This lesson builds on Accuracy and Train/validation split and cross-validation and provides the foundation for Synthetic minority oversampling.

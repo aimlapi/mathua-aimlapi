@@ -42,3 +42,11 @@ Run three steps on $f(x)=x^3-x-2$ with bracket $[1,2]$.
 ### Common mistake
 
 Accepting every interpolation step without the bracket test, which loses the guarantee and can diverge for functions with flat regions.
+
+## Definition
+
+A bracket is an interval whose endpoints give function values of opposite sign.
+
+## Related concepts
+
+This lesson builds on The method of false position and applies them to Brent's method.

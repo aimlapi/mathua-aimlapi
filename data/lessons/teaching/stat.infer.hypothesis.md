@@ -37,3 +37,7 @@ and the p-value is the smallest size at which the observed statistic would be re
 ### Common mistake
 
 The p-value is not the probability that the null hypothesis is true. It is computed assuming the null is true, so it cannot assign a probability to the null without a prior. Nor is \(1-p\) the probability that the alternative is true.
+
+## Related concepts
+
+This lesson builds on Sampling distributions and Confidence intervals and provides the foundation for The one-sample z statistic, Type I and II errors and power, The chi-square goodness-of-fit test and One-way ANOVA.

@@ -2,6 +2,8 @@
 
 The multivariate normal is determined by a mean vector and a positive semidefinite covariance matrix. Every linear combination of its coordinates is normal.
 
+This lesson develops The multivariate normal in probability theory. It brings together Density, Linear maps and Independence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density
 
 When the covariance is invertible, the density is proportional to the exponential of minus half the squared Mahalanobis distance.
@@ -73,3 +75,11 @@ The vector \((Y,X_3)\) is jointly normal because it is a linear image of \(X\).
 ### Common mistake
 
 Zero covariance implies independence only for a jointly normal pair. If \(Z\) is standard normal and \(W=Z^{2}\), then \(\operatorname{Cov}(Z,W)=E[Z^{3}]=0\), yet \(W\) is a function of \(Z\) and the pair is dependent. The multivariate normal is the special structure that makes the implication valid.
+
+## Definition
+
+The multivariate normal is determined by a mean vector and a positive semidefinite covariance matrix.
+
+## Related concepts
+
+This lesson builds on The normal distribution and Covariance and provides the foundation for Gaussian conditioning, The Dirichlet distribution, Copulas and Elliptical distributions.

@@ -41,3 +41,11 @@ The estimate is \(1 + \frac{1}{2} + 0 = 1.5\).
 ### Common mistake
 
 Benchmarking is not rounding every fraction to a whole number. \(\frac{4}{9}\) is near one half, and calling it 0 or 1 moves the estimate by nearly half a unit each time. Use the nearest of the three benchmarks, not the nearest integer.
+
+## Definition
+
+Zero, one half and one are close enough to most fractions to make the sum or difference readable at a glance.
+
+## Related concepts
+
+This lesson builds on Benchmark fractions: closer to 0, 1/2, or 1 and Estimate sums and differences and applies them to Estimating with fractions.

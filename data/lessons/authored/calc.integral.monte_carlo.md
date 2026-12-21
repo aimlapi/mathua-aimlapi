@@ -2,6 +2,8 @@
 
 Monte Carlo integration estimates an integral from random samples. It is useful when the integrand is complicated, high dimensional or known only through a simulation.
 
+This lesson develops Monte Carlo quadrature in calc2. It brings together The sample-mean estimator, Estimating pi and Standard error and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The sample-mean estimator
 
 For \(N\) uniform samples \(x_1,\dots,x_N\) on \([a,b]\), the estimate is
@@ -53,3 +55,15 @@ so $(b-a)E[Y]=\int_a^b f$. For independent samples $Y_i=f(U_i)$, linearity of ex
 $$E\left[\frac{b-a}{N}\sum_{i=1}^N Y_i\right]=\int_a^b f(x)\,dx,$$
 
 which is unbiasedness. Independence gives the variance of the average as $\sigma^2/N$, where $\sigma^2=\operatorname{Var}(f(U))$, so the standard error is $\sigma/\sqrt N$. Estimating $\sigma$ by the sample standard deviation $s$ gives $s/\sqrt N$. The central limit theorem makes the error approximately normal with that scale, and Chebyshev alone guarantees that the error exceeds $k\sigma/\sqrt N$ with probability at most $1/k^2$. Halving the standard error therefore needs four times the samples, whatever the dimension.
+
+## Definition
+
+It is useful when the integrand is complicated, high dimensional or known only through a simulation.
+
+### Common mistake
+
+A common mistake when working with Monte Carlo quadrature is to skip the step "Average the sample values" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Monte Carlo quadrature.

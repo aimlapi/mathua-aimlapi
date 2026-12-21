@@ -1,5 +1,6 @@
 # Determinant of a Square Matrix
 
+This lesson develops Determinant of a 2x2 matrix in linear algebra. It brings together Definition, Diagonal and triangular matrices and Laplace expansion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -212,3 +213,7 @@ Computing $ad+bc$, or subtracting in the wrong order and reporting a negative ar
 ## Theorem (cofactor expansion)
 
 For a $3\times3$ matrix, $\det A=\sum_j(-1)^{1+j}a_{1j}M_{1j}$ where $M_{1j}$ is the determinant of the matrix with row 1 and column $j$ deleted; the result does not depend on the row or column used.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and provides the foundation for Matrix-tree theorem, Determinant of a 3x3 matrix, Cramer's rule and Eigenvalues and eigenvectors concept.

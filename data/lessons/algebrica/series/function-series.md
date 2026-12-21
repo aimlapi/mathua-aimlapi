@@ -44,3 +44,15 @@ Uniform convergence is what lets limits, derivatives and integrals pass through 
 $$\sup_x\left|\sum_{n=M+1}^N f_n(x)\right|\le\sum_{n=M+1}^N M_n,$$
 
 and the right side can be made small uniformly in $x$ by the Cauchy criterion for $\sum M_n$. Hence the series is uniformly Cauchy, and completeness of the space of bounded functions gives a continuous limit when the $f_n$ are continuous. Pointwise convergence alone does not suffice: a series of continuous functions can converge pointwise to a discontinuous limit, which is why the sup norm appears in the definition.
+
+## Definition
+
+The central question is always: does the convergence behave well enough to preserve continuity, differentiability, and integrability?
+
+### Common mistake
+
+A common mistake when working with Series of functions is to skip the step "Test convergence at a fixed x first" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for Fourier series, Termwise differentiation and integration and Uniform convergence on a set.

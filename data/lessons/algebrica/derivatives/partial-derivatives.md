@@ -1,3 +1,5 @@
+This lesson develops Partial derivatives in calc3. It brings together Definition, Higher-order partial derivatives and Schwarz’s theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Partial derivatives generalise the concept of the [derivative](<../derivatives>) to functions of several real variables. For a [function](<../functions/>) of a single variable, the derivative quantifies the rate of change of the function value along the sole available direction. In the context of multiple variables, it is necessary to specify the variable with respect to which the rate of change is computed, while holding all other variables constant. Formally:
@@ -215,3 +217,11 @@ The Hessian is fundamental in the second-order analysis of \( f \). At a critica
   * **UC Berkeley**. [Multivariable Calculus Worksheets](https://math.berkeley.edu/sites/default/files/bulk_6/Math53.Berkeley.pdf)
 
   * **City University of New York, A. Máté**. [On the Equality of Mixed Partial Derivatives](http://www.sci.brooklyn.cuny.edu/~mate/misc/mixedpartial.pdf)
+
+### Common mistake
+
+A common mistake when working with Partial derivatives is to skip the step "Hold y fixed and differentiate in x for fx" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Chain rule in multivariable calculus, Gradient of a multivariable function, Higher-order partial derivatives and Differentiability and the total differential.

@@ -61,3 +61,7 @@ Take $\alpha=\sqrt2=[1;2,2,2,\dots]$.
 ### Common mistake
 
 Computing $p_k=a_kp_{k-1}+p_{k-2}$ but $q_k=a_kq_{k-1}-q_{k-2}$, or starting the recurrence with $p_{-1}=1$ and forgetting that $p_0=a_0$.
+
+## Related concepts
+
+This lesson builds on Order modulo n and provides the foundation for Pell's equation, Farey sequences and Continued fraction factorisation.

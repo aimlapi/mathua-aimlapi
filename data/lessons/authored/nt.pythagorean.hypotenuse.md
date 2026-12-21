@@ -1,5 +1,7 @@
 # Primitive Pythagorean triples
 
+This lesson develops Primitive Pythagorean triples in number theory. It brings together Euclid's formula, Why coprime and opposite parity and Checking a triple and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euclid's formula
 
 Whole-number solutions of the Pythagorean equation can be produced from two integers: the triple is the difference of their squares, twice their product, and the sum of their squares. Every primitive triple arises this way from exactly one pair.
@@ -44,3 +46,11 @@ Show 65 is a hypotenuse and find a triangle.
 ### Common mistake
 
 Checking only whether the triple is primitive. A multiple of a primitive triple has a hypotenuse sharing the same $1\bmod 4$ prime, so non-primitive triples such as $(9,12,15)$ must also be counted.
+
+## Definition
+
+Whole-number solutions of the Pythagorean equation can be produced from two integers: the triple is the difference of their squares, twice their product, and the sum of their squares.
+
+## Related concepts
+
+This lesson builds on Euclidean algorithm for GCD and provides the foundation for Fermat's last theorem.

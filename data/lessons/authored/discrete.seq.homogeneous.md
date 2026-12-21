@@ -47,3 +47,11 @@ Solve $a_n = 5a_{n-1} - 6a_{n-2}$ with $a_0 = 1$, $a_1 = 2$.
 ### Common mistake
 
 Supplying fewer constants than the order. A second-order recurrence needs two initial conditions; with only $a_0$ given, infinitely many solutions satisfy the recurrence and the "solution" is not determined.
+
+## Definition
+
+The order is \(d\), and \(d\) initial values determine the sequence.
+
+## Related concepts
+
+This lesson builds on The master theorem and applies them to Homogeneous linear recurrences.

@@ -55,3 +55,11 @@ Take \(X = \mathbb{R}\) and \(x = 0\). The set \([-1,1]\) is compact and contain
 ### Counterexample
 
 \(\mathbb{Q}\) with the subspace topology is not locally compact, even though it is a countable dense subspace of a locally compact space. Suppose 0 had a compact neighbourhood \(K \subseteq \mathbb{Q}\). Then \(K\) contains some \((-\varepsilon, \varepsilon) \cap \mathbb{Q}\), which is closed in \(\mathbb{Q}\) and contained in \(K\), hence compact. But choose rationals \(q_n \in (-\varepsilon,\varepsilon)\) with \(q_n \to \sqrt{2}\,\varepsilon/2 \notin \mathbb{Q}\); the sequence has no subsequence converging in \(\mathbb{Q}\), contradicting compactness. So a subspace of a locally compact space need not be locally compact, and "locally compact" is not inherited by arbitrary subsets.
+
+### Common mistake
+
+A common mistake when working with Local compactness is to skip the step "Wrap the point in a closed interval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compact sets and provides the foundation for One-point compactification.

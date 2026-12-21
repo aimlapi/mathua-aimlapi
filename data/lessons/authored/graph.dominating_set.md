@@ -2,6 +2,8 @@
 
 A dominating set is a set of vertices whose closed neighbourhoods cover the whole graph. The domination number is the smallest such set.
 
+This lesson develops Domination number in graph theory. It brings together Closed neighbourhoods, The domination number and Constrained domination and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Closed neighbourhoods
 
 The closed neighbourhood of a vertex contains the vertex and all of its neighbours. A set dominates when the union of its closed neighbourhoods is the whole vertex set. Isolated vertices must therefore be included in the set.
@@ -37,3 +39,11 @@ For the lower bound, a vertex of $D$ dominates at most $\Delta+1$ vertices inclu
 ### Common mistake
 
 requiring the dominating vertices to be adjacent or independent; a dominating set has no adjacency restriction.
+
+## Definition
+
+A dominating set is a set of vertices whose closed neighbourhoods cover the whole graph.
+
+## Related concepts
+
+This lesson builds on Vertex covers and applies them to Domination number.

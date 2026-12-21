@@ -1,5 +1,6 @@
 # Monomials
 
+This lesson develops What is a monomial in algebra. It brings together Definition, Non-negative exponents and Degree of a monomial and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -168,3 +169,7 @@ The degree counts the exponent of the variable factor, which is $k$ by inspectio
 ### Common mistake
 
 treating a constant factor as raising the degree, or calling the zero polynomial degree 0.
+
+## Related concepts
+
+This lesson builds on Identify and collect like terms and applies them to What is a monomial.

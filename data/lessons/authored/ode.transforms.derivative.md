@@ -2,6 +2,8 @@
 
 The Laplace transform turns a derivative into multiplication by s minus an initial value. This is what converts an initial-value problem into algebra.
 
+This lesson develops Laplace transform of derivatives in differential equations. It brings together Transform a derivative, Insert the initial condition and Solve the transformed equation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Transform a derivative
 
 The transform of y prime is s times the transform of y minus y at zero. For a second derivative, multiply by s squared and subtract s y at zero and y prime at zero. Each derivative adds one factor of s and one initial condition.
@@ -41,3 +43,11 @@ Solve $y''+y=0$, $y(0)=1$, $y'(0)=0$.
 ### Common mistake
 
 Dropping the initial terms when transforming $y'$ and $y''$. They are the entire reason the method solves initial value problems rather than just the homogeneous equation.
+
+## Definition
+
+This is what converts an initial-value problem into algebra.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and applies them to Laplace transform of derivatives.

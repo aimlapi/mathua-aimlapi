@@ -1,5 +1,7 @@
 # The Identity Theorem
 
+This lesson develops The identity theorem in complex numbers. It brings together Zeros of analytic functions, Agreement on a set and Analytic continuation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Zeros of analytic functions
 
 Zeros of a nonzero analytic function on a domain are isolated. If the function vanishes at a point and is not identically zero, its power series has a first nonzero coefficient, so the zero has a finite order. In a small punctured neighbourhood the function is nonzero.
@@ -49,3 +51,11 @@ Find every entire $f$ with $f(1/n)=1/n^2$ for all $n\ge1$.
 ### Common mistake
 
 The accumulation point must lie inside the domain. On the punctured plane $\mathbb{C}\setminus\{0\}$ the function $f(z)=\sin(\pi/z)$ is analytic and vanishes at $z=1/n$, whose only accumulation point is 0, which is not in the domain; so $f$ is not identically zero and the theorem is not violated. Forgetting the domain condition turns a correct theorem into a false one.
+
+## Definition
+
+Zeros of a nonzero analytic function on a domain are isolated.
+
+## Related concepts
+
+This lesson builds on Analytic functions and Power series and radius of convergence and applies them to The identity theorem.

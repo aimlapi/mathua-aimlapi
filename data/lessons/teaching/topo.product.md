@@ -61,3 +61,11 @@ Show that $\mathbb{R}^2$ with the product topology equals $\mathbb{R}^2$ with th
 ### Counterexample
 
 For infinite products the box topology is strictly finer. In $\mathbb{R}^{\mathbb{N}}$ with the box topology, let $U = \prod_n (-1/n,\,1/n)$. This is open in the box topology and contains 0, but it contains no product of the form $\prod U_n$ with $U_n = \mathbb{R}$ for all but finitely many $n$, because that product is all of $\mathbb{R}$ in the remaining coordinates. So $U$ is not a product-topology neighbourhood of 0; the two topologies differ, and only the product topology makes the diagonal $x \mapsto (x,x,\dots)$ continuous into an infinite product of copies of $\mathbb{R}$ with the usual structure.
+
+### Common mistake
+
+A common mistake when working with Product topology is to skip the step "Pick opens in each factor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and provides the foundation for Topological manifolds and Tychonoff's theorem.

@@ -41,3 +41,11 @@ Each polynomial kernel $(\gamma x\cdot y)^m/m!$ is positive semidefinite, and a 
 ### Common mistake
 
 choosing $\gamma$ before standardising the features; the effective length scale is then in the units of whichever feature has the largest variance.
+
+## Definition
+
+A length scale sets how quickly similarity decays, and the kernel is positive definite for every positive scale.
+
+## Related concepts
+
+This lesson builds on The kernel trick and applies them to Radial basis function kernels.

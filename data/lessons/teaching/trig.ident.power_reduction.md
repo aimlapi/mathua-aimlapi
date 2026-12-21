@@ -39,3 +39,11 @@ Rewrite $\sin^4\theta$ as a sum of cosines.
 ### Counterexample
 
 Reduction is not the same as replacing the function by its average, and a wrong constant shifts every integral. The average of $\sin^2$ is $1/2$, which the formula gives as the constant term, but $\sin^2\theta$ itself oscillates between 0 and 1; using $1/2$ as an identity is false at $\theta = \pi/2$, where the sine squared is 1.
+
+### Common mistake
+
+A common mistake when working with Power-reduction formulas is to skip the step "Start from the cosine of the double angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The double-angle formula and Pythagorean identity sin²θ + cos²θ = 1 and provides the foundation for Integrals of powers of sine and cosine.

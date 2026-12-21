@@ -2,6 +2,8 @@
 
 A Lyapunov exponent measures the exponential rate at which nearby trajectories separate. The largest exponent decides whether a trajectory is stable, neutral, or chaotic.
 
+This lesson develops Lyapunov exponents in differential equations. It brings together Definition, The largest exponent and The spectrum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The exponent is the limit of the logarithm of the separation divided by time. A positive value means the separation grows exponentially, a zero value means it grows subexponentially, and a negative value means it shrinks.
@@ -41,3 +43,7 @@ The logistic map $x\mapsto4x(1-x)$ at $x_0=1/3$ has the closed form $x_n=\sin^2(
 ### Common mistake
 
 Reading a positive exponent as chaos for every initial condition. At the fixed point $x=1/4$ the exponent is $\log|f'(1/4)|=\log2$ as well, but the orbit is periodic; exponents are orbit-dependent.
+
+## Related concepts
+
+This lesson builds on Lyapunov functions and Linearisation at a fixed point and applies them to Lyapunov exponents.

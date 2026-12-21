@@ -2,6 +2,8 @@
 
 The isometries of a figure form a group under composition. The group records which symmetries can be undone and combined.
 
+This lesson develops Transformation groups in geometry. It brings together Closure, Inverses and The dihedral count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Closure
 
 Composing two isometries gives another isometry, so the set is closed under composition.
@@ -31,3 +33,15 @@ Composition of distance-preserving bijections is again one, the identity preserv
 ## Worked example
 
 Find the symmetry group order of a square. **Step 1.** Four rotations including the identity. **Step 2.** Four reflections. **Step 3.** Total 8. **Answer.** The dihedral group of order 8. **Check.** The composition of two reflections at 45° gives a rotation, so the set is closed, as a group requires.
+
+## Definition
+
+Composing two isometries gives another isometry, so the set is closed under composition.
+
+### Common mistake
+
+A common mistake when working with Transformation groups is to skip the step "Compose two maps" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Composition of transformations and applies them to Transformation groups.

@@ -39,3 +39,7 @@ Roll a fair die, so $\Omega=\{1,\dots,6\}$ and $P(\{k\})=1/6$.
 ### Common mistake
 
 adding probabilities of overlapping events. For $\{2,4\}$ and $\{4,6\}$ the sum $1/3+1/3=2/3$ double counts the outcome 4, and the union has probability $5/6$ because it contains the five outcomes 2,4,5,6 and the shared value 4 counts once.
+
+## Related concepts
+
+This lesson builds on Sample space: list all possible outcomes and provides the foundation for Continuity of probability and Sigma-algebras and events.

@@ -2,6 +2,8 @@
 
 The discrete Fourier transform writes a finite signal as a sum of complex exponentials. Each coefficient measures one frequency.
 
+This lesson develops The discrete Fourier transform in numerical analysis. It brings together The transform, Special coefficients and Computational cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The transform
 
 For a length-\(N\) signal, \(X_k=\sum_{n=0}^{N-1}x_n e^{-2\pi i kn/N}\). The index \(k\) labels the frequency.
@@ -47,3 +49,11 @@ Let $\omega=e^{-2\pi i/N}$ and $F_{kn}=\omega^{kn}$. Then $(F^{\mathsf T}F)_{mn}
 ### Common mistake
 
 using the forward formula for the inverse, which reflects the spectrum and gives $x$ reversed.
+
+## Definition
+
+The zero-frequency coefficient \(X_0\) is the sum of the samples.
+
+## Related concepts
+
+This lesson builds on The fast Fourier transform and applies them to The discrete Fourier transform.

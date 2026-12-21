@@ -75,14 +75,14 @@ For these values of the parameter, the discriminant is positive and the quadrati
 
 the discriminant is negative, and the equation no longer has real roots. Instead, it produces a pair of complex conjugate solutions. The following table summarises the [sign analysis](<../sign-analysis-in-inequalities/>) of the expressions \(k - 2\), \(k + 2\), and their product, highlighting how the sign changes across the three intervals determined by the critical points \(k = -2\) and (k = 2).
 
-| | \[-2 \]| \[2 \]  
----|---|---|---  
-\( k - 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( k + 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\( (k - 2)(k + 2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-  
+| | \[-2 \]| \[2 \]
+---|---|---|---
+\( k - 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( k + 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\( (k - 2)(k + 2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
 
-Whenever the roots turn out to be real, it is useful to have an explicit expression for them.  
+
+Whenever the roots turn out to be real, it is useful to have an explicit expression for them.
 By applying the quadratic formula to this particular family, the two real solutions can be written in closed form as
 
 \[x = \frac{-k \pm \sqrt{k^{2} - 4}}{2} \]
@@ -180,12 +180,12 @@ The quadratic [polynomial](<../polynomials/>) on the left factors as
 
 The critical points are therefore (a = -1) and (a = 2). To determine where the expression is negative, we analyse the signs of the two factors.
 
-| | \[-1\]| \[2\]  
----|---|---|---  
-\( a - 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( a + 1 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\( (a - 2)(a + 1) < 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-  
+| | \[-1\]| \[2\]
+---|---|---|---
+\( a - 2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( a + 1 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\( (a - 2)(a + 1) < 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+
 
 The sign chart shows that \((a - 2)(a + 1) < 0\) when the parameter lies between the two roots:
 
@@ -214,3 +214,7 @@ Vieta holds for every quadratic by expanding $(x-r_1)(x-r_2)$, so real roots req
 ### Common mistake
 
 imposing $\Delta>0$ for a repeated root, which actually demands $\Delta=0$.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and applies them to Quadratic equations with parameters.

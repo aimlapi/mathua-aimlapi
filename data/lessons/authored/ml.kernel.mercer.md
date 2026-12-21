@@ -2,6 +2,8 @@
 
 Mercer's theorem turns a continuous positive semidefinite kernel into an inner product in a feature space. The eigenfunctions of the integral operator supply the coordinates.
 
+This lesson develops Mercer's theorem in machine learning. It brings together The integral operator, The expansion and The consequence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The integral operator
 
 The kernel defines an operator that maps a function to a weighted integral against the kernel. Positive semidefiniteness makes its eigenvalues non-negative.
@@ -41,3 +43,11 @@ If the expansion holds with nonnegative coefficients, the quadratic form is $\su
 ### Common mistake
 
 using a kernel that is not positive semidefinite, such as a distance; the Gram matrix then has negative eigenvalues and the "feature space" has imaginary coordinates.
+
+## Definition
+
+Every valid kernel is an inner product in some space.
+
+## Related concepts
+
+This lesson builds on Gram matrices and provides the foundation for Reproducing kernel Hilbert spaces.

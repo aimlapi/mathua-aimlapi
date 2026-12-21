@@ -37,3 +37,19 @@ AA fixes the third angle, so the triangles share shape and differ only by scale.
 ## Worked example
 
 Are triangles with sides 4, 6, 8 and 6, 9, 12 similar? **Step 1.** Ratios 6/4 = 1.5, 9/6 = 1.5, 12/8 = 1.5. **Step 2.** All three ratios agree. **Step 3.** SSS gives similarity. **Answer.** Yes, similar with ratio 1.5. **Check.** The areas are in ratio 2.25, as the square of the side ratio requires.
+
+## Definition
+
+What Similarity Requires is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Similarity criteria is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Similar figures and scale factors and Triangle angle sum is 180 degrees and applies them to Similarity criteria.

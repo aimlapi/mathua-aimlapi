@@ -1,5 +1,7 @@
 # Lagrange multipliers
 
+This lesson develops Lagrange multipliers in calc3. It brings together Gradients in line, The method and Why the tangency condition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Gradients in line
 
 At an extremum of \(f\) subject to a constraint \(g = c\), the two gradients are parallel:
@@ -46,3 +48,11 @@ Maximise $f(x,y)=xy$ subject to $x+y=10$, $x,y>0$.
 ### Common mistake
 
 Solving $\nabla f=0$ and then checking the constraint. Here $\nabla f=(y,x)$ vanishes at the origin, which is not on the constraint at all; the multiplier condition is what couples the two.
+
+## Definition
+
+At an extremum of \(f\) subject to a constraint \(g = c\), the two gradients are parallel:.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and Optimization problems and provides the foundation for Lagrange multipliers with two constraints, The Euler-Lagrange equation, The Lagrange dual function and Equality-constrained optimization.

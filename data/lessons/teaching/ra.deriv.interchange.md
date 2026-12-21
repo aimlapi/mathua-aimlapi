@@ -39,3 +39,11 @@ Compute $F(x) = \int_0^{\infty} e^{-xt}\,dt$ for $x > 0$ and differentiate.
 ### Counterexample
 
 Without domination the interchange can fail. Consider $f(x,t) = \frac{x}{x^2 + t^2}$ on $t \in [0,1]$ and near $x = 0$. Formally $\int_0^1 \frac{\partial f}{\partial x}dt$ evaluates to $\frac{1}{1+x^2}$ by direct differentiation of $\arctan(1/x)$, while $F(x) = \arctan(1/x)$ has derivative $-\frac{1}{1+x^2}$ for $x \ne 0$; the sign discrepancy shows the derivative integral does not equal $F'$ when a dominating function fails to exist as $t \to 0$.
+
+### Common mistake
+
+A common mistake when working with Interchange of limits is to skip the step "Identify the two operations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform convergence and applies them to Interchange of limits.

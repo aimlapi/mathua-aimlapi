@@ -1,3 +1,5 @@
+This lesson develops Implicit differentiation in calc1. It brings together 3.8 Implicit Differentiation, Implicit Differentiation and Problem-Solving Strategy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 3.8 Implicit Differentiation
 
 ### Learning Objectives
@@ -256,3 +258,11 @@ The common mistake is to differentiate \(y\) as a constant. For
 \(x^{2}+y^{2}=25\), differentiating gives \(2x+2y\,y'=0\), not \(2x+2y=0\),
 because \(y\) depends on \(x\). Hence \(y'=-x/y\). The second derivative needs
 another differentiation of that formula, with \(y'\) substituted again.
+
+## Definition
+
+In most discussions of math, if the dependent variable $y$ is a function of the independent variable $x,$ we express *y* in terms of $x.$ If this is the case, we say that $y$ is an explicit function of $x.$ For example, when we write the equation $y = x^{2} + 1,$ we are defining *y* explicitly in terms of $x.$ On the other hand, if the relationship between the function $y$ and the variable $x$ is expressed by an equation where $y$ is not expressed entirely in terms of $x,$.
+
+## Related concepts
+
+This lesson builds on Chain rule and Variables on both sides of an equation and provides the foundation for Related rates, Logarithmic differentiation, Second derivatives of implicit functions and The implicit function theorem.

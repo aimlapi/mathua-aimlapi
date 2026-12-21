@@ -49,3 +49,11 @@ The graph of \(f'\) is the parabola \(f'(x)=(x-1)(x-3)=x^2-4x+3\). It is positiv
 ### Common mistake
 
 The graph being read is the graph of \(f'\), not of \(f\). A positive height of \(f'\) means \(f\) is rising, not that \(f\) is positive. Another error is to call every zero of \(f'\) an extremum: without a sign change, as with \(f'(x)=x^2\) at 0, the function merely flattens.
+
+## Definition
+
+The derivative at a point is the slope of the tangent line there.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and Critical points and the first derivative test and applies them to Reading derivatives from a graph.

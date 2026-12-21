@@ -39,3 +39,11 @@ Solve $\sin\theta = 1/2$ for all real $\theta$.
 ### Counterexample
 
 Dropping the period or using $\pi$ instead of $2\pi$ loses solutions. Reporting only $\theta = \pi/6$ for $\sin\theta = 1/2$ misses $5\pi/6$ and every later repetition, and reporting $\theta = \pi/6 + k\pi$ includes $\theta = 7\pi/6$, where the sine is $-1/2$, so the answer is wrong in both directions.
+
+### Common mistake
+
+A common mistake when working with Periodicity of trigonometric functions is to skip the step "Name the smallest repeating angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Amplitude, period, and phase shift and Radians and degrees conversion and applies them to Periodicity of trigonometric functions.

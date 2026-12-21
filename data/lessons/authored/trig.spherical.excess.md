@@ -2,6 +2,8 @@
 
 Spherical excess measures how far the angles of a spherical triangle exceed 180 degrees.
 
+This lesson develops Spherical excess and area in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Spherical excess measures how far the angles of a spherical triangle exceed 180 degrees. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ A spherical triangle has angles $70^\circ$, $80^\circ$ and $90^\circ$ on a spher
 ### Counterexample
 
 The excess is not the difference from $180^\circ$ in degrees applied directly to the area formula, and mixing units corrupts the result. Using $E = 60$ instead of $60\pi/180$ gives an area 60 times too large. The formula requires radians, because the lune area $2AR^2$ uses the angle in radians.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Spherical excess and area is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The spherical law of cosines and provides the foundation for Area of a spherical polygon.

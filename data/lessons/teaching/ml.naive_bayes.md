@@ -1,5 +1,7 @@
 # Naive Bayes classifiers
 
+This lesson develops Naive Bayes classifiers in machine learning. It brings together Conditional independence, Estimation and smoothing and Parameter counts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conditional independence
 
 A naive Bayes classifier applies Bayes' rule to the class label and assumes that the features are conditionally independent given the class. The joint likelihood of a feature vector factors into one term per feature.
@@ -41,3 +43,11 @@ Bayes' rule gives $P(y\mid x)=P(y)P(x\mid y)/P(x)$, and the denominator does not
 ### Common mistake
 
 treating the output probability as calibrated; the independence assumption usually makes it overconfident near 0 and 1.
+
+## Definition
+
+A naive Bayes classifier applies Bayes' rule to the class label and assumes that the features are conditionally independent given the class.
+
+## Related concepts
+
+This lesson builds on Conditional probability of an event and Logistic regression and applies them to Naive Bayes classifiers.

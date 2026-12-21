@@ -1,3 +1,5 @@
+This lesson develops Linear Diophantine equations in number theory. It brings together Subsection Divisibility, Subsection Solving Congruences and Subsection Solving Linear Diophantine Equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 5.2 Introduction to Number Theory
 
 We have used the natural numbers to solve problems. This was the right set of numbers to work with in discrete mathematics because we always dealt with a whole number of things. The natural numbers have been a tool. Let’s take a moment now to inspect that tool. What mathematical discoveries can we make _about_ the natural numbers themselves?
@@ -10,8 +12,8 @@ What sorts of questions belong to the realm of number theory? Here is a motivati
 
 
 > Which amounts of postage can be made exactly using just 5-cent and 8-cent stamps?
-> 
-> 
+>
+>
 
 We were able to prove that _any_ amount greater than 27 cents could be made. You might wonder what would happen if we changed the denomination of the stamps. What if we instead had 4- and 9-cent stamps? Would there be some amount after which all amounts would be possible? Well, again, we could replace two 4-cent stamps with a 9-cent stamp, or three 9-cent stamps with seven 4-cent stamps. In each case we can create one more cent of postage. Using this as the inductive case would allow us to prove that any amount of postage greater than 23 cents can be made.
 
@@ -37,7 +39,7 @@ If given numbers \(a\) and \(b\text{,}\) it is possible that \(a \div b\) gives 
 
 Given integers \(m\) and \(n\text{,}\) we say “\(m\) divides \(n\)” and write
 
-\begin{equation*} m \mid n \end{equation*} 
+\begin{equation*} m \mid n \end{equation*}
 
 provided \(n \div m\) is an integer. Thus the following assertions mean the same thing:
 
@@ -99,22 +101,22 @@ While we don’t really know how to divide, we do know how to multiply. We might
 
 For example, let’s try this to decide whether \(1642 \mid 136299\text{.}\) Start finding multiples of 1642:
 
-\begin{equation*} 1642 \cdot 2 = 3284 \qquad 1642 \cdot 3 = 4926 \qquad 1642\cdot 4 = 6568 \qquad \cdots\text{.} \end{equation*} 
+\begin{equation*} 1642 \cdot 2 = 3284 \qquad 1642 \cdot 3 = 4926 \qquad 1642\cdot 4 = 6568 \qquad \cdots\text{.} \end{equation*}
 
 
 All of these are well less than 136299. I suppose we can jump ahead a bit:
 
-\begin{equation*} 1642 \cdot 50 = 82100 \qquad 1642 \cdot 80 = 131360 \qquad 1642 \cdot 85 = 139570\text{.} \end{equation*} 
+\begin{equation*} 1642 \cdot 50 = 82100 \qquad 1642 \cdot 80 = 131360 \qquad 1642 \cdot 85 = 139570\text{.} \end{equation*}
 
 
 Ah, so we need to look somewhere between 80 and 85. Try 83:
 
-\begin{equation*} 1642 \cdot 83 = 136286\text{.} \end{equation*} 
+\begin{equation*} 1642 \cdot 83 = 136286\text{.} \end{equation*}
 
 
 Is this the best we can do? How far are we from our desired 136299? If we subtract, we get \(136299 - 136286 = 13\text{.}\) So we know we cannot go up to 84, that will be too much. In other words, we have found that
 
-\begin{equation*} 136299 = 83 \cdot 1642 + 13\text{.} \end{equation*} 
+\begin{equation*} 136299 = 83 \cdot 1642 + 13\text{.} \end{equation*}
 
 
 Since \(13 \lt 1642\text{,}\) we can now safely say that \(1642 \nmid 136299\text{.}\)
@@ -127,7 +129,7 @@ It turns out that the process we went through above can be repeated for any pair
 
 Given any two integers \(a\) and \(b\text{,}\) we can always find an integer \(q\) such that
 
-\begin{equation*} a = qb + r \end{equation*} 
+\begin{equation*} a = qb + r \end{equation*}
 
 where \(r\) is an integer satisfying \(0 \le r \lt |b|\)
 
@@ -148,11 +150,11 @@ Describe the remainder classes modulo \(5\text{.}\)
 
 
 
-Note that in the example above, _every_ integer is in exactly one remainder class. The technical way to say this is that the remainder classes modulo \(b\) form a partition of the integers. 1 
+Note that in the example above, _every_ integer is in exactly one remainder class. The technical way to say this is that the remainder classes modulo \(b\) form a partition of the integers. 1
 
 It is possible to develop a mathematical theory of partitions, prove statements about all partitions in general and then apply those observations to our case here.
 
-The most important fact about partitions, is that it is possible to define an equivalence relation from a partition: this is a relationship between pairs of numbers which acts in all the important ways like the “equals” relationship. 2 
+The most important fact about partitions, is that it is possible to define an equivalence relation from a partition: this is a relationship between pairs of numbers which acts in all the important ways like the “equals” relationship. 2
 
 Again, there is a mathematical theory of equivalence relations which applies in many more instances than the one we look at here.
 
@@ -165,18 +167,18 @@ It matters what the divisor is: 8 and 23 are the same up to division by \(5\text
 
 With all this in mind, let’s introduce some notation. We want to say that 8 and 23 are basically the same, even though they are not equal. It would be wrong to say \(8 = 23\text{.}\) Instead, we write \(8 \equiv 23\text{.}\) But this is not always true. It works if we are thinking division by 5, so we need to denote that somehow. What we will actually write is this:
 
-\begin{equation*} 8 \equiv 23 \pmod{5} \end{equation*} 
+\begin{equation*} 8 \equiv 23 \pmod{5} \end{equation*}
 
 which is read, “8 is congruent to 23 modulo 5” (or just “mod 5”). Of course then we could observe that
 
-\begin{equation*} 8 \not\equiv 23 \pmod{7}\text{.} \end{equation*} 
+\begin{equation*} 8 \not\equiv 23 \pmod{7}\text{.} \end{equation*}
 
 
 #### Congruence Modulo \(n\).
 
 We say \(a\) is congruent to \(b\) modulo \(n\), and write,
 
-\begin{equation*} a \equiv b \pmod{n} \end{equation*} 
+\begin{equation*} a \equiv b \pmod{n} \end{equation*}
 
 provided \(a\) and \(b\) have the same remainder when divided by \(n\text{.}\) In other words, provided \(a\) and \(b\) belong to the same remainder class modulo \(n\text{.}\)
 
@@ -187,12 +189,12 @@ Many books define congruence modulo \(n\) slightly differently. They say that \(
 
 To see why, consider two numbers \(a\) and \(b\) which are congruent modulo \(n\text{.}\) Then \(a\) and \(b\) have the same remainder when divided by \(n\text{.}\) We have
 
-\begin{equation*} a = q_1 n + r \qquad\qquad b = q_2 n + r\text{.} \end{equation*} 
+\begin{equation*} a = q_1 n + r \qquad\qquad b = q_2 n + r\text{.} \end{equation*}
 
 
 Here the two \(r\)’s really are the same. Consider what we get when we take the difference of \(a\) and \(b\text{:}\)
 
-\begin{equation*} a-b = q_1n + r - (q_2n + r) = q_1n - q_2 n = (q_1-q_2)n\text{.} \end{equation*} 
+\begin{equation*} a-b = q_1n + r - (q_2n + r) = q_1n - q_2 n = (q_1-q_2)n\text{.} \end{equation*}
 
 
 So \(a-b\) is a multiple of \(n\text{,}\) or equivalently, \(n \mid a-b\text{.}\)
@@ -208,7 +210,7 @@ Thus we have:
 
 For any integers \(a\text{,}\) \(b\text{,}\) and \(n\text{,}\) we have
 
-\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad n \mid (a-b)\text{.} \end{equation*} 
+\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad n \mid (a-b)\text{.} \end{equation*}
 
 
 
@@ -219,7 +221,7 @@ It will also be useful to switch back and forth between congruences and regular 
 
 For any integers \(a\text{,}\) \(b\text{,}\) and \(n\text{,}\) we have
 
-\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad a = b + kn \mbox{ for some integer } k \text{.} \end{equation*} 
+\begin{equation*} a \equiv b \pmod{n} \qquad \text{ if and only if } \qquad a = b + kn \mbox{ for some integer } k \text{.} \end{equation*}
 
 
 
@@ -276,8 +278,8 @@ The above facts might be written a little strangely, but the idea is simple. If 
 
 
 > If \(a \equiv b \pmod{n}\) then \(a+c \equiv b+c \pmod{n}\text{.}\)
-> 
-> 
+>
+>
 
 Of course this is true as well, it is the special case where \(c = d\text{.}\) But what we have works in more generality. Think of congruence as being “basically equal.” If we have two numbers which are basically equal, and we add basically the same thing to both sides, the result will be basically equal.
 
@@ -289,14 +291,14 @@ This seems reasonable. Is it really true? Let’s prove the first fact:
 
 Suppose \(a \equiv b \pmod{n}\) and \(c \equiv d \pmod{n}\text{.}\) That means \(a = b + kn\) and \(c = d + jn\) for integers \(k\) and \(j\text{.}\) Add these equations:
 
-\begin{equation*} a+c = b+d + kn + jn\text{.} \end{equation*} 
+\begin{equation*} a+c = b+d + kn + jn\text{.} \end{equation*}
 
 
 But \(kn + jn = (k+j)n\text{,}\) which is just a multiple of \(n\text{.}\) So \(a+c = b+d + (j+k)n\text{,}\) or in other words, \(a+c \equiv b+d \pmod{n}\)
 
 
 
-The other two facts can be proved in a similar way. 
+The other two facts can be proved in a similar way.
 
 
 One of the important consequences of these facts about congruences, is that we can basically replace any number in a congruence with any other number it is congruent to. Here are some examples to see how (and why) that works:
@@ -308,7 +310,7 @@ Find the remainder of 3491 divided by \(9\text{.}\)
 
 
 
-The above example should convince you that the well known divisibility test for 9 is true: the sum of the digits of a number is divisible by 9 if and only if the original number is divisible by 9. In fact, we now know something more: any number is congruent to the sum of its digits, modulo 9. 3 
+The above example should convince you that the well known divisibility test for 9 is true: the sum of the digits of a number is divisible by 9 if and only if the original number is divisible by 9. In fact, we now know something more: any number is congruent to the sum of its digits, modulo 9. 3
 
 This works for 3 as well, but definitely not for any modulus in general.
 
@@ -327,12 +329,12 @@ In the above example, we are using the fact that if \(a \equiv b \pmod n\text{,}
 
 So far we have seen how to add, subtract and multiply with congruences. What about division? There is a reason we have waited to discuss it. It turns out that we cannot simply divide. In other words, even if \(ad \equiv bd \pmod n\text{,}\) we do not know that \(a \equiv b \pmod n\text{.}\) Consider, for example:
 
-\begin{equation*} 18 \equiv 42 \pmod 8\text{.} \end{equation*} 
+\begin{equation*} 18 \equiv 42 \pmod 8\text{.} \end{equation*}
 
 
 This is true. Now 18 and 42 are both divisible by 6. However,
 
-\begin{equation*} 3 \not\equiv 7 \pmod 8\text{.} \end{equation*} 
+\begin{equation*} 3 \not\equiv 7 \pmod 8\text{.} \end{equation*}
 
 
 While this doesn’t work, note that \(3 \equiv 7 \pmod 4\text{.}\) We cannot divide 8 by 6, but we can divide 8 by the greatest common factor of 8 and \(6\text{.}\) Will this always happen?
@@ -364,7 +366,7 @@ Simplify the following congruences using division: (a) \(24 \equiv 39 \pmod 5\) 
 
 Now that we have some algebraic rules to govern congruence relations, we can attempt to solve for an unknown in a congruence. For example, is there a value of \(x\) that satisfies,
 
-\begin{equation*} 3x + 2 \equiv 4 \pmod{5}\text{,} \end{equation*} 
+\begin{equation*} 3x + 2 \equiv 4 \pmod{5}\text{,} \end{equation*}
 
 and if so, what is it?
 
@@ -377,17 +379,17 @@ So in this example, simply compute \(3x + 2\) for values of \(x \in \\{0,1,2,3,4
 
 Let’s also see how you could solve this using our rules for the algebra of congruences. Such an approach would be much simpler than the trial and error tactic if the modulus was larger. First, we know we can subtract 2 from both sides:
 
-\begin{equation*} 3x \equiv 2 \pmod{5}\text{.} \end{equation*} 
+\begin{equation*} 3x \equiv 2 \pmod{5}\text{.} \end{equation*}
 
 
 Then to divide both sides by 3, we first add 0 to both sides. Of course, on the right-hand side, we want that 0 to be a 10 (yes, 10 really is 0 since they are congruent modulo 5). This gives,
 
-\begin{equation*} 3x \equiv 12 \pmod{5}\text{.} \end{equation*} 
+\begin{equation*} 3x \equiv 12 \pmod{5}\text{.} \end{equation*}
 
 
 Now divide both sides by 3. Since \(\gcd(3,5) = 1\text{,}\) we do not need to change the modulus:
 
-\begin{equation*} x \equiv 4 \pmod{5}\text{.} \end{equation*} 
+\begin{equation*} x \equiv 4 \pmod{5}\text{.} \end{equation*}
 
 
 Notice that this in fact gives the _general solution_ : not only can \(x = 4\text{,}\) but \(x\) can be any number which is congruent to 4. We can leave it like this, or write “\(x = 4 + 5k\) for any integer \(k\text{.}\)”
@@ -411,19 +413,19 @@ Solve the following congruences for \(x\text{.}\)
 
 The last congruence above illustrates the way in which congruences might not have solutions. We could have seen this immediately in fact. Look at the original congruence:
 
-\begin{equation*} 20x \equiv 23 \pmod{14}\text{.} \end{equation*} 
+\begin{equation*} 20x \equiv 23 \pmod{14}\text{.} \end{equation*}
 
 
 If we write this as an equation, we get
 
-\begin{equation*} 20x = 23 + 14k\text{,} \end{equation*} 
+\begin{equation*} 20x = 23 + 14k\text{,} \end{equation*}
 
 or equivalently \(20x - 14k = 23\text{.}\) We can easily see there will be no solution to this equation in integers. The left-hand side will always be even, but the right-hand side is odd. A similar problem would occur if the right-hand side was divisible by _any_ number the left-hand side was not.
 
 
 So in general, given the congruence
 
-\begin{equation*} ax \equiv b \pmod{n}\text{,} \end{equation*} 
+\begin{equation*} ax \equiv b \pmod{n}\text{,} \end{equation*}
 
 if \(a\) and \(n\) are divisible by a number which \(b\) is not divisible by, then there will be no solutions. In fact, we really only need to check one divisor of \(a\) and \(n\text{:}\) the greatest common divisor. Thus, a more compact way to say this is:
 
@@ -451,10 +453,10 @@ A solution to a Diophantine equation is a solution to the equation consisting on
 
 We have the tools we need to solve linear Diophantine equations. We will consider, as a main example, the equation
 
-\begin{equation*} 51x + 87y = 123\text{.} \end{equation*} 
+\begin{equation*} 51x + 87y = 123\text{.} \end{equation*}
 
 
-The general strategy will be to convert the equation to a congruence, then solve that congruence. 4 
+The general strategy will be to convert the equation to a congruence, then solve that congruence. 4
 
 This is certainly not the only way to proceed. A more common technique would be to apply the Euclidean algorithm. Our way can be a little faster, and is presented here primarily for variety.
 
@@ -463,22 +465,22 @@ Let’s work this particular example to see how this might go.
 
 First, check if perhaps there are no solutions because a divisor of 51 and 87 is not a divisor of \(123\text{.}\) Really, we just need to check whether \(\gcd(51, 87) \mid 123\text{.}\) This greatest common divisor is 3, and yes \(3 \mid 123\text{.}\) At this point, we might as well factor out this greatest common divisor. So instead, we will solve:
 
-\begin{equation*} 17x + 29y = 41\text{.} \end{equation*} 
+\begin{equation*} 17x + 29y = 41\text{.} \end{equation*}
 
 
 Now observe that if there are going to be solutions, then for those values of \(x\) and \(y\text{,}\) the two sides of the equation must have the same remainder as each other, no matter what we divide by. In particular, if we divide both sides by 17, we must get the same remainder. Thus we can safely write
 
-\begin{equation*} 17x + 29y \equiv 41 \pmod{17}\text{.} \end{equation*} 
+\begin{equation*} 17x + 29y \equiv 41 \pmod{17}\text{.} \end{equation*}
 
 
 We choose 17 because \(17x\) will have remainder 0. This will allow us to reduce the congruence to just one variable. We could have also moved to a congruence modulo 29, although there is usually a good reason to select the smaller choice, as this will allow us to reduce the other coefficient. In our case, we reduce the congruence as follows:
 
-\begin{equation*} \begin{aligned}17x + 29y \amp \equiv 41 \pmod{17} \\\ 0x + 12y \amp \equiv 7 \pmod{17} \\\ 12 y \amp \equiv 24 \pmod{17} \\\ y \amp \equiv 2 \pmod{17}. \end{aligned} \end{equation*} 
+\begin{equation*} \begin{aligned}17x + 29y \amp \equiv 41 \pmod{17} \\\ 0x + 12y \amp \equiv 7 \pmod{17} \\\ 12 y \amp \equiv 24 \pmod{17} \\\ y \amp \equiv 2 \pmod{17}. \end{aligned} \end{equation*}
 
 
 Now at this point we know \(y = 2 + 17k\) will work for any integer \(k\text{.}\) If we haven’t made a mistake, we should be able to plug this back into our original Diophantine equation to find \(x\text{:}\)
 
-\begin{equation*} \begin{aligned}17x + 29(2 + 17k) \amp = 41\\\ 17x \amp = -17 - 29\cdot 17k\\\ x \amp = -1-29k. \end{aligned} \end{equation*} 
+\begin{equation*} \begin{aligned}17x + 29(2 + 17k) \amp = 41\\\ 17x \amp = -17 - 29\cdot 17k\\\ x \amp = -1-29k. \end{aligned} \end{equation*}
 
 
 We have now found all solutions to the Diophantine equation. For each \(k\text{,}\) \(x = -1-29k\) and \(y = 2 + 17k\) will satisfy the equation. We could check this for a few cases. If \(k = 0\text{,}\) the solution is \((-1,2)\text{,}\) and yes, \(-17 + 2\cdot 29 = 41\text{.}\) If \(k = 3\text{,}\) the solution is \((-88, 53)\text{.}\) If \(k = -2\text{,}\) we get \((57, -32)\text{.}\)
@@ -493,17 +495,17 @@ To summarize this process, to solve \(ax + by = c\text{,}\) we,
 
   2. Pick the smaller of \(a\) and \(b\) (here, assume it is \(b\)), and convert to a congruence modulo \(b\text{:}\)
 
-\begin{equation*} ax + by \equiv c \pmod{b}\text{.} \end{equation*} 
+\begin{equation*} ax + by \equiv c \pmod{b}\text{.} \end{equation*}
 
 This will reduce to a congruence with one variable, \(x\text{:}\)
 
-\begin{equation*} ax \equiv c \pmod{b}\text{.} \end{equation*} 
+\begin{equation*} ax \equiv c \pmod{b}\text{.} \end{equation*}
 
 
 
   3. Solve the congruence as we did in the previous section. Write your solution as an equation, such as,
 
-\begin{equation*} x = n + kb\text{.} \end{equation*} 
+\begin{equation*} x = n + kb\text{.} \end{equation*}
 
 
 
@@ -527,21 +529,21 @@ How can you make $6.37 using just 5-cent and 8-cent stamps? What is the smallest
 
 Using this method, as long as you can solve linear congruences in one variable, you can solve linear Diophantine equations of two variables. There are times though that solving the linear congruence is a lot of work. For example, suppose you need to solve,
 
-\begin{equation*} 13x \equiv 6 \pmod{51}\text{.} \end{equation*} 
+\begin{equation*} 13x \equiv 6 \pmod{51}\text{.} \end{equation*}
 
 
 You _could_ keep adding 51 to the right side until you get a multiple of 13: You would get 57, 108, 159, 210, 261, 312, and 312 is the first of these that is divisible by 13. This works, but is really too much work. Instead we could convert _back_ to a Diophantine equation:
 
-\begin{equation*} 13x = 6 + 51k\text{.} \end{equation*} 
+\begin{equation*} 13x = 6 + 51k\text{.} \end{equation*}
 
 
 Now solve _this_ like we have in this section. Write it as a congruence modulo 13:
 
-\begin{equation*} \begin{aligned}0 \amp \equiv 6 + 51k \pmod{13}\\\ -12k \amp \equiv 6 \pmod{13}\\\ 2k \amp \equiv -1 \pmod{13}\\\ 2k \amp \equiv 12 \pmod{13}\\\ k \amp \equiv 6 \pmod{13}. \end{aligned} \end{equation*} 
+\begin{equation*} \begin{aligned}0 \amp \equiv 6 + 51k \pmod{13}\\\ -12k \amp \equiv 6 \pmod{13}\\\ 2k \amp \equiv -1 \pmod{13}\\\ 2k \amp \equiv 12 \pmod{13}\\\ k \amp \equiv 6 \pmod{13}. \end{aligned} \end{equation*}
 
 so \(k = 6 + 13j\text{.}\) Now go back and figure out \(x\text{:}\)
 
-\begin{equation*} \begin{aligned}13x \amp = 6 + 51(6+13j)\\\ x \amp = 24 + 51j. \end{aligned} \end{equation*} 
+\begin{equation*} \begin{aligned}13x \amp = 6 + 51(6+13j)\\\ x \amp = 24 + 51j. \end{aligned} \end{equation*}
 
 
 Of course you could do this switching back and forth between congruences and Diophantine equations as many times as you like. If you _only_ used this technique, you would essentially replicate the Euclidean algorithm, a more standard way to solve Diophantine equations.
@@ -571,3 +573,11 @@ so $t=1$ returns $(x,y)=(-3,-2)$ and $t=\tfrac12$ returns $\left(\tfrac{3}{?}\ri
 ### Common mistake
 
 Assuming the Hasse principle for every Diophantine equation. It is a theorem for quadratic forms and false already for cubics, so a local-global argument proves nothing unless the degree or the geometry is known.
+
+## Definition
+
+This is the main question of number theory: a huge, ancient, complex, and above all, beautiful branch of mathematics.
+
+## Related concepts
+
+This lesson builds on Euclidean algorithm for GCD and Variables on both sides of an equation and applies them to Linear Diophantine equations.

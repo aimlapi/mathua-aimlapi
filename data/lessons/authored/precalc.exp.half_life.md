@@ -2,6 +2,8 @@
 
 Half-life is the time a decaying quantity needs to fall to half its current size. The model is exponential with a base of one half per half-life.
 
+This lesson develops Half-life in precalculus. It brings together The model, Solving for time and Remaining fraction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The model
 
 After t time units the amount is the initial amount times one half raised to t over the half-life.
@@ -45,3 +47,11 @@ Carbon-14 has a half-life of 5730 years. A sample retains 25% of its original ca
 ### Common mistake
 
 Solving $0.25=1-kt$ and concluding $t=0.75T$. Decay is multiplicative, not a subtraction: 25% remaining is two halvings, not three quarters of one half-life.
+
+## Definition
+
+Half-life is the time a decaying quantity needs to fall to half its current size.
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and applies them to Half-life.

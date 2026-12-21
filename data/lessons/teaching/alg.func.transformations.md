@@ -31,3 +31,7 @@ For $y=a\\,f\\bigl(b(x-h)\\bigr)+k$, the graph of $f$ is stretched vertically by
 ### Common mistake
 
 Reading the shift from $2x-6$ as 6 instead of factoring $2(x-3)$ and using 3.
+
+## Related concepts
+
+This lesson builds on Analyzing graphs of functions and applies them to Transformations of graphs.

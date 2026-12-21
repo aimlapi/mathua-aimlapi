@@ -39,3 +39,11 @@ Differentiate $F(x) = \sin(x^2 + 1)$.
 ### Counterexample
 
 The inner derivative must exist, and when it does not the composition can still be differentiable, so the theorem cannot be read backwards. Take $g(x) = |x|$ and $f(y) = y^2$ at $a = 0$. Then $g$ is not differentiable at 0, yet $f(g(x)) = x^2$ is differentiable with derivative 0. The chain rule is a sufficient condition, and its failure at a point does not by itself preclude differentiability of the composite.
+
+### Common mistake
+
+A common mistake when working with The chain rule is to skip the step "Write the composition as two links" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain rule and provides the foundation for The inverse function theorem in one variable.

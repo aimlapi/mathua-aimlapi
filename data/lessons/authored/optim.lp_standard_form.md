@@ -37,3 +37,11 @@ Every linear program can be written with a minimisation objective, equality cons
 ### Common mistake
 
 Leaving a surplus variable with a negative coefficient and treating it as a slack. A surplus is subtracted, so it does not give a starting basis and the artificial variable is still needed.
+
+## Definition
+
+The rewrite is mechanical, and it is what lets one solver accept every model.
+
+## Related concepts
+
+This lesson builds on Linear programming in two variables and Feasible and infeasible sets and provides the foundation for Basic feasible solutions, The dual linear program, Integer programming and The transportation problem.

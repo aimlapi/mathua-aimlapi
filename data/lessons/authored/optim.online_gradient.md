@@ -2,6 +2,8 @@
 
 Online gradient descent makes one step per arriving example and is judged by regret against the best fixed point.
 
+This lesson develops Online gradient descent in optimization. It brings together Regret, The bound and Static versus dynamic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Regret
 
 After many rounds the regret is the total loss minus the loss of the best fixed decision. A sublinear regret means the average gap vanishes.
@@ -43,3 +45,11 @@ For convex losses with bounded gradients, online gradient descent with \(\eta_t=
 ### Common mistake
 
 Comparing online regret with the best dynamic sequence. The comparator is one fixed point chosen with hindsight, and a changing comparator changes the benchmark entirely.
+
+## Definition
+
+Online gradient descent makes one step per arriving example and is judged by regret against the best fixed point.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Dual averaging.

@@ -1,5 +1,7 @@
 # Closures of Relations
 
+This lesson develops Closures of relations in discrete math. It brings together Reflexive and Symmetric Closure, Transitive Closure and Counting the Additions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reflexive and Symmetric Closure
 
 A relation on a set may lack a property that we need. The reflexive closure adds exactly the missing pairs of the form (a, a), and no others.
@@ -51,3 +53,11 @@ Let $R = \{(1,2),(2,3)\}$ on $\{1,2,3\}$.
 ### Common mistake
 
 Computing only $R\cup R^2$ and stopping, which fails on longer chains. With $R = \{(1,2),(2,3),(3,4)\}$, one composition gives $(1,3)$ and $(2,4)$ but misses $(1,4)$, which appears only in $R^3$.
+
+## Definition
+
+The symmetric closure adds the reverse of every pair that is present.
+
+## Related concepts
+
+This lesson builds on Relations, functions and partitions and Partial orders and comparability and provides the foundation for Equivalence classes and Lattices.

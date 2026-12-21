@@ -42,3 +42,7 @@ Maximise $f(x,y,z)=xyz$ subject to $x+y+z=9$ and $x=y$.
 ### Common mistake
 
 Applying a single multiplier when two constraints are active. Writing only $\nabla f=\lambda\nabla g$ here would force $yz=xz=xy=\lambda$, giving $x=y=z$, which happens to be right only because the second constraint is consistent with that point; in general the multiplier $\mu$ is needed for each independent constraint.
+
+## Related concepts
+
+This lesson builds on Lagrange multipliers and applies them to Lagrange multipliers with two constraints.

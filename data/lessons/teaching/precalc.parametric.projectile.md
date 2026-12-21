@@ -40,3 +40,7 @@ Launch at $v_0=20$ m/s, $\alpha=45^\circ$, $g=9.8$.
 ### Common mistake
 
 Using $\sin\alpha$ where the doubled angle belongs in the range formula halves the answer at $45^\circ$, where the range is largest.
+
+## Related concepts
+
+This lesson builds on Parametric equations: converting between parametric and rectangular and applies them to Projectile motion.

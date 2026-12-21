@@ -151,3 +151,7 @@ The denominator is positive and increasing in $x$ because $e^{-x}$ decreases, so
 ### Common mistake
 
 describing the range as $[0,1]$, which wrongly includes the unattained endpoints.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and provides the foundation for Logistic regression for binary outcomes.

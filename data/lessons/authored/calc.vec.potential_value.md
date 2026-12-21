@@ -1,5 +1,7 @@
 # Evaluating a potential
 
+This lesson develops Evaluating a potential in calc3. It brings together Recovering the potential, Using the initial condition and Why the constant matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Recovering the potential
 
 When a field passes the cross-partial test it is the gradient of a function, and that function is found by integrating one component and matching the other. For \((2x, 2y)\), integrating \(2x\) in \(x\) gives \(x^2\) plus a function of \(y\), and comparing the \(y\)-derivative of that with \(2y\) shows the function is \(y^2\).
@@ -43,3 +45,11 @@ Let $F=(yz,\;xz,\;xy)$ and compute a potential, then its value at $(1,2,3)$.
 ### Common mistake
 
 Adding an arbitrary function of $(y,z)$ and then forgetting to differentiate it. Each integration constant may depend only on the variables not yet integrated.
+
+## Definition
+
+When a field passes the cross-partial test it is the gradient of a function, and that function is found by integrating one component and matching the other.
+
+## Related concepts
+
+This lesson builds on Testing a field for a potential and applies them to Evaluating a potential.

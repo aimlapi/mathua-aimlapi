@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding only the two large rectangles and forgetting the corner, which loses \(4 \times 3\).
+
+## Definition
+
+The area model represents multiplication as a rectangle.
+
+## Related concepts
+
+This lesson builds on Multiplication as repeated addition and applies them to The area model of multiplication.

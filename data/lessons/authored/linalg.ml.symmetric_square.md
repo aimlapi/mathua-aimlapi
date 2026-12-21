@@ -2,6 +2,8 @@
 
 The symmetric square is the quotient of the tensor square by the relation that swaps the two factors. Its dimension counts unordered pairs of basis vectors.
 
+This lesson develops Symmetric squares in linear algebra. It brings together Basis, Quadratic forms and Symmetry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Basis
 
 A basis is indexed by unordered pairs of basis vectors, including repeated vectors. For dimension n that gives n(n+1)/2 basis elements.
@@ -45,3 +47,11 @@ Let $V=\mathbb R^2$.
 ### Common mistake
 
 Counting ordered pairs, which gives $n^2$; the symmetric square identifies $e_1e_2$ with $e_2e_1$.
+
+## Definition
+
+The symmetric square is the quotient of the tensor square by the relation that swaps the two factors.
+
+## Related concepts
+
+This lesson builds on Tensor products of vector spaces and provides the foundation for Rank of a quadratic form.

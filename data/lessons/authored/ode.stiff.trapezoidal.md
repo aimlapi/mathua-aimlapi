@@ -45,3 +45,11 @@ $y'=-200(y-\sin t)+\cos t$, exact $\sin t$ plus a fast transient, $h=0.05$, $z=-
 ### Common mistake
 
 Choosing the trapezoidal rule for a stiff problem because it is second order and A-stable. Without L-stability the answer can ring, and users often mistake the ringing for physical oscillation.
+
+## Definition
+
+It is second order and A-stable, but it is not L-stable, so it can leave a visible oscillation on a very stiff mode.
+
+## Related concepts
+
+This lesson builds on A-stability and Heun's method and applies them to The trapezoidal rule.

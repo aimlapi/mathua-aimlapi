@@ -2,6 +2,8 @@
 
 Fairness metrics compare model behaviour across groups. Different definitions cannot all hold at once when base rates differ.
 
+This lesson develops Fairness metrics in machine learning. It brings together Demographic parity, Equalised odds and The trade-off and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Demographic parity
 
 The positive rate must be equal across groups. The difference is the largest gap between those rates.
@@ -41,3 +43,11 @@ Under equalised odds the positive rate in each group is the base rate times the 
 ### Common mistake
 
 claiming a model is fair because it does not use the protected attribute; proxies in the features can reproduce the disparity.
+
+## Definition
+
+The difference is the largest gap between those rates.
+
+## Related concepts
+
+This lesson builds on The confusion matrix and applies them to Fairness metrics.

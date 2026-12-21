@@ -1,5 +1,7 @@
 # Morera's Theorem
 
+This lesson develops Morera's theorem in complex numbers. It brings together The converse of Cauchy, Triangles and analyticity and Using Morera and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The converse of Cauchy
 
 Morera's theorem is the converse of Cauchy's theorem. If a function is continuous on a domain and its integral over every triangle inside the domain is zero, then the function is analytic. Cauchy's theorem says analytic functions have this property; Morera says the property characterizes them.
@@ -56,3 +58,11 @@ $$\oint_{|z|=1}\bar z\,dz = \int_0^{2\pi} e^{-i\theta}\, i e^{i\theta}\,d\theta 
 ### Common mistake
 
 Reading Morera as "continuous plus zero integral around circles implies analytic". The hypothesis is about triangles, and it must hold for every triangle in the domain. A single family of curves is not enough.
+
+## Definition
+
+Morera's theorem is the converse of Cauchy's theorem.
+
+## Related concepts
+
+This lesson builds on Cauchy-Goursat theorem and Analytic functions and applies them to Morera's theorem.

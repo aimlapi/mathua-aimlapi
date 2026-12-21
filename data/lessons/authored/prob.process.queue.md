@@ -70,3 +70,11 @@ P(N\ge3)=\rho^{3}=\frac{8}{27}\approx0.2963.
 ### Common mistake
 
 Traffic intensity below one makes the queue stable, but it does not by itself give a finite mean waiting time for every service-time distribution. Stability of the number in the system and finiteness of the mean sojourn time are separate facts, and heavy-tailed service times can leave the mean waiting time infinite even when \(\rho<1\).
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on The Poisson process and Markov chains and applies them to Queueing processes.

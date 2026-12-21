@@ -2,6 +2,8 @@
 
 Newton's method for a system solves a linear model at each iterate and updates by its solution. The Jacobian replaces the scalar derivative.
 
+This lesson develops Newton's method for systems in numerical analysis. It brings together The step, Local convergence and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The step
 
 Solve \(J(x_k)s_k=-F(x_k)\), then set \(x_{k+1}=x_k+s_k\). The Jacobian is \(n\times n\) and changes at every step.
@@ -43,3 +45,11 @@ Expand $F(x^*)=F(x_k)+J(x_k)(x^*-x_k)+O(\|x^*-x_k\|^2)$ and substitute the updat
 ### Common mistake
 
 forming the Jacobian but forgetting the minus sign, which moves away from the root and diverges.
+
+## Definition
+
+The Jacobian is \(n\times n\) and changes at every step.
+
+## Related concepts
+
+This lesson builds on Newton's method and provides the foundation for Jacobian assembly, Broyden's method, Residual norms and Quadratic convergence.

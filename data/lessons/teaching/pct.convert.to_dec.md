@@ -549,3 +549,7 @@ Convert 7.5% to a decimal and use it to find 7.5% of 240.
 ### Common mistake
 
 Percentages below 10% need the extra zero. Writing 7.5% as 0.75 makes it ten times too large and every product ten times wrong; the decimal for 7.5% is 0.075, not 0.75. Move the point two places left and count carefully with small percentages.
+
+## Related concepts
+
+This lesson builds on Percentage as parts per hundred and provides the foundation for Convert decimal to percentage and Find X percent of a number.

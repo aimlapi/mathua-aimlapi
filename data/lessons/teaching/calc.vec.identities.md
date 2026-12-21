@@ -2,6 +2,8 @@
 
 **Vector identities:** the algebraic relationships among gradient, divergence and curl, above all that the divergence of a curl and the curl of a gradient both vanish.
 
+This lesson develops Vector identities in calc3. It brings together The two vanishing composites, Reading the language and A capstone to the domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two vanishing composites
 
 The divergence of the curl of any smooth field is zero, and the curl of the gradient of any smooth scalar field is zero. Both statements follow from the equality of mixed partial derivatives: the operators combine second derivatives in a way that cancels pairwise, because swapping the order of differentiation does not change the result. The two identities are the reason the gradient fields and the curl fields form separate families, the irrotational and the solenoidal fields, and every further identity is built from them.
@@ -46,3 +48,7 @@ Verify both identities for $f(x,y,z) = x^2 y z$.
 ### Common mistake
 
 Concluding that a field with zero divergence is a curl, or that a field with zero curl is always a gradient. The first is false in general (the rotation field has zero divergence and nonzero curl is consistent, but zero divergence does not produce a vector potential on every domain), and the second needs a simply connected domain: $(-y, x)/(x^2+y^2)$ has zero curl on the punctured plane yet its circulation around the origin is $2\pi$.
+
+## Related concepts
+
+This lesson builds on The curl in three dimensions and provides the foundation for Differential forms.

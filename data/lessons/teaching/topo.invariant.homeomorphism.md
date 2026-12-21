@@ -43,3 +43,11 @@ Show that $[0,1)$ is not homeomorphic to $(0,1)$.
 ### Counterexample
 
 Homeomorphism is not implied by equal homology. The spaces $S^2 \vee S^1 \vee S^1$ and $S^2 \vee S^1$ have different $\pi_1$ but also different homology, so that pair is too easy; the standard sharp example is that $S^2 \times S^2$ and $\mathbb{CP}^2 \# \overline{\mathbb{CP}^2}$ have the same integral homology and the same Betti numbers, yet they are not homeomorphic, because the cup product structures on cohomology differ. Homology is an invariant, not a complete one.
+
+### Common mistake
+
+A common mistake when working with Homeomorphisms is to skip the step "Compare open sets, not distances" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity in topological spaces and Connected spaces and applies them to Homeomorphisms.

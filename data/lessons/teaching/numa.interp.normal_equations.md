@@ -2,6 +2,8 @@
 
 **Normal equations:** the linear system obtained by setting the derivatives of the least-squares sum to zero, which has one equation for each unknown coefficient.
 
+This lesson develops The normal equations in numerical analysis. It brings together Setting the derivatives to zero, Worked: the intercept and The conditioning warning and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Setting the derivatives to zero
 
 Minimising a smooth function of several unknowns means setting every partial derivative to zero. For a linear fit those equations are linear in the coefficients, so they form a square system called the normal equations. Their solution is the least-squares fit, and the matrix of the system is built from the inner products of the basis functions.
@@ -35,3 +37,7 @@ For the 2-norm the singular values of $A^{\mathsf T}A$ are $\sigma_i^2$, so the 
 ### Common mistake
 
 using the normal equations because they are shorter to write, then blaming the data for the lost digits.
+
+## Related concepts
+
+This lesson builds on Least squares and provides the foundation for Least squares by QR and The Gauss-Newton method.

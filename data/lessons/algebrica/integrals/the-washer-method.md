@@ -1,3 +1,5 @@
+This lesson develops Washer method for volumes of revolution in calc2. It brings together Determining the volume, Example 1 and Example 3 and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Plane regions separated from the axis of revolution
 
 The washer method is used to compute the volume of a solid of revolution that contains a cavity. Before introducing the procedure and formulas, however, we need to make a preliminary observation.
@@ -217,3 +219,15 @@ Summing over slices and passing to the limit gives
 $$V=\pi\int_a^b\big(R(x)^2-r(x)^2\big)\,dx.$$
 
 The formula is the difference of two disk volumes, not the disk of the difference of radii: $\pi(R-r)^2$ would be the volume swept by the gap between the curves, which is a different solid. When the inner radius is zero the washer reduces to a disk. When the axis of rotation is a line $y=k$, the two radii become $|R(x)-k|$ and $|r(x)-k|$, and the squares remove the absolute values.
+
+## Definition
+
+The washer method is used to compute the volume of a solid of revolution that contains a cavity.
+
+### Common mistake
+
+A common mistake when working with Washer method for volumes of revolution is to skip the step "Subtract the inner disc from the outer disc for the annulus area" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Washer method for volumes of revolution.

@@ -55,3 +55,11 @@ when that limit exists. The root test gives the general form
 $$R=\frac{1}{\limsup_{n\to\infty}|a_n|^{1/n}},$$
 
 which applies even when the ratio limit fails. Inside the interval of convergence the series converges absolutely; outside it diverges. On any closed subinterval strictly inside, the convergence is uniform by the Weierstrass M-test, because $|a_n|r^n$ is summable for $r<R$. That uniformity is what allows term-by-term differentiation and integration.
+
+## Definition
+
+A **power series** centered at \(x = a\) is an infinite polynomial: \(\sum_{n=0}^{\infty} c_n (x-a)^n\).
+
+### Common mistake
+
+A common mistake when working with Power series is to skip the step "Write a power series centered at a" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.

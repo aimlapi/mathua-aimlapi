@@ -43,3 +43,11 @@ Take $k=1$, $t=1$ and $x=0$.
 ### Common mistake
 
 Dropping the factor $\sqrt{k}$ inside the square root, which breaks both the scaling and the normalisation.
+
+## Definition
+
+The heat kernel is the response of the heat equation to a point source.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Green's functions and applies them to The heat kernel.

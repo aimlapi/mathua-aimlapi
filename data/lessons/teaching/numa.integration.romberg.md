@@ -2,6 +2,8 @@
 
 **Romberg integration:** combine trapezoid estimates at successively halved widths by Richardson extrapolation to cancel the leading error terms and raise the order.
 
+This lesson develops Romberg integration in numerical analysis. It brings together Extrapolating the trapezoid ladder, Worked: one extrapolation step and When it works and when it does not and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Extrapolating the trapezoid ladder
 
 The composite trapezoid error has an expansion in even powers of the width. Richardson extrapolation takes two estimates at widths in the ratio two and combines them to cancel the leading term, leaving an estimate of higher order. Applied repeatedly, this builds a triangular table whose first column is the trapezoid rule and whose later columns are increasingly accurate.
@@ -37,3 +39,7 @@ Each step is Richardson extrapolation with $p=2j$: the trapezoid error expands i
 ### Common mistake
 
 applying the extrapolation with $4^j-1$ replaced by $2^j-1$, which is the first-order formula and gives the wrong limit.
+
+## Related concepts
+
+This lesson builds on Composite rules and provides the foundation for Richardson extrapolation.

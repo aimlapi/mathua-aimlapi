@@ -33,3 +33,15 @@ The model $y = \beta_0 + \beta_1x + \beta_2x^2 + \varepsilon$ is linear in the c
 The powers are almost collinear: $x$ and $x^2$ are strongly correlated over a narrow range of positive $x$. That inflates the standard errors and makes the t test on $\beta_2$ unstable. Centring the predictor, replacing $x$ by $x - \bar{x}$, removes the linear term from the correlation between $x$ and $x^2$ and usually stabilises the fit without changing the fitted curve.
 
 The coefficient $\beta_2$ measures curvature, not the effect of $x$. A t test on $\beta_2$ asks whether the curvature is needed; a test of the whole model asks whether any of the terms matter. Higher degrees add more turning points and more collinearity, so a polynomial is usually chosen by starting small and testing the highest term, or by an information criterion, rather than by raising the degree until the fit looks smooth.
+
+## Definition
+
+A straight line assumes the change in the response per unit of the predictor is constant.
+
+### Common mistake
+
+A common mistake when working with Polynomial regression models is to skip the step "Explain what a constant slope assumes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Multiple regression and applies them to Polynomial regression models.

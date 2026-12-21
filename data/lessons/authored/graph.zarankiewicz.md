@@ -39,3 +39,11 @@ Count pairs consisting of a row and an $s$-subset of its ones: there are $\sum_i
 ### Common mistake
 
 using the Turan bound for bipartite forbidden graphs; complete bipartite graphs are triangle-free, so Turan gives no information.
+
+## Definition
+
+A \(K_{s,t}\)-free bipartite graph may contain no \(s\) vertices on one side and \(t\) on the other that are all adjacent.
+
+## Related concepts
+
+This lesson builds on Mantel's theorem and applies them to The Zarankiewicz problem.

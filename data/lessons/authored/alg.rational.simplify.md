@@ -51,3 +51,11 @@ Simplify $\dfrac{x^2-9}{x^2+x-12}$.
 ### Common mistake
 
 Cancelling a term rather than a factor, such as $\frac{x^2+3}{x^2+5}=\frac{3}{5}$; only whole factors cancel.
+
+## Definition
+
+A rational expression is a quotient of polynomials.
+
+## Related concepts
+
+This lesson builds on Factor trinomials of the form x² + bx + c and Factor difference of two squares and provides the foundation for Multiply and divide rational expressions, Add and subtract rational expressions and Solving proportions.

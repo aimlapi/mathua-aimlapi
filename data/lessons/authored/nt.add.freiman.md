@@ -2,6 +2,8 @@
 
 Freiman's theorem says that a set with small doubling is contained in a generalised arithmetic progression. Additive structure is geometric structure.
 
+This lesson develops Freiman's theorem in number theory. It brings together Small doubling, The 3k minus 4 bound and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Small doubling
 
 If the sumset is at most a constant multiple of the set, the set has strong additive structure. The constant controls the dimension of the progression.
@@ -45,3 +47,11 @@ Let $A=\{1,2,3,5\}$, so $k=4$ and the threshold is $3k-4=8$.
 ### Common mistake
 
 Reading the hypothesis as $|A+A|<3k-4$ or forgetting $k\ge3$. For $k=2$ every two-element set has $|A+A|=3=3k-3$, so the constant changes.
+
+## Definition
+
+Freiman's theorem says that a set with small doubling is contained in a generalised arithmetic progression.
+
+## Related concepts
+
+This lesson builds on Sumsets and applies them to Freiman's theorem.

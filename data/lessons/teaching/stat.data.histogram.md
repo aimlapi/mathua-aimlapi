@@ -40,3 +40,7 @@ With equal widths the factor \(1/(nw)\) is common, and the heights are proportio
 ### Common mistake
 
 Plotting counts when the bins have unequal widths makes a wide, sparse bin look like a peak. A second error is to treat the height of a density bar as a probability; only its area is a probability, and a density can exceed one when the bin is narrower than one unit.
+
+## Related concepts
+
+This lesson builds on Read and create bar graphs and Find the range of a data set and provides the foundation for Cumulative frequency tables.

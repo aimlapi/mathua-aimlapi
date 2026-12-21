@@ -2,6 +2,8 @@
 
 A right spherical triangle has one angle of 90 degrees, so its parts satisfy relations that reduce to the plane ones for small triangles.
 
+This lesson develops Right spherical triangles in trigonometry. It brings together Angles of a right spherical triangle, The spherical Pythagorean relation and Solving for an angle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Angles of a right spherical triangle
 
 Write the right angle as \(C\) and the sides opposite the other two angles as \(a\) and \(b\),
@@ -50,3 +52,15 @@ A right spherical triangle has $a = 30^\circ$ and $b = 45^\circ$. Find $A$.
 ### Counterexample
 
 Napier's rules are often stated as a mnemonic with "complements" of the legs, and applying the mnemonic without the complement gives wrong angles. In the rule $\tan a = \sin b\tan A$, the quantity is the leg $a$ itself, while in the circular-part diagram its complement sits adjacent; a shifted application yields $\cot a$ instead. The mnemonic is a memory aid for the derived formulas, and the derivation must be kept in view.
+
+## Definition
+
+Angles are measured in degrees; sides are measured as angles at the centre of the sphere.
+
+### Common mistake
+
+A common mistake when working with Right spherical triangles is to skip the step "Name the five parts of the triangle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The spherical law of cosines and provides the foundation for Polar spherical triangles.

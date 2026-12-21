@@ -41,3 +41,7 @@ So building the heap is \(O(n)\), not \(O(n \log n)\); the sum converges because
 ### Common mistake
 
 Building the heap by inserting entries one at a time costs \(O(n \log n)\), because each insertion sifts up from the bottom. That is a correct heap but a slower build, and the difference between the two build procedures is exactly the sum above.
+
+## Related concepts
+
+This lesson builds on Arrays, loops and loop invariants, Trees and spanning trees and Cost models and asymptotic notation and provides the foundation for Dijkstra's algorithm and shortest paths and Kruskal's and Prim's minimum spanning trees.

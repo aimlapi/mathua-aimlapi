@@ -40,3 +40,7 @@ Transform the pulse $f(t)=u(t-2)-u(t-4)$.
 ### Common mistake
 
 Writing $\mathcal L\{u(t-a)f(t)\}=e^{-as}F(s)$. The shift must move $f$ as well: only $u(t-a)f(t-a)$ obeys the theorem, and shifting one factor but not the other is the usual error.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and provides the foundation for Laplace transforms of periodic functions and Duhamel's principle.

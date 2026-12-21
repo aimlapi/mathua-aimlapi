@@ -41,3 +41,11 @@ Check a chordal graph on four vertices: the triangle 1,2,3 with a pendant vertex
 ### Common mistake
 
 Assuming every graph with no induced 4-cycle is chordal; longer induced cycles must also be excluded.
+
+## Definition
+
+An ordering is a perfect elimination ordering when the later neighbours of every vertex form a clique.
+
+## Related concepts
+
+This lesson builds on Perfect graphs and provides the foundation for Interval graphs and Split graphs.

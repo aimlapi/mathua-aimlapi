@@ -2,6 +2,8 @@
 
 Monodromy measures how an analytic continuation changes when the path winds around a singularity.
 
+This lesson develops Monodromy in complex numbers. It brings together Follow a loop, Compute the change of branch and Describe the monodromy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Follow a loop
 
 Continue the function along a closed loop that avoids the singularities. The endpoint may lie on a different branch. The change is the monodromy of the loop.
@@ -45,3 +47,11 @@ Agreement on overlaps propagates: the set of $s$ for which the continuation alon
 ### Common mistake
 
 Concluding that a function is single-valued because it has a local analytic continuation everywhere. Logarithms and roots continue locally at every point of $\mathbb{C}^\times$; what fails is the return value after a loop, which is a global property.
+
+## Definition
+
+The change is the monodromy of the loop.
+
+## Related concepts
+
+This lesson builds on Analytic continuation and The winding number and applies them to Monodromy.

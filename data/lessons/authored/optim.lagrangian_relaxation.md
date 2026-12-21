@@ -48,3 +48,11 @@ The relaxed problem separates over items, so it costs linear time, and the best 
 ### Common mistake
 
 Using a negative multiplier. For a \(\le\) constraint with a maximisation, only \(\lambda \ge 0\) yields a valid upper bound; a negative price makes the bound invalid and the tree may be pruned around the true optimum.
+
+## Definition
+
+The relaxed integer problem is often easy, and its value bounds the original problem for any nonnegative multipliers.
+
+## Related concepts
+
+This lesson builds on Integer programming and The Lagrange dual function and provides the foundation for Subgradient optimisation of the Lagrangian.

@@ -2,6 +2,8 @@
 
 The Riesz representation theorem says every bounded linear functional on a Hilbert space is given by an inner product with a unique vector.
 
+This lesson develops The Riesz representation theorem in real analysis. It brings together Representing a functional, The inner-product form and Norm of the representative and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Representing a functional
 
 A linear functional assigns a scalar to each vector. On finite-dimensional Euclidean space, it has the form a x plus b y. The representing vector is (a,b).
@@ -43,3 +45,15 @@ Represent $\varphi(x) = 3x_1 - x_2$ on $\mathbb{R}^2$.
 ### Counterexample
 
 The theorem is false for a Banach space that is not a Hilbert space. On $\ell^1$ the functional $\varphi(x) = \sum x_n$ is bounded with $\|\varphi\| = 1$, but no $y \in \ell^1$ represents it as $\sum x_n y_n$ for all $x$: a representing sequence would need $y_n = 1$ for every $n$, which is not in $\ell^1$. The space $\ell^\infty$ appears instead, and the duality $\ell^1{}^* = \ell^\infty$ is strictly larger than $\ell^1$.
+
+## Definition
+
+The Riesz representation theorem says every bounded linear functional on a Hilbert space is given by an inner product with a unique vector.
+
+### Common mistake
+
+A common mistake when working with The Riesz representation theorem is to skip the step "Write the governing relation for the riesz representation theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hilbert spaces and applies them to The Riesz representation theorem.

@@ -39,3 +39,11 @@ Show the image of $[0,1]$ under $f(x) = x^2$ is an interval.
 ### Counterexample
 
 Connectedness can be lost when the map is not continuous. Let $f : [0,1] \to \mathbb{R}$ be 0 on $[0, 1/2)$ and 1 on $[1/2, 1]$. The domain is connected but the image is $\{0,1\}$, which is disconnected. Continuity is what forbids the jump, and removing it produces exactly this split.
+
+### Common mistake
+
+A common mistake when working with Connected sets is to skip the step "Deny a separation into two pieces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and applies them to Connected sets.

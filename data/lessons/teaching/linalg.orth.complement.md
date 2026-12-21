@@ -43,3 +43,7 @@ Let $W=\mathrm{span}\{(1,1,0)\}$ in $\mathbb R^3$.
 ### Common mistake
 
 Assuming $W\cap W^\perp=\{0\}$ is automatic in any inner product space with a degenerate form. Positivity of the inner product is what forces it.
+
+## Related concepts
+
+This lesson builds on Inner products and orthogonality and Basis and dimension and provides the foundation for Projection onto a subspace and The four fundamental subspaces.

@@ -2,6 +2,8 @@
 
 The shoelace formula computes a polygon's area from its vertex coordinates by summing cross products around the boundary.
 
+This lesson develops The shoelace formula in geometry. It brings together The formula, Orientation and Triangles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 Sum x_i y_{i+1}-x_{i+1} y_i around the vertices, then halve the absolute value.
@@ -31,3 +33,19 @@ The sum of trapezoid areas under each edge telescopes, and the signed version su
 ## Worked example
 
 Find the area of the triangle (0,0), (4,0), (0,3). **Step 1.** Shoelace sum: 0 + 12 + 0 = 12. **Step 2.** Reverse sum: 0 + 0 + 0 = 0. **Step 3.** Half the difference is 6. **Answer.** 6 square units. **Check.** The right triangle has legs 4 and 3, and ½·4·3 = 6.
+
+## Definition
+
+For a triangle the shoelace sum is twice the area, which matches the determinant formula.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The shoelace formula is to skip the step "List the vertices in order" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Distance between two points and applies them to The shoelace formula.

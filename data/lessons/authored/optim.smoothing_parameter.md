@@ -2,6 +2,8 @@
 
 The smoothing parameter sets both the accuracy and the conditioning. A schedule is often better than one fixed value.
 
+This lesson develops Choosing a smoothing parameter in optimization. It brings together Error bound, Iteration count and Parameter update and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The accuracy trade
 
 A small parameter keeps the solution accurate but makes the gradient change quickly. A large parameter conditions the problem and blurs the answer.
@@ -41,3 +43,11 @@ The total error of a smoothed solve is the smoothing bias plus the optimisation 
 ### Common mistake
 
 Setting \(\mu\) to machine precision in the hope of exactness. The bias vanishes but the Hessian condition number grows like \(1/\mu^2\), and the inner solver loses all its progress to rounding long before the bias matters.
+
+## Definition
+
+A schedule is often better than one fixed value.
+
+## Related concepts
+
+This lesson builds on Smoothing a dual problem and applies them to Choosing a smoothing parameter.

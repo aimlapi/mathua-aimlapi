@@ -39,3 +39,15 @@ Check whether x = 4 solves 3x − 5 = 7.
 **Answer.** x = 4 is a solution.
 
 **Check.** Testing x = 5 gives 10 ≠ 7, so the equality is specific to 4 and not accidental.
+
+## Definition
+
+Checking a solution means substituting it into the original equation and confirming both sides are equal.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve x + b = c and applies them to Checking a solution.

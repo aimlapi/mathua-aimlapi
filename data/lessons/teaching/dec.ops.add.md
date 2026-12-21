@@ -107,7 +107,7 @@ Subtract: $2.51 - 7.4.$
 
 #### Solution
 
-If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.  
+If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.
 
 |  |  |
 |----|----|
@@ -718,3 +718,11 @@ Add 12.4 + 0.375.
 ### Common mistake
 
 Right-aligning the numbers instead of aligning the points shifts every digit. 12.4 + 0.375 mistakenly written as 12.4 over 0.375 with digits flush right gives 0.499 or 12.409 depending on the slip. Align the decimal points, then pad with zeros.
+
+## Definition
+
+Adding decimals means combining like place values, so the decimal points must line up before any digits are added.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and Addition with carrying and provides the foundation for Midpoint of a line segment, Subtract decimals, Multiply decimals and Money: total cost.

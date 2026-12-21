@@ -37,3 +37,7 @@ The chain rule factors the derivative into one Jacobian per layer, and the norm 
 ### Common mistake
 
 blaming the learning rate for a vanishing gradient; lowering it makes the early layers learn even more slowly.
+
+## Related concepts
+
+This lesson builds on Backpropagation in neural networks and Sigmoid activation and applies them to Vanishing and exploding gradients.

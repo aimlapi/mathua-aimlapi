@@ -2,6 +2,8 @@
 
 A complete colouring is proper and every pair of colour classes is joined by an edge.
 
+This lesson develops Complete coloring in graph theory. It brings together The definition, Edge requirement and Refinement and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A proper colouring is complete when each pair of colour classes has at least one edge between them. Complete colourings are the colourings counted by the achromatic number.
@@ -41,3 +43,7 @@ A proper colouring can be refined by splitting any class that has no edge to ano
 ### Common mistake
 
 assuming every proper colouring is complete; completeness is an extra condition on the class pairs.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and Clique number and applies them to Complete coloring.

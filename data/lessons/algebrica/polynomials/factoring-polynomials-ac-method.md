@@ -1,5 +1,6 @@
 # Factoring Polynomials: AC Method
 
+This lesson develops Factor trinomials ax² + bx + c using AC method in algebra. It brings together Introduction, The method and Relation to Vieta and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -172,3 +173,7 @@ Factor $6x^2+11x-10$.
 ### Common mistake
 
 Using $p+q=ac$ and $pq=b$, which swaps the two conditions.
+
+## Definition
+
+A trinomial of the form \( ax^2 + bx + c \), where \( a, b, c \in \mathbb{Z} \) and \( a \neq 0 \), is considered factorable over \( \mathbb{Z} \) if it can be written as the product of two linear polynomials with integer coefficients.

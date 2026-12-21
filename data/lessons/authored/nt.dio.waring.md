@@ -37,3 +37,11 @@ Check the extremal number 239: $2\cdot4^3=128$, $4\cdot3^3=108$, $3\cdot1^3=3$, 
 ### Common mistake
 
 Reading $G(3)\le7$ as $g(3)\le7$. The two functions differ: $g(k)$ must work for every integer including small ones, while $G(k)$ only governs sufficiently large integers, and the small cases are exactly what force $g(3)=9$.
+
+## Definition
+
+Waring's problem asks how many k-th powers are needed to represent every positive integer.
+
+## Related concepts
+
+This lesson builds on Lagrange's four-square theorem and provides the foundation for Taxicab numbers and Sums of four cubes.

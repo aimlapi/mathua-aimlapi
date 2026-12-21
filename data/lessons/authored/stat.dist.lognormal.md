@@ -75,3 +75,15 @@ so the integral of the Gaussian factor is one and
 E[X]=e^{\mu+\sigma^2/2}.
 \]
 The same shift appears in every moment: \(E[X^r]=e^{r\mu+r^2\sigma^2/2}\). Since the exponential is increasing, quantiles transform directly, so the median is \(e^{\mu}\) and the \(p\)-quantile is \(e^{\mu+\sigma z_p}\). The mean exceeds the median by the factor \(e^{\sigma^2/2}\), which grows with the log-scale variance and measures the right skew.
+
+## Definition
+
+A positive random variable is lognormal when its logarithm is normally distributed.
+
+### Common mistake
+
+A common mistake when working with Lognormal distribution is to skip the step "Write ln X as normal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and applies them to Lognormal distribution.

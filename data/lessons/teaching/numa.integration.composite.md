@@ -37,3 +37,7 @@ Apply the single-panel rule to each subinterval and add; the interior values app
 ### Common mistake
 
 doubling the panels but forgetting that the error falls with $h^2$, so expecting the same error at every refinement.
+
+## Related concepts
+
+This lesson builds on Simpson's rule and provides the foundation for Romberg integration, Integrating to infinity and Monte Carlo integration.

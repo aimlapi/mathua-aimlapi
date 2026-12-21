@@ -29,3 +29,11 @@ Compare \(4{,}082\) and \(4{,}208\). The thousands match at 4. The hundreds are 
 ### Common mistake
 
 Choosing the larger number by counting digits or by the last digit. Only the leftmost place that differs decides.
+
+## Definition
+
+Place value decides which of two whole numbers is larger.
+
+## Related concepts
+
+This lesson builds on Thousands place value and provides the foundation for Comparing negative numbers.

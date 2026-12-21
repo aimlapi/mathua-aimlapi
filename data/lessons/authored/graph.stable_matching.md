@@ -2,6 +2,8 @@
 
 Stable matching pairs two equal-sized groups using preference lists. The Gale-Shapley algorithm lets one side propose and produces a stable matching.
 
+This lesson develops Stable matching in graph theory. It brings together Proposals, The stable matching and Counting proposals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Proposals
 
 Each proposer approaches partners in preference order. A free partner accepts. A partner who is already matched compares the new proposal with the current match and keeps the preferred one.
@@ -39,3 +41,11 @@ A man proposes to women in order of preference, each woman keeps the best propos
 ### Common mistake
 
 assuming stability requires equal happiness; the algorithm optimises for the proposing side, and the other side gets its worst stable partner.
+
+## Definition
+
+A partner who is already matched compares the new proposal with the current match and keeps the preferred one.
+
+## Related concepts
+
+This lesson builds on Matchings and applies them to Stable matching.

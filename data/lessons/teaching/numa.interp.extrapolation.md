@@ -2,6 +2,8 @@
 
 **Extrapolation:** estimating a function outside the range of the data, where nothing constrains the fit and the error can grow quickly.
 
+This lesson develops Extrapolation and its dangers in numerical analysis. It brings together Beyond the data, Worked: the growing error bound and The careful exceptions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Beyond the data
 
 Interpolation is safe because the data surround the query point and hold the curve in place. Extrapolation has no data beyond the last node, so the interpolant is free to swing away. The error formula makes this precise: the product of the distances to the nodes grows without bound outside the interval, and the derivative term is unbounded too.
@@ -37,3 +39,7 @@ Write $A(h)=A+c_1h^p+O(h^{p+q})$ and $A(h/2)=A+c_1h^p2^{-p}+O(h^{p+q})$. Multipl
 ### Common mistake
 
 applying the factor $2^p-1$ with the wrong $p$; for the trapezoid rule $p=2$, not 1.
+
+## Related concepts
+
+This lesson builds on The interpolation error and applies them to Extrapolation and its dangers.

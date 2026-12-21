@@ -1,5 +1,7 @@
 # Integrals involving logarithms
 
+This lesson develops Integrals involving logarithms in calc2. It brings together The logarithm as an antiderivative, Integration by parts with logarithms and Logarithmic substitution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The logarithm as an antiderivative
 
 
@@ -61,3 +63,15 @@ Choosing $u=\ln x$ makes $du=dx/x$, which removes the logarithm from the remaini
 $$\int x^n\ln x\,dx=\frac{x^{n+1}}{n+1}\ln x-\frac{x^{n+1}}{(n+1)^2}+C.$$
 
 For $n=-1$ the power rule fails and the integral is $\frac12(\ln x)^2$, which follows from the substitution $u=\ln x$.
+
+## Definition
+
+The integral of one over x is the natural logarithm of the absolute value.
+
+### Common mistake
+
+A common mistake when working with Integrals involving logarithms is to skip the step "The integral of one over x is the natural logarithm of the absolute value" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integration by parts and U-substitution and applies them to Integrals involving logarithms.

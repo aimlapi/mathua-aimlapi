@@ -1,3 +1,5 @@
+This lesson develops Compound events: and / or in statistics. It brings together Combining two events, Worked example and Derivation of the addition rule and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Combining two events
 
 A compound event is built from simpler events with the words "and" or "or". The union $A \cup B$ is the event that at least one of $A$ and $B$ occurs; the intersection $A \cap B$ is the event that both occur. Two events are mutually exclusive when they cannot occur together, so their intersection is empty. The addition rule handles unions, and it must subtract the intersection because the outcomes in both events are otherwise counted twice. For independent events, the probability of an intersection is the product of the two probabilities, but that is a separate rule with its own condition.
@@ -38,3 +40,15 @@ When $A$ and $B$ are disjoint the overlap has probability zero and the rule redu
 2. Two fair dice are rolled. Find the probability that the sum is seven or eleven.
 
 Answers: (1) $13/52 + 4/52 - 1/52 = 16/52 = 4/13$. (2) Six outcomes give seven and two give eleven, and the events are disjoint, so $8/36 = 2/9$.
+
+## Definition
+
+A compound event is built from simpler events with the words "and" or "or".
+
+### Common mistake
+
+A common mistake when working with Compound events: and / or is to skip the step "Read A union B as at least one occurs" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Complement of an event and provides the foundation for Pairwise and mutual independence, Inclusion-exclusion, Fundamental counting principle and Conditional probability.

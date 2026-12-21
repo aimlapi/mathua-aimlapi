@@ -21,3 +21,11 @@ An estimate is trustworthy when its error direction is known.
 ### Common mistake
 
 An estimate is not a bound unless the rounding direction of every term is known. Rounding $\frac{11}{12}$ and $\frac{7}{8}$ up to 1 gives 2, but that total lies above the true sum of about 1.79. Rounding $\frac{5}{8}$ and $\frac{4}{9}$ to $\frac{1}{2}$ gives 1, which lies below the true 1.069. State which terms moved up and which moved down before trusting the direction of the error.
+
+## Definition
+
+The estimate gives the size of the answer before any common denominator is written.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and applies them to Estimating a sum of fractions.

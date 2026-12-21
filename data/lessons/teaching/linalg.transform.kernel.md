@@ -43,3 +43,7 @@ Take the orthogonal projection $P=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix}$.
 ### Common mistake
 
 Confusing the kernel with the image of $A^{\mathsf T}$, or forgetting that rank–nullity counts columns, not rows: $\dim\ker A=n-\mathrm{rank}\,A$.
+
+## Related concepts
+
+This lesson builds on Linear transformations and The rank-nullity theorem and provides the foundation for Injective, surjective and invertible maps, Eigenspaces and algebraic multiplicity and Invariant subspaces.

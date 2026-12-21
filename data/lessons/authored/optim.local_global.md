@@ -37,3 +37,11 @@ On a closed interval, a global minimum of a differentiable function is either a 
 ### Common mistake
 
 Assuming a local minimum is the answer. Every basin has a bottom, and in a nonconvex problem the bottom of one basin routinely sits far above the true minimum.
+
+## Definition
+
+Most algorithms can only certify local behaviour, so knowing which claim a method supports is part of reading its output.
+
+## Related concepts
+
+This lesson builds on Anatomy of an optimization problem and provides the foundation for Coercivity and existence, First-order optimality, Minimax problems and The Hamilton-Jacobi-Bellman equation.

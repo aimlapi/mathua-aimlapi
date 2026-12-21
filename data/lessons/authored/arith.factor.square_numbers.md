@@ -27,3 +27,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Halving the number to find its square root, so \(\sqrt{169}\) becomes 84.5.
+
+## Definition
+
+Every square number can be drawn as a square dot pattern, which is where the name comes from.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and applies them to Square numbers.

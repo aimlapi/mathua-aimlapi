@@ -41,3 +41,11 @@ A second-order cone constraint \((t,u)\) with \(\|u\|\le t\) is convex, and ever
 ### Common mistake
 
 Writing \(\|u\|\le t\) without requiring \(t\ge0\). The cone condition includes it automatically, but a hand-written reformulation that drops it admits points with negative \(t\).
+
+## Definition
+
+The second-order cone in n dimensions holds the pairs of a scalar and a vector whose norm is at most the scalar.
+
+## Related concepts
+
+This lesson builds on Conic programs and provides the foundation for Linear programs as cone programs, Convex quadratics as cone programs, Robust linear programs and Portfolio selection as a cone program.

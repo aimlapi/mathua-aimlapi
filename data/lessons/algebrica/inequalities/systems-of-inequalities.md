@@ -1,3 +1,5 @@
+This lesson develops Systems of inequalities in algebra. It brings together Linear systems in one variable, General strategy and Multivariable systems and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Linear systems of inequalities in one variable
 
 A system of inequalities is a collection of two or more inequalities that involve one or several variables and are considered simultaneously. The goal is to determine the set of all values of the variables that satisfy every inequality in the system at the same time. In other words, the solution is given by the common region (or the intersection) of the individual solution sets associated with each inequality.
@@ -22,14 +24,14 @@ We need to find the values of \( x \) that simultaneously satisfy all three ineq
 
 We have, therefore, three intervals: \(x > -2\), \(x \geq 3\), \(x<9\). As mentioned, the solution to the system is the one that satisfies all three inequalities simultaneously. We will represent the values on the number line and determine the common interval that meets the requirements.
 
-| \[-2\]| \[3\]| \[9\]|   
----|---|---|---|---  
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-  
+| \[-2\]| \[3\]| \[9\]|
+---|---|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
 The solution to the system is: \[x \in [3, 9)\]
 
 ##### This interval includes 3 and excludes 9. For a more detailed discussion of the structure and interpretation of intervals, refer to the [dedicated entry](<../determining-the-domain-of-a-function/>).
@@ -66,13 +68,13 @@ The intersection of these two conditions yields \( x > 0 \). At this stage, we t
 
 Now, by intersecting this solution with the domain of the logarithm, we obtain \( x > 0 \). Considering the second inequality, we obtain \( x > 2 \). Now, let’s check where the two solutions are satisfied simultaneously:
 
-| \[0\]| \[2\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[0\]| \[2\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 The solution to the system is: \[x> 2\]
 
 ## Multivariable systems of inequalities
@@ -108,3 +110,11 @@ Solve $x+y\le4$, $x\ge0$, $y\ge0$.
 ### Common mistake
 
 Taking the union of the half-planes, which admits points violating one of the constraints.
+
+## Definition
+
+A system of inequalities is a collection of two or more inequalities that involve one or several variables and are considered simultaneously.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and provides the foundation for Linear programming in two variables.

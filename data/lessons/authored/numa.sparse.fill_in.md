@@ -2,6 +2,8 @@
 
 Elimination on a sparse matrix creates nonzeros where the original had zeros. That fill-in, not the original sparsity, decides the cost of a sparse factorisation.
 
+This lesson develops Fill-in in numerical analysis. It brings together Where it comes from, Counting it and Control and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where it comes from
 
 Eliminating a pivot couples every pair of its remaining neighbours. A pivot with many neighbours therefore turns a sparse block dense.
@@ -41,3 +43,11 @@ The update $a_{ij}\leftarrow a_{ij}-a_{ik}a_{kj}/a_{kk}$ is nonzero whenever bot
 ### Common mistake
 
 factoring a sparse matrix in natural order and concluding it is dense; the fill is an artefact of the ordering, not of the matrix.
+
+## Definition
+
+Fill is the factor count minus the original nonzero count, and it depends on the elimination order.
+
+## Related concepts
+
+This lesson builds on LU factorization and provides the foundation for Fill-reducing orderings, Sparse LU factorisation and Drop tolerances.

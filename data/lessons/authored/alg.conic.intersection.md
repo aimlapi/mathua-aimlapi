@@ -51,3 +51,11 @@ Intersect $y=x+1$ with $x^2+y^2=25$.
 ### Common mistake
 
 Solving for $x$ and forgetting to compute the matching $y$ from the line, which reports half of each point.
+
+## Definition
+
+Once an \(x\)-coordinate is known, the line gives the corresponding \(y\)-coordinate.
+
+## Related concepts
+
+This lesson builds on Parabola: equation and graph and applies them to Line and conic intersections.

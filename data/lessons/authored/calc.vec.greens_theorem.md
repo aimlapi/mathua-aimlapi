@@ -1,5 +1,7 @@
 # Green's theorem
 
+This lesson develops Green's theorem in calc3. It brings together Boundary and interior, Area from a boundary integral and Orientation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Boundary and interior
 
 Green's theorem equates an integral around a closed curve with an integral over the region it encloses:
@@ -47,3 +49,11 @@ Let $D$ be the unit disc and $F=(-y,\;x)$.
 ### Common mistake
 
 Forgetting the positive orientation. With the circle traversed clockwise every sign flips and the integral is $-2\pi$.
+
+## Definition
+
+The left side is a measurement on the boundary and the right side one on the interior, and the theorem says the two agree when the boundary is traversed counterclockwise.
+
+## Related concepts
+
+This lesson builds on Line integrals and Double integrals over a rectangle and provides the foundation for Stokes' theorem and Green's identities.

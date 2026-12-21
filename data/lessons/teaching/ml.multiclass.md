@@ -1,5 +1,7 @@
 # Multiclass classification
 
+This lesson develops Multiclass classification in machine learning. It brings together Reducing to binary problems, Direct multiclass models and Evaluation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reducing to binary problems
 
 One-versus-rest trains one binary classifier per class, each separating that class from all the others. A problem with k classes therefore needs k classifiers.
@@ -41,3 +43,11 @@ Normalising the exponentials makes the outputs positive and sum to one, so they 
 ### Common mistake
 
 applying a sigmoid to each logit independently; the outputs then do not sum to one and the loss is not the categorical likelihood.
+
+## Definition
+
+The number of pairs is k times k minus one divided by two, and a vote combines their predictions.
+
+## Related concepts
+
+This lesson builds on Logistic regression and The confusion matrix and applies them to Multiclass classification.

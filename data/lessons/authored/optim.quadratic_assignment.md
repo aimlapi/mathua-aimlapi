@@ -41,3 +41,11 @@ which is equivalent to \(\min\ \operatorname{tr}(F X D X^\top)\) over permutatio
 ### Common mistake
 
 Assuming the identity assignment is optimal when both matrices are diagonal-dominant. The interaction term couples the two permutations, and a swap can reduce the cost even when each matrix looks well behaved on its own, as the example shows.
+
+## Definition
+
+The quadratic assignment problem places facilities at locations so that the flow between facilities times the distance between locations is minimised.
+
+## Related concepts
+
+This lesson builds on Integer programming and Matrix completion and applies them to The quadratic assignment problem.

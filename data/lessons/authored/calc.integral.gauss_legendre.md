@@ -2,6 +2,8 @@
 
 Gauss-Legendre quadrature chooses nodes and weights to integrate polynomials exactly. An \(n\)-point rule is exact for every polynomial of degree at most \(2n-1\).
 
+This lesson develops Gauss-Legendre quadrature in calc2. It brings together The two-point rule, The three-point rule and Changing the interval and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two-point rule
 
 On the interval \([-1,1]\) the two-point rule is
@@ -57,3 +59,15 @@ Symmetry suggests $x_2=-x_1$ and $w_1=w_2=1$. The third equation then reads $2x_
 $$p(x)=q(x)P_n(x)+r(x),\qquad \deg r\le n-1.$$
 
 Because $\deg q\le n-2$, orthogonality gives $\int_{-1}^1 qP_n=0$, so $\int p=\int r$. At each node $P_n(x_i)=0$, hence $p(x_i)=r(x_i)$, and the rule is exact on $r$. Therefore it is exact on $p$.
+
+## Definition
+
+An \(n\)-point rule is exact for every polynomial of degree at most \(2n-1\).
+
+### Common mistake
+
+A common mistake when working with Gauss-Legendre quadrature is to skip the step "Apply the symmetric nodes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Simpson's rule for numerical integration and applies them to Gauss-Legendre quadrature.

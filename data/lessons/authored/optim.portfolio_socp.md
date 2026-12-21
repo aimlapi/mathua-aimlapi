@@ -45,3 +45,11 @@ is a convex QP and hence an SOCP by the epigraph rewrite. The efficient frontier
 ### Common mistake
 
 Maximising return and then subtracting a risk penalty with an arbitrary coefficient, which only samples one point of the frontier. A target return, or a risk budget, states the trade-off explicitly and yields the whole frontier as the parameter varies.
+
+## Definition
+
+When the risk is a standard deviation the model is a second-order cone program.
+
+## Related concepts
+
+This lesson builds on Second-order cone programs and applies them to Portfolio selection as a cone program.

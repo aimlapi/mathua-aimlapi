@@ -2,6 +2,8 @@
 
 At a simple pole c the residue is g(c)/h'(c) for f=g/h.
 
+This lesson develops Residues from the derivative formula in complex numbers. It brings together Formula, Examples and Pole count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Formula
 
 If \(f(z)=g(z)/h(z)\) with \(h(c)=0\) and \(h'(c)\ne0\), then \(\operatorname{Res}_{c}f=g(c)/h'(c)\).
@@ -48,3 +50,11 @@ Find $\operatorname{Res}\!\left(\dfrac{e^z}{z^2+1}, i\right)$.
 ### Common mistake
 
 Writing $g(a)/h(a)$, which is a division by zero, or forgetting the derivative. For $f = e^z/(z^2+1)$ at $z = i$ the correct denominator factor is $2i$, not $i^2+1 = 0$.
+
+## Definition
+
+At a simple pole c the residue is g(c)/h'(c) for f=g/h.
+
+## Related concepts
+
+This lesson builds on Residues at simple poles and provides the foundation for Partial fractions and The sum of residues.

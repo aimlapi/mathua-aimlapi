@@ -2,6 +2,8 @@
 
 **Almost-sure convergence:** a sequence converges to $X$ when the set of outcomes on which the numerical sequence $X_n$ converges to $X$ has probability one.
 
+This lesson develops Almost-sure convergence in probability theory. It brings together Convergence on almost every path, It implies convergence in probability and Borel-Cantelli as the tool and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Convergence on almost every path
 
 Almost-sure convergence is first a statement about each outcome separately: fix an outcome and the numbers $X_n$ must settle down to $X$. The exceptional outcomes where this fails form a set of probability zero. This pointwise reading is what makes it stronger than convergence in probability, which only controls the size of large deviations.
@@ -41,3 +43,7 @@ Let $X_n=1$ on an event $A_n$ with $P(A_n)=n^{-2}$ and $X_n=0$ otherwise, with t
 ### Common mistake
 
 assuming that convergence in probability implies almost-sure convergence. The typewriter sequence on the unit interval, a moving block of indicator functions whose widths shrink to zero, converges in probability to zero but has no almost-sure limit, because every outcome is hit infinitely often.
+
+## Related concepts
+
+This lesson builds on Convergence in probability and applies them to Almost-sure convergence.

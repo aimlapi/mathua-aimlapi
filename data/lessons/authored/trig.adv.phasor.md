@@ -2,6 +2,8 @@
 
 A phasor represents a sinusoid by a complex number with magnitude and phase.
 
+This lesson develops Phasors and phase angle in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 A phasor represents a sinusoid by a complex number with magnitude and phase. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Add $3\cos\omega t$ and $4\cos(\omega t + \pi/2)$.
 ### Counterexample
 
 Phasors add only for a single frequency, and mixing frequencies destroys the representation. The sum $\cos t + \cos 2t$ is not a sinusoid at all, and treating 1 and 1 as phasors would wrongly give amplitude 2 at some single frequency. The phasor method is a fixed-frequency tool, and its assumptions must be checked.
+
+## Definition
+
+A phasor represents a sinusoid by a complex number with magnitude and phase.
+
+### Common mistake
+
+A common mistake when working with Phasors and phase angle is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Combining sine and cosine into one wave and Phase shift and applies them to Phasors and phase angle.

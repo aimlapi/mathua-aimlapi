@@ -37,3 +37,19 @@ A plane cutting a solid exposes its interior at that height. Parallel cuts of a 
 ## Worked example
 
 A cone of height 12 and base radius 6 is cut halfway up. Find the cross-section radius. **Step 1.** Halfway means the ratio 6/12 = 1/2. **Step 2.** Radius 6·1/2 = 3. **Step 3.** The section is a circle. **Answer.** Radius 3. **Check.** The smaller cone above the cut is similar with scale 1/2 in every length.
+
+## Definition
+
+Slicing a Solid is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Cross sections of solids is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of rectangular prism and The volume of a prism and applies them to Cross sections of solids.

@@ -2,6 +2,8 @@
 
 Algorithmic stability bounds generalisation by how much the output changes when one training point is replaced. It avoids capacity measures entirely.
 
+This lesson develops Algorithmic stability in machine learning. It brings together Replace-one stability, The bound and The appeal and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Replace-one stability
 
 Change one point and compare the two outputs. A small expected change implies a small generalisation gap.
@@ -42,3 +44,11 @@ Use McDiarmid's inequality on the function that maps the sample to the generalis
 ### Common mistake
 
 claiming stability from a small change in the loss on the training set alone; uniform stability is about every possible test point.
+
+## Definition
+
+Algorithmic stability bounds generalisation by how much the output changes when one training point is replaced.
+
+## Related concepts
+
+This lesson builds on Overfitting and generalization and applies them to Algorithmic stability.

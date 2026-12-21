@@ -2,6 +2,8 @@
 
 Backward error asks which nearby problem the computed answer solves exactly. A small backward error means the algorithm is stable, whatever the forward error.
 
+This lesson develops Backward error in linear algebra. It brings together Definition, Stability and Transfer and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The backward error is the smallest perturbation of the data for which the computed answer is exact. It is measured relative to the data scale.
@@ -43,3 +45,7 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, $b=(1,10^{-3})$, $\hat x=(1,0)$.
 ### Common mistake
 
 Confusing backward with forward error. A method can be backward stable (small $\delta A$) and still return a poor answer when the problem is ill-conditioned.
+
+## Related concepts
+
+This lesson builds on Forward error and provides the foundation for Machine epsilon and Conditioning of errors.

@@ -2,6 +2,8 @@
 
 A normal line is perpendicular to the tangent line at a point. Its slope is the negative reciprocal of the tangent slope.
 
+This lesson develops Slopes of normal lines in calc1. It brings together The tangent slope, The negative reciprocal and Writing the normal line and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The tangent slope
 
 The derivative gives the tangent slope. For \(f(x)=x^2\), the slope at \(x=a\) is \(2a\).
@@ -60,3 +62,11 @@ y-4=-\frac{1}{4}(x-2).
 ### Common mistake
 
 The normal slope is not \(f'(a)\) and not \(1/f'(a)\). Using the reciprocal without the minus sign gives a line that is not perpendicular for any nonzero slope other than zero. A second error is to forget the vertical case when the tangent is horizontal.
+
+## Definition
+
+A normal line is perpendicular to the tangent line at a point.
+
+## Related concepts
+
+This lesson builds on Equation of the tangent line and applies them to Slopes of normal lines.

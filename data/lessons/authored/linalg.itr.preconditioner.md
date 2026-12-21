@@ -2,6 +2,8 @@
 
 A preconditioner is an approximate inverse applied to a system before iteration. A good one clusters the spectrum and reduces the iteration count.
 
+This lesson develops Preconditioned iterations in linear algebra. It brings together Construction, Spectrum and Trade-off and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 The preconditioner should be cheap to apply and close to the inverse of the matrix. Diagonal scaling, incomplete factorisations and multigrid are common choices.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, with Jacobi preconditioning $M=D
 ### Common mistake
 
 Choosing a preconditioner that is expensive to apply. If solving with $M$ costs as much as solving with $A$, the total work is higher even though the iteration count falls.
+
+## Definition
+
+A preconditioner is an approximate inverse applied to a system before iteration.
+
+## Related concepts
+
+This lesson builds on Conjugate gradients and applies them to Preconditioned iterations.

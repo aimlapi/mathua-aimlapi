@@ -2,6 +2,8 @@
 
 A definite integral over a piecewise function is the sum of the integrals over the pieces.
 
+This lesson develops Integrals of piecewise functions in calc1. It brings together Splitting at the break, Constant pieces and Adding the contributions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting at the break
 
 Locate the point where the formula changes. Split the integral at that point.
@@ -43,3 +45,11 @@ For a partition that refines the breakpoints, every Riemann sum over \([a,b]\) s
 ### Common mistake
 
 The common error is to apply a single formula across a breakpoint. For \(f(x)=x\) on \([0,1]\) and \(f(x)=2-x\) on \([1,2]\), integrating \(x\) on the whole interval gives 2 instead of the correct \(1/2+1/2=1\). A second error is to include the breakpoint twice with two different formulas; the point has measure zero, so either choice is harmless, but the two one-sided pieces must each be integrated on its own closed subinterval.
+
+## Definition
+
+A definite integral over a piecewise function is the sum of the integrals over the pieces.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Integrals of floor functions.

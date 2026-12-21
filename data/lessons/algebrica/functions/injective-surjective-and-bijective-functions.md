@@ -1,3 +1,5 @@
+This lesson develops Injective, surjective, and bijective functions in algebra. It brings together Definitions, Four functions on the integers and Behaviour under composition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Let $f \colon A \to B$ be a function with domain $A$ and codomain $B.$ For a fixed $y \in B,$ the set of arguments that the function sends to $y$ is the fibre of $f$ over $y:$
@@ -272,3 +274,7 @@ If $f$ is strictly increasing on an interval, then $x_1<x_2$ gives $f(x_1)<f(x_2
 ### Common mistake
 
 Concluding injectivity from a graph that only looks flat somewhere, without a sign computation.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Composite functions and applies them to Injective, surjective, and bijective functions.

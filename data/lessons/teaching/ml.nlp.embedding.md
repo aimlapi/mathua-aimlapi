@@ -1,5 +1,7 @@
 # Word embeddings
 
+This lesson develops Word embeddings in machine learning. It brings together Distributed representations, Context windows and Using embeddings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Distributed representations
 
 A word embedding maps each token to a dense vector so that similar words have nearby vectors. The vectors are learned from co-occurrence statistics or as part of training a larger language model.
@@ -39,3 +41,11 @@ The skip-gram objective makes the dot product of a word and its observed context
 ### Common mistake
 
 comparing raw dot products across words of different frequencies; frequent words have larger norms and appear more similar to everything.
+
+## Definition
+
+The vectors are learned from co-occurrence statistics or as part of training a larger language model.
+
+## Related concepts
+
+This lesson builds on BERT and pretraining and Dot product of two vectors and applies them to Word embeddings.

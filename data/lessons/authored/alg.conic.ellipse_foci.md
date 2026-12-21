@@ -47,3 +47,11 @@ Find the foci of $\dfrac{x^2}{25}+\dfrac{y^2}{9}=1$.
 ### Common mistake
 
 Using $c^2=a^2+b^2$, which belongs to the hyperbola, and placing the foci outside the ellipse.
+
+## Definition
+
+An ellipse is the set of points whose distances to two fixed foci add to a constant.
+
+## Related concepts
+
+This lesson builds on Equation and graph of an ellipse and applies them to Foci of an ellipse.

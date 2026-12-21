@@ -114,9 +114,9 @@ Model the division: $24 \div 8.$
 
 To find the quotient $24 \div 8,$ we want to know how many groups of 8 are in 24.
 
-Model the dividend. Start with 24 counters.  
+Model the dividend. Start with 24 counters.
 
-The divisor tell us the number of counters we want in each group. Form groups of 8 counters.  
+The divisor tell us the number of counters we want in each group. Form groups of 8 counters.
 
 Count the number of groups. There are 3 groups.
 
@@ -479,7 +479,7 @@ It does, so our answer is correct.
 
 #### Divide whole numbers.
 
-1.  Step 1. Divide the first digit of the dividend by the divisor.  
+1.  Step 1. Divide the first digit of the dividend by the divisor.
     If the divisor is larger than the first digit of the dividend, divide the first two digits of the dividend by the divisor, and so on.
 2.  Step 2. Write the quotient above the dividend.
 3.  Step 3. Multiply the quotient by the divisor and write the product under the dividend.
@@ -956,3 +956,11 @@ Andrea is making bows for the girls in her dance class to wear at the recital. E
 ### Common mistake: assuming division always makes a number smaller
 
 Dividing by a number greater than one does shrink the total, but dividing by one leaves it unchanged and dividing by a fraction larger. Treating division as "make it smaller" produces nonsense in algebra. Ask how many groups fit, not whether the result looks small.
+
+## Definition
+
+Division is the inverse of multiplication, which is why a division fact and a multiplication fact can check each other.
+
+## Related concepts
+
+This lesson builds on Multiplication as repeated addition and provides the foundation for Basic division without remainder and What is a fraction.

@@ -2,6 +2,8 @@
 
 Schnirelmann density is a worst-case density for sets of integers. It behaves well under sumsets and gives elementary additive bases.
 
+This lesson develops Schnirelmann density in number theory. It brings together The definition, The sumset bound and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The density of a set is the infimum over n of the count up to n divided by n. It is smaller than the natural density when the set has gaps early.
@@ -47,3 +49,7 @@ Let $\sigma(A)=\tfrac12$ and $\sigma(B)=\tfrac13$.
 ### Common mistake
 
 Using natural density instead of Schnirelmann density. Natural density is not superadditive in this form, and Schnirelmann's theorem depends on the infimum over all prefixes.
+
+## Related concepts
+
+This lesson builds on Vinogradov's theorem and applies them to Schnirelmann density.

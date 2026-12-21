@@ -1,5 +1,7 @@
 # Normal spaces
 
+This lesson develops Normal spaces in topology. It brings together Separating Closed Sets, Normality and Other Separation Axioms and Examples and Counterexamples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Separating Closed Sets
 
 A space is normal when any two disjoint closed sets can be placed in disjoint open neighbourhoods. Equivalently, for every closed set A contained in an open set U, there is an open set V with A contained in V and the closure of V contained in U.
@@ -55,3 +57,15 @@ Separate $A=\{(0,0)\}$ and $B=\{(x,y) : x \ge 1\}$ in $\mathbb{R}^2$.
 ### Counterexample
 
 The Sorgenfrey line (basis $[a,b)$) is normal, but its square, the Sorgenfrey plane, is not. The antidiagonal $L=\{(x,-x)\}$ is closed and discrete in the subspace topology, and the sets $A=\{(x,-x) : x \in \mathbb{Q}\}$ and $B=\{(x,-x) : x \notin \mathbb{Q}\}$ are disjoint closed subsets of the plane with no disjoint open neighbourhoods, because any basic rectangle meeting one meets the other. So normality is not productive, which is why the metrization theorems ask for a countable base rather than for separation axioms alone.
+
+## Definition
+
+A space is normal when any two disjoint closed sets can be placed in disjoint open neighbourhoods.
+
+### Common mistake
+
+A common mistake when working with Normal spaces is to skip the step "Explain separating closed sets" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hausdorff spaces and Urysohn's lemma and provides the foundation for Paracompact spaces.

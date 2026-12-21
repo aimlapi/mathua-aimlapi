@@ -46,3 +46,7 @@ Compute $P(C_4,k)$ by deleting and contracting one edge.
 ### Common mistake
 
 Reading the contraction as deleting a vertex instead of merging the two ends of the edge, which double counts and gives the wrong polynomial.
+
+## Related concepts
+
+This lesson builds on Graph coloring and chromatic number and provides the foundation for Perfect graphs, Color-critical graphs, The Grundy number and The achromatic number.

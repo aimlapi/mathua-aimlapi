@@ -29,7 +29,7 @@ Consider the function $g$ expressed by  Figure . How is this "a collection of or
 In this case, we can view this function as:
 
 $$
- \left\{(12,0.16), (15,3.2), (18,3.2), (21,1.4), (24,0.98)\right\} 
+ \left\{(12,0.16), (15,3.2), (18,3.2), (21,1.4), (24,0.98)\right\}
 $$
 
 .
@@ -55,7 +55,7 @@ Consider the functions $p$ and $q$ expressed in  Figure  and  Figure . How is ea
 In  Figure , we see that $p(1)=4$, $p(2)=3$, $p(5)=3$, and $p(6)=1$. The graph *literally is* the collection
 
 $$
- \left\{(1,4), (2,3), (5,3), (6,1)\right\} 
+ \left\{(1,4), (2,3), (5,3), (6,1)\right\}
 $$
 
 .
@@ -183,3 +183,7 @@ Compute the quotient: $\dfrac{(mx_2+b)-(mx_1+b)}{x_2-x_1}=\dfrac{m(x_2-x_1)}{x_2
 ### Common mistake
 
 computing the slope as rise over run with the coordinates reversed, which flips the sign.
+
+## Related concepts
+
+This lesson builds on Evaluate a function at a given value and Graph a linear equation and provides the foundation for Quadratic functions and parabolas, Arithmetic sequences, Parametric equations: converting between parametric and rectangular and Arithmetic sequences: common difference and nth term.

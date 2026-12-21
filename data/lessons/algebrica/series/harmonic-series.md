@@ -1,3 +1,5 @@
+This lesson develops Harmonic series in calc2. It brings together What is a harmonic series, Generalized harmonic series (p-series) and Logarithmically modified harmonic series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a harmonic series
 
 The **harmonic series** is defined as the infinite sum:
@@ -131,3 +133,11 @@ For the sharper comparison, the decreasing function $1/x$ satisfies
 $$\int_k^{k+1}\frac{dx}{x}\le\frac1k\le\int_{k-1}^k\frac{dx}{x}.$$
 
 Summing from $k=1$ to $n$ gives $\ln(n+1)\le H_n\le1+\ln n$, which pins the growth between two logarithms and gives $H_n-\ln n\to\gamma\approx0.5772$, the Euler constant.
+
+### Common mistake
+
+A common mistake when working with Harmonic series is to skip the step "Write sum 1/n partial sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and applies them to Harmonic series.

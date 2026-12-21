@@ -72,3 +72,15 @@ Compute $\operatorname{Gal}(\mathbb{Q}(\sqrt2,\sqrt3)/\mathbb{Q})$.
 ### Counterexample
 
 The order formula fails for non-Galois extensions, so normality is essential. For $L = \mathbb{Q}(\sqrt[3]{2})$ over $\mathbb{Q}$ the degree is 3, but any automorphism must send $\sqrt[3]{2}$ to a root of $x^3 - 2$, and the other two roots are complex, so no nontrivial automorphism exists: $|\operatorname{Gal}(L/K)| = 1 \ne 3$. The extension is not normal, and the Galois group is too small to detect the degree.
+
+## Definition
+
+The **Galois group** of \(f\) is \[ \operatorname{Gal}(f/K) = \operatorname{Aut}_K(L), \] the group of field automorphisms of \(L\) that fix every element of \(K\).
+
+### Common mistake
+
+A common mistake when working with Galois groups of polynomials is to skip the step "Write the splitting field and its degree over Q" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Finite fields and provides the foundation for Solvability by radicals and Hilbert's theorem 90.

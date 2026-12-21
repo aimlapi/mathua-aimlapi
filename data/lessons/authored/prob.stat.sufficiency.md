@@ -2,6 +2,8 @@
 
 A statistic is sufficient when the conditional distribution of the sample given the statistic does not depend on the parameter.
 
+This lesson develops Sufficient statistics in probability theory. It brings together Factorisation, Examples and Meaning and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Factorisation
 
 The Fisher-Neyman criterion factors the likelihood into a term depending on the sample only through the statistic and a term free of the parameter.
@@ -67,3 +69,11 @@ which does not depend on \(p\).
 ### Common mistake
 
 A sufficient statistic need not be unbiased or equal to the parameter estimate. For a uniform sample on \((0,\theta)\), the maximum \(X_{(n)}\) is sufficient and biased, with expectation \(n\theta/(n+1)\). Sufficiency says the statistic keeps all the information about \(\theta\); it says nothing about bias.
+
+## Definition
+
+A statistic is sufficient when the conditional distribution of the sample given the statistic does not depend on the parameter.
+
+## Related concepts
+
+This lesson builds on Estimators and provides the foundation for The Cramer-Rao bound.

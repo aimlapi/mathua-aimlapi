@@ -45,3 +45,7 @@ Solve $y'+y=xy^2$ with $y(0)=\tfrac12$.
 ### Common mistake
 
 Using $v=y^{n}$ or forgetting the factor $(1-n)$. The substitution must be $v=y^{1-n}$, which is why the linear coefficient picks up $(1-n)P$.
+
+## Related concepts
+
+This lesson builds on First-order linear ODEs and provides the foundation for Riccati equations.

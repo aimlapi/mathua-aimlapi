@@ -47,3 +47,11 @@ Show that $f(x)=x^2-4x$ is increasing on $[2,\infty)$.
 ### Common mistake
 
 Testing two convenient points and concluding monotonicity. Two points only show one comparison; the quotient must be positive for every pair in the interval.
+
+## Definition
+
+A function is increasing on an interval when larger inputs give larger outputs, and decreasing when larger inputs give smaller outputs.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and Sketching polynomial graphs and provides the foundation for Local extrema.

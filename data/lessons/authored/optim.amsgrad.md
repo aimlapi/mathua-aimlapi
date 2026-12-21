@@ -39,3 +39,15 @@ The maximum of past second moments is monotone, which gives AMSGrad a non-increa
 ### Common mistake
 
 Believing AMSGrad always trains better. It fixes a worst-case behaviour and can slow a genuine change of regime.
+
+## Definition
+
+Adam's second moment is a decaying average, so a single small gradient can shrink the denominator and produce a large step.
+
+## Notation
+
+A decision variable is written \(x\), an objective \(f(x)\) and a constraint \(g(x) \le 0\). The gradient is written \(\nabla f(x)\).
+
+## Related concepts
+
+This lesson builds on Adam and applies them to AMSGrad and long-term memory.

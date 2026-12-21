@@ -1,5 +1,7 @@
 # Mass from a variable density
 
+This lesson develops Mass from a variable density in calc3. It brings together Density as a function of position, Integrating along the rod and Why not multiply and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density as a function of position
 
 When a rod's density changes along its length, the density is a function of the position rather than a number. A short piece of the rod has a mass approximately its density times its length, with the density read where the piece is.
@@ -61,3 +63,11 @@ is $\frac{2\cdot1+2\cdot4/3}{4}=\frac{7}{6}$.
 Averaging the two centres without weights, which gives
 $(1+4/3)/2=7/6$ here by coincidence but fails elsewhere, or forgetting to
 divide by the mass, which reports $14/3$ as the centre.
+
+## Definition
+
+When a rod's density changes along its length, the density is a function of the position rather than a number.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Mass from a variable density.

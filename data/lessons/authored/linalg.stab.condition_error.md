@@ -2,6 +2,8 @@
 
 The condition number amplifies data perturbations into solution perturbations. It is the factor that separates a stable algorithm from an accurate answer.
 
+This lesson develops Conditioning of errors in linear algebra. It brings together Amplification, Digits and Geometry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Amplification
 
 A relative data perturbation of size delta can produce a relative solution perturbation of size kappa times delta. The condition number is the worst-case ratio.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, $b=(1,10^{-3})$, $\delta b=(0,\v
 ### Common mistake
 
 Thinking a well-conditioned problem needs no stable algorithm, or that a stable algorithm makes an ill-conditioned problem accurate.
+
+## Definition
+
+It is the factor that separates a stable algorithm from an accurate answer.
+
+## Related concepts
+
+This lesson builds on Backward error and provides the foundation for Residual bounds and Perturbation theory.

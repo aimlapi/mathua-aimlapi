@@ -2,6 +2,8 @@
 
 Borel summability assigns a value to some divergent series through an integral transform. It is useful when a power series has zero radius of convergence.
 
+This lesson develops Borel summability in calc2. It brings together Borel transform, Summability and Coefficients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Borel transform
 
 The Borel transform replaces the coefficient a_n by a_n divided by n factorial. The new series often has a positive radius. Its integral then defines the Borel sum.
@@ -50,3 +52,15 @@ using \(\int_0^\infty e^{-t}t^n\,dt=n!\). Tonelli's theorem then justifies
 A(x)=\sum_{n\ge 0}\frac{a_nx^n}{n!}\,n!=\sum_{n\ge 0}a_nx^n.
 \]
 So the Borel sum agrees with the ordinary sum wherever the ordinary series converges. When the ordinary series has zero radius, the transform can still converge and the integral can still define a value; the definition is extended by deforming the ray away from singularities of \(B\). The method adds a value to a divergent series rather than proving the series converges.
+
+## Definition
+
+It is useful when a power series has zero radius of convergence.
+
+### Common mistake
+
+A common mistake when working with Borel summability is to skip the step "State the relation used in borel transform" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Operations on series and applies them to Borel summability.

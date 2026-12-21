@@ -2,6 +2,8 @@
 
 Complex sine and cosine are defined through exponentials. Their zeros are real and evenly spaced.
 
+This lesson develops Zeros of complex trigonometric functions in complex numbers. It brings together Solve a trigonometric zero, State the period and Count zeros in a range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Solve a trigonometric zero
 
 Set sine z equal to zero. The exponential form gives e to the i z equal to e to the minus i z. The solutions are integer multiples of pi.
@@ -44,3 +46,11 @@ $$iz=\ln(2\pm\sqrt3)+i\tfrac{\pi}{2}+2\pi i k .$$
 ### Common mistake
 
 Claiming $\sin z=\tfrac12$ has non-real solutions. The quadratic here has $|u|=1$ for every root when $|c|\le1$, so $|\sin z|\le1$ forces $y=0$: real targets inside $[-1,1]$ are met only on the real axis, and non-real solutions appear only for $|c|>1$.
+
+## Definition
+
+Complex sine and cosine are defined through exponentials.
+
+## Related concepts
+
+This lesson builds on Trigonometric functions from exponentials and applies them to Zeros of complex trigonometric functions.

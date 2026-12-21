@@ -39,3 +39,7 @@ Prove $\sum_{k=1}^n k^2=\dfrac{n(n+1)(2n+1)}6$.
 ### Common mistake
 
 Using the statement to be proved inside the inductive step without saying so, or omitting the base case.
+
+## Related concepts
+
+This lesson builds on Sum of geometric series and applies them to Proof by induction.

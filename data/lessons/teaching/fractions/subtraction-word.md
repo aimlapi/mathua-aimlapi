@@ -42,3 +42,11 @@ A tank holds \(\frac{5}{6}\) of its capacity and \(\frac{1}{3}\) is drained. The
 ### Common mistake
 
 The words how much is left signal subtraction, not addition: \(\frac{5}{6} - \frac{1}{3} = \frac{1}{2}\), whereas adding gives \(\frac{7}{6}\), more than the tank holds. The leftover must also be smaller than the amount started with.
+
+## Definition
+
+Subtraction word problems with fractions ask how much is left, how much more one quantity has, or what the difference is.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with same denominator and Subtract fractions with different denominators and provides the foundation for Multi-step fraction word problems.

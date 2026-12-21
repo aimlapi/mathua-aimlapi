@@ -45,3 +45,11 @@ Then add:
 ### Common mistake
 
 Left-to-right reading is not the rule. In \(\frac{1}{2} + \frac{3}{4} \times \frac{2}{3}\) the multiplication happens first even though the addition stands to the left. The result is 1, not \(\frac{5}{6}\).
+
+## Definition
+
+Multiplication and division are done before addition and subtraction, and brackets come first.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and Multiply fractions and applies them to Order of operations with fractions.

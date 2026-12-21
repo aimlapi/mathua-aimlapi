@@ -2,6 +2,8 @@
 
 A homothety is a dilation about a fixed centre. It multiplies every distance from the centre by the same scale factor.
 
+This lesson develops Homothety in geometry. It brings together The scale factor, Areas and The centre and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The scale factor
 
 A homothety of factor \(k\) sends a point at distance \(d\) from the centre to distance \(kd\).
@@ -31,3 +33,15 @@ The formula shows every position vector from the centre is scaled by k, so all l
 ## Worked example
 
 Apply a homothety of ratio −1 about (1,1) to (4,3). **Step 1.** Relative vector (3,2). **Step 2.** Multiply by −1: (−3,−2). **Step 3.** Add the centre: (−2,−1). **Answer.** (−2,−1). **Check.** The point is on the opposite side of the centre at the same distance, as a half-turn about the centre requires.
+
+## Definition
+
+A homothety is a dilation about a fixed centre.
+
+### Common mistake
+
+A common mistake when working with Homothety is to skip the step "Multiply distances" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Dilations and applies them to Homothety.

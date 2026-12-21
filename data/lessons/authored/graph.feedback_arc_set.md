@@ -1,5 +1,7 @@
 # Minimum feedback arc sets
 
+This lesson develops Minimum feedback arc sets in graph theory. It brings together Directed cycles, Removing arcs and Acyclic remainder and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Directed cycles
 
 A directed cycle is a closed directed walk that returns to its start without repeating an arc. Removing a feedback arc set breaks every directed cycle. The minimum size is the feedback arc number.
@@ -41,3 +43,11 @@ Deleting a feedback arc set leaves an acyclic digraph, whose edge count is at mo
 ### Common mistake
 
 deleting vertices instead of edges; that is the feedback vertex set problem.
+
+## Definition
+
+A directed cycle is a closed directed walk that returns to its start without repeating an arc.
+
+## Related concepts
+
+This lesson builds on Strong connectivity and applies them to Minimum feedback arc sets.

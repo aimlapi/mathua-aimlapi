@@ -2,6 +2,8 @@
 
 A one-to-one function gives a different output for every input. The horizontal-line test turns that definition into a geometric check.
 
+This lesson develops One-to-one functions in precalculus. It brings together The horizontal-line test, Finite tables and Restricting the domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The horizontal-line test
 
 A function is one-to-one when every horizontal line meets its graph at most once. A line that meets the graph twice gives two inputs with the same output. Linear and cubic functions with nonzero leading terms pass the test while even powers fail it.
@@ -43,3 +45,11 @@ Show that $f(x)=x^{3}+x$ is one-to-one, and that $g(x)=x^{2}$ is not.
 ### Common mistake
 
 Concluding "not one-to-one" from a graph that turns around, or "one-to-one" from a graph that only appears to rise. A restricted domain can make a non-injective function injective, and monotonicity must hold on the whole stated domain, not on a convenient piece.
+
+## Definition
+
+A function is one-to-one when every horizontal line meets its graph at most once.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and provides the foundation for Reflecting graphs to invert them.

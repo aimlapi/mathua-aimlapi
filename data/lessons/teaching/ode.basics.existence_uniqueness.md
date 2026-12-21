@@ -37,3 +37,11 @@ For $y'=y^2$, $y(0)=1$, separate: $-1/y=t+C$ gives $y=1/(1-t)$, which blows up a
 ### Common mistake
 
 Replacing the Lipschitz hypothesis with continuity alone. For $y'=\sqrt{|y|}$, $y(0)=0$, both $y\equiv0$ and $y=t^2/4$ solve the problem, so uniqueness genuinely fails.
+
+## Definition
+
+The existence and uniqueness theorem gives conditions under which that solution is guaranteed to exist and to be the only one near the point.
+
+## Related concepts
+
+This lesson builds on What is a differential equation and Partial derivatives and provides the foundation for Delay differential equations.

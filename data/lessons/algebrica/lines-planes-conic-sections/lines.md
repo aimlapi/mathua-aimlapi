@@ -1,3 +1,5 @@
+This lesson develops Lines in the coordinate plane in geometry. It brings together What are lines, Parallel and perpendicular lines and General equation of a line and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are lines
 
 A line is a fundamental geometric object made up of infinitely many points aligned in a perfectly straight path. It has no thickness, no endpoints, and it extends endlessly in both directions. A line is completely determined by any two of its points, and represents the most basic, unchanging connection in space.
@@ -139,3 +141,15 @@ Solving y = mx + b for the intercept gives b as the y-value at x = 0. Two points
 ## Worked example
 
 Find the equation of the line through (2,3) with slope −1. **Step 1.** y = −x + b. **Step 2.** Substitute: 3 = −2 + b, so b = 5. **Step 3.** y = −x + 5. **Answer.** y = −x + 5. **Check.** At x = 2, y = 3, and at x = 0, y = 5.
+
+## Definition
+
+A line is a fundamental geometric object made up of infinitely many points aligned in a perfectly straight path.
+
+### Common mistake
+
+A common mistake when working with Lines in the coordinate plane is to skip the step "Write the implicit form ax + by + c = 0" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Slope from two points, Reflections, Rotations of conics and Intersecting lines.

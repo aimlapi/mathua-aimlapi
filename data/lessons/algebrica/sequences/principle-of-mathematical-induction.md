@@ -1,3 +1,5 @@
+This lesson develops Mathematical induction in discrete math. It brings together Inductive set, Mathematical induction and Applications: divisibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inductive set
 
 Mathematical induction is a fundamental principle used to rigorously prove statements concerning [natural numbers](<../natural-numbers>). A subset \( A \subseteq \mathbb{R} \) is said to be inductive if it satisfies the following two conditions:
@@ -153,3 +155,11 @@ Prove $\sum_{k=1}^{n}k=\dfrac{n(n+1)}{2}$ by induction.
 ### Common mistake
 
 Using the conclusion inside the step, for instance replacing $\sum_{k=1}^{n+1}k$ by $\frac{(n+1)(n+2)}{2}$ "by the hypothesis". The hypothesis covers $n$, not $n+1$; only the added term may be split off.
+
+## Definition
+
+Mathematical induction is a fundamental principle used to rigorously prove statements concerning [natural numbers](<../natural-numbers>).
+
+## Related concepts
+
+This lesson builds on Recurrence relations and Quantifiers: universal and existential and provides the foundation for Strong induction and well-ordering.

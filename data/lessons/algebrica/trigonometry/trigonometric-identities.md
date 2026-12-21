@@ -2,6 +2,8 @@
 
 ![Unit circle with labeled angles](/diagrams/algebrica/unit-circle-labeled.svg)
 
+This lesson develops Trigonometric identities in trigonometry. It brings together Introduction, Fundamental identities and Reference angles and reflections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 A trigonometric identity is an equation involving trigonometric functions that holds for every admissible value of the variables. Unlike a trigonometric equation, which is solved for a specific set of angles, an identity is an equality valid throughout the common domain of the functions it relates. The study of these identities organises the algebraic relationships that tie sine and cosine, tangent and cotangent together, and provides the tools needed to manipulate trigonometric expressions into equivalent forms that are easier to evaluate, differentiate, integrate, or interpret geometrically.
@@ -283,3 +285,11 @@ Prove $\frac{1 - \cos^2\theta}{\sin\theta} = \sin\theta$ for $\sin\theta \ne 0$.
 ### Counterexample
 
 An identity proved by checking values is not proved at all, and the gap is real. The equation $\sin 2\theta = 2\sin\theta$ holds at $\theta = 0$ but fails at $\theta = \pi/4$, where the left side is 1 and the right is $\sqrt2$. Sample checks can refute but never confirm, which is why the derivation must be symbolic.
+
+### Common mistake
+
+A common mistake when working with Trigonometric identities is to skip the step "Separate identities (all angles) from equations (some angles)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean identity sin²θ + cos²θ = 1 and provides the foundation for Trigonometric functions from exponentials, Sum and difference formulas, Product-to-sum formulas and Sum-to-product formulas.

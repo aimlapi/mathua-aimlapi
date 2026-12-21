@@ -2,6 +2,8 @@
 
 Multiplication by i rotates the plane by ninety degrees about the origin. Repeated multiplication cycles through four positions.
 
+This lesson develops Rotation by multiplication in complex numbers. It brings together Quarter turns, Coordinates and Cycles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quarter turns
 
 Multiplying \(z=a+bi\) by \(i\) gives \(-b+ai\), which swaps the coordinates and changes one sign.
@@ -45,3 +47,11 @@ Rotate $z=2+i$ by $90^{\circ}$ about $c=i$.
 ### Common mistake
 
 Rotating the point rather than the vector from the centre, which gives $i(2+i)=-1+2i$. That is rotation about the origin, a different motion.
+
+## Definition
+
+The imaginary unit is the quarter-turn operator of the plane.
+
+## Related concepts
+
+This lesson builds on Multiply complex numbers and applies them to Rotation by multiplication.

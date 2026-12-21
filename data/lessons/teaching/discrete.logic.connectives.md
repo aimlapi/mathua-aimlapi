@@ -1,5 +1,7 @@
 # Propositional Logic
 
+This lesson develops Logical connectives: AND, OR, NOT, IMPLIES in discrete math. It brings together Section 3.1 Propositional Logic, Subsection  Truth Tables and Subsection  Logical Equivalence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 3.1 Propositional Logic
 
 ######  Investigate!
@@ -278,3 +280,11 @@ Let $f$ have value 1 on the assignments $a^{(1)},\dots,a^{(m)}$. For each such a
 ### Common mistake
 
 Believing $\{\wedge,\vee\}$ suffices; they are monotone, so they cannot express negation.
+
+## Definition
+
+Recall that all trolls are either always-truth-telling knights or always-lying knaves.
+
+## Related concepts
+
+This lesson builds on Propositional logic: statements and truth values and provides the foundation for Truth tables and Boolean functions.

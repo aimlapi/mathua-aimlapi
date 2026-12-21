@@ -39,3 +39,11 @@ Averaging \(b\) independent gradients reduces variance by \(b\) and leaves the m
 ### Common mistake
 
 Averaging gradients computed at different parameters. Only gradients evaluated at the same point aggregate into an estimate of that point's gradient.
+
+## Definition
+
+A larger batch lowers variance, and the way the batch is formed decides whether the saving comes from averaging or from correlation.
+
+## Related concepts
+
+This lesson builds on Stochastic variance-reduced gradients and applies them to Gradient aggregation.

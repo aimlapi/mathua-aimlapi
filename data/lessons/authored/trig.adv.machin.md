@@ -2,6 +2,8 @@
 
 Machin-like formulas express pi through combinations of arctangents.
 
+This lesson develops Machin's formula in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Machin-like formulas express pi through combinations of arctangents. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Use Machin's formula to get $\pi$ to six digits.
 ### Counterexample
 
 The formula's speed comes from the small arguments, and a naive arctangent series at $x = 1$ converges far too slowly. The identity $\pi/4 = \arctan 1$ is exact but its series needs thousands of terms for a few digits, while Machin's needs a handful. The algebraic identity is the same in both cases; the numerical content is in the choice of arguments.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Machin's formula is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The arctangent addition formula and applies them to Machin's formula.

@@ -63,3 +63,11 @@ Take $X = \mathbb{N}$ with the discrete topology and describe $\beta\mathbb{N}$.
 ### Counterexample
 
 The Stone-Cech compactification is not the one-point compactification. For $X = \mathbb{N}$, the one-point compactification $\alpha\mathbb{N}$ is homeomorphic to $\{0\} \cup \{1/n : n \ge 1\}$, adding a single point. The Stone-Cech compactification $\beta\mathbb{N}$ has remainder $\mathbb{N}^*$ of cardinality $2^{2^{\aleph_0}}$: there are that many free ultrafilters, and distinct free ultrafilters give distinct points because they are separated by a bounded function. So $\lvert \beta\mathbb{N} \rvert = 2^{2^{\aleph_0}} \neq \lvert \alpha\mathbb{N} \rvert = \aleph_0$, and the two compactifications are not homeomorphic.
+
+### Common mistake
+
+A common mistake when working with Stone-Čech compactification is to skip the step "Embed N densely in beta N" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on One-point compactification and Completely regular spaces and provides the foundation for Lebesgue covering dimension.

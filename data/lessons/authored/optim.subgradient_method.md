@@ -2,6 +2,8 @@
 
 A subgradient method replaces the gradient with any subgradient. The step must shrink over time because a subgradient is not a descent direction.
 
+This lesson develops The subgradient method in optimization. It brings together Step size, Next iterate and Rate factor and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The step rule
 
 The update moves against a chosen subgradient scaled by the step. Unlike gradient descent, the new point can have a larger objective value.
@@ -51,3 +53,11 @@ which with \(t_i = 1/\sqrt{k}\) and bounded subgradients gives \(O(1/\sqrt{k})\)
 ### Common mistake
 
 Reporting the final iterate's value. Because the method is not monotone, the best objective seen so far is the only valid answer; tracking it costs one comparison per step.
+
+## Definition
+
+The step must shrink over time because a subgradient is not a descent direction.
+
+## Related concepts
+
+This lesson builds on Subgradients and provides the foundation for The Polyak step size and Subgradient optimisation of the Lagrangian.

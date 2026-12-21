@@ -43,3 +43,11 @@ Take $M=\begin{pmatrix}4&2\\2&3\end{pmatrix}$.
 ### Common mistake
 
 Using $D-BA^{-1}C$ interchangeably with $D-CA^{-1}B$; only the latter gives the determinant identity for this ordering of the blocks.
+
+## Definition
+
+For a 2x2 block matrix with a scalar first block, it is d minus c a inverse b.
+
+## Related concepts
+
+This lesson builds on Block matrices and applies them to Schur complements.

@@ -43,3 +43,11 @@ Let $F=(0,0,1)$ and $S$ the unit square $0\le x,y\le1$ in the plane $z=0$.
 ### Common mistake
 
 Assuming a Möbius band has a consistent flux. It has no continuous unit normal, so the integral over the whole band is not defined without cutting it.
+
+## Definition
+
+The flux of F across an oriented surface is the integral of F dot n over the surface, where n is the chosen unit normal.
+
+## Related concepts
+
+This lesson builds on General flux integrals and Orientation of surfaces and applies them to Oriented surface flux.

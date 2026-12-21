@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding the partial quotients as though they were remainders, which double-counts the pieces.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Long division and applies them to Partial quotients.

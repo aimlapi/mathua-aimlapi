@@ -2,6 +2,8 @@
 
 A record occurs when a new observation exceeds every earlier one. For independent continuous observations the record indicators are independent.
 
+This lesson develops Records of a sequence in probability theory. It brings together Record probability, Expected count and Independence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Record probability
 
 The \(k\)-th observation is a record with probability \(1/k\), because all orders of the first \(k\) values are equally likely.
@@ -72,3 +74,11 @@ Records do not become more frequent as the sequence lengthens. The \(k\)-th
 observation is a record with probability \(1/k\), which falls, and the expected
 total grows only like \(\ln n\). A linear growth claim confuses the count of records
 with the count of observations.
+
+## Definition
+
+For independent continuous observations the record indicators are independent.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and provides the foundation for Random permutations.

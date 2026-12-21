@@ -41,3 +41,15 @@ Compute the measure of the Cantor set by complements.
 ### Counterexample
 
 Not every set is measurable, which is why the theorem is stated for Borel sets and then completed. The Vitali construction picks one representative from each coset of $\mathbb{Q}$, and the countably many rational translates of that set are disjoint and fill a bounded interval. Translation invariance and countable additivity would then force a measure $\mu$ with $\sum_{q \in \mathbb{Q} \cap [0,1]} \mu = 3$ while each translate has the same $\mu$, which is impossible. The axiom of choice is essential here.
+
+## Definition
+
+It is countably additive on disjoint measurable sets and agrees with ordinary length on intervals.
+
+### Common mistake
+
+A common mistake when working with Lebesgue measure is to skip the step "Write the governing relation for lebesgue measure" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sets of measure zero and provides the foundation for The integral of a simple function, Measurable sets, Product measures and Outer measure.

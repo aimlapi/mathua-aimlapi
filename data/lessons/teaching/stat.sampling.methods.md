@@ -2,6 +2,8 @@
 
 A sample is a subset of a population. The sampling method determines whether the sample can support a general claim about the whole population.
 
+This lesson develops Sampling methods in statistics. It brings together Simple and systematic samples, Cluster samples and Stratified samples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Simple and systematic samples
 
 A simple random sample gives every unit the same chance of selection and makes selections independent.
@@ -57,3 +59,15 @@ For equal-sized clusters of size $m$ with intraclass correlation $\rho$, the var
 $$\operatorname{deff} = 1 + (m-1)\rho.$$
 
 Positive correlation inside a cluster means the second unit adds little information, so the effective sample size is $cm/\operatorname{deff}$. Systematic sampling is close to simple random sampling when the list order is unrelated to the variable, and can be much worse when a periodic pattern aligns with $k$.
+
+## Definition
+
+A sample is a subset of a population.
+
+### Common mistake
+
+A common mistake when working with Sampling methods is to skip the step "Distinguish random selection from a fixed interval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sampling distributions and applies them to Sampling methods.

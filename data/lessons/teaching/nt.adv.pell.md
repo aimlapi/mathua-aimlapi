@@ -47,3 +47,7 @@ Solve $x^2-2y^2=1$.
 ### Common mistake
 
 Taking a convergent that solves $x^2-Dy^2=-1$ as a solution of the plus equation, or assuming the first convergent always works: for $D=3$ the values $1,2,5,7,\dots$ alternate sign.
+
+## Related concepts
+
+This lesson builds on Continued fractions and provides the foundation for Catalan's conjecture.

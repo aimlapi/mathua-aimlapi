@@ -2,6 +2,8 @@
 
 A modular form is holomorphic on the upper half-plane and transforms in a prescribed way under modular substitutions.
 
+This lesson develops Modular forms in complex numbers. It brings together Identify the weight, Apply the transformation and Read the q-expansion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the weight
 
 The weight k controls the transformation factor. Under a modular substitution the form is multiplied by a power of the denominator. Eisenstein series E4 and E6 have weights 4 and 6.
@@ -45,3 +47,11 @@ Verify the first Fourier coefficient of $\Delta$.
 ### Common mistake
 
 Assuming the weight is a free choice. The relations force $k$ even and $k\ge 4$ for nonzero holomorphic forms: a weight-2 form would have to satisfy $f(-1/z)=z^2f(z)$, and combined with the compactification argument no nonzero holomorphic example exists, which is why $E_2$ is only quasimodular.
+
+## Definition
+
+A modular form is holomorphic on the upper half-plane and transforms in a prescribed way under modular substitutions.
+
+## Related concepts
+
+This lesson builds on Elliptic functions and applies them to Modular forms.

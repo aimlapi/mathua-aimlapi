@@ -1,3 +1,5 @@
+This lesson develops Chain rule in calc1. It brings together The chain rule, Proof and Extension to multiple compositions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The chain rule
 
 Let \( g \) be differentiable at \( x \), and let \( f \) be differentiable at \( z = g(x) \). Then the composite function \( y = f(g(x)) \) is differentiable at \( x \), and its [derivative](<../derivative/>) is the product of the derivative of \( f \) evaluated at \( g(x) \) and the derivative of \( g \) at \( x \):
@@ -134,3 +136,15 @@ Let \(g\) be differentiable at \(x\) and let \(f\) be differentiable at
 \[
 (f\circ g)'(x)=f'(g(x))\,g'(x).
 \]
+
+## Definition
+
+Then the composite function \( y = f(g(x)) \) is differentiable at \( x \), and its [derivative](<../derivative/>) is the product of the derivative of \( f \) evaluated at \( g(x) \) and the derivative of \( g \) at \( x \):.
+
+### Common mistake
+
+A common mistake when working with Chain rule is to skip the step "Multiply outer derivative by inner derivative" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Product rule and provides the foundation for Derivatives of sine and cosine, Derivatives of e^x and ln(x), Implicit differentiation and Higher-order derivatives.

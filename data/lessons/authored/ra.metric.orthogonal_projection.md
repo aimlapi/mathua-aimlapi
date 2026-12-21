@@ -41,3 +41,15 @@ Project $x = (1,2,3)$ onto $M = \{(t,t,0)\}$ in $\mathbb{R}^3$.
 ### Counterexample
 
 Closedness is required. In $\ell^2$ let $M$ be the subspace of finitely supported sequences, which is not closed. Take $x = (1, 1/2, 1/3, \ldots)$, which lies in $\ell^2$. Every truncation $m_n$ gives $\|x - m_n\|$ decreasing to 0, so $d = 0$, yet no finitely supported sequence equals $x$, and the infimum is not attained. The nearest point exists only because a closed subspace contains its limits.
+
+## Definition
+
+In a Hilbert space the closest point is unique and the error is orthogonal to the subspace.
+
+### Common mistake
+
+A common mistake when working with Orthogonal projection in Hilbert space is to skip the step "Minimise the distance to a subspace" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hilbert spaces and applies them to Orthogonal projection in Hilbert space.

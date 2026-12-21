@@ -1,5 +1,7 @@
 # Compositions with Inverse Functions
 
+This lesson develops Compositions with inverse trigonometric functions in trigonometry. It brings together Function Followed by Its Inverse, Different Functions and Checking a Composition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Function Followed by Its Inverse
 
 For a value in the domain of the inverse, sin(arcsin x) equals x, and the same pattern holds for cosine and tangent.
@@ -49,3 +51,15 @@ Evaluate $\arcsin(\sin(5\pi/6))$ and $\cos(\arccos(-3))$.
 ### Counterexample
 
 The cancellation $\arcsin(\sin\theta) = \theta$ fails outside the branch, and pretending otherwise reverses a sign. For $\theta = 2\pi/3$ the value $\sin\theta = \sqrt3/2$ returns $\pi/3$, not $2\pi/3$, because the inverse cannot see the second quadrant. The composition is the identity only on the restricted domain, and the error is systematic for obtuse angles.
+
+## Definition
+
+Draw a right triangle with angle whose cosine is x and read the sine from the triangle.
+
+### Common mistake
+
+A common mistake when working with Compositions with inverse trigonometric functions is to skip the step "For a value in the domain of the inverse, sin(arcsin x) equals x, and the same pattern holds for cosine and tangent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inverse trig functions and Arcsine function: inverse properties and calculus and applies them to Compositions with inverse trigonometric functions.

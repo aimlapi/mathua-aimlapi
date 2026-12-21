@@ -2,6 +2,8 @@
 
 A representation turns each group element into a linear map on a vector space. It lets group questions be answered with matrices and characters.
 
+This lesson develops Group representations in abstract algebra. It brings together Representations, Characters and Permutation representations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Representations
 
 A representation is a homomorphism from a group into the general linear group of a vector space. Its degree is the dimension of that space. The regular representation acts on a space with one basis element per group element.
@@ -41,3 +43,15 @@ Describe the regular representation of $C_3$ over $\mathbb{C}$.
 ### Counterexample
 
 The correspondence fails in positive characteristic when the group order is not invertible. Over $\mathbb{F}_p$ the regular representation of $C_p$ contains the trivial submodule spanned by $\sum_g g$, but there is no complementary submodule, because the natural projection involves division by $p = 0$. Maschke's theorem requires $\operatorname{char} k \nmid |G|$, and without it the module is indecomposable though reducible.
+
+## Definition
+
+A representation is a homomorphism from a group into the general linear group of a vector space.
+
+### Common mistake
+
+A common mistake when working with Group representations is to skip the step "State the relation for group representations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group homomorphisms and Modules: definition, examples, and properties and provides the foundation for Characters of group representations, Maschke's theorem, Schur's lemma and The regular representation.

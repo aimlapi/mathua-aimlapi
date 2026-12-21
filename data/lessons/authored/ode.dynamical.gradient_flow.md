@@ -41,3 +41,11 @@ $V(x,y)=\tfrac12(x^2+4y^2)$, so $x'=-x$, $y'=-4y$.
 ### Common mistake
 
 Expecting a gradient flow to be unable to spiral; it can curve, but it cannot return. A system with a limit cycle must have a non-gradient term, such as the rotation in the van der Pol equation.
+
+## Definition
+
+The velocity is minus the gradient of the potential.
+
+## Related concepts
+
+This lesson builds on Lyapunov functions and applies them to Gradient flows.

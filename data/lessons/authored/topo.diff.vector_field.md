@@ -2,6 +2,8 @@
 
 A vector field chooses a tangent vector at every point. The Euler characteristic decides whether a closed manifold admits a field that never vanishes.
 
+This lesson develops Vector fields on manifolds in topology. It brings together The vanishing condition, Index sum and The sphere and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The vanishing condition
 
 A closed manifold admits a nowhere-zero vector field exactly when its Euler characteristic is zero. The torus admits one, while the sphere does not.
@@ -43,3 +45,15 @@ Take $M = T^2 = \mathbb{R}^2 / \mathbb{Z}^2$ and $V = \sin(2\pi x)\, \partial_x 
 ### Counterexample
 
 On $S^2$ let $V$ be the field obtained by projecting the constant field $\partial_z$ onto the tangent planes. It vanishes at the north and south poles, and both zeros have index $+1$. The index sum is $2 = \chi(S^2) \ne 0$, so no nonvanishing field exists. Any attempt to comb the sphere flat leaves at least one zero, and the total index cannot be reduced below 2.
+
+## Definition
+
+A closed manifold admits a nowhere-zero vector field exactly when its Euler characteristic is zero.
+
+### Common mistake
+
+A common mistake when working with Vector fields on manifolds is to skip the step "Read the Euler characteristic" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent bundles and provides the foundation for Flows of vector fields.

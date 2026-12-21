@@ -2,6 +2,8 @@
 
 A Dirichlet series is a sum of coefficients divided by powers of n. Its convergence is controlled by an abscissa rather than a radius.
 
+This lesson develops Dirichlet series in calc2. It brings together Coefficients and exponents, The abscissa of convergence and Values at a point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Coefficients and exponents
 
 A Dirichlet series has the form sum a_n over n to the s. The coefficients a_n and the complex exponent s both matter. A constant coefficient gives the Riemann zeta series.
@@ -29,3 +31,15 @@ Suppose \(\sum a_nn^{-s_0}\) converges and let \(A_N=\sum_{n\le N}a_nn^{-s_0}\),
 \sum_{n=1}^{N}a_nn^{-s}=A_NN^{-(s-s_0)}+\sum_{n=1}^{N-1}A_n\left(n^{-(s-s_0)}-(n+1)^{-(s-s_0)}\right).
 \]
 The first term tends to zero because \(N^{-\sigma+\sigma_0}\to 0\). The sum converges absolutely, since the differences are bounded by \(C n^{-\sigma+\sigma_0-1}\) and \(A_n\) is bounded. Therefore convergence at \(s_0\) forces convergence at every \(s\) with larger real part, so the convergence set is a half-plane. Its boundary \(\sigma_c=\inf\{\sigma:\text{convergence}\}\) is the abscissa of convergence. The same argument applied to \(|a_n|\) defines the abscissa of absolute convergence \(\sigma_a\ge\sigma_c\). Between the two abscissas the series converges conditionally, as eta does at \(s=1/2\). The series converges uniformly on compact subsets of the half-plane \(\sigma>\sigma_c\), because the bound above depends only on \(\sigma\) and the distance from the boundary.
+
+## Definition
+
+A Dirichlet series is a sum of coefficients divided by powers of n.
+
+### Common mistake
+
+A common mistake when working with Dirichlet series is to skip the step "State the relation used in coefficients and exponents" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Operations on series and Power series and applies them to Dirichlet series.

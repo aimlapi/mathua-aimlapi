@@ -2,6 +2,8 @@
 
 Adagrad divides each coordinate's step by the square root of its accumulated squared gradients. Frequently used coordinates slow down.
 
+This lesson develops Adaptive step sizes in optimization. It brings together The accumulator, The effect and A scalar case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The accumulator
 
 The accumulator adds the square of each gradient coordinate. The step for a coordinate is the base step times the gradient divided by the square root of the accumulator.
@@ -41,3 +43,11 @@ The update divides by the root of the accumulated squared gradient, which approx
 ### Common mistake
 
 Leaving Adagrad on for a long run. The accumulator never decays, so the step decays to zero and learning stops even though the problem is not solved.
+
+## Definition
+
+The step for a coordinate is the base step times the gradient divided by the square root of the accumulator.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Adam, The Adadelta method, AdamW and decoupled weight decay and Regret bounds for adaptive methods.

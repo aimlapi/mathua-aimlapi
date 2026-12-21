@@ -51,3 +51,7 @@ Take $f\equiv1$.
 ### Common mistake
 
 Using the same branch on both sides of $x=s$, which destroys the slope jump and the delta function.
+
+## Related concepts
+
+This lesson builds on Fourier transforms and ODEs and provides the foundation for Volterra integral equations, Energy methods for parabolic equations, The heat kernel and Green's identities for the Laplacian.

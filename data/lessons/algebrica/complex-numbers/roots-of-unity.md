@@ -1,9 +1,10 @@
 # Roots of Unity
 
+This lesson develops Roots of complex numbers in complex numbers. It brings together Definition, Group structure and Geometric interpretation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
-Given a positive integer \(n\), a root of unity of order \(n\) is a complex number  \(z\) satisfying the equation \[ z^n = 1 \] 
+Given a positive integer \(n\), a root of unity of order \(n\) is a complex number  \(z\) satisfying the equation \[ z^n = 1 \]
 
 There are exactly \(n\) such numbers in the complex plane, and they can be described with complete explicitness using Euler's formula which states that:
 \[
@@ -158,3 +159,7 @@ $$z_0=2\left(\tfrac12+\tfrac{\sqrt3}{2}i\right)=1+i\sqrt3,\qquad z_1=-2,\qquad z
 ### Common mistake
 
 Reporting only the principal root. $z^3=-8$ has three solutions over $\mathbb{C}$, and a calculator's principal cube root returns only $1+i\sqrt3$; the real root $-2$ is easy to overlook precisely because it is real.
+
+## Related concepts
+
+This lesson builds on De Moivre's theorem and provides the foundation for Roots of unity and The fundamental theorem for complex polynomials.

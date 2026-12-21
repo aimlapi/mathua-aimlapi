@@ -1,5 +1,7 @@
 # Applications of the Definite Integral
 
+This lesson develops Center of mass by integration in calc2. It brings together Center of mass formula, Uniform rods and Variable density and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Work by a variable force
 
 When a force \(F(x)\) acts along the \(x\)-axis from \(x = a\) to \(x = b\), the work done is
@@ -49,3 +51,15 @@ For a constant force $F$ acting through a displacement $d$, the work is $Fd$. Fo
 $$W=\int_a^bF(x)\,dx.$$
 
 If the force is given as a function of the coordinate $y$ and the displacement is vertical, the same formula holds with $y$ as the variable. Pumping problems apply it with $F$ equal to the weight of a thin slice and $dx$ equal to the distance that slice is lifted.
+
+## Definition
+
+When a force \(F(x)\) acts along the \(x\)-axis from \(x = a\) to \(x = b\), the work done is.
+
+### Common mistake
+
+A common mistake when working with Center of mass by integration is to skip the step "Write x̄ = (1/M)∫x·ρdx" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Pappus's centroid theorem, Moment of inertia, Centroid of a curve and Mass from a radial density.

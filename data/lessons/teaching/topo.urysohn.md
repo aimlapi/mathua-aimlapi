@@ -65,3 +65,11 @@ Construct the Urysohn function for $A=\{0\}$, $B=\{1\}$ in $\mathbb{R}$ by the d
 ### Counterexample
 
 Normality is essential. In the Sorgenfrey plane the antidiagonal point $(x,-x)$ with $x$ irrational and the closed set of rational antidiagonal points cannot be separated by any continuous real-valued function, so no Urysohn function exists. Without normality the lemma fails outright, which is why the hypothesis is stated on the space, not on the pair of closed sets alone.
+
+### Common mistake
+
+A common mistake when working with Urysohn's lemma is to skip the step "Set f(x) = x between the points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hausdorff spaces and provides the foundation for Urysohn metrization theorem, Tietze extension theorem and Normal spaces.

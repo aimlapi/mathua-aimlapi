@@ -2,6 +2,8 @@
 
 Ptolemy's inequality holds for every four points and becomes an equality exactly when they are concyclic in order.
 
+This lesson develops Ptolemy's inequality in complex numbers. It brings together The inequality, Rectangle case and Equality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inequality
 
 For four points \(a,b,c,d\), \(ac\cdot bd\le ab\cdot cd+bc\cdot da\), with distances written as moduli.
@@ -47,3 +49,11 @@ Take $z_1=0$, $z_2=1$, $z_3=1+i$, $z_4=i$, the vertices of a unit square.
 ### Common mistake
 
 Expecting equality for every quadrilateral. For the rhombus $0,1,1+i\tfrac{3}{2}$-shaped example with unequal sides the strict inequality holds, because a rhombus is cyclic only when it is a square.
+
+## Definition
+
+Ptolemy's inequality holds for every four points and becomes an equality exactly when they are concyclic in order.
+
+## Related concepts
+
+This lesson builds on Distance in the complex plane and applies them to Ptolemy's inequality.

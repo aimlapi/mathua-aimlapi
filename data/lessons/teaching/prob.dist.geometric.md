@@ -51,3 +51,11 @@ A die is rolled until a 6 appears. Find the mean and $P(X>3)$.
 ### Common mistake
 
 using $(1-p)^kp$ for $X=k$, which is the count of failures before the first success and has mean $(1-p)/p$, not $1/p$.
+
+## Definition
+
+The geometric distribution is part of the probability theory curriculum.
+
+## Related concepts
+
+This lesson builds on The probability mass function and The memoryless property and applies them to The geometric distribution.

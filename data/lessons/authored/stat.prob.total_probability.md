@@ -41,3 +41,15 @@ and the pieces are disjoint because the $B_i$ are. Additivity gives
 $$P(A) = \sum_{i=1}^{n} P(A \cap B_i) = \sum_{i=1}^{n} P(A \mid B_i)P(B_i),$$
 
 using the multiplication rule on each term. The formula needs both the conditional probabilities and the weights $P(B_i)$; a conditional probability alone is not a probability of $A$. Dividing any single term by the total gives Bayes' rule, so the law of total probability is the normalising denominator behind every posterior.
+
+## Definition
+
+A partition is a collection of events that are mutually exclusive and together exhaust the sample space.
+
+### Common mistake
+
+A common mistake when working with Total probability from a partition is to skip the step "List mutually exclusive parts" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Conditional probability and applies them to Total probability from a partition.

@@ -35,3 +35,7 @@ Division gives $p(x)=(x-r)q(x)+R$ with $R$ constant, since the divisor has degre
 ### Common mistake
 
 using the factor theorem in one direction only, or substituting the wrong sign for $x+2$.
+
+## Related concepts
+
+This lesson builds on Roots of a polynomial and applies them to The factor theorem.

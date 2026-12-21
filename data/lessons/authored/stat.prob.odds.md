@@ -43,3 +43,15 @@ $$p = \frac{O}{1+O},$$
 so odds of $a : b$ in favour correspond to $p = a/(a+b)$. Odds against are the reciprocal, $b/a$, and correspond to the complementary probability $b/(a+b)$.
 
 Taking logarithms gives the log-odds $\log O = \log(p/(1-p))$, which maps the interval $(0,1)$ onto the whole real line and is symmetric under exchanging the event with its complement. That symmetry is why odds and log-odds are the natural scale for comparing probabilities near 0 or 1, where equal probability differences are not equally impressive. A probability change from 0.01 to 0.02 doubles the odds, while a change from 0.50 to 0.51 barely moves them.
+
+## Definition
+
+Odds in favour are the ratio of an event's probability to the probability of its complement.
+
+### Common mistake
+
+A common mistake when working with Odds and probability is to skip the step "Divide the event probability by its complement" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and applies them to Odds and probability.

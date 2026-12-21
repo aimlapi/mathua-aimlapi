@@ -41,3 +41,11 @@ The row pointer is nondecreasing because the rows are stored consecutively, so t
 ### Common mistake
 
 using CSR for repeated column access; CSC or a transpose is needed there, because scanning a column in CSR is linear in the number of nonzeros per row.
+
+## Definition
+
+Reading a row is a contiguous scan of two parallel arrays.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and provides the foundation for Compressed sparse column storage and Sparse matrix-vector products.

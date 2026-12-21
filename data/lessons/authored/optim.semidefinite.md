@@ -2,6 +2,8 @@
 
 A semidefinite program optimises a linear function of a symmetric matrix subject to a linear matrix inequality. The cone is the set of positive semidefinite matrices.
 
+This lesson develops Semidefinite programs in optimization. It brings together The cone, The constraint and The dual and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cone
 
 A symmetric matrix is positive semidefinite when every eigenvalue is nonnegative. The cone is convex, and its interior is the positive definite matrices.
@@ -41,3 +43,11 @@ A symmetric matrix is positive semidefinite exactly when \(v^\top Mv\ge0\) for e
 ### Common mistake
 
 Checking only the diagonal. A matrix with a positive diagonal can have a negative eigenvalue, as \(\begin{pmatrix}1&3\\3&1\end{pmatrix}\) does.
+
+## Definition
+
+The cone is the set of positive semidefinite matrices.
+
+## Related concepts
+
+This lesson builds on Conic programs and provides the foundation for Semidefinite relaxations and Matrix completion.

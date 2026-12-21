@@ -41,3 +41,11 @@ Find the zero divisors and units of $\mathbb{Z}_{12}$.
 ### Counterexample
 
 A ring can have units without being a field, and $\mathbb{Z}_{12}$ demonstrates it. The class 5 is a unit with inverse 5, but 2 is a zero divisor, so not every nonzero element is invertible. Divisibility by a prime is what upgrades the ring to a field, and composite moduli always supply a zero divisor.
+
+### Common mistake
+
+A common mistake when working with Zero divisors and cancellation is to skip the step "Test ab = 0 with a and b nonzero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rings and fields and provides the foundation for Integral domains.

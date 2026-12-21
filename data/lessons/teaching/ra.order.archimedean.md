@@ -39,3 +39,11 @@ Find a natural number $n$ with $1/n < 0.003$, and verify it.
 ### Counterexample
 
 The Archimedean property is not a consequence of the ordered-field axioms. Take the field $\mathbb{R}(t)$ of rational functions with real coefficients, ordered so that $t$ is larger than every real. It is an ordered field, but $t > n$ for every natural $n$, so no natural number exceeds $t$. Order completeness is exactly what rules this out.
+
+### Common mistake
+
+A common mistake when working with The Archimedean property is to skip the step "Choose a real bound" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The completeness axiom and provides the foundation for Density of the rationals.

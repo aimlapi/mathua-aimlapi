@@ -2,6 +2,8 @@
 
 The hyperbolic functions have elementary antiderivatives that follow directly from their derivatives.
 
+This lesson develops Integrals of hyperbolic functions in trigonometry. It brings together The basic antiderivatives, Definite integrals and The chain rule case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The basic antiderivatives
 
 Reading the derivative table backwards gives \(\int\sinh x\,dx = \cosh x + C\),
@@ -53,3 +55,15 @@ Compute $\int_0^2\sinh x\,dx$.
 ### Counterexample
 
 The circular integral of cosine is sine, but the hyperbolic integral of cosine is sinh with no sign flip, and inserting one corrupts the answer. For the circular case $\int_0^{\pi/2}\cos x\,dx = 1$; the hyperbolic analogue over the same interval is $\sinh(\pi/2) \approx 2.301$, not a value involving a minus. The sign difference is structural, not arithmetic.
+
+## Definition
+
+At \(x = 1\) the antiderivative \(\sinh x\) equals 1.1752, while its derivative there, \(\cosh 1 = 1.5431\), is the integrand.
+
+### Common mistake
+
+A common mistake when working with Integrals of hyperbolic functions is to skip the step "Read each derivative backwards" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Derivatives of hyperbolic functions and Sine function: properties, derivatives, and integrals and applies them to Integrals of hyperbolic functions.

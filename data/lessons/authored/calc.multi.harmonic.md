@@ -2,6 +2,8 @@
 
 A harmonic function has zero Laplacian. Harmonic functions satisfy the mean value property and the maximum principle and are the steady states of the heat equation.
 
+This lesson develops Harmonic functions in calc3. It brings together The Laplacian test, Choosing a coefficient and Sums of harmonic functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Laplacian test
 
 The Laplacian is the sum of the pure second partial derivatives. For a quadratic with coefficients a, b and c, it is twice their sum. The function is harmonic exactly when that sum is zero.
@@ -45,3 +47,11 @@ Take $f(z) = z^2 = (x^2 - y^2) + 2xy\,i$, so $u = x^2 - y^2$ and $v = 2xy$.
 ### Common mistake
 
 $x^2 + y^2$ looks like the same kind of polynomial, but $\Delta(x^2+y^2) = 4$, so it is not harmonic. The harmonic quadratic in two variables has one positive and one negative square term.
+
+## Definition
+
+Harmonic functions satisfy the mean value property and the maximum principle and are the steady states of the heat equation.
+
+## Related concepts
+
+This lesson builds on Higher-order partial derivatives and provides the foundation for The mean value property, The maximum principle and The Poisson equation.

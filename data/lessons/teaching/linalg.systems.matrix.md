@@ -381,7 +381,7 @@ with the conclusion that the system has no solutions. If we reach echelon form
 without a contradictory equation, and each variable is a leading variable in its
 row, then the system has a unique solution and we ﬁnd it by back substitution.
 Finally, if we reach echelon form without a contradictory equation, and there is
-not a unique solution, that is, at least one variable is not a leading variable, 
+not a unique solution, that is, at least one variable is not a leading variable,
 then the system has many solutions.
 The next subsection explores the third case. We will see that such a system
 must have inﬁnitely many solutions and we will describe the solution set.
@@ -1609,3 +1609,15 @@ y = a2
 x + ay =
 For what values of a does the system fail to have solutions, and for what values
 of a are there inﬁnitely many solutions?
+
+## Definition
+
+We have introduced it here because it is convenient and because we will use it later in this chapter as part of a variation of Gauss’s Method, the Gauss-Jordan Method.
+
+### Common mistake
+
+A common mistake when working with Solving systems with matrices is to skip the step "Multiply each xi by its coefficient ai" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Identity matrix and matrix inverses and Systems of equations: elimination method and provides the foundation for Row reduction and echelon forms, Jacobi splitting, Residuals of iterative solvers and Gaussian elimination.

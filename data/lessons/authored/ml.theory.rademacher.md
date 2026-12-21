@@ -2,6 +2,8 @@
 
 Rademacher complexity measures how well a class correlates with random signs on a sample. It gives a data-dependent generalisation bound.
 
+This lesson develops Rademacher complexity in machine learning. It brings together The definition, The bound and The sign vectors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Average the largest correlation between the class and random sign vectors. The expectation is over both the sample and the signs.
@@ -41,3 +43,7 @@ The proof uses McDiarmid's inequality to show the worst-case deviation concentra
 ### Common mistake
 
 using Rademacher complexity for a class that can fit any labelling; the complexity is then 1, the maximum, and the bound is vacuous.
+
+## Related concepts
+
+This lesson builds on Shattering and applies them to Rademacher complexity.

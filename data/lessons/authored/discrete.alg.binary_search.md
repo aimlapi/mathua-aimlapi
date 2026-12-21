@@ -43,3 +43,11 @@ Search for $x=23$ in the sorted array of fifteen entries $[2,5,7,11,14,17,19,23,
 ### Common mistake
 
 Writing the midpoint as $(lo+hi)/2$ in a fixed-width integer type overflows once the array exceeds $2^{31}$ entries. Use $lo+(hi-lo)/2$. A second common slip is updating $lo=m$ instead of $lo=m+1$, which leaves the interval unchanged when $hi=lo+1$ and loops forever.
+
+## Definition
+
+It finds a key in logarithmic time, provided the invariant that the key can only lie inside the interval is maintained.
+
+## Related concepts
+
+This lesson builds on Dynamic programming and provides the foundation for Binary search and ordered-search invariants.

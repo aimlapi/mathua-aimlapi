@@ -1,5 +1,7 @@
 # Exponential Generating Functions
 
+This lesson develops Exponential generating functions in discrete math. It brings together Labelled Structures, Standard Series and Products and Selections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Labelled Structures
 
 An ordinary generating function encodes a sequence by placing the coefficient of x to the power n in front of x to the power n. This is natural when the objects are unlabelled and order matters only through size.
@@ -51,3 +53,11 @@ Derangements: permutations with no fixed point.
 ### Common mistake
 
 Using ordinary generating functions for labelled objects ignores the binomial choice of labels. If the labels are distinguishable, the product must carry the factor $\binom nk$, which is what the $/n!$ scaling supplies.
+
+## Definition
+
+This is natural when the objects are unlabelled and order matters only through size.
+
+## Related concepts
+
+This lesson builds on Generating functions and Factorials and applies them to Exponential generating functions.

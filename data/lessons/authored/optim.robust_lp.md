@@ -2,6 +2,8 @@
 
 A robust linear program protects a constraint against every coefficient inside an uncertainty set. A norm ball turns that infinite family into one cone constraint.
 
+This lesson develops Robust linear programs in optimization. It brings together Worst-case shift, Radius budget and Feasibility test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Uncertainty as a norm ball
 
 The coefficient vector is allowed to move by at most a radius in some norm. The constraint must hold at the worst point of that ball, not at its centre.
@@ -43,3 +45,11 @@ which for \(x \ge 0\) is \(\bar a_i^\top x + \delta_i \mathbf{1}^\top x\), a lin
 ### Common mistake
 
 Tightening each coefficient but ignoring the signs of \(x\). With a negative \(x_j\) the worst case uses the lower endpoint, and adding \(\delta |x_j|\) with the wrong sign understates the true worst case, producing a solution that fails for an allowed coefficient vector.
+
+## Definition
+
+The coefficient vector is allowed to move by at most a radius in some norm.
+
+## Related concepts
+
+This lesson builds on Second-order cone programs and provides the foundation for Robust minimax design.

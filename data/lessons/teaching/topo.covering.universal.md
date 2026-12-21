@@ -1,5 +1,7 @@
 # Universal covering spaces
 
+This lesson develops Universal covering spaces in topology. It brings together Lifting Paths, The Universal Cover and Deck Transformations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Lifting Paths
 
 A covering map is a local homeomorphism with evenly covered fibres. Paths and homotopies lift uniquely once a starting point is chosen. This lifting property is the technical heart of covering space theory and the reason covering spaces compute fundamental groups.
@@ -57,3 +59,15 @@ Let $X = S^1 \vee S^1$, the wedge of two circles at a point $x_0$.
 ### Counterexample
 
 Semilocal simple connectedness is not automatic. The Hawaiian earring $H = \bigcup_{n \ge 1} C_n$, where $C_n$ is the circle of radius $1/n$ centred at $(0, 1/n)$, is path-connected, compact and locally path-connected at every point except the common point $(0,0)$. Any neighbourhood of $(0,0)$ contains some $C_n$ entirely, so it contains a loop that is not null-homotopic inside the neighbourhood. Hence $H$ has no universal cover, and its fundamental group is not free.
+
+## Definition
+
+A covering map is a local homeomorphism with evenly covered fibres.
+
+### Common mistake
+
+A common mistake when working with Universal covering spaces is to skip the step "Explain lifting paths" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Covering spaces and Fundamental group calculations and applies them to Universal covering spaces.

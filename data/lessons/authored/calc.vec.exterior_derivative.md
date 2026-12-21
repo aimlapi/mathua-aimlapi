@@ -2,6 +2,8 @@
 
 The exterior derivative raises the degree of a form by one. It encodes the gradient, the curl and the divergence in a single operation.
 
+This lesson develops The exterior derivative in calc3. It brings together The differential of a function, The derivative of a one-form and The three-dimensional exterior derivative and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The differential of a function
 
 For a scalar function f, the exterior derivative df is the one-form of partial derivatives. Its dx coefficient is the partial derivative with respect to x. The gradient is the vector of those coefficients.
@@ -51,3 +53,11 @@ Let $\omega = x^2 y\, dz$ on $\mathbb{R}^3$.
 ### Common mistake
 
 Dropping the sign in the Leibniz rule. For a $k$-form the factor is $(-1)^k$, so a 1-form picks up a minus sign on the second term; ignoring it reverses the sign of every term with an odd-degree factor.
+
+## Definition
+
+For a scalar function f, the exterior derivative df is the one-form of partial derivatives.
+
+## Related concepts
+
+This lesson builds on Differential forms and provides the foundation for Generalized Stokes' theorem and Closed and exact forms.

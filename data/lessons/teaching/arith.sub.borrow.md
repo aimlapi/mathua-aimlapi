@@ -120,11 +120,11 @@ Model the subtraction: $43 - 26.$
 
 #### Solution
 
-Because $43 - 26$ means 43 take away 26, we begin by modeling the 43.  
+Because $43 - 26$ means 43 take away 26, we begin by modeling the 43.
 
-Now, we need to take away 26, which is 2 tens and 6 ones. We cannot take away 6 ones from 3 ones. So, we exchange 1 ten for 10 ones.  
+Now, we need to take away 26, which is 2 tens and 6 ones. We cannot take away 6 ones from 3 ones. So, we exchange 1 ten for 10 ones.
 
-Now we can take away 2 tens and 6 ones.  
+Now we can take away 2 tens and 6 ones.
 
 Count the number of blocks remaining. There is 1 ten and 7 ones, which is 17.
 
@@ -627,3 +627,11 @@ A patio set is on sale for $\text{\$149}.$ Its regular price is $\text{\$285}.$ 
 ### Common mistake: subtracting the smaller digit from the larger in every column
 
 When the top digit is smaller, the column must borrow from the left rather than reverse the subtraction. Doing four minus seven as seven minus four gives a digit that is wrong by a fixed amount in every affected column. Regroup first, then subtract in the written order.
+
+## Definition
+
+The method is the same exchange seen from the other direction.
+
+## Related concepts
+
+This lesson builds on Two-digit subtraction and provides the foundation for Add and subtract negative numbers, Estimate sums and differences, Subtraction across zeros and Four-digit subtraction.

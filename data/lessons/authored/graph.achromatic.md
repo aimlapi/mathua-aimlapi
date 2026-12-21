@@ -2,6 +2,8 @@
 
 The achromatic number is the largest number of colours in a proper colouring where every pair of colours appears on an edge.
 
+This lesson develops The achromatic number in graph theory. It brings together Complete colourings, The edge requirement and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Complete colourings
 
 A complete colouring uses every pair of colour classes on at least one edge. The achromatic number \(\psi(G)\) is the maximum number of colours in a complete colouring.
@@ -45,3 +47,11 @@ Compute $\psi(C_5)$.
 ### Common mistake
 
 Maximising the number of classes without checking completeness, which would wrongly allow one class per vertex.
+
+## Definition
+
+The achromatic number is the largest number of colours in a proper colouring where every pair of colours appears on an edge.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and Clique number and applies them to The achromatic number.

@@ -1,5 +1,7 @@
 # Properties of Determinants
 
+This lesson develops Properties of determinants in linear algebra. It brings together Scaling and products, Determinants of inverses and Singular matrices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Scaling and products
 
 Determinants respond predictably to row operations. Adding a multiple of one row to another leaves the determinant unchanged, swapping two rows changes its sign, and scaling a single row by k multiplies the determinant by k. Scaling the whole n by n matrix by k multiplies the determinant by k raised to n.
@@ -55,3 +57,11 @@ Let $A=\begin{pmatrix}2&0\\0&1\end{pmatrix}$ and $B=\begin{pmatrix}3&0\\0&1\end{
 ### Common mistake
 
 Assuming $\det(A+B)=\det A+\det B$. It is false: here $A+B=\begin{pmatrix}5&0\\0&2\end{pmatrix}$ has determinant 10, not $2+3=5$.
+
+## Definition
+
+The determinant is multiplicative, so det(AB) = det(A)det(B) for square matrices of the same size.
+
+## Related concepts
+
+This lesson builds on Determinant of a 3x3 matrix and Matrix multiplication and provides the foundation for Permutation matrices and The matrix determinant lemma.

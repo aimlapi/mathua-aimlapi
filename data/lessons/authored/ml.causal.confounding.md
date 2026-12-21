@@ -90,3 +90,11 @@ Regressing $Y$ on $X$ alone gives coefficient $\tau+\beta\gamma$ when $Z$ is omi
 ### Common mistake
 
 adjusting for a variable that lies on the causal path from $X$ to $Y$; that removes part of the effect and biases the estimate downward.
+
+## Definition
+
+The observed conditional \(P(Y \mid T=t)\) is not the same quantity, because the people who received treatment were not chosen at random.
+
+## Related concepts
+
+This lesson builds on Causal graphs and provides the foundation for The do-calculus, Instrumental variables, Propensity scores and Difference in differences.

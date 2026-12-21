@@ -37,3 +37,19 @@ Build the polyhedron by adding faces one at a time; each addition keeps V − E 
 ## Worked example
 
 Check the formula for a cube. **Step 1.** V = 8, E = 12, F = 6. **Step 2.** 8 − 12 + 6 = 2. **Step 3.** The value matches. **Answer.** 2. **Check.** A tetrahedron gives 4 − 6 + 4 = 2, and an octahedron 6 − 12 + 8 = 2.
+
+## Definition
+
+Faces, Edges and Vertices is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Euler formula for polyhedra is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The volume of a prism and The volume of a pyramid and provides the foundation for Platonic solids.

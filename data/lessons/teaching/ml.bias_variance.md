@@ -1,5 +1,7 @@
 # The bias-variance tradeoff
 
+This lesson develops The bias-variance tradeoff in machine learning. It brings together Decomposing the error, Model complexity and Averaging reduces variance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Decomposing the error
 
 The expected squared prediction error of a learned model splits into three parts: the squared bias of the model family, the variance of the fitted model around its own average, and the irreducible noise in the target.
@@ -40,3 +42,11 @@ Add and subtract $E\hat f$: $(y-\hat f)=(y-f)+(f-E\hat f)+(E\hat f-\hat f)$. The
 ### Common mistake
 
 attributing all test error to bias, or to variance, without measuring the decomposition; a single test score cannot separate them.
+
+## Definition
+
+The best expected error occurs where the sum of squared bias and variance is smallest, which is not necessarily at the most flexible model.
+
+## Related concepts
+
+This lesson builds on Overfitting and generalization and Train/validation split and cross-validation and provides the foundation for The no free lunch theorem.

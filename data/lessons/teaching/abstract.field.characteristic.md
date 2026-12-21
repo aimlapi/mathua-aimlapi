@@ -45,3 +45,11 @@ Compute in $\mathbb{F}_3$: expand $(a + b)^3$.
 ### Counterexample
 
 The freshman's dream fails in characteristic zero, and applying it there is a standard error. In $\mathbb{Q}$ take $a = b = 1$: $(1+1)^2 = 4$ while $1^2 + 1^2 = 2$. The binomial coefficient $\binom{2}{1} = 2$ is nonzero, so the cross term survives, and the identity is specific to characteristic $p$.
+
+### Common mistake
+
+A common mistake when working with Characteristic of a field is to skip the step "Sum copies of 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fields: definition, examples, and properties and Rings and fields and provides the foundation for Maschke's theorem.

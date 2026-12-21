@@ -113,13 +113,13 @@ The end behavior of a polynomial function is determined exclusively by its leadi
 
 When the degree is even, \( x^n \) is non-negative for all \( x \), so both ends of the graph point in the same vertical direction. When the degree is odd, \( x^n \) changes sign with \( x \), and the two ends of the graph point in opposite directions. More precisely:
 
-Degree \( n \)| \( a_n \)| \( \lim_{x \to -\infty} f(x) \)| \( \lim_{x \to +\infty} f(x) \)| \(x \to -\infty\)| \(x \to +\infty\)  
----|---|---|---|---|---  
-even| \( >0 \)| \( +\infty \)| \( +\infty \)| \(\nwarrow\)| \(\nearrow\)  
-even| \( <0 \)| \( -\infty \)| \( -\infty \)| \(\swarrow\)| \(\searrow\)  
-odd| \( >0 \)| \( -\infty \)| \( +\infty \)| \(\swarrow\)| \(\nearrow\)  
-odd| \( <0 \)| \( +\infty \)| \( -\infty \)| \(\nwarrow\)| \(\searrow\)  
-  
+Degree \( n \)| \( a_n \)| \( \lim_{x \to -\infty} f(x) \)| \( \lim_{x \to +\infty} f(x) \)| \(x \to -\infty\)| \(x \to +\infty\)
+---|---|---|---|---|---
+even| \( >0 \)| \( +\infty \)| \( +\infty \)| \(\nwarrow\)| \(\nearrow\)
+even| \( <0 \)| \( -\infty \)| \( -\infty \)| \(\swarrow\)| \(\searrow\)
+odd| \( >0 \)| \( -\infty \)| \( +\infty \)| \(\swarrow\)| \(\nearrow\)
+odd| \( <0 \)| \( +\infty \)| \( -\infty \)| \(\nwarrow\)| \(\searrow\)
+
 ###### This relationship between the leading term and the global shape of the graph is particularly useful when studying the behavior of functions, as it allows one to predict the qualitative appearance of the curve without performing a complete analysis.
 
 ## Symmetry

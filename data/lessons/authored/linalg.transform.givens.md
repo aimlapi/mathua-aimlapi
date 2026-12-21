@@ -2,6 +2,8 @@
 
 A Givens rotation rotates a plane by an angle with a prescribed cosine and sine. It is used to introduce zeros one entry at a time.
 
+This lesson develops Givens rotations in linear algebra. It brings together Rotation matrix, Scaling the matrix and Rotating a vector and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rotation matrix
 
 A 2x2 Givens rotation has cosine c and sine s on the diagonal and minus s and s off the diagonal. Its determinant is c squared plus s squared, which is 1. The matrix is orthogonal.
@@ -43,3 +45,11 @@ Zero the second entry of $(3,4)$.
 ### Common mistake
 
 Using $c=b/r$ and $s=a/r$, which rotates the wrong way and produces $(0,-r)$ or $(0,r)$ with a sign error; the pair must satisfy $ca+sb=r$.
+
+## Definition
+
+It is used to introduce zeros one entry at a time.
+
+## Related concepts
+
+This lesson builds on Rotation-scaling matrices and applies them to Givens rotations.

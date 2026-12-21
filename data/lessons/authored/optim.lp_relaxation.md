@@ -37,3 +37,11 @@ The LP relaxation is a superset of the integer feasible set, so its optimal valu
 ### Common mistake
 
 Treating the relaxation bound as an answer. It is a bound whose quality varies wildly, and a large gap says only that a better formulation or a branch is needed.
+
+## Definition
+
+If the optimal solution happens to be integral, it is also optimal for the integer problem.
+
+## Related concepts
+
+This lesson builds on Integer programming and provides the foundation for Branch and bound, The integrality gap, Travelling salesman relaxations and Big-M formulations.

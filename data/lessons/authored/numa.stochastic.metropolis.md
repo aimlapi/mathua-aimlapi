@@ -2,6 +2,8 @@
 
 Metropolis-Hastings builds a Markov chain whose stationary distribution is the target. A proposal is accepted with a probability that corrects for the proposal's asymmetry.
 
+This lesson develops Metropolis-Hastings in numerical analysis. It brings together Acceptance, Detailed balance and Tuning and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Acceptance
 
 Accept with probability \(\min(1,\pi(y)q(x\mid y)/\pi(x)q(y\mid x))\). A symmetric proposal cancels the ratio of proposal densities.
@@ -41,3 +43,11 @@ The transition kernel is $P(x,dy)=q(y\mid x)\alpha(x,y)dy$ plus a point mass at 
 ### Common mistake
 
 using an asymmetric proposal with the symmetric acceptance ratio; the chain then has the wrong stationary distribution and the bias does not vanish as $N$ grows.
+
+## Definition
+
+Metropolis-Hastings builds a Markov chain whose stationary distribution is the target.
+
+## Related concepts
+
+This lesson builds on Monte Carlo standard error and provides the foundation for Gibbs sampling.

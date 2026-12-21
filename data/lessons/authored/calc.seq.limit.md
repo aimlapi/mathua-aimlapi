@@ -1,5 +1,7 @@
 # Limit of a sequence
 
+This lesson develops Limit of a sequence in calc2. It brings together The epsilon definition, Limit laws and A rational limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The epsilon definition
 
 A sequence \(a_n\) tends to \(L\) when every positive \(\epsilon\) admits an index \(N\) such that \(|a_n-L|<\epsilon\) for all \(n>N\). Take \(a_n = 1/n\) and \(L = 0\). The inequality \(1/n < \epsilon\) holds once \(n > 1/\epsilon\), so \(\epsilon = 0.01\) needs \(N = 100\) while \(\epsilon = 0.001\) needs \(N = 1000\). The index depends on the tolerance.
@@ -39,3 +41,11 @@ so the sum converges to \(A+B\). For the product, add and subtract \(a_nB\):
 |a_nb_n-AB|\le|a_n||b_n-B|+|B||a_n-A|,
 \]
 and \(|a_n|\) is bounded because a convergent sequence is bounded. The quotient follows from the product and from \(1/b_n\to1/B\), which uses \(|b_n|>|B|/2\) eventually. The squeeze theorem handles comparisons: if \(b_n\le a_n\le c_n\) and \(b_n,c_n\to L\), then \(a_n\to L\). The monotone convergence theorem supplies limits without a candidate: a bounded increasing sequence converges to its supremum. These tools replace most epsilon arguments, but each rests on the definition.
+
+### Common mistake
+
+A common mistake when working with Limit of a sequence is to skip the step "State the epsilon condition for convergence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Monotone sequences and Bounded sequences and provides the foundation for Subsequences and the Bolzano-Weierstrass theorem and Stirling's approximation.

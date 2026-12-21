@@ -27,3 +27,11 @@ The reciprocal of a mixed number is not the mixed number flipped: \(2\frac{1}{3}
 ## Worked example
 
 The reciprocal of \(\frac{3}{5}\) is \(\frac{5}{3}\), because \(\frac{3}{5} \times \frac{5}{3} = \frac{15}{15} = 1\). For the whole number 4, first write \(\frac{4}{1}\), then invert to \(\frac{1}{4}\), and \(4 \times \frac{1}{4} = 1\).
+
+## Definition
+
+A reciprocal undoes multiplication: two numbers are reciprocals when their product is one.
+
+## Related concepts
+
+This lesson builds on Reduce fraction to lowest terms and provides the foundation for Unit fractions.

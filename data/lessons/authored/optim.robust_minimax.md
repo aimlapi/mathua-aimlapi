@@ -39,3 +39,11 @@ The robust problem is \(\min_x \max_{a \in U} f(x,a)\). When \(f\) is convex in 
 ### Common mistake
 
 Robustifying against the centre of the uncertainty set. The centre is the nominal value, and the entire point of the robust formulation is that the worst case occurs at the boundary, so a solution tuned to the centre has no robustness guarantee at all.
+
+## Definition
+
+The design is chosen to minimise the worst loss over that set, which turns a single optimisation into a minimax problem over the uncertainty.
+
+## Related concepts
+
+This lesson builds on Minimax problems and Robust linear programs and provides the foundation for Sharpness-aware minimization, Adversarial training and Distributionally robust optimisation.

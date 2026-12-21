@@ -2,6 +2,8 @@
 
 The epsilon-constraint method keeps one objective and turns the others into bounds. Sweeping the bounds traces the front, including nonconvex parts.
 
+This lesson develops The epsilon-constraint method in optimization. It brings together The idea, Choosing epsilon and Feasibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 One objective is minimised while every other objective is constrained below a bound. The result is Pareto optimal when the bound is tight.
@@ -41,3 +43,11 @@ For every Pareto optimal point there is an epsilon vector whose epsilon-constrai
 ### Common mistake
 
 Tightening epsilon past feasibility. When the bound excludes the feasible set the subproblem is infeasible, and that says nothing about the original problem.
+
+## Definition
+
+One objective is minimised while every other objective is constrained below a bound.
+
+## Related concepts
+
+This lesson builds on The Pareto front and applies them to The epsilon-constraint method.

@@ -2,6 +2,8 @@
 
 The tangent half-angle substitution turns trigonometric expressions into rational functions.
 
+This lesson develops Tangent half-angle substitution in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The tangent half-angle substitution turns trigonometric expressions into rational functions. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Evaluate $\int \frac{d\theta}{1 + \sin\theta}$.
 ### Counterexample
 
 The substitution is undefined at $\theta = \pi$, where $t$ is infinite, so an integral across that point must be split. For $\int_0^{2\pi}\frac{d\theta}{1+\sin\theta}$ the substitution alone does not cover the whole interval, and the improper limits at $\pi$ must be handled separately. Treating the substitution as global misses the singular point of the parametrisation.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Tangent half-angle substitution is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Half-angle formulas and Sum and difference formulas and applies them to Tangent half-angle substitution.

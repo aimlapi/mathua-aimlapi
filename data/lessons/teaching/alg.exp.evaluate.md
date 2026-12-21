@@ -2,12 +2,14 @@
 
 In this section, we look at some properties of exponents that we can use when simplifying expressions that have multiplication and exponents.
 
+This lesson develops Evaluate exponential expressions in algebra. It brings together Exponent basics, Exponent rules and Evaluate powers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Exponent Basics
 
 Before we discuss any exponent rules, let's remind ourselves about exponent fundamentals. When working with expressions with exponents, we have the following vocabulary:
 
 $$
- \text{base}^{\text{exponent}} = \text{power} 
+ \text{base}^{\text{exponent}} = \text{power}
 $$
 
 For example, when we calculate $8^{2} = 64$, the *base* is 8, the *exponent* is 2, and the expression $8^{2}$ is called the 2nd *power* of 8.
@@ -15,7 +17,7 @@ For example, when we calculate $8^{2} = 64$, the *base* is 8, the *exponent* is 
 Exponents indicate repeated multiplication. When the exponent is a positive integer, the power can be rewritten as repeated multiplication of the base. For example, the 4th power of 3 can be written as 4 factors of 3 like so:
 
 $$
- 3^{4} = 3 \cdot 3 \cdot 3 \cdot 3 
+ 3^{4} = 3 \cdot 3 \cdot 3 \cdot 3
 $$
 
 ## Exponent Rules
@@ -25,7 +27,7 @@ $$
 If we write out $3^5\cdot 3^2$ without using exponents, we'd have:
 
 $$
- 3^5 \cdot 3^2 = \left(3 \cdot 3\cdot 3\cdot 3\cdot 3\right) \cdot \left(3 \cdot 3\right) 
+ 3^5 \cdot 3^2 = \left(3 \cdot 3\cdot 3\cdot 3\cdot 3\right) \cdot \left(3 \cdot 3\right)
 $$
 
 If we then count how many 3s are being multiplied together, we find we have $5+2=7$, a total of seven 3s. So $3^5\cdot 3^2$ simplifies like this:
@@ -49,7 +51,7 @@ Note that we obtained the exponent of 5 by adding 2 and 3.
 This demonstrates our first exponent rule, the *Product Rule*: when multiplying two  expressions that have the same base, we can simplify the product by adding the exponents.
 
 $$
- x^m \cdot x^n = x^{m+n} 
+ x^m \cdot x^n = x^{m+n}
 $$
 
 **Exercise**
@@ -63,7 +65,7 @@ Multiply $x(x^3+2)$ by using the distributive property.
 According to the distributive property,
 
 $$
- x(x^3+2)=x\cdot x^3 + x\cdot2 
+ x(x^3+2)=x\cdot x^3 + x\cdot2
 $$
 
 How can we simplify that term $x\cdot x^3$? It's really the same as $x^1\cdot x^3$, so according to the Product Rule, it is $x^4$. So we have:
@@ -101,7 +103,7 @@ Note that we obtained the exponent of 6 by multiplying 2 and 3.
 This demonstrates our second exponent rule, the *Power to a Power Rule*: when a  base is raised to an exponent and that expression is raised to another exponent, we multiply the exponents.
 
 $$
- \left(x^m\right)^n = x^{m \cdot n} 
+ \left(x^m\right)^n = x^{m \cdot n}
 $$
 
 ### Product to a Power Rule
@@ -109,7 +111,7 @@ $$
 The third exponent rule deals with having multiplication inside a set of parentheses and an exponent outside the parentheses. If we write out $\left(3t\right)^5$ without using an exponent, we'd have $3t$ multiplied by itself five times:
 
 $$
- (3t)^5= (3t)(3t)(3t)(3t)(3t) 
+ (3t)^5= (3t)(3t)(3t)(3t)(3t)
 $$
 
 Keeping in mind that there is multiplication between every 3 and $t$, and multiplication between all of the parentheses pairs, we can reorder and regroup the factors:
@@ -137,7 +139,7 @@ Note that the exponent on $xy$ can simply be applied to both $x$ and $y$.
 This demonstrates our third exponent rule, the *Product to a Power Rule*: when a  product is raised to an exponent, we can apply the exponent to each factor in the product.
 
 $$
- \left(x\cdot y\right)^n = x^{n}\cdot y^{n} 
+ \left(x\cdot y\right)^n = x^{n}\cdot y^{n}
 $$
 
 **Exercise**
@@ -204,3 +206,11 @@ The rational exponent is defined so that $(a^{m/n})^n=a^m$, which forces $a^{m/n
 ### Common mistake
 
 writing $8^{2/3}$ as $(8^2)^{1/3}$ but then taking the cube root of 16 incorrectly; both routes give 4 only when done exactly.
+
+## Definition
+
+For example, when we calculate $8^{2} = 64$, the *base* is 8, the *exponent* is 2, and the expression $8^{2}$ is called the 2nd *power* of 8.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and provides the foundation for What is a logarithm, Graphs of exponential functions and Geometric sequences: common ratio and nth term.

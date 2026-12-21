@@ -2,6 +2,8 @@
 
 Not every sample carries the same information. Importance sampling draws samples from a chosen distribution and reweights them so the estimator stays unbiased.
 
+This lesson develops Importance sampling in optimization. It brings together Weighted estimator, Choosing the distribution and The variance trade and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The weighted estimator
 
 If a sample is drawn with probability q instead of the uniform p, its contribution is weighted by p over q. The weighted average is unbiased for the original expectation and can have much lower variance.
@@ -39,3 +41,11 @@ Importance sampling is unbiased whenever the proposal is positive where the targ
 ### Common mistake
 
 Using a proposal with thin tails. A rare draw then gets a huge weight, the variance becomes infinite, and the estimate is dominated by one sample.
+
+## Definition
+
+If a sample is drawn with probability q instead of the uniform p, its contribution is weighted by p over q.
+
+## Related concepts
+
+This lesson builds on Control variates and provides the foundation for Stratified sampling and Rank-one sampling.

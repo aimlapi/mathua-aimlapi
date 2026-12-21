@@ -158,3 +158,7 @@ This equation, known as Euler's identity, unites five fundamental mathematical c
 ### Common mistake
 
 Multiplying the exponents when powers are multiplied. \(2^3 \times 2^2\) is \(2^5\), not \(2^6\).
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and provides the foundation for Evaluate simple exponents.

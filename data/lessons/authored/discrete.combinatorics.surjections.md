@@ -1,5 +1,7 @@
 # Counting onto functions
 
+This lesson develops Counting onto functions in discrete math. It brings together Choosing the image set, Inclusion and exclusion and The case that matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Choosing the image set
 
 A function from an \(m\)-element set to an \(n\)-element set is onto when every element of the codomain is hit at least once. Counting them means removing the cases that miss an image.
@@ -72,3 +74,11 @@ Count the onto functions from a 5-element set to a 3-element set.
 ### Common mistake
 
 Using $n^m=243$, which counts all functions including those missing an image point; the difference $243-150=93$ is exactly the number of non-surjective ones.
+
+## Definition
+
+A function from an \(m\)-element set to an \(n\)-element set is onto when every element of the codomain is hit at least once.
+
+## Related concepts
+
+This lesson builds on Inclusion-exclusion principle and Combinations and provides the foundation for Stirling numbers of the second kind.

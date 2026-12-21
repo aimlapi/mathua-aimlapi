@@ -1,5 +1,7 @@
 # The z-score
 
+This lesson develops The z-score in statistics. It brings together Standard deviations from the mean, Standardising and What the sign and size mean and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Standard deviations from the mean
 
 A z-score says how many standard deviations a value lies from the mean, and in which direction. It is the difference from the mean divided by the standard deviation, so a value one standard deviation above the mean has a z-score of one.
@@ -45,3 +47,15 @@ $$\operatorname{Var}(Z) = \frac{\operatorname{Var}(X)}{\sigma^2} = 1.$$
 So standardising always produces mean zero and variance one, whatever the original location and scale. The operation is affine, so it preserves the shape of the distribution: a normal becomes standard normal, a skewed distribution stays skewed with the same skewness.
 
 For a normal variable, the standardised value can be looked up in the standard normal table, which is why the transformation is the first step of a normal-probability calculation. For any variable with finite variance, Chebyshev's inequality bounds the tails: $P(|Z| \ge k) \le 1/k^2$. That bound is loose, but it needs no shape assumption, and it makes the same point: the size of a z-score measures distance in units that are comparable across distributions.
+
+## Definition
+
+It is the difference from the mean divided by the standard deviation, so a value one standard deviation above the mean has a z-score of one.
+
+### Common mistake
+
+A common mistake when working with The z-score is to skip the step "Define a z-score" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to The z-score.

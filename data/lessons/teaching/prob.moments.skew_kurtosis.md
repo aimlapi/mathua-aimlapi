@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Skewness and kurtosis in probability theory. It brings together Third and fourth moments, Reading skewness and Excess kurtosis and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Third and fourth moments
 
 The mean and variance describe location and spread. Skewness uses the third central moment and kurtosis uses the fourth:
@@ -80,3 +82,11 @@ standardised moment with that of the normal law; a distribution can be sharply
 peaked and still have negative excess kurtosis, as the Bernoulli law with
 \(\gamma_2=-2\) shows. The quantity is driven by tail mass, and the peak is a
 by-product of the shape, not its definition.
+
+## Definition
+
+Standardised skewness is $\mu_3/\sigma^3$, and standardised kurtosis is $\mu_4/\sigma^4$.
+
+## Related concepts
+
+This lesson builds on Variance by the second moment and Expectation of a function of a random variable and applies them to Skewness and kurtosis.

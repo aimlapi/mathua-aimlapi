@@ -2,6 +2,8 @@
 
 A nonlinear inequality describes a region rather than a curve. The boundary curve and a test point determine the region.
 
+This lesson develops Nonlinear inequalities in two variables in precalculus. It brings together The boundary, Test points and Solid and dashed boundaries and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The boundary
 
 Replace the inequality by an equation to draw the boundary. A strict inequality uses a dashed boundary. A non-strict inequality uses a solid boundary.
@@ -45,3 +47,11 @@ Describe the region $y\ge x^2$ and $y\le4$.
 ### Common mistake
 
 Testing a point on the boundary curve, where the inequality is an equality and the test decides nothing. Choose an interior point.
+
+## Definition
+
+A nonlinear inequality describes a region rather than a curve.
+
+## Related concepts
+
+This lesson builds on Nonlinear systems of equations and Polynomial and rational inequalities and applies them to Nonlinear inequalities in two variables.

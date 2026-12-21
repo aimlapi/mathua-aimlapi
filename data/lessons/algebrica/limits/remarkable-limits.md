@@ -1,5 +1,6 @@
 # Remarkable Limits
 
+This lesson develops Concept of a limit in calc1. It brings together Introduction, The trigonometric fundamental limit and The tangent limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -225,3 +226,11 @@ As \(x\to 0\), also \(u\to 0\), so the limit is \(3\cdot 1=3\).
 numerator and denominator vanish together, and their ratio tends to 1. The
 value 1 also depends on measuring angles in radians; in degrees the same
 quotient tends to \(\pi/180\).
+
+## Definition
+
+They are used in calculations and help describe both the local behaviour of functions and their behaviour at infinity.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Geometric sequences and provides the foundation for Estimate limits numerically, Difference quotient, Sequences: definition and notation and Epsilon-delta definition of a limit.

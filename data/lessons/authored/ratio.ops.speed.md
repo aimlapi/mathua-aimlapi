@@ -37,3 +37,11 @@ A train travels 315 km in 3.5 hours. Find its average speed.
 ### Common mistake
 
 Time divided by distance is the reciprocal rate, not the speed. Computing 3.5/315 ≈ 0.011 h/km gives hours per kilometre, a pace rather than a speed. Check the unit to catch an inverted division.
+
+## Definition
+
+Speed is distance per unit time, a rate whose unit follows from the quantities divided.
+
+## Related concepts
+
+This lesson builds on Unit rates and applies them to Speed as a unit rate.

@@ -2,6 +2,8 @@
 
 The Arnoldi iteration generalises Lanczos to nonsymmetric matrices. It builds an orthonormal basis and an upper Hessenberg matrix whose eigenvalues approximate those of the operator.
 
+This lesson develops The Arnoldi iteration in numerical analysis. It brings together Gram-Schmidt, The Hessenberg matrix and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Gram-Schmidt
 
 Each new vector is orthogonalised against every previous basis vector, so the recurrence is long rather than three-term. Modified Gram-Schmidt is used in practice for stability.
@@ -41,3 +43,11 @@ At step $j$ the vector $Av_j$ is orthogonalised against $v_1,\dots,v_j$, and the
 ### Common mistake
 
 skipping reorthogonalisation in longer runs; the computed basis then loses orthogonality and the Ritz values drift away from the true spectrum.
+
+## Definition
+
+Each new vector is orthogonalised against every previous basis vector, so the recurrence is long rather than three-term.
+
+## Related concepts
+
+This lesson builds on The QR algorithm and applies them to The Arnoldi iteration.

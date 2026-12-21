@@ -37,3 +37,11 @@ Take $P_3$ with vertices 1,2,3 and edges $\{12,23\}$. Its largest clique is $\{1
 ### Common mistake
 
 A reduction proves hardness only in the direction $L\le_p L'$: showing $L'\le_p L$ says nothing about $L'$ being hard. A second mistake is concluding hardness without checking membership in NP, which is what separates NP-complete from NP-hard.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Polynomial-time reductions and Boolean satisfiability and provides the foundation for The Cook-Levin theorem, Space complexity, The time hierarchy theorem and coNP.

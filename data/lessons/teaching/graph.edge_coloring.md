@@ -16,3 +16,11 @@ Edge coloring is vertex coloring of the line graph, but the structure gives a mu
 ## Vizing's theorem
 
 Vizing proved $\chi' \le \Delta + 1$ for every simple graph, and both values occur. Deciding whether a graph is class 1 is NP-hard in general. For bipartite graphs König's line-coloring theorem gives the exact value $\chi' = \Delta$, which is why timetabling and scheduling problems on bipartite graphs are tractable.
+
+### Common mistake
+
+A common mistake when working with Edge coloring is to skip the step "Color the line graph" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph coloring and chromatic number and provides the foundation for The Hajnal-Szemeredi theorem, Acyclic coloring and Total coloring.

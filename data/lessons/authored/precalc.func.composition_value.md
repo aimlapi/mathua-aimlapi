@@ -1,5 +1,7 @@
 # Composition of functions
 
+This lesson develops Composition of functions in precalculus. It brings together Inside out, Order matters and Composition and inverses and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inside out
 
 The composition \((f \circ g)(x)\) means \(f(g(x))\): apply \(g\) first and then \(f\). The order of the letters is the reverse of the order of the operations, which is the single most common mistake in reading a composition.
@@ -45,3 +47,11 @@ Let $f(x)=\sqrt{x-1}$ and $g(x)=x^{2}$.
 ### Common mistake
 
 Reading $f\circ g$ as $f(x)\cdot g(x)$, or composing in the order written left to right. The rightmost function acts first, and the domain of the composite is not simply the domain of either piece.
+
+## Definition
+
+The composition \((f \circ g)(x)\) means \(f(g(x))\): apply \(g\) first and then \(f\).
+
+## Related concepts
+
+This lesson builds on Inverse functions and provides the foundation for Decomposing a function and Verifying inverse functions by composition.

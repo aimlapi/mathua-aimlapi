@@ -1,3 +1,5 @@
+This lesson develops Heaviside step function in precalculus. It brings together Properties, Translating the step and writing piecewise functions compactly and Laplace transform of the Heaviside function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The Heaviside step function is 0 to the left of the origin and 1 to the right. With $H(0)=\frac{1}{2},$ its piecewise definition is:
@@ -252,3 +254,11 @@ If $x<a$ then $x-a<0$ so $H(x-a)=0$ and the product vanishes. If $x\ge a$ then $
 ### Common mistake
 
 Treating the switch point as making the function continuous. A jump at $a$ is the whole purpose of the function; a value chosen at $a$ cannot remove it.
+
+## Definition
+
+The Heaviside step function is 0 to the left of the origin and 1 to the right.
+
+## Related concepts
+
+This lesson builds on Piecewise-defined functions and Evaluate a function at a given value and applies them to Heaviside step function.

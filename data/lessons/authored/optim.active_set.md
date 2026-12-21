@@ -39,3 +39,11 @@ At each iteration an active-set method solves an equality-constrained subproblem
 ### Common mistake
 
 Keeping a constraint in the working set whose multiplier is negative. That constraint is pulling the solution the wrong way, and dropping it strictly lowers the objective.
+
+## Definition
+
+The name describes the data structure as much as the algorithm.
+
+## Related concepts
+
+This lesson builds on Active and inactive constraints, The simplex pivot, The KKT matrix and Projected gradient descent and provides the foundation for Model predictive control.

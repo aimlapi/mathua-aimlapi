@@ -1,3 +1,5 @@
+This lesson develops Irrational (root) functions in algebra. It brings together The square root function, Roots of odd index and Domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 An irrational function is an algebraic function defined by an expression that, after simplification, contains the independent variable under a radical of index greater than one. A rational power with a non-integer exponent can denote a radical, but the equivalence depends on the domain conventions for negative bases. A basic form is a root applied to a rational expression:
@@ -231,3 +233,7 @@ The square root of a negative real is not real, so the domain is $x\ge0$. For $0
 ### Common mistake
 
 writing the domain as $[0,\infty)$ because the parent function has that domain, ignoring the shift.
+
+## Related concepts
+
+This lesson builds on Determining the domain of a function and Simplify square roots and applies them to Irrational (root) functions.

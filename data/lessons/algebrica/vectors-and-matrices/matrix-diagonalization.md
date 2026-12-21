@@ -1,5 +1,6 @@
 # Matrix Diagonalization
 
+This lesson develops Matrix diagonalization in linear algebra. It brings together The diagonalization condition, Eigenvalues and eigenvectors and Algebraic and geometric multiplicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## The diagonalization condition
 
@@ -213,3 +214,11 @@ Diagonalise $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$.
 ### Common mistake
 
 Writing $A=PDP^{-1}$ with $P$ whose columns are not eigenvectors, or using $P^{-1}DP$ and getting a different matrix.
+
+## Definition
+
+A square matrix is said to be diagonalizable when it is possible to find a basis of the underlying vector space consisting entirely of eigenvectors of that matrix.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and provides the foundation for The matrix exponential, Singular value decomposition, The spectral theorem for symmetric matrices and The Cayley-Hamilton theorem.

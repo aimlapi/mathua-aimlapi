@@ -55,3 +55,15 @@ $$E\left[\sum_i (x_i-\bar{x})^2\right] = n\sigma^2 - n\frac{\sigma^2}{n} = (n-1)
 so dividing by $n-1$ is unbiased. Dividing by $n$ would underestimate $\sigma^2$ on average.
 
 The standard deviation is the square root of the variance, which returns the measure to the units of the data. It is not linear: $\operatorname{sd}(aX+b) = |a|\operatorname{sd}(X)$, so shifting does not change spread and scaling multiplies it by the absolute factor. For independent variables the variances add, which is why the standard deviation of a sum grows like the square root of the number of terms.
+
+## Definition
+
+It is the square root of variance, so it is in the same units as the data.
+
+### Common mistake
+
+A common mistake when working with Standard deviation is to skip the step "Read the mean from the data" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Variance and Calculate the mean and provides the foundation for Correlation coefficient, The empirical rule, Skewness and distribution shape and Coefficient of variation.

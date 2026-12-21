@@ -25,3 +25,11 @@ From 9:45 to 11:20. From 9:45 to 10:00 is 15 minutes, 10:00 to 11:00 is one hour
 ### Common mistake
 
 Subtracting \(11:20 - 9:45\) digit by digit and getting 1 hour 25 minutes, because 20 minus 45 needs regrouping.
+
+## Definition
+
+Elapsed time is the difference between an end time and a start time.
+
+## Related concepts
+
+This lesson builds on Two-digit subtraction and applies them to Elapsed time.

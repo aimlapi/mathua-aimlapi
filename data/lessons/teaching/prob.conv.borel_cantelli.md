@@ -41,3 +41,7 @@ A fair coin is tossed repeatedly, and $A_n$ is the event that the first $n$ toss
 ### Common mistake
 
 using the second lemma without independence. Take $A_n=A_1$ for every $n$, with $P(A_1)=1$. The probabilities sum to infinity but the event occurs either always or never, so infinitely often has probability one, not the conclusion the divergent sum would suggest for independent events.
+
+## Related concepts
+
+This lesson builds on Continuity of probability and applies them to The Borel-Cantelli lemmas.

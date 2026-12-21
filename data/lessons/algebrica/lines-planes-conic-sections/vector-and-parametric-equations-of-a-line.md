@@ -1,3 +1,5 @@
+This lesson develops Vector and parametric equations of a line in linear algebra. It brings together From Cartesian to vector form, Parametric form and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From Cartesian to vector form
 
 We’ve seen that the equation of a line can be written in [Cartesian form](<../lines>), such as the explicit equation: \[y = mx + q \]
@@ -115,3 +117,11 @@ Dropping the parameter without solving for it produces a relation in $x$ and $y$
 ## Theorem (eliminating the parameter describes the path)
 
 If $x=f(t)$, $y=g(t)$ on an interval $I$, then every graph point satisfies the eliminated relation obtained by removing $t$, and the direction of travel is the direction in which $(f(t),g(t))$ moves as $t$ increases.
+
+## Definition
+
+where the line is described using coordinates in the plane.
+
+## Related concepts
+
+This lesson builds on Vectors: magnitude and direction and provides the foundation for Equations of a plane.

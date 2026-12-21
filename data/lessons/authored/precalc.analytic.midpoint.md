@@ -2,6 +2,8 @@
 
 The midpoint of a segment averages the coordinates of its endpoints. It is the point halfway along the segment in both directions.
 
+This lesson develops The midpoint formula in precalculus. It brings together The formula, Missing endpoint and Three dimensions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 The midpoint coordinates are the averages of the corresponding endpoint coordinates.
@@ -43,3 +45,11 @@ Find the midpoint of $(-3,4)$ and $(7,-2)$.
 ### Common mistake
 
 Subtracting instead of adding: the midpoint is an average, and averaging means adding then halving. Subtracting gives a displacement, not a location.
+
+## Definition
+
+It is the point halfway along the segment in both directions.
+
+## Related concepts
+
+This lesson builds on The distance formula and applies them to The midpoint formula.

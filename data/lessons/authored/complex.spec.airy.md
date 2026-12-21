@@ -2,6 +2,8 @@
 
 Airy functions solve y''=xy and describe turning points, with a fixed Wronskian.
 
+This lesson develops Airy functions in complex numbers. It brings together Equation, Two solutions and Wronskian and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equation
 
 The Airy equation \(y''=xy\) has two independent solutions, \(\operatorname{Ai}\) and \(\operatorname{Bi}\).
@@ -45,3 +47,11 @@ Find the power series of $\operatorname{Ai}$ about 0 up to $z^3$ and locate the 
 ### Common mistake
 
 Expecting $\operatorname{Ai}$ to decay for negative arguments. For $x \to -\infty$ it oscillates with slowly growing amplitude, $\operatorname{Ai}(x) \sim \pi^{-1/2}|x|^{-1/4}\sin(\frac23|x|^{3/2} + \frac\pi4)$, which is why the zeros accumulate on the negative axis.
+
+## Definition
+
+Because the equation is second order, its solution space has dimension two and every solution is a combination of the pair.
+
+## Related concepts
+
+This lesson builds on Bessel functions of complex order and applies them to Airy functions.

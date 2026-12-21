@@ -35,3 +35,7 @@ Trees admit decompositions with bags equal to edges, of size 2. A clique needs a
 ### Common mistake
 
 using the number of bags instead of the bag size; a decomposition with many small bags can have small treewidth.
+
+## Related concepts
+
+This lesson builds on Graph minors and provides the foundation for Matroids, Graph bandwidth and Planar separators.

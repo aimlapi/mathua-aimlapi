@@ -7,14 +7,14 @@ The real numbers obey commutative, associative and distributive laws, which just
 
 Before discussing the algebraic properties of real numbers, it is essential to clarify how operations are performed in an expression. The fundamental properties of real numbers allow us to manipulate expressions, but the order of operations ensures that every expression has a well-defined and unambiguous value. When an expression involves several operations at once, we follow a precise and universally accepted sequence. A commonly used mnemonic is PEMDAS:
 
-- P = Parentheses  
-- E = Exponents  
-- M = Multiplication  
-- D = Division  
-- A = Addition  
-- S = Subtraction  
+- P = Parentheses
+- E = Exponents
+- M = Multiplication
+- D = Division
+- A = Addition
+- S = Subtraction
 
-This means that expressions inside parentheses are evaluated first. Exponents are computed next. Multiplication and division are performed from left to right. Addition and subtraction are then carried out from left to right.  
+This means that expressions inside parentheses are evaluated first. Exponents are computed next. Multiplication and division are performed from left to right. Addition and subtraction are then carried out from left to right.
 
 > Multiplication and division have equal precedence (as do addition and subtraction). When two operations have the same priority, they are evaluated from left to right.
 
@@ -217,3 +217,11 @@ Use properties to simplify 7 + (3 + x).
 ### Common mistake
 
 Subtraction and division are not associative or commutative, so the laws do not apply to them directly. Rearranging 7 − (3 − x) as (7 − 3) − x changes the value; rewrite subtraction as adding the opposite first.
+
+## Definition
+
+Additive inverses and the zero product property are the tools used to solve equations.
+
+## Related concepts
+
+This lesson builds on What is a variable and applies them to Properties of real numbers.

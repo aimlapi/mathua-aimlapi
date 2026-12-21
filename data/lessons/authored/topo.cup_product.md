@@ -2,6 +2,8 @@
 
 The cup product multiplies cohomology classes. It turns the direct sum of cohomology groups into a graded ring.
 
+This lesson develops The cup product in topology. It brings together Degree, Graded commutativity and Cohomology rings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Degree
 
 The cup product of a class of degree p and a class of degree q has degree p plus q. The product is bilinear and associative. Degree is therefore additive under the cup product.
@@ -57,3 +59,15 @@ The product is graded commutative, not commutative. On the torus $T^2$ let $a, b
 $$a \smile b = -\, b \smile a,$$
 
 because $pq = 1$ is odd, and $a \smile b$ is a generator of $H^2(T^2;\mathbb{Z}) \cong \mathbb{Z}$, hence non-zero. So $a \smile b \neq b \smile a$ as cohomology classes, even though the two have the same order.
+
+## Definition
+
+The product is bilinear and associative.
+
+### Common mistake
+
+A common mistake when working with The cup product is to skip the step "State the relation for the cup product" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cohomology and applies them to The cup product.

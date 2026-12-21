@@ -51,3 +51,7 @@ Find the generating function of the Fibonacci numbers $a_0 = 0$, $a_1 = 1$, $a_n
 ### Common mistake
 
 Shifting the index when multiplying by $x$. The term $xG(x)$ has coefficients $a_{n-1}$, so starting the sum at $n = 0$ silently uses $a_{-1}$; the corresponding initial terms must be removed from the left side.
+
+## Related concepts
+
+This lesson builds on Recurrence relations and Strong induction and well-ordering and provides the foundation for Exponential generating functions.

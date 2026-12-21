@@ -2,6 +2,8 @@
 
 The residual of an approximate solution measures how far the system is from being satisfied. It is computable without knowing the error.
 
+This lesson develops Residuals of iterative solvers in linear algebra. It brings together Definition, Recursion and Stopping and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For an approximate solution x, the residual is b minus Ax. Its norm bounds the error through the condition number of A.
@@ -43,3 +45,7 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, $b=(1,0)$, $x=(0.999,0)$.
 ### Common mistake
 
 Stopping on $\|r\|<\tau$ alone. A small residual says nothing about the error when the matrix is ill-conditioned.
+
+## Related concepts
+
+This lesson builds on Solving systems with matrices and applies them to Residuals of iterative solvers.

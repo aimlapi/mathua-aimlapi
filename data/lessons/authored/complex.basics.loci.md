@@ -39,3 +39,15 @@ Describe the locus $|z - 1| = |z + 3i|$ and find its distance from the origin.
 ## Derivation
 
 The equation $|z - a| = |z - b|$ says the squared distances are equal, and expanding gives a linear equation because the quadratic terms $x^2 + y^2$ cancel. The general locus $|z - a| = r$ is a circle, and $|z - a| = k|z - b|$ with $k \ne 1$ is an Apollonius circle whose centre lies on the line $ab$; the case $k = 1$ degenerates to the perpendicular bisector, a line, which can be regarded as a circle through the point at infinity.
+
+## Definition
+
+A condition on \(z\) selects a set of points, and the usual conditions are written with moduli: a fixed distance from one point gives a circle, and equal distances to two points give a line.
+
+### Common mistake
+
+A common mistake when working with Loci in the complex plane is to skip the step "Read a modulus as a distance" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modulus of a complex number and Parallel and perpendicular lines and provides the foundation for Circles in the complex plane.

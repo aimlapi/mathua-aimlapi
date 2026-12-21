@@ -39,3 +39,7 @@ Let $X$ be the number of heads in two tosses, on $\Omega=\{HH,HT,TH,TT\}$ with e
 ### Common mistake
 
 treating $X$ as a number rather than a function. Two different random variables on the same space can share a distribution, as $X$ and $2-X$ here do.
+
+## Related concepts
+
+This lesson builds on Discrete random variables and provides the foundation for The probability mass function.

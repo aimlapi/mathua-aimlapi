@@ -2,6 +2,8 @@
 
 Boole’s rule integrates over four subintervals using five function values and a fixed set of weights.
 
+This lesson develops Boole's rule in numerical analysis. It brings together The five-point weights, The integral estimate and Composite Boole and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The five-point weights
 
 Boole’s rule uses the weights 7, 32, 12, 32 and 7. The weighted sum is \(7f_0+32f_1+12f_2+32f_3+7f_4\).
@@ -49,3 +51,11 @@ The weights are those of the exact integral of the quartic interpolant through t
 ### Common mistake
 
 using Simpson weights with five points, which silently halves the accuracy and breaks the exactness on quartics.
+
+## Definition
+
+The weighted sum is \(7f_0+32f_1+12f_2+32f_3+7f_4\).
+
+## Related concepts
+
+This lesson builds on Simpson's rule and applies them to Boole's rule.

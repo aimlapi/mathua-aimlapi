@@ -22,3 +22,11 @@ Invert the lower fraction only, never the upper one and never both. For
 \(\frac{1/2}{3/4}\) the value is \(\frac{1}{2} \times \frac{4}{3} = \frac{2}{3}\).
 Flipping both fractions gives \(\frac{2}{1} \times \frac{3}{4} = \frac{3}{2}\), a different
 number, so the rule is not symmetric in the two levels of the stack.
+
+## Definition
+
+It is a division written in stacked form, so it simplifies by multiplying by the reciprocal of the lower fraction.
+
+## Related concepts
+
+This lesson builds on Complex fractions and applies them to Simplifying a complex fraction.

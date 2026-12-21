@@ -29,3 +29,11 @@ Place $17/5$ on the number line. Divide the numerator by the denominator: $17 \d
 ### Common mistake
 
 The remainder is not the value of the fractional part. For $17/5$ the remainder is 2, but the mixed number is $3\frac{2}{5}$, not $3\frac{2}{1}$. The remainder counts leftover pieces, and each piece is one fifth of a unit, so the fractional part is $2/5$.
+
+## Definition
+
+An improper fraction has a numerator at least as large as its denominator, so its value is one or greater.
+
+## Related concepts
+
+This lesson builds on Fractions on the number line and Convert mixed number to improper fraction and applies them to Improper fractions on the number line.

@@ -2,6 +2,8 @@
 
 A modular inverse undoes multiplication modulo n. It exists exactly when the multiplier is coprime to the modulus, and the extended Euclidean algorithm finds it.
 
+This lesson develops Modular inverses in number theory. It brings together The inverse congruence, Solving a linear congruence and Why coprimality matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inverse congruence
 
 The inverse of a modulo n is the least residue x with a x congruent to 1 modulo n. The extended Euclidean algorithm writes 1 as a combination of a and n, and the coefficient of a is the inverse. Reduce that coefficient into the range 0 to n minus 1.
@@ -39,3 +41,11 @@ If $ax\equiv 1$ then $ax-1=qm$, so any common divisor of $a$ and $m$ divides 1, 
 ### Common mistake
 
 Inverting when the gcd is not 1. Modulo 8 the number 6 has no inverse because $\gcd(6,8)=2$, and $6x$ is always even.
+
+## Definition
+
+It exists exactly when the multiplier is coprime to the modulus, and the extended Euclidean algorithm finds it.
+
+## Related concepts
+
+This lesson builds on Bézout's identity and provides the foundation for Repeating decimal periods, Shamir secret sharing and Elliptic curve cryptography.

@@ -1,5 +1,7 @@
 # AdamW optimization
 
+This lesson develops AdamW optimization in machine learning. It brings together Decoupled decay, The adaptive step and The combined update and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Decoupled decay
 
 AdamW separates weight decay from the adaptive gradient update. The decay term shrinks the weights directly instead of adding a penalty to the gradient.
@@ -41,3 +43,11 @@ With L2, the gradient becomes $g+\lambda w$; after the adaptive scaling the upda
 ### Common mistake
 
 assuming AdamW and Adam with L2 are equivalent; the difference is largest for the coordinates with small gradients.
+
+## Definition
+
+In the simplest case the step is the learning rate times the normalized gradient.
+
+## Related concepts
+
+This lesson builds on Adam optimizer details and applies them to AdamW optimization.

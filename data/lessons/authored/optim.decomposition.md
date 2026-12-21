@@ -2,6 +2,8 @@
 
 Decomposition splits a large problem into subproblems that are coupled by a few constraints. Prices on those constraints coordinate the subproblems.
 
+This lesson develops Decomposition in optimization. It brings together Blocks, Coordinating and Dual prices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Blocks
 
 The variables divide into groups that appear in separate constraints. Only a few rows link the groups, and those rows are the coupling.
@@ -41,3 +43,11 @@ Dual decomposition splits a problem whose only coupling is through shared constr
 ### Common mistake
 
 Expecting exact feasibility at every iteration. The blocks minimise their own Lagrangians, and feasibility is reached only at convergence of the price.
+
+## Definition
+
+Decomposition splits a large problem into subproblems that are coupled by a few constraints.
+
+## Related concepts
+
+This lesson builds on Sensitivity ranges and provides the foundation for Dual decomposition, Block coordinate descent, Column generation and Benders decomposition.

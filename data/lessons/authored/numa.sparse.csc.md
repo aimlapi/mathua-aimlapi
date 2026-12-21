@@ -41,3 +41,11 @@ The same argument as for CSR applies with rows and columns exchanged: the column
 ### Common mistake
 
 assuming CSR and CSC store different numbers; they hold the same nonzeros, and only the grouping differs, so conversion costs one pass.
+
+## Definition
+
+Values and row indices are grouped by column, and a pointer array of length n+1 marks where each column begins.
+
+## Related concepts
+
+This lesson builds on Compressed sparse row storage and applies them to Compressed sparse column storage.

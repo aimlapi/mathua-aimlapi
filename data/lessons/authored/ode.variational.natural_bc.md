@@ -41,3 +41,11 @@ Minimise $J=\int_0^1y'^2dx$ with $y(0)=0$ and $y(1)$ free.
 ### Common mistake
 
 Imposing $y(1)=0$ out of habit. The endpoint is free, and the natural condition is a statement about the derivative, not the value.
+
+## Definition
+
+When an endpoint is free the variation does not vanish there, and stationarity adds a boundary condition.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and applies them to Natural boundary conditions.

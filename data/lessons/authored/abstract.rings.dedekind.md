@@ -43,3 +43,15 @@ Factor the ideal $(6)$ in $\mathbb{Z}[\sqrt{-5}]$.
 ### Counterexample
 
 The element 6 above shows that a Dedekind domain need not be a UFD, so ideal factorisation does not give element factorisation. In $\mathbb{Z}[\sqrt{-5}]$ the two factorisations $2\cdot3$ and $(1+\sqrt{-5})(1-\sqrt{-5})$ are both genuine, and the class group is of order 2, measuring the obstruction. Dedekind's theorem is about ideals, and reading it as a statement about elements is a category error.
+
+## Definition
+
+Dedekind domains studies a Dedekind domain is an integrally closed Noetherian domain in which every nonzero ideal factors uniquely into primes.
+
+### Common mistake
+
+A common mistake when working with Dedekind domains is to skip the step "State the relation behind dedekind domains" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fractional ideals and Noetherian rings and Hilbert basis theorem and provides the foundation for Integral closure.

@@ -69,3 +69,11 @@ Take vertices $s,a,b,c,d,e$ with edges $s-a,s-b,a-c,b-c,c-d,d-e$.
 ### Common mistake
 
 Depth-first search also reaches every vertex, but the first time it reaches one it may have taken a long detour, so depth-first discovery order is not distance order. A second mistake is reading the BFS tree depth from the queue order rather than from the recorded layer numbers.
+
+## Definition
+
+A graph is more than a pile of edges: what matters is how vertices link together.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and provides the foundation for Trees and spanning trees, Eulerian trails, Hamiltonian and coloring, Finite state machines and Distance and diameter.

@@ -2,6 +2,8 @@
 
 A Gauss-Kronrod pair adds nodes to a Gauss rule so the same evaluations also give an error estimate.
 
+This lesson develops Gauss-Kronrod quadrature in numerical analysis. It brings together The embedded pair, The error estimate and Composite cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The embedded pair
 
 A 7-15 Gauss-Kronrod rule uses 15 nodes. Seven of them are the original Gauss nodes.
@@ -47,3 +49,11 @@ The Kronrod nodes and weights are chosen so that the rule is exact to degree $3n
 ### Common mistake
 
 reporting the Kronrod value while quoting the Gauss error; the pair must be used together, the higher rule providing the estimate.
+
+## Definition
+
+Seven of them are the original Gauss nodes.
+
+## Related concepts
+
+This lesson builds on Gaussian quadrature and applies them to Gauss-Kronrod quadrature.

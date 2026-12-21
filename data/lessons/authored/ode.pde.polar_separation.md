@@ -43,3 +43,11 @@ Take $u=r^2\cos2\theta$.
 ### Common mistake
 
 Allowing $n$ to be non-integer, which gives functions that are not single valued on the disc, or keeping $r^{-n}$ inside a region containing the origin.
+
+## Definition
+
+The angular problem is periodic, so its eigenvalues are squares of integers.
+
+## Related concepts
+
+This lesson builds on Laplace equation and Sturm-Liouville theory and provides the foundation for Spherical harmonics.

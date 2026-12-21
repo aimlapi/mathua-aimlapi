@@ -43,3 +43,15 @@ Build $\sqrt{2}$ as a cut and check it is not rational.
 ### Counterexample
 
 The rationals themselves show the construction is necessary: $S = \{q \in \mathbb{Q} : q^2 < 2\}$ is nonempty and bounded above in $\mathbb{Q}$ (by 2, say) but has no least upper bound there. The cut version repairs this by adding the missing point as a set rather than as a number, which is exactly what order completeness asks for.
+
+## Definition
+
+A Dedekind cut is a way to build a real number out of rationals alone.
+
+### Common mistake
+
+A common mistake when working with Dedekind cuts is to skip the step "Name the lower set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The completeness axiom and applies them to Dedekind cuts.

@@ -45,3 +45,7 @@ Using $(1+r)^{t}$ for continuous growth; that is annual compounding, and it unde
 ## Theorem (continuous growth has constant relative rate)
 
 If $A=Pe^{rt}$ then $A'/A=r$ at every time, so the doubling time is $\ln2/r$ regardless of $P$.
+
+## Related concepts
+
+This lesson builds on Compound interest and applies them to Continuous compounding.

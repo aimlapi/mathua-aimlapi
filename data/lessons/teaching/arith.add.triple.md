@@ -789,3 +789,11 @@ Find the perimeter of each figure. All lengths are in inches.
 ### Try It 1.50
 
 Find the perimeter of each figure. All lengths are in inches.
+
+## Definition
+
+This section practises the longer column until the carry is automatic.
+
+## Related concepts
+
+This lesson builds on Addition with carrying and provides the foundation for Multiplication as repeated addition, Order of operations without exponents, Estimate sums and differences and Four-digit addition.

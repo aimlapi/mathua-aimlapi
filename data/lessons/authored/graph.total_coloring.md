@@ -2,6 +2,8 @@
 
 Total colouring colours vertices and edges together so that every two incident or adjacent elements differ.
 
+This lesson develops Total coloring in graph theory. It brings together The definition, The lower bound and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A total colouring assigns colours to \(V\cup E\). Two vertices joined by an edge, two edges sharing a vertex and a vertex with an incident edge must all receive different colours.
@@ -45,3 +47,7 @@ Total-colour $K_4$.
 ### Common mistake
 
 Colouring edges and vertices independently; the incidence condition couples them, which is why $\Delta+1$ colours can fail.
+
+## Related concepts
+
+This lesson builds on Edge coloring and applies them to Total coloring.

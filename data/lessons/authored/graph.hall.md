@@ -2,6 +2,8 @@
 
 Hall's theorem characterises when a bipartite graph has a matching that covers one whole side.
 
+This lesson develops Hall's marriage theorem in graph theory. It brings together The condition, Deficiency and Regular bipartite graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The condition
 
 A bipartite graph with sides \(A\) and \(B\) has a matching covering \(A\) exactly when every subset \(S\subseteq A\) has at least \(|S|\) neighbours in \(B\). The condition is necessary because a matching sends distinct vertices to distinct neighbours.
@@ -39,3 +41,11 @@ Necessity is immediate: the matched partners of $S$ lie in $N(S)$ and are distin
 ### Common mistake
 
 checking only the whole set $X$; a smaller deficient set is what blocks a matching.
+
+## Definition
+
+The condition is necessary because a matching sends distinct vertices to distinct neighbours.
+
+## Related concepts
+
+This lesson builds on Matchings and Perfect matchings and applies them to Hall's marriage theorem.

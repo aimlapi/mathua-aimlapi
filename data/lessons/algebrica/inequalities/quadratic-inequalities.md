@@ -1,3 +1,5 @@
+This lesson develops Quadratic inequalities in algebra. It brings together What are quadratic inequalities, Nature of solutions and Sign analysis and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are quadratic inequalities?
 
 A quadratic inequality or [inequality](<../inequalities/>) of degree two is a second-degree [polynomial](<../polynomials/>) inequality in one variable. The standard form of a quadratic inequality presents the same organization of terms as a [quadratic equation](<../quadratic-equations/>), but instead of the equal sign, it presents the signs \( > \), \( < \), \( \geq \), or \( \leq \).
@@ -36,7 +38,7 @@ The first step in solving a quadratic inequality is to find solutions to the cor
 ##### The quadratic formula provides solutions to any quadratic equation in a straightforward and systematic way, while the factorization method involves factoring the quadratic expression to obtain its solutions. Both methods are practical and widely used for solving quadratic equations.
 
 
-Given an inequality in standard form \(ax^2 +bx +c \gt 0\) or \(ax^2 +bx +c \lt 0\), let’s translate it into the associated equation by setting the polynomial equal to zero. Thus, we obtain a second-degree equation in the form:  
+Given an inequality in standard form \(ax^2 +bx +c \gt 0\) or \(ax^2 +bx +c \lt 0\), let’s translate it into the associated equation by setting the polynomial equal to zero. Thus, we obtain a second-degree equation in the form:
 \[ax^2 +bx +c = 0 \]
 
 The real [roots](<../roots-of-a-polynomial/>) of the associated equation partition the real line into subintervals on which the quadratic polynomial preserves a constant sign. By determining the sign of the expression on each of these intervals, we can identify the values that satisfy the inequality.
@@ -108,22 +110,22 @@ We obtain: \[x_1 = \frac{2}{4} \to \frac{1}{2} \] \[x_2 = - \frac{12}{4} \to -3 
 
 Now determine the range of solutions to the inequality. We can use the graphical method to determine it visually. The inequality is of the form \(ax^2 +bx +c \gt 0\). We have:
 
-| \[-3\]| \[\frac{1}{2}\]|   
----|---|---|---  
-| | |   
-| | |   
-  
+| \[-3\]| \[\frac{1}{2}\]|
+---|---|---|---
+| | |
+| | |
+
 The solution of the inequality is: \[x \lt -3 \;\lor\; x \gt \frac{1}{2} \quad\text{or}\quad x \in \left(-\infty, -3\right) \cup \left(\frac{1}{2}, +\infty\right) \]
 
 If the inequality had been of the form \(2x^2 +5x - 3 \lt 0\) we would have had:
 
-| \[-3\]| \[\frac{1}{2}\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-3\]| \[\frac{1}{2}\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 In this case, the range of values to be considered is \(-3 \lt x \lt \frac{1}{2}\) and the solution to the equation is \(x \in \left(-3,\frac{1}{2}\right)\).
 
 ## Sign analysis
@@ -142,12 +144,12 @@ According to the sign product rule, this polynomial factored into the product of
 
 Now, we represent the values on a number line and mark the corresponding intervals of positivity and negativity. We have:
 
-| | \[-1 \]| \[3 \]  
----|---|---|---  
-\[x + 1 > 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\[x -3 > 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\[(x + 1)(x - 3) > 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-  
+| | \[-1 \]| \[3 \]
+---|---|---|---
+\[x + 1 > 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\[x -3 > 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\[(x + 1)(x - 3) > 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+
 ###### A product of two factors is positive when both factors share the same sign, and negative when they have opposite signs; a complete treatment of this method is available in the dedicated entry on [sign analysis](<../sign-analysis-in-inequalities/>).
 
 In the last row, we insert the result of the product of the signs between the sign from row 1 and that from row 2, for each interval. The intervals that satisfy our initial inequality are:
@@ -209,3 +211,11 @@ Solve $x^2-x-6<0$.
 ### Common mistake
 
 Writing $x<-2$ or $x>3$ for "$<0$", which is the solution of the opposite inequality.
+
+## Definition
+
+A quadratic inequality or [inequality](<../inequalities/>) of degree two is a second-degree [polynomial](<../polynomials/>) inequality in one variable.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and Quadratic formula and applies them to Quadratic inequalities.

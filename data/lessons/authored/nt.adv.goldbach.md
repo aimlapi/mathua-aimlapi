@@ -43,3 +43,7 @@ Count the representations of 100 as a sum of two primes.
 ### Common mistake
 
 Reading a large verified range as a proof, or counting $p$ and $100-p$ twice: the pairs are unordered, so only $p\le50$ should be tested.
+
+## Related concepts
+
+This lesson builds on Infinitude of primes and provides the foundation for Vinogradov's theorem and Counting Goldbach partitions.

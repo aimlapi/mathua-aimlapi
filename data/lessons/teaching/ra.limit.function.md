@@ -39,3 +39,11 @@ Compute $\lim_{x \to 3} \frac{x^2 - 9}{x - 3}$.
 ### Counterexample
 
 In several variables a limit can fail to exist even when all straight-line approaches agree. For $f(x,y) = \frac{x^2y}{x^4 + y^2}$ at the origin, along $y = mx$ the value is $\frac{mx^3}{x^4 + m^2x^2} = \frac{mx}{x^2 + m^2} \to 0$, but along the parabola $y = x^2$ it is $\frac{x^4}{2x^4} = \frac12$. Two curves through the origin give different limits, so no limit exists.
+
+### Common mistake
+
+A common mistake when working with The limit of a function is to skip the step "Fix epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Epsilon-delta definition of a limit and provides the foundation for The sequential criterion.

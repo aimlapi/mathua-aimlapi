@@ -21,3 +21,11 @@ A chain is one value wearing several names and each name is a legal multiplicati
 Adding the same number to both parts leaves the chain. The step \(\frac{2}{3} \to \frac{3}{4}\)
 changes the value from about 0.667 to 0.75, while \(\frac{2}{3} = \frac{4}{6}\) holds.
 Only multiplication or division of both parts by the same nonzero number preserves the value.
+
+## Definition
+
+If \(\frac{a}{b}\) is a fraction and \(k\) is a nonzero whole number, then \(\frac{a}{b} = \frac{ka}{kb}\).
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and applies them to Equivalent fractions in a chain.

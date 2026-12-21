@@ -27,3 +27,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Multiplying the number by itself, so 5! becomes 25. A factorial is a countdown product.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and applies them to Factorial notation.

@@ -2,6 +2,8 @@
 
 Outer measure assigns a size to every subset of the line by covering it with intervals. It is the first step of the Lebesgue construction.
 
+This lesson develops Outer measure in real analysis. It brings together Covering by intervals, Monotonicity and subadditivity and From outer to Lebesgue and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Covering by intervals
 
 The outer measure of \(A\) is the infimum of the total lengths of countable covers by open intervals. A single point has outer measure 0, since an interval of length 0.001 covers it. The rationals in \([0,1]\) also have outer measure 0, because they are countable and each point can be given an interval of length \(\varepsilon/2^k\).
@@ -41,3 +43,15 @@ Bound the outer measure of $\mathbb{Q} \cap [0,1]$.
 ### Counterexample
 
 Outer measure is not additive, which is why the Carathéodory condition is needed. Splitting $[0,1]$ into the rationals and the irrationals, both pieces have outer measure 1: the irrationals contain an interval-like bulk, and the rationals can be shifted by a rational to sit inside any interval. Yet $m^*([0,1]) = 1$, so $1 \ne 1 + 1$. Subadditivity holds while additivity fails.
+
+## Definition
+
+It is the first step of the Lebesgue construction.
+
+### Common mistake
+
+A common mistake when working with Outer measure is to skip the step "Cover a set by open intervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lebesgue measure and provides the foundation for Caratheodory's criterion.

@@ -377,7 +377,7 @@ Translate to a proportion. What number is $\text{75\%}$ of $90?$
 
 #### Solution
 
-If you look for the word "of", it may help you identify the base.  
+If you look for the word "of", it may help you identify the base.
 
 |  |  |
 |----|----|
@@ -566,3 +566,7 @@ If 4 pens cost 6, how much do 10 pens cost?
 ### Common mistake
 
 The ratios must pair corresponding quantities in the same order. Writing 4/10 = 6/x pairs pens with pens in one ratio and pens with cost in the other, giving 15 as well here by coincidence but failing in general. Align like quantities vertically.
+
+## Related concepts
+
+This lesson builds on Simplify a ratio and Multiply two-digit numbers and provides the foundation for Direct and inverse variation, Unit rates, Proportion word problems and What is a variable.

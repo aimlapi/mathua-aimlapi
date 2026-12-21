@@ -2,6 +2,8 @@
 
 A conjugate removes a square-root difference that would otherwise give zero over zero.
 
+This lesson develops Limits by conjugates in calc1. It brings together Multiplying by the conjugate, Cancelling the zero factor and The one-sided form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Multiplying by the conjugate
 
 For a difference \(\sqrt{A}-\sqrt{B}\), multiply numerator and denominator by \(\sqrt{A}+\sqrt{B}\). The product is \(A-B\), which often factors.
@@ -57,3 +59,11 @@ for \(x \neq 3\). Substituting \(x = 3\) gives \(1/(2+2) = 1/4\).
 ### Common mistake
 
 Multiplying only the numerator by the conjugate changes the expression. The conjugate must multiply both numerator and denominator, and the denominator factor \(\sqrt{x+1}+2\) must be kept, because it is what remains after the cancellation.
+
+## Definition
+
+The product is \(A-B\), which often factors.
+
+## Related concepts
+
+This lesson builds on Algebra of limits and applies them to Limits by conjugates.

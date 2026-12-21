@@ -2,6 +2,8 @@
 
 The Weierstrass factorization theorem writes an entire function as a product over its zeros.
 
+This lesson develops The Weierstrass factorization theorem in complex numbers. It brings together List the zeros, Determine the order and Build the product and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## List the zeros
 
 The zeros of an entire function are isolated unless the function is identically zero. Their multiplicities are part of the data. The product must reproduce every zero with the correct order.
@@ -47,3 +49,11 @@ Convergence holds because $\sum |z|^2/n^2 < \infty$ on every compact set.
 ### Common mistake
 
 Using $p_n = 0$ for every zero. The product $\prod (1 - z/a_n)$ need not converge; the elementary factors exist precisely to repair that, and for the sine they collapse to the symmetric pairing $1 - z^2/n^2$.
+
+## Definition
+
+The zeros of an entire function are isolated unless the function is identically zero.
+
+## Related concepts
+
+This lesson builds on Analytic functions and Power series and radius of convergence and applies them to The Weierstrass factorization theorem.

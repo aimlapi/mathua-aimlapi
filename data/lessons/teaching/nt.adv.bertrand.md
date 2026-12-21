@@ -15,3 +15,11 @@ The statement is a density guarantee: however far out you go, the interval from 
 ## From Bertrand to the prime number theorem
 
 Chebyshev proved the postulate in 1850, and Erdős gave an elementary proof in 1932. The prime number theorem implies it for large $n$ because the count up to $2n$ eventually exceeds the count up to $n$ by a wide margin. Bertrand's postulate is the classical first step from Euclid's infinitude of primes toward a quantitative distribution.
+
+### Common mistake
+
+A common mistake when working with Bertrand's postulate is to skip the step "Apply n < p < 2n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Infinitude of primes and applies them to Bertrand's postulate.

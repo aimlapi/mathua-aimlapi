@@ -2,6 +2,8 @@
 
 The matrix determinant lemma updates a determinant after adding a rank-one term. It reduces a large determinant to a scalar correction.
 
+This lesson develops The matrix determinant lemma in linear algebra. It brings together The lemma, Determinant update and Change in determinant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The lemma
 
 For an invertible A, the determinant of A plus u v transpose is det A times 1 plus v transpose A inverse u. The scalar v transpose A inverse u is the only new quantity. The lemma is the rank-one case of the Weinstein-Aronszajn identity.
@@ -41,3 +43,11 @@ Take $A=I_2$, $u=(1,2)$, $v=(3,4)$.
 ### Common mistake
 
 Using $u^{\mathsf T}v$ in place of $v^{\mathsf T}A^{-1}u$, or applying the lemma when $A$ is singular without the adjugate form.
+
+## Definition
+
+For an invertible A, the determinant of A plus u v transpose is det A times 1 plus v transpose A inverse u.
+
+## Related concepts
+
+This lesson builds on Properties of determinants and applies them to The matrix determinant lemma.

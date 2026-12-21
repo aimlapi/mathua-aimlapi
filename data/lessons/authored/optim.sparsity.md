@@ -2,6 +2,8 @@
 
 A sparse model has mostly zero coefficients. Storing only the nonzeros makes large problems tractable.
 
+This lesson develops Sparsity in optimization in optimization. It brings together Nonzeros, Storage and Work and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Nonzeros
 
 A sparse matrix stores its nonzero entries with their row and column indices. The count of nonzeros, not the row count times the column count, sets the cost.
@@ -41,3 +43,11 @@ A sparse matrix-vector product costs \(O(\mathrm{nnz})\), the number of stored n
 ### Common mistake
 
 Storing a sparse matrix in a dense array and hoping the compiler notices. Nothing skips the zeros unless the data structure does.
+
+## Definition
+
+Compressed storage keeps the values plus one index per column, which is smaller and faster to scan.
+
+## Related concepts
+
+This lesson builds on Linear programming standard form and applies them to Sparsity in optimization.

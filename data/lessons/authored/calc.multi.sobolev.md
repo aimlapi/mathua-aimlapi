@@ -2,6 +2,8 @@
 
 A Sobolev space collects functions whose weak derivatives up to a given order lie in \(L^{2}\).
 
+This lesson develops Sobolev spaces in calc3. It brings together The Sobolev norm, Embedding into continuous functions and A worked norm and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Sobolev norm
 
 The norm on \(H^{k}\) is the square root of the sum of the squared \(L^{2}\) norms of all derivatives of order at most \(k\).
@@ -60,3 +62,11 @@ $|x|\in H^1$. The exponent $1/2$ is precisely the borderline that fails.
 
 Thinking $u\in L^2$ and $u$ continuous imply $u\in H^1$. Continuity says nothing about the size
 of the derivative near a singularity.
+
+## Definition
+
+The norm on \(H^{k}\) is the square root of the sum of the squared \(L^{2}\) norms of all derivatives of order at most \(k\).
+
+## Related concepts
+
+This lesson builds on Weak derivatives and provides the foundation for Weak solutions of elliptic problems.

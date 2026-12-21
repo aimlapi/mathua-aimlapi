@@ -47,3 +47,11 @@ Show that $(0,1)$ is open in $\mathbb{R}$ and that $[0,1]$ is not, and verify th
 ### Common mistake
 
 Believing an infinite intersection of open sets is open. Each $(-1/n, 1/n)$ is open but the intersection is a single point; only finitely many radii can be minimised.
+
+## Definition
+
+A set is **open** when every point of it has a small disk around it that stays inside the set, and **closed** when its complement is open.
+
+## Related concepts
+
+This lesson builds on Modulus of a complex number and Open and closed sets and provides the foundation for Domains in the complex plane.

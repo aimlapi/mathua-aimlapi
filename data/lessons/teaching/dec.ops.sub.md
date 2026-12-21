@@ -107,7 +107,7 @@ Subtract: $2.51 - 7.4.$
 
 #### Solution
 
-If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.  
+If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.
 
 |  |  |
 |----|----|
@@ -718,3 +718,11 @@ Subtract 3.6 − 0.875.
 ### Common mistake
 
 Borrowing continues across the decimal point, so the point is not a barrier. In 3.6 − 0.875, borrowing one tenth from the 6 and continuing to the hundredths is valid; treating the fractional part as a separate subtraction gives 3.6 − 0.8 = 2.8 and 0.000 − 0.075, which has the wrong sign. Keep the single place-value chain.
+
+## Definition
+
+Multiplying decimals is very much like multiplying whole numbers, we just have to determine where to place the decimal point.
+
+## Related concepts
+
+This lesson builds on Add decimals and provides the foundation for Money: change from a purchase, Percent change from old and new values and Percent error.

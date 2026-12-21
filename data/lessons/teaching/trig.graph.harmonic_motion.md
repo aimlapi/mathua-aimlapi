@@ -1,5 +1,7 @@
 # Simple Harmonic Motion
 
+This lesson develops Simple harmonic motion in trigonometry. It brings together The Motion Model, Amplitude and Period and Reading a Motion Graph and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Motion Model
 
 Simple harmonic motion is described by a sinusoidal displacement such as d = A cos(omega t). The amplitude is A.
@@ -52,3 +54,15 @@ A 0.5 kg mass on a spring of constant 8 N/m is pulled 0.1 m and released.
 ### Counterexample
 
 The period does not depend on amplitude in the linear model, and adding amplitude to the formula is a real error. Doubling the initial displacement doubles the speed at every point but leaves the period unchanged. A formula with $A$ inside the cosine's frequency would predict a slower oscillation for larger swings, which contradicts the harmonic approximation.
+
+## Definition
+
+Simple harmonic motion is described by a sinusoidal displacement such as d = A cos(omega t).
+
+### Common mistake
+
+A common mistake when working with Simple harmonic motion is to skip the step "Simple harmonic motion is described by a sinusoidal displacement such as d = A cos(omega t)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sinusoidal models and Radians and degrees conversion and applies them to Simple harmonic motion.

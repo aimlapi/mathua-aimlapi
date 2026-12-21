@@ -191,3 +191,7 @@ The absolute value \( |\cdot| \) satisfies all three. The first condition holds 
 ### Common mistake
 
 Writing a negative absolute value. Distance cannot be negative, so \(|-5|\) is 5, not \(-5\).
+
+## Related concepts
+
+This lesson builds on Negative numbers on number line and provides the foundation for Percent error and Absolute value inequalities.

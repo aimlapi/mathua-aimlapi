@@ -42,3 +42,11 @@ Intersect $r=1+\cos\theta$ and $r=1-\cos\theta$.
 ### Common mistake
 
 Reporting only the solutions of $f=g$ and losing the pole, which is the most commonly missed intersection.
+
+## Definition
+
+Polar coordinates are not unique.
+
+## Related concepts
+
+This lesson builds on Graphing polar equations and applies them to Intersections of polar curves.

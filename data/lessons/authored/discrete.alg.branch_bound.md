@@ -45,3 +45,11 @@ Maximise $10x_1+7x_2+4x_3$ subject to $3x_1+2x_2+2x_3\le 5$ with $x_i\in\{0,1\}$
 ### Common mistake
 
 A bound that is not valid, for instance the value of a relaxed problem rounded up or a heuristic estimate, can prune the optimum. Bounds must be proved to be optimistic (upper bounds for maximisation, lower for minimisation).
+
+## Definition
+
+A node is discarded when its bound cannot beat the incumbent.
+
+## Related concepts
+
+This lesson builds on Dynamic programming and applies them to Branch-and-bound search.

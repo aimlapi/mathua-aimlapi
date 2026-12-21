@@ -49,3 +49,15 @@ A spherical triangle has angles $A = 70^\circ$, $B = 80^\circ$, $C = 90^\circ$. 
 ### Counterexample
 
 The polar triangle is not the antipodal triangle, and replacing vertices by antipodes gives a congruent copy rather than the dual. The antipodal map sends every side to its supplement only in special cases; in general the polar sides are supplements of the angles, not of the sides. Conflating the two constructions breaks the duality between the sine and cosine laws.
+
+## Definition
+
+The polar triangle of a spherical triangle has its vertices at the poles of the original sides, so its angles are the supplements of the original sides.
+
+### Common mistake
+
+A common mistake when working with Polar spherical triangles is to skip the step "Pick the pole on the same side" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Right spherical triangles and applies them to Polar spherical triangles.

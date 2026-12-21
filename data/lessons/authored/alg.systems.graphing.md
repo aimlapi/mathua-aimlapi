@@ -45,3 +45,11 @@ Solve $y=2x-1$ and $y=-x+5$ graphically.
 ### Common mistake
 
 Reading an approximate crossing from a sketch and reporting it as exact, which loses precision when the intersection is not at integer coordinates.
+
+## Definition
+
+A solution is a point that lies on both lines at once, so the graph turns an algebraic problem into a question about where two lines cross.
+
+## Related concepts
+
+This lesson builds on Systems of equations: elimination method and applies them to Solving systems by graphing.

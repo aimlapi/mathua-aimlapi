@@ -2,6 +2,8 @@
 
 Christoffel symbols are the coordinate expressions for the derivative of basis vectors, measuring how the coordinate frame turns.
 
+This lesson develops Christoffel symbols in calc3. It brings together The metric connection, The formula in coordinates and A worked surface and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The metric connection
 
 The Levi-Civita connection is the unique connection that is torsion free and compatible with the metric. Compatibility says the inner product of transported vectors does not change.
@@ -62,3 +64,7 @@ which is conservation of angular momentum — correct for the plane.
 Forgetting that the symbols are not tensors: in Cartesian coordinates they all vanish, in polar
 coordinates they do not, yet the plane is flat either way. Only the curvature built from them is
 coordinate independent.
+
+## Definition
+
+Christoffel symbols are the coordinate expressions for the derivative of basis vectors, measuring how the coordinate frame turns.

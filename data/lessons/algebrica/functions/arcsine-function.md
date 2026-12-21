@@ -1,3 +1,5 @@
+This lesson develops Arcsine function: inverse properties and calculus in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the arcsine function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The entry arcsine and arccosine defines the arcsine as the angle associated with a given sine value. Here the arcsine is a real function of a real variable.
@@ -139,3 +141,15 @@ Differentiate $\arcsin(x/2)$ at $x = 1$.
 ### Counterexample
 
 The derivative blows up at the endpoints, so the inverse is not differentiable there. At $x = 1$ the formula gives $1/\sqrt{1-1}$, which is infinite, and the graph of $\arcsin$ has a vertical tangent at the endpoint. Assuming differentiability on the closed interval gives a false derivative and breaks any Taylor expansion about the endpoint.
+
+## Definition
+
+Here the arcsine is a real function of a real variable.
+
+### Common mistake
+
+A common mistake when working with Arcsine function: inverse properties and calculus is to skip the step "Restrict sine to [-pi/2, pi/2] to get a bijection onto [-1, 1]" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inverse trig functions and Sine function: properties, derivatives, and integrals and provides the foundation for Arccosine function: inverse properties and calculus, Graphs of inverse trigonometric functions and Compositions with inverse trigonometric functions.

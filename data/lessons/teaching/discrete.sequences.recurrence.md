@@ -1,10 +1,12 @@
+This lesson develops Recurrence relations in discrete math. It brings together Section 2.4 Solving Recurrence Relations, Subsection The Characteristic Root Technique and Characteristic Roots. and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 2.4 Solving Recurrence Relations
 
 ######  Investigate!
 
 Consider the recurrence relation
 
-\begin{equation*} a_n = 5a_{n-1} - 6a_{n-2}\text{.} \end{equation*} 
+\begin{equation*} a_n = 5a_{n-1} - 6a_{n-2}\text{.} \end{equation*}
 
   1. What sequence do you get if the initial conditions are \(a_0 = 1\text{,}\) \(a_1 = 2\text{?}\) Give a closed formula for this sequence.
 
@@ -29,11 +31,11 @@ Find a recurrence relation and initial conditions for \(1, 5, 17, 53, 161, 485\l
 
 
 
-We are going to try to _solve_ these recurrence relations. By this we mean something very similar to solving differential equations: we want to find a function of \(n\) (a closed formula) which satisfies the recurrence relation, as well as the initial condition. 2 
+We are going to try to _solve_ these recurrence relations. By this we mean something very similar to solving differential equations: we want to find a function of \(n\) (a closed formula) which satisfies the recurrence relation, as well as the initial condition. 2
 
 Recurrence relations are sometimes called difference equations since they can describe the difference between terms and this highlights the relation to differential equations further.
 
-Just like for differential equations, finding a solution might be tricky, but checking that the solution is correct is easy. 
+Just like for differential equations, finding a solution might be tricky, but checking that the solution is correct is easy.
 
 
 ###  Example 2.4.2.
@@ -47,7 +49,7 @@ Sometimes we can be clever and solve a recurrence relation by inspection. We gen
 
 Telescoping refers to the phenomenon when many terms in a large sum cancel out, so the sum “telescopes.” For example:
 
-\begin{equation*} (2 - 1) + (3 - 2) + (4 - 3) + \cdots + (100 - 99) + (101 - 100) = -1 + 101 \end{equation*} 
+\begin{equation*} (2 - 1) + (3 - 2) + (4 - 3) + \cdots + (100 - 99) + (101 - 100) = -1 + 101 \end{equation*}
 
 because every third term looks like: \(2 + -2 = 0\text{,}\) and then \(3 + -3 = 0\) and so on.
 
@@ -98,12 +100,12 @@ Suppose we want to solve a recurrence relation expressed as a combination of the
 
 The nice thing is, we know how to check whether a formula is actually a solution to a recurrence relation: plug it in. What happens if we plug in \(r^n\) into the recursion above? We get
 
-\begin{equation*} r^n - r^{n-1} - 6r^{n-2} = 0\text{.} \end{equation*} 
+\begin{equation*} r^n - r^{n-1} - 6r^{n-2} = 0\text{.} \end{equation*}
 
 
 Now solve for \(r\text{:}\)
 
-\begin{equation*} r^{n-2}(r^2 - r - 6) = 0\text{,} \end{equation*} 
+\begin{equation*} r^{n-2}(r^2 - r - 6) = 0\text{,} \end{equation*}
 
 so by factoring, \(r = -2\) or \(r = 3\) (or \(r = 0\text{,}\) although this does not help us). This tells us that \(a_n = (-2)^n\) is a solution to the recurrence relation, as is \(a_n = 3^n\text{.}\) Which one is correct? They both are, unless we specify initial conditions. Notice we could also have \(a_n = (-2)^n + 3^n\text{.}\) Or \(a_n = 7(-2)^n + 4\cdot 3^n\text{.}\) In fact, for any \(a\) and \(b\text{,}\) \(a_n = a(-2)^n + b 3^n\) is a solution (try plugging this into the recurrence relation). To find the values of \(a\) and \(b\text{,}\) use the initial conditions.
 
@@ -113,18 +115,18 @@ This points us in the direction of a more general technique for solving recurren
 
 #### Characteristic Roots.
 
-Given a recurrence relation \(a_n + \alpha a_{n-1} + \beta a_{n-2} = 0\text{,}\) the characteristic polynomial is 
+Given a recurrence relation \(a_n + \alpha a_{n-1} + \beta a_{n-2} = 0\text{,}\) the characteristic polynomial is
 
-\begin{equation*} x^2 + \alpha x + \beta \end{equation*} 
+\begin{equation*} x^2 + \alpha x + \beta \end{equation*}
 
-giving the characteristic equation: 
+giving the characteristic equation:
 
-\begin{equation*} x^2 + \alpha x + \beta = 0\text{.} \end{equation*} 
+\begin{equation*} x^2 + \alpha x + \beta = 0\text{.} \end{equation*}
 
 
 If \(r_1\) and \(r_2\) are two distinct roots of the characteristic polynomial (i.e., solutions to the characteristic equation), then the solution to the recurrence relation is
 
-\begin{equation*} a_n = ar_1^n + br_2^n\text{,} \end{equation*} 
+\begin{equation*} a_n = ar_1^n + br_2^n\text{,} \end{equation*}
 
 where \(a\) and \(b\) are constants determined by the initial conditions.
 
@@ -136,7 +138,7 @@ Solve the recurrence relation \(a_n = 7a_{n-1} - 10 a_{n-2}\) with \(a_0 = 2\) a
 
 
 
-Perhaps the most famous recurrence relation is \(F_n = F_{n-1} + F_{n-2}\text{,}\) which together with the initial conditions \(F_0 = 0\) and \(F_1= 1\) defines the Fibonacci sequence. But notice that this is precisely the type of recurrence relation on which we can use the characteristic root technique. When you do, the only thing that changes is that the characteristic equation does not factor, so you need to use the quadratic formula to find the characteristic roots. In fact, doing so gives the third most famous irrational number, \(\varphi\text{,}\) the golden ratio. 
+Perhaps the most famous recurrence relation is \(F_n = F_{n-1} + F_{n-2}\text{,}\) which together with the initial conditions \(F_0 = 0\) and \(F_1= 1\) defines the Fibonacci sequence. But notice that this is precisely the type of recurrence relation on which we can use the characteristic root technique. When you do, the only thing that changes is that the characteristic equation does not factor, so you need to use the quadratic formula to find the characteristic roots. In fact, doing so gives the third most famous irrational number, \(\varphi\text{,}\) the golden ratio.
 
 
 Before leaving the characteristic root technique, we should think about what might happen when you solve the characteristic equation. We have an example above in which the characteristic polynomial has two distinct roots. These roots can be integers, or perhaps irrational numbers (requiring the quadratic formula to find them). In these cases, we know what the solution to the recurrence relation looks like.
@@ -149,7 +151,7 @@ However, it is possible for the characteristic polynomial to have only one root.
 
 Suppose the recurrence relation \(a_n = \alpha a_{n-1} + \beta a_{n-2}\) has a characteristic polynomial with only one root \(r\text{.}\) Then the solution to the recurrence relation is
 
-\begin{equation*} a_n = ar^n + bnr^n \end{equation*} 
+\begin{equation*} a_n = ar^n + bnr^n \end{equation*}
 
 where \(a\) and \(b\) are constants determined by the initial conditions.
 
@@ -164,7 +166,7 @@ Solve the recurrence relation \(a_n = 6a_{n-1} - 9a_{n-2}\) with initial conditi
 
 
 
-Although we will not consider examples more complicated than these, this characteristic root technique can be applied to much more complicated recurrence relations. For example, \(a_n = 2a_{n-1} + a_{n-2} - 3a_{n-3}\) has characteristic polynomial \(x^3 - 2 x^2 - x + 3\text{.}\) Assuming you see how to factor such a degree 3 (or more) polynomial you can easily find the characteristic roots and as such solve the recurrence relation (the solution would look like \(a_n = ar_1^n + br_2^n + cr_3^n\) if there were 3 distinct roots). It is also possible that the characteristics roots are complex numbers. 
+Although we will not consider examples more complicated than these, this characteristic root technique can be applied to much more complicated recurrence relations. For example, \(a_n = 2a_{n-1} + a_{n-2} - 3a_{n-3}\) has characteristic polynomial \(x^3 - 2 x^2 - x + 3\text{.}\) Assuming you see how to factor such a degree 3 (or more) polynomial you can easily find the characteristic roots and as such solve the recurrence relation (the solution would look like \(a_n = ar_1^n + br_2^n + cr_3^n\) if there were 3 distinct roots). It is also possible that the characteristics roots are complex numbers.
 
 
 However, the characteristic root technique is only useful for solving recurrence relations in a particular form: \(a_n\) is given as a linear combination of some number of previous terms. These recurrence relations are called linear homogeneous recurrence relations with constant coefficients. The “homogeneous” refers to the fact that there is no additional term in the recurrence relation other than a multiple of \(a_j\) terms. For example, \(a_n = 2a_{n-1} + 1\) is _non-homogeneous_ because of the additional constant 1. There are general methods of solving such things, but we will not consider them here, other than through the use of telescoping or iteration described above.
@@ -194,3 +196,11 @@ Solve $T(n) = T(n-1) + n$ with $T(1) = 1$.
 ### Common mistake
 
 Unrolling to the base case but keeping the wrong endpoint, for example writing $T(n) = T(1) + (n-1)n$ for this recurrence. The added terms run from 2 to $n$, not as a single product; the check at $n = 4$ exposes it immediately.
+
+## Definition
+
+What sequence do you get if the initial conditions are \(a_0 = 1\text{,}\) \(a_1 = 2\text{?}\) Give a closed formula for this sequence.
+
+## Related concepts
+
+This lesson builds on Permutations and Geometric sequences and provides the foundation for Recurrences and divide-and-conquer analysis, Mathematical induction, Strong induction and well-ordering and Generating functions.

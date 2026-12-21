@@ -39,3 +39,7 @@ A two-stage experiment: a coin with success probability $p$ is chosen uniformly 
 ### Common mistake
 
 conditioning on the value of $X$ rather than $p$ in the first step, which reverses the direction of the tower property and produces a tautology.
+
+## Related concepts
+
+This lesson builds on Conditional expectation and provides the foundation for The law of total variance.

@@ -2,6 +2,8 @@
 
 Reed-Solomon codes evaluate polynomials at many points. Redundancy lets the receiver correct errors rather than merely detect them.
 
+This lesson develops Reed-Solomon error correction in number theory. It brings together The code, The redundancy and Error correction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The code
 
 A message of k symbols becomes a polynomial of degree less than k. The codeword evaluates it at n distinct field elements, so n must not exceed the field size.
@@ -50,3 +52,11 @@ Take $q=7$, $k=3$, evaluation points $1,\dots,6$, and $f(x)=3+2x+x^{2}$.
 ### Common mistake
 
 Choosing $n>q$. Distinct evaluation points must exist in the field, so a Reed–Solomon code over $\mathbb F_q$ has length at most $q$; an $[n,k]$ code with $n>q$ must use an extension field or a different construction.
+
+## Definition
+
+The difference between n and k is the number of parity symbols.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and Modular checksums and applies them to Reed-Solomon error correction.

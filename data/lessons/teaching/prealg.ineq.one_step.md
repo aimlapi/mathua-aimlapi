@@ -101,3 +101,11 @@ Why does checking the solution set to an inequality take more effort than checki
 ### Common mistake
 
 Adding or subtracting keeps the inequality direction, but multiplying or dividing by a negative reverses it. Solving −3x > 9 by dividing without reversing gives x > −3, while the correct answer is x < −3. Check by testing a value on each side.
+
+## Definition
+
+In this section, we learn that solving small inequalities is not all that different from solving small equations.
+
+## Related concepts
+
+This lesson builds on Solve ax = c and provides the foundation for Solve two-step inequalities, Graph an inequality on a number line, Solving inequalities with negative coefficients and Absolute value inequalities.

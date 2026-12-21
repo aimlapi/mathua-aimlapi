@@ -1,5 +1,7 @@
 # Derangements
 
+This lesson develops Derangements in discrete math. It brings together Definition, The recurrence and Inclusion and exclusion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A **derangement** of \(n\) objects is a rearrangement in which no object stays where it started. Written \(!n\), it counts arrangements with no fixed point at all.
@@ -52,3 +54,7 @@ Count the derangements of four objects.
 ### Common mistake
 
 Rounding $n!/e$ down instead of taking the nearest integer. For $n=4$, $24/e\approx8.83$; the true count is 9, and $D_4=9$ is the nearest integer, whereas truncation gives 8.
+
+## Related concepts
+
+This lesson builds on Factorials and Inclusion-exclusion principle and applies them to Derangements.

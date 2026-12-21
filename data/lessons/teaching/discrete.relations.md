@@ -47,3 +47,7 @@ If $R$ is an equivalence relation, the three classes of its defining property ho
 ### Common mistake
 
 Checking symmetry and transitivity but forgetting reflexivity, as in $aRb$ iff $ab>0$ on the integers, where 0 is related to nothing.
+
+## Related concepts
+
+This lesson builds on Venn diagrams and Quantifiers: universal and existential and provides the foundation for Inclusion-exclusion principle, Partial orders and comparability, Countable and uncountable sets and Burnside's lemma.

@@ -41,3 +41,11 @@ Each evaluation of \(L(\lambda)\) returns both a value and a subgradient \(b - a
 ### Common mistake
 
 Using a constant step size for many iterations. The subgradient method does not converge with a fixed step unless the problem is trivial; the step must diminish, or a Polyak-type rule with a known bound must be used, otherwise \(\lambda\) oscillates around the optimum.
+
+## Definition
+
+The Lagrangian dual is concave and usually nonsmooth, so its multipliers are updated by subgradient steps.
+
+## Related concepts
+
+This lesson builds on Lagrangian relaxation for integer programs and The subgradient method and applies them to Subgradient optimisation of the Lagrangian.

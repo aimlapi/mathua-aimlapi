@@ -2,6 +2,8 @@
 
 The Fresnel integrals describe the amplitude of a diffracted wave. They are defined by oscillatory integrals whose limits at infinity are finite.
 
+This lesson develops Fresnel integrals in calc2. It brings together The cosine integral, The sine integral and Maclaurin coefficients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cosine integral
 
 The Fresnel cosine integral is
@@ -55,3 +57,15 @@ Integrating $t^{4n+2}$ over $[0,x]$ produces the factor $x^{4n+3}/(4n+3)$, which
 $$\int_0^\infty\sin\left(\frac{\pi t^2}{2}\right)dt=\frac{1}{\sqrt{2\pi}}\int_0^\infty\frac{\sin u}{\sqrt u}\,du.$$
 
 The last integral converges by Dirichlet's test with $f(u)=\sin u$ and $g(u)=u^{-1/2}$, and its value is $\sqrt{\pi/2}$, which gives $1/2$ after the factor.
+
+## Definition
+
+They are defined by oscillatory integrals whose limits at infinity are finite.
+
+### Common mistake
+
+A common mistake when working with Fresnel integrals is to skip the step "Write the oscillatory integrand" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and applies them to Fresnel integrals.

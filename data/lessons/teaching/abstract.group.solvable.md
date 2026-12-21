@@ -49,3 +49,11 @@ Show $S_4$ is solvable.
 ### Counterexample
 
 $S_5$ is not solvable, which is why the quintic has no general radical formula. Its composition factor $A_5$ is simple and nonabelian, and a composition series of a solvable group cannot have such a factor. The connection is exact: solvability of the Galois group is equivalent to solvability by radicals, and $S_5$ fails it at the single obstruction $A_5$.
+
+### Common mistake
+
+A common mistake when working with Solvable groups and composition series is to skip the step "Compute S_3' as A_3" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Nilpotent and solvable groups and provides the foundation for Free groups and presentations, Solvability by radicals and Burnside's p^q theorem.

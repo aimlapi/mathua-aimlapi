@@ -2,6 +2,8 @@
 
 The centroid of a triangle is the average of its vertices, and in complex notation that is a single arithmetic mean.
 
+This lesson develops Centroids and averages in complex numbers. It brings together Average, Coordinates and Invariance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Average
 
 The centroid of vertices \(a,b,c\) is \((a+b+c)/3\).
@@ -44,3 +46,11 @@ Vertices $z_1=0$, $z_2=3+i$, $z_3=1+2i$.
 ### Common mistake
 
 Dividing by the number of distinct values instead of three when a vertex is zero. Three vertices contribute three terms; 0 is one of them.
+
+## Definition
+
+The centroid of a triangle is the average of its vertices, and in complex notation that is a single arithmetic mean.
+
+## Related concepts
+
+This lesson builds on Add and subtract complex numbers and applies them to Centroids and averages.

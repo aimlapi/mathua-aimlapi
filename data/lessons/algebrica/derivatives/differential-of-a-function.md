@@ -66,3 +66,11 @@ The differential \(dy=f'(x)\,dx\) is the linear part of the change, not
 the exact change. For \(x^{2}\) at 3 with \(dx=0.02\) it returns 0.12,
 while the true change is 0.1204. The gap is second order in \(dx\), so it
 shrinks faster than \(dx\) but does not vanish.
+
+## Definition
+
+Since the function is differentiable, it is also [continuous](<../continuous-functions/>) on the given interval.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Linear approximation of functions, Error propagation with differentials and Differentiability and the total differential.

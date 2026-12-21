@@ -32,3 +32,11 @@ In Cartesian coordinates, $dm=\rho\,dV$ and $r^2$ is the squared distance from t
 $$I=\int_0^L x^2\frac{M}{L}\,dx=\frac{ML^2}{3}.$$
 
 About the centre the limits are $-L/2$ to $L/2$, which gives $ML^2/12$. The parallel-axis theorem follows by writing $r=r_{cm}+d$ and expanding the square: the cross term integrates to zero because the centre of mass is at the origin of the relative coordinate.
+
+### Common mistake
+
+A common mistake when working with Moment of inertia is to skip the step "Write I = integral r^2 dm" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Center of mass by integration and Definite integrals and area and applies them to Moment of inertia.

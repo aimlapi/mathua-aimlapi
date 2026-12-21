@@ -2,6 +2,8 @@
 
 An equivalence relation partitions a set into classes of mutually related elements. The classes are disjoint, cover the set, and any member can represent its class.
 
+This lesson develops Equivalence classes in discrete math. It brings together The three properties, The partition and Quotients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three properties
 
 Reflexivity, symmetry and transitivity are exactly what makes the classes partition the set. Dropping any one of them breaks the partition.
@@ -43,3 +45,11 @@ Take $A = \{0,1,\dots,7\}$ with $a\sim b$ meaning $a\equiv b \pmod 3$.
 ### Common mistake
 
 Accepting a relation that is reflexive and symmetric but not transitive, such as "shares a common factor greater than one" on $\{2,3,6\}$. Here $2\sim 6$ and $6\sim 3$ but $2\nsim 3$, so the classes $\{2,6\}$ and $\{3,6\}$ overlap without being equal, and they do not partition the set.
+
+## Definition
+
+The classes are disjoint, cover the set, and any member can represent its class.
+
+## Related concepts
+
+This lesson builds on Closures of relations and applies them to Equivalence classes.

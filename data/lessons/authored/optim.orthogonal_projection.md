@@ -2,6 +2,8 @@
 
 The orthogonal projection returns the closest point of a set to a given point. For a convex set it is unique and nonexpansive.
 
+This lesson develops Orthogonal projection in optimization. It brings together The definition, A convex set and Nonexpansiveness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The projection minimises the distance to the input over the set. The residual is orthogonal to every feasible direction at the projection.
@@ -41,3 +43,7 @@ The projection onto a closed convex set exists and is unique, and a point \(p\in
 ### Common mistake
 
 Projecting onto the wrong side of an inequality. For \(x+y\le4\) a point already inside needs no projection, and projecting it anyway moves it for no reason.
+
+## Related concepts
+
+This lesson builds on Projected gradient descent and applies them to Orthogonal projection.

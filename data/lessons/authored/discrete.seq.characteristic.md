@@ -49,3 +49,11 @@ The Fibonacci recurrence is $a_n = a_{n-1} + a_{n-2}$ with $a_0 = 0$, $a_1 = 1$,
 ### Common mistake
 
 Reading the characteristic polynomial off the recurrence with the wrong signs. For $a_n = 3a_{n-1} - 2a_{n-2}$ the polynomial is $r^2 - 3r + 2$, not $r^2 + 3r - 2$; the coefficients move across with the recurrence's own signs reversed.
+
+## Definition
+
+The constants \(A_i\) are fixed by the initial values.
+
+## Related concepts
+
+This lesson builds on The master theorem and applies them to Characteristic roots.

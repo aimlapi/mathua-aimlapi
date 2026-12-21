@@ -63,3 +63,11 @@ Extend $f : \{0\} \cup \{1\} \to [0,1]$ with $f(0)=0$, $f(1)=1$ to all of $\math
 ### Counterexample
 
 Closedness of $A$ is essential. Let $A=(0,1]$, which is not closed in $\mathbb{R}$, and $f(x)=1/x$, continuous on $A$. Any continuous extension to $\mathbb{R}$ would have to keep $F(x)$ near $1/x$ for small positive $x$, so $F$ would be unbounded near 0 and could not be continuous at 0. So a continuous function on a non-closed set need not extend.
+
+### Common mistake
+
+A common mistake when working with Tietze extension theorem is to skip the step "Check the two-point set is closed" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Urysohn's lemma and provides the foundation for Completely regular spaces.

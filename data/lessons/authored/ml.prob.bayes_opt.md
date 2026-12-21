@@ -43,3 +43,11 @@ The improvement is $\max(0,f(x)-f^+)$, whose expectation under the Gaussian post
 ### Common mistake
 
 maximising the posterior mean only; the search then never revisits uncertain regions and gets stuck in the first basin it finds.
+
+## Definition
+
+Exploration and exploitation are balanced by that choice rather than by a fixed schedule.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and applies them to Bayesian optimisation.

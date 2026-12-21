@@ -37,3 +37,19 @@ Differentiating the volume with respect to r gives the surface area, because a t
 ## Worked example
 
 Find volume and surface area of a sphere of radius 3. **Step 1.** V = 4/3π·27 = 36π. **Step 2.** S = 4π·9 = 36π. **Step 3.** Both are numerically 113.1. **Answer.** 36π each. **Check.** The derivative of 36π with respect to r at r = 3 is 36π, matching the surface area.
+
+## Definition
+
+Parts of a Sphere is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Spheres is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of a circle and Volume of rectangular prism and provides the foundation for Hemispheres.

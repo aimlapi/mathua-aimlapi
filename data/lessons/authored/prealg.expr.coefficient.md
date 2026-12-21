@@ -39,3 +39,15 @@ Identify the coefficient and variable part of −5m².
 ### Common mistake
 
 An exponent is not a coefficient. In 5x³ the coefficient is 5, not 3, and the value for x = 2 is 5 × 8 = 40, not 5 × 3 × 2. The number in the exponent counts repeated factors of the variable.
+
+## Definition
+
+A coefficient is the numerical factor multiplying a variable in a term, so in 7x the coefficient is 7 and in −3x² it is −3.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Identify and collect like terms and applies them to Coefficients and constant terms.

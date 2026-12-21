@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 Adding the same number to the numerator and the denominator does not preserve value. From 1/2, adding one to each part gives 2/3, and 2/3 is larger than 1/2. Only multiplication or division by the same nonzero number leaves the value unchanged, because those operations change the number of pieces and the size of each piece in the same proportion.
+
+## Definition
+
+Two fractions are equivalent when they name the same point on the number line, even though their numerators and denominators differ.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and Times tables 1 to 12 and provides the foundation for Reduce fraction to lowest terms, Compare fractions: which is larger, The least common denominator and Fractions of a unit of measure.

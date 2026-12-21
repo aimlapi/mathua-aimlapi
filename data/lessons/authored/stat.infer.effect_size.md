@@ -78,3 +78,15 @@ t=\frac{\bar{x}_1-\bar{x}_2}{s_p\sqrt{1/n_1+1/n_2}}
 =d\sqrt{\frac{n_1n_2}{n_1+n_2}},
 \]
 so a fixed \(d\) becomes more significant as the sample grows. That identity is the reason a \(p\)-value cannot substitute for an effect size: significance mixes magnitude with sample size, while \(d\) isolates magnitude. The labels small, medium and large are conventions, not thresholds derived from any distribution.
+
+## Definition
+
+A p-value says whether an effect is detectable, but it does not say how large the effect is.
+
+### Common mistake
+
+A common mistake when working with Effect size is to skip the step "Write Cohen's d" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The one-sample t statistic and applies them to Effect size.

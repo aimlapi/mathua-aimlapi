@@ -13,7 +13,7 @@ This projection creates a smooth and continuous oscillation, where the displacem
   * \( t \) is the time variable.
 
 
-Since the function is periodic with period \( T \), meaning it repeats itself from \( t \) to \( t+T \), the argument of the trigonometric function must change by \( 2\pi \).  
+Since the function is periodic with period \( T \), meaning it repeats itself from \( t \) to \( t+T \), the argument of the trigonometric function must change by \( 2\pi \).
 Therefore, we have:
 
 \[\omega(t+T) - \omega t = 2\pi \]

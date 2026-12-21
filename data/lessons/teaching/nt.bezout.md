@@ -75,3 +75,7 @@ Run the Euclidean algorithm and back-substitute: if $r_{i+1}=r_{i-1}-q_ir_i$ and
 ### Common mistake
 
 Assuming the coefficients from one run of the algorithm are unique. Adding $t\,b/g$ to $x$ and subtracting $t\,a/g$ from $y$ gives another pair for every integer $t$.
+
+## Related concepts
+
+This lesson builds on Euclidean algorithm for GCD and provides the foundation for Chinese remainder theorem, Modular inverses and The Frobenius coin problem.

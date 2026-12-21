@@ -2,6 +2,8 @@
 
 A parametrised surface has two possible orientations. The cross product of its parameter derivatives chooses one, and reversing the parameters chooses the other.
 
+This lesson develops Orientation of surfaces in calc3. It brings together Parametrised surfaces and their normals, Choosing the upward normal and Orientation as a sign and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parametrised surfaces and their normals
 
 For a parametrisation r(u,v), the partial derivatives r_u and r_v span the tangent plane. Their cross product r_u cross r_v is a normal vector. Its direction depends on the order of the parameters, not only on the surface as a set of points.
@@ -43,3 +45,11 @@ Orient the sphere $x^2 + y^2 + z^2 = 1$ with the outward normal and compute the 
 ### Common mistake
 
 Flipping the normal halfway through an integral, which silently changes the sign of the answer. Fix an orientation at the start — outward for a closed surface, or the normal with positive $z$-component for a graph — and keep it.
+
+## Definition
+
+Their cross product r_u cross r_v is a normal vector.
+
+## Related concepts
+
+This lesson builds on Parametric surface area and provides the foundation for Oriented surface flux.

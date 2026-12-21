@@ -39,3 +39,7 @@ The derivative follows from the quotient rule: $\sigma'(z)=e^{-z}/(1+e^{-z})^2=\
 ### Common mistake
 
 using the sigmoid in hidden layers of a deep network and then blaming the loss for slow training; the saturation is the cause.
+
+## Related concepts
+
+This lesson builds on Forward pass and Solving exponential equations and provides the foundation for Logistic regression and Vanishing and exploding gradients.

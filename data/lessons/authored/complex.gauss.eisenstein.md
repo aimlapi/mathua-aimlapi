@@ -2,6 +2,8 @@
 
 Eisenstein integers are a+bω with ω^3=1 and 1+ω+ω^2=0. Their norm is a^2-ab+b^2 and there are six units.
 
+This lesson develops Eisenstein integers in complex numbers. It brings together The ring, The norm and Units and primes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The ring
 
 \(\omega=e^{2\pi i/3}\) satisfies \(\omega^{2}+\omega+1=0\), so the Eisenstein integers form a triangular lattice.
@@ -43,3 +45,15 @@ $\mathbb{Z}[\omega]$ is a Euclidean domain with norm $a^2 - ab + b^2$, has six u
 ## Derivation
 
 The norm is the squared distance from the origin in the triangular lattice spanned by 1 and $\omega$, and the fundamental parallelogram of that lattice is a $60°$ rhombus whose covering radius is less than 1, so the rounding argument for $\mathbb{Z}[i]$ carries over and gives a Euclidean function. Units are the elements of norm 1, which are the six lattice points on the unit circle, the sixth roots of unity. The splitting law follows from $p = a^2 - ab + b^2$ having a solution exactly when $-3$ is a quadratic residue modulo $p$, which by quadratic reciprocity happens exactly for $p \equiv 1 \pmod 3$; $p = 3$ divides the discriminant $-3$, which is ramification.
+
+## Definition
+
+Eisenstein integers are a+bω with ω^3=1 and 1+ω+ω^2=0.
+
+### Common mistake
+
+A common mistake when working with Eisenstein integers is to skip the step "Use the cube-root relation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Norm in the Gaussian integers and applies them to Eisenstein integers.

@@ -27,3 +27,11 @@ Subtract \(3 - \frac{3}{4}\). Write 3 as \(2\frac{4}{4}\), then \(2\frac{4}{4} -
 ### Common mistake
 
 \(3 - \frac{3}{4} = 2\frac{1}{4}\), not \(3\frac{3}{4}\): the whole must lend one to the fraction part before subtracting. Writing 3 as \(\frac{3}{4}\) or as \(\frac{0}{4}\) loses the wholes entirely.
+
+## Definition
+
+A whole number can be rewritten as a fraction with any denominator, which is what lets a fraction be subtracted from it.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and provides the foundation for The fraction remaining, Borrowing with mixed numbers and Regrouping a whole number to subtract.

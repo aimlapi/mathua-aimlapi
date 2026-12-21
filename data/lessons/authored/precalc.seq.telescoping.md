@@ -2,6 +2,8 @@
 
 A telescoping sum cancels almost every term because each term is written as a difference of consecutive values. Only the first and last pieces survive.
 
+This lesson develops Telescoping sums in precalculus. It brings together Partial fractions, Cancellation and Infinite case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partial fractions
 
 A rational term can often be split into a difference, which is the usual way to create a telescoping sum.
@@ -53,3 +55,11 @@ Each interior fraction appears once with a plus sign and once with a minus sign,
 ### Common mistake
 
 Leaving the intermediate fractions in the answer, or cancelling the wrong ones. In the split form only 1 and $-\frac{1}{n+1}$ survive; a common slip is pairing $-\frac12$ with $-\frac12$ and losing the first term, which returns $\frac12 - \frac{1}{n+1}$ instead of $1 - \frac{1}{n+1}$.
+
+## Definition
+
+A telescoping sum cancels almost every term because each term is written as a difference of consecutive values.
+
+## Related concepts
+
+This lesson builds on Summation notation: evaluating sigma expressions and applies them to Telescoping sums.

@@ -55,3 +55,11 @@ Let $y=\log_bx$, so $b^y=x$. Taking $\log_a$ of both sides gives $y\log_ab=\log_
 ### Common mistake
 
 inverting the ratio, using $\log_ab/\log_ax$ instead.
+
+## Definition
+
+The change-of-base formula turns the logarithm into a ratio of two logarithms, and when both numbers are powers of the same base the ratio is exact.
+
+## Related concepts
+
+This lesson builds on Evaluate logarithms and Properties of logarithms and applies them to Change of base.

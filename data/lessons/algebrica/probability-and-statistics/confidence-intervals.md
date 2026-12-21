@@ -1,10 +1,12 @@
+This lesson develops Confidence intervals in statistics. It brings together Point estimation, Interval estimation and Interval estimation of the mean with known \\(\sigma\\) and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Point estimation
 
 When we rely on a sample to learn something about an unknown population parameter, say the [mean](<../introduction-to-the-mean/>) \( \mu \), a natural first step is to use a point estimator. In practice, this means choosing a statistic \( \hat{\theta} \) computed from the data and hoping that it captures, in a reasonable way, the value of the parameter we are trying to estimate. A property of a good estimator is unbiasedness: on average, across all possible samples we could have drawn, the estimator should hit the correct target. Formally, this requirement is written as: \[\mu_{\hat{\theta}} = E(\hat{\theta}) = \theta \] meaning that the [sampling distribution](<../sampling-distributions/>) of \( \hat{\theta} \) is centered exactly at the true parameter.
 
 
-Of course, being centered on the right value does not mean that every single estimate will be perfect. Each sample carries its own variability, and this inevitably propagates to the estimator. The degree of this fluctuation is described by the sampling [variance](<../variance/>) \[\operatorname{Var}(\hat{\theta}) \] which quantifies how much the estimator tends to move around from one sample to the next. For instance, when estimating a population mean, the sample mean \( \bar{X} \) has the properties  
-\[E(\bar{X})=\mu \quad \operatorname{Var}(\bar{X})=\frac{\sigma^{2}}{n} \] so its accuracy improves naturally as the sample size \( n \) grows. A natural consequence of this variability is that any point estimate will generally differ from the true parameter by some amount. This difference is often referred to as the estimation error, and it can be written formally as  
+Of course, being centered on the right value does not mean that every single estimate will be perfect. Each sample carries its own variability, and this inevitably propagates to the estimator. The degree of this fluctuation is described by the sampling [variance](<../variance/>) \[\operatorname{Var}(\hat{\theta}) \] which quantifies how much the estimator tends to move around from one sample to the next. For instance, when estimating a population mean, the sample mean \( \bar{X} \) has the properties
+\[E(\bar{X})=\mu \quad \operatorname{Var}(\bar{X})=\frac{\sigma^{2}}{n} \] so its accuracy improves naturally as the sample size \( n \) grows. A natural consequence of this variability is that any point estimate will generally differ from the true parameter by some amount. This difference is often referred to as the estimation error, and it can be written formally as
 \[\delta = \hat{\theta} - \theta \] Because different samples lead to different values of \( \hat{\theta} \), the estimation error is itself a random quantity. While we cannot eliminate this error \(\delta\), we can study its behavior, quantify how large it is likely to be, and design estimators whose variability is as small as possible.
 
 
@@ -14,7 +16,7 @@ Despite this, it remains rather unlikely that the specific value of \( \hat{\the
 
 ## Interval estimation
 
-Since a point estimate will almost never coincide exactly with the true value of a population parameter, it is often more meaningful to report a range of values within which the parameter is likely to fall. This leads to the idea of _interval estimation_. The intuition is simple: rather than committing to a single number, we use the information in the sample to build two bounds that frame the parameter. In symbolic form, we write  
+Since a point estimate will almost never coincide exactly with the true value of a population parameter, it is often more meaningful to report a range of values within which the parameter is likely to fall. This leads to the idea of _interval estimation_. The intuition is simple: rather than committing to a single number, we use the information in the sample to build two bounds that frame the parameter. In symbolic form, we write
 \[\hat{\theta}_{L} < \theta < \hat{\theta}_{U} \] where \( \hat{\theta}_{L} \) and \( \hat{\theta}_{U} \) represent the lower and upper limits derived from the data. In this way, the estimate acknowledges the uncertainty inherent in sampling and provides a realistic range of plausible values for the population parameter, such as the mean \( \mu \). The interval can also be interpreted as providing bounds on the estimation error: the deviation \( \delta = \hat{\theta} - \theta \) is confined between the lower and upper limits, ensuring that the error cannot exceed the specified range.
 
 
@@ -33,8 +35,8 @@ In practice, the value of \( \alpha \) is often chosen so that the confidence le
 
 Consider the problem of estimating the population mean by constructing an interval from a single sample drawn from a normally distributed population with known \(sigma\). In this setting, a confidence interval for the mean \( \mu \) can be obtained by using the [Central Limit Theorem](<../normal-distribution/>) and the fact that the standardized sample mean follows the [standard normal distribution](<../normal-distribution/>). These results describe the behavior of the sampling distribution of \( \bar{X} \) and make it possible to quantify the uncertainty associated with the estimate.
 
-To construct the confidence interval, we introduce the standardized variable  
-\[Z = \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \]  
+To construct the confidence interval, we introduce the standardized variable
+\[Z = \frac{\bar{X} - \mu}{\sigma / \sqrt{n}} \]
 which follows the standard normal distribution when the population variance \( \sigma^{2} \) is known. Using this variable, we build an interval that captures the central portion of the distribution:
 
 \[P\\!\left( -z_{\alpha/2} < Z < z_{\alpha/2} \right) = 1 - \alpha \]
@@ -124,3 +126,11 @@ because standardising the inequalities gives exactly the event \(|Z|\le z^*\). T
 ### Common mistake
 
 A 95 percent interval does not mean that 95 percent of the data lie inside it, and it does not mean that the true mean has a 95 percent chance of being inside this particular interval. The first is a tolerance statement and the second a Bayesian one; a frequentist interval makes a statement about the procedure.
+
+## Definition
+
+When we rely on a sample to learn something about an unknown population parameter, say the [mean](<../introduction-to-the-mean/>) \( \mu \), a natural first step is to use a point estimator.
+
+## Related concepts
+
+This lesson builds on Sampling distributions and provides the foundation for The margin of error, Null and alternative hypotheses, Standard error of a proportion and Confidence interval for a mean with t.

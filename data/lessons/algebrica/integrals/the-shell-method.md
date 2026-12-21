@@ -1,3 +1,5 @@
+This lesson develops Shell method for volumes of revolution in calc2. It brings together The volume of a cylindrical shell, Example 2 and How to choose the method and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## There is always a way
 
 Andrew Wiles is a British mathematician known for having proved Fermat's last theorem. In very simple terms, the theorem concerns the solutions of the following equation:
@@ -197,3 +199,15 @@ The second term is of order $dr^2$, so the shell volume is $2\pi rh\,dr$ to firs
 $$V=2\pi\int r\,h(r)\,dr.$$
 
 The radius is the distance from the axis to the strip and the height is the length of the strip parallel to the axis. For a region between $y=f(x)$ and $y=g(x)$ rotated about the $y$-axis, $r=x$ and $h=f(x)-g(x)$, so $V=2\pi\int x(f(x)-g(x))dx$. The shell method and the washer method compute the same volume; the choice between them is a choice of slicing direction.
+
+## Definition
+
+Andrew Wiles is a British mathematician known for having proved Fermat's last theorem.
+
+### Common mistake
+
+A common mistake when working with Shell method for volumes of revolution is to skip the step "Factor the shell volume to 2pi times mean radius times height times thickness" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Shell method for volumes of revolution.

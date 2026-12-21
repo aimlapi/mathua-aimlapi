@@ -2,6 +2,8 @@
 
 A triangulation of a surface counts vertices, edges and faces. The Euler characteristic constrains the counts, and the edge-face incidence gives a second linear relation.
 
+This lesson develops Surface triangulations in topology. It brings together Euler characteristic, Counting edges and Counting faces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euler characteristic
 
 For a triangulated surface, \(\chi = V - E + F\). The count is independent of the triangulation, which is what makes it an invariant.
@@ -50,3 +52,15 @@ Triangulate the torus with seven vertices.
 ### Counterexample
 
 The long line is a 1-manifold that is not second countable, and it admits no simplicial structure with countably many simplices: every point would need to lie in a simplex, forcing a countable dense set and hence second countability. Radó's theorem genuinely requires second countability, so a "surface" built on the long line or on the Prüfer manifold is not triangulable.
+
+## Definition
+
+The count is independent of the triangulation, which is what makes it an invariant.
+
+### Common mistake
+
+A common mistake when working with Surface triangulations is to skip the step "Add vertices and faces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler characteristic and applies them to Surface triangulations.

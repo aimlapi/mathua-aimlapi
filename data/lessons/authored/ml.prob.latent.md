@@ -2,6 +2,8 @@
 
 A latent variable model explains observations through unobserved factors. Marginalising those factors couples the data and makes the likelihood intractable in most interesting cases.
 
+This lesson develops Latent variable models in machine learning. It brings together The marginal likelihood, Parameter counting and Inference and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The marginal likelihood
 
 The likelihood integrates the joint over the latent variables. The integral has no closed form once the model is nonlinear.
@@ -41,3 +43,11 @@ The integral defines the marginal, and for nonlinear $p(x\mid z)$ it has no clos
 ### Common mistake
 
 interpreting the components of a fitted mixture as real groups; the ordering is arbitrary and may swap between runs.
+
+## Definition
+
+The integral has no closed form once the model is nonlinear.
+
+## Related concepts
+
+This lesson builds on Expectation-maximization and applies them to Latent variable models.

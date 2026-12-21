@@ -45,3 +45,11 @@ The Newton system has a unique solution when the Jacobian is nonsingular, which 
 ### Common mistake
 
 Ignoring the third block. Dropping the complementarity row leaves a system that cannot see the gap, and the step then improves feasibility without improving optimality.
+
+## Definition
+
+The Newton system of an interior-point method is the linear system solved each iteration.
+
+## Related concepts
+
+This lesson builds on Primal-dual interior-point methods and The KKT matrix and provides the foundation for The Riccati equation, Implicit differentiation of layers, Influence functions and KKT linear solvers.

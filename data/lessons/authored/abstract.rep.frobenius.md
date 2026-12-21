@@ -2,6 +2,8 @@
 
 Frobenius reciprocity says induction and restriction are adjoint functors. Multiplicities can be computed on either side.
 
+This lesson develops Frobenius reciprocity in abstract algebra. It brings together Statement, Dimension and Multiplicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 The multiplicity of an irreducible in an induced representation equals the multiplicity of its restriction in the original.
@@ -45,3 +47,15 @@ Count the irreducible complex representations of $D_4$.
 ### Counterexample
 
 Over a field of characteristic dividing $|G|$ the count fails, so the theorem is specific to the semisimple case. For $C_2$ over $\mathbb{F}_2$ there is one conjugacy class and one simple module, which happens to agree, but for $C_3$ over $\mathbb{F}_3$ there is one simple module although there are three classes. Modular representation theory replaces the count with Brauer characters and blocks, and the classical statement does not survive.
+
+## Definition
+
+Frobenius reciprocity says induction and restriction are adjoint functors.
+
+### Common mistake
+
+A common mistake when working with Frobenius reciprocity is to skip the step "Induce the representation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Induced representations and applies them to Frobenius reciprocity.

@@ -1,5 +1,7 @@
 # Monte Carlo Integration
 
+This lesson develops Monte Carlo integration in numerical analysis. It brings together Random Samples, Variance and Error and Variance Reduction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Random Samples
 
 Monte Carlo integration estimates an average value by sampling points at random. The integral is approximated by the sample mean multiplied by the volume of the region.
@@ -47,3 +49,11 @@ Each $f(X_i)$ has mean $I/V$ and variance $\sigma_f^2$, so the average is unbias
 ### Common mistake
 
 expecting the accuracy of a quadrature rule; Monte Carlo converges slowly in one dimension and only wins when the dimension is high.
+
+## Definition
+
+The integral is approximated by the sample mean multiplied by the volume of the region.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and Composite rules and provides the foundation for Monte Carlo standard error, Importance sampling for integrals and Quasi-Monte Carlo.

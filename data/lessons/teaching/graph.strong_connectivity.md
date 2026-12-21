@@ -2,6 +2,8 @@
 
 **Strongly connected:** A directed graph is strongly connected when every vertex can reach every other vertex by a directed path.
 
+This lesson develops Strong connectivity in graph theory. It brings together Reachability both ways, Worked: the condensation and Testing strong connectivity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reachability both ways
 
 Strong connectivity requires reachability in both directions for every ordered pair of vertices. It is stronger than connectivity of the underlying undirected graph: a directed path whose edges all point one way is connected but not strongly connected. A strongly connected component is a maximal set of vertices that are mutually reachable, and the components partition the vertices of the digraph.
@@ -35,3 +37,7 @@ The first search orders vertices by finish time. The vertex with the largest fin
 ### Common mistake
 
 using one depth-first search from an arbitrary vertex; reachability in one direction does not give strong connectivity.
+
+## Related concepts
+
+This lesson builds on Vertex and edge connectivity and provides the foundation for Topological sort and Minimum feedback arc sets.

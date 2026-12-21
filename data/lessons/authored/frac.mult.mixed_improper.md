@@ -22,3 +22,11 @@ Convert a mixed number to an improper fraction before multiplying. For
 \(1\frac{1}{2}\times\frac{2}{3}\), write \(1\frac{1}{2}=\frac{3}{2}\), then
 \(\frac{3}{2}\times\frac{2}{3}=1\). Multiplying whole parts and fraction parts separately gives
 \(1\frac{1}{3}\), which counts a whole-number product that the fraction product never produces.
+
+## Definition
+
+Mixed numbers are multiplied by first writing each one as an improper fraction.
+
+## Related concepts
+
+This lesson builds on Multiply mixed numbers and applies them to Multiplying mixed numbers using improper fractions.

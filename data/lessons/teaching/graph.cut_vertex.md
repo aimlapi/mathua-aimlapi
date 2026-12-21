@@ -41,3 +41,7 @@ If $G-v$ has more components, two neighbours of $v$ lie in different components 
 ### Common mistake
 
 assuming a vertex of high degree must be a cut vertex, which fails for $K_4$.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and provides the foundation for Bridges, Vertex and edge connectivity, Blocks and biconnected components and Minimum feedback vertex sets.

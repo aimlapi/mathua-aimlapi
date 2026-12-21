@@ -37,3 +37,11 @@ A continuous coercive function on a closed set attains its minimum. The proof ta
 ### Common mistake
 
 Assuming a bounded function attains its minimum. \(e^x\) is bounded below on the line, and its infimum is approached and never reached, which is exactly what coercivity rules out.
+
+## Definition
+
+A function is coercive when it tends to infinity as its argument leaves every bounded region.
+
+## Related concepts
+
+This lesson builds on Local and global minima and Optimization problems and provides the foundation for The trust-region subproblem.

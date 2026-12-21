@@ -1,3 +1,5 @@
+This lesson develops Convexity and concavity of functions in calc1. It brings together Introduction, Convexity and Concavity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The study of a [function’s behaviour](<../analyzing-the-graphs-of-functions/>) involves not only determining where it [increases or decreases](<../increasing-and-decreasing-functions/>), but also understanding how its graph bends within an interval. A [function](<../functions/>) may be entirely increasing or decreasing on a region while still exhibiting distinct geometric shapes: the curve may arch upward or downward, affecting the overall appearance of the graph and the nature of its variation.
@@ -79,23 +81,23 @@ we obtain:
 
 By plotting the solutions on the real line, we can visualize the intervals where the function \(f(x)\) is increasing or decreasing:
 
-| | \[\frac{3 - \sqrt{3}}{3} \]| \[\frac{3 + \sqrt{3}}{3} \]  
----|---|---|---  
-\(f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\(f(x) \)| \( \nearrow \)| \( \searrow \)| \( \nearrow \)  
-  
+| | \[\frac{3 - \sqrt{3}}{3} \]| \[\frac{3 + \sqrt{3}}{3} \]
+---|---|---|---
+\(f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\(f(x) \)| \( \nearrow \)| \( \searrow \)| \( \nearrow \)
+
 We now analyse the behaviour of \(f(x)\) with respect to its convexity and concavity. To do so, we compute the second derivative of \(f(x)\), which is given by:
 
 \[f''(x) = 6x - 6 = 0 \]
 
 The equation is satisfied at \(x = 1\). For \(x < 1\), the second derivative is negative, which means that the function is concave on this interval. For \(x > 1\), the second derivative becomes positive, so the function is convex.
 
-| | \[1 \]  
----|---|---  
-\(f''(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\(f(x) \)| \( \bigcap \)| \( \bigcup \)  
-Concavity| Downward| Upward  
-  
+| | \[1 \]
+---|---|---
+\(f''(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\(f(x) \)| \( \bigcap \)| \( \bigcup \)
+Concavity| Downward| Upward
+
 At \(x = 1\), the second derivative becomes zero, which shows that the function has an [inflection point](<../maximum-minimum-and-inflection-points/>) at \((1, 0)\). In fact, we have:
 
 \[f(1)=13−3⋅12+2⋅1=0\]
@@ -134,3 +136,11 @@ all weights in \([0,1]\). Reversing the sign gives concavity.
 convex on the whole line, yet \(f''(0)=0\). Convexity also does not mean
 increasing: \(f(x)=x^{2}\) is convex and decreases on \((-\infty,0)\). The
 second derivative controls the bending of the graph, not its direction.
+
+## Definition
+
+These qualitative features are described by the notions of **convexity** and **concavity**.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Inflection points of functions, Convexity and Jensen's inequality, Strict convexity and uniqueness and Subgradients.

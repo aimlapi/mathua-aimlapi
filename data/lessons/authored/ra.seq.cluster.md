@@ -41,3 +41,15 @@ Find the cluster points of $x_n = \cos(2\pi n/3)$.
 ### Counterexample
 
 An infinite index set is not enough if it is not realised by a subsequence in order. Take $x_n = 1/n$: for $\varepsilon > 0$ the set $\{n : |x_n| < \varepsilon\}$ is infinite, so 0 is a cluster point by the theorem, correctly, and the corresponding subsequence is $x_n$ itself. But for $L = 2$ the set $\{n : |1/n - 2| < 1/2\}$ is empty, showing that the criterion really does discriminate rather than declaring every point a cluster point.
+
+## Definition
+
+A cluster point of a sequence is a value that a subsequence approaches.
+
+### Common mistake
+
+A common mistake when working with Cluster points and subsequential limits is to skip the step "Write the governing relation for cluster points and subsequential limits" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Bolzano-Weierstrass theorem and applies them to Cluster points and subsequential limits.

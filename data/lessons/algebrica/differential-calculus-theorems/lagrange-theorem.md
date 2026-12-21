@@ -1,3 +1,5 @@
+This lesson develops Mean value theorem (Lagrange) in calc1. It brings together Statement, A geometric view of Lagrange’s theorem and Proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 The Lagrange’s theorem, also known as the mean value theorem, states the following. Consider a function \( f(x) \), [continuous](<../continuous-functions/>) in the closed and bounded interval \([a, b]\) and differentiable at every point inside the interval. Then, there exists at least one point \( c \) inside the interval such that the following relation holds:
@@ -128,3 +130,15 @@ The solution is: \[c = \dfrac{4+\sqrt{19}}{3} \]
   * **University of California Davis, D. Kouba**. [Mean Value Theorem – Problems and Proofs](https://www.math.ucdavis.edu/~kouba/CalcOneDIRECTORY/meanvaluetheoremdirectory/MeanValueTheorem.html)
 
   * **University of Cambridge, W. T. Gowers**. [What is the point of the Mean Value Theorem?](https://www.dpmms.cam.ac.uk/~wtg10/meanvalue.html)
+
+## Definition
+
+From a geometric point of view, the theorem states that there exists at least one point \( c \) where the tangent line at that point is parallel to the secant line connecting points \( A \) and \( B \) on the graph.
+
+### Common mistake
+
+A common mistake when working with Mean value theorem (Lagrange) is to skip the step "Check continuity on [a,b] plus differentiability inside" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rolle's theorem and provides the foundation for Cauchy's mean value theorem, Mean value theorem applications and The mean value theorem.

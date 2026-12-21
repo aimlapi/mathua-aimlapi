@@ -1,5 +1,7 @@
 # Horizontal and Vertical Lines
 
+This lesson develops Horizontal and vertical lines in algebra. It brings together Horizontal Lines, Vertical Lines and Graphing and Testing and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Horizontal Lines
 
 A horizontal line has the same y-value at every point, so its equation is y = k for some constant k. Its slope is zero because the change in y is zero while the change in x is nonzero. Every horizontal line is a function of x, and its graph crosses the y-axis at (0, k). Two horizontal lines are parallel to each other and perpendicular to every vertical line.
@@ -37,3 +39,11 @@ Write the lines through $(3,-2)$ parallel to the axes.
 ### Common mistake
 
 Writing $x=3$ as $y=3$, which is the perpendicular line through a different point.
+
+## Definition
+
+A horizontal line has the same y-value at every point, so its equation is y = k for some constant k.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and applies them to Horizontal and vertical lines.

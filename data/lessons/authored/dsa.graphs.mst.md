@@ -33,3 +33,7 @@ Kruskal applies the property to the cut between the vertices already joined and 
 ### Common mistake
 
 The exchange argument needs \(e'\) to exist on the cycle and to cross the same cut. If the cut is chosen after the tree, or if \(e\) is merely a light edge somewhere in the graph, the swap can increase the weight, and the greedy choice is no longer justified.
+
+## Related concepts
+
+This lesson builds on Union-find with ranking and path compression, Breadth-first and depth-first traversal, Minimum spanning trees and Heaps, heapsort and priority queues and applies them to Kruskal's and Prim's minimum spanning trees.

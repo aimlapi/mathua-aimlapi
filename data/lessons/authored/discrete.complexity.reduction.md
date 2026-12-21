@@ -43,3 +43,11 @@ For $(x_1\vee x_2\vee x_3)\wedge(\neg x_1\vee x_2\vee x_4)$, the vertex set has 
 ### Common mistake
 
 Reducing in the wrong direction proves nothing about hardness. To show a new problem $X$ is hard you must reduce a known hard problem to $X$ ($3\text{-SAT}\le_p X$), not $X$ to $3\text{-SAT}$.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Turing machines and provides the foundation for NP-complete problems.

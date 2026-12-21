@@ -2,6 +2,8 @@
 
 Every surface has an orientable double cover. The cover is connected exactly when the surface is nonorientable, and its Euler characteristic is twice the original.
 
+This lesson develops Orientation double covers in topology. It brings together Euler characteristic, Genus of the cover and Disconnected case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euler characteristic
 
 An \(n\)-sheeted covering multiplies the Euler characteristic by \(n\). The orientation double cover is two-sheeted, so \(\chi = 2\chi(M)\) in every case.
@@ -50,3 +52,15 @@ The double cover of $\mathbb{RP}^2$.
 ### Counterexample
 
 For an orientable surface the double cover is disconnected: $\widehat{M} \cong M \times \{\pm 1\}$ has two components each homeomorphic to $M$. The torus therefore has $\chi(\widehat{\mathbb{T}^2}) = 0 = 2 \cdot 0$, but the cover is not a connected 2-sheeted cover. Connectivity of the double cover is a test for nonorientability, not a universal property.
+
+## Definition
+
+The cover is connected exactly when the surface is nonorientable, and its Euler characteristic is twice the original.
+
+### Common mistake
+
+A common mistake when working with Orientation double covers is to skip the step "Double the characteristic" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Orientability of manifolds and applies them to Orientation double covers.

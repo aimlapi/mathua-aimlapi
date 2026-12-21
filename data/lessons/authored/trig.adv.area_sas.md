@@ -1,5 +1,7 @@
 # Area from two sides and the angle between them
 
+This lesson develops Area from two sides and an included angle in trigonometry. It brings together The height from the angle, The sine as the perpendicular part and Two sides and one angle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The height you were not given
 
 The area of a triangle needs a base and a height, and two sides with an angle between them supply
@@ -51,3 +53,15 @@ Find the area with $a = 6$, $b = 10$ and $C = 30^\circ$.
 ### Counterexample
 
 The sine is not monotone on $(0,\pi)$, so a larger angle does not always give a larger area. With $a = b = 1$, the area at $30^\circ$ is 0.25 while at $150^\circ$ it is also 0.25, because $\sin 150^\circ = \sin 30^\circ$. The maximum sits at $90^\circ$ and the function is symmetric about it, so angle comparisons alone do not order areas.
+
+## Definition
+
+Dropping a perpendicular from the far end of one side makes the height visible: \(h = b\sin C\), which is the second side projected onto the first.
+
+### Common mistake
+
+A common mistake when working with Area from two sides and an included angle is to skip the step "Drop a perpendicular to expose the height" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and applies them to Area from two sides and an included angle.

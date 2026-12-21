@@ -78,3 +78,15 @@ Take $p : \mathbb{R} \to S^1$, $p(t) = e^{2\pi i t}$.
 ### Counterexample
 
 A local homeomorphism need not be a covering, so the fibre argument does not apply. The restriction $q : (0,2) \to S^1$, $q(t) = e^{2\pi i t}$, is a local homeomorphism. The fibre over 1 is $\{1\}$ inside $(0,2)$, of size one, while the fibre over $-1$ is $\{1/2, 3/2\}$, of size two. The domain $(0,2)$ is connected but $q$ is not a covering: points near 1 on the circle have an arc whose preimage includes a piece near 0 that is not in the domain.
+
+## Definition
+
+The model example is the exponential map \(p: \mathbb{R} \to S^1\) given by \(p(t) = (\cos 2\pi t, \sin 2\pi t)\), which winds the line around the circle once per unit interval.
+
+### Common mistake
+
+A common mistake when working with Covering spaces is to skip the step "State the sheet condition over a neighborhood U" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Path-connected spaces and Homotopy and fundamental group and provides the foundation for Van Kampen theorem, Fiber bundles, Universal covering spaces and Degree of a map.

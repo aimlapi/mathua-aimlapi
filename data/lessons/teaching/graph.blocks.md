@@ -1,5 +1,7 @@
 # Blocks and Biconnected Components
 
+This lesson develops Blocks and biconnected components in graph theory. It brings together Cut Vertices and Blocks, Block Structure of a Tree and Biconnected Components and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cut Vertices and Blocks
 
 A cut vertex is a vertex whose removal disconnects the graph. Blocks are the maximal connected subgraphs that contain no cut vertex of the subgraph itself. Every edge belongs to exactly one block, and blocks meet only at cut vertices.
@@ -41,3 +43,11 @@ If two blocks shared two vertices $u,v$, then any two vertices of their union co
 ### Common mistake
 
 treating a bridge as a 2-connected block; it is a block of the degenerate kind, with two vertices and one edge.
+
+## Definition
+
+A cut vertex is a vertex whose removal disconnects the graph.
+
+## Related concepts
+
+This lesson builds on Cut vertices and Bridges and applies them to Blocks and biconnected components.

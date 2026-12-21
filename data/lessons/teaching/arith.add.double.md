@@ -782,3 +782,11 @@ Find the perimeter of each figure. All lengths are in inches.
 ### Try It 1.50
 
 Find the perimeter of each figure. All lengths are in inches.
+
+## Definition
+
+Two-digit addition is where place value starts to do the work.
+
+## Related concepts
+
+This lesson builds on Single-digit addition and provides the foundation for Addition with carrying, Addition word problems, Two-digit subtraction and Tens and units place value.

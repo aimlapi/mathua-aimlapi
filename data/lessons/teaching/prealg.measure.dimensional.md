@@ -43,3 +43,15 @@ A car travels 150 km in 2.5 h. Compute the speed with units.
 ### Common mistake
 
 Only like units add; unlike units multiply or divide. Adding 150 km and 2.5 h gives 152.5 of nothing meaningful, which the units expose immediately. Keep the units attached to every number until the end.
+
+## Definition
+
+A conversion factor is a ratio equal to one, such as 12 inches over 1 foot.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Convert customary units and Convert metric units and applies them to Dimensional analysis.

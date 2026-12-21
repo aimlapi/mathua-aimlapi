@@ -1,5 +1,7 @@
 # Degree of a map
 
+This lesson develops Degree of a map in topology. It brings together Winding and Degree, Properties of Degree and Computing Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Winding and Degree
 
 The degree of a map from the circle to itself counts how many times the target is wrapped, with sign. The map sending z to z to the k is the model: its degree is k. The constant map has degree zero.
@@ -45,3 +47,15 @@ Let \(f(z) = z^2\) on the unit circle and take \(y = 1\). The preimages are \(z 
 ### Counterexample
 
 Degree is only defined for maps between closed oriented manifolds of the same dimension. The inclusion \(i : S^1 \hookrightarrow S^2\) of the equator is not null-homotopic in any naive sense one might hope to detect this way, yet \(H_1(S^2) = 0\), so \(i_* = 0\) on \(H_1\) and there is no integer to read. The lesson: "degree" is not a property of an arbitrary continuous map between spheres, and a map can be topologically non-trivial while every same-dimension degree count is unavailable.
+
+## Definition
+
+The degree of a map from the circle to itself counts how many times the target is wrapped, with sign.
+
+### Common mistake
+
+A common mistake when working with Degree of a map is to skip the step "Explain winding and degree" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and Covering spaces and provides the foundation for The degree of a smooth map.

@@ -1,5 +1,6 @@
 # Improper Integrals
 
+This lesson develops Improper integrals in calc2. It brings together Definition, Improper integrals over unbounded intervals and Improper integrals with infinite discontinuities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -289,8 +290,8 @@ Finding an explicit antiderivative is possible here, it involves \(\arctan x\), 
 
 The limit is finite and strictly positive. By the limit comparison test the two integrals
 
-\[\int_1^{+\infty} \frac{1}{x^2+1}\\,dx\] 
-\[\int_1^{+\infty} \frac{1}{x^2}\\,dx\] 
+\[\int_1^{+\infty} \frac{1}{x^2+1}\\,dx\]
+\[\int_1^{+\infty} \frac{1}{x^2}\\,dx\]
 
 either both converge or both diverge. Since the latter converges by the \(p\)-integral test with \(p = 2 > 1\), we conclude that
 \[
@@ -316,7 +317,7 @@ The function \(1/x^2\) is integrable on \([2, +\infty)\), and by the \(p\)-integ
 
 \[\int_2^{+\infty} \frac{1}{x^2}\\,dx\]
 
-converges. By the direct comparison test, the integral: 
+converges. By the direct comparison test, the integral:
 
 \[\int_2^{+\infty} \frac{\cos^2 x}{x^2}\\,dx\]
 
@@ -342,9 +343,9 @@ Absolute convergence implies convergence. If \(\int_a^{+\infty} |f(x)|\\,dx\) is
 \int_1^{+\infty} \frac{\sin x}{x}\\,dx
 \]
 
-converges by integration by parts, while: 
+converges by integration by parts, while:
 
-\[\int_1^{+\infty} \frac{|\sin x|}{x}\\,dx\] 
+\[\int_1^{+\infty} \frac{|\sin x|}{x}\\,dx\]
 
 diverges. An integral that converges but fails to converge absolutely is said to converge conditionally.
 
@@ -371,3 +372,11 @@ Absolute convergence is a stronger condition. If $\int|f|$ converges, then
 $$\left|\int_u^v f\right|\le\int_u^v|f|\le\int_u^\infty|f|\to0,$$
 
 so the Cauchy criterion holds for $f$ and $\int f$ converges. The converse is false: $\int_1^\infty\sin x/x\,dx$ converges by Dirichlet's test, while the integral of $|\sin x|/x$ diverges because $|\sin x|\ge\sin^2x$ and $\int_1^T\sin^2x/x\,dx$ grows like $\tfrac12\ln T$.
+
+### Common mistake
+
+A common mistake when working with Improper integrals is to skip the step "Rewrite as limit over truncated proper integrals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Comparison test for improper integrals, Convergence tests for improper integrals, The gamma function and The beta function.

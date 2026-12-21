@@ -1,5 +1,7 @@
 # The divergence theorem
 
+This lesson develops The divergence theorem in calc3. It brings together Flux out of a closed surface, A box and What the theorem says and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Flux out of a closed surface
 
 The divergence theorem turns the total flux through a closed surface into a volume integral of the divergence:
@@ -48,3 +50,11 @@ Let $F(x,y,z)=(x,y,z)$ and $V$ the unit ball.
 ### Common mistake
 
 Using the inward normal. The theorem is stated with the outward normal; the inward choice changes the sign of the surface side only.
+
+## Definition
+
+It is the three-dimensional counterpart of Green's theorem, and the two are the same statement read on a surface and in a plane.
+
+## Related concepts
+
+This lesson builds on Divergence and Triple integrals over a box and provides the foundation for Green's identities.

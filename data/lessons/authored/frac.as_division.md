@@ -35,3 +35,11 @@ The decimal comes from continuing the division: \(3\div4=0.75\).
 ### Common mistake
 
 The fraction bar is not a decoration between two unrelated numbers. Reading \(\tfrac74\) as "seven and four" loses the division. The value is the single number 1.75, not a pair of digits.
+
+## Definition
+
+A fraction is also a quotient: the numerator is divided by the denominator.
+
+## Related concepts
+
+This lesson builds on What is a fraction and applies them to A fraction as a division.

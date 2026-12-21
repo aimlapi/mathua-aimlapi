@@ -39,3 +39,11 @@ A wheel of radius 0.3 m spins at 600 revolutions per minute. Find the linear spe
 ### Counterexample
 
 Angular velocity alone does not determine linear speed, which is why radius must appear. Two wheels spinning at the same $\omega$ have rim speeds in the ratio of their radii, so a small gear and a large gear on the same shaft move their teeth at different speeds. Applying $v = \omega$ without the radius is dimensionally inconsistent.
+
+### Common mistake
+
+A common mistake when working with Angular velocity and linear speed is to skip the step "Separate the angle rate from the distance rate" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion and Arc length and applies them to Angular velocity and linear speed.

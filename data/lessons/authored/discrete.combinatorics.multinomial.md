@@ -1,5 +1,7 @@
 # Arrangements of a multiset
 
+This lesson develops Arrangements of a multiset in discrete math. It brings together When letters repeat, The multinomial formula and Worked example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## When letters repeat
 
 Arranging the letters of \(ABC\) gives \(3! = 6\) orders, but arranging the letters of \(AAB\) gives 3: the two \(A\)s are interchangeable, so each order appears twice in the list of \(3! = 6\) permutations and the doubling must be divided out.
@@ -35,3 +37,15 @@ The number of ways to split $n$ distinct objects into labelled groups of sizes $
 ## Proof
 
 Choose the first group in $\binom{n}{k_1}$ ways, the second in $\binom{n-k_1}{k_2}$ ways, and so on. The product telescopes to $\frac{n!}{k_1!\cdots k_r!}$ because the intermediate factorials cancel.
+
+## Definition
+
+= 6\) orders, but arranging the letters of \(AAB\) gives 3: the two \(A\)s are interchangeable, so each order appears twice in the list of \(3!
+
+### Common mistake
+
+A common mistake when working with Arrangements of a multiset is to skip the step "Explain why identical items overcount" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Factorials and Permutations and applies them to Arrangements of a multiset.

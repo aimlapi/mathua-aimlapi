@@ -43,3 +43,15 @@ Compute 3.47 × 100 and 3.47 ÷ 1000.
 ### Common mistake
 
 The point moves, the digits do not. Writing 3.47 × 100 = 300.47 by "adding two zeros" inserts digits into the number instead of shifting the point. Count the zeros in the power of ten and move the point that many places, padding with zeros only when the point runs out of digits.
+
+## Definition
+
+Powers of ten are the reason metric conversions are simple: each prefix step is a factor of ten.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Multiply decimals and Evaluate simple exponents and applies them to Multiplying and dividing decimals by powers of ten.

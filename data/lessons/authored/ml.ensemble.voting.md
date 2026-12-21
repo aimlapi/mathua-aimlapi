@@ -1,5 +1,7 @@
 # Voting classifiers
 
+This lesson develops Voting classifiers in machine learning. It brings together Votes, Majority and Ties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Votes
 
 A voting classifier combines the labels predicted by several models. In hard voting each model contributes one vote. The label with the most votes wins.
@@ -41,3 +43,11 @@ Each classifier is a Bernoulli trial with success probability $p$, so the number
 ### Common mistake
 
 averaging probabilities from models trained on the same features with the same algorithm; their errors are highly correlated and the ensemble adds little.
+
+## Definition
+
+The vote count is not the same as a probability.
+
+## Related concepts
+
+This lesson builds on Bagging and random forests and applies them to Voting classifiers.

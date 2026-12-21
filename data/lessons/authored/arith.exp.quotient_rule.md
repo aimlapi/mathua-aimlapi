@@ -1,0 +1,136 @@
+# Exponent quotient rule: x^a divided by x^b
+
+This lesson focuses on Exponent quotient rule: x^a divided by x^b in the arithmetic domain. It develops Introduction to powers; Fundamental rules of powers; Powers with real exponents and connects the key ideas through worked steps and checks. By the end you should be able to Recognize a quotient of powers; Subtract the exponents of the same base confidently.
+
+An exponent records how many copies of a base are multiplied together. Powers let very large and very small numbers be written compactly, and their rules follow from counting factors rather than from a new arithmetic.
+
+## Introduction to powers
+
+Powers are mathematical operations that show how many times a number is to be multiplied by itself. The standard way of writing a power is \(a^{\large{n}}\) where \(a\) is the base and \(n\) is the exponent:
+\[a^n = \underbrace{a \cdot a \cdot a \cdots a}_{n \text{ times}} \quad \text{with} \quad a \in \mathbb{R}, \quad n \in \mathbb{Z}^+ \tag{1}\]
+
+> From a geometric perspective, when considering a positive number \( a \), it can be observed that the expressions \( a^2 \) and \( a^3 \) respectively denote the area of a square with its side length being \( a \) and the volume of a cube with its edge length being \( a \).
+
+
+The value of the exponent \( n \) can be positive, negative, or zero. When the exponent is negative, it indicates a reciprocal relationship between powers, expressed as follows:
+\[a^{-n} = \frac{1}{a^{n}}\]
+This means that raising a number to a negative exponent is equivalent to taking the reciprocal of the same number raised to the corresponding positive exponent. If the exponent is fractional, for instance \( n = \frac{1}{m} \), the power can be rewritten in radical form as follows:
+\[a^{\frac{1}{m}} = \sqrt[m]{a}\]
+This expression represents the \(m\)-th root of \( a \). By combining both concepts, a negative fractional exponent can be interpreted as the reciprocal of a root:
+\[a^{-\frac{1}{m}} = \frac{1}{\sqrt[m]{a}}\]
+This unified notation allows exponents to represent both powers and roots, simplifying many algebraic expressions and making exponent rules consistent across different cases.
+
+
+The table below illustrates selected values of \(a^n\). Each row corresponds to a fixed base \(a\) and each column to a fixed exponent \(n\).
+
+|       | \( a^{-2} \) | \( a^{-1} \) | \( a^{0} \) | \( a^{1} \) | \( a^{2} \) | ... |
+|:-----:|:--------------:|:--------------:|:--------------:|:--------------:|:--------------:|:---:|
+| \(-2\) | \( \dfrac{1}{4} \) | \( -\dfrac{1}{2} \) | 1 | \( -2 \) | 4 | ... |
+| \(-1\) | 1 | \( -1 \) | 1 | \( -1 \) | 1 | ... |
+| 0  |, |, |, | 0 | 0 | ... |
+| 1  | 1 | 1 | 1 | 1 | 1 | ... |
+| 2  | \( \dfrac{1}{4} \) | \( \dfrac{1}{2} \) | 1 | 2 | 4 | ... |
+| ...     | ... | ... | ... | ... | ... | ... |
+
+> The symbol, indicates that the expression is undefined: negative exponents of zero involve division by zero, and \(0^0\) is an indeterminate form.
+
+If the base \( a \) is negative, the sign of \( a^n \) alternates according to the parity of \( n \). For instance, \( (-1)^n = 1 \) when \( n \) is even, and \( (-1)^n = -1 \) when \( n \) is odd. This alternating behaviour is particularly significant in the analysis of sequences and limits. Additionally, negative bases with fractional exponents must be treated carefully, since expressions such as \( (-1)^{1/2} \) are not defined in \( \mathbb{R} \).
+
+## Powers with real exponents
+
+The definition \( a^n \) in 1 is valid only for positive integers \( n \), but the idea of repeated multiplication does not work when the exponent is not an integer. Extending this concept to real exponents necessitates a different approach, one based on the exponential function and the natural logarithm. For any positive base \( a > 0 \) and real exponent \( x \in \mathbb{R} \), the power \( a^x \) is defined as follows.
+\[a^x = e^{x \ln a}\]
+When \( x \) is a positive integer, it yields repeated multiplication. For rational \( x \), it aligns with the radical interpretation. To verify this, let \( x = \frac{p}{q} \) with \( p, q \in \mathbb{Z} \) and \( q \neq 0 \). Applying the definition yields the following:
+
+\[e^{\frac{p}{q} \ln a} = \left(e^{\ln a}\right)^{\frac{p}{q}} = a^{\frac{p}{q}}\]
+
+This confirms that the exponential definition reduces to the usual radical interpretation when the exponent is rational, and the two notations are fully consistent.The necessity of this extension can be illustrated by considering \( 2^{\sqrt{2}} \). Because \( \sqrt{2} \) is irrational and cannot be written as a fraction \( \frac{m}{n} \), the radical definition is inapplicable. Applying the real exponent definition yields the following:
+\[2^{\sqrt{2}} = e^{\sqrt{2} \ln 2} \approx e^{0.9803} \approx 2.665\]
+This value is well-defined and can be approximated to any specified degree of precision. This definition also explains why the base must satisfy \( a > 0 \). If \( a \leq 0 \), the expression \( \ln a \) is undefined in \( \mathbb{R} \), and the extension fails. This is consistent with the earlier observation that negative bases with fractional exponents do not yield real numbers. As a result, the function \( f(x) = a^x \) is continuous and differentiable for all real numbers when \( a > 0 \).
+
+## Fundamental rules of powers
+
+The following rules govern the manipulation of expressions involving powers. They hold for real bases and exponents under the conditions specified in each case.
+
+Raising any base not equal to zero to an exponent of zero always results in 1. The value of \(a\) is restricted because the operation \(0^0\) is meaningless and considered an indeterminate form.
+\[a^0 = 1 \quad \text{if} \quad a \neq 0\]
+
+
+Any power of zero always results in zero because it corresponds to the product of \( n \) zeros, where \( n \) is the exponent:
+\[0^n = 0 \quad \text{for } n > 0\]
+The condition \( n > 0 \) is necessary because \( 0^0 \) is an indeterminate form. Depending on the context, it can be approached as a limit in two ways:
+\[\lim_{x \to 0^+} 0^x = 0\]
+\[\lim_{x \to 0} x^0 = 1\]
+The form \( 0^0 \) is therefore left undefined in the context of limits. More generally, the following expressions are indeterminate forms, meaning their value cannot be determined without further analysis of the specific limit: \( 0^0 \), \( 1^{\infty} \), and \( \infty^0 \).
+
+> In combinatorics and algebra, however, it is conventionally assigned the value 1, since it arises naturally in expressions such as the binomial theorem.
+
+
+The product of two or more powers with the same base \(a\) is a power with the same base and exponent equal to the sum of the exponents:
+\[a^n \cdot a^m = a^{n+m}\]
+To see why this holds, observe that \( a^n \) represents the product of \( n \) factors equal to \( a \), and \( a^m \) represents the product of \( m \) such factors. Concatenating these two products gives a total of \( n+m \) factors, which is precisely \( a^{n+m} \). In formal terms, the argument reads as follows:
+\[a^n \cdot a^m = \underbrace{a \cdot a \cdots a}_{n \text{ times}} \cdot \underbrace{a \cdot a \cdots a}_{m \text{ times}} = \underbrace{a \cdot a \cdots a}_{n+m \text{ times}} = a^{n+m}\]
+This reasoning applies directly to positive integer exponents, as it relies on counting factors. For integer, rational, or real exponents, the same result follows from the definition \( a^x = e^{x \ln a} \). Since the exponential function satisfies \( e^u \cdot e^v = e^{u+v} \), we have the following:
+\[a^n \cdot a^m = e^{n \ln a} \cdot e^{m \ln a} = e^{(n+m) \ln a} = a^{n+m}\]
+
+
+The product of powers with different bases \(a\) and \(b\) but the same exponent \(n\) is a power whose base is the product of the original bases.
+\[a^{n} \cdot b^n = (ab)^n\]
+
+> Consider the expression \(2^3 \cdot 5^3\). Since both factors share the same exponent, they can be combined into a single power of the product of the bases, giving \(2^3 \cdot 5^3 = (2 \cdot 5)^3 = 10^3\).
+
+
+The quotient of two powers with the same base \(a\) is a power with the same base and exponent equal to the difference between the exponents.
+\[\frac{a^n}{a^m} = a^{n-m}\]
+This follows directly from the product rule already established. Dividing by \(a^m\) is equivalent to multiplying by \(a^{-m}\), so the quotient can be rewritten as follows.
+\[\frac{a^n}{a^m} = a^n \cdot a^{-m} = a^{n+(-m)} = a^{n-m}\]
+The condition \(a \neq 0\) is required for \(a^{-m}\) to be defined.
+
+
+The quotient of powers with different bases \(a\) and \(b\) but the same exponent \(n\) is a power whose base is the quotient of the original bases.
+\[\frac{a^n}{b^n} = \left(\frac{a}{b}\right)^n\]
+
+> Consider the expression \(\dfrac{6^3}{2^3}\). Since both terms share the same exponent, the quotient can be rewritten as a single power of the ratio of the bases, giving \(\dfrac{6^3}{2^3} = \left(\dfrac{6}{2}\right)^3 = 3^3 = 27\).
+
+
+The power of a power is a power with the same base and exponent equal to the product of the two exponents.
+\[(a^m)^n = a^{m \cdot n}\]
+
+> Consider the expression \((2^3)^4\). Applying the rule for the power of a power, the two exponents are multiplied, giving \((2^3)^4 = 2^{3 \cdot 4} = 2^{12}\).
+
+
+When a base \(a\) is raised to a negative exponent, the result is the reciprocal of the same base raised to the corresponding positive exponent.
+\[a^{-n} = \frac{1}{a^n} \quad \text{with} \quad a \neq 0 \quad \text{and} \quad n > 0\]
+
+
+When the exponent is a rational number of the form \( \frac{m}{n} \), the power can be expressed as a radical.
+\[a^{\frac{m}{n}} = \sqrt[n]{a^m} \quad \text{where} \quad m, n \in \mathbb{N} \quad \text{and} \quad n \neq 0\]
+
+> The properties of powers transform multiplications and divisions of numbers raised to powers into simpler operations, making calculations faster and more manageable, especially in algebraic expressions.
+
+## Summary
+
+|                          |                                                        |                                  |
+| :----------------------- | :----------------------------------------------------: | :------------------------------- |
+| Zero exponent            |                    \[ a^0 = 1 \]                     | \[ a \neq 0 \]                 |
+| Power of zero            |                    \[ 0^n = 0 \]                     | \[ n > 0 \]                    |
+| Product (same base)      |            \[ a^n \cdot a^m = a^{n+m} \]             | \[ a \in \mathbb{R} \]         |
+| Product (same exponent)  |             \[ a^n \cdot b^n = (ab)^n \]             | \[ a, b \in \mathbb{R} \]      |
+| Quotient (same base)     |           \[ \dfrac{a^n}{a^m} = a^{n-m} \]           | \[ a \neq 0 \]                 |
+| Quotient (same exponent) | \[ \dfrac{a^n}{b^n} = \left(\dfrac{a}{b}\right)^n \] | \[ b \neq 0 \]                 |
+| Power of a power         |                \[ (a^m)^n = a^{mn} \]                | \[ a \in \mathbb{R} \]         |
+| Negative exponent        |            \[ a^{-n} = \dfrac{1}{a^n} \]             | \[ a \neq 0,\ n > 0 \]         |
+| Rational exponent        |        \[ a^{\frac{m}{n}} = \sqrt[n]{a^m} \]         | \[ a > 0,\ n \neq 0 \]         |
+| Real exponent            |               \[ a^x = e^{x \ln a} \]                | \[ a > 0,\ x \in \mathbb{R} \] |
+
+## Worked example
+
+\(2^3 = 2 \times 2 \times 2 = 8\). Multiplying powers of one base adds exponents: \(2^3 \times 2^2 = 2^5 = 32\). Dividing subtracts them: \(5^6 \div 5^2 = 5^4 = 625\). A power of a power multiplies them: \((2^3)^2 = 2^6 = 64\). A negative base with an odd exponent stays negative: \((-2)^3 = -8\).
+
+### Common mistake
+
+Multiplying the exponents when powers are multiplied. \(2^3 \times 2^2\) is \(2^5\), not \(2^6\).
+
+## Related concepts
+
+This lesson builds on Exponent product rule: x^a times x^b and provides the foundation for Power of a quotient.

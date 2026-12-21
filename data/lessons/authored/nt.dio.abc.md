@@ -37,3 +37,11 @@ Take $a=1$, $b=8$, $c=9$: $\operatorname{rad}(72)=2\cdot3=6$, and the "quality" 
 ### Common mistake
 
 Reading the conjecture as $c\le\operatorname{rad}(abc)$. That statement is false — the Reyssat triple refutes it — and the true form has the $1+\varepsilon$ exponent and a constant that may depend on $\varepsilon$.
+
+## Definition
+
+It is a deep statement about how multiplication and addition interact.
+
+## Related concepts
+
+This lesson builds on Fundamental theorem of arithmetic and applies them to The abc conjecture.

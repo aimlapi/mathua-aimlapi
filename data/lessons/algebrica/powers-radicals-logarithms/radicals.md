@@ -282,3 +282,7 @@ This completes the construction: the segment \(AD\) has length exactly equal to 
 ### Common mistake
 
 Simplifying \(\sqrt{a+b}\) as \(\sqrt a + \sqrt b\). The product rule does not extend to sums: \(\sqrt{9+16} = 5\), not \(3+4\).
+
+## Related concepts
+
+This lesson builds on Square roots of perfect squares and Prime factorization and provides the foundation for Quadratic formula, Irrational (root) functions and Rationalizing a denominator.

@@ -53,3 +53,7 @@ Invert $F(s)=\frac{1}{s(s+1)}$ by convolution.
 ### Common mistake
 
 Replacing convolution by ordinary multiplication of the functions. $\mathcal L^{-1}\{FG\}$ is $\int_0^tf(\tau)g(t-\tau)d\tau$, which is not $f(t)g(t)$ — for the example above, $1\cdot e^{-t}\ne1-e^{-t}$.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and provides the foundation for Fourier transforms and ODEs.

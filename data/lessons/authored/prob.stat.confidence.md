@@ -2,6 +2,8 @@
 
 A confidence interval is a random range that covers the parameter with a stated long-run frequency.
 
+This lesson develops Confidence procedures in probability theory. It brings together Definition, Construction and Interpretation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A \(1-\alpha\) interval covers the parameter with probability \(1-\alpha\) under repeated sampling, before the data are seen.
@@ -64,3 +66,7 @@ so the half-width is \(2.131(0.5)=1.0655\). The interval is
 ### Common mistake
 
 After the data are observed there is no probability that \(\mu\) lies in this particular interval. The parameter is fixed and the interval is fixed; the \(95\%\) refers to the long-run proportion of intervals produced by this procedure that cover \(\mu\). The correct statement is about the procedure, not about the realised numbers.
+
+## Related concepts
+
+This lesson builds on Maximum likelihood and applies them to Confidence procedures.

@@ -46,3 +46,11 @@ Dropping the sine factor and concluding $\zeta(s)=\zeta(1-s)$: the sine supplies
 **Answer.** The product is $-\tfrac{1}{12}$, equal to $\zeta(-1)$.
 
 **Check.** At $s=-2$ the sine factor is $\sin(-\pi)=0$ while $\Gamma(3)=2$ is finite, so $\zeta(-2)=0$: the negative even integers are the trivial zeros.
+
+## Definition
+
+It is the symmetry that organises the whole critical strip.
+
+## Related concepts
+
+This lesson builds on Continuing the zeta function and provides the foundation for Counting zeta zeros.

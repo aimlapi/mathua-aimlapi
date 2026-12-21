@@ -27,3 +27,11 @@ Reading 4,250,000 digit by digit makes it impossible to say its value, while gro
 ## Worked example
 
 In \(4{,}082{,}317\) the digit 4 is in the millions place, so it is worth \(4{,}000{,}000\). The 8 is in the ten-thousands place, worth 80,000. The digit 0 in the thousands place is worth nothing, which is why it must still be written.
+
+## Definition
+
+Large numbers are grouped in periods of three digits.
+
+## Related concepts
+
+This lesson builds on Thousands place value and Expanded form of whole numbers and provides the foundation for Numbers in standard form.

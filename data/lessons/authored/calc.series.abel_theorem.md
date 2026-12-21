@@ -40,3 +40,15 @@ The same bound holds at \(x=1\) with \(2M\) replaced by the size of the converge
 \lim_{x\to 1^-}\sum a_nx^n=\sum a_n.
 \]
 Convergence at the endpoint is the hypothesis that cannot be dropped: \(\sum x^n\) has no limit as \(x\to 1^-\) although the function \(1/(1-x)\) is defined inside the interval.
+
+## Definition
+
+The boundary value is the limit of the interior sums.
+
+### Common mistake
+
+A common mistake when working with Abel's theorem for power series is to skip the step "State the relation used in power series at the boundary" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Abel's test and applies them to Abel's theorem for power series.

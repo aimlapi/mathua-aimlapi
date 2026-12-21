@@ -2,6 +2,8 @@
 
 A step-size schedule fixes the step as a function of the iteration, by division, by a staircase or by a smooth curve.
 
+This lesson develops Step-size schedules in optimization. It brings together Polynomial decay, Staircase decay and Warmup and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Polynomial decay
 
 The step is the initial step divided by one plus the iteration raised to an exponent. The exponent sets how fast the step falls, and an exponent of one is the common default.
@@ -41,3 +43,11 @@ Robbins-Monro conditions: convergence with probability one holds when the steps 
 ### Common mistake
 
 Decaying the step before the iterate is close. A decay that starts too early leaves the model in the transient, so the final error reflects slow progress rather than noise.
+
+## Definition
+
+The step is the initial step divided by one plus the iteration raised to an exponent.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Learning-rate decay and Learning-rate warmup.

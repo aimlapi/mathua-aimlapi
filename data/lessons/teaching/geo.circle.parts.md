@@ -60,3 +60,15 @@ Each definition fixes a relationship to the centre. The diameter is the longest 
 ## Worked example
 
 A circle has radius 4. Give its diameter and the longest chord. **Step 1.** Diameter 8. **Step 2.** Longest chord is the diameter. **Step 3.** So 8. **Answer.** 8 units. **Check.** Any chord shorter than the diameter subtends a smaller central angle.
+
+## Definition
+
+A **circle** is the set of all points exactly the same distance from a fixed point called the **center**.
+
+### Common mistake
+
+A common mistake when working with Parts of a circle: radius, diameter, chord is to skip the step "Run the radius from center to edge" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Points, lines, and planes and provides the foundation for Equation and graph of a circle, Circumference of a circle and Chords and the perpendicular from the centre.

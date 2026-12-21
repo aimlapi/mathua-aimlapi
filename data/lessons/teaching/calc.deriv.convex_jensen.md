@@ -65,3 +65,7 @@ The inequality reverses for a concave function. For \(f(x)=\sqrt{x}\) on
 \(f(2)=\sqrt2\approx1.414\) against
 \((\sqrt0+\sqrt4)/2=1\), so here \(f(\text{average})\ge\text{average }f\).
 Decide concavity before choosing the direction.
+
+## Related concepts
+
+This lesson builds on Convexity and concavity of functions and applies them to Convexity and Jensen's inequality.

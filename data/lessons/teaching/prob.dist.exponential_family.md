@@ -39,3 +39,7 @@ Write the Poisson family in natural form with $T(x)=x$.
 ### Common mistake
 
 differentiating $A$ with respect to $\lambda$ instead of the natural parameter $\eta$, which mixes the two parametrisations and loses the moment identities.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and applies them to The exponential family.

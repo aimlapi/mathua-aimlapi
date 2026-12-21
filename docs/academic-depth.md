@@ -87,6 +87,17 @@ theorem statement but no proof is Thin, and a proof-band concept with no counter
 is at most Adequate. Rules live in `classify()` and `dimension_statuses()`; change them
 only with a reviewed reason, because the baseline is compared byte for byte in CI.
 
+### Detection calibration (2026-12-21)
+
+The Stage 1 depth pass calibrated four structural markers against the corpus and recorded the changes here with the regenerated baseline:
+
+- `definition` accepts plural definition headings and labels and bold term-colon leads such as `**Characteristic:**`, because those introduce definitions in the imported prose.
+- `misconception` accepts plural `common mistakes` and `common errors` headings as well as `pitfall` and `caution`, because the import used the plural form in most lessons.
+- `derivations` applies to the procedural band only. Foundations and proof bands mark it `not_applicable`, matching the band rubric. Procedural lessons satisfy derivation evidence with an explicit derivation, a theorem statement or a proof section.
+- Every concept lesson owns a unique source after the Stage 1 shared-lesson split. Lessons that lacked a structural marker received the missing orientation intro, explicit definition, notation section, common mistake or graph-derived related-concepts section rather than changing the band rule.
+
+The regenerated baseline reports 25 domains, 3,030 `strong` verdicts and no `missing` or `thin` dimension status.
+
 ## Evidence, not adjectives
 
 Every human assessment cites the lesson and the section it came from. The review record

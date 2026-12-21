@@ -41,3 +41,15 @@ Compute the order and describe $C_2 \wr S_3$.
 ### Counterexample
 
 The wreath product is not the direct product, and the difference shows in the centre. $C_2 \wr C_2$ has order 8 and is isomorphic to $D_4$, nonabelian, whereas $C_2 \times C_2 \times C_2$ has order 8 and is abelian. The action of the top group on the base is what creates the noncommutativity, and ignoring it loses the structure.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Wreath products is to skip the step "State the relation behind wreath products" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Semidirect products and applies them to Wreath products.

@@ -2,6 +2,8 @@
 
 The Fubini-Tonelli theorem turns a double integral into an iterated integral. Tonelli's version applies to nonnegative functions, and Fubini's version adds integrability.
 
+This lesson develops The Fubini-Tonelli theorem in real analysis. It brings together Iterated integrals, Swapping the order and Finite grid check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Iterated integrals
 
 For a constant function on a rectangle, the double integral is the value times the area. Integrating in either order gives the same number. The two orders are two ways to sum the same mass.
@@ -41,3 +43,15 @@ Evaluate $\int_0^1\int_0^1 (x + y)\,dx\,dy$ both ways.
 ### Counterexample
 
 Integrability is required for Fubini, and the classic failure is $\int_0^1\int_0^1 \frac{x^2 - y^2}{(x^2+y^2)^2}\,dy\,dx$. The inner integral in $y$ is $-\frac{x^2}{x^2+y^2}$ evaluated, giving $-\frac{1}{1+x^2}$ after substitution, and integrating in $x$ gives $-\pi/4$; reversing the order gives $+\pi/4$. The function is not absolutely integrable near the origin, so neither theorem applies and the two orders disagree.
+
+## Definition
+
+For a constant function on a rectangle, the double integral is the value times the area.
+
+### Common mistake
+
+A common mistake when working with The Fubini-Tonelli theorem is to skip the step "Write the governing relation for the fubini-tonelli theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Product measures and applies them to The Fubini-Tonelli theorem.

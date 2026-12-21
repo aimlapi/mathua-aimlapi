@@ -29,3 +29,11 @@ Rewriting every subtraction as addition first makes the order safe. A second exa
 ### Common mistake
 
 Leaving the result at 2 by subtracting the sizes, which ignores the direction of the negative number.
+
+## Definition
+
+Subtracting a negative is adding its distance, because removing a debt increases what you have.
+
+## Related concepts
+
+This lesson builds on Negative numbers on number line and applies them to Subtracting negative numbers.

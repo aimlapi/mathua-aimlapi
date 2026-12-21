@@ -41,3 +41,7 @@ Let $A=\begin{pmatrix}0&1\\-1&0\end{pmatrix}$, i.e. $x'=y$, $y'=-x$.
 ### Common mistake
 
 Exponentiating entry by entry, $e^{At}\ne\begin{pmatrix}e^{0}&e^{t}\\e^{-t}&e^{0}\end{pmatrix}$. The exponential respects the algebra of $A$, not the entries separately.
+
+## Related concepts
+
+This lesson builds on Systems of differential equations and Matrix diagonalization and provides the foundation for Coupled oscillators.

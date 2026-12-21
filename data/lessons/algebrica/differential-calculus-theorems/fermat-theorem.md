@@ -1,5 +1,7 @@
 # Fermat's Theorem
 
+This lesson develops Fermat's theorem on stationary points in calc1. It brings together Introduction, Statement and Proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Fermat’s Theorem states that any relative [maximum or minimum](<../maximum-minimum-and-inflection-points/>) of a differentiable function within its [domain](<../determining-the-domain-of-a-function/>) must occur at a stationary point, that is, a point where the first [derivative](<../derivatives/>) is equal to zero, and the tangent line is horizontal (parallel to the \(x\)-axis).
@@ -65,11 +67,11 @@ To determine the nature of these points, we examine how the derivative behaves a
   * for \( x = 2 \), the function transitions from decreasing to increasing, indicating a local minimum.
 
 
-| | \[0\]| \[2\]  
----|---|---|---  
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
-  
+| | \[0\]| \[2\]
+---|---|---|---
+\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)
+
 Evaluating the function confirms this classification: \(f(0) = 2 \) is a local maximum, and \(f(2)= -2 \) is a local minimum.
 
 ###### This example highlights the essential role of Fermat’s Theorem: it does not ensure that every point with a zero derivative is an extremum, but it does guarantee that every interior extremum of a differentiable function must occur at such a point. It therefore provides a necessary condition that guides and narrows the search for maxima and minima.
@@ -111,3 +113,15 @@ Conversely, on open intervals or unbounded [domains](<../determining-the-domain-
 ## Theorem (Fermat theorem for interior extrema)
 
 If \(f\) has a local maximum or minimum at an interior point \(c\) of its domain and \(f'(c)\) exists, then \(f'(c) = 0\).
+
+## Definition
+
+Fermat’s Theorem states that any relative [maximum or minimum](<../maximum-minimum-and-inflection-points/>) of a differentiable function within its [domain](<../determining-the-domain-of-a-function/>) must occur at a stationary point, that is, a point where the first [derivative](<../derivatives/>) is equal to zero, and the tangent line is horizontal (parallel to the \(x\)-axis).
+
+### Common mistake
+
+A common mistake when working with Fermat's theorem on stationary points is to skip the step "Link interior extrema to flat tangents" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Critical points and the first derivative test.

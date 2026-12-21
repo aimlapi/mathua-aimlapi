@@ -2,6 +2,8 @@
 
 Two functions are inverses when each composition returns the input. Composition checks the inverse relationship without solving for a formula.
 
+This lesson develops Verifying inverse functions by composition in precalculus. It brings together Composition in both orders, The inverse test and Domain restrictions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Composition in both orders
 
 Compute f of g of x and g of f of x at a chosen input. An inverse pair returns the original input in both orders. A mismatch in either order is enough to reject the pair.
@@ -44,3 +46,11 @@ Let $f(x)=2x+5$, so $f^{-1}(x)=\dfrac{x-5}{2}$.
 ### Common mistake
 
 Writing $f^{-1}(x)=\dfrac{1}{f(x)}$. The superscript $-1$ denotes the inverse function, not a reciprocal: for $f(x)=2x$ the inverse is $x/2$, while the reciprocal is $1/(2x)$.
+
+## Definition
+
+Two functions are inverses when each composition returns the input.
+
+## Related concepts
+
+This lesson builds on Inverse functions and Composition of functions and applies them to Verifying inverse functions by composition.

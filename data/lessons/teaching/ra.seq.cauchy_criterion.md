@@ -39,3 +39,11 @@ Show $x_n = \sum_{k=1}^{n} 2^{-k}$ converges without finding a closed form first
 ### Counterexample
 
 In $\mathbb{Q}$ the criterion fails, which is the whole content of completeness. The truncations $x_n$ of $\sqrt{2}$ to $n$ decimals satisfy $|x_m - x_n| \le 10^{-\min(m,n)}$ and so form a Cauchy sequence, but no rational is its limit. The theorem is a statement about the ambient space, not about the sequence alone.
+
+### Common mistake
+
+A common mistake when working with The Cauchy criterion for series is to skip the step "Form the difference of two partial sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cauchy's convergence criterion for series and applies them to The Cauchy criterion for series.

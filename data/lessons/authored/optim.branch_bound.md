@@ -39,3 +39,11 @@ A node is pruned when its relaxation is infeasible, when its bound is no better 
 ### Common mistake
 
 Calling the first integral solution optimal. It is an incumbent, and every open node with a better bound can still beat it.
+
+## Definition
+
+Each node has a relaxation bound, and a node is discarded when its bound cannot beat the best integer solution found so far.
+
+## Related concepts
+
+This lesson builds on Integer programming and LP relaxation and provides the foundation for The integrality gap and Branch and cut.

@@ -2,6 +2,8 @@
 
 The chi-square test of independence asks whether two categorical variables are associated in a population.
 
+This lesson develops The chi-square test of independence in statistics. It brings together Two categorical variables, Expected counts and degrees of freedom and Cell contributions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Two categorical variables
 
 Arrange the counts in a contingency table. Rows are one variable and columns are the other. Each cell contains the number of cases in that row-column combination.
@@ -62,3 +64,15 @@ Each standardised cell residual $(O_{ij} - E_{ij})/\sqrt{E_{ij}}$ is approximate
 $$df = rc - (r-1) - (c-1) - 1 = (r-1)(c-1).$$
 
 The approximation needs adequate expected counts, commonly at least 5 per cell. Small counts make the chi-square reference too light-tailed, and exact or Monte Carlo tests are safer. For a $2 \times 2$ table, Yates' continuity correction subtracts 0.5 from each absolute gap before squaring.
+
+## Definition
+
+The chi-square test of independence asks whether two categorical variables are associated in a population.
+
+### Common mistake
+
+A common mistake when working with The chi-square test of independence is to skip the step "Build a contingency table" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The chi-square goodness-of-fit test and Read data from tables and charts and provides the foundation for Fisher's exact test.

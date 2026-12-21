@@ -2,6 +2,8 @@
 
 The resolvent kernel sums the Neumann series of an integral operator. It turns a Fredholm equation into an explicit formula whenever the series converges.
 
+This lesson develops Resolvent kernels in differential equations. It brings together The geometric case, The series and The determinant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The geometric case
 
 For the kernel \(\lambda K(x,t)\) with a constant \(\lambda=1/n\), the resolvent factor is \(n/(n-1)\). The series converges because \(|\lambda|\) is below one.
@@ -45,3 +47,11 @@ Take $K\equiv1$ on $[0,x]$ and any $f$.
 ### Common mistake
 
 Using the Fredholm formula for a Volterra equation, which ignores that the upper limit depends on $x$ and overcounts the iterates.
+
+## Definition
+
+For the kernel \(\lambda K(x,t)\) with a constant \(\lambda=1/n\), the resolvent factor is \(n/(n-1)\).
+
+## Related concepts
+
+This lesson builds on Fredholm integral equations and applies them to Resolvent kernels.

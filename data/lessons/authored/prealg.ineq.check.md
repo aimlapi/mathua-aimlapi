@@ -37,3 +37,11 @@ Check the solution x ≤ 4 for 2x + 1 ≤ 9.
 ### Common mistake
 
 One true value does not verify a solution set. Testing only x = 0 for x ≤ 4 passes, but a wrong answer such as x ≤ 10 would also pass that test. Check the boundary and a point outside the claimed set.
+
+## Definition
+
+Checking an inequality means testing a value from the claimed solution set and a value outside it, since a single true instance does not prove the set correct.
+
+## Related concepts
+
+This lesson builds on Solve one-step inequalities and applies them to Checking a solution to an inequality.

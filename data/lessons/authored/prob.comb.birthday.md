@@ -2,6 +2,8 @@
 
 The birthday problem asks how many people are needed before two share a birthday is more likely than not.
 
+This lesson develops The birthday problem in probability theory. It brings together Complement, Threshold and Pairs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Complement
 
 No shared birthday means all birthdays are distinct, which has probability \(n!/(n^k)\) for \(k\) people out of \(n\) days.
@@ -67,3 +69,11 @@ The birthday problem does not say that 23 people give even odds that someone
 shares *your* birthday. That is a different event: with one fixed day the chance is
 \(1-(364/365)^{22}=0.0586\), and 253 people are needed for even odds. The birthday
 problem counts every pair, and 23 people contain \(\binom{23}{2}=253\) pairs.
+
+## Definition
+
+The birthday problem asks how many people are needed before two share a birthday is more likely than not.
+
+## Related concepts
+
+This lesson builds on Conditional probability of an event and applies them to The birthday problem.

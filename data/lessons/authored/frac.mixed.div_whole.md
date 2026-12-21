@@ -22,3 +22,11 @@ Dividing the whole part alone and keeping the fraction is not division of the mi
 For \(2\frac{1}{2} \div 5\) that error gives \(0.4 + 0.5 = 0.9\), while the true share is
 \(\frac{5}{2} \times \frac{1}{5} = \frac{1}{2}\). Convert to an improper fraction first, then
 divide the whole value.
+
+## Definition
+
+A mixed number divided by a whole number is a sharing problem.
+
+## Related concepts
+
+This lesson builds on Dividing mixed numbers and applies them to Dividing a mixed number by a whole number.

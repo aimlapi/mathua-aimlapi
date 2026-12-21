@@ -35,3 +35,7 @@ The determinant expansion of the reduced Laplacian sums over rooted forests by t
 ### Common mistake
 
 counting all cofactors and adding them; each cofactor already equals the tree count, so the total would overcount by a factor of $n$.
+
+## Related concepts
+
+This lesson builds on Laplacian matrix and Determinant of a 2x2 matrix and applies them to Matrix-tree theorem.

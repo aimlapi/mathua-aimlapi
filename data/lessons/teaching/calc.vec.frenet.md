@@ -48,3 +48,7 @@ Build the Frenet frame of the helix $r(t) = (\cos t, \sin t, t)$ at $t = 0$.
 ### Common mistake
 
 Normalising $r''$ and calling it $N$. The principal normal is the normalised derivative of the unit tangent, and for a curve with changing speed the two differ; for the helix, $r''(0) = (-1,0,0)$ happens to point the same way, which hides the error until a curve with non-constant speed is tried.
+
+## Related concepts
+
+This lesson builds on Curvature and Torsion of a space curve and applies them to The Frenet frame.

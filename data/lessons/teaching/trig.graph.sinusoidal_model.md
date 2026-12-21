@@ -1,5 +1,7 @@
 # Sinusoidal Models
 
+This lesson develops Sinusoidal models in trigonometry. It brings together Midline and Amplitude, Period and Frequency and Building a Model and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Midline and Amplitude
 
 A sinusoidal graph oscillates around a midline. The amplitude is half the distance between the maximum and minimum values.
@@ -49,3 +51,15 @@ Tides rise to 3.2 m and fall to 0.4 m with a period of 12.4 h, high tide at $04{
 ### Counterexample
 
 A sinusoidal model does not fit every periodic phenomenon, and forcing one distorts the data. Tides are not exactly sinusoidal because of the two-bulge geometry and coastal effects, and a single cosine can be off by tens of centimetres. The model is an approximation with a stated period, and treating it as exact physics is overreach.
+
+## Definition
+
+The amplitude is half the distance between the maximum and minimum values.
+
+### Common mistake
+
+A common mistake when working with Sinusoidal models is to skip the step "A sinusoidal graph oscillates around a midline" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph of sine function and Transformations of sinusoidal graphs and provides the foundation for Simple harmonic motion.

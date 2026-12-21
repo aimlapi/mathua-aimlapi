@@ -1,3 +1,5 @@
+This lesson develops Nonlinear systems of equations in precalculus. It brings together What is a linear system?, Omogeneous systems and Why is the matrix form important? and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a linear system?
 
 Linear systems model problems where multiple conditions must be satisfied at the same time. They form the basis of many solution methods in algebra and applied mathematics. Given \( n \) variables \( x_1, x_2, \dots, x_n \), a system is called linear if all the equations are [linear equations](<../linear-equations>), meaning each variable appears to the first power, with no products between variables. The standard form of a linear system with \( m \) equations and \( n \) unknowns is written as:
@@ -109,3 +111,11 @@ Solve $y=x+1$ and $y=x^2-1$.
 ### Common mistake
 
 Solving only for $x$ and reporting $(2,0)$ or dropping the second pair. Each $x$ needs its own $y$ from the line, and both coordinates must satisfy both equations.
+
+## Definition
+
+Given \( n \) variables \( x_1, x_2, \dots, x_n \), a system is called linear if all the equations are [linear equations](<../linear-equations>), meaning each variable appears to the first power, with no products between variables.
+
+## Related concepts
+
+This lesson builds on Systems of equations: substitution method and Quadratic formula and provides the foundation for Nonlinear inequalities in two variables.

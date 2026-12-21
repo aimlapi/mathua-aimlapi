@@ -2,6 +2,8 @@
 
 Occupancy problems place balls into boxes and ask about empty boxes, collisions or the largest load.
 
+This lesson develops Occupancy problems in probability theory. It brings together Empty boxes, Poisson limit and Maximum load and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Empty boxes
 
 With \(m\) balls and \(n\) boxes, the expected number of empty boxes is \(n(1-1/n)^m\).
@@ -70,3 +72,11 @@ With as many balls as boxes, the empty fraction is about \(e^{-1}=0.368\), not
 one half. The load of a fixed box is approximately Poisson with mean 1, and
 \(\Pr(\text{empty})=e^{-1}\). Half the boxes would be empty only if the mean load
 were \(\ln 2\approx 0.693\).
+
+## Definition
+
+With \(m\) balls and \(n\) boxes, the expected number of empty boxes is \(n(1-1/n)^m\).
+
+## Related concepts
+
+This lesson builds on The binomial distribution and provides the foundation for Hashing collisions and Balls into bins.

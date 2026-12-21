@@ -41,3 +41,7 @@ Diagonalise $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$ orthogonally.
 ### Common mistake
 
 Assuming symmetry guarantees distinct eigenvalues. It only guarantees a real orthonormal basis; $A=I$ has a repeated eigenvalue and every basis works.
+
+## Related concepts
+
+This lesson builds on Matrix diagonalization and Inner products and orthogonality and provides the foundation for Quadratic forms and definiteness and Cholesky factorization.

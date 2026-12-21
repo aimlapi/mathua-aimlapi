@@ -41,3 +41,7 @@ Linearising about the root gives $F(x_k)\approx J(x^*)(x_k-x^*)$, so the error i
 ### Common mistake
 
 stopping when the residual is small in a problem with a singular Jacobian; the error can then be arbitrarily large.
+
+## Related concepts
+
+This lesson builds on Newton's method for systems and applies them to Residual norms.

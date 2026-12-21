@@ -41,3 +41,11 @@ Hamiltonian dynamics preserve $H$ exactly, so the acceptance probability would b
 ### Common mistake
 
 using a step size so large that the energy error grows; the acceptance then collapses and the sampler behaves worse than a random walk.
+
+## Definition
+
+Gradients steer the proposal along level sets, so proposals are far less random than a random walk.
+
+## Related concepts
+
+This lesson builds on Markov chain Monte Carlo and applies them to Hamiltonian Monte Carlo.

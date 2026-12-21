@@ -57,3 +57,11 @@ Convert 25 °C to Fahrenheit.
 ### Common mistake
 
 The offset is added once, after scaling, and the order matters. Computing (25 + 32) × 9/5 gives 102.6 °F, which is wrong; the freezing point check would fail. Scale first, then offset.
+
+## Definition
+
+Fahrenheit and Celsius agree at −40, which is a useful check on the formula.
+
+## Related concepts
+
+This lesson builds on Multiply decimals, Add decimals and Evaluate expression at given value of x and applies them to Convert between Celsius and Fahrenheit.

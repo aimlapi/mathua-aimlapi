@@ -47,3 +47,11 @@ The integral is positive, not zero.
 ### Common mistake
 
 A common error is to assume that the integral over one period is zero. That holds for \(\sin\) and \(\cos\) over a signed period, but not for a nonnegative periodic function such as \(\sin^2\). Periodicity fixes the value over every period; it does not make the value zero.
+
+## Definition
+
+If the integral over one period is \(I\), the integral over \(k\) periods is \(kI\).
+
+## Related concepts
+
+This lesson builds on Properties of definite integrals and applies them to Integrals of periodic functions.

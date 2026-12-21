@@ -1,5 +1,7 @@
 # Evaluating a higher-order derivative
 
+This lesson develops Evaluating a higher-order derivative in calc3. It brings together The power rule applied k times, The falling factorial and Evaluating at a point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The power rule applied k times
 
 The k-th derivative of a power is found by applying the power rule k times, and each application brings the current exponent down as a factor and reduces it by one. So the result is a falling product of the exponents times the exponent that remains.
@@ -47,3 +49,11 @@ Let $f(x,y)=x^3y^2$ and compute $f_{xy}$ and $f_{yx}$ at $(1,2)$.
 ### Common mistake
 
 Assuming the mixed partials always agree. For $f(x,y)=xy(x^2-y^2)/(x^2+y^2)$ away from the origin one computes $f_{xy}(0,0)=1$ and $f_{yx}(0,0)=-1$; the second partials exist but are not continuous at the origin, so the hypothesis is what fails.
+
+## Definition
+
+The k-th derivative of a power is found by applying the power rule k times, and each application brings the current exponent down as a factor and reduces it by one.
+
+## Related concepts
+
+This lesson builds on Higher-order derivatives and provides the foundation for Second-order optimality and saddle points and The Hessian matrix.

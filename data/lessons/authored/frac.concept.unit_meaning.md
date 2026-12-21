@@ -22,3 +22,7 @@ A larger denominator makes each part smaller. One eighth is less than one fifth,
 cutting the same whole into eight shares gives thinner shares than cutting it into five.
 Learners often rank \(1/8\) above \(1/5\) because \(8 > 5\), but the denominator counts the
 pieces, and more pieces means less in each.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and applies them to The unit fraction one over n.

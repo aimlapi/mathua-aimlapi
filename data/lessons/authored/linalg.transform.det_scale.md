@@ -1,5 +1,7 @@
 # Rotation-scaling matrices
 
+This lesson develops Rotation-scaling matrices in linear algebra. It brings together Rotation and scaling, The determinant as a squared scale and When the determinant is zero and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rotation and scaling
 
 A matrix of the form with equal diagonal entries and opposite off-diagonal entries is a rotation combined with a scaling: it turns every vector through the same angle and multiplies its length by the same factor.
@@ -43,3 +45,11 @@ Compare a shear and a scaling on the unit square.
 ### Common mistake
 
 Reading $|\det A|$ as an area for a non-square matrix. For $A\in\mathbb R^{m\times n}$ the factor is the product of singular values, and the determinant is defined only when $m=n$.
+
+## Definition
+
+A matrix of the form with equal diagonal entries and opposite off-diagonal entries is a rotation combined with a scaling: it turns every vector through the same angle and multiplies its length by the same factor.
+
+## Related concepts
+
+This lesson builds on Linear transformations and Determinant of a 2x2 matrix and provides the foundation for Givens rotations.

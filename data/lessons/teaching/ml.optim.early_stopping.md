@@ -1,5 +1,7 @@
 # Early stopping
 
+This lesson develops Early stopping in machine learning. It brings together Validation monitoring, Why it works and Bookkeeping and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Validation monitoring
 
 Early stopping monitors a validation metric during training and ends the run when the metric has not improved for a fixed number of epochs. That number is the patience.
@@ -39,3 +41,11 @@ The equivalence comes from the fact that $k$ steps of gradient descent produce a
 ### Common mistake
 
 using the test set to decide when to stop; the test score is then optimistic and no longer estimates generalisation.
+
+## Definition
+
+That number is the patience.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and Overfitting and generalization and applies them to Early stopping.

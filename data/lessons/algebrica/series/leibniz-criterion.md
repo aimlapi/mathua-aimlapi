@@ -1,3 +1,5 @@
+This lesson develops Alternating series and Leibniz criterion in calc2. It brings together What is Leibniz’s criterion used for, Proof and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is Leibniz’s criterion used for
 
 Leibniz’s criterion is used to study the convergence of alternating [series](<../series>), those composed of an infinite sequence of positive and negative terms that alternate in sign. Consider the alternating series \[\sum_{n=1}^{+\infty} (-1)^n a_n \]
@@ -125,3 +127,15 @@ $$S_{2n+1}-S_{2n}=a_{2n+1}\to0,$$
 so the two subsequences converge to the same limit $S$. The even sums increase to $S$ and the odd sums decrease to $S$, which proves convergence. The error after $N$ terms is bounded by the first omitted term, because the true sum lies between consecutive partial sums and their distance is $a_{N+1}$:
 
 $$|S-S_N|\le a_{N+1}.$$
+
+## Definition
+
+Leibniz’s criterion is used to study the convergence of alternating [series](<../series>), those composed of an infinite sequence of positive and negative terms that alternate in sign.
+
+### Common mistake
+
+A common mistake when working with Alternating series and Leibniz criterion is to skip the step "Check b_n decreasing to 0" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for Absolute and conditional convergence, Alternating series remainder estimate, Dirichlet's test and Estimating the sum of a series.

@@ -2,6 +2,8 @@
 
 Antithetic variates pair each sample with a negatively correlated partner. The average of the pair has lower variance when the response is monotone.
 
+This lesson develops Antithetic variates in numerical analysis. It brings together Pairing, Variance and Limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pairing
 
 For a uniform input U the partner is 1-U. The pair average is used as one observation, so n pairs cost 2n evaluations.
@@ -41,3 +43,11 @@ The average of two variables each with variance $\sigma^2$ has variance $\frac14
 ### Common mistake
 
 applying antithetic sampling to a symmetric integrand such as $\cos(2\pi U)$; the correlation is then positive and the variance rises.
+
+## Definition
+
+The average of the pair has lower variance when the response is monotone.
+
+## Related concepts
+
+This lesson builds on Monte Carlo standard error and applies them to Antithetic variates.

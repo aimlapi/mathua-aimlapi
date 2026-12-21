@@ -2,6 +2,8 @@
 
 The Cramer-Rao bound limits the variance of an unbiased estimator by the reciprocal of the Fisher information.
 
+This lesson develops The Cramer-Rao bound in probability theory. It brings together Statement, Fisher information and Equality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 For an unbiased estimator, the variance is at least one over the Fisher information of the sample.
@@ -80,3 +82,11 @@ The estimator \(\bar X\) has variance \(p(1-p)/n=0.21/50=0.0042\), so it attains
 ### Common mistake
 
 The bound applies to unbiased estimators under regularity. A biased estimator can have variance below the bound, and the constant estimator \(\hat\theta=0\) has zero variance. The bound is a statement about unbiased estimation, not a universal floor.
+
+## Definition
+
+For an unbiased estimator, the variance is at least one over the Fisher information of the sample.
+
+## Related concepts
+
+This lesson builds on Sufficient statistics and provides the foundation for Maximum likelihood.

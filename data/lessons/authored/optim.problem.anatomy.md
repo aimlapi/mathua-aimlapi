@@ -37,3 +37,11 @@ A continuous objective on a nonempty closed bounded feasible set attains its min
 ### Common mistake
 
 Reading the objective as the thing being constrained. "Minimise cost subject to budget" fixes the budget as the constraint and the cost as the objective, and swapping them answers a different question.
+
+## Definition
+
+Writing the three down separately is the whole skill, because most modelling errors are a variable that was never declared or a constraint that was silently dropped.
+
+## Related concepts
+
+This lesson builds on Optimization problems and provides the foundation for Feasible and infeasible sets, Local and global minima, Convex sets and Pareto dominance.

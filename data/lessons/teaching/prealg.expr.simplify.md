@@ -43,3 +43,15 @@ Simplify 2(3x + 4) − 3(x − 1).
 ### Common mistake
 
 The minus sign before a parenthesis distributes to every term inside, changing all their signs. Writing −3(x − 1) as −3x − 3 is the most frequent error; it should be −3x + 3. Distribute the sign together with the number.
+
+## Definition
+
+Simplifying an expression means writing it with the fewest terms without changing its value for any variable.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Identify and collect like terms and Distributive property and applies them to Simplifying algebraic expressions.

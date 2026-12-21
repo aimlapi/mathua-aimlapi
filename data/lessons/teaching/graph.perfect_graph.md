@@ -15,3 +15,11 @@ In a perfect graph, the largest clique explains exactly how many colors are need
 ## The strong perfect graph theorem
 
 The strong perfect graph theorem (Chudnovsky, Robertson, Seymour and Thomas) characterizes perfect graphs: a graph is perfect exactly when neither it nor its complement contains an induced odd cycle of length at least 5. Such a cycle is an odd hole, and its complement is an odd antihole. The theorem settled a conjecture from 1960.
+
+### Common mistake
+
+A common mistake when working with Perfect graphs is to skip the step "Compare omega and chi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and provides the foundation for Chordal graphs and Fractional coloring.

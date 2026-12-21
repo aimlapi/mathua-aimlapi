@@ -45,3 +45,7 @@ Take $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ and check $A^*=A^{\mathsf T}$.
 ### Common mistake
 
 Transposing without conjugating in the complex case, and preferring rows over columns when multiplying.
+
+## Related concepts
+
+This lesson builds on Inner products and orthogonality and applies them to Adjoint maps.

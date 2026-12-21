@@ -2,6 +2,8 @@
 
 The hypergeometric function sums a ratio of rising factorials, and Gauss evaluated it at 1.
 
+This lesson develops The hypergeometric function in complex numbers. It brings together Series, Gauss value and Special cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Series
 
 \({}_{2}F_{1}(a,b;c;z)=\sum_{n\ge0}\frac{(a)_{n}(b)_{n}}{(c)_{n}}\frac{z^{n}}{n!}\).
@@ -49,3 +51,11 @@ Evaluate ${}_2F_1(1,1;2;z)$ and identify it.
 ### Common mistake
 
 Assuming convergence beyond $|z| = 1$. The ratio tends to 1, so the radius is exactly 1; analytic continuation is a separate construction, not a property of the series.
+
+## Definition
+
+Many elementary functions are hypergeometric with one parameter suppressed, and the geometric series is \({}_{1}F_{0}(1;;z)\).
+
+## Related concepts
+
+This lesson builds on The gamma function at half-integers and applies them to The hypergeometric function.

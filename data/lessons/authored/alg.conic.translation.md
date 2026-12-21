@@ -51,3 +51,11 @@ Describe $x^2+4x+y^2-2y=4$.
 ### Common mistake
 
 Reading the centre directly from the linear coefficients as $(-4,2)$, which forgets the halving in completing the square.
+
+## Definition
+
+The standard ellipse \[ \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1 \] is centered at the origin.
+
+## Related concepts
+
+This lesson builds on Equation and graph of a circle and applies them to Translated conic equations.

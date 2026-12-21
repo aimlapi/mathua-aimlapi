@@ -2,6 +2,8 @@
 
 Muller’s method fits a quadratic through three points and uses one of its roots as the next estimate. It can converge to complex roots.
 
+This lesson develops Muller's method in numerical analysis. It brings together Quadratic interpolation, Three starting points and Complex roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quadratic interpolation
 
 Three points determine a quadratic. Muller’s method writes that quadratic and solves it with the quadratic formula.
@@ -48,3 +50,11 @@ Apply one step to $f(x)=x^2+1$ from $x_0=0$, $x_1=1$, $x_2=2$.
 ### Common mistake
 
 Choosing the wrong quadratic root, which sends the iterate far away and can make the method diverge on well-behaved cubics.
+
+## Definition
+
+The leading coefficient is \((y_0+y_2-2y_1)/(2h^2)\) for equally spaced points.
+
+## Related concepts
+
+This lesson builds on The secant method and applies them to Muller's method.

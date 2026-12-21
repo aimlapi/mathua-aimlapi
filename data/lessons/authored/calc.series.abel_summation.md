@@ -1,5 +1,7 @@
 # Abel summation by parts
 
+This lesson develops Abel summation by parts in calc2. It brings together The summation identity, Applying it to a product and Dirichlet's test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The summation identity
 
 Abel summation rewrites a sum of products using partial sums. With \(A_n = a_1 + \cdots + a_n\), the identity is \(\sum_{n=1}^{N} a_n b_n = A_N b_N + \sum_{n=1}^{N-1} A_n (b_n - b_{n+1})\). For \(a_n = 1\) and \(b_n = 1/n\) at \(N = 3\) both sides give \(1 + 0.5 + 0.3333 = 1.8333\).
@@ -49,3 +51,15 @@ Dirichlet's test follows: if the partial sums \(A_n\) stay bounded by \(M\) and 
 \left|\sum_{n=N+1}^{M}a_nb_n\right|\le 2Mb_{N+1},
 \]
 so the tail tends to zero and \(\sum a_nb_n\) converges.
+
+## Definition
+
+With \(A_n = a_1 + \cdots + a_n\), the identity is \(\sum_{n=1}^{N} a_n b_n = A_N b_N + \sum_{n=1}^{N-1} A_n (b_n - b_{n+1})\).
+
+### Common mistake
+
+A common mistake when working with Abel summation by parts is to skip the step "State the summation identity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Operations on series and Abel's test and applies them to Abel summation by parts.

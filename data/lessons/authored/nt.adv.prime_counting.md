@@ -2,6 +2,8 @@
 
 The prime-counting function pi of x counts the primes at most x. It turns questions about individual primes into questions about a sequence of counts.
 
+This lesson develops The prime-counting function in number theory. It brings together The counting function, The nth prime and Intervals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The counting function
 
 pi of x is the number of primes p with p at most x. For small x it is found by listing the primes. Its growth is the subject of the prime number theorem.
@@ -45,3 +47,11 @@ Compare $\pi(100)$ with the asymptotic estimate.
 ### Common mistake
 
 Treating $x/\ln x$ as an exact formula rather than an asymptotic, or comparing $\pi(x)$ with $x/\ln 10$ by using the wrong logarithm base.
+
+## Definition
+
+pi of x is the number of primes p with p at most x.
+
+## Related concepts
+
+This lesson builds on Sieve of Eratosthenes and Brun's sieve and Prime number theorem and provides the foundation for Chebyshev's bias and Counting Goldbach partitions.

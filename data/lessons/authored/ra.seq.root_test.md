@@ -41,3 +41,15 @@ Decide $\sum_{n=1}^{\infty} n/2^n$.
 ### Counterexample
 
 The boundary case $\rho = 1$ is undecided by the test. For $\sum 1/n$ the root is $n^{-1/n} \to 1$ and the series diverges; for $\sum 1/n^2$ the root is $n^{-2/n} \to 1$ and it converges. Both have $\rho = 1$, so the root test cannot separate them, which is why the refined tests exist.
+
+## Definition
+
+It is the sharpest of the elementary tests when the terms carry an \(n\)-th power.
+
+### Common mistake
+
+A common mistake when working with The root test is to skip the step "Take the nth root of a term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Comparison and ratio tests and applies them to The root test.

@@ -2,6 +2,8 @@
 
 Concentration inequalities bound how far an average deviates from its mean. Hoeffding needs bounded variables, and Bernstein adds a variance term.
 
+This lesson develops Concentration inequalities in machine learning. It brings together Hoeffding, Chernoff and Union bounds and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Hoeffding
 
 The exponent is \(-2n\epsilon^2/(b-a)^2\) for variables in an interval of width \(b-a\). More samples shrink the deviation exponentially.
@@ -42,3 +44,11 @@ The proof uses the Chernoff method: for any $\lambda>0$, Markov's inequality giv
 ### Common mistake
 
 using Hoeffding for variables with unbounded range; the bound requires a finite range and gives nothing otherwise.
+
+## Definition
+
+The exponent is \(-2n\epsilon^2/(b-a)^2\) for variables in an interval of width \(b-a\).
+
+## Related concepts
+
+This lesson builds on The central limit theorem by characteristic functions and applies them to Concentration inequalities.

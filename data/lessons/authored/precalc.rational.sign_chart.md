@@ -39,3 +39,11 @@ Between consecutive zeros, neither $p$ nor $q$ vanishes, so both are continuous 
 ### Common mistake
 
 Testing the critical points themselves instead of interior points, or forgetting that a zero of even multiplicity does not change the sign.
+
+## Definition
+
+A zero can change the sign only when its multiplicity is odd.
+
+## Related concepts
+
+This lesson builds on Asymptotes of a rational function and Polynomial and rational inequalities and applies them to Sign charts for rational functions.

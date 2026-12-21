@@ -1,5 +1,7 @@
 # Rational Inequalities
 
+This lesson develops Rational inequalities in algebra. It brings together Introduction, Multiplicity and signs and Solution set and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 A rational inequality is an inequality that involves at least one rational expression, that is, a ratio in which both the numerator and the denominator are [polynomials](<../polynomials>). The natural domain of such an expression is the set of all real numbers for which the denominator does not vanish; any value of \(x\) that makes the denominator equal to zero is excluded from the domain and cannot belong to the solution set. Every rational inequality can be reduced to one of the following canonical forms.
@@ -35,12 +37,12 @@ Consider the following inequality, which demonstrates the effect of even multipl
 
 The denominator vanishes at \(x = 3\), which must therefore be excluded from the solution set regardless of the inequality symbol, since the expression is undefined at that point. The natural domain is thus the set of all real numbers with \(x \neq 3\). The numerator vanishes at \(x = 1\), which is a zero of multiplicity two. The critical points are \(x = 1\) and \(x = 3\), and they partition the real line into three intervals.
 
-| | \[1\]| \[3\]  
----|---|---|---  
-\[(x-1)^2 \geq 0\]| \(\boldsymbol{+}\)| \(\boldsymbol{+}\)| \(\boldsymbol{+}\)  
-\[x - 3 \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)  
-\[\frac{(x-1)^2}{x-3} \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)  
-  
+| | \[1\]| \[3\]
+---|---|---|---
+\[(x-1)^2 \geq 0\]| \(\boldsymbol{+}\)| \(\boldsymbol{+}\)| \(\boldsymbol{+}\)
+\[x - 3 \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)
+\[\frac{(x-1)^2}{x-3} \geq 0\]| \(\boldsymbol{-}\)| \(\boldsymbol{-}\)| \(\boldsymbol{+}\)
+
 Since \((x-1)^2\) is non-negative for all real \(x\) and equals zero only at \(x = 1\), it does not change sign as \(x\) crosses \(x = 1\). The sign of the entire expression is therefore determined solely by the sign of the denominator \(x - 3\).
 
 The expression is non-negative when \(x > 3\), and it equals zero at \(x = 1\). The point \(x = 3\) is excluded from the solution set because it does not belong to the natural domain of the expression. The solution set is as follows.
@@ -71,12 +73,12 @@ The inequality is already in canonical form. The denominator \(2 - x\) vanishes 
 
 To determine the intervals where the inequality is satisfied, we use the fact that a rational expression is negative exactly when the numerator and the denominator have opposite signs. The numerator \(x - 1\) is negative when \(x < 1\), while the denominator \(2 - x\) is negative when \(x > 2\). By constructing the [sign chart](<../sign-analysis-in-inequalities/>), we obtain:
 
-| | \[1\]| \[2\]  
----|---|---|---  
-\[x - 1 \lt 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\[2 - x \lt 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
-\[\frac{x-1}{2-x} \lt 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
-  
+| | \[1\]| \[2\]
+---|---|---|---
+\[x - 1 \lt 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\[2 - x \lt 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
+\[\frac{x-1}{2-x} \lt 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
+
 From the sign chart, the expression is negative on the intervals \(x < 1\) and \(x > 2\). Since the inequality is strict, the endpoints are excluded, and the solution set is the following:
 
 \[(-\infty,\, 1) \;\cup\; (2,\, +\infty) \]
@@ -97,12 +99,12 @@ This gives \(x = 2\) and \(x = 3\), which are the values that make the denominat
 
 The numerator vanishes at \(x = 1\), which together with \(x = 2\) and \(x = 3\) gives three critical points partitioning the real line into four open intervals. We now represent their signs on a [sign chart](<../sign-analysis-in-inequalities/>):
 
-| | \[1 \]| \[2 \]| \[3 \]  
----|---|---|---|---  
-\[x-1 \geq 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\[x^2 - 5x + 6 \geq 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\[\frac{x - 1}{x^2 - 5x + 6} \geq 0\]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-  
+| | \[1 \]| \[2 \]| \[3 \]
+---|---|---|---|---
+\[x-1 \geq 0 \]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\[x^2 - 5x + 6 \geq 0 \]| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\[\frac{x - 1}{x^2 - 5x + 6} \geq 0\]| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+
 From the sign chart, the expression is non-negative on the interval \(1 \leq x < 2\) and on the interval \(x > 3\). The endpoints \(x = 2\) and \(x = 3\) are excluded because they do not belong to the natural domain, while \(x = 1\) is included because the inequality is non-strict and the numerator vanishes there.
 
 The solution set is the following:
@@ -169,3 +171,11 @@ Solve $\dfrac{x-1}{x+2}\ge0$.
 ### Common mistake
 
 Including the denominator's zero because the numerator's is included, which admits a point outside the domain.
+
+## Definition
+
+A rational inequality is an inequality that involves at least one rational expression, that is, a ratio in which both the numerator and the denominator are [polynomials](<../polynomials>).
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and applies them to Rational inequalities.

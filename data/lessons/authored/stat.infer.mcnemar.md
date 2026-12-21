@@ -2,6 +2,8 @@
 
 McNemar's test compares two matched binary measurements by looking only at the pairs that disagree, since the pairs that agree carry no information about a change.
 
+This lesson develops McNemar's test in statistics. It brings together Paired binary data, Discordant pairs and The test statistic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Paired binary data
 
 Each subject is measured twice, before and after a treatment, with each measurement yes or no. The data form a two by two table of pairs: both yes, yes then no, no then yes and both no. With 80 subjects, suppose 30 are yes on both occasions, 8 are yes then no, 22 are no then yes and 20 are no on both. The 50 agreeing pairs say nothing about the direction of change.
@@ -43,3 +45,11 @@ By the central limit theorem this square is approximately chi-square with one de
 ### Common mistake
 
 The test uses only the discordant pairs, so a large study with few discordant pairs has little power however many subjects it enrols. With fewer than about 25 discordant pairs an exact binomial test is preferable to the chi-square approximation.
+
+## Definition
+
+Each subject is measured twice, before and after a treatment, with each measurement yes or no.
+
+## Related concepts
+
+This lesson builds on The paired t test and applies them to McNemar's test.

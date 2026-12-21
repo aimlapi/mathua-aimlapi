@@ -25,3 +25,11 @@ Five kilograms of rice cost \$12.50. The unit price is \(12.50 \div 5 = \$2.50\)
 ### Common mistake
 
 Comparing the pack prices without dividing by the size, which favours the smaller bag.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and applies them to Unit price from a total.

@@ -2,6 +2,8 @@
 
 A covariance matrix collects the variances on its diagonal and the covariances off it. It is symmetric and positive semidefinite.
 
+This lesson develops Covariance matrices in probability theory. It brings together Properties, Decomposition and Rank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Properties
 
 For any vector \(a\), the variance of \(a^TX\) is \(a^T\Sigma a\), which is non-negative, so \(\Sigma\) is positive semidefinite.
@@ -78,3 +80,11 @@ than 1, and it does not say the variables are independent. Here
 \(\operatorname{Cov}=3\) gives \(\rho=0.5\), but the same covariance with different
 variances could give a correlation near 1. Independence requires the whole joint law
 to factor, not just the covariance to vanish.
+
+## Definition
+
+It is symmetric and positive semidefinite.
+
+## Related concepts
+
+This lesson builds on Covariance and provides the foundation for The Wishart distribution.

@@ -13,7 +13,7 @@ A number plus 2 is 6. What is that number?
 You may be so familiar with arithmetic that you know the answer already. The *algebra* approach is to translate "A number plus 2 is 6" into an equation:
 
 $$
- x+2=6 
+ x+2=6
 $$
 
 where $x$ is the number we are trying to find. How do we find the value for $x$ that makes the equation true?
@@ -65,7 +65,7 @@ If a number divided by 2 equals 6, what is the number? We must be starting with 
 These examples explore an important principle for solving an equation---applying an opposite arithmetic operation. We can revisit  the example  and apply this strategy with more care and intentionality. If a number plus 2 is 6, what is the number? We will use $x$ to represent the unknown number. The question translates into the math equation
 
 $$
- x+2=6 
+ x+2=6
 $$
 
 . Picture the equal sign as the middle of a balanced scale. The left side has a brick labeled "$x$ lb" together with 2 one-pound bricks. So the total weight on the left is $x+2$. The right side has 6 one-pound bricks.  the figure  (left side) shows the scale.
@@ -313,3 +313,11 @@ Each time you solve an algebra equation, there is something you should be in the
 ### Common mistake
 
 Undoing a multiplication means dividing both sides by the same nonzero factor, not subtracting it. Solving 4x = 20 by subtracting 4 gives 16, which is not the solution; dividing gives 5. Check by substitution: 4 × 5 = 20.
+
+## Definition
+
+In  the section  we learned how to check whether or not a give number is a solution to an equation.
+
+## Related concepts
+
+This lesson builds on Solve x + b = c and provides the foundation for Solve ax + b = c, Solve one-step inequalities and Solving equations that are proportions.

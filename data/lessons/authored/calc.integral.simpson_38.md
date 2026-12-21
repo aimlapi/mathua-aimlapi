@@ -1,5 +1,7 @@
 # Simpson's three-eighths rule
 
+This lesson develops Simpson's three-eighths rule in calc2. It brings together The three-eighths weights, The composite rule and One panel by hand and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three-eighths weights
 
 The three-eighths rule fits a cubic through four equally spaced points. On one panel of width \(3h\) the weights are 1, 3, 3 and 1, giving \((3h/8)(f_0 + 3f_1 + 3f_2 + f_3)\). The weights sum to 8, which is what makes a constant function integrate exactly.
@@ -31,3 +33,15 @@ Fit the cubic through $(0,f_0),(1,f_1),(2,f_2),(3,f_3)$ and integrate it over $[
 $$\int_0^3 l_0=\frac38,\qquad \int_0^3 l_1=\frac98,\qquad \int_0^3 l_2=\frac98,\qquad \int_0^3 l_3=\frac38.$$
 
 The moment checks confirm them: the weights sum to 3, and they reproduce $\int_0^3 x\,dx=9/2$, $\int_0^3 x^2\,dx=9$ and $\int_0^3 x^3\,dx=81/4$. Because the rule integrates every cubic exactly, its error functional annihilates cubics and is a multiple of the fourth derivative at some interior point. Summing the panels with $h=(b-a)/n$ multiplies the local error by $n$ and gives the composite bound quoted above.
+
+## Definition
+
+On one panel of width \(3h\) the weights are 1, 3, 3 and 1, giving \((3h/8)(f_0 + 3f_1 + 3f_2 + f_3)\).
+
+### Common mistake
+
+A common mistake when working with Simpson's three-eighths rule is to skip the step "State the four weights" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Simpson's rule for numerical integration and applies them to Simpson's three-eighths rule.

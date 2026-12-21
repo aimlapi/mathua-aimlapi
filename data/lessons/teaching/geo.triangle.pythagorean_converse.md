@@ -47,3 +47,19 @@ Is a triangle with sides 8, 15 and 17 right-angled?
 **Answer.** Yes, right-angled.
 
 **Check.** 8-15-17 is a Pythagorean triple, and 17 is the longest side, hence the hypotenuse.
+
+## Definition
+
+The Converse Statement is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The converse of the Pythagorean theorem is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean theorem and applies them to The converse of the Pythagorean theorem.

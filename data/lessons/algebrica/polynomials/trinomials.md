@@ -1,5 +1,6 @@
 # Trinomials
 
+This lesson develops Factor trinomials of the form x² + bx + c in algebra. It brings together Definition, Classification and The discriminant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -235,3 +236,7 @@ Factor $x^2-7x+12$.
 ### Common mistake
 
 Choosing a pair with the right product but the wrong sum sign.
+
+## Related concepts
+
+This lesson builds on Factor out the greatest common factor and Multiply two binomials using FOIL and provides the foundation for Factor difference of two squares, Factor trinomials ax² + bx + c using AC method, Solve quadratics by factoring and Simplifying rational expressions.

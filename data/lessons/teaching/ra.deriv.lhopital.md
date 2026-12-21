@@ -39,3 +39,11 @@ Compute $\lim_{x \to 0}\frac{\sin x}{x}$.
 ### Counterexample
 
 The converse fails: the quotient of derivatives may have no limit while the original does. Take $f(x) = x^2\sin(1/x)$ and $g(x) = x$ near 0, with $f(0) = g(0) = 0$. Then $f/g = x\sin(1/x) \to 0$, but $f'(x) = 2x\sin(1/x) - \cos(1/x)$ oscillates without a limit, so $f'/g'$ does not converge. L'Hôpital's rule is one-directional and cannot be used to prove non-existence.
+
+### Common mistake
+
+A common mistake when working with L'Hopital's rule is to skip the step "Recognise zero over zero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on L'Hopital's rule and applies them to L'Hopital's rule.

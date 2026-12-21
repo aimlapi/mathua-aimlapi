@@ -2,6 +2,8 @@
 
 Pentagonal numbers are the five-sided case of the polygonal family. They also appear in Euler's partition recurrence and in the theory of modular forms.
 
+This lesson develops Pentagonal numbers in number theory. It brings together The pentagonal sequence, The inverse index and Counting pentagonal numbers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The pentagonal sequence
 
 The nth pentagonal number is n times 3n minus 1 divided by 2. The sequence begins 1, 5, 12, 22 and 35. It is the s equal to 5 case of the polygonal formula.
@@ -45,3 +47,11 @@ Compute $p(5)$ from $p(0),\dots,p(4)$.
 ### Common mistake
 
 Alternating the signs as $+,-,+$ on the *partition* indices instead of on the pentagonal offsets. The sign belongs to $k$ in $\omega(k)$: for $n=8$ the offsets 7 and 1 both carry sign $+$, so $p(8)=p(7)+p(6)-p(3)-p(2)$, not four plus signs.
+
+## Definition
+
+Pentagonal numbers are the five-sided case of the polygonal family.
+
+## Related concepts
+
+This lesson builds on Polygonal numbers and applies them to Pentagonal numbers.

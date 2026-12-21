@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding first and raising the sum, so \(3 + 2^4\) becomes \(5^4\).
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Nested parentheses in order of operations and Evaluate simple exponents and applies them to Order of operations with exponents.

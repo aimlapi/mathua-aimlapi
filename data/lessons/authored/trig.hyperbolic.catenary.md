@@ -51,3 +51,15 @@ A chain with $a = 10$ m spans a horizontal distance of 20 m. Find the sag.
 ### Counterexample
 
 A parabola is not a catenary, and the small-sag approximation is an approximation. For a 20 m span with 5 m sag the parabola and catenary differ by centimetres, but for a deep sag the difference is large and visible. Substituting the parabolic formula misstates the tension distribution, since the physics produces the hyperbolic cosine exactly.
+
+## Definition
+
+A catenary is the curve a uniform chain takes when it hangs under its own weight, written \(y = a\cosh(x/a)\) with the lowest point at \(x = 0\).
+
+### Common mistake
+
+A common mistake when working with The catenary curve is to skip the step "Set the scale from tension and weight" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic sine and cosine functions and Hyperbolic tangent and cotangent functions and applies them to The catenary curve.

@@ -51,3 +51,7 @@ Insert two arithmetic means between 5 and 20.
 ### Common mistake
 
 Inserting the single mean 12.5 when two means were asked for, which changes the count of intervals.
+
+## Related concepts
+
+This lesson builds on Arithmetic sequences and applies them to Arithmetic means between terms.

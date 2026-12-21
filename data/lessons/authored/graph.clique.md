@@ -2,6 +2,8 @@
 
 A clique is a set of vertices that are all pairwise adjacent. The clique number is the size of the largest clique.
 
+This lesson develops Clique number in graph theory. It brings together Cliques, The clique number and Maximum cliques and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cliques
 
 A clique of size 1 is a single vertex. A clique of size 2 is an edge. A clique of size k requires every pair among its k vertices to be joined by an edge.
@@ -39,3 +41,11 @@ Every vertex of a clique must receive a distinct colour, since all pairs are adj
 ### Common mistake
 
 reading off cliques from degrees; a high degree does not create a large clique.
+
+## Definition
+
+A clique is a set of vertices that are all pairwise adjacent.
+
+## Related concepts
+
+This lesson builds on Independent sets and provides the foundation for Clique covers, The friendship theorem, The achromatic number and The Hadwiger number.

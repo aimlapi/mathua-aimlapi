@@ -59,3 +59,15 @@ Construct $\mathbb{F}_4$ and check the order count.
 ### Counterexample
 
 The condition is necessary but not sufficient for the order alone to determine the field up to isomorphism only when the order is a prime power, which it always is; the honest failure is that not every prime power arises from a given irreducible polynomial. Over $\mathbb{F}_2$ the polynomial $x^4 + x^3 + x^2 + x + 1$ is irreducible and gives $\mathbb{F}_{16}$, while $x^4 + x$ is not, since 0 and 1 are roots. The field exists for every $p^n$, but the choice of polynomial matters for the construction, not for the isomorphism type.
+
+## Definition
+
+A finite field is a field with finitely many elements.
+
+### Common mistake
+
+A common mistake when working with Finite fields is to skip the step "Check that x^2 + x + 1 has no root in F_2, so the quotient is a field" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Field extensions and splitting fields and provides the foundation for Galois groups of polynomials and Irreducible polynomials.

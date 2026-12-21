@@ -2,6 +2,8 @@
 
 The Euler-Maclaurin formula relates a sum to an integral plus correction terms. It is the basis of many numerical integration rules.
 
+This lesson develops The Euler-Maclaurin formula in calc2. It brings together The formula, Correction term and Sum versus integral and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 The sum from one to n of f of k equals the integral from one to n plus half the endpoint terms plus Bernoulli corrections. The first correction is the difference of endpoint derivatives. Later terms involve higher derivatives.
@@ -38,3 +40,15 @@ Summing over \(k=1,\dots,n-1\) telescopes the endpoint terms to \((f(1)+f(n))/2\
 +\sum_{r=1}^{p}\frac{B_{2r}}{(2r)!}\left(f^{(2r-1)}(n)-f^{(2r-1)}(1)\right)+R_p.
 \]
 The odd Bernoulli numbers above one vanish, which is why only even indices appear. Each integration by parts trades one derivative for one Bernoulli factor, and the remainder \(R_p\) is an integral of \(f^{(2p)}\) against a bounded periodic Bernoulli polynomial. When \(f\) is a polynomial of degree \(d\), the derivative of order above \(d\) vanishes and the sum is exact after finitely many terms.
+
+## Definition
+
+It is the basis of many numerical integration rules.
+
+### Common mistake
+
+A common mistake when working with The Euler-Maclaurin formula is to skip the step "State the relation used in the formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and Numerical integration and applies them to The Euler-Maclaurin formula.

@@ -2,6 +2,8 @@
 
 The Taylor series of sine and cosine around zero are power series whose coefficients come from the four-step derivative cycle.
 
+This lesson develops Taylor series of sine and cosine in trigonometry. It brings together The sine series, The cosine series and Reading a coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The sine series
 
 Only odd powers survive, because every even derivative of sine vanishes at zero. The series is
@@ -51,3 +53,15 @@ Approximate $\sin(0.5)$ by three terms and bound the error.
 ### Counterexample
 
 Truncating the series far from the origin needs many terms, and a fixed number of terms is not uniformly accurate. At $x = 10$ the terms of the sine series grow before shrinking, and the partial sums oscillate wildly; the series still converges, but slowly in the sense that cancellation of large terms loses precision. The bound is in terms of the next term, which is huge for moderate truncation.
+
+## Definition
+
+The Taylor series of sine and cosine around zero are power series whose coefficients come from the four-step derivative cycle.
+
+### Common mistake
+
+A common mistake when working with Taylor series of sine and cosine is to skip the step "Keep only the odd powers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine function: properties, derivatives, and integrals and Cosine function: properties, derivatives, and integrals and applies them to Taylor series of sine and cosine.

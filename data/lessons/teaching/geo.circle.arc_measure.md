@@ -37,3 +37,19 @@ Arc measure counts how much of the circle the arc covers, and the central angle 
 ## Worked example
 
 Find the arc measure of an arc subtended by a central angle of 72°. **Step 1.** Arc measure equals the central angle. **Step 2.** So 72°. **Step 3.** As a fraction of the circle it is 72/360 = 1/5. **Answer.** 72°. **Check.** The arc is one fifth of the circle, matching the angle ratio.
+
+## Definition
+
+Measuring an Arc is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Arc measure and arc length is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inscribed and central angles and Circumference of a circle and provides the foundation for Arcs and sectors.

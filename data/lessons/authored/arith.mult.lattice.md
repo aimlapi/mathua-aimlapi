@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding the diagonals left to right, which misplaces every digit after the first.
+
+## Definition
+
+Lattice multiplication arranges the partial products on diagonals, so place value is added at the end rather than carried through the work.
+
+## Related concepts
+
+This lesson builds on Multiply two two-digit numbers and applies them to Lattice multiplication.

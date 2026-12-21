@@ -43,3 +43,7 @@ Verify closure and the distributive law for $V=\{(x,y):x,y\in\mathbb R\}$.
 ### Common mistake
 
 Verifying only closure and declaring a subspace. Closure is necessary but a set of vectors can be closed and still fail, for example, to contain the zero vector.
+
+## Related concepts
+
+This lesson builds on Vector addition and scalar multiplication and applies them to Vector spaces and their axioms.

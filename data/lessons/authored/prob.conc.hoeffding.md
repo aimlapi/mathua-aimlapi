@@ -70,3 +70,11 @@ Hoeffding's inequality needs a bounded range, not a known variance and not
 normality. The variables may be discrete or skewed. What matters is that each
 \(X_i\) stays inside a finite interval, because the bound is driven by the interval
 lengths \(b_i-a_i\).
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Chernoff bounds and provides the foundation for Bernstein's inequality and McDiarmid's inequality.

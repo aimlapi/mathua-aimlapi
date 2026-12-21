@@ -47,3 +47,7 @@ $x'=\mu x-x^3$ with $\mu=0.25$.
 ### Common mistake
 
 Assuming symmetry guarantees a pitchfork. The subcritical form $x'=\mu x+x^3$ also looks odd but has an unstable branch below $\mu=0$ and no stable pair, which changes the physical prediction.
+
+## Related concepts
+
+This lesson builds on Stability of equilibria and provides the foundation for Lyapunov functions, Perturbation methods, Limit cycles and Averaging.

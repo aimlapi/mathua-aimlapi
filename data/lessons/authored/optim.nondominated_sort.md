@@ -2,6 +2,8 @@
 
 Non-dominated sorting assigns each point a front number. The first front is the Pareto front, and later fronts are the best of what remains.
 
+This lesson develops Non-dominated sorting in optimization. It brings together Fronts, The first front and Later fronts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Fronts
 
 Remove the first front and sort the rest again. Repeating the removal partitions every point by how many layers separate it from the front.
@@ -41,3 +43,11 @@ Repeatedly removing the nondominated layer partitions any finite set into fronts
 ### Common mistake
 
 Comparing points only within a front when selecting. Selection pressure comes from rank first and spread second, and a single front can be crowded along one objective.
+
+## Definition
+
+The first front is the Pareto front, and later fronts are the best of what remains.
+
+## Related concepts
+
+This lesson builds on Pareto dominance and provides the foundation for Crowding distance.

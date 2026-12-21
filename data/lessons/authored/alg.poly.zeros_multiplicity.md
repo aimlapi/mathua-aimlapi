@@ -2,6 +2,8 @@
 
 The multiplicity of a zero is the exponent of its factor. It controls how the graph meets the axis at that zero.
 
+This lesson develops Zeros and multiplicity in algebra. It brings together Multiplicity from factors, Degree from multiplicity and Distinct zeros and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Multiplicity from factors
 
 If \((x-r)^m\) is a factor, then \(r\) is a zero of multiplicity \(m\). A factor with exponent 1 gives a simple zero.
@@ -43,3 +45,11 @@ Near $r$ write $p(x)=(x-r)^mq(x)$ with $q(r)\neq0$. For small $h\neq0$, $p(r+h)=
 ### Common mistake
 
 assuming every zero crosses the axis.
+
+## Definition
+
+The multiplicity of a zero is the exponent of its factor.
+
+## Related concepts
+
+This lesson builds on Zeros and the graph of a polynomial and applies them to Zeros and multiplicity.

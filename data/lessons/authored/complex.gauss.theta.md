@@ -45,3 +45,15 @@ $\theta(q) = \sum_{m,n \in \mathbb{Z}} q^{m^2 + n^2}$ is a modular form of weigh
 ## Derivation
 
 The Poisson summation formula applied to the Gaussian $e^{-\pi t(x^2+y^2)}$ shows $\theta$ transforms under $q \mapsto e^{2\pi i \tau}$ with $\tau \mapsto -1/\tau$ up to the factor $\sqrt{\tau/i}$, which is the weight-1 transformation law; the level 4 and character come from the behaviour of the lattice under $\tau \mapsto \tau + 1$. The divisor formula follows by comparing $\theta$ with the Eisenstein series of weight 1 and level 4: both are modular forms in a two-dimensional space, and matching the constant term forces equality, whose Fourier coefficients are the divisor counts.
+
+## Definition
+
+Its coefficients are the r2 function.
+
+### Common mistake
+
+A common mistake when working with Theta series of the square lattice is to skip the step "Count the terms with small indices" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The two-squares theorem and applies them to Theta series of the square lattice.

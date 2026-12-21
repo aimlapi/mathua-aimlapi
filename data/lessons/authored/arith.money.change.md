@@ -25,3 +25,11 @@ Pay \$20 for a \$13.45 item. Count up: \$13.45 to \$14 is 55 cents, \$14 to \$20
 ### Common mistake
 
 Subtracting the cents and the dollars separately without regrouping, which gives the wrong number of cents.
+
+## Definition
+
+Change is a subtraction with two decimal places, and counting up from the price is often safer than borrowing.
+
+## Related concepts
+
+This lesson builds on Two-digit subtraction and Read and write decimals to hundredths and applies them to Making change.

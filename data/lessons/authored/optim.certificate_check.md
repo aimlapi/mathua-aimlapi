@@ -2,6 +2,8 @@
 
 A dual certificate is a short proof that a proposed point is optimal. Checking it costs one residual evaluation instead of a full solve.
 
+This lesson develops Checking a dual certificate in optimization. It brings together Residual value, Sign test and Certificate decision and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What a certificate proves
 
 A feasible dual point with the same value as the primal point proves both are optimal. The certificate is the dual point together with that equality.
@@ -43,3 +45,11 @@ Weak duality gives \(c^\top x \ge b^\top y\) for every primal feasible \(x\) and
 ### Common mistake
 
 Checking only that the dual point is feasible and then declaring optimality. Feasibility alone gives a bound; the equality of values, or a zero duality gap, is what closes the argument.
+
+## Definition
+
+A dual certificate is a short proof that a proposed point is optimal.
+
+## Related concepts
+
+This lesson builds on Dual certificates and applies them to Checking a dual certificate.

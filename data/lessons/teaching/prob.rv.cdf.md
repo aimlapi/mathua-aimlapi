@@ -2,6 +2,8 @@
 
 **Distribution function:** $F(x) = P(X \le x)$. It is non-decreasing and right-continuous, with limit zero at minus infinity and limit one at plus infinity.
 
+This lesson develops The distribution function in probability theory. It brings together Accumulating probability, Worked: an interval and Jumps and densities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Accumulating probability
 
 The distribution function gathers all the probability up to the point $x$. Monotonicity follows because the events $\{X \le x\}$ grow as $x$ increases. Right-continuity is a convention that matches the use of a closed inequality, and the two endpoint limits record that the variable is finite with probability one. Together these properties characterise distribution functions completely.
@@ -41,3 +43,7 @@ Let $X$ be 0 with probability 0.4 and uniform on $(0,1]$ with probability 0.6. F
 ### Common mistake
 
 writing $P(0.5<X\le1)=1-F(0.5)$ and thereby including the atom at 0, which the strict inequality excludes.
+
+## Related concepts
+
+This lesson builds on Continuous random variables and provides the foundation for Order statistics, The probability density function, Transformations of random variables and The probability integral transform.

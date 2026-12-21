@@ -43,3 +43,7 @@ $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, $b=(0,1)$.
 ### Common mistake
 
 Assuming the dimension always equals the number of distinct eigenvalues, or that it equals the matrix size for a non-cyclic $b$.
+
+## Related concepts
+
+This lesson builds on Convergence rates and provides the foundation for Arnoldi basis construction and Conjugate gradients.

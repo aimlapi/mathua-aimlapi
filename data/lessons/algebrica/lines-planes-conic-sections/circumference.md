@@ -1,3 +1,5 @@
+This lesson develops Equation and graph of a circle in algebra. It brings together Conic sections intro, What is a circumference and Center and radius from general form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to conic sections
 
 When introducing the [parabola](<../parabola>), we observed that the intersection of a plane with a cone produces, once projected onto the plane, one of four possible curves: a circumference, a parabola, an [ellipse](<../ellipse>), or a [hyperbola](<../hyperbola>). These four curves are collectively known as conics, and they share a common algebraic nature that allows us to treat them within a single unified framework. From a more formal standpoint, a conic is a second-degree algebraic curve in the plane, defined as the set of points \((x, y) \in \mathbb{R}^2\) whose coordinates satisfy a general quadratic equation in the variables \(x\) and \(y\). This [equation](<../equations/>) takes the following form:
@@ -253,3 +255,7 @@ Find the centre and radius of $x^2+y^2-6x+4y-12=0$.
 ### Common mistake
 
 Reading the centre as $(6,-4)$ from the general form; completing the square halves those coefficients.
+
+## Related concepts
+
+This lesson builds on Completing the square and Parts of a circle: radius, diameter, chord and provides the foundation for Equation and graph of an ellipse, Hyperbola: equation and graph, Classifying a conic from its equation and Translated conic equations.

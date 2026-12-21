@@ -1,5 +1,7 @@
 # Arc length
 
+This lesson develops Arc length in trigonometry. It brings together Radians and the arc, The arc length formula and Why radians and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Radians measure the arc
 
 A radian is defined by the circle itself: one radian is the angle that cuts an arc as long as the
@@ -52,3 +54,15 @@ Find the arc length on a circle of radius 7 cm subtended by $72^\circ$.
 ### Counterexample
 
 Using the chord length formula instead of the arc formula understates the distance. For a central angle of $\pi/2$ on a unit circle the arc is $\pi/2 \approx 1.571$ while the chord is $\sqrt2 \approx 1.414$. The two agree only in the limit of small angles, and confusing them corrupts any measurement along a curve.
+
+## Definition
+
+A radian is defined by the circle itself: one radian is the angle that cuts an arc as long as the radius.
+
+### Common mistake
+
+A common mistake when working with Arc length is to skip the step "Define one radian as an arc equal to the radius" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion and provides the foundation for Sector area and Angular velocity and linear speed.

@@ -2,6 +2,8 @@
 
 A partition writes an integer as an unordered sum of positive integers. The partition function counts them and grows faster than any polynomial.
 
+This lesson develops Partitions of an integer in number theory. It brings together The count, Distinct parts and The recurrence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The count
 
 The partition function p of n counts unordered sums. Its values start one, one, two, three, five, seven, eleven and continue quickly.
@@ -47,3 +49,11 @@ Estimate $p(100)$.
 ### Common mistake
 
 Using the asymptotic at $n=10$ and expecting accuracy: $p(10)=42$ while the formula gives about 48. The asymptotic is for large $n$ and the error is of relative size $e^{-c\sqrt n}$.
+
+## Definition
+
+Partitions into distinct parts are equinumerous with partitions into odd parts.
+
+## Related concepts
+
+This lesson builds on Arithmetic functions and Dirichlet convolution and applies them to Partitions of an integer.

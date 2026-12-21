@@ -2,6 +2,8 @@
 
 Certified robustness proves that no perturbation inside a region changes a prediction. The certificate is a radius, and it holds for every input in that radius.
 
+This lesson develops Certified robustness in machine learning. It brings together The margin bound, Randomised smoothing and The cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The margin bound
 
 A classifier with margin \(m\) and Lipschitz constant \(L\) is certified within \(m/L\). A larger margin or a smaller constant widens the certificate.
@@ -42,3 +44,11 @@ The argument is a Neyman-Pearson bound: a perturbation that changes the most lik
 ### Common mistake
 
 certifying with a radius larger than the smoothing scale $\sigma$; the bound is only meaningful relative to the noise level, and accuracy falls as $\sigma$ grows.
+
+## Definition
+
+The certificate is a radius, and it holds for every input in that radius.
+
+## Related concepts
+
+This lesson builds on Adversarial examples and applies them to Certified robustness.

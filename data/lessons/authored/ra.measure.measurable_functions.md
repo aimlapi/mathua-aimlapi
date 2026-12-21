@@ -2,6 +2,8 @@
 
 A measurable function pulls measurable sets back to measurable sets. Indicators, continuous compositions and suprema of measurable functions are measurable.
 
+This lesson develops Measurable functions in real analysis. It brings together Indicator functions, Continuous composition and Suprema and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Indicator functions
 
 An indicator is one on its set and zero outside it. At a point it answers a membership question. It is measurable when its set is measurable.
@@ -43,3 +45,15 @@ Show the Dirichlet function is measurable.
 ### Counterexample
 
 Not every function is measurable, and the construction of a counterexample needs the axiom of choice. Let $V$ be a Vitali set of representatives of the cosets of $\mathbb{Q}$ in $\mathbb{R}$, and take $f = \mathbf{1}_V$. If $f$ were measurable, then $V$ would be measurable, and countable additivity over the rational translates $V + q$, which partition a bounded interval up to a null set, would force the measure of $V$ to satisfy both 0-sum and a positive total. Since no such number exists, $f$ is not measurable.
+
+## Definition
+
+Indicators, continuous compositions and suprema of measurable functions are measurable.
+
+### Common mistake
+
+A common mistake when working with Measurable functions is to skip the step "Write the governing relation for measurable functions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measurable sets and provides the foundation for Convergence in measure and Lusin's theorem.

@@ -2,6 +2,8 @@
 
 The midrange is the average of the smallest and largest observations, so it is the midpoint of the interval that the data span.
 
+This lesson develops The midrange in statistics. It brings together The midpoint of the extremes, Computing it and Its limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The midpoint of the extremes
 
 The midrange uses two numbers and ignores the rest. For minimum 12 and maximum 48 the midrange is \((12 + 48)/2 = 30\). Geometrically it is the centre of the range interval, so it is the value a uniform distribution would be centred on. It differs from the median unless the data are symmetric.
@@ -32,3 +34,11 @@ The midrange is the centre of the interval spanned by the data. For a uniform di
 ### Common mistake
 
 The midrange is not a resistant statistic and is not a substitute for the median. It is also not the middle of the ordered sample: with an odd count the middle observation and the midpoint of the extremes generally differ, as the example shows, 8 against 12.5.
+
+## Definition
+
+The midrange is the average of the smallest and largest observations, so it is the midpoint of the interval that the data span.
+
+## Related concepts
+
+This lesson builds on Find the range of a data set and applies them to The midrange.

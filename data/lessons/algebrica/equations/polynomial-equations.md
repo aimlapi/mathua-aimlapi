@@ -1,5 +1,6 @@
 # Polynomial equations
 
+This lesson develops Polynomial equations (higher degree) in algebra. It brings together Definition, Degree and classification and Fundamental theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -213,3 +214,7 @@ Solve $x^3-6x^2+11x-6=0$.
 ### Common mistake
 
 Reading multiplicities as distinct roots, or claiming a repeated root is two solutions.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and applies them to Polynomial equations (higher degree).

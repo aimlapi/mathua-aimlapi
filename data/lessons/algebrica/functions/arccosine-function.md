@@ -1,3 +1,5 @@
+This lesson develops Arccosine function: inverse properties and calculus in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the arccosine function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The entry arcsine and arccosine defines the arccosine as the angle whose cosine is a given value. Here the arccosine is a real function of a real variable.
@@ -141,3 +143,15 @@ Evaluate $\arccos(-1/2)$ and use the identity.
 ### Counterexample
 
 The identity $\arccos x = \pi/2 - \arcsin x$ fails outside $[-1,1]$ because neither side is defined there. It is also not valid if the arcsine branch is changed, since another branch would break the range condition on arccos. Branch choices are part of the theorem, and a formula that ignores them produces angles outside the stated ranges.
+
+## Definition
+
+The entry arcsine and arccosine defines the arccosine as the angle whose cosine is a given value.
+
+### Common mistake
+
+A common mistake when working with Arccosine function: inverse properties and calculus is to skip the step "Restrict cosine to [0, pi] to get a bijection onto [-1, 1]" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arcsine function: inverse properties and calculus and applies them to Arccosine function: inverse properties and calculus.

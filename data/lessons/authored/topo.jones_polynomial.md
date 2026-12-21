@@ -53,3 +53,15 @@ Compute $V$ of the trefoil using the skein relation and the known value for the 
 ### Counterexample
 
 The Jones polynomial does not determine the link. The two trefoils have different polynomials, $V$ detects chirality there, but there are distinct knots with equal Jones polynomials, for instance the Kinoshita-Terasaka and Conway knots, and there are non-trivial links with $V = 1$, such as certain links with trivial Jones polynomial found by Eliahou, Kauffman and Thistlethwaite. So $V$ is an invariant, not a complete one.
+
+## Definition
+
+The Jones polynomial studies the Jones polynomial is a knot invariant defined by a skein relation.
+
+### Common mistake
+
+A common mistake when working with The Jones polynomial is to skip the step "State the relation behind the jones polynomial" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and provides the foundation for The Kauffman bracket.

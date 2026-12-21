@@ -2,6 +2,8 @@
 
 A set is shattered when the hypothesis class realises every labelling of it. Shattering is the combinatorial event behind the VC dimension.
 
+This lesson develops Shattering in machine learning. It brings together The labelings, Realisation and Monotonicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The labelings
 
 A set of \(n\) points has \(2^n\) binary labellings. Shattering requires all of them to be realised.
@@ -41,3 +43,11 @@ For intervals, any two points can be labelled by choosing an interval covering e
 ### Common mistake
 
 counting points that are correctly classified by one hypothesis; shattering requires a hypothesis for every labelling.
+
+## Definition
+
+A set is shattered when the hypothesis class realises every labelling of it.
+
+## Related concepts
+
+This lesson builds on VC dimension and provides the foundation for Rademacher complexity.

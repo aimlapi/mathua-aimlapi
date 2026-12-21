@@ -2,6 +2,8 @@
 
 Gauss-Seidel updates coordinates one at a time and uses each new value immediately. The triangular structure replaces the diagonal splitting of Jacobi.
 
+This lesson develops Gauss-Seidel splitting in linear algebra. It brings together Splitting, Ordering and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting
 
 Write the matrix as a lower triangular part plus an upper remainder. The iteration solves a triangular system at every sweep.
@@ -43,3 +45,11 @@ Same $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $b=(1,2)$, $x_0=0$.
 ### Common mistake
 
 Assuming Gauss–Seidel is always twice as fast. That factor holds only for consistently ordered matrices; $2\times2$ blocks give the same or worse rates.
+
+## Definition
+
+Its asymptotic rate is often about twice that of Jacobi for the same problem.
+
+## Related concepts
+
+This lesson builds on Jacobi splitting and provides the foundation for Over-relaxation parameters.

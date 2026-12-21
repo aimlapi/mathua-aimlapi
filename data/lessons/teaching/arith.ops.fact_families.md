@@ -27,3 +27,11 @@ Three, four and seven form an addition and subtraction family because three plus
 ## Worked example
 
 The numbers 3, 4 and 12 form a fact family: \(3 \times 4 = 12\), \(4 \times 3 = 12\), \(12 \div 3 = 4\) and \(12 \div 4 = 3\). Knowing one fact gives all four.
+
+## Definition
+
+A fact family is the set of four number sentences that use the same three numbers: two additions and two subtractions, or two multiplications and two divisions.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and Basic division without remainder and applies them to Fact families.

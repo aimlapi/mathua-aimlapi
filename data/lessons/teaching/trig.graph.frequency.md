@@ -1,5 +1,7 @@
 # Frequency and Period
 
+This lesson develops Frequency and period of trigonometric graphs in trigonometry. It brings together Period from the Coefficient, Frequency and Comparing Graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Period from the Coefficient
 
 For y = sin(bx), the period is 360/b degrees, or 2 pi/b radians. A larger b compresses the graph horizontally.
@@ -52,3 +54,15 @@ A wave has period 0.02 s. Find its frequency and angular frequency.
 ### Counterexample
 
 Frequency and angular frequency differ by $2\pi$, and substituting one for the other changes the period by that factor. A wave with $\omega = 6$ rad/s has frequency $6/(2\pi) \approx 0.955$ Hz, not 6 Hz. Mixing the two units is a common error in signal problems and shifts every predicted timing.
+
+## Definition
+
+For y = sin(bx), the period is 360/b degrees, or 2 pi/b radians.
+
+### Common mistake
+
+A common mistake when working with Frequency and period of trigonometric graphs is to skip the step "For y = sin(bx), the period is 360/b degrees, or 2 pi/b radians" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph of sine function and Transformations of sinusoidal graphs and provides the foundation for Beats in combined waveforms.

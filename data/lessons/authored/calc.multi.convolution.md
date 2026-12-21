@@ -2,6 +2,8 @@
 
 Multivariable convolution combines two functions by sliding one over the other. On a finite grid it is a circular sum over all shifts.
 
+This lesson develops Multivariable convolution in calc3. It brings together Definition, Fourier product and A point value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The convolution of f and g at a point sums f at one position times g at the reflected displacement. Each output point uses all input pairs. On a 2 by 2 grid the wrap-around makes the sum finite.
@@ -43,3 +45,7 @@ Convolve the unit pulse $f=1$ on $[0,1]$ (and 0 elsewhere) with itself.
 ### Common mistake
 
 Treating convolution as pointwise multiplication of the functions. The transform turns convolution into multiplication, not the functions themselves; $(f*g)(t)$ is an average of $f$ weighted by $g$ shifted to $t$, and it is generally smoother than either factor, as the triangle above is smoother than the pulse.
+
+## Related concepts
+
+This lesson builds on Multivariable Fourier transform and provides the foundation for The Dirac delta in several variables.

@@ -114,9 +114,9 @@ Model the division: $24 \div 8.$
 
 To find the quotient $24 \div 8,$ we want to know how many groups of 8 are in 24.
 
-Model the dividend. Start with 24 counters.  
+Model the dividend. Start with 24 counters.
 
-The divisor tell us the number of counters we want in each group. Form groups of 8 counters.  
+The divisor tell us the number of counters we want in each group. Form groups of 8 counters.
 
 Count the number of groups. There are 3 groups.
 
@@ -479,7 +479,7 @@ It does, so our answer is correct.
 
 #### Divide whole numbers.
 
-1.  Step 1. Divide the first digit of the dividend by the divisor.  
+1.  Step 1. Divide the first digit of the dividend by the divisor.
     If the divisor is larger than the first digit of the dividend, divide the first two digits of the dividend by the divisor, and so on.
 2.  Step 2. Write the quotient above the dividend.
 3.  Step 3. Multiply the quotient by the divisor and write the product under the dividend.
@@ -956,3 +956,11 @@ Andrea is making bows for the girls in her dance class to wear at the recital. E
 ### Common mistake: a remainder as large as the divisor
 
 If the remainder is equal to or larger than the divisor, another whole group still fits and the quotient is too small. In $17 \div 5$ a remainder of seven means the answer should have been three with two left, because five more still fit. The remainder is always less than the divisor.
+
+## Definition
+
+Not every division splits evenly, and the remainder is the part left over when whole groups no longer fit.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and provides the foundation for Long division, Division word problems, Interpret a remainder in context and Missing dividend from quotient and remainder.

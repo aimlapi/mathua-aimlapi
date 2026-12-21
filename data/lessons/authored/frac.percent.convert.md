@@ -43,3 +43,11 @@ Multiply by 100:
 ### Common mistake
 
 The percent is not the numerator over one hundred unless the denominator is already one hundred. \(\frac{7}{8}\) is \(87.5\%\), not \(7\%\). The fraction must be scaled to hundredths, not relabelled.
+
+## Definition
+
+Percent means per hundred, so the conversion is a rescaling of the fraction to a denominator of one hundred.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal and provides the foundation for Common fraction and percent equivalents and Mixed numbers and percentages.

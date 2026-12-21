@@ -2,6 +2,8 @@
 
 A first-order method uses only gradients, so each iteration costs linear time and constant memory beyond the variables.
 
+This lesson develops First-order methods at scale in optimization. It brings together Cheap iterations, Memory and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cheap iterations
 
 One gradient costs about as much as one matrix-vector product. No factorisation is formed, so the cost per step stays linear in the problem size.
@@ -41,3 +43,11 @@ First-order methods have per-iteration cost \(O(m)\) and iteration count proport
 ### Common mistake
 
 Judging a method by its iteration count alone. Total work is iterations times cost per iteration, and the comparison reverses at large size.
+
+## Definition
+
+No factorisation is formed, so the cost per step stays linear in the problem size.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and provides the foundation for Subsampling.

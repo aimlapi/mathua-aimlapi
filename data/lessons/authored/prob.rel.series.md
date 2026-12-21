@@ -2,6 +2,8 @@
 
 A series system works only when every component works, so its reliability is the product of the component reliabilities.
 
+This lesson develops Series systems in probability theory. It brings together Reliability, Hazard and Weakest link and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reliability
 
 With independent components, series reliability is the product \(R_1\cdots R_n\).
@@ -69,3 +71,11 @@ R_{\text{sys}}(10)=e^{-0.05\cdot10}=e^{-0.5}\approx0.6065.
 ### Common mistake
 
 The mean lifetime of a series system is not the minimum, the product or the average of the component means. With exponential components it is the reciprocal of the summed rates, here 20 hours. The identity \(h_{\text{sys}}=\sum h_i\) also does not require exponential lifetimes; only the exponential special case uses constant rates.
+
+## Definition
+
+A series system works only when every component works, so its reliability is the product of the component reliabilities.
+
+## Related concepts
+
+This lesson builds on Reliability functions and provides the foundation for Parallel systems.

@@ -1,3 +1,5 @@
+This lesson develops Inverse functions in algebra. It brings together What is an inverse function, Restricting the domain and Inverse function theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is an inverse function
 
 In the introduction to [functions](<../functions>), we saw that a function \( f: X \to Y \) is called bijective if it is both injective and surjective, that is, for every \( y \in Y \), there exists a unique \( x \in X \) such that \( f(x) = y \).
@@ -56,21 +58,21 @@ We want to find its inverse of the function \( f(x) = \dfrac{2x - 1}{x + 3} \).
 
 Write the function as an equation: \[y = \dfrac{2x - 1}{x + 3} \]
 
-Swap \( x \) and \( y \)  
+Swap \( x \) and \( y \)
 \[x = \dfrac{2y - 1}{y + 3} \]
 
 
-Solve for \( y \). Multiply both sides by \( y + 3 \):  
+Solve for \( y \). Multiply both sides by \( y + 3 \):
 \[x(y + 3) = 2y - 1 \]
 
-Distribute the left-hand side:  
+Distribute the left-hand side:
 \[xy + 3x = 2y - 1 \]
 
 
-Bring all terms to one side and factor \( y \) on the left-hand side:  
+Bring all terms to one side and factor \( y \) on the left-hand side:
 \[\begin{align} &xy - 2y = -1 - 3x\\\\[0.5em] &y(x - 2) = -1 - 3x \end{align} \]
 
-Solve for \( y \):  
+Solve for \( y \):
 \[y = \dfrac{-1 - 3x}{x - 2} \]
 
 The inverse function is: \[f^{-1}(x) = \dfrac{-1 - 3x}{x - 2} \]
@@ -86,3 +88,15 @@ Under these conditions, the function is strictly monotonic on \(I\), which guara
 \[\bigl(f^{-1}\bigr)'(y) = \frac{1}{f'\\!\bigl(f^{-1}(y)\bigr)} \]
 
 This result shows how a local condition (the derivative never becomes zero) ensures a global property such as invertibility.
+
+## Definition
+
+In the introduction to [functions](<../functions>), we saw that a function \( f: X \to Y \) is called bijective if it is both injective and surjective, that is, for every \( y \in Y \), there exists a unique \( x \in X \) such that \( f(x) = y \).
+
+### Common mistake
+
+A common mistake when working with Inverse functions is to skip the step "Swap inputs and outputs" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Composite functions and provides the foundation for Domain and range of an inverse function and Graphs of inverse functions.

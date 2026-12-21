@@ -47,3 +47,11 @@ The relaxation is always a lower bound on a minimisation, and equality holds whe
 ### Common mistake
 
 Reporting the SDP value as the answer to the original problem. Without a rank-one certificate the relaxation only bounds the optimum, and the gap can be strict.
+
+## Definition
+
+A quadratic program in a vector becomes linear in a matrix once the vector is lifted.
+
+## Related concepts
+
+This lesson builds on Semidefinite programs and Quadratic programs and provides the foundation for The max-cut relaxation.

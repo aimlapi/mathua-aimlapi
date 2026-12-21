@@ -37,3 +37,11 @@ A bottle holds 1.25 L. How many 250 mL glasses can it fill?
 ### Common mistake
 
 The units must match before dividing. Computing 1.25/250 gives 0.005, a nonsensical number of glasses, because litres were divided by millilitres. Convert to one unit first.
+
+## Definition
+
+One quart holds 2 pints, which is 4 cups.
+
+## Related concepts
+
+This lesson builds on Convert customary units and applies them to Converting units of capacity.

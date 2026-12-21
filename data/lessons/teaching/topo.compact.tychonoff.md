@@ -1,5 +1,7 @@
 # Tychonoff's theorem
 
+This lesson develops Tychonoff's theorem in topology. It brings together Arbitrary Products, The Finite Intersection Property and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Arbitrary Products
 
 Tychonoff's theorem states that an arbitrary product of compact spaces is compact in the product topology. The product may be infinite, even uncountable. This is one of the most used theorems in general topology.
@@ -43,3 +45,15 @@ Let \(X = \{0,1\}^{\mathbb{N}}\) with the product topology, which is the Cantor 
 ### Counterexample
 
 Compact does not imply sequentially compact in general, which is why the example above needed a special argument. The space \(\{0,1\}^{[0,1]}\) is compact by Tychonoff, but the sequence of characteristic functions of \(\{r\}\) for an enumeration \(r\) of \([0,1]\) has no convergent subsequence: convergence in the product topology would force the indicator functions to stabilise on every coordinate, and any subsequence still vanishes at infinitely many of its own coordinates. So sequences do not detect compactness for uncountable products.
+
+## Definition
+
+Tychonoff's theorem states that an arbitrary product of compact spaces is compact in the product topology.
+
+### Common mistake
+
+A common mistake when working with Tychonoff's theorem is to skip the step "Explain arbitrary products" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Product topology and Compact sets and applies them to Tychonoff's theorem.

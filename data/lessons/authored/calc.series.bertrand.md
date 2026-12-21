@@ -2,6 +2,8 @@
 
 Bertrand's test refines Raabe's test at the boundary where the Raabe limit equals 1. It measures the next logarithmic correction to the ratio of consecutive terms.
 
+This lesson develops Bertrand's test in calc2. It brings together The Bertrand limit, Logarithmic corrections and A constant factor and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Bertrand limit
 
 For a series of positive terms define
@@ -65,3 +67,15 @@ so the Bertrand limit is \(L=c\). The comparison series with the same ratio is \
 =1-\frac1n-\frac{c}{n\ln n}+o\left(\frac{1}{n\ln n}\right).
 \]
 For \(c>1\) that comparison series converges by Cauchy condensation, and for \(c<1\) it diverges. Hence \(L>1\) forces convergence and \(L<1\) forces divergence. The case \(L=1\) is genuinely undecided: \(1/(n\ln n)\) has \(L=1\) and diverges, while a series can be built with \(L=1\) that converges, so the test is silent there. Raabe's test is the same computation without the logarithm and is also silent when its limit is one.
+
+## Definition
+
+The test is designed for terms that shrink like \(1/n\) up to a slowly varying factor, which is where Raabe's test is silent.
+
+### Common mistake
+
+A common mistake when working with Bertrand's test is to skip the step "Write the logarithmic correction" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The p-series and applies them to Bertrand's test.

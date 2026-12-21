@@ -43,3 +43,11 @@ Use simplicity of $A_5$ to show $S_5$ has no subgroup of order 60 other than $A_
 ### Counterexample
 
 Simplicity fails at $n = 4$, and the failure is visible. $A_4$ has order 12 and contains the Klein four group $V = \{e, (12)(34), (13)(24), (14)(23)\}$ as a nontrivial proper normal subgroup, so $A_4$ is not simple. The proof above breaks at the conjugacy step: for $n = 4$ the 3-cycles split into two conjugacy classes, so containing one 3-cycle no longer forces containing all of them.
+
+### Common mistake
+
+A common mistake when working with Simple groups is to skip the step "Show every normal subgroup is trivial" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal subgroups and conjugacy and Quotient groups and isomorphism theorems and provides the foundation for Composition series.

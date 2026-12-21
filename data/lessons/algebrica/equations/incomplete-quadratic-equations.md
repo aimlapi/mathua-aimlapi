@@ -1,9 +1,10 @@
 # Incomplete Quadratic Equations
 
+This lesson develops Incomplete quadratic equations in algebra. It brings together Definition, Case b = 0 and Case c = 0 and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
-A quadratic equation is considered incomplete when one or both of the terms \(bx\) and \(c\) are absent from the standard form \(ax^2 + bx + c = 0\), provided the term \(ax^2\) is present. These equations admit direct solution methods that do not require the quadratic formula or factorization. 
+A quadratic equation is considered incomplete when one or both of the terms \(bx\) and \(c\) are absent from the standard form \(ax^2 + bx + c = 0\), provided the term \(ax^2\) is present. These equations admit direct solution methods that do not require the quadratic formula or factorization.
 
 
 When both \(b\) and \(c\) are equal to zero, the equation reduces to:
@@ -97,3 +98,7 @@ With $b=0$ isolating $x^2$ is legitimate because $a\neq0$. With $c=0$ the expres
 ### Common mistake
 
 dividing $2x^2+5x=0$ by $x$ and losing the root $x=0$.
+
+## Related concepts
+
+This lesson builds on Solve quadratics by factoring and applies them to Incomplete quadratic equations.

@@ -41,3 +41,7 @@ A bijection preserving adjacency maps edges to edges and non-edges to non-edges,
 ### Common mistake
 
 deciding isomorphism from the degree sequence alone, which this pair refutes.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and provides the foundation for Graph homomorphisms and Graph automorphisms.

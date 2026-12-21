@@ -45,3 +45,11 @@ Find the sequence with $a_n = 3a_{n-1} - 2a_{n-2}$, $a_0 = 1$, $a_1 = 2$.
 ### Common mistake
 
 Supplying $d$ initial conditions but at the wrong indices. A recurrence valid for $n \ge 2$ of order two needs $a_0$ and $a_1$ (or $a_1$ and $a_2$); giving $a_1$ and $a_3$ leaves a gap the recurrence cannot fill.
+
+## Definition
+
+Its solutions are built from the roots of a polynomial, and the initial conditions fix the coefficients.
+
+## Related concepts
+
+This lesson builds on Recurrence relations and Solve quadratics by factoring and provides the foundation for Zeckendorf representation and Continued fraction expansions.

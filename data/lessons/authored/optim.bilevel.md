@@ -45,3 +45,11 @@ with \(dz/d\theta\) from the implicit function theorem applied to the inner opti
 ### Common mistake
 
 Treating the inner variable as a constant when differentiating the outer objective. That is the "first-order" approximation, and it can point in the wrong direction whenever the outer gradient and the inner response disagree.
+
+## Definition
+
+The outer decision is evaluated at the inner optimum, not at any other feasible point.
+
+## Related concepts
+
+This lesson builds on Implicit differentiation of layers and Strong duality and provides the foundation for Meta-gradients.

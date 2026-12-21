@@ -1,3 +1,5 @@
+This lesson develops Continuity and types of discontinuity in calc1. It brings together Continuous function at a point, Continuous function on an interval and Functions continuous on their domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Continuous function at a point
 
 The concept of continuity of a [function](<../functions>) is used to determine whether the function behaves predictably near a point, without jumps, holes, or abrupt changes. Formally, a function \( y = f(x) \) is said to be continuous at a point \( x_0 \) if the following [limit](<../limits>) holds:
@@ -184,3 +186,7 @@ The two formulations are the same statement: \(\lim_{x\to a}f(x)=f(a)\) means th
 ### Common mistake
 
 Continuity is a pointwise property, not a property of a formula. The function \(f(x)=1/x\) is continuous at every point of its domain, yet it is not continuous on any interval containing zero, because zero is not in the domain. A second error is to test only the limit: \(\lim_{x\to 1} f(x)\) may exist while \(f(1)\) is defined differently, and then \(f\) is not continuous at 1.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and provides the foundation for Derivative as slope of tangent line, Weierstrass extreme value theorem, Types of discontinuities and Rolle's theorem.

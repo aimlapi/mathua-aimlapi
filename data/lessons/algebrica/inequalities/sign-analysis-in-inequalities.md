@@ -1,3 +1,5 @@
+This lesson develops Sign analysis method for inequalities in algebra. It brings together What is sign analysis, Systematic procedure and Geometric representation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is sign analysis
 
 Sign analysis of inequalities is a method for determining the intervals in which a given expression is positive, negative, or zero. This approach is especially valuable for solving [polynomial](<../polynomials>) and [rational inequalities](https://algebrica.org/rational-inequalities/) and for analysing the behaviour of functions within specified[domains](<../determining-the-domain-of-a-function/>).
@@ -23,12 +25,12 @@ According to the sign product rule, this polynomial factored into the product of
 
 The values \(x = 1\) and \(x = -2\) divide the real line into disjoint intervals. Since the expression is [continuous](<../continuous-functions/>) and can change sign only at its zeros, its sign remains constant within each interval. These values are then marked on a number line, with \(+\) and \(-\) indicating the sign on each interval.
 
-| | \[-2 \]| \[1 \]  
----|---|---|---  
-\( x - 1 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( x +2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\( (x - 1)(x+2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-  
+| | \[-2 \]| \[1 \]
+---|---|---|---
+\( x - 1 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( x +2 > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\( (x - 1)(x+2) > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+
 
 In the last row, we insert the result of the product of the signs between the sign from row 1 and that from row 2, for each interval. The intervals that satisfy our initial inequality \( (x - 1)(x + 2) > 0 \) are:
 
@@ -92,3 +94,11 @@ Analyse the sign of $f(x)=x(x-2)^2(x+1)$.
 ### Common mistake
 
 Flipping the sign at every zero, which is wrong at a double root such as $x=2$ here.
+
+## Definition
+
+Sign analysis of inequalities is a method for determining the intervals in which a given expression is positive, negative, or zero.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and applies them to Sign analysis method for inequalities.

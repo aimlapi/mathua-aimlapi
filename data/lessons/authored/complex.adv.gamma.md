@@ -2,6 +2,8 @@
 
 The gamma function extends the factorial to the complex plane. It is meromorphic with simple poles at the nonpositive integers.
 
+This lesson develops The complex gamma function in complex numbers. It brings together Evaluate the gamma function, Use the reflection formula and Locate the poles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate the gamma function
 
 For a positive integer n, Gamma of n is n minus 1 factorial. The functional equation Gamma of z plus 1 equals z Gamma of z extends the values. The reflection formula relates Gamma of z and Gamma of 1 minus z.
@@ -40,3 +42,11 @@ Find $\Gamma(1/2)$ and $\Gamma(5/2)$.
 ### Common mistake
 
 The functional equation shifts by one, not by $z$: $\Gamma(z+1)=z\Gamma(z)$, so $\Gamma(2.5)=1.5\Gamma(1.5)$, not $2.5\Gamma(1.5)$. Another trap is the domain: $\Gamma$ has simple poles at $0,-1,-2,\dots$ with residues $(-1)^n/n!$, so $\Gamma(0)$ is undefined rather than infinite in the ordinary sense.
+
+## Definition
+
+It is meromorphic with simple poles at the nonpositive integers.
+
+## Related concepts
+
+This lesson builds on Cauchy integral formula and Analytic functions and provides the foundation for The gamma function at half-integers.

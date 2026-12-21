@@ -1,5 +1,7 @@
 # Irreducible polynomials
 
+This lesson develops Irreducible polynomials in abstract algebra. It brings together What Irreducible Means, Counting over Finite Fields and Testing a Candidate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What Irreducible Means
 
 A nonconstant polynomial is irreducible when it factors only through a unit and a constant multiple of itself.
@@ -51,3 +53,15 @@ Show $x^5 - 6x + 3$ is irreducible over $\mathbb{Q}$.
 ### Counterexample
 
 The criterion is sufficient but not necessary, and reading it backwards gives false negatives. The polynomial $x^2 + 1$ is irreducible over $\mathbb{Q}$, but no prime satisfies Eisenstein: for $p$ to divide the constant term 1 is impossible. Irreducibility has other sources, and the failure of Eisenstein at every prime says nothing.
+
+## Definition
+
+A nonconstant polynomial is irreducible when it factors only through a unit and a constant multiple of itself.
+
+### Common mistake
+
+A common mistake when working with Irreducible polynomials is to skip the step "A nonconstant polynomial is irreducible when it factors only through a unit and a constant multiple of itself" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polynomial rings and field extensions and Finite fields and provides the foundation for Eisenstein's criterion.

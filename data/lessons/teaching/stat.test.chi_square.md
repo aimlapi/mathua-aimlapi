@@ -37,3 +37,11 @@ The approximation requires expected counts that are not too small, because the s
 $$G^2 = 2\sum_i O_i \ln\frac{O_i}{E_i}$$
 
 is asymptotically equivalent and often preferred for nested model comparisons, because differences of $G^2$ between nested models are additive.
+
+### Common mistake
+
+A common mistake when working with The chi-square goodness-of-fit test is to skip the step "List observed and expected counts" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chi-square distribution and Null and alternative hypotheses and provides the foundation for The chi-square test of independence.

@@ -1,5 +1,6 @@
 # Arcsine and Arccosine
 
+This lesson develops Inverse trig functions in trigonometry. It brings together Arcsine, Example and Common values of the arcsine and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Arcsine
 
@@ -151,3 +152,11 @@ Evaluate $\arctan 2 + \arctan(1/2)$.
 ### Counterexample
 
 The reciprocal identity fails for negative arguments if the positive case is used blindly. For $x = -2$ the formula gives $\arctan(-2) + \arctan(-1/2) = -1.1071 - 0.4636 = -1.5708$, which is $-\pi/2$, not $+\pi/2$. The sign of $x$ selects the branch, and ignoring it adds a spurious half-turn.
+
+### Common mistake
+
+A common mistake when working with Inverse trig functions is to skip the step "Confine theta to [-pi/2, pi/2] for invertibility" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph of sine function and Function notation f(x) and provides the foundation for Arctangent and arccotangent functions, Arcsine function: inverse properties and calculus, Graphs of inverse trigonometric functions and Compositions with inverse trigonometric functions.

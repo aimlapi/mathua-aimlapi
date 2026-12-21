@@ -2,6 +2,8 @@
 
 Weak convergence is convergence tested against every bounded functional. It is coarser than norm convergence and it is often compact where the norm ball is not.
 
+This lesson develops Weak convergence in real analysis. It brings together The weak topology, Weak versus norm and Compactness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The weak topology
 
 A net \(x_\alpha\) converges weakly to \(x\) when \(f(x_\alpha) \to f(x)\) for every bounded functional \(f\). The weak topology is the smallest one making every such functional continuous. In a Hilbert space this reads \(\langle x_\alpha, y\rangle \to \langle x, y\rangle\) for every \(y\).
@@ -41,3 +43,15 @@ Show the standard basis $e_n$ converges weakly to 0 in $\ell^2$.
 ### Counterexample
 
 Weak convergence does not give norm convergence, and $e_n$ is the witness: every coordinate functional sees the sequence go to zero, yet the distance between consecutive terms is $\sqrt2$ and the norms stay at 1. In finite dimensions the two notions coincide, so this gap is a genuinely infinite-dimensional phenomenon.
+
+## Definition
+
+Weak convergence is convergence tested against every bounded functional.
+
+### Common mistake
+
+A common mistake when working with Weak convergence is to skip the step "Test against every bounded functional" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Bounded linear operators and applies them to Weak convergence.

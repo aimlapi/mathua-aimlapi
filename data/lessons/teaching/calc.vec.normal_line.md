@@ -1,5 +1,7 @@
 # Normal Lines to Surfaces
 
+This lesson develops Normal lines to surfaces in calc3. It brings together The Direction of the Normal, Parametric Equations and Points Along the Line and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Direction of the Normal
 
 The normal line to a surface at a point is the line through the point in the direction of a normal vector. For a graph \(z=f(x,y)\), the normal direction is \(\langle f_x,f_y,-1\rangle\). The tangent plane is perpendicular to this line, so the two objects share the same normal direction.
@@ -43,3 +45,11 @@ Find the tangent and normal lines to $y = x^2$ at $(1,1)$.
 ### Common mistake
 
 Using $(-r'_2, r'_1)$ for the tangent instead of the normal, which swaps the two answers. Check one point on the claimed tangent against the curve: the tangent at $(1,1)$ must pass through $(1.1, 1.2)$, not $(0.9, 1.2)$.
+
+## Definition
+
+The normal line to a surface at a point is the line through the point in the direction of a normal vector.
+
+## Related concepts
+
+This lesson builds on The tangent plane and linear approximation and Vector-valued functions and applies them to Normal lines to surfaces.

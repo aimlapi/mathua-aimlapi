@@ -2,6 +2,8 @@
 
 Sturm-Liouville problems supply a complete orthogonal family, so a boundary-value solution is a sum of eigenfunctions. The coefficients come from integrating the data against each eigenfunction.
 
+This lesson develops Eigenfunction expansions in differential equations. It brings together The zeros, The coefficients and The norm and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The zeros
 
 On an interval of length \(L\), the \(n\)-th sine eigenfunction has \(n-1\) interior zeros. Counting zeros is a quick way to identify which mode a plot shows.
@@ -45,3 +47,11 @@ Take $L=1$, $n=3$.
 ### Common mistake
 
 Using $\cos$ eigenfunctions for Dirichlet data. Those belong to the Neumann problem, where the boundary derivative vanishes instead.
+
+## Definition
+
+Sturm-Liouville problems supply a complete orthogonal family, so a boundary-value solution is a sum of eigenfunctions.
+
+## Related concepts
+
+This lesson builds on Sturm-Liouville theory and applies them to Eigenfunction expansions.

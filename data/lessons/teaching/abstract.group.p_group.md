@@ -45,3 +45,15 @@ Show every group of order $p^2$ is abelian.
 ### Counterexample
 
 Nilpotency does not follow from having a nontrivial centre alone. The group $D_4$ has order 8 and centre $\{e, r^2\}$, hence is a $p$-group and nilpotent, but $S_3$ has trivial centre and is not nilpotent despite having order $2\cdot3$ with a nontrivial normal subgroup. Order $p^n$ is the hypothesis that drives the induction.
+
+## Definition
+
+**p-group:** A finite group is a p-group if its order is a power of a prime $p$.
+
+### Common mistake
+
+A common mistake when working with p-groups is to skip the step "Read the single prime off the order" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Order of a group and its elements, Sylow theorems and Center of a group and provides the foundation for The Frattini subgroup.

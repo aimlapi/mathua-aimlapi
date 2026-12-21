@@ -39,3 +39,11 @@ Show $\bigcap_{n=1}^{\infty}(-1/n, 1/n) = \{0\}$ and explain why the result is n
 ### Counterexample
 
 Finiteness in the intersection is essential, and the shrinking intervals show it. For each $n$ the interval $(-1/n, 1/n)$ is open, and their intersection is the single point $\{0\}$, which is not open in $\mathbb{R}$. Any proof that ignored the finiteness of the family would have to produce a positive $r \le 1/n$ for all $n$, which the Archimedean property forbids.
+
+### Common mistake
+
+A common mistake when working with Open and closed sets is to skip the step "Give every point a ball inside the set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and provides the foundation for Closure and interior, Equivalent metrics and Sets of measure zero.

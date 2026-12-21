@@ -2,6 +2,8 @@
 
 Bessel functions solve the Bessel equation and appear in cylindrical boundary-value problems.
 
+This lesson develops Bessel functions in differential equations. It brings together Identify the Bessel order, Use the recurrence and Evaluate a Bessel value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the Bessel order
 
 The order is the parameter nu in the Bessel equation. It controls the behaviour near the origin and the recurrence. Integer and half-integer orders have especially simple forms.
@@ -39,3 +41,11 @@ Evaluate $J_0(1)$ from the first four terms.
 ### Common mistake
 
 Using weight 1 in the orthogonality relation. The weight is $x$, so the inner product of two Bessel modes carries an extra factor of $x$ in the integrand.
+
+## Definition
+
+The order is the parameter nu in the Bessel equation.
+
+## Related concepts
+
+This lesson builds on Power-series solutions and applies them to Bessel functions.

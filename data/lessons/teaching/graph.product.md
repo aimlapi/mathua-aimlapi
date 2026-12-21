@@ -41,3 +41,7 @@ Each vertex has $\deg_G(u)$ neighbours of the first kind and $\deg_H(x)$ of the 
 ### Common mistake
 
 using the tensor product degree rule $\deg_G\deg_H$, which belongs to the categorical product, not the Cartesian one.
+
+## Related concepts
+
+This lesson builds on Subgraphs and induced subgraphs and applies them to Graph products.

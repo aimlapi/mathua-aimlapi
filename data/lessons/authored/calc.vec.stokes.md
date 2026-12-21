@@ -1,5 +1,7 @@
 # Stokes' theorem
 
+This lesson develops Stokes' theorem in calc3. It brings together Circulation and flux of curl, A flat surface and Why the surface does not matter and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Circulation and flux of curl
 
 Stokes' theorem equates the circulation of a field around a closed curve with the flux of its curl through any surface the curve bounds:
@@ -46,3 +48,11 @@ Let $S$ be the unit disc in the plane $z=0$, oriented upward, and $F=(-y,x,0)$.
 ### Common mistake
 
 Mismatching orientations. If the normal is reversed the surface integral changes sign while the boundary orientation, and hence the line integral, does not.
+
+## Definition
+
+It generalises Green's theorem from the plane to a surface in space, and the plane version is the case where the surface is flat and lies in the \(xy\)-plane.
+
+## Related concepts
+
+This lesson builds on Green's theorem and The curl in three dimensions and provides the foundation for Generalized Stokes' theorem.

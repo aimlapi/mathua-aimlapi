@@ -1,5 +1,7 @@
 # Factorials
 
+This lesson develops Factorials in discrete math. It brings together Definition, Counting arrangements and Growth and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For a whole number \(n \ge 1\), the **factorial** \(n!\) is the product of every whole number from 1 to \(n\):
@@ -45,3 +47,7 @@ How many arrangements of the letters of LEVEL are there?
 ### Common mistake
 
 Using $n!$ for a multiset. Repeated letters divide the count by the factorials of the repetition numbers.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and The product and sum rules for counting and provides the foundation for Arrangements of a multiset, Circular arrangements, Derangements and Comparing growth rates.

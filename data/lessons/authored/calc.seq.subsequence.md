@@ -1,5 +1,7 @@
 # Subsequences and the Bolzano-Weierstrass theorem
 
+This lesson develops Subsequences and the Bolzano-Weierstrass theorem in calc2. It brings together What a subsequence is, Bolzano-Weierstrass and Subsequential limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What a subsequence is
 
 A subsequence keeps the terms of a sequence in order while deleting some of them, so its indices satisfy \(n_1 < n_2 < \cdots\). For \(a_n = (-1)^n\) the even indices give \(1, 1, 1, \ldots\) and the odd indices give \(-1, -1, -1, \ldots\). Both subsequences are constant, yet the original sequence has no limit.
@@ -23,3 +25,15 @@ Let \(a_n=(-1)^n(1+1/n)\). The even terms are \(a_{2k}=1+1/(2k)\), which decreas
 A subsequence is \(a_{n_k}\) with \(n_1<n_2<\cdots\). Since \(n_k\ge k\), the indices run to infinity. If \(a_n\to L\) and \(\varepsilon>0\), the \(N\) from the definition works for the subsequence as well, because \(n_k>N\) once \(k>N\). Hence every subsequence of a convergent sequence converges to the same limit.
 
 The converse fails, as the example shows. Bolzano-Weierstrass says every bounded sequence of real numbers has a convergent subsequence. One proof: call an index \(n\) a peak if \(a_n\ge a_m\) for every \(m>n\). If there are infinitely many peaks, their values form a nonincreasing sequence bounded below, which converges. If there are only finitely many, choose an index beyond the last peak; then some later term exceeds it, and repeating produces a strictly increasing subsequence, which converges because it is bounded above. Either way a convergent subsequence exists. The set of subsequential limits is closed, and its largest and smallest elements are the limit superior and limit inferior. A sequence converges exactly when those two coincide.
+
+## Definition
+
+Both subsequences are constant, yet the original sequence has no limit.
+
+### Common mistake
+
+A common mistake when working with Subsequences and the Bolzano-Weierstrass theorem is to skip the step "Define a subsequence by its index set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Limit of a sequence and Bounded sequences and applies them to Subsequences and the Bolzano-Weierstrass theorem.

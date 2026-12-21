@@ -1,6 +1,7 @@
 
 # Modulo Operator
 
+This lesson develops Congruence relations in number theory. It brings together Definition, Modulo of a negative integer and Congruence modulo n and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -147,3 +148,7 @@ Cancelling a factor without checking coprimality with $m$: $4\cdot 3\equiv 1\cdo
 ## Theorem (complete residue systems)
 
 Every integer is congruent modulo $m$ to exactly one of $0,1,\dots,m-1$, so arithmetic modulo $m$ can be done on that finite set with the results reduced into range.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and provides the foundation for Fermat's little theorem, Chinese remainder theorem and Linear congruences.

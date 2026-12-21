@@ -2,6 +2,8 @@
 
 Chebyshev noticed that primes seem to prefer some residue classes over others. The bias is real but delicate, and it reverses infinitely often.
 
+This lesson develops Chebyshev's bias in number theory. It brings together The observation, The logarithmic density and Counting a range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The observation
 
 Among odd primes, those congruent to three modulo four usually outnumber those congruent to one. The lead is small and not monotone.
@@ -43,3 +45,11 @@ Concluding from $\pi(x;4,3)>\pi(x;4,1)$ that the class $3\bmod4$ has more primes
 **Answer.** The bias is real but second order: both counts approach $\tfrac{x}{2\log x}$, which at 100 is 10.9, and the observed 11 and 13 straddle it.
 
 **Check.** The first reversal is at $x=26861$, where the class $1\bmod4$ takes the lead; the asymptotic equality of the two counts is unaffected, since a second-order sign does not change the leading term.
+
+## Definition
+
+The bias is real but delicate, and it reverses infinitely often.
+
+## Related concepts
+
+This lesson builds on Dirichlet L-functions and The prime-counting function and applies them to Chebyshev's bias.

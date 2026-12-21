@@ -39,3 +39,7 @@ Analyse $f(x)=\dfrac{2x^2+1}{x^2-3}$.
 ### Common mistake
 
 Reporting a vertical asymptote at a zero that cancels, which is a hole in the graph, not an asymptote.
+
+## Related concepts
+
+This lesson builds on Rational functions and applies them to Asymptotes of rational functions.

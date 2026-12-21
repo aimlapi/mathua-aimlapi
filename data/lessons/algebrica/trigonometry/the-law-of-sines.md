@@ -1,5 +1,6 @@
 # The Law of Sines
 
+This lesson develops Law of sines in trigonometry. It brings together Definition, The ambiguous case and A geometric criterion for the ambiguous case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -140,3 +141,11 @@ Two angles of a triangle are $40^\circ$ and $60^\circ$, and the side opposite $4
 ### Counterexample
 
 The law of sines does not determine a triangle from two sides and a non-included angle, and the ambiguous case is real. Given $a = 10$, $b = 12$ and $A = 30^\circ$, the equation gives $\sin B = 12\sin 30^\circ/10 = 0.6$, with two possible angles $B \approx 36.87^\circ$ and $143.13^\circ$. Both may give valid triangles, so the data admit two solutions rather than one.
+
+### Common mistake
+
+A common mistake when working with Law of sines is to skip the step "Equate a/sin(alpha) = b/sin(beta) = c/sin(gamma) to 2r" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and Triangle angle sum is 180 degrees and provides the foundation for Law of cosines, The ambiguous case, Area from two sides and an included angle and The law of tangents.

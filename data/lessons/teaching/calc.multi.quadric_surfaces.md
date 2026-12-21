@@ -1,5 +1,7 @@
 # Quadric Surfaces
 
+This lesson develops Quadric surfaces in calc3. It brings together Ellipsoids and Spheres, Hyperboloids and Cones and Paraboloids and Saddles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Ellipsoids and Spheres
 
 An ellipsoid is the three-dimensional analogue of an ellipse. In standard position its equation is \(x^2/a^2+y^2/b^2+z^2/c^2=1\), and all three coordinates appear squared with positive coefficients. When the three denominators are equal the surface is a sphere, so a sphere is a special ellipsoid rather than a separate family. The intercepts with the coordinate axes are at plus or minus \(a\), \(b\) and \(c\), which makes the standard form easy to sketch.
@@ -47,3 +49,11 @@ Classify $x^2+4xy+y^2=1$.
 ### Common mistake
 
 Reading the coefficient of $xy$ as a squared term misclassifies the surface; the $xy$ term is off-diagonal and only the eigenvalues decide the type.
+
+## Definition
+
+An ellipsoid is the three-dimensional analogue of an ellipse.
+
+## Related concepts
+
+This lesson builds on Functions of several variables and Level curves and contour diagrams and applies them to Quadric surfaces.

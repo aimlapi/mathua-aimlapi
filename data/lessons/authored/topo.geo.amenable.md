@@ -49,3 +49,15 @@ Test Følner sets for $\mathbb{Z}$ with $F = \{-1, 0, 1\}$.
 ### Counterexample
 
 $F_2 = \langle a, b \rangle$ has no Følner sequence, so the Følner criterion fails as badly as possible. Let $S = \{a, a^{-1}, b, b^{-1}\}$ and let $A \subseteq F_2$ be finite and nonempty. Its Cayley graph is the 4-regular tree. The subgraph induced on $A$ is a forest with $c \ge 1$ components, so it has $|A| - c$ edges; summing degrees over $A$ in the whole tree gives $4|A| = 2(|A| - c) + \partial A$, where $\partial A$ is the number of edges from $A$ to its complement, hence $\partial A = 2|A| + 2c \ge 2|A| + 2$. Each vertex outside $A$ has at most 4 neighbours in $A$, so $|SA \setminus A| \ge (2|A|+2)/4 = (|A|+1)/2$. Therefore $|SA \triangle A| \ge |SA\setminus A| \ge (|A|+1)/2$, and the ratio is at least $1/2$ for every finite $A$. Taking $\epsilon = 1/4$ with $F = S$ shows no finite set can be approximately invariant, so $F_2$ is not amenable, even though its boundary action is transitive.
+
+## Definition
+
+Amenability is the existence of translation-invariant finitely additive means on bounded functions.
+
+### Common mistake
+
+A common mistake when working with Amenable groups is to skip the step "Recognise amenability" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Growth rates of groups and provides the foundation for Property (T).

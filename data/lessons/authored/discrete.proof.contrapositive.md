@@ -41,3 +41,11 @@ Prove that if $n^2$ is even then $n$ is even.
 ### Common mistake
 
 Proving the converse instead. Showing that $n$ even implies $n^2$ even is true but does not establish the claim, because it says nothing about odd $n$.
+
+## Definition
+
+The **contrapositive** of \(p \to q\) is \(\lnot q \to \lnot p\).
+
+## Related concepts
+
+This lesson builds on Logical equivalence, De Morgan and normal forms and Proof by contradiction and applies them to Proof by contrapositive.

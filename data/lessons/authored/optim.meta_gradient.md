@@ -45,3 +45,11 @@ The Hessian-vector product is the expensive term. First-order MAML drops it, usi
 ### Common mistake
 
 Applying the inner update in place and then differentiating the validation loss as if \(\theta\) were unchanged. That drops the whole curvature factor and gives a meta-gradient that is biased toward tasks whose inner solution is insensitive to the initialisation.
+
+## Definition
+
+A meta-gradient is the derivative of a training outcome with respect to a parameter of the training procedure.
+
+## Related concepts
+
+This lesson builds on Bilevel programs and Implicit differentiation of layers and provides the foundation for Hyperparameter gradients.

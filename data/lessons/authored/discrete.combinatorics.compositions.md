@@ -1,5 +1,7 @@
 # Compositions of an integer
 
+This lesson develops Compositions of an integer in discrete math. It brings together Ordered sums, Stars and bars with a twist and Counting all of them and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Ordered sums
 
 A composition of \(n\) is a way of writing \(n\) as a sum of positive integers where the order matters, so \(1+2\) and \(2+1\) are different compositions of 3.
@@ -43,3 +45,11 @@ A positive composition $x_1+\cdots+x_k=n$ becomes a non-negative solution $y_1+\
 ### Common mistake
 
 Treating parts as an unordered multiset, which counts partitions instead of compositions.
+
+## Definition
+
+A composition of \(n\) is a way of writing \(n\) as a sum of positive integers where the order matters, so \(1+2\) and \(2+1\) are different compositions of 3.
+
+## Related concepts
+
+This lesson builds on Stars and bars and provides the foundation for Integer partitions.

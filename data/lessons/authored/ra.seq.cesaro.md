@@ -2,6 +2,8 @@
 
 Cesaro summation assigns a value to some divergent series by averaging their partial sums. It extends ordinary summation without contradicting it.
 
+This lesson develops Cesaro summation in real analysis. It brings together Averaging partial sums, Regularity and Divergent series made summable and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Averaging partial sums
 
 Let \(s_n\) be the partial sums of a series. The Cesaro means are \(\sigma_n = (s_0 + s_1 + \dots + s_n)/(n+1)\). For Grandi's series \(1 - 1 + 1 - 1 + \dots\) the partial sums alternate between 1 and 0, and the averages tend to \(1/2\). The series is given the value \(1/2\).
@@ -43,3 +45,15 @@ Compute the Cesàro means of $x_n = (-1)^{n+1}$, that is $1, -1, 1, -1, \ldots$
 ### Counterexample
 
 The converse is false, and the alternating sequence is the witness: its Cesàro means converge to 0 while the sequence itself has no limit. Averaging smooths oscillation away, which is why summability methods can assign values to divergent series; it also means a convergent Cesàro mean says nothing about convergence of the original sequence.
+
+## Definition
+
+The Cesaro means are \(\sigma_n = (s_0 + s_1 + \dots + s_n)/(n+1)\).
+
+### Common mistake
+
+A common mistake when working with Cesaro summation is to skip the step "Form the partial sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergence of sequences and applies them to Cesaro summation.

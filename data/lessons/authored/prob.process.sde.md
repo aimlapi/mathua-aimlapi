@@ -54,3 +54,11 @@ X_1=e^{0.08+0.1}=e^{0.18}\approx 1.1972 .
 ### Common mistake
 
 Do not drop the \(-\tfrac12\sigma^2t\) correction when exponentiating a solution. Writing \(X_t=e^{0.1t+0.2B_t}\) gives drift \(0.12X_t\), not \(0.1X_t\), because Ito adds the second-order term.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Ito integrals and applies them to Stochastic differential equations.

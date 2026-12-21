@@ -2,6 +2,8 @@
 
 Fermat's last theorem says that no positive cube or higher power is a sum of two like powers. The exponent two is the sole exception.
 
+This lesson develops Fermat's last theorem in number theory. It brings together The statement, The exponent two and The proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The statement
 
 For every integer n greater than two, the equation x to the n plus y to the n equals z to the n has no solution in positive integers.
@@ -37,3 +39,11 @@ Try the smallest possible exponents by hand: $1^4+2^4=17$, not a fourth power; $
 ### Common mistake
 
 Assuming the $n=4$ proof generalises to every $n$. It does not: odd prime exponents have no factorisation into a difference of squares of the same shape, which is why $n=3$ needed Euler's arithmetic in $\mathbb Z[\sqrt{-3}]$ and the general case needed modular forms.
+
+## Definition
+
+Fermat's last theorem says that no positive cube or higher power is a sum of two like powers.
+
+## Related concepts
+
+This lesson builds on Primitive Pythagorean triples and applies them to Fermat's last theorem.

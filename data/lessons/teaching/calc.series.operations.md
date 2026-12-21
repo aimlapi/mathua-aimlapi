@@ -2,6 +2,8 @@
 
 **Operations on series:** term-by-term addition, scalar multiplication and grouping preserve convergence, so convergent series can be combined like finite sums under simple rules.
 
+This lesson develops Operations on series in calc2. It brings together Adding and scaling, Grouping and Products and rearrangement and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Adding and scaling
 
 Two convergent series can be added term by term, and the sum of the result is the sum of the two sums, because the partial sums add and the limit of a sum is the sum of the limits. Multiplying every term of a convergent series by a constant scales every partial sum, so the series stays convergent and its sum is scaled by the same constant. These two operations make the convergent series over a fixed index set into a kind of vector space, closed under finite linear combinations with the expected sums.
@@ -29,3 +31,11 @@ Let \(A_N=\sum_{n\le N}a_n\to A\) and \(B_N=\sum_{n\le N}b_n\to B\). For the sum
 Grouping is justified because the partial sums of the grouped series are \(A_{n_k}\) for an increasing sequence of indices \(n_k\), a subsequence of a convergent sequence, so they converge to the same limit. Ungrouping is not reversible without a hypothesis, since the partial sums inside a group need not settle.
 
 Rearrangement is governed by absolute convergence. If \(\sum|a_n|<\infty\), the positive and negative parts each converge, and every rearrangement has the same sum. If \(\sum a_n\) converges but \(\sum|a_n|\) diverges, the positive and negative parts both diverge, and for any target \(L\) a rearrangement can be built with partial sums approaching \(L\); this is the Riemann rearrangement theorem. The distinction is the reason the operations in this lesson are stated for convergent series with the order fixed.
+
+### Common mistake
+
+A common mistake when working with Operations on series is to skip the step "Add term by term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for Cesaro summability, Dirichlet series, Borel summability and Tauberian theorems.

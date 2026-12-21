@@ -1,5 +1,7 @@
 # Curvature
 
+This lesson develops Curvature in calc3. It brings together The formula, A parabola at its vertex and Circles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 Curvature measures how sharply a curve turns and does not depend on how fast it is traced. For a graph \(y = f(x)\),
@@ -50,3 +52,11 @@ $$r' \times r'' = \begin{vmatrix} i & j & k \\ 1 & 2t & 0 \\ 0 & 2 & 0 \end{vmat
 ### Common mistake
 
 Using $|r''|$ alone. A particle moving fast along a straight line has large $|r''|$ if its speed changes, yet the line has zero curvature; the cross product removes the tangential acceleration and keeps only the turning part.
+
+## Definition
+
+Curvature measures how sharply a curve turns and does not depend on how fast it is traced.
+
+## Related concepts
+
+This lesson builds on The derivative of a parametrised curve and Higher-order derivatives and provides the foundation for Torsion of a space curve, The Frenet frame and Christoffel symbols.

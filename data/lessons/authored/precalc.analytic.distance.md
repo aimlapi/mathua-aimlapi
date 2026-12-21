@@ -1,5 +1,7 @@
 # Distance between two points
 
+This lesson develops The distance formula in precalculus. It brings together The distance formula, It is the Pythagorean theorem and Midpoints and the same idea and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The distance formula
 
 The distance between two points is
@@ -50,3 +52,11 @@ Find the distance from $P(3,-2)$ to $Q(-1,5)$.
 ### Common mistake
 
 Subtracting the coordinates in different orders for the two squares. The formula squares each difference, so the order may differ but the pairing may not: mixing $x_2-x_1$ with $y_1-y_2$ still works because of the squares, but writing $(x_2-x_1)^2 + (y_2+y_1)^2$ does not.
+
+## Definition
+
+The distance between two points is.
+
+## Related concepts
+
+This lesson builds on Square roots of perfect squares and provides the foundation for Area of a polygon from coordinates, The midpoint formula, Slope and inclination and Distance from a point to a line.

@@ -41,3 +41,11 @@ Single shooting treats the control sequence as the decision variable and compute
 ### Common mistake
 
 Approximating the gradient by finite differences over the whole control sequence. Each perturbation needs a full simulation, the cost grows with the number of steps, and the quotient loses accuracy exactly where the dynamics amplify small changes.
+
+## Definition
+
+The control is discretised into a fixed number of parameters.
+
+## Related concepts
+
+This lesson builds on Optimal control problems and A gradient descent step and provides the foundation for Direct collocation.

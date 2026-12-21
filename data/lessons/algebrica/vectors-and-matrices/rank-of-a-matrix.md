@@ -1,5 +1,6 @@
 # Rank of a Matrix
 
+This lesson develops Rank of a matrix in linear algebra. It brings together Definition, Submatrices and minors and Definition via minors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -125,3 +126,7 @@ Find the rank of $A=\begin{pmatrix}1&2&3\\2&4&6\\1&1&1\end{pmatrix}$.
 ### Common mistake
 
 Counting nonzero entries or nonzero rows of $A$ itself; only the echelon form shows the pivots.
+
+## Related concepts
+
+This lesson builds on Row reduction and echelon forms and provides the foundation for The rank-nullity theorem, The four fundamental subspaces, The invertible matrix theorem and Rank factorization.

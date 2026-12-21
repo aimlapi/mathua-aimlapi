@@ -39,3 +39,11 @@ SAG converges for strongly convex objectives with a constant step, with a rate t
 ### Common mistake
 
 Comparing SAG and SAGA by their names. SAGA corrects the bias with the sampled index's fresh gradient; SAG does not, and the difference shows in the constants.
+
+## Definition
+
+It is the older and simpler member of the family.
+
+## Related concepts
+
+This lesson builds on The SAGA estimator and applies them to The SAG estimator.

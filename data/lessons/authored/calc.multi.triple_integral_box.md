@@ -1,5 +1,7 @@
 # Triple integrals over a box
 
+This lesson develops Triple integrals over a box in calc3. It brings together Three nested integrals, Separating the integrand and Volumes from the constant integrand and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Three nested integrals
 
 An integral over a rectangular box is three ordinary integrals applied in turn:
@@ -46,3 +48,11 @@ $$\iiint_B xyz\,dV=\left(\int_0^1 x\,dx\right)\left(\int_0^2 y\,dy\right)\left(\
 ### Common mistake
 
 Separating a product only when the region is also a product. For $f(x,y)=xy$ over a triangle, $\left(\int x\right)\left(\int y\right)$ over the separate ranges is wrong because the ranges are coupled.
+
+## Definition
+
+An integral over a rectangular box is three ordinary integrals applied in turn:.
+
+## Related concepts
+
+This lesson builds on Double integrals over a rectangle and provides the foundation for The divergence theorem and Triple integrals over general regions.

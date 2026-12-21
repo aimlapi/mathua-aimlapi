@@ -1,5 +1,7 @@
 # Uniqueness of power series coefficients
 
+This lesson develops Uniqueness of power series coefficients in calc2. It brings together Equal series and equal coefficients, Differentiating at the centre and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equal series and equal coefficients
 
 If two power series agree on an interval around the centre, their coefficients agree term by term. The geometric series \(1/(1-x) = 1 + x + x^2 + \cdots\) forces every coefficient to be 1. Any other series equal to the same function on the interval from -1 to 1 must therefore have \(a_0 = 1\), \(a_1 = 1\) and \(a_2 = 1\).
@@ -25,3 +27,15 @@ Let \(h(x)=\sum a_nx^n=0\) for \(|x|<R\). At \(x=0\) every term but the constant
 \frac{h(x)}{x}=a_1+a_2x+a_3x^2+\cdots
 \]
 is a power series with the same radius, and it equals zero for \(0<|x|<R\). It is continuous at zero, being a power series, so \(a_1=\lim_{x\to0}h(x)/x=0\). Repeat: after \(k\) divisions, \(h(x)/x^k=a_k+a_{k+1}x+\cdots\), and continuity gives \(a_k=0\). Hence all coefficients vanish. If two series \(\sum a_nx^n\) and \(\sum b_nx^n\) agree on an interval, their difference is a power series equal to zero there, so \(a_n=b_n\) for every \(n\). The identity \(a_n=f^{(n)}(0)/n!\) follows by differentiating the series \(n\) times at zero, which is legitimate inside the radius. Uniqueness is what makes Taylor coefficients well defined: a function has at most one power series about a given centre.
+
+## Definition
+
+From \(1/(1-x)^2 = \sum (n+1)x^n\) the coefficient of \(x^3\) is 4, so the series for \((1-x)^{-2}\) is fixed without any division.
+
+### Common mistake
+
+A common mistake when working with Uniqueness of power series coefficients is to skip the step "State the uniqueness statement" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Taylor series and applies them to Uniqueness of power series coefficients.

@@ -45,3 +45,11 @@ Work in $\mathbb F_7$ with $A=\{0,1,3\}$ and $B=\{0,2\}$.
 ### Common mistake
 
 Forgetting the $\min\{p,\cdot\}$ clause. Taking $A=B=\mathbb F_p$ gives $|A+B|=p$ while $|A|+|B|-1=2p-1>p$.
+
+## Definition
+
+The bound is the sum of the sizes minus one, capped by the field size.
+
+## Related concepts
+
+This lesson builds on Sumsets and applies them to The Cauchy-Davenport theorem.

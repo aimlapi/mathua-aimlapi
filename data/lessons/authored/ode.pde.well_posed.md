@@ -43,3 +43,7 @@ Take $u_t=-u_{xx}$ on $(0,\pi)$ with $u(0)=u(\pi)=0$ and data $u_0(x)=\frac1n\si
 ### Common mistake
 
 Assuming a linear equation is automatically stable. Linearity gives uniqueness, not continuity of the solution map, and the sign of $t$ decides that.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Boundary value problems and applies them to Well-posed problems.

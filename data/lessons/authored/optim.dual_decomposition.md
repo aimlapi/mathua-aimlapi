@@ -2,6 +2,8 @@
 
 When the constraints couple blocks only through prices, the dual splits into independent subproblems. Each block then solves its own problem at the current price.
 
+This lesson develops Dual decomposition in optimization. It brings together Block objective, Price sum and Subproblem count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Split the objective
 
 The objective is a sum of block objectives and the coupling appears only in shared constraints. Relaxing those constraints with multipliers removes the coupling.
@@ -49,3 +51,11 @@ Each inner minimisation involves one block and no other, so the subproblems run 
 ### Common mistake
 
 Passing the whole objective to every subproblem. Each subproblem must see only its own \(f_i\) plus the price term \(y^\top A_i x_i\); giving it the shared constraint as well rebuilds the original problem and removes the decomposition.
+
+## Definition
+
+The objective is a sum of block objectives and the coupling appears only in shared constraints.
+
+## Related concepts
+
+This lesson builds on Decomposition and The dual linear program and provides the foundation for Primal decomposition.

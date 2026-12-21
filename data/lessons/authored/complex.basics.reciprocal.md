@@ -37,3 +37,15 @@ Find the reciprocal of $z = 2 - 5i$ and check it.
 ## Derivation
 
 The identity $z\bar z = |z|^2$ converts the inverse into a conjugate divided by a positive real: $\frac{1}{z} = \frac{\bar z}{z\bar z} = \frac{\bar z}{|z|^2}$. In polar form the reciprocal is $r^{-1}e^{-i\theta}$, which is reflection in the real axis followed by inversion in the unit circle. The map $z \mapsto 1/z$ is the composition of those two operations, and it is undefined only at the origin.
+
+## Definition
+
+The reciprocal of \(z = a + bi\) is another complex number, found by multiplying above and below by the conjugate \(a - bi\).
+
+### Common mistake
+
+A common mistake when working with The reciprocal of a complex number is to skip the step "Multiply above and below" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Divide complex numbers and applies them to The reciprocal of a complex number.

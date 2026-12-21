@@ -45,3 +45,11 @@ Given $A=40^\circ$, $B=60^\circ$ and $a=7$, find $b$.
 ### Common mistake
 
 Pairing each side with the wrong angle, for example $\frac{a}{\sin B}$. A side belongs to the angle opposite it, so $a$ goes with $A$; mixing the pairs produces a number that fails the larger-angle-larger-side check.
+
+## Definition
+
+In any triangle the ratio of a side to the sine of its opposite angle is the same for all three sides.
+
+## Related concepts
+
+This lesson builds on The unit circle and applies them to The law of sines.

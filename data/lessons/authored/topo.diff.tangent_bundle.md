@@ -43,3 +43,15 @@ Take $M = S^1$ with the angular coordinate $\theta \in (0, 2\pi)$ on $S^1 \setmi
 ### Counterexample
 
 Suppose $TS^2$ were trivial, so $S^2 \times \mathbb{R}^2 \to S^2$ had a nowhere-zero section. That section would be a continuous nonvanishing tangent vector field on $S^2$. The hairy ball theorem forbids it: the sum of the indices of the zeros of any tangent field equals $\chi(S^2) = 2$, so at least one zero is unavoidable. Hence $TS^2$ is a nontrivial bundle, although every manifold has a tangent bundle.
+
+## Definition
+
+Its dimension is twice the dimension of the base, and its rank is the dimension of the base.
+
+### Common mistake
+
+A common mistake when working with Tangent bundles is to skip the step "Double the base dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Topological manifolds and provides the foundation for Vector fields on manifolds, Critical points of smooth functions and Tubular neighbourhoods.

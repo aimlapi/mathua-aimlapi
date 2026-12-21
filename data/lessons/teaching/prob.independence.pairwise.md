@@ -39,3 +39,7 @@ With $A$ first coin heads, $B$ second coin heads, $C$ the two coins differing, c
 ### Common mistake
 
 inferring mutual independence from pairwise checks, which is the error the example exposes.
+
+## Related concepts
+
+This lesson builds on Compound events: and / or and applies them to Pairwise and mutual independence.

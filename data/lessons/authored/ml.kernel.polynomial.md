@@ -41,3 +41,11 @@ Expand $(x\cdot y+c)^d$ by the multinomial theorem: every term is a product of p
 ### Common mistake
 
 using a large $d$ without rescaling the features; the kernel values then span many orders of magnitude and the Gram matrix becomes ill-conditioned.
+
+## Definition
+
+The kernel is \((x\cdot y+c)^d\) with degree \(d\) and offset \(c\).
+
+## Related concepts
+
+This lesson builds on The kernel trick and applies them to Polynomial kernels.

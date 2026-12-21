@@ -2,6 +2,8 @@
 
 Mollweide's formulas are consistency checks that combine sides and half-angles.
 
+This lesson develops Mollweide's formulas in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Mollweide's formulas are consistency checks that combine sides and half-angles. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Verify the first equation for an equilateral triangle of side 1.
 ### Counterexample
 
 Mollweide's equations check a solved triangle for consistency and do not determine it, so treating them as a solution method is circular. Given two sides and the included angle, the equations involve the unknown angle difference and do not isolate it; the law of cosines is needed first. A consistency identity can detect an arithmetic error but cannot replace the construction.
+
+## Definition
+
+Mollweide's formulas are consistency checks that combine sides and half-angles.
+
+### Common mistake
+
+A common mistake when working with Mollweide's formulas is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and Law of cosines and applies them to Mollweide's formulas.

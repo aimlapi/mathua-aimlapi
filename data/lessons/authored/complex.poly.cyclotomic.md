@@ -2,6 +2,8 @@
 
 The n-th cyclotomic polynomial has degree φ(n) and its roots are the primitive n-th roots of unity.
 
+This lesson develops Polynomials for primitive roots in complex numbers. It brings together Definition, Degree and Prime case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(\Phi_{n}(z)=\prod_{\gcd(k,n)=1}(z-\zeta^{k})\), so its roots are exactly the primitive roots.
@@ -49,3 +51,7 @@ Compute $\Phi_{12}(z)$.
 ### Common mistake
 
 Writing $\Phi_n(z) = (z^n-1)/(z-1)$ for composite $n$. That quotient is $\Phi_p$ only when $n = p$ is prime; for $n = 4$ it equals $z^3+z^2+z+1$, whose roots include $-1$ and $\pm i$, only two of which are primitive.
+
+## Related concepts
+
+This lesson builds on Roots of unity and applies them to Polynomials for primitive roots.

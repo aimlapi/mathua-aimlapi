@@ -1,5 +1,6 @@
 # Reduction Formulas and Reference Angles
 
+This lesson develops Reference angles and quadrants in trigonometry. It brings together Using reference angles to rewrite angles, Reduction formulas for \\( \pi/2 + \alpha \\) and Reduction formulas for \\( \pi/2 - \alpha \\) and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Using reference angles to rewrite angles
 
@@ -226,3 +227,15 @@ Evaluate $\sin(5\pi/6)$ and $\cos(5\pi/6)$.
 ### Counterexample
 
 The reference angle alone does not determine the function value, so dropping the sign is a standard error. Both $\pi/6$ and $5\pi/6$ have reference angle $\pi/6$, yet $\cos(\pi/6) = \sqrt3/2$ while $\cos(5\pi/6) = -\sqrt3/2$. The quadrant is part of the data, and a computation that returns $\sqrt3/2$ for the second angle is wrong by sign.
+
+## Definition
+
+Given an angle \( \theta \) in standard position on the unit circle, the acute angle formed between its terminal side and the horizontal axis is called the reference angle of \( \theta \), and is usually denoted by \( \alpha \).
+
+### Common mistake
+
+A common mistake when working with Reference angles and quadrants is to skip the step "Drop to the acute angle alpha against the x-axis" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exact values for 30°, 45°, 60° and provides the foundation for Graph of sine function, Quadrant of an angle, Bearings and navigation and Signed angles and clockwise rotation.

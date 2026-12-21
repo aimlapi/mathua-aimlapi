@@ -1,3 +1,5 @@
+This lesson develops Arccotangent function: asymptotes and calculus in trigonometry. It brings together Introduction, Limits and horizontal asymptotes and Derivative and integrals of the arccotangent function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The entry arctangent and arccotangent defines the arccotangent on the unit circle and lists its reference values.
@@ -151,3 +153,15 @@ Evaluate $\operatorname{arccot}(-1)$ and check the sign convention.
 ### Counterexample
 
 Conventions for arccotangent differ, and the identity can fail under another choice. Some texts define $\operatorname{arccot} x = \arctan(1/x)$ with range $(-\pi/2,\pi/2]$, which gives $\operatorname{arccot}(-1) = -\pi/4$ instead of $3\pi/4$. Then $\arctan x + \operatorname{arccot} x$ is not always $\pi/2$, and a formula imported across conventions is wrong for negative inputs.
+
+## Definition
+
+The cotangent has period $\pi,$ so it is not one-to-one on its domain and has no inverse there.
+
+### Common mistake
+
+A common mistake when working with Arccotangent function: asymptotes and calculus is to skip the step "Restrict cotangent to (0, pi) to get a bijection onto R" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arctangent function: asymptotes and calculus and applies them to Arccotangent function: asymptotes and calculus.

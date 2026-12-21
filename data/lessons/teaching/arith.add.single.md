@@ -784,3 +784,11 @@ Find the perimeter of each figure. All lengths are in inches.
 ### Try It 1.50
 
 Find the perimeter of each figure. All lengths are in inches.
+
+## Definition
+
+Single-digit addition is the fluency the rest of arithmetic is built on.
+
+## Related concepts
+
+This lesson prepares the ground for Two-digit addition, Single-digit subtraction, Making ten and Tally marks and unary counting.

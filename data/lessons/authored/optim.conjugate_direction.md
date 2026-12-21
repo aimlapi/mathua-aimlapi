@@ -37,3 +37,11 @@ The error \(e=x-x^*\) satisfies \(Ae=-g\). A line search along \(d\) removes the
 ### Common mistake
 
 Using ordinary orthogonality. Euclidean-perpendicular directions do not remove independent error components, and the method then loses its finite-termination guarantee.
+
+## Definition
+
+Two directions are conjugate with respect to a matrix when their inner product weighted by the matrix is zero.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and The Hessian matrix and provides the foundation for The BFGS update and Matrix-free methods.

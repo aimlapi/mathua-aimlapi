@@ -29,3 +29,7 @@ If the limit is \(L\), then for every \(\varepsilon>0\) all values of \(f\) near
 ### Common mistake
 
 Boundedness of \(f\) near \(a\) does not imply that a limit exists. The function \(\sin(1/x)\) is bounded on \((0,1)\), but its oscillation on every interval \((0,\delta)\) is 2, so it has no limit at 0. A second error is to evaluate oscillation only at the point instead of over shrinking intervals; a single value \(f(a)\) says nothing about the surrounding values.
+
+## Related concepts
+
+This lesson builds on Types of discontinuities and applies them to Oscillation of a function.

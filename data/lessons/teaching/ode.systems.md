@@ -131,3 +131,11 @@ For the pendulum $\theta''+\sin\theta=0$ consider the upward equilibrium $\theta
 ### Common mistake
 
 Applying linearisation at a non-hyperbolic point. For $\theta''+\theta^3=0$ the linearisation at 0 is $\theta''=0$, whose solutions do not resemble the nonlinear centre.
+
+## Definition
+
+A system of first-order linear ODEs is written.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and Compute eigenvalues of a 2x2 matrix and provides the foundation for Linear systems and phase portraits, The matrix exponential, Predator-prey systems and Vector fields and flows.

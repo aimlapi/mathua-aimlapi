@@ -360,7 +360,7 @@ Which is the better buy, the liquid or the powder detergent?
 
 #### Solution
 
-To compare the prices, we first find the unit price for each type of detergent.  
+To compare the prices, we first find the unit price for each type of detergent.
 
 |  |  |  |
 |----|----|----|

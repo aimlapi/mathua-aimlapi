@@ -2,6 +2,8 @@
 
 Polar coordinates describe a point by distance and angle. Some curves, such as circles through the origin, have very short polar equations.
 
+This lesson develops Polar curves in geometry. It brings together Polar coordinates, Circles through the origin and Symmetry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Polar coordinates
 
 A point at distance r and angle theta has x=r cos theta and y=r sin theta.
@@ -31,3 +33,19 @@ Plotting by increasing θ traces the curve, and converting with x = r cosθ show
 ## Worked example
 
 Describe r = 4cosθ. **Step 1.** Multiply by r: r² = 4r cosθ. **Step 2.** That is x² + y² = 4x. **Step 3.** Complete the square: (x−2)² + y² = 4. **Answer.** A circle of radius 2 centred at (2,0). **Check.** At θ = 0 the point is (4,0), on the circle, and at θ = π/2 it is the origin, also on it.
+
+## Definition
+
+The equation r=2a cos theta describes a circle of radius a centred at (a,0).
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Polar curves is to skip the step "Read r" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polar coordinates and applies them to Polar curves.

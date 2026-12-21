@@ -1,5 +1,7 @@
 # Gaussian Integers
 
+This lesson develops Gaussian integers in number theory. It brings together The Gaussian Integers, Norm and Units and Arithmetic in the Plane and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Gaussian Integers
 
 The Gaussian integers are the complex numbers a plus b i with integer a and b. They form a ring under ordinary addition and multiplication, and they behave in many ways like the ordinary integers. The four units are one, minus one, i and minus i, and every nonzero Gaussian integer has a factorisation into Gaussian primes.
@@ -39,3 +41,11 @@ Factor 65 in $\mathbb Z[i]$.
 ### Common mistake
 
 Assuming a prime $p\equiv3\pmod4$ can factor in $\mathbb Z[i]$; such primes stay inert, which is exactly why their exponents in a sum of two squares must be even.
+
+## Definition
+
+The Gaussian integers are the complex numbers a plus b i with integer a and b.
+
+## Related concepts
+
+This lesson builds on Sums of two squares and Modular arithmetic and applies them to Gaussian integers.

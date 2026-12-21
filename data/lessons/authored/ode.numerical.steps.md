@@ -1,5 +1,7 @@
 # Stepping through an interval
 
+This lesson develops Stepping through an interval in differential equations. It brings together How many steps fit, Why the step size divides the interval and The cost of a smaller step and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## How many steps fit
 
 A numerical method steps across an interval in fixed increments, so the number of steps is the width of the interval divided by the step size. The count is arithmetic and needs no knowledge of the equation.
@@ -45,3 +47,11 @@ Take $p=4$, $h=0.1$, $\mathrm{err}=10\,\mathrm{tol}$.
 ### Common mistake
 
 Using the exponent $1/p$. With $p=4$ that gives 0.316 instead of 0.631, cutting the step three times harder than necessary and wasting work.
+
+## Definition
+
+A numerical method steps across an interval in fixed increments, so the number of steps is the width of the interval divided by the step size.
+
+## Related concepts
+
+This lesson builds on Euler's method and applies them to Stepping through an interval.

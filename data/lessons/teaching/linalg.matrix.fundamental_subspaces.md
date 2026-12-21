@@ -43,3 +43,11 @@ Take $A=\begin{pmatrix}1&2&3\\2&4&6\end{pmatrix}$.
 ### Common mistake
 
 Confusing the column space of $A$ with that of $A^{\mathsf T}$; they live in different spaces and have different dimensions when $m\neq n$.
+
+## Definition
+
+Their dimensions are fixed by the rank, so they describe a matrix more completely than its entries do.
+
+## Related concepts
+
+This lesson builds on Rank of a matrix, Basis and dimension and Orthogonal complements and applies them to The four fundamental subspaces.

@@ -1,3 +1,5 @@
+This lesson develops Determining the domain of a function in algebra. It brings together Systematic method, Types of intervals and Elementary functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A systematic method for determining the domain of a function
 
 In the introduction to [functions](<../functions>), we discussed the idea of the domain of a function, that is, the set of input values for which an expression is mathematically meaningful. We also examined how to determine the domain of basic families of functions such as [polynomials](<../polynomials/>), [radicals](<../radicals/>), [logarithms](<../logarithms/>), and [trigonometric](<../sine-and-cosine/>) expressions.
@@ -13,30 +15,30 @@ To understand how this procedure works in practice, it is helpful to move direct
 
 ## Types of intervals
 
-When studying the domain of a function, it is useful to recall how real intervals are defined, since the domain is always expressed as a union of such sets. Intervals describe continuous portions of the real line and provide a compact way to specify which values of \(x\) are allowed. A first type is the open interval, which contains all points strictly between two endpoints while excluding the endpoints themselves. In descriptive form it is written  
+When studying the domain of a function, it is useful to recall how real intervals are defined, since the domain is always expressed as a union of such sets. Intervals describe continuous portions of the real line and provide a compact way to specify which values of \(x\) are allowed. A first type is the open interval, which contains all points strictly between two endpoints while excluding the endpoints themselves. In descriptive form it is written
 \[\lbrace\,x : a < x < b\,\rbrace \] and in interval notation it appears as: \[(a,\,b) \] This notation is particularly convenient when the values \(a\) and \(b\) correspond to points where the function is not defined or where a discontinuity occurs. Graphically, the illustrations on Algebrica will follow this convention. The endpoints \(a\) and \(b\) are shown as open circles to indicate that they are not included in the interval, while the segment connecting them represents all values strictly between \(a\) and \(b\). This visual notation makes an open interval immediately recognizable, clearly emphasizing that its endpoints are excluded.
 
-| \[a\]| \[b\]|   
----|---|---|---  
-| | |   
-| | |   
-  
-The second type is the closed interval, which includes both endpoints. In descriptive form it is written: \[\lbrace\,x : a \le x \le b\,\rbrace \] and the corresponding interval notation is  
+| \[a\]| \[b\]|
+---|---|---|---
+| | |
+| | |
+
+The second type is the closed interval, which includes both endpoints. In descriptive form it is written: \[\lbrace\,x : a \le x \le b\,\rbrace \] and the corresponding interval notation is
 \[[\,a,\,b\,] \] This representation is typical when the function is defined and continuous even at the boundary points \(a\) and \(b\). In the same spirit as the illustration shown above, the closed interval is represented graphically by filling the endpoints \(a\) and \(b\). The solid dots indicate that both boundary values are included, while the segment between them depicts every point from \(a\) to \(b\). This convention makes the structure of a closed interval immediately clear, emphasizing that its endpoints form part of the set.
 
-| \[a\]| \[b\]|   
----|---|---|---  
-| | |   
-| | |   
-  
+| \[a\]| \[b\]|
+---|---|---|---
+| | |
+| | |
+
 Naturally, it is easy to see that other combinations of open and closed endpoints are also possible. For instance, one may have a half-closed interval such as \([a, +\infty)\), or more generally intervals that mix inclusion and exclusion at their boundaries such as \((a, b]\). These forms are illustrated in the figure below and are commonly used when describing domains that extend indefinitely or start from a specific boundary value.
 
-| \[a\]| \[b\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-  
+| \[a\]| \[b\]|
+---|---|---|---
+| | |
+| | |
+| | |
+
 The graphical notation introduced above is particularly useful because it allows the domain of a function to be identified at a glance. When several conditions of existence arise from different components of the expression, each condition can be represented as its own interval diagram. The overall domain is then obtained by **intersecting these conditions** : in other words, only the intervals that appear simultaneously across all lines of the diagram form the set of admissible values for \(x\). This visual approach makes the structure of the domain clear and helps avoid errors in combining multiple constraints.
 
 ## Domain of elementary functions
@@ -66,20 +68,20 @@ The logarithmic term \(\log(x - 1)\) requires its argument to be strictly positi
 
 which means that only values greater than 1 are admissible. Any value less than or equal to 1 immediately violates the definition of the logarithm. Graphically, we can represent the condition in the following way:
 
-| \[1\]|   
----|---|---  
-| |   
-| |   
-  
+| \[1\]|
+---|---|---
+| |
+| |
+
 The square root term \(\sqrt{x + 4}\) requires its argument to be non-negative. This condition is expressed by: \[x + 4 \ge 0 \] so the values \(x \ge -4\) are allowed. Compared to the logarithmic constraint, this requirement is less restrictive, since every value greater than 1 is automatically greater than \(-4\). By adding this result to the previous diagram, we obtain:
 
-| \[-4\]| \[1\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-4\]| \[1\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 Putting everything together, the domain of the function is obtained by intersecting the two conditions \(x > 1\) and \(x \ge -4\). Because \(x > 1\) already implies \(x \ge -4\), the intersection reduces to the simple inequality \(x > 1)\).
 
 Therefore, the domain of the function is represented by the highlighted black segment, which corresponds to the interval: \[(1, +\infty) \]
@@ -150,7 +152,7 @@ and within this interval we must additionally select only those values of \(x\) 
 
 \[\cos^{2}(3x - 1) - \log(5 - |2x|) \ge 0 \]
 
-In conclusion, the domain of the function is given by all real values \(x\) such that:  
+In conclusion, the domain of the function is given by all real values \(x\) such that:
 \[x \in \left(-\frac{5}{2},\, \frac{5}{2}\right) \]
 
 ## Theorem (domain from denominators and roots)
@@ -172,3 +174,11 @@ e5$.
 ### Common mistake
 
 Reporting $[3,\infty)$ and forgetting that the denominator also excludes a point.
+
+## Definition
+
+In the introduction to [functions](<../functions>), we discussed the idea of the domain of a function, that is, the set of input values for which an expression is mathematically meaningful.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and provides the foundation for Irrational (root) functions, Domain of a composite function and Domain of logarithmic functions.

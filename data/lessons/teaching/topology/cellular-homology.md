@@ -69,3 +69,15 @@ Compute $H_*(\mathbb{RP}^2)$ from its cell structure: one 0-cell, one 1-cell att
 ### Counterexample
 
 The cellular complex computes homology only when the filtration by skeleta is a CW structure; an arbitrary filtration by closed subspaces does not give a chain complex computing $H_*$. The subspace $X = \{1/n : n \ge 1\} \cup \{0\}$ of $\mathbb{R}$ filtered by $X_0 = \{0\}$, $X_1 = X$ has no cells in the CW sense, and the degree data of the "attaching maps" is meaningless, so the formula would give the wrong answer for a space whose homology is that of a countable discrete set together with a limit point.
+
+## Definition
+
+A **CW complex** is assembled inductively: start with 0-cells (points), attach 1-cells (intervals) by gluing endpoints to the 0-skeleton, attach 2-cells (disks) along loops in the 1-skeleton, and so on.
+
+### Common mistake
+
+A common mistake when working with Cellular homology is to skip the step "Build C_n from the n-cells of a CW complex" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and Compact sets and provides the foundation for Cohomology, Betti numbers, The Mayer-Vietoris sequence and Simplicial homology.

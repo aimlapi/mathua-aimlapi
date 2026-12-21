@@ -1,5 +1,7 @@
 # Isometries and their invariants
 
+This lesson develops Isometries and their invariants in geometry. It brings together Distance preservation, Orientation and Classifying an isometry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Distance preservation
 
 An isometry preserves distance. Translations, rotations and reflections are isometries. A dilation is not an isometry because it changes lengths.
@@ -31,3 +33,19 @@ Distances determine the images of three non-collinear points, and any isometry i
 ## Worked example
 
 Classify the map sending (0,0)→(0,0), (1,0)→(0,1), (0,1)→(−1,0). **Step 1.** The origin is fixed. **Step 2.** The basis vectors rotate by 90°. **Step 3.** Distances are preserved. **Answer.** A rotation by 90° about the origin. **Check.** The image of (1,1) is (−1,1), which is the expected quarter turn.
+
+## Definition
+
+Translations, rotations and reflections are isometries.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Isometries and their invariants is to skip the step "Identify the given information for distance preservation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reflections and applies them to Isometries and their invariants.

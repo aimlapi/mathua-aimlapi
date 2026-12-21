@@ -1,5 +1,7 @@
 # The Four Color Theorem
 
+This lesson develops The four color theorem in graph theory. It brings together Colouring a Map, The Four Color Bound and Sharpness and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Colouring a Map
 
 A proper coloring assigns colors so that adjacent vertices receive different colors. Planar graphs model maps, with regions as vertices and shared borders as edges. The four color theorem says that every planar graph can be colored with at most four colors.
@@ -43,3 +45,11 @@ Check the edge bound on the icosahedron.
 ### Common mistake
 
 Quoting the four colour theorem as a proof of the five colour theorem, or forgetting the planarity hypothesis which the bound $3n-6$ needs.
+
+## Definition
+
+The theorem is a bound, not an algorithm that always needs four colors.
+
+## Related concepts
+
+This lesson builds on Kuratowski's theorem and Graph coloring and chromatic number and applies them to The four color theorem.

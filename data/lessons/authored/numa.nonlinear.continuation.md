@@ -41,3 +41,11 @@ Differentiating $H(x(\lambda),\lambda)=0$ gives $H_x\dot x+H_\lambda=0$, so the 
 ### Common mistake
 
 taking steps too large near a fold, where the tangent becomes infinite and the parameter $\lambda$ must be replaced by arclength.
+
+## Definition
+
+With step h over a parameter interval of length L, at least L/h steps are needed.
+
+## Related concepts
+
+This lesson builds on Fixed-point iteration and applies them to Continuation methods.

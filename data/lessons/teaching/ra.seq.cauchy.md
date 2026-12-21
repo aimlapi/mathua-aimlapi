@@ -39,3 +39,11 @@ Verify $x_n = (3n - 1)/(n + 2)$ is Cauchy directly.
 ### Counterexample
 
 The converse fails without completeness, and even in $\mathbb{R}$ there are sequences that look tame and are not Cauchy. The partial sums $H_n = 1 + 1/2 + \cdots + 1/n$ are increasing and bounded by no constant: grouping terms in blocks of length $2^k$ gives $H_{2^k} \ge 1 + k/2$, so $H_{2n} - H_n \ge 1/2$ for every $n$ and the Cauchy condition fails with $\varepsilon = 1/2$.
+
+### Common mistake
+
+A common mistake when working with Cauchy sequences is to skip the step "Fix epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cauchy sequences and Convergence of sequences and provides the foundation for Metric spaces and Completeness.

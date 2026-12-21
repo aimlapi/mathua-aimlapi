@@ -41,3 +41,11 @@ Examine $f_n = \mathbf{1}_{[k/n, (k+1)/n)}$ on $[0,1]$ as $n$ runs and $k$ range
 ### Counterexample
 
 Pointwise convergence does not give convergence in measure without a finiteness hypothesis, and the escaping bumps show it. On $\mathbb{R}$ let $f_n = \mathbf{1}_{[n, n+1]}$. Then $f_n \to 0$ pointwise but $m(\{|f_n| > 1/2\}) = 1$ for every $n$, so convergence in measure fails. The mass leaves every bounded region, which the definition cannot see.
+
+### Common mistake
+
+A common mistake when working with Convergence in measure is to skip the step "Fix an epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measurable functions and provides the foundation for Egorov's theorem.

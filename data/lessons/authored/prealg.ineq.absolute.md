@@ -37,3 +37,11 @@ Solve |x − 2| ≤ 5.
 ### Common mistake
 
 |x| < 3 is a single interval, but |x| > 3 is two rays, not an interval. Writing −3 < x < 3 for |x| > 3 inverts the meaning entirely, since the true solution is x < −3 or x > 3. Match the inequality direction to the shape of the solution.
+
+## Definition
+
+An absolute-value inequality such as |x| < 3 describes a distance from zero, so its solution is an interval centred at zero.
+
+## Related concepts
+
+This lesson builds on Solve one-step inequalities and Absolute value and applies them to Absolute value inequalities.

@@ -43,3 +43,11 @@ Take $g=1$ and target $(0.5,0.5)$, and compare with the straight line $y=x$.
 ### Common mistake
 
 Assuming the shortest path is the fastest. The brachistochrone trades length for speed, and the straight line is never optimal for this functional.
+
+## Definition
+
+The Euler-Lagrange equation of the travel-time functional yields a cycloid, and the problem is the historical origin of the calculus of variations.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and applies them to The brachistochrone.

@@ -39,3 +39,11 @@ Build a grammar for $\{a^nb^n:n\ge1\}$ and derive $a^3b^3$.
 ### Common mistake
 
 Writing $S\to aSb\mid\varepsilon$ generates $\{a^nb^n:n\ge0\}$ including the empty word, which may or may not be wanted; more seriously, a grammar like $S\to aSb\mid aS\mid bS\mid\varepsilon$ generates far more than the $a^nb^n$ pattern because the extra alternatives destroy the matching.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Nondeterministic finite automata and provides the foundation for Pushdown automata.

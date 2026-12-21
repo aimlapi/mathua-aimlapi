@@ -65,3 +65,11 @@ Only about 0.7 percent of a normal sample lies beyond that point, so the rule fl
 ### Common mistake
 
 An outlier is not an error. The rule identifies values far from the bulk of the data, and the next step is to check the observation, not to delete it. A second mistake is to draw the whiskers to the fences themselves; the fence is a threshold, and the whisker ends at the last observation before it.
+
+## Definition
+
+The lower quartile $Q_1$ is the median of the lower half.
+
+## Related concepts
+
+This lesson builds on Quartiles and The interquartile range and provides the foundation for Detecting outliers.

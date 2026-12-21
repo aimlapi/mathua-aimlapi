@@ -2,6 +2,8 @@
 
 Chebyshev polynomials of the second kind satisfy a three-term recurrence.
 
+This lesson develops Chebyshev polynomials of the second kind in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Chebyshev polynomials of the second kind satisfy a three-term recurrence. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Compute $U_2$ and check its defining property.
 ### Counterexample
 
 The ratio defining $U_n$ is undefined where $\sin\theta = 0$, so the identity does not extend to the endpoints of the interval. At $x = \pm1$ the formula $\sin((n+1)\theta)/\sin\theta$ has a removable singularity, and the polynomial value is the limit $U_n(1) = n+1$. Treating the ratio as valid at the endpoint produces $0/0$.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Chebyshev polynomials of the second kind is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chebyshev polynomials of the first kind and Sum-to-product formulas and applies them to Chebyshev polynomials of the second kind.

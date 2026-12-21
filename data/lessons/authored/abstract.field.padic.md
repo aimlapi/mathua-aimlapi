@@ -2,6 +2,8 @@
 
 The p-adic numbers complete the rationals with respect to the p-adic valuation. Their expansions run in powers of p.
 
+This lesson develops The p-adic numbers in abstract algebra. It brings together Valuation, Expansions and Residue field and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Valuation
 
 The valuation of \(p^k\) is \(k\), and the valuation of a unit is zero.
@@ -45,3 +47,15 @@ Compute $|6|_2$, $|6|_3$ and $|6|_5$.
 ### Counterexample
 
 The $p$-adic absolute value is not Archimedean, so familiar bounds fail. In $\mathbb{Q}_p$ the sequence $p^n$ tends to 0 while $n$ does not, and $\sum p^n$ converges even though the terms do not tend to zero in the usual sense — they do tend to zero $p$-adically, which is what matters. Any argument importing the Archimedean triangle inequality into $\mathbb{Q}_p$ breaks at the ultrametric step.
+
+## Definition
+
+The valuation of \(p^k\) is \(k\), and the valuation of a unit is zero.
+
+### Common mistake
+
+A common mistake when working with The p-adic numbers is to skip the step "Factor out p" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Completions of rings and applies them to The p-adic numbers.

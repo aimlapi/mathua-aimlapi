@@ -1,5 +1,7 @@
 # Crossing number
 
+This lesson develops Crossing number in graph theory. It brings together Drawings and crossings, Small complete graphs and Claimed drawings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Drawings and crossings
 
 The crossing number is the smallest number of crossings in any drawing of a graph in the plane. Edges are allowed to meet only at vertices in a planar drawing.
@@ -41,3 +43,11 @@ Delete one edge from each crossing pair; the remaining drawing is planar with at
 ### Common mistake
 
 Confusing the crossing number with the number of crossings in a particular drawing, which is only an upper bound.
+
+## Definition
+
+The crossing number is the smallest number of crossings in any drawing of a graph in the plane.
+
+## Related concepts
+
+This lesson builds on Graph genus and provides the foundation for 1-planar graphs.

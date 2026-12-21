@@ -2,6 +2,8 @@
 
 **RSA** (Rivest–Shamir–Adleman) is a public-key cryptosystem that uses number theory to secure communication.
 
+This lesson develops Introduction to RSA cryptography in number theory. It brings together Key Generation, Encryption and Decryption and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Key Generation
 
 1. Choose two large distinct primes $p$ and $q$.
@@ -75,3 +77,7 @@ Encrypt the message $m=7$ with $p=5$, $q=11$.
 ### Common mistake
 
 Choosing $e$ that is not coprime to $\varphi(n)$. Then $d$ does not exist, and the "decryption" exponent silently fails: with $e=4$ and $\varphi(n)=40$ no inverse exists because $\gcd(4,40)=4$. The second classic error is publishing a small $n$ and believing that keeps the message secret — here 55 factors in one step.
+
+## Related concepts
+
+This lesson builds on Euler's totient function and provides the foundation for Diffie-Hellman key exchange and RSA key generation.

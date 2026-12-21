@@ -2,6 +2,8 @@
 
 An infeasibility certificate is a direction that separates the constraints from every candidate point. Farkas' lemma gives the linear-programming form.
 
+This lesson develops Infeasibility certificates in optimization. It brings together Farkas' lemma, Reading the certificate and Numerical caution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Farkas' lemma
 
 Exactly one of two statements holds. Either the system with a nonnegative variable has a solution, or there is a multiplier whose transposed product with the columns is nonnegative and whose product with the right-hand side is negative.
@@ -41,3 +43,11 @@ Farkas' lemma: a system \(Ax\le b\) is infeasible exactly when there is \(y\ge0\
 ### Common mistake
 
 Looking for a certificate with mixed signs. The weights must be nonnegative, because a negative weight reverses the inequality and the combination then proves nothing.
+
+## Definition
+
+An infeasibility certificate is a direction that separates the constraints from every candidate point.
+
+## Related concepts
+
+This lesson builds on Dual certificates and applies them to Infeasibility certificates.

@@ -41,3 +41,11 @@ Consistency of the finite-dimensional marginals is guaranteed by the Kolmogorov 
 ### Common mistake
 
 using a kernel with a negative eigenvalue, such as a squared distance; the "covariance" matrix is then not a covariance and sampling fails.
+
+## Definition
+
+Symmetry leaves \(n(n+1)/2\) independent entries before noise is added.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem with priors and provides the foundation for Gaussian process regression.

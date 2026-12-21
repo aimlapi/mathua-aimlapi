@@ -2,6 +2,8 @@
 
 Shannon entropy measures the average surprise of a source. It is the expected negative logarithm of the symbol probability and bounds the best possible prefix-code length.
 
+This lesson develops Shannon entropy in discrete math. It brings together The definition, Units and The coding bound and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 For probabilities \(p_i\), entropy is \(H=-\sum p_i\log_2 p_i\) bits. A fair coin has one bit and a certain symbol has none.
@@ -45,3 +47,7 @@ Take the dyadic source with probabilities $\tfrac12,\tfrac14,\tfrac18,\tfrac1{16
 ### Common mistake
 
 Entropy is a property of the distribution, not of a particular code, so quoting a code's average length as "the entropy" and vice versa confuses the two sides of the inequality. A second mistake is logging base $e$ while reporting bits.
+
+## Related concepts
+
+This lesson builds on Hamming codes and applies them to Shannon entropy.

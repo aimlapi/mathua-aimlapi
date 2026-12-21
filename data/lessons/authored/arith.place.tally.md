@@ -27,3 +27,11 @@ Thirteen is written as two groups of five and three single marks. Each group is 
 ### Common mistake
 
 Counting the crossing stroke as part of the group without counting it in the total, which loses two.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Single-digit addition and applies them to Tally marks and unary counting.

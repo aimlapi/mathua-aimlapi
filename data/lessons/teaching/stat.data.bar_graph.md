@@ -2,6 +2,8 @@
 
 In this section, we will review how to graph lines and general functions which will be useful when we graph parabolas in the next section.
 
+This lesson develops Read and create bar graphs in statistics. It brings together Graphing Lines by Plotting Points, Graphing Lines in Slope-Intercept Form and Graphing Lines in Point-Slope Form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Graphing Lines by Plotting Points
 
 Sometimes, the easiest way to make a graph of an equation is by making a table and plotting points. (This was the approach in  Section .) Let's refresh ourselves on how this works.
@@ -42,7 +44,7 @@ The slope is $\frac{5}{3}$ and the vertical intercept is $(0,-4)$. Starting at $
 Recall that the  point-slope form  of a line equation is $y=m(x-x_0)+y_0$ where $m$ is the slope and $(x_0,y_0)$ is a point on the line. The reason that $(x_0,y_0)$ is a point on the line is because you can substitute in $x_0$ for $x$ and then $y_0$ is the result for $y$.
 
 $$
- \underset{\overset{\downarrow}{y_0}}{\strut y \strut}=m(\overset{\overset{x_0}{\downarrow}}{\strut x \strut}-x_0)+y_0 
+ \underset{\overset{\downarrow}{y_0}}{\strut y \strut}=m(\overset{\overset{x_0}{\downarrow}}{\strut x \strut}-x_0)+y_0
 $$
 
 **Example**
@@ -176,3 +178,11 @@ A bar graph encodes a count by the height of a rectangle of fixed width, so the 
 ### Common mistake
 
 A bar graph is not a histogram. Categories of a bar graph are separate labels and the gaps between bars signal that the order is arbitrary. Histogram bins are adjacent intervals of a numeric variable, and the bars touch because the intervals tile the range.
+
+## Definition
+
+Sometimes, the easiest way to make a graph of an equation is by making a table and plotting points.
+
+## Related concepts
+
+This lesson builds on Read data from tables and charts and provides the foundation for Read and create line plots and Histograms.

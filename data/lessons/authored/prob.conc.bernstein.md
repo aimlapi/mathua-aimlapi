@@ -46,3 +46,11 @@ Let $X_i$ be independent with mean zero, variance 0.25 and $|X_i|\le1$, and let 
 ### Common mistake
 
 using $v$ as the sum of variances of the bounded variables without centring. Bernstein needs zero-mean summands; a nonzero mean shifts $S_n$ and the bound must be applied to $S_n-E[S_n]$.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Hoeffding's inequality and Variance by the second moment and applies them to Bernstein's inequality.

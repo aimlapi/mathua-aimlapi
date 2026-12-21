@@ -2,6 +2,8 @@
 
 **Proportion:** an equation stating that two ratios are equal; it is solved by cross-multiplying, which turns the proportion into a linear equation.
 
+This lesson develops Solving proportions in algebra. It brings together Cross-multiplication, Setting up the proportion and Direct and inverse variation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cross-multiplication
 
 A proportion equates two fractions, and multiplying both sides by the product of the denominators clears them, giving the product of the first numerator and the second denominator equal to the product of the first denominator and the second numerator. The resulting equation is linear when each term is a simple expression, so the unknown is isolated by dividing. This single move replaces the fraction equation with ordinary algebra.
@@ -39,3 +41,7 @@ Solve $\dfrac{x}{3}=\dfrac{x+2}{5}$.
 ### Common mistake
 
 Cross multiplying when a denominator contains a variable that could be zero, without checking the candidate against the domain.
+
+## Related concepts
+
+This lesson builds on Simplifying rational expressions and provides the foundation for Rational equation word problems.

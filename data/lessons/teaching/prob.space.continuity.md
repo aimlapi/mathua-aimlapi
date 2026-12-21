@@ -2,6 +2,8 @@
 
 **Continuity from below:** If the events $A_1 \subseteq A_2 \subseteq \cdots$ increase to a union $A$, then $P(A_n)$ tends to $P(A)$.
 
+This lesson develops Continuity of probability in probability theory. It brings together Increasing sequences, Worked: a geometric union and Continuity from above and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Increasing sequences
 
 The union of an increasing sequence can be written as a disjoint union of the increments: the first event, then each new event with the previous one removed. Countable additivity applies to those disjoint increments, and the resulting series has partial sums exactly $P(A_n)$. Letting $n$ grow gives the limit, which is why continuity is not an extra axiom but a theorem about the original ones.
@@ -39,3 +41,7 @@ A coin is tossed repeatedly and $A_n$ is the event that the first head appears b
 ### Common mistake
 
 assuming $P(\bigcup_nA_n)=\lim_nP(A_n)$ without monotonicity. For events that are not nested the limit need not exist, and countable additivity cannot be replaced by a limit of partial probabilities.
+
+## Related concepts
+
+This lesson builds on Probability axioms and provides the foundation for The Borel-Cantelli lemmas.

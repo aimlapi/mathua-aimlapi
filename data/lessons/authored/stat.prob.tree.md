@@ -41,3 +41,15 @@ $$P(s_1, \dots, s_k) = P(s_1)P(s_2 \mid s_1)\cdots P(s_k \mid s_1, \dots, s_{k-1
 Each branch probability is conditional on the path from the root, which is why the second draw in the example uses a denominator of 7 rather than 8.
 
 The leaves of a complete tree form a partition of the sample space. Their probabilities therefore sum to one, and the probability of any event is the sum of the leaf probabilities inside it. That is the law of total probability with the partition supplied by the tree. At every node, the branch probabilities out of that node sum to one, which gives a second check at each stage rather than only at the leaves.
+
+## Definition
+
+After a red counter is gone the next red has probability \(4/7\), while after blue it is \(5/7\).
+
+### Common mistake
+
+A common mistake when working with Probability tree diagrams is to skip the step "Split the first stage into branches" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compound events: and / or and applies them to Probability tree diagrams.

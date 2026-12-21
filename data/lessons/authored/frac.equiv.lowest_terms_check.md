@@ -21,3 +21,11 @@ Lowest terms is a statement about shared factors and one division by the greates
 Neither part being prime does not prevent lowest terms. The fraction \(\frac{15}{28}\) has a
 composite numerator and a composite denominator, yet 15 and 28 share no factor, so it is
 already reduced. Test the shared factors directly; primality of the parts is irrelevant.
+
+## Definition
+
+A fraction is in lowest terms when its numerator and denominator share no factor greater than 1.
+
+## Related concepts
+
+This lesson builds on Reduce fraction to lowest terms and applies them to Recognising a fraction in lowest terms.

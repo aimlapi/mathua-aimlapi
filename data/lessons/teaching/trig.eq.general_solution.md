@@ -39,3 +39,11 @@ Give the general solution of $\sin(2\theta) = 1/2$.
 ### Counterexample
 
 The period does not always carry over unchanged, and using $2\pi$ for a doubled argument misses half the solutions. For $\sin 2\theta$ the step in $\theta$ is $\pi$, not $2\pi$; reporting $\theta = \pi/12 + 2k\pi$ only would omit $\theta = 13\pi/12$, where $\sin(13\pi/6) = 1/2$ as well. The argument transformation controls the step.
+
+### Common mistake
+
+A common mistake when working with General solutions of trigonometric equations is to skip the step "Find the solutions in one period" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and Amplitude, period, and phase shift and provides the foundation for Solving multiple-angle equations.

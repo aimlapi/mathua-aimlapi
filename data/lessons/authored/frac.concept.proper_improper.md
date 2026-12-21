@@ -22,3 +22,7 @@ The classification compares the numerator with the denominator, not with the num
 Both \(3/2\) and \(2/3\) have a numerator above 1, but only \(3/2\) is improper. Use the
 test \(a \ge b\) for \(a/b\): \(3/2\) is improper because \(3 \ge 2\), while \(2/3\) is
 proper because \(2 < 3\).
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and applies them to Proper and improper fractions.

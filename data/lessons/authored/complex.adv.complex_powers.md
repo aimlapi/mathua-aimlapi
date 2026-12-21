@@ -2,6 +2,8 @@
 
 A complex power is defined through the exponential and the logarithm. It can be multivalued when the exponent is not an integer.
 
+This lesson develops Complex exponentiation in complex numbers. It brings together Evaluate a power, Apply the principal branch and Use the exponential identity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate a power
 
 Write z to the w as e to the w log z. Use a branch of the logarithm. The result depends on that branch unless w is an integer.
@@ -43,3 +45,11 @@ Compute all values of $i^i$.
 ### Common mistake
 
 The familiar power laws fail for non-integral exponents. The rule $(z^a)^b=z^{ab}$ can lose or add branches: taking $z=-1$, $a=2$, $b=1/2$ gives $((-1)^2)^{1/2}=1$, while $z^{ab}=(-1)^{1}=\pm1$ depending on the branch; the two sides coincide only after accounting for all values.
+
+## Definition
+
+A complex power is defined through the exponential and the logarithm.
+
+## Related concepts
+
+This lesson builds on Exponential form of complex numbers (Euler's formula) and Complex logarithm and branches and applies them to Complex exponentiation.

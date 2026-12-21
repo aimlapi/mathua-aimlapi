@@ -60,3 +60,7 @@ Compute $\displaystyle\int_\gamma z^2\,dz$ where $\gamma$ runs from 0 to $1+i$.
 ### Common mistake
 
 Assuming every analytic-looking integrand has a primitive. $\bar z$ is continuous but $\oint_{|z|=1}\bar z\,dz = \int_0^{2\pi} e^{-i\theta} i e^{i\theta}d\theta = 2\pi i \ne 0$, so no primitive exists on the punctured plane.
+
+## Related concepts
+
+This lesson builds on Laurent series and Definite integrals and area and provides the foundation for Real integrals by residues and The winding number.

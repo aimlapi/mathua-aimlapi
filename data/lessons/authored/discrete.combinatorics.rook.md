@@ -44,3 +44,11 @@ Count the permutations of $\{1,2,3\}$ with no fixed point (derangements), taking
 ### Common mistake
 
 Counting placements that share a row or column inflates $r_k$ and breaks inclusion–exclusion. The board must be reduced one square at a time, and $r_k$ refers only to non-attacking placements on the forbidden squares, not on the whole board.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Inclusion-exclusion principle and applies them to Rook polynomials.

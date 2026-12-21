@@ -37,3 +37,15 @@ Compute $(1 + i)^{10}$ in the form $a + bi$.
 ## Derivation
 
 De Moivre's formula follows from multiplicativity of the modulus and additivity of the argument applied $n$ times: if $z = re^{i\theta}$ then $z^n = r^n e^{in\theta}$, and expanding the exponential gives $z^n = r^n(\cos n\theta + i\sin n\theta)$. For negative exponents the same formula holds because $z^{-1} = r^{-1}e^{-i\theta}$; for fractional exponents it fails to be single-valued, which is exactly the phenomenon behind complex roots and branch cuts.
+
+## Definition
+
+Raising a complex number to a whole-number power is repeated multiplication, and repeated multiplication of \(i\) has a period: \(i, -1, -i, 1\) and then back to \(i\).
+
+### Common mistake
+
+A common mistake when working with Powers of complex numbers is to skip the step "List i, -1, -i, 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Multiply complex numbers and applies them to Powers of complex numbers.

@@ -2,6 +2,8 @@
 
 The Euler product factors a Dirichlet series over the primes. It is the bridge between additive questions about integers and multiplicative questions about prime factors.
 
+This lesson develops The Euler product in number theory. It brings together The identity, Truncation and The reciprocal and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The identity
 
 The zeta function equals the product over primes of one minus p^{-s} inverted. Expanding each geometric factor recovers unique factorisation into primes.
@@ -47,3 +49,11 @@ Assuming a finite product over small primes equals $\zeta(s)$: it omits every in
 **Answer.** The six-factor product is 1.6180, below $\zeta(2)=1.6449$.
 
 **Check.** The missing tail must supply the difference 0.0269: the next prime 17 contributes a factor 1.0035, and the remaining primes $19,23,\dots$ contribute the rest, so the product increases toward $\zeta(2)$ as more primes are included.
+
+## Definition
+
+It is the bridge between additive questions about integers and multiplicative questions about prime factors.
+
+## Related concepts
+
+This lesson builds on Dirichlet series of arithmetic functions and applies them to The Euler product.

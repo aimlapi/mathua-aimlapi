@@ -2,6 +2,8 @@
 
 A Fredholm equation has fixed limits. A separable kernel reduces it to a finite linear system.
 
+This lesson develops Fredholm integral equations in differential equations. It brings together Identify the kernel, Reduce a separable kernel and Evaluate the resolvent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the kernel
 
 The kernel K of x and t multiplies the unknown inside the integral. A separable kernel is a finite sum of products of a function of x and a function of t. The limits are fixed constants.
@@ -41,3 +43,11 @@ Solve $y(x)=1+\lambda\int_0^1xy(s)\,ds$ with $\lambda=1/2$.
 ### Common mistake
 
 Treating the unknown inside the integral as a constant before checking that the kernel allows it; a separable kernel justifies it, a general one does not.
+
+## Definition
+
+A separable kernel is a finite sum of products of a function of x and a function of t.
+
+## Related concepts
+
+This lesson builds on Volterra integral equations and provides the foundation for Resolvent kernels.

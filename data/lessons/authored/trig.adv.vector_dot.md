@@ -1,5 +1,7 @@
 # The dot product
 
+This lesson develops Dot product in trigonometry. It brings together A product that is a number, What the sign reports and The angle it measures and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Multiplying two vectors to get a number
 
 The product of two vectors could be another vector, and sometimes it is. The dot product is the other
@@ -53,3 +55,15 @@ Find the angle between $(1,2)$ and $(3,-1)$.
 ### Counterexample
 
 A zero dot product means perpendicular vectors only in Euclidean geometry, and the cancellation can occur for nonzero vectors. In $(1,0)$ and $(0,1)$ the dot product is 0 and the angle is right, as expected; but a computation that treats a zero dot product as a zero vector confuses the two cases. Perpendicularity is a relation between directions, not a statement about magnitudes.
+
+## Definition
+
+The product of two vectors could be another vector, and sometimes it is.
+
+### Common mistake
+
+A common mistake when working with Dot product is to skip the step "Multiply the matching components" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Magnitude of a vector and provides the foundation for Scalar projection of a vector.

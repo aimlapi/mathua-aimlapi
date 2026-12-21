@@ -2,6 +2,8 @@
 
 A nonhomogeneous linear recurrence adds a forcing term to the homogeneous part. Its general solution is one particular solution plus the general homogeneous solution.
 
+This lesson develops Nonhomogeneous recurrences in discrete math. It brings together Particular plus homogeneous, Guessing a particular solution and Resonance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Particular plus homogeneous
 
 If \(a^{(p)}_n\) solves the full recurrence, then every solution is \(a^{(p)}_n+h_n\) with \(h_n\) homogeneous. The initial values fix the homogeneous constants.
@@ -43,3 +45,11 @@ Solve $a_n = 2a_{n-1} + 3$ with $a_0 = 1$.
 ### Common mistake
 
 Using the homogeneous solution with no particular term. For $a_n = 2a_{n-1} + 3$ the guess $A2^n$ satisfies $a_n = 2a_{n-1}$ but not the recurrence, and it cannot produce the constant offset $-3$.
+
+## Definition
+
+Its general solution is one particular solution plus the general homogeneous solution.
+
+## Related concepts
+
+This lesson builds on The master theorem and applies them to Nonhomogeneous recurrences.

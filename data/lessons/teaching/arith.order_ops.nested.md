@@ -194,3 +194,11 @@ When brackets are nested, the innermost pair is computed first. Starting at the 
 ## Worked example
 
 \(2 \times (3 + 4 \times (5 - 2))\). Inner bracket: \(5 - 2 = 3\). Multiply inside: \(4 \times 3 = 12\). Outer bracket: \(3 + 12 = 15\). Finally \(2 \times 15 = 30\).
+
+## Definition
+
+Nested brackets are evaluated from the inside out, because the inner value is what the outer operation acts on.
+
+## Related concepts
+
+This lesson builds on BODMAS with exponents and provides the foundation for Order of operations with brackets and Order of operations with exponents.

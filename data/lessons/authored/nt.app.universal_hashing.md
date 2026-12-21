@@ -2,6 +2,8 @@
 
 Universal hashing chooses a hash function at random from a family with a proven collision bound. Randomness replaces the adversary's knowledge of the function.
 
+This lesson develops Universal hashing in number theory. It brings together The family, Collision probability and Choosing parameters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The family
 
 For a prime p and a table size m, the functions a x plus b modulo p, then modulo m, form a universal family when a is nonzero.
@@ -60,3 +62,11 @@ Take $p=7$, $m=3$, and the pair $x=0$, $y=3$.
 ### Common mistake
 
 Dropping the outer mod and using $h_{a,b}(x)=(ax+b)\bmod p$ with $m=p$; that is universal but only when the range is the field, and using it with a smaller range breaks the argument. The other error is allowing $a=0$, which makes every value equal for all inputs.
+
+## Definition
+
+For a prime p and a table size m, the functions a x plus b modulo p, then modulo m, form a universal family when a is nonzero.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and applies them to Universal hashing.

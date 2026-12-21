@@ -1,5 +1,7 @@
 # Stirling's approximation
 
+This lesson develops Stirling's approximation in calc2. It brings together The approximation, Where the constants come from and Counting digits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The approximation
 
 Stirling's approximation is \(n! \approx \sqrt{2\pi n}\,(n/e)^n\). At \(n = 10\) the factors are 7.9267 and 453999, giving about 3,598,700 against the exact 3,628,800. The relative error is under one percent and falls as \(n\) grows, so the formula is a tool for large \(n\).
@@ -42,3 +44,15 @@ The constant is fixed by Wallis's product,
 \lim_{n\to\infty}\frac{2^{4n}(n!)^4}{((2n)!)^2(2n+1)}=\pi,
 \]
 which forces \(e^C=\sqrt{2\pi}\). Hence \(n!\sim\sqrt{2\pi n}(n/e)^n\), and the next term in the exponentiation produces the correction factor \(1+1/(12n)\). The series in powers of \(1/n\) is asymptotic, not convergent: for fixed \(n\) the terms eventually grow, so it must be truncated.
+
+## Definition
+
+At \(n = 10\) the factors are 7.9267 and 453999, giving about 3,598,700 against the exact 3,628,800.
+
+### Common mistake
+
+A common mistake when working with Stirling's approximation is to skip the step "Write the Stirling formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Asymptotic series and Limit of a sequence and provides the foundation for Asymptotic expansions.

@@ -44,3 +44,7 @@ The harmonic oscillator: $L=\tfrac12m\dot q^2-\tfrac12kq^2$.
 ### Common mistake
 
 Writing $\dot p=+\partial H/\partial q$, or forgetting the minus sign that comes from $H_q=-L_q$. The sign is what makes the flow area preserving.
+
+## Related concepts
+
+This lesson builds on The Legendre transform and Hamiltonian systems and provides the foundation for Noether's theorem.

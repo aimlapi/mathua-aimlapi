@@ -2,6 +2,8 @@
 
 **Midpoint rule:** estimate the integral over one interval by the area of the rectangle whose height is the function value at the midpoint.
 
+This lesson develops The midpoint rule in numerical analysis. It brings together Replacing the curve by a level, Worked: the square over an interval and A surprising accuracy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Replacing the curve by a level
 
 The midpoint rule samples the function once, at the centre of the interval, and treats that value as the height of the whole region. The estimate is the width times the value at the midpoint. It ignores the endpoints entirely, which is why it behaves differently from the trapezoid rule on curved functions.
@@ -37,3 +39,7 @@ Expand $f$ about $c$: $f(c+t)=f(c)+tf'(c)+\frac{t^2}{2}f''(c)+O(t^3)$. Integrati
 ### Common mistake
 
 assuming the midpoint rule is first order because it uses one point; the symmetry is what makes it second order.
+
+## Related concepts
+
+This lesson builds on The trapezoid rule and applies them to The midpoint rule.

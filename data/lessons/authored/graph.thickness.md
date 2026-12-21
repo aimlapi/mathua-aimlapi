@@ -1,5 +1,7 @@
 # Graph thickness
 
+This lesson develops Graph thickness in graph theory. It brings together Planar layers, The edge bound and Complete graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Planar layers
 
 The thickness of a graph is the smallest number of planar subgraphs whose union is the whole graph. Each layer must be planar, and every edge belongs to one layer.
@@ -41,3 +43,11 @@ Each layer is planar so holds at most $3n-6$ edges, and the layers partition the
 ### Common mistake
 
 Summing edge bounds across layers while forgetting that vertices are shared, which overestimates the number of layers needed.
+
+## Definition
+
+The thickness of a graph is the smallest number of planar subgraphs whose union is the whole graph.
+
+## Related concepts
+
+This lesson builds on Kuratowski's theorem and applies them to Graph thickness.

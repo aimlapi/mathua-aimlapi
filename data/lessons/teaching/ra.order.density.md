@@ -39,3 +39,11 @@ Find a rational strictly between 0.1 and 0.1001.
 ### Counterexample
 
 Density of an order does not give completeness. $\mathbb{Q}$ is densely ordered by this theorem applied inside itself, yet the set $\{q \in \mathbb{Q} : q^2 < 2\}$ has no least upper bound in $\mathbb{Q}$. Density says the rationals are evenly spread; completeness says there are no gaps, and a dense order can still be full of them.
+
+### Common mistake
+
+A common mistake when working with Density of the rationals is to skip the step "Choose n larger than the reciprocal of the gap" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Archimedean property and provides the foundation for Countable sets.

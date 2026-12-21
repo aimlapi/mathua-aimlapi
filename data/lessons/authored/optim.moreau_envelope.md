@@ -2,6 +2,8 @@
 
 The Moreau envelope smooths a function by minimising it plus a distance penalty. The smoothed function shares the minimisers of the original.
 
+This lesson develops The Moreau envelope in optimization. It brings together Envelope value, Envelope gradient and Envelope gap and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The envelope
 
 The envelope at a point is the smallest value of the function plus the scaled squared distance. It is always at least as small as the function itself.
@@ -47,3 +49,11 @@ Because \(e_\lambda f \le f\) everywhere with equality at every minimiser of \(f
 ### Common mistake
 
 Expecting the envelope to change the minimiser. It smooths the function near the kinks but leaves the minimisers and the optimal value untouched; a method that converges on the envelope therefore converges on the original problem's solutions, not on an approximation to them.
+
+## Definition
+
+The envelope at a point is the smallest value of the function plus the scaled squared distance.
+
+## Related concepts
+
+This lesson builds on Proximal operators and applies them to The Moreau envelope.

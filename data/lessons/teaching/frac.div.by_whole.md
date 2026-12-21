@@ -39,3 +39,11 @@ Equivalently, \(\frac{3}{4}\div 3=\frac{3}{4\cdot 3}=\frac{3}{12}=\frac{1}{4}\).
 Do not multiply the numerator by the whole number. \(\frac{3}{4}\div 2=\frac{3}{8}\), because
 halving each quarter produces eighths; writing \(\frac{6}{4}\) doubles the amount instead of sharing
 it. Adding the whole number to the denominator, as in \(\frac{3}{4+2}=\frac{3}{6}\), is also wrong.
+
+## Definition
+
+The numerator, which counts how many parts are present, does not change.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and Multiply fractions and applies them to Dividing a fraction by a whole number.

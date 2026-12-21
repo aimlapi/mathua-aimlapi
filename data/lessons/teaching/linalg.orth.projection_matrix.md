@@ -43,3 +43,7 @@ Project onto $W=\mathrm{span}\{(1,1)\}$.
 ### Common mistake
 
 Writing $P=Q^{\mathsf T}Q$ (a $k\times k$ matrix) instead of $QQ^{\mathsf T}$ (the $n\times n$ operator), or using a non-orthonormal basis and forgetting the $(Q^{\mathsf T}Q)^{-1}$ factor.
+
+## Related concepts
+
+This lesson builds on Projection onto a vector and Orthogonal complements and provides the foundation for Least-squares solutions and Householder reflections.

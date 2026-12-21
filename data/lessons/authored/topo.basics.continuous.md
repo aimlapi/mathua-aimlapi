@@ -91,3 +91,11 @@ f(x) = \begin{cases} 0 & 0 \le x < 1,\\ 1 & x = 1,\end{cases}
 which is not continuous at 1, because \(f^{-1}((1/2, 2)) = \{1\}\) is not open in \([0,1]\).
 
 **Check.** The failure is exactly a failure of uniform convergence: \(\sup_x \lvert f_n(x) - f(x)\rvert = 1\) for every \(n\), so the limit is not uniform, and the theorem that a uniform limit of continuous functions is continuous is not contradicted.
+
+### Common mistake
+
+A common mistake when working with Continuity in topological spaces is to skip the step "Write the quantifiers in order, for every epsilon there is a delta, and read them as a ball around x0 mapped inside a ball around f(x0)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and Continuity and types of discontinuity and provides the foundation for Compact sets, Hausdorff spaces, Quotient topology and Homeomorphisms.

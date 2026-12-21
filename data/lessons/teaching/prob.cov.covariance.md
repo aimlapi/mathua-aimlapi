@@ -2,6 +2,8 @@
 
 **Covariance:** a signed measure of how two variables move together, $Cov(X, Y) = E[XY] - E[X]E[Y]$.
 
+This lesson develops Covariance in probability theory. It brings together The definition, Worked: a joint table and Properties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Covariance is the average of the product of the two centred variables. Expanding the product gives the shortcut form, the mean of the product minus the product of the means, which is usually the faster computation. A positive value means the variables tend to be large together, a negative value that one tends to be large when the other is small.
@@ -39,3 +41,7 @@ Let $X$ be the first die and $Y$ the sum of two dice. Find $\mathrm{Cov}(X,Y)$.
 ### Common mistake
 
 concluding independence from zero covariance. Uncorrelated variables can be dependent, as $X$ uniform on $\{-1,0,1\}$ and $Y=X^2$ show.
+
+## Related concepts
+
+This lesson builds on Variance by the second moment and provides the foundation for Correlation, The multivariate normal and Covariance matrices.

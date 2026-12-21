@@ -159,3 +159,11 @@ The corollary is the precise sense in which the Cantor function is not an integr
 **Proposition.** Absolute continuity is preserved by sums, products and composition with a Lipschitz function, and if \(f\) is absolutely continuous and \(f' \in L^1\), then the integration by parts formula holds with the boundary terms evaluated at every point of the interval.
 
 These closure properties are why the class is the natural domain of the fundamental theorem: it is closed under the operations that appear in the applications, and it is strictly larger than \(C^1\).
+
+### Common mistake
+
+A common mistake when working with Absolutely continuous functions is to skip the step "Write the epsilon-delta definition over every finite family of disjoint intervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Functions of bounded variation and The Lebesgue integral and applies them to Absolutely continuous functions.

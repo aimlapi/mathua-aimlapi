@@ -51,3 +51,15 @@ Take $G = \mathbb{Z}^2$ and $S = \{(1,0), (0,1)\}$.
 ### Counterexample
 
 The Cayley graph depends on the generating set, not just on the group. For $G = \mathbb{Z}$ with $S = \{1\}$ the graph is a bi-infinite path: every vertex has degree 2 and there are no cycles. For the same group with $S = \{2,3\}$ every vertex is joined to $n \pm 2$ and $n \pm 3$, so every vertex has degree 4 and there is a cycle $0 \to 2 \to 5 \to 3 \to 0$, whose step differences are $+2, +3, -2, -3$. So "the" Cayley graph is defined only once a generating set is fixed, and degree and girth are generating-set artefacts while, by the growth theorem, the growth type is not.
+
+## Definition
+
+Its geometry reflects the algebra, and its degree is twice the number of generators for a free generating set.
+
+### Common mistake
+
+A common mistake when working with Cayley graphs is to skip the step "Double the dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and provides the foundation for Growth rates of groups and Quasi-isometries.

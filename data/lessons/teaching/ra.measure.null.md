@@ -1,5 +1,7 @@
 # Sets of Measure Zero
 
+This lesson develops Sets of measure zero in real analysis. It brings together What measure zero means, Covering by intervals and Countable unions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What measure zero means
 
 A subset of the real line has measure zero when it can be covered by countably many open intervals whose total length is smaller than any prescribed positive number. A single point has measure zero, and so does every finite set. The definition is about covering efficiency rather than about the number of points.
@@ -43,3 +45,15 @@ Show the set of algebraic numbers has measure zero.
 ### Counterexample
 
 Null does not mean small in cardinality. The Cantor set is the intersection of sets of total length $(2/3)^n \to 0$, so it has measure zero, yet it is uncountable: its points correspond to ternary expansions using only digits 0 and 2, which is a bijection with $\{0,1\}^{\mathbb{N}}$. Measure and cardinality are different notions of size, and the Cantor set separates them sharply.
+
+## Definition
+
+A subset of the real line has measure zero when it can be covered by countably many open intervals whose total length is smaller than any prescribed positive number.
+
+### Common mistake
+
+A common mistake when working with Sets of measure zero is to skip the step "Explain the main idea of what measure zero means" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The completeness axiom and Open and closed sets and provides the foundation for The Cantor set and Lebesgue measure.

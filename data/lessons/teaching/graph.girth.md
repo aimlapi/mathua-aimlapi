@@ -1,5 +1,7 @@
 # Girth of a Graph
 
+This lesson develops Girth of a graph in graph theory. It brings together The Shortest Cycle, Girth of Common Families and Bipartite Graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Shortest Cycle
 
 The girth of a graph is the length of its shortest cycle. A tree has no cycles, so its girth is infinite by convention. In a graph with cycles, the girth measures how far the graph is from being a tree.
@@ -39,3 +41,11 @@ For the lower bounds grow a ball as in the cage argument, separating the odd and
 ### Common mistake
 
 reading the girth from the longest cycle; circumference and girth are opposite extremes.
+
+## Definition
+
+The girth of a graph is the length of its shortest cycle.
+
+## Related concepts
+
+This lesson builds on Distance and diameter and Subgraphs and induced subgraphs and provides the foundation for Cages.

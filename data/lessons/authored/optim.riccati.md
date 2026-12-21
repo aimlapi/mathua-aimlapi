@@ -44,3 +44,11 @@ The finite-horizon LQR value function is \(V_k(x) = x^\top P_k x\), and substitu
 ### Common mistake
 
 Running the recursion forward in time. The terminal cost is the only boundary datum, so the recursion must start at the end of the horizon and march backward; a forward run has no terminal data and does not converge to the optimal gain.
+
+## Definition
+
+The Riccati equation is the matrix equation whose solution gives the regulator gain.
+
+## Related concepts
+
+This lesson builds on The linear quadratic regulator and The interior-point Newton system and applies them to The Riccati equation.

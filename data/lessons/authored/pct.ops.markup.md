@@ -51,3 +51,11 @@ An item costs 32 and is marked up 40%. Find the selling price and the profit mar
 ### Common mistake
 
 Markup and margin are percentages of different bases and are not interchangeable. Reporting a 40% markup as a 40% margin overstates profit by nearly half; the margin is 12.8/44.8. Convert by dividing the markup by one plus the markup to compare them.
+
+## Definition
+
+A markup adds a percentage of the cost to obtain the selling price, so the multiplier is one plus the markup rate.
+
+## Related concepts
+
+This lesson builds on Percentage increase and decrease and Find X percent of a number and applies them to Markup and selling price.

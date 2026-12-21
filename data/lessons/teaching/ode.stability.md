@@ -47,3 +47,7 @@ Take $x'=-x^3$ and $V=\tfrac12x^2$.
 ### Common mistake
 
 Concluding asymptotic stability from $\dot V\le0$ alone. That gives stability only; for $x'=0$ with $V=x^2$ we have $\dot V=0$ yet nothing converges.
+
+## Related concepts
+
+This lesson builds on Linear systems and phase portraits and provides the foundation for Bifurcations in nonlinear ODEs, Equilibrium points, Linearisation at a fixed point and Hamiltonian systems.

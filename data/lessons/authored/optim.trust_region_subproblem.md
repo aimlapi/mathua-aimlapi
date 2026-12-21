@@ -39,3 +39,11 @@ The trust-region subproblem has a global solution \(p(\lambda)=-(A+\lambda I)^{-
 ### Common mistake
 
 Solving on the boundary first. The unconstrained Newton point is checked first, and only an outside point forces the multiplier search.
+
+## Definition
+
+It is a small constrained problem that is solved at every outer iteration.
+
+## Related concepts
+
+This lesson builds on The trust-region ratio, Karush-Kuhn-Tucker conditions and Coercivity and existence and provides the foundation for Inertia correction.

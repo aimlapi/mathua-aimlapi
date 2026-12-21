@@ -37,3 +37,11 @@ The integrality gap depends on the formulation as well as on the problem, and di
 ### Common mistake
 
 Quoting a gap without naming its measure. Ratio and difference behave differently under scaling, so a bare number is not reproducible.
+
+## Definition
+
+The integrality gap is the ratio or difference between the integer optimum and the LP relaxation optimum for a problem family.
+
+## Related concepts
+
+This lesson builds on LP relaxation, Branch and bound, Cutting planes and The knapsack problem and applies them to The integrality gap.

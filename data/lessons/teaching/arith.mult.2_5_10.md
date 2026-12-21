@@ -110,9 +110,9 @@ Model: $3\  \times \ 8.$
 
 #### Solution
 
-To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.  
+To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.
 
-The other factor is 3, so we’ll make 3 rows of 8 counters.  
+The other factor is 3, so we’ll make 3 rows of 8 counters.
 
 Now we can count the result. There are 24 counters in all.
 
@@ -514,7 +514,7 @@ Multiply: $(354)(438).$
 
 #### Solution
 
-There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.  
+There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.
 
 ### Try It 1.95
 
@@ -530,7 +530,7 @@ Multiply: $(896)201.$
 
 #### Solution
 
-There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.  
+There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.
 
 Notice that the second partial product of all zeros doesn’t really affect the result. We can place a zero as a placeholder in the tens place and then proceed directly to multiplying by the 2 in the hundreds place, as shown.
 
@@ -752,3 +752,11 @@ Rene’s driveway is a rectangle 45 feet long by 20 feet wide. What is the area 
 ### Common mistake: expecting every multiple of five to end in zero
 
 Five times an even number ends in zero, but five times an odd number ends in five, so five times seven is thirty-five. The rule is that a multiple of five ends in zero or five, and a multiple of ten ends in zero. Check the parity of the other factor before predicting.
+
+## Definition
+
+Multiplication is a way to represent repeated addition.
+
+## Related concepts
+
+This lesson builds on Multiplication as repeated addition and provides the foundation for Times tables 1 to 12.

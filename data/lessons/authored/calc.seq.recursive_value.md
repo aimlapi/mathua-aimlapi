@@ -1,5 +1,7 @@
 # Recursive sequences
 
+This lesson develops Recursive sequences in calc3. It brings together Defined by what each term does, Iterating and Closed forms and recursion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Defined by what each term does
 
 A recursive sequence states a first term and a rule that turns each term into the next. That is a complete definition: given the start and the rule, every later term is forced, though reaching one means walking through the terms before it.
@@ -45,3 +47,11 @@ Let $a_1 = \sqrt2$ and $a_{n+1} = \sqrt{2 + a_n}$. Find the limit.
 ### Common mistake
 
 Solving $L = g(L)$ and stopping there. The equation can have several roots (here 2 and $-1$), and without the monotone-bounded argument nothing says the sequence converges at all — $a_{n+1} = a_n^2 + 1$ has no real fixed point and diverges.
+
+## Definition
+
+That is a complete definition: given the start and the rule, every later term is forced, though reaching one means walking through the terms before it.
+
+## Related concepts
+
+This lesson builds on Sequences: definition and notation and applies them to Recursive sequences.

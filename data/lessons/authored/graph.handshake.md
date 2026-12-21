@@ -2,6 +2,8 @@
 
 The handshake lemma counts each edge twice when the degrees are summed. It is the first constraint every degree sequence must satisfy.
 
+This lesson develops The handshake lemma in graph theory. It brings together Summing the degrees, Counting odd vertices and Average degree and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Summing the degrees
 
 For a graph with \(m\) edges and degrees \(d_1,\dots,d_n\), \(\sum_i d_i = 2m\). Each edge contributes one to the degree of each endpoint, so the total is even.
@@ -43,3 +45,11 @@ Count the pairs $(v,e)$ where $v$ is an endpoint of $e$. Summing over vertices g
 ### Common mistake
 
 concluding that every degree sequence with even sum is graphical: 3,3,1,1 has even sum 8 but no simple graph realises it.
+
+## Definition
+
+The handshake lemma counts each edge twice when the degrees are summed.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and applies them to The handshake lemma.

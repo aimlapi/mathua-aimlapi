@@ -66,3 +66,7 @@ The product is $2.3056\times10^{36}$, so $\theta(100)=\log(2.3056\times10^{36})\
 ### Common mistake
 
 Reading $a x<\theta(x)<b x$ as an asymptotic equality $\theta(x)=x$ is wrong: the ratio $\theta(x)/x$ tends to 1 only under the prime number theorem, and the elementary theorem proved here gives only two-sided constants. Using it to compute $\pi(x)$ exactly, rather than up to a bounded factor, is the usual error.
+
+## Related concepts
+
+This lesson builds on Riemann zeta function and provides the foundation for Class numbers and The explicit formula.

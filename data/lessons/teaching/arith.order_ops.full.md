@@ -194,3 +194,11 @@ In two plus three squared, the power applies to three alone and the answer is el
 ## Worked example
 
 \(4 + 2 \times (9 - 5)^2\). Brackets: \(9 - 5 = 4\). Exponent: \(4^2 = 16\). Multiply: \(2 \times 16 = 32\). Add: \(4 + 32 = 36\).
+
+## Definition
+
+So it makes a difference, and the English phrase "two times three squared" is arguably ambiguous.
+
+## Related concepts
+
+This lesson builds on Order of operations without exponents and Evaluate simple exponents and provides the foundation for Nested parentheses in order of operations, Order of operations with negatives and brackets, Order of operations with negatives and Evaluate expression at given value of x.

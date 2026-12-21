@@ -1,5 +1,7 @@
 # Feature selection
 
+This lesson develops Feature selection in machine learning. It brings together Why select features, Searching subsets and Collinearity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why select features
 
 Feature selection removes inputs that add noise, cost or redundancy. A smaller feature set can improve generalization, reduce measurement cost and make a model easier to explain.
@@ -39,3 +41,15 @@ A filter ignores interactions, so it can miss a feature that is useless alone bu
 ### Common mistake
 
 selecting features on the full dataset and then cross-validating on it; the selection has already seen the validation labels, so the score is optimistic.
+
+## Definition
+
+The number of subsets of d features is 2 to the power d, so exhaustive search becomes impractical quickly.
+
+## Notation
+
+Vectors are written \(x\) and matrices \(W\), with products such as \(Wx\) and gradients such as \(\nabla L\). Indices label components and parameters.
+
+## Related concepts
+
+This lesson builds on Feature scaling and Train/validation split and cross-validation and applies them to Feature selection.

@@ -33,3 +33,11 @@ Check with \(x = 6\). The original is \((6/3)^2 = 2^2 = 4\), and the simplified 
 ### Common mistake
 
 Dividing the exponents instead of subtracting them, or subtracting in the wrong order.
+
+## Definition
+
+The rule is \((x/y)^n = x^n / y^n\), provided \(y\) is not zero.
+
+## Related concepts
+
+This lesson builds on Exponent quotient rule: x^a divided by x^b and Power of a power rule: (x^a)^b and applies them to Power of a quotient.

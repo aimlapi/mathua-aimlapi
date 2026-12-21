@@ -2,6 +2,8 @@
 
 A bundle method keeps a collection of subgradients and builds a cutting-plane model. A trust region keeps the model honest.
 
+This lesson develops Bundle methods in optimization. It brings together Model value, Bundle size and Trust step and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cutting model
 
 Each evaluated point contributes a linear piece below the function. The maximum of those pieces is a lower bound that improves as the bundle grows.
@@ -43,3 +45,11 @@ A bundle method keeps a set of linearisations \(f(x_i) + g_i^\top(x - x_i)\) and
 ### Common mistake
 
 Accepting every candidate step. A step that improves the model may worsen the true function, and accepting it can destroy the bundle's accumulated information; the predicted-versus-actual test is what makes the method robust.
+
+## Definition
+
+The maximum of those pieces is a lower bound that improves as the bundle grows.
+
+## Related concepts
+
+This lesson builds on Nonsmooth optimality and applies them to Bundle methods.

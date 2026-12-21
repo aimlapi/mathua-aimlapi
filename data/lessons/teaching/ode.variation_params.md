@@ -48,3 +48,7 @@ Solve $y''+y=\csc x$ on $(0,\pi)$.
 ### Common mistake
 
 Using $W$ without its sign, or forgetting that $f$ must be the coefficient after normalising the leading coefficient to 1.
+
+## Related concepts
+
+This lesson builds on Non-homogeneous second-order ODEs and applies them to Variation of parameters.

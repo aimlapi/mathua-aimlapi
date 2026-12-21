@@ -18,14 +18,14 @@ where \( x_1, x_2, \dots, x_n \) are the observed values and \( n \) is the tota
 
 Let’s consider the following data set of five numerical values and let’s calculate the arithmetic mean:
 
-\(\mathbf{xᵢ}\)| **Values**  
----|---  
-x₁| 7.2  
-x₂| 4.8  
-x₃| 9.1  
-x₄| 5.5  
-x₅| 6.4  
-  
+\(\mathbf{xᵢ}\)| **Values**
+---|---
+x₁| 7.2
+x₂| 4.8
+x₃| 9.1
+x₄| 5.5
+x₅| 6.4
+
 In this case, \( n = 5 \). Substituting the values, we get:
 
 \[M_a = \frac{7.2 + 4.8 + 9.1 + 5.5 + 6.4}{5} = \frac{33.0}{5} = 6.6 \]
@@ -49,14 +49,14 @@ where \( x_i \) are the observed values and \( w_i > 0 \) are their associated w
 
 Let’s consider a business case where a company wants to calculate the weighted arithmetic mean of its monthly sales. Each month has a different number of working days, which serve as the weights for the calculation.
 
-**Month**|  \(x_i\) **= daily sales in $**|  \(w_i\) **= working days**  
----|---|---  
-January| 420| 20  
-February| 380| 22  
-March| 460| 18  
-April| 400| 21  
-May| 440| 19  
-  
+**Month**|  \(x_i\) **= daily sales in $**|  \(w_i\) **= working days**
+---|---|---
+January| 420| 20
+February| 380| 22
+March| 460| 18
+April| 400| 21
+May| 440| 19
+
 By applying the formula of the weighted arithmetic mean, we obtain:
 
 \[\begin{align} M_{aw} &= \frac{(420 \times 20) + (380 \times 22) + (460 \times 18) + (400 \times 21) + (440 \times 19)}{20 + 22 + 18 + 21 + 19} \\\\[10pt] &= \frac{8400 + 8360 + 8280 + 8400 + 8360}{100} \\\\[3pt] &= \frac{41800}{100} \\\\[10pt] &= 418 \end{align} \]

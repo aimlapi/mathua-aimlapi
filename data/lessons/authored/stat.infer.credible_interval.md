@@ -2,6 +2,8 @@
 
 A credible interval is a posterior interval with a stated posterior probability.
 
+This lesson develops Bayesian credible intervals in statistics. It brings together Form the posterior, Find the interval and Interpret the prior effect and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Form the posterior
 
 Combine the prior with the likelihood by Bayes' theorem. For a beta prior and binomial data the posterior is beta with updated parameters. The posterior summarises all uncertainty after seeing the data.
@@ -56,3 +58,11 @@ so a concentrated prior, with a large \(\alpha+\beta\), pulls the estimate towar
 ### Common mistake
 
 A credible interval is not a confidence interval. The credible statement is conditional on the observed data and the prior, while the confidence statement is about repeated sampling. The two can agree numerically under a flat prior, but their interpretations differ.
+
+## Definition
+
+A credible interval is a posterior interval with a stated posterior probability.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem and Confidence intervals and applies them to Bayesian credible intervals.

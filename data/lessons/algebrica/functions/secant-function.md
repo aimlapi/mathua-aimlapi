@@ -1,3 +1,5 @@
+This lesson develops Secant function: reciprocal properties and calculus in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the secant function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 > The geometric construction of the secant from the unit circle is developed in secant and cosecant. Here, the secant is treated as a real function of a real variable.
@@ -84,3 +86,15 @@ Find the derivative of $\sec x$ at $x = \pi/4$.
 ### Counterexample
 
 The secant has no zeros, so equations of the form $\sec x = 0$ have no solution. This is a consequence of the range $(-\infty,-1] \cup [1,\infty)$; a solver that mechanically inverts to $\cos x = 1/0$ produces an undefined expression rather than a root. The absence of zeros matters in integration, where $\sec$ never changes sign on a branch.
+
+## Definition
+
+The secant function $f(x) = \sec(x)$ assigns to each angle $x,$ measured in radians, the reciprocal of its cosine value, defined wherever $\cos(x) \neq 0.$ Its graph is a periodic curve with period $2\pi$ and has vertical asymptotes where the cosine of $x$ vanishes, at $x = \pi/2 + k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is $(-\infty, -1] \cup [1, +\infty).$.
+
+### Common mistake
+
+A common mistake when working with Secant function: reciprocal properties and calculus is to skip the step "Write sec(x) as 1/cos(x) wherever cosine is nonzero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reciprocal trig functions: csc, sec, cot and Cosine function: properties, derivatives, and integrals and provides the foundation for Variants of the Pythagorean identity and Graphs of the reciprocal trigonometric functions.

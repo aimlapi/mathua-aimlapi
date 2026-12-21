@@ -2,6 +2,8 @@
 
 Primal-dual methods treat the primal point, the slacks and the multipliers as unknowns and drive the complementarity products to the parameter together.
 
+This lesson develops Primal-dual interior-point methods in optimization. It brings together The residuals, The Newton system and The step length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The residuals
 
 Three residuals measure stationarity, feasibility and complementarity. A step must reduce all three, and the complementarity residual is the one the parameter controls directly.
@@ -41,3 +43,11 @@ Primal-dual methods solve the perturbed KKT system with \(s_i\lambda_i=\mu\) in 
 ### Common mistake
 
 Driving only the primal residual to zero. The complementarity residual is the one that measures the gap, and a small primal residual alone proves nothing about optimality.
+
+## Definition
+
+A step must reduce all three, and the complementarity residual is the one the parameter controls directly.
+
+## Related concepts
+
+This lesson builds on Path-following methods and The KKT matrix and provides the foundation for The interior-point Newton system and Convergence of interior-point methods.

@@ -1,5 +1,7 @@
 # Line integrals
 
+This lesson develops Line integrals in calc3. It brings together Integrating along a path, Gradient fields and Path independence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Integrating along a path
 
 A line integral adds up a quantity along a curve rather than across an interval. Writing the path as \(x(t), y(t)\) over \(a \le t \le b\), the integral of a field \((P, Q)\) is
@@ -45,3 +47,11 @@ Compute $\int_C F\cdot dr$ for $F=(x,y)$ along the parabola $y=x^2$ from $(0,0)$
 ### Common mistake
 
 Forgetting the factor $|r'(t)|$ in a *scalar* line integral $\int_C f\,ds$. The vector integral uses $r'\,dt$, not $|r'|\,dt$.
+
+## Definition
+
+Writing the path as \(x(t), y(t)\) over \(a \le t \le b\), the integral of a field \((P, Q)\) is.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and The derivative of a parametrised curve and provides the foundation for Testing a field for a potential, Green's theorem, Work as a line integral and Scalar line integrals.

@@ -2,6 +2,8 @@
 
 Merge sort splits the array in half, sorts each half, and merges the two sorted runs. Every case costs linearithmic time and the merge is stable.
 
+This lesson develops Merge sort in discrete math. It brings together Divide and merge, The recurrence and Stability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Divide and merge
 
 The array is halved until runs have length one. A linear merge then combines two sorted runs by repeatedly taking the smaller front element.
@@ -51,3 +53,11 @@ Sort $[5,2,8,1,9,3]$ and count comparisons.
 ### Common mistake
 
 Merging without copying the remainder of the longer half drops elements whenever one side is exhausted. The merge loop must terminate with two drain loops, one per half.
+
+## Definition
+
+Every case costs linearithmic time and the merge is stable.
+
+## Related concepts
+
+This lesson builds on Dynamic programming and provides the foundation for Merge sort: merging, stability and recurrence.

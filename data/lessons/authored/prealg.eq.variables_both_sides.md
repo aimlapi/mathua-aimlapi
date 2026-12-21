@@ -37,3 +37,11 @@ Solve 5x − 3 = 2x + 9.
 ### Common mistake
 
 The same term must be removed from both sides, and the sign must change in the subtraction. In 5x − 3 = 2x + 9, subtracting 2x from the left only gives 3x − 3 on one side and leaves 2x + 9 on the other, which is no longer an equation between equal expressions. Apply the operation to both sides.
+
+## Definition
+
+The goal is a single variable term, after which the usual inverse operations finish the job.
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and provides the foundation for Equations with no solution or infinitely many solutions.

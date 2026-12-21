@@ -45,3 +45,11 @@ Expand $\frac{4}{13}$.
 ### Common mistake
 
 Choosing the nearest unit fraction instead of the largest one below the target. Taking $\frac15$ for $\frac{4}{13}$ leaves a negative remainder, and taking a smaller unit fraction than $\frac1q$ can break the numerator decrease that makes the algorithm terminate.
+
+## Definition
+
+For a fraction a over b, the first denominator is the ceiling of b over a.
+
+## Related concepts
+
+This lesson builds on Euclidean algorithm for GCD and applies them to Egyptian fractions.

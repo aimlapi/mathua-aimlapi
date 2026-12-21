@@ -41,3 +41,7 @@ The linear approximation \(C(100)+7\cdot 1\) understates the true cost by 0.01.
 ### Common mistake
 
 Marginal cost is not average cost. At \(q=100\) the average cost is \(C(100)/100=1205/100=12.05\), well above the marginal cost 7. A second error is to treat \(C'(q)\) as the exact cost of the next unit when the cost curve bends.
+
+## Related concepts
+
+This lesson builds on Applications: velocity and acceleration and provides the foundation for Elasticity of demand.

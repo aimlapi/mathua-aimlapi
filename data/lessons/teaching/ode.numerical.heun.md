@@ -43,3 +43,7 @@ $y'=-2y$, $y(0)=1$, $h=0.1$, one step.
 ### Common mistake
 
 Evaluating the corrector with the same derivative twice, which collapses the method back to Euler and silently loses the second order.
+
+## Related concepts
+
+This lesson builds on Euler's method and provides the foundation for The trapezoidal rule.

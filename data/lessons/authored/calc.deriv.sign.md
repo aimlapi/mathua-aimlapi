@@ -51,3 +51,11 @@ At \(x=0\), \(g'(0)=-1\); at \(x=3\), \(g'(3)=1\). At \(x=1\) the function has a
 ### Common mistake
 
 The sign function is not differentiable at 0, even though it is defined there and takes the value 0. A second error is to write \((x\operatorname{sgn}x)'=1\cdot\operatorname{sgn}x+x\cdot0\) and then claim the formula holds at 0; the product rule needs both factors differentiable at the point, and \(\operatorname{sgn}\) is not.
+
+## Definition
+
+The sign function is minus one for negative inputs, zero at zero and one for positive inputs.
+
+## Related concepts
+
+This lesson builds on Derivatives of piecewise functions and applies them to Derivatives of sign functions.

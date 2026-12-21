@@ -1,5 +1,6 @@
 # Partial Fraction Decomposition
 
+This lesson develops Partial fraction decomposition in precalculus. It brings together Introduction, Application to the computation of integrals and General structure of partial fraction decomposition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -400,3 +401,11 @@ Decompose $\dfrac{5x-1}{(x-1)(x+2)}$.
 ### Common mistake
 
 Solving for $A$ and $B$ from one substitution point only, or leaving the $x+2$ denominator as $(x-2)$. Each factor is covered up with its *own* root, and the sign of the root matters.
+
+## Definition
+
+Partial fraction decomposition is a method that allows rewriting a rational function as a sum of fractions, based on the idea that when the denominator can be factored into its irreducible components, the original function can be expressed as a combination of basic terms.
+
+## Related concepts
+
+This lesson builds on Factor trinomials of the form x² + bx + c and Polynomial division and provides the foundation for Partial fractions with repeated factors and Partial fractions with irreducible quadratic factors.

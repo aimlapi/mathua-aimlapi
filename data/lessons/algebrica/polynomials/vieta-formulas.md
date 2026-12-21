@@ -1,13 +1,14 @@
 # Vieta's Formulas
 
+This lesson develops Vieta's formulas in algebra. It brings together Introduction, Quadratic case and General form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
 Given a polynomial equation with assigned roots, the coefficients are not free parameters and are determined, up to a multiplicative constant, by the roots themselves. The identities that explicitly relate the roots to the coefficients are known as Vieta’s formulas. They provide one of the simplest examples of how symmetric relationships between the roots are reflected in the coefficients of a polynomial.
 
-The formulas can be stated in two equivalent ways. 
+The formulas can be stated in two equivalent ways.
 
-+ From the perspective of solving an equation, they give the sum, the product, and a hierarchy of intermediate symmetric expressions of the roots, all in terms of the coefficients. 
++ From the perspective of solving an equation, they give the sum, the product, and a hierarchy of intermediate symmetric expressions of the roots, all in terms of the coefficients.
 + From the perspective of constructing a polynomial, they describe how to assemble the coefficients once the roots are fixed.
 
 ## Quadratic case
@@ -207,3 +208,7 @@ Factor $p=a_n\prod(x-r_i)$ and compare coefficients: the coefficient of $x^{n-1}
 ### Common mistake
 
 sign errors in the sum formula, which has a minus sign, and in the product for odd degree.
+
+## Related concepts
+
+This lesson builds on Roots of a polynomial and provides the foundation for Reciprocal polynomials.

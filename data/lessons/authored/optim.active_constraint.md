@@ -118,3 +118,11 @@ At a KKT point, an inequality with a strictly positive multiplier must be active
 ### Common mistake
 
 Treating an inactive constraint as having a negative multiplier. The multiplier of an inactive constraint is zero, so a negative value means the active set was guessed wrongly.
+
+## Definition
+
+The ones with zero slack are **active**, and they are the only ones that can carry a positive multiplier.
+
+## Related concepts
+
+This lesson builds on Karush-Kuhn-Tucker conditions and provides the foundation for Logarithmic barrier method, Active-set methods and Bang-bang control.

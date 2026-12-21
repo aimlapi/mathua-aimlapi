@@ -37,3 +37,11 @@ Write 3⁴ in expanded form and evaluate.
 ### Common mistake
 
 The exponent is not a multiplier. 3⁴ is not 3 × 4 = 12, which is the single most common error with exponents; it is 81. The exponent counts how many times the base appears as a factor.
+
+## Definition
+
+Expanded form writes a power as repeated multiplication, so 2⁵ means five factors of 2.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and applies them to Writing a power in expanded form.

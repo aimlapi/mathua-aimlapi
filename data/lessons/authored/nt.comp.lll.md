@@ -2,6 +2,8 @@
 
 The LLL algorithm finds a short basis for a lattice. Short vectors turn number-theoretic problems into linear algebra.
 
+This lesson develops Lattice reduction in number theory. It brings together The goal, The approximation and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The goal
 
 A lattice is the integer span of a set of vectors. A reduced basis has short, nearly orthogonal vectors, which makes the lattice's structure visible.
@@ -45,3 +47,11 @@ Reduce the basis $(7,3),(2,5)$.
 ### Common mistake
 
 Rounding $\mu$ toward zero instead of to the nearest integer. Size reduction requires the nearest integer, and truncation can leave the vector longer than the bound allows.
+
+## Definition
+
+A lattice is the integer span of a set of vectors.
+
+## Related concepts
+
+This lesson builds on Binary quadratic forms and applies them to Lattice reduction.

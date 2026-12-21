@@ -47,3 +47,11 @@ Probabilities 0.4,0.2,0.2,0.1,0.1.
 ### Common mistake
 
 Merging the two most probable symbols builds a valid tree with a long expected length; the greedy step is the opposite one. A second mistake is forgetting that the code must be a prefix code, so a codeword that is a prefix of another cannot be decoded on the fly.
+
+## Definition
+
+The merged node's frequency is their sum, and the final tree is read as binary code words.
+
+## Related concepts
+
+This lesson builds on Greedy algorithms and exchange arguments and applies them to Huffman coding.

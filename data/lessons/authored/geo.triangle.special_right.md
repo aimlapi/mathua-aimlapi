@@ -1,5 +1,7 @@
 # The 30-60-90 triangle
 
+This lesson develops The 30-60-90 triangle in geometry. It brings together The ratio, From the hypotenuse back and Where the ratio comes from and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The ratio
 
 A right triangle with a 30 degree angle has its shortest leg opposite that angle, and the ratio of the sides is fixed:
@@ -43,3 +45,15 @@ In a 30-60-90 triangle the shorter leg is 6. Find the other two sides.
 **Answer.** Hypotenuse 12, longer leg 6√3 ≈ 10.39.
 
 **Check.** 36 + 108 = 144, satisfying the Pythagorean theorem with legs 6 and 6√3.
+
+## Definition
+
+A right triangle with a 30 degree angle has its shortest leg opposite that angle, and the ratio of the sides is fixed:.
+
+### Common mistake
+
+A common mistake when working with The 30-60-90 triangle is to skip the step "State the 30-60-90 ratio" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean theorem and provides the foundation for 45-45-90 triangles.

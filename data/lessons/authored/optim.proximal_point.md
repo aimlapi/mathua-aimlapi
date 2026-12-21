@@ -2,6 +2,8 @@
 
 A proximal step trades a little objective for a shorter move. It turns an unstable gradient step into a firmly contractive one.
 
+This lesson develops The proximal point step in optimization. It brings together Prox of a quadratic, Fixed point test and Step count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The proximal step
 
 The update minimises the objective plus half the squared distance from the current point, scaled by the step. The penalty keeps the new point near the old one.
@@ -45,3 +47,11 @@ The added term makes the subproblem strongly convex whenever \(f\) is convex, so
 ### Common mistake
 
 Reading the step as a gradient step with a damping term. Nothing is evaluated at \(x_k\) except the centre of the quadratic; the next point solves a whole optimisation problem, which is why the method is stable on non-smooth \(f\) but costs a subproblem solve per iteration.
+
+## Definition
+
+A point is optimal exactly when it equals its own proximal image.
+
+## Related concepts
+
+This lesson builds on Proximal operators and applies them to The proximal point step.

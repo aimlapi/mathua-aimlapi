@@ -1,5 +1,7 @@
 # Catalan numbers
 
+This lesson develops Catalan numbers in discrete math. It brings together Balanced parentheses, The recurrence and Where they appear and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Balanced parentheses
 
 A string of parentheses is **balanced** when every prefix has at least as many opening brackets as closing ones, and the whole string has equally many. With 3 pairs there are \(\binom{6}{3} = 20\) strings in total, and only 5 of them are balanced.
@@ -53,3 +55,11 @@ Count the Dyck paths with $n=4$.
 ### Common mistake
 
 Subtracting $\binom{2n}{n-1}$ from the wrong total, or forgetting the division by $n+1$. For $n=4$ the total 70 and the bad count 56 differ by exactly 14; dividing 70 by 5 also gives 14, and using both at once gives the wrong answer $\frac{14}{5}$.
+
+## Definition
+
+A string of parentheses is **balanced** when every prefix has at least as many opening brackets as closing ones, and the whole string has equally many.
+
+## Related concepts
+
+This lesson builds on Combinations and Recurrence relations and applies them to Catalan numbers.

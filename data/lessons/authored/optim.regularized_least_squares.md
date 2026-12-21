@@ -2,6 +2,8 @@
 
 A regulariser adds a penalty on the coefficients to a least-squares objective. The penalty trades fit against size.
 
+This lesson develops Regularised least squares in optimization. It brings together The penalty, The effect and Choosing the penalty and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The penalty
 
 A quadratic penalty adds a positive multiple of the squared norm of the coefficients. The objective stays smooth and the solution is a linear system with a shifted diagonal.
@@ -41,3 +43,11 @@ Adding \(\lambda\|x\|^2\) to the squared residual gives \((A^\top A+\lambda I)x=
 ### Common mistake
 
 Comparing penalties across differently scaled features. The penalty is not scale invariant, and standardising the columns is what makes one \(\lambda\) comparable to another.
+
+## Definition
+
+The objective stays smooth and the solution is a linear system with a shifted diagonal.
+
+## Related concepts
+
+This lesson builds on Least-squares objectives and provides the foundation for The lasso.

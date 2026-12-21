@@ -43,3 +43,11 @@ Substituting a Fourier mode $U_i^n=g^ne^{iji\theta}$ gives $g=1-2r+2r\cos\theta=
 ### Common mistake
 
 choosing $k$ from accuracy alone; a refinement of $h$ forces $k$ down by $h^2$, so halving $h$ quadruples the step count.
+
+## Definition
+
+It is simple, but its time step is tied to the square of the spacing.
+
+## Related concepts
+
+This lesson builds on The CFL condition and provides the foundation for The implicit heat scheme.

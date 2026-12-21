@@ -1,3 +1,5 @@
+This lesson develops Rational functions in algebra. It brings together What are rational functions, Properties and Limits at infinity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are rational functions
 
 Rational functions are [functions](<../functions>) in which both the numerator and the denominator are [polynomials](<../polynomials>), typically of degrees \(n\) and \(m\). They are usually written in the form
@@ -50,12 +52,12 @@ To understand how a rational function behaves for very large values of \(x\), it
 
 If \(n < m\), the denominator dominates and the limit is: \[\lim_{x \to \pm\infty} R(x) = 0 \]
 
-If \(n = m\), the highest–degree terms balance. The limit becomes the ratio of the leading coefficients:  
+If \(n = m\), the highest–degree terms balance. The limit becomes the ratio of the leading coefficients:
 \[\lim_{x \to \pm\infty} R(x) = \frac{a_n}{b_m} \]
 
 If \(n = m + 1\), the function behaves like a line for large \(|x|\), giving rise to an oblique asymptote. Although the limit does not exist as a finite number, the difference: \[R(x) - (ax + b) \] tends to zero for a suitable line \(ax + b\).
 
-If \(n > m + 1\), the numerator grows too fast, and the function diverges, depending on the signs of the leading terms:  
+If \(n > m + 1\), the numerator grows too fast, and the function diverges, depending on the signs of the leading terms:
 \[\lim_{x \to \pm\infty} R(x) = \pm\infty \]
 
 ##### These cases offer a structured way to predict the long-range behaviour of any rational function simply by looking at the degrees of the polynomials involved, without the need for detailed algebraic manipulation.
@@ -65,7 +67,7 @@ If \(n > m + 1\), the numerator grows too fast, and the function diverges, depen
 When analysing a rational function the most delicate situations arise at the values of \(x\) for which the denominator vanishes. Around these points the behaviour of the function can change drastically, and understanding what happens requires distinguishing two fundamentally different cases. In the first case, the denominator becomes zero at a point \(x_0\) while the numerator remains nonzero. This corresponds to the situation: \[Q(x_0) = 0 \qquad P(x_0) \neq 0 \] Near \(x_0\), the expression looks like: \[\frac{P(x_0)}{0} \] which indicates that the function grows without bound as \(x\) approaches that value. What emerges is a true vertical asymptote, and the limit takes the form: \[\lim_{x \to x_0^\pm} R(x) = \pm\infty \] with the sign determined by how the denominator changes on either side of \(x_0\).
 
 
-A different situation occurs when both numerator and denominator become zero at the same point which produces the indeterminate form  
+A different situation occurs when both numerator and denominator become zero at the same point which produces the indeterminate form
 \[\frac{0}{0} \] In this scenario, the value of the limit cannot be inferred directly from the polynomials evaluated at \(x_0\). The function might simplify to something well-behaved, it might diverge, or it might lead to a finite limit after suitable manipulation. To uncover what truly happens, one usually proceeds by factoring both numerator and denominator to cancel any common factors, or by applying [L’Hôpital’s rule](<../hopital-rule/>) when its conditions are satisfied.
 
 ## Asymptotes
@@ -112,3 +114,11 @@ Division by zero is undefined, so the zeros of $q$ are excluded. Near a simple z
 ### Common mistake
 
 cancelling a factor that is also a zero of the numerator and calling it an asymptote; that is a hole.
+
+## Definition
+
+Rational functions are [functions](<../functions>) in which both the numerator and the denominator are [polynomials](<../polynomials>), typically of degrees \(n\) and \(m\).
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and provides the foundation for Asymptotes of rational functions.

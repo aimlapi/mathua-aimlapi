@@ -45,3 +45,11 @@ ADMM splits \(\min f(x) + g(z)\) subject to \(Ax + Bz = c\) into three steps: mi
 ### Common mistake
 
 Treating the \(z\)-update as a plain least-squares step when \(g\) is non-smooth. The proximal term \(\tfrac{\rho}{2}\|z - (x+u)\|^2\) plus \(g\) is a proximal operator, and for the 1-norm it is the soft-threshold, not the average.
+
+## Definition
+
+Each update is a simpler problem than the joint one.
+
+## Related concepts
+
+This lesson builds on ADMM and applies them to The alternating direction step.

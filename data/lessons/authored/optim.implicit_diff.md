@@ -47,3 +47,11 @@ The inverse exists when the fixed-point iteration is a contraction, since the sp
 ### Common mistake
 
 Backpropagating through a truncated iteration and treating the last iterate as the fixed point. That computes the gradient of the truncated map, which differs from the true implicit gradient by a term that decays only as fast as the iteration converges.
+
+## Definition
+
+That system is built from the same Jacobian the solver already factorises.
+
+## Related concepts
+
+This lesson builds on Karush-Kuhn-Tucker conditions and The interior-point Newton system and provides the foundation for Bilevel programs, Meta-gradients, Hyperparameter gradients and Differentiable layers.

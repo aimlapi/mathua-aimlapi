@@ -22,3 +22,11 @@ Invert the divisor, not the dividend. For \(\frac{3}{4} \div \frac{2}{5}\) the c
 \(\frac{3}{4} \times \frac{5}{2} = \frac{15}{8}\). Inverting the dividend instead gives
 \(\frac{4}{3} \times \frac{2}{5} = \frac{8}{15}\), which is the reciprocal of the answer rather
 than the answer.
+
+## Definition
+
+Dividing by a fraction is the same as multiplying by its reciprocal.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Checking division with the reciprocal.

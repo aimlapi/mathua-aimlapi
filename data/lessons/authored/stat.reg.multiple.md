@@ -75,3 +75,15 @@ Each coefficient is a partial effect because the other columns are held fixed in
 The adjusted $R^2$ compares unbiased variance estimates rather than raw sums of squares:
 
 $$R^2_{\text{adj}} = 1 - \frac{SSE/(n-k-1)}{SST/(n-1)} = 1 - (1-R^2)\frac{n-1}{n-k-1}.$$
+
+## Definition
+
+Each predictor has its own coefficient, and the coefficient describes the change in the predicted response when that predictor rises by one unit while the others are held fixed.
+
+### Common mistake
+
+A common mistake when working with Multiple regression is to skip the step "Write the multiple regression equation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line and provides the foundation for Information criteria for model selection, Quantile regression, Missing-data mechanisms and imputation and Polynomial regression models.

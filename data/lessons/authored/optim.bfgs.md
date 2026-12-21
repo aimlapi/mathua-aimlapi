@@ -41,3 +41,11 @@ BFGS chooses the symmetric update that satisfies the secant equation \(Bs=y\) an
 ### Common mistake
 
 Applying the update with a near-zero \(y^\top s\). The denominator is the curvature along the step, and when it vanishes or is negative the update is skipped or damped.
+
+## Definition
+
+The update is a rank-two correction that keeps the approximation symmetric and positive definite when the curvature condition holds.
+
+## Related concepts
+
+This lesson builds on A gradient descent step, The Hessian matrix, Newton's method for minimization and Conjugate directions and provides the foundation for Limited-memory quasi-Newton.

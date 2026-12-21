@@ -39,3 +39,11 @@ Show $f(x) = x/2 + 1$ on $\mathbb{R}$ has exactly one fixed point.
 ### Counterexample
 
 The strict inequality $q < 1$ cannot be relaxed to $q \le 1$. The map $f(x) = x + 1$ is nonexpansive with $q = 1$ and has no fixed point at all, while $f(x) = x$ has every point fixed. Both are isometries, and both show that the contraction constant must be bounded away from 1.
+
+### Common mistake
+
+A common mistake when working with The contraction mapping principle is to skip the step "Shrink all distances by a factor below one" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Completeness and applies them to The contraction mapping principle.

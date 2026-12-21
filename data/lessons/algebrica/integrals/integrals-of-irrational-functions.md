@@ -1,3 +1,5 @@
+This lesson develops Integrals of irrational functions in calc2. It brings together Radicals of linear fractional expressions, The square root of a quadratic trinomial and The Euler substitutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Integrals of irrational functions, where the variable appears under a radical sign, can be rather laborious if one does not know the techniques needed to evaluate them comfortably. As a rule, our aim is to reduce the initial integral to a form free of radicals and to turn the problem into an integral of a rational function, whose evaluation is far simpler.
@@ -140,7 +142,7 @@ $$x=\frac{t^2-c}{2\sqrt at+b}$$
 
 Differentiating the quotient gives the differential, and carrying the expression of $x$ back into the substitution gives the radical:
 
-$$dx=\frac{2\big(\sqrt at^2+bt+\sqrt ac\big)}{(2\sqrt at+b)^2} 
+$$dx=\frac{2\big(\sqrt at^2+bt+\sqrt ac\big)}{(2\sqrt at+b)^2}
 \ dt$$
 
 $$\sqrt{ax^2+bx+c}=\frac{\sqrt at^2+bt+\sqrt ac}{2\sqrt at+b}$$
@@ -329,3 +331,11 @@ $$x=\frac{t^n-b}{a},\qquad dx=\frac{n}{a}t^{n-1}\,dt,$$
 and every occurrence of the radical becomes $t$, while every occurrence of $x$ becomes a polynomial in $t$. The integrand is therefore a rational function of $t$, which partial fractions can integrate. When several roots of the same binomial appear, the exponent $m$ is chosen as the least common multiple of the indices, so each root becomes an integer power of $t$.
 
 For a quadratic radicand, completing the square reduces $\sqrt{ax^2+bx+c}$ to one of $\sqrt{u^2\pm a^2}$ or $\sqrt{a^2-u^2}$. The first two are handled by $u=a\sinh v$ or $u=a\tan v$, and the third by $u=a\sin v$. The trigonometric or hyperbolic substitution turns the surd into a rational expression in sine, cosine or hyperbolic functions, which is the same rationalisation strategy in a different coordinate. A general rational function of $x$ and a quadratic surd can also be treated by an Euler substitution, which solves for $x$ rationally in a parameter.
+
+### Common mistake
+
+A common mistake when working with Integrals of irrational functions is to skip the step "Set t^n=(ax+b)/(cx+d) and solve x=(b-dt^n)/(ct^n-a)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on U-substitution and provides the foundation for Rationalizing substitutions.

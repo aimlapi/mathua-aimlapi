@@ -42,3 +42,7 @@ For $y''-\frac{2}{x}y'+\frac{2}{x^2}y=0$ on $x>0$, take $y_1=x$.
 ### Common mistake
 
 Using $y_1^2$ in the denominator but omitting the exponential factor. Both are needed; the exponential is what makes the combination a total derivative.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and U-substitution and applies them to Reduction of order.

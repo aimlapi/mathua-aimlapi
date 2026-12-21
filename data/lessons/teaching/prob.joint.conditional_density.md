@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Conditional densities in probability theory. It brings together Conditioning on a continuous value, A conditional mean and Independence through densities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conditioning on a continuous value
 
 For jointly continuous variables, the conditional density of $X$ given $Y=y$ is
@@ -55,3 +57,7 @@ Differentiating in \(x\) gives the stated density. Setting \(x\to\infty\) shows 
 ### Common mistake
 
 The denominator is the marginal density of \(Y\), not the joint density and not the marginal of \(X\). Dividing by \(f_{X,Y}(x,y)\) gives a function of two variables that does not integrate to one in \(x\), and dividing by \(f_X(x)\) gives the conditional density of the wrong variable.
+
+## Related concepts
+
+This lesson builds on Joint densities and Conditional expectation and applies them to Conditional densities.

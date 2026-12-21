@@ -2,6 +2,8 @@
 
 A disjoint-set structure maintains a partition of vertices under union operations. Union by size keeps the trees shallow and find returns a representative.
 
+This lesson develops Disjoint-set union in graph theory. It brings together Union by size, Roots and Component size and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Union by size
 
 Each set starts as a singleton with size 1. A union attaches the smaller root under the larger root. The size of the new root is the sum of the two sizes. This keeps the depth logarithmic.
@@ -39,3 +41,11 @@ Union by rank keeps every tree of height at most $\\log n$, so a find costs $O(\
 ### Common mistake
 
 linking without rank, which can create a chain of length $n$ and degrade finds to linear time.
+
+## Definition
+
+The size of the new root is the sum of the two sizes.
+
+## Related concepts
+
+This lesson builds on Vertex and edge connectivity and provides the foundation for Union-find with ranking and path compression.

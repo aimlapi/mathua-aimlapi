@@ -37,3 +37,11 @@ Expand the objective around the current point: \(f(x-\eta g)=f(x)-\eta g^\top g+
 ### Common mistake
 
 Forgetting that the step is measured in the units of the variable, not of the objective. Doubling the step is not doubling the decrease; past the curvature scale the objective rises.
+
+## Definition
+
+Gradient descent moves a point against the gradient by an amount called the step size.
+
+## Related concepts
+
+This lesson builds on First-order optimality and provides the foundation for Step size and convergence, The BFGS update, Coordinate descent and Conjugate directions.

@@ -2,6 +2,8 @@
 
 A Dirichlet series encodes an arithmetic function as a sum over the positive integers. Multiplication of series becomes Dirichlet convolution of the coefficients.
 
+This lesson develops Dirichlet series of arithmetic functions in number theory. It brings together Definition, Products and convolution and Coefficients of powers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For a sequence a(n), the Dirichlet series is the sum of a(n) n^{-s}. It converges in a right half-plane, and its abscissa of convergence depends on how fast a(n) grows.
@@ -46,3 +48,7 @@ Multiplying coefficients pointwise, $c_n=a_nb_n$, instead of convolving: the pro
 **Answer.** The partial sum is 1.9897 against $\zeta(2)^2=(1.6449)^2=2.7058$; convergence is slow because $d(n)$ grows.
 
 **Check.** Convolving the two coefficient lists directly: $(a*a)(4)=a_1a_4+a_2a_3+a_4a_1=1+1+1=3=d(4)$, which is the identity the theorem predicts.
+
+## Related concepts
+
+This lesson builds on Arithmetic functions and Dirichlet convolution and provides the foundation for The Euler product.

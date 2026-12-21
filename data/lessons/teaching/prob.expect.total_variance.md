@@ -41,3 +41,7 @@ A die is rolled and $y$ coins are tossed. Find $\mathrm{Var}(X)$ for the number 
 ### Common mistake
 
 adding $\mathrm{Var}(X\mid Y)$ as a number. It is a random variable, and only its expectation enters the identity.
+
+## Related concepts
+
+This lesson builds on The law of total expectation and Variance by the second moment and applies them to The law of total variance.

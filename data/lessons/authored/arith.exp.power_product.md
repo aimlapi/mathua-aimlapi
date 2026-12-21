@@ -39,3 +39,11 @@ Try another value, such as \(x = 2\). The original is \(8^3 = 512\), and the sim
 ### Common mistake
 
 Multiplying the exponents instead of adding them, so \(2^3 \times 2^4\) becomes \(2^{12}\).
+
+## Definition
+
+The rule is often written \((ab)^n = a^n b^n\).
+
+## Related concepts
+
+This lesson builds on Power of a power rule: (x^a)^b and Times tables 1 to 12 and applies them to Power of a product.

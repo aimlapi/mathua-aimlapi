@@ -2,6 +2,8 @@
 
 RSA builds a trapdoor from multiplication of two large primes. Publishing the product hides the factorisation, and the totient supplies the inverse exponent.
 
+This lesson develops RSA key generation in number theory. It brings together The modulus, The totient and The private exponent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The modulus
 
 Choose distinct primes p and q and publish their product n. The modulus is public, and its factorisation is the secret.
@@ -50,3 +52,11 @@ Choose $p=11$, $q=17$, and encrypt $m=9$.
 ### Common mistake
 
 Publishing a modulus that is too small, or reusing the same $n$ for many users. Factoring 187 takes two divisions, and once $p,q$ are known, $\varphi(n)$ and then $d$ follow immediately. A second classic error is a tiny $e$ with no padding, which allows a plaintext to be recovered by taking an integer $e$-th root.
+
+## Definition
+
+The modulus is public, and its factorisation is the secret.
+
+## Related concepts
+
+This lesson builds on Introduction to RSA cryptography and Euler's totient function and applies them to RSA key generation.

@@ -43,3 +43,11 @@ Reflexivity: $a=1\cdot a$. Antisymmetry: if $a\mid b$ and $b\mid a$ then $b=ma$ 
 ### Common mistake
 
 Assuming a Hasse diagram's edges are all the comparable pairs; comparability is the transitive closure.
+
+## Definition
+
+A **partial order** is a relation that is reflexive, antisymmetric and transitive.
+
+## Related concepts
+
+This lesson builds on Relations, functions and partitions and provides the foundation for Closures of relations.

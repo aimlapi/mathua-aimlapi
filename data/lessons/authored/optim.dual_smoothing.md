@@ -47,3 +47,11 @@ for \(m\) terms, because the largest exponential dominates and the remaining \(m
 ### Common mistake
 
 Choosing \(\mu\) far below the accuracy the outer method can use. Below that scale the smoothed problem is numerically indistinguishable from the maximum, and the gradient differences that the method relies on are lost to rounding.
+
+## Definition
+
+A dual problem is often nonsmooth because a maximum over discrete alternatives creates a kink.
+
+## Related concepts
+
+This lesson builds on Nonsmooth optimality and provides the foundation for Choosing a smoothing parameter.

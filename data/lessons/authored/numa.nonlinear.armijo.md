@@ -41,3 +41,11 @@ With $c$ small the bound $f(x)+c\alpha\nabla f^{\mathsf T}d$ is close to $f(x)$,
 ### Common mistake
 
 choosing $c=1$ and then wondering why the line search never terminates on a curved function; exact linear decrease is only attained in the limit.
+
+## Definition
+
+It rules out steps that are too long to help and too short to make progress.
+
+## Related concepts
+
+This lesson builds on Line search and applies them to Armijo sufficient decrease.

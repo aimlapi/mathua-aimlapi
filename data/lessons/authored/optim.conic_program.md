@@ -2,6 +2,8 @@
 
 A conic program minimises a linear function over the intersection of an affine set and a convex cone. Linear, quadratic and semidefinite programs are conic programs.
 
+This lesson develops Conic programs in optimization. It brings together The standard form, The dual cone and Self-dual cones and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The standard form
 
 The primal minimises c transposed x subject to Ax equal to b and x in a closed convex cone. The cone replaces the nonnegative orthant of linear programming.
@@ -41,3 +43,11 @@ A conic program minimises a linear function over the intersection of an affine s
 ### Common mistake
 
 Assuming every convex problem is conic. A nonlinear convex objective is not linear in the variables, and it needs a lift, such as the epigraph variable in a second-order cone reformulation.
+
+## Definition
+
+Linear, quadratic and semidefinite programs are conic programs.
+
+## Related concepts
+
+This lesson builds on Karush-Kuhn-Tucker conditions and Convex sets and provides the foundation for Second-order cone programs, Semidefinite programs and Duality over cones.

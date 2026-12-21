@@ -50,3 +50,7 @@ which is the stated formula. The extra factor \(1/x'\) is exactly what a direct 
 ### Common mistake
 
 The common failure is to report \(y''(t)/x''(t)\) as \(d^2y/dx^2\). That is not a derivative with respect to \(x\) at all, and it is undefined when \(x''=0\) even though the curve is perfectly smooth. A second failure is to forget the \(1/x'(t)\) factor after differentiating \(y'/x'\) in \(t\), which understates or overstates the curvature by that factor.
+
+## Related concepts
+
+This lesson builds on The derivative of a parametrised curve and Chain rule and applies them to The second derivative of a parametric curve.

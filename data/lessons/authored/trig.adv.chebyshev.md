@@ -2,6 +2,8 @@
 
 Chebyshev polynomials encode the multiple-angle formulas as a recurrence. They turn trigonometric identities into polynomial values and coefficients.
 
+This lesson develops Chebyshev polynomials of the first kind in trigonometry. It brings together The recurrence, Values at special points and The leading coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The recurrence
 
 The first two Chebyshev polynomials are T zero equal to one and T one equal to x. The recurrence T sub n plus one equals two x T sub n minus T sub n minus one generates every later polynomial.
@@ -43,3 +45,15 @@ Compute $T_3$ and its zeros.
 ### Counterexample
 
 The identity $T_n(\cos\theta) = \cos n\theta$ holds only for arguments in $[-1,1]$ as real cosines, and extending it blindly outside gives hyperbolic growth. At $x = 2$ the polynomial satisfies $T_3(2) = 32 - 6 = 26$, while $\cos(3\arccos 2)$ involves a complex angle. The polynomial is defined everywhere, but the trigonometric interpretation is local.
+
+## Definition
+
+The first two Chebyshev polynomials are T zero equal to one and T one equal to x.
+
+### Common mistake
+
+A common mistake when working with Chebyshev polynomials of the first kind is to skip the step "State the relation for chebyshev polynomials of the first kind" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The double-angle formula and Triple-angle formulas and provides the foundation for Chebyshev polynomials of the second kind.

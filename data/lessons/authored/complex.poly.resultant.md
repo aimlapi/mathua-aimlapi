@@ -2,6 +2,8 @@
 
 The resultant of two polynomials vanishes exactly when they share a root, and for linear factors it is a product of differences.
 
+This lesson develops Resultants of split polynomials in complex numbers. It brings together Definition, Linear factors and Common roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For monic polynomials with roots \(a_{i}\) and \(b_{j}\), the resultant is \(\prod_{i,j}(a_{i}-b_{j})\).
@@ -45,3 +47,7 @@ Decide whether $f(z) = z^2 - 3z + 2$ and $g(z) = z^2 - 4z + 4$ share a root.
 ### Common mistake
 
 Concluding that a non-zero resultant means the polynomials are coprime as integers, or that a zero resultant means they are equal. Zero means a common factor exists; distinct quadratics can share exactly one root, as here.
+
+## Related concepts
+
+This lesson builds on Products of roots and applies them to Resultants of split polynomials.

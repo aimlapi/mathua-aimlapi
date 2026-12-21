@@ -2,6 +2,8 @@
 
 Deflation removes an eigenpair that has already been found so the iteration can target the next one. Each deflation lowers the effective dimension by one.
 
+This lesson develops Deflation in numerical analysis. It brings together Symmetric deflation, Nonsymmetric deflation and Use in practice and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Symmetric deflation
 
 For symmetric \(A\), replacing \(A\) by \(A-\lambda vv^{T}\) leaves every other eigenpair untouched when \(v\) is a unit eigenvector. The found eigenvalue becomes zero.
@@ -41,3 +43,11 @@ Apply $A_1$ to $v_1$: $Av_1-\lambda_1v_1(w^{\mathsf T}v_1)/(w^{\mathsf T}v_1)=\l
 ### Common mistake
 
 using $w=v_1$ without checking orthogonality to the other eigenvectors, which perturbs the eigenvalues that should have been preserved.
+
+## Definition
+
+For symmetric \(A\), replacing \(A\) by \(A-\lambda vv^{T}\) leaves every other eigenpair untouched when \(v\) is a unit eigenvector.
+
+## Related concepts
+
+This lesson builds on The power method and applies them to Deflation.

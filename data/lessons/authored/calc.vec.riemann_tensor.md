@@ -2,6 +2,8 @@
 
 The Riemann tensor measures the failure of second covariant derivatives to commute.
 
+This lesson develops The Riemann curvature tensor in calc3. It brings together The commutator of covariant derivatives, The tensor in components and A worked plane and sphere and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The commutator of covariant derivatives
 
 Two covariant derivatives in opposite orders differ by a term involving the tensor.
@@ -62,3 +64,11 @@ $\int K\,dS=\int\sin\theta\,d\theta\,d\phi=4\pi=2\pi\chi(S^2)$. Both agree.
 Assuming that because every Christoffel symbol can be killed at a point (normal coordinates) the
 curvature must vanish. The symbols can be killed at a point, but their derivatives cannot, and the
 curvature is built from those derivatives.
+
+## Definition
+
+The difference is linear in the field and in the directions, so it is a tensor.
+
+## Related concepts
+
+This lesson builds on Covariant derivatives and provides the foundation for Connection forms and curvature.

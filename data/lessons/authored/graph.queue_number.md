@@ -2,6 +2,8 @@
 
 A queue layout places vertices on a line and puts edges in queues so that no two edges of a queue nest.
 
+This lesson develops The queue number in graph theory. It brings together The definition, Nesting versus crossing and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Vertices lie on a line and each edge is assigned to a queue. Two edges in the same queue may not nest, meaning their endpoints cannot alternate along the line. The queue number is the least number of queues.
@@ -41,3 +43,7 @@ In a queue, edges may only be pairwise crossing, never nesting, so a set of $n/2
 ### Common mistake
 
 Allowing nested edges in one queue, which is exactly what a stack (page) layout permits and a queue layout forbids.
+
+## Related concepts
+
+This lesson builds on Book embeddings and applies them to The queue number.

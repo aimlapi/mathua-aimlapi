@@ -45,3 +45,7 @@ Take $p=11$ and $a=9$.
 ### Common mistake
 
 Using the formula when $p\equiv 1\pmod 4$: there $(p+1)/4$ is not an integer and the identity $a^{(p+1)/2}=a$ fails. For $p=13$ and $a=3$, $(p+1)/4=3.5$.
+
+## Related concepts
+
+This lesson builds on Quadratic residues and provides the foundation for Hensel's lemma.

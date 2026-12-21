@@ -2,6 +2,8 @@
 
 A Hall subgroup has order coprime to its index. Hall's theorem says finite solvable groups contain a Hall subgroup for every set of prime divisors.
 
+This lesson develops Hall subgroups in abstract algebra. It brings together Definition, Existence and Counting and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For a set of primes, a Hall subgroup has order built from those primes and index built from the remaining primes.
@@ -45,3 +47,11 @@ Find a Hall $\{2,3\}$-subgroup of $S_4$.
 ### Counterexample
 
 Hall subgroups need not exist outside solvable groups, which is why solvability is the hypothesis. In $A_5$, of order 60, take $\pi = \{3,5\}$; a Hall $\pi$-subgroup would have order 15. But a group of order 15 is cyclic, and $A_5$ has no element of order 15, so no such subgroup exists. Simplicity of $A_5$ is the obstruction, and the theorem genuinely requires solvability.
+
+### Common mistake
+
+A common mistake when working with Hall subgroups is to skip the step "Split the primes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sylow theorems and applies them to Hall subgroups.

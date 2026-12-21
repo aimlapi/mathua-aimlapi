@@ -2,6 +2,8 @@
 
 Ptolemy's theorem relates the diagonals and sides of a cyclic quadrilateral.
 
+This lesson develops Ptolemy's theorem in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Ptolemy's theorem relates the diagonals and sides of a cyclic quadrilateral. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ A cyclic quadrilateral has sides $3, 4, 5, 6$ in order and one diagonal 7. Find 
 ### Counterexample
 
 The equality fails for a non-cyclic quadrilateral, so it is a genuine characterisation. A rectangle satisfies it: with sides $p, q$ both diagonals are $\sqrt{p^2+q^2}$, and the product is $p^2+q^2$, matching $pq + pq$ only when $p = q$. Wait, for a rectangle the opposite sides are $p,q,p,q$, giving $p\cdot p + q\cdot q = p^2 + q^2$, exactly the diagonal product. A rhombus with unequal diagonals fails it, being non-cyclic unless it is a square.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Ptolemy's theorem is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of cosines and Sum and difference formulas and provides the foundation for Brahmagupta's formula.

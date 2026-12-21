@@ -25,3 +25,11 @@ The partial sum $C_N=\sum_{n=0}^Nc_n$ collects every product $a_kb_j$ with $k+j\
 $$\sum_{n=0}^\infty c_n=\sum_{k,j\ge0}a_kb_j=\left(\sum_{k=0}^\infty a_k\right)\left(\sum_{j=0}^\infty b_j\right).$$
 
 The product therefore converges to the product of the sums. Absolute convergence is what licenses the rearrangement; with conditional convergence the product may fail to converge, or may converge to a different value. Mertens' theorem weakens the hypothesis: if one series converges absolutely and the other converges, the Cauchy product still converges to the product of the sums. The binomial theorem for $\sum\binom nk a^kb^{n-k}$ is the model case, with both factors equal to the geometric series.
+
+### Common mistake
+
+A common mistake when working with The Cauchy product is to skip the step "Pair terms whose indices add to n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Absolute and conditional convergence and applies them to The Cauchy product.

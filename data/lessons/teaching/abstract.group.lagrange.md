@@ -49,3 +49,11 @@ Determine the possible orders of subgroups of a group of order 21.
 ### Counterexample
 
 The converse of Lagrange fails, so divisibility does not guarantee a subgroup. The group $A_4$ has order 12, and 6 divides 12, yet $A_4$ has no subgroup of order 6: such a subgroup would have index 2, hence be normal, and would contain all eight 3-cycles together with the identity, which already exceeds 6 elements. Lagrange's theorem restricts orders; it does not realise them.
+
+### Common mistake
+
+A common mistake when working with Lagrange's theorem is to skip the step "List the three cosets" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Order of a group and its elements and Subgroups and cosets and provides the foundation for Sylow theorems and Cauchy's theorem for groups.

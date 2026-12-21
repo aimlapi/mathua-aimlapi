@@ -67,3 +67,15 @@ Let $E$ be the Möbius band and $p : E \to S^1$ the projection that collapses ea
 ### Counterexample
 
 A surjective submersion with all fibres diffeomorphic need not be a bundle. The map $p : \mathbb{R} \to \mathbb{R}$, $p(x) = x^2$, is smooth and surjective onto $[0,\infty)$ if restricted there, and its fibres are two points for $y > 0$ and one point for $y = 0$. The fibre type jumps, so no local product structure holds at 0: $p^{-1}((-1,1)) \cap p^{-1}([0,1))$ is a neighbourhood of 0 that is not homeomorphic to a product of an interval with two points.
+
+## Definition
+
+A fiber bundle is a space that looks locally like a product but may twist globally.
+
+### Common mistake
+
+A common mistake when working with Fiber bundles is to skip the step "State the local product condition over U" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Topological manifolds and Covering spaces and applies them to Fiber bundles.

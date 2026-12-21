@@ -2,6 +2,8 @@
 
 A reliability function is the probability that a component performs its function for a stated period under stated conditions.
 
+This lesson develops Reliability functions in probability theory. It brings together Definition, Bath tub curve and Design and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Reliability at time \(t\) is the survival probability, so the two notions coincide for non-repairable components.
@@ -61,3 +63,7 @@ and \(1-0.028=0.972\). The exact value lies inside the path-set bounds, as the t
 ### Common mistake
 
 The series and parallel formulas do not cover every system. A bridge network with five components is neither a series nor a parallel arrangement, and its reliability must be computed from its path sets or by conditioning on a component. Applying a series formula to a bridge underestimates reliability.
+
+## Related concepts
+
+This lesson builds on Survival functions and provides the foundation for Mean time between failures and Series systems.

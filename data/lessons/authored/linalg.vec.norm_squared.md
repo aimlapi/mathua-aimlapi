@@ -1,5 +1,7 @@
 # The norm of a vector
 
+This lesson develops The norm of a vector in linear algebra. It brings together The squared length, Why squared and In any dimension and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The squared length
 
 The length of a vector is the square root of the sum of its squared components, and its square is that sum:
@@ -47,3 +49,11 @@ Compute the length of $v=(3,-1,2)$.
 ### Common mistake
 
 Using $\sum|v_i|$ instead of the square root of the sum of squares; for this vector that would give 6, which does not satisfy the parallelogram law.
+
+## Definition
+
+The length of a vector is the square root of the sum of its squared components, and its square is that sum:.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and provides the foundation for The condition number and Matrix norms.

@@ -1,5 +1,7 @@
 # Arc length of a parametrised curve
 
+This lesson develops Arc length of a parametrised curve in calc3. It brings together The speed integral, Straight parametrisations and Why the formula works and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The speed integral
 
 Moving along a parametrised curve, the distance covered in a short time is the speed times the time, so the length of the path is the integral of the speed:
@@ -46,3 +48,11 @@ Find the length of one turn of the helix $r(t) = (\cos t,\ \sin t,\ t)$ for $0 \
 ### Common mistake
 
 Integrating $|r(t)|$ instead of $|r'(t)|$. The first is the distance from the origin, which has nothing to do with how far the curve travels.
+
+## Definition
+
+Moving along a parametrised curve, the distance covered in a short time is the speed times the time, so the length of the path is the integral of the speed:.
+
+## Related concepts
+
+This lesson builds on The derivative of a parametrised curve and Arc length of a curve and provides the foundation for The Euler-Lagrange equation.

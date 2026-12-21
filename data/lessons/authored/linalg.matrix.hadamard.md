@@ -2,6 +2,8 @@
 
 The Hadamard product multiplies matrices entry by entry. It is not the usual matrix product and it does not mix rows and columns.
 
+This lesson develops Hadamard products in linear algebra. It brings together Entrywise product, Trace and Sum of entries and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Entrywise product
 
 The Hadamard product of A and B has entry A sub i j times B sub i j. The matrices must have the same shape. Each output entry depends only on the two entries in the same position.
@@ -45,3 +47,11 @@ Compare $A=\begin{pmatrix}1&1\\1&-1\end{pmatrix}$ and $B=\begin{pmatrix}1&1\\1&1
 ### Common mistake
 
 Using row sums instead of row norms, or claiming equality for any matrix with determinant of the predicted size.
+
+## Definition
+
+It is not the usual matrix product and it does not mix rows and columns.
+
+## Related concepts
+
+This lesson builds on Matrix addition and scalar multiplication and applies them to Hadamard products.

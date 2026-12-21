@@ -53,3 +53,7 @@ For $n>1$ with $r$ distinct primes, the nonzero terms come from divisors built f
 ### Common mistake
 
 Setting $\mu$ to zero only for perfect squares rather than every number divisible by a square. Here $\mu(12)=0$ because $4\mid12$, even though 12 is not a square.
+
+## Related concepts
+
+This lesson builds on Euler's totient function and provides the foundation for Prime number theorem, Arithmetic functions and Dirichlet convolution and Mertens theorems.

@@ -2,6 +2,8 @@
 
 **Monotone function:** an increasing or decreasing function on an interval; its discontinuities, if any, are jumps, and there are at most countably many of them.
 
+This lesson develops Monotone functions in real analysis. It brings together One-sided limits exist, Countably many jumps and Integrability and the left limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One-sided limits exist
 
 A monotone function on an interval has both one-sided limits at every interior point, and they exist as finite numbers or as extended values. An increasing function has a left limit equal to the supremum of the values on the left and a right limit equal to the infimum of the values on the right, and the left limit never exceeds the value, which never exceeds the right limit. This is why a monotone function can fail to be continuous only by jumping over a gap, never by oscillating or by escaping without order.
@@ -39,3 +41,11 @@ Count the discontinuities of the floor function on $[0,5]$.
 ### Counterexample
 
 Without monotonicity the count can be uncountable. The indicator of the rationals is discontinuous at every point of $\mathbb{R}$, so the discontinuity set has cardinality continuum. Monotonicity is what forces the jumps to be ordered and therefore separable by rationals.
+
+### Common mistake
+
+A common mistake when working with Monotone functions is to skip the step "Take a monotone function increasing" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Monotone convergence and applies them to Monotone functions.

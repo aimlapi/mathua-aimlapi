@@ -45,3 +45,11 @@ The area of a trapezoid is A = (b₁ + b₂)h/2. Find A for b₁ = 6, b₂ = 10 
 ### Common mistake
 
 The division by 2 applies to the whole product, not to the height alone. Computing (b₁ + b₂)(h/2) is correct, but writing (b₁ + b₂)h/2 as (b₁ + b₂)/2 × h² or dividing only h gives a wrong area. Keep the fraction over the complete numerator.
+
+## Definition
+
+A formula is an equation relating several quantities, and evaluating it means substituting the known values and computing in the correct order.
+
+## Related concepts
+
+This lesson builds on Evaluate expression at given value of x and Distributive property and provides the foundation for Solving a formula for a variable.

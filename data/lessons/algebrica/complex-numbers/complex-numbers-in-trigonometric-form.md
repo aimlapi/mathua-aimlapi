@@ -1,5 +1,6 @@
 # Complex Numbers in Trigonometric Form
 
+This lesson develops Polar form of complex numbers in complex numbers. It brings together Definition, Operations and Modulus and argument and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -147,3 +148,7 @@ Multiply $z_1=1+i$ and $z_2=\sqrt3-i$.
 ### Common mistake
 
 Adding moduli or multiplying arguments are the two standard slips. Arguments add and moduli multiply; so $i\cdot i=-1$ has modulus $1\cdot1=1$ and argument $\pi/2+\pi/2=\pi$, giving $-1$, not 1. Arguments are also only defined modulo $2\pi$, so saying $\arg(z_1z_2)$ "equals" the sum is imprecise until a branch is chosen.
+
+## Related concepts
+
+This lesson builds on Divide complex numbers and Unit circle: sine and cosine of standard angles and provides the foundation for De Moivre's theorem, Exponential form of complex numbers (Euler's formula), Cauchy-Riemann equations and Riemann sphere and stereographic projection.

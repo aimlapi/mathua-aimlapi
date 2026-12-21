@@ -44,3 +44,7 @@ Show $C_4$ is 2-choosable on the lists $L_1=\{1,2\}$, $L_2=\{2,3\}$, $L_3=\{1,3\
 ### Common mistake
 
 Treating list colouring as ordinary colouring with per-vertex relabelling, which ignores that the lists differ globally.
+
+## Related concepts
+
+This lesson builds on Graph coloring and chromatic number and provides the foundation for Choosability.

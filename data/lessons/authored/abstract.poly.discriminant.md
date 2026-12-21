@@ -43,3 +43,15 @@ Compute the discriminant of $x^2 + bx + c$.
 ### Counterexample
 
 A vanishing discriminant signals a repeated root over the algebraic closure, not necessarily over the ground field. Over $\mathbb{F}_2$ the polynomial $x^2 + x + 1$ has discriminant $1 - 4 = -3 \equiv 1$, nonzero, so it is separable; but $x^2 + 1$ over $\mathbb{F}_2$ equals $(x+1)^2$, with discriminant $0 - 4 = 0$, and indeed it is a square. The criterion is about the algebraic closure, so a polynomial with no root in $K$ can still have a repeated root after extension.
+
+## Definition
+
+Discriminants of polynomials studies the discriminant records when a polynomial has a repeated root and how its roots are distributed.
+
+### Common mistake
+
+A common mistake when working with Discriminants of polynomials is to skip the step "State the relation behind discriminants of polynomials" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Resultants and applies them to Discriminants of polynomials.

@@ -1,5 +1,7 @@
 # Average Rate of Change on an Interval
 
+This lesson develops Average rate of change on an interval in algebra. It brings together Secants and Average Rate, Computing from a Table and Units and Interpretation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Secants and Average Rate
 
 The average rate of change of a function on an interval measures how much the output changes per unit of input. It is the slope of the secant line through the two endpoints of the interval. If f is a function and the interval runs from x = a to x = b, the average rate is (f(b) - f(a)) / (b - a). The numerator is a change in the output and the denominator is a change in the input, so the quotient answers a question about a rate rather than about a single value.
@@ -33,3 +35,11 @@ The quotient is by definition the slope of the line through $(a,f(a))$ and $(b,f
 ### Common mistake
 
 using the instantaneous rate at one endpoint instead of the average over the interval.
+
+## Definition
+
+It is the slope of the secant line through the two endpoints of the interval.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Slope of a line from two points and applies them to Average rate of change on an interval.

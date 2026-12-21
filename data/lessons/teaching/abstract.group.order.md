@@ -65,3 +65,11 @@ Show that a group of order 15 has an element of order 3 and one of order 5.
 ### Counterexample
 
 The converse fails: a divisor of $|G|$ need not occur as an element order. The alternating group $A_4$ has order 12, and 6 divides 12, yet $A_4$ has no element of order 6: a 3-cycle $(123)$ and a double transposition $(12)(34)$ generate a subgroup of order 12 but no element combines them into a 6-cycle, because a 6-cycle would be odd. Cauchy's theorem guarantees primes, not composite divisors.
+
+### Common mistake
+
+A common mistake when working with Order of a group and its elements is to skip the step "Add 2 twice, then three times" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cyclic groups and provides the foundation for Lagrange's theorem, p-groups and The exponent of a group.

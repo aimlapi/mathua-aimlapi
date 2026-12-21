@@ -45,3 +45,7 @@ A unit's output is $r\,a/q$ with $r\sim\mathrm{Bernoulli}(q)$, whose expectation
 ### Common mistake
 
 applying dropout at inference time; the predictions then become random, which is the opposite of the ensemble averaging the method relies on.
+
+## Related concepts
+
+This lesson builds on Regularization (L2 weight decay) and provides the foundation for Data augmentation.

@@ -1,5 +1,7 @@
 # Extrema on a closed region
 
+This lesson develops Extrema on a closed region in calc3. It brings together Interior and boundary, The closed-region theorem and Checking both and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Interior and boundary
 
 A maximum on a closed region can happen in two places: at an interior critical point, or somewhere on the boundary. Both have to be checked, and the boundary is where the work usually is.
@@ -43,3 +45,11 @@ Maximise and minimise $f(x,y)=x+y$ on the closed unit disc $x^2+y^2\le1$.
 ### Common mistake
 
 Forgetting the boundary. On the open disc $f=x+y$ has no maximum at all: the supremum $\sqrt2$ is approached but never reached, which is exactly what compactness supplies.
+
+## Definition
+
+Both have to be checked, and the boundary is where the work usually is.
+
+## Related concepts
+
+This lesson builds on The second-derivative test in two variables and applies them to Extrema on a closed region.

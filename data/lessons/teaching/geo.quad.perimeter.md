@@ -59,3 +59,15 @@ Perimeter counts the boundary once, so it is the total of the edge lengths regar
 ## Worked example
 
 Find the perimeter of a rectangle 7 by 3 and of a rhombus of side 5. **Step 1.** Rectangle 2(7+3) = 20. **Step 2.** Rhombus 4·5 = 20. **Step 3.** Equal perimeters, different shapes. **Answer.** 20 each. **Check.** Both have four sides summing to 20.
+
+## Definition
+
+The **perimeter** of a polygon is the distance around its outside edge.
+
+### Common mistake
+
+A common mistake when working with Perimeter of polygons is to skip the step "Add every side for P equals a plus b plus c" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of quadrilaterals and Two-digit addition and applies them to Perimeter of polygons.

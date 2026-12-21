@@ -41,3 +41,11 @@ The interpolation error on an interval of length $h_j$ is $\frac{h_j^2}{8}\max|u
 ### Common mistake
 
 grading toward the wrong boundary; the layer sits where the neglected highest derivative is needed, so the mesh must be fine there and coarse elsewhere.
+
+## Definition
+
+Mesh refinement reduces the cell size where accuracy is needed.
+
+## Related concepts
+
+This lesson builds on Finite elements and applies them to Mesh refinement.

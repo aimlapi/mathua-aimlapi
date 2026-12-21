@@ -2,6 +2,8 @@
 
 Implicit Euler uses the slope at the next point. It is more stable than explicit Euler on stiff equations.
 
+This lesson develops Implicit Euler and stiff equations in differential equations. It brings together Apply the implicit step, Solve the implicit equation and Test stiffness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Apply the implicit step
 
 The update is y next equals y plus h f of t plus h and y next. The unknown appears on both sides. This implicit equation must be solved at every step.
@@ -39,3 +41,11 @@ $y'=-10y$, $y(0)=1$, $h=0.5$, one step.
 ### Common mistake
 
 Equating stability with accuracy. A-stability only bounds the growth of errors; it says nothing about their size, and with $h\lambda$ of size 5 the answer can be wrong by a factor of 25.
+
+## Definition
+
+It is more stable than explicit Euler on stiff equations.
+
+## Related concepts
+
+This lesson builds on Euler's method and provides the foundation for The stiffness ratio and Rosenbrock methods.

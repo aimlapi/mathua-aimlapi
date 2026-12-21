@@ -2,6 +2,8 @@
 
 Jacobi iteration updates every block from the previous iterate. The updates are independent, so the method parallelises across blocks.
 
+This lesson develops Jacobi iteration in optimization. It brings together Diagonal dominance, Iteration count and Updated value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Simultaneous updates
 
 Each block is solved using the values from the end of the previous sweep. No block sees a value produced during the current sweep.
@@ -43,3 +45,11 @@ Split \(A = D + L + U\) into diagonal, strictly lower and strictly upper parts. 
 ### Common mistake
 
 Updating the right-hand side with the newest values in the same sweep. That is Gauss-Seidel, a different method with a different iteration matrix and usually faster convergence; mixing the two inside one sweep breaks the analysis and can even slow it down.
+
+## Definition
+
+The updates are independent, so the method parallelises across blocks.
+
+## Related concepts
+
+This lesson builds on Block coordinate descent and applies them to Jacobi iteration.

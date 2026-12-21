@@ -1,3 +1,5 @@
+This lesson develops Sequences: definition and notation in calc1. It brings together What is a sequence, Example and Recursively defined sequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a sequence
 
 A sequence is an ordered collection of elements, each assigned to a specific position indexed by a [natural number](<../natural-numbers/>). Let us consider the set of real numbers \(\mathbb{R}\). A sequence with values in \(\mathbb{R}\) is a function of the form \(\mathbb{N} \rightarrow \mathbb{R}\), that assigns to each \( n \in \mathbb{N} \) a unique real number \( a(n) \in \mathbb{R} \).
@@ -125,3 +127,7 @@ Regrouping a finite sum of pairs is legitimate, so all the $\alpha a_k$ terms co
 ### Common mistake
 
 Counting the range 3 to 7 as $7 - 3 = 4$ terms. The count is always $n - m + 1$; with four terms the sum would be $5+7+9+11 = 32$, which omits the final term.
+
+## Related concepts
+
+This lesson builds on Concept of a limit and provides the foundation for Convergent and divergent sequences, Recursive sequences and The sum of an arithmetic sequence.

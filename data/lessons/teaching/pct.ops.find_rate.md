@@ -378,3 +378,11 @@ What percentage of 250 is 40?
 ### Common mistake
 
 Dividing the wrong way gives the reciprocal rate. Computing 250/40 = 6.25 and reporting 625% answers "250 is what percentage of 40", not the question asked. The part goes on top and the base underneath, and identifying the base is the step that decides the answer.
+
+## Definition
+
+Finding what percentage one number is of another divides the part by the base and converts to a percentage.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number and Basic division without remainder and provides the foundation for Percent change from old and new values.

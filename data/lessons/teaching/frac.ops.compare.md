@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 A larger denominator does not mean a larger fraction: \(\frac{3}{7} < \frac{4}{9}\) because \(3 \cdot 9 = 27\) is less than \(4 \cdot 7 = 28\), although 3 < 4 and 7 < 9. Compare cross products or a common denominator, not the individual numbers.
+
+## Definition
+
+Comparing fractions asks which quantity is larger, and several routes reach the same answer: common denominators, cross multiplication or a shared decimal.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and provides the foundation for Benchmark fractions: closer to 0, 1/2, or 1, Fraction comparison word problems, Comparing fractions by cross-multiplication and Comparing fractions decimals and percents.

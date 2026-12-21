@@ -41,3 +41,15 @@ Cover $\mathbb{R}$ by $U_n = (n-1, n+1)$ for $n \in \mathbb{Z}$.
 ### Counterexample
 
 The first uncountable ordinal space $[0, \omega_1)$ is countably compact, so every locally finite family of nonempty open sets is finite. The cover by initial segments $[0, \alpha)$ for $\alpha < \omega_1$ therefore has no locally finite open refinement: any refinement would be finite, and a finite union of bounded initial segments is bounded. Paracompactness is not implied by collectionwise normality alone.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Paracompact spaces is to skip the step "State the relation behind paracompact spaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal spaces and provides the foundation for Partitions of unity.

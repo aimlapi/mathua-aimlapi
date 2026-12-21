@@ -2,6 +2,8 @@
 
 **Bolzano-Weierstrass theorem:** every bounded sequence of real numbers has a convergent subsequence.
 
+This lesson develops The Bolzano-Weierstrass theorem in real analysis. It brings together Statement and sharpness, Proof by bisection and The metric form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement and sharpness
 
 Every bounded real sequence has a convergent subsequence. The conclusion is a subsequential limit, not a limit of the whole sequence, so the theorem applies to wildly oscillating bounded sequences as well. Boundedness is essential: an unbounded sequence can escape every bounded region, and no subsequence of such an escape need converge. The theorem is one of the equivalent faces of completeness and is often taken as the bridge between the order picture and the topological picture of the real line.
@@ -39,3 +41,11 @@ Extract a convergent subsequence from $x_n = (-1)^n + 1/n$.
 ### Counterexample
 
 Boundedness cannot be dropped: $x_n = n$ has every subsequence tending to $+\infty$, so none converges. The theorem is also specific to the real line: in $\mathbb{Q}$ the sequence of decimal truncations of $\sqrt{2}$ is bounded and has no convergent subsequence, because any convergent subsequence would converge to $\sqrt{2}$, which is not in the space.
+
+### Common mistake
+
+A common mistake when working with The Bolzano-Weierstrass theorem is to skip the step "Require boundedness" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subsequences and Bounded sequences and provides the foundation for The Weierstrass M-test and Cluster points and subsequential limits.

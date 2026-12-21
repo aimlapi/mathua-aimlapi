@@ -27,3 +27,11 @@ In 400 minus 137 the borrow cannot come from the tens because they are zero, so 
 ## Worked example
 
 \(400 - 178\). The hundreds lend to the tens, the tens become ten and immediately lend one to the ones, leaving nine tens. Ones: \(10 - 8 = 2\). Tens: \(9 - 7 = 2\). Hundreds: \(3 - 1 = 2\). The difference is 222. Check by adding: \(222 + 178 = 400\).
+
+## Definition
+
+Subtracting from a number that contains zeros forces regrouping across more than one column, because there are no ones to borrow and the ten must come from further left.
+
+## Related concepts
+
+This lesson builds on Subtraction with borrowing and Hundreds place value and applies them to Subtraction across zeros.

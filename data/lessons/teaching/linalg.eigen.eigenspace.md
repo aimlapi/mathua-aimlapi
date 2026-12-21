@@ -43,3 +43,11 @@ Find $E_2$ for $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$.
 ### Common mistake
 
 Reporting the algebraic multiplicity as the dimension of the eigenspace. For $A=\begin{pmatrix}1&1\\0&1\end{pmatrix}$ the eigenvalue 1 has multiplicity 2 but $E_1$ is one-dimensional.
+
+## Definition
+
+An eigenvalue tells us that some nonzero vector is only stretched by a matrix.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix, The rank-nullity theorem and Kernel and image of a linear map and applies them to Eigenspaces and algebraic multiplicity.

@@ -27,3 +27,11 @@ For 45,000, the point moves four places to give 4.5 times ten to the fourth, not
 ## Worked example
 
 \(47{,}000 = 4.7 \times 10^4\), because the decimal point moves four places left. Going back, \(4.7 \times 10^4 = 47{,}000\), so the exponent counts the places moved.
+
+## Definition
+
+A power of ten is written with an exponent that counts the zeros.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and Place value to millions and applies them to Numbers in standard form.

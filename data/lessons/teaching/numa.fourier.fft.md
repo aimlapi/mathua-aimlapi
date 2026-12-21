@@ -1,5 +1,7 @@
 # The Fast Fourier Transform
 
+This lesson develops The fast Fourier transform in numerical analysis. It brings together Roots of Unity, Divide and Conquer and Counting Operations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Roots of Unity
 
 The discrete Fourier transform evaluates a polynomial at the complex roots of unity. Those roots have special symmetry: squaring a root gives another root of half the order.
@@ -47,3 +49,11 @@ The even-indexed terms form a length-$N/2$ transform evaluated at $\omega^2$, an
 ### Common mistake
 
 applying the radix-2 recursion to a length that is not a power of two; the split does not close and padding or a mixed-radix variant is needed.
+
+## Definition
+
+The split is repeated recursively until the transforms have length one.
+
+## Related concepts
+
+This lesson builds on Euler's identity and Even and odd trigonometric identities and provides the foundation for The discrete Fourier transform, Aliasing and Spectral methods.

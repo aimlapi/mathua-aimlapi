@@ -72,3 +72,11 @@ The likelihood is the sum, \(0.312+0.048=0.36\).
 ### Common mistake
 
 The forward variable \(\alpha_t(j)\) is a joint probability, not the posterior \(P(X_t=j\mid Y_1,\dots,Y_t)\). To obtain the posterior, divide by the likelihood \(\sum_j\alpha_t(j)\). Reporting \(\alpha\) as a probability of the state is only correct after that normalisation.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Markov chains and provides the foundation for The Kalman filter.

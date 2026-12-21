@@ -2,6 +2,8 @@
 
 An exponential function has the form \(y=ab^x\). Two points determine the initial value \(a\) and the growth factor \(b\).
 
+This lesson develops Exponential functions from two points in algebra. It brings together The growth factor, The initial value and Predicting a later value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The growth factor
 
 Divide the value at \(x=1\) by the value at \(x=0\) to get \(b\). More generally, divide values at consecutive integer inputs.
@@ -43,3 +45,11 @@ Divide the two equations: $y_2/y_1=a^{x_2-x_1}$, and taking the $(x_2-x_1)$-th r
 ### Common mistake
 
 taking the square root and keeping the negative base, which is not allowed for a real exponential.
+
+## Definition
+
+A growth factor above 1 means growth.
+
+## Related concepts
+
+This lesson builds on Graphs of exponential functions and provides the foundation for Exponential regression.

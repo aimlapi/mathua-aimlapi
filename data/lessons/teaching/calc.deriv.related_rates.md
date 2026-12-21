@@ -1,3 +1,5 @@
+This lesson develops Related rates in calc1. It brings together 4.1 Related Rates, Setting up Related-Rates Problems and Inflating a Balloon and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 4.1 Related Rates
 
 ### Learning Objectives
@@ -313,3 +315,7 @@ The left side is the derivative of the constant 0, so it vanishes, which is the 
 ### Common mistake
 
 The usual mistake is to substitute a numerical value for a changing quantity before differentiating, which turns a derivative into zero. For example, writing the cone volume with \(h=5\) fixed and then differentiating in \(t\) loses the \(dh/dt\) term entirely. Freeze only quantities that the problem states are constant, and differentiate first.
+
+## Definition
+
+We have seen that for quantities that are changing over time, the rates at which these quantities change are given by derivatives.

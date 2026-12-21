@@ -378,3 +378,11 @@ Increase 45 by 12%.
 ### Common mistake
 
 Adding the percentage of the wrong base is the classic error in chains. A 10% rise then a 10% fall does not return to the start, because the fall applies to the larger value; the multipliers 1.1 × 0.9 = 0.99 leave a 1% net decrease. Track the base at each step.
+
+## Definition
+
+A percentage increase multiplies the original by one plus the rate, so the new value is the original together with the added part.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number and provides the foundation for Calculate discounts and sale prices, Markup and selling price and Depreciation as a percent decrease.

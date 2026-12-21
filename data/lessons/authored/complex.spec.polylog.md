@@ -2,6 +2,8 @@
 
 The polylogarithm extends the logarithm and the dilogarithm, and at 1 it returns the zeta function.
 
+This lesson develops Polylogarithms in complex numbers. It brings together Definition, At one and Dilogarithm and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(\operatorname{Li}_{s}(z)=\sum_{n\ge1}z^{n}/n^{s}\) for \(|z|<1\), continued analytically beyond the disk.
@@ -45,3 +47,7 @@ Evaluate $\operatorname{Li}_2(1/2)$ from the series and compare with the identit
 ### Common mistake
 
 Using $\operatorname{Li}_2(z) = -\ln(1-z)$ (that is $\operatorname{Li}_1$). The dilogarithm is the integral of $-\ln(1-z)/z$; at $z=1/2$ the mistake would give $\ln 2 = 0.693$, not 0.582.
+
+## Related concepts
+
+This lesson builds on Zeta at even integers and applies them to Polylogarithms.

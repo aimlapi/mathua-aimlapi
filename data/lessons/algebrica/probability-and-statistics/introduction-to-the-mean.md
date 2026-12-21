@@ -1,3 +1,5 @@
+This lesson develops Calculate the mean in statistics. It brings together The central behavior of a data distribution, The mean as the minimum substitution error and Hölder Mean and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The central behavior of a data distribution
 
 The mean is among the most fundamental tools in statistics for describing the central behavior of a data distribution. It condenses a collection of observations into a single, informative value that reflects the typical level around which the data are distributed. By summarizing the balance point of a dataset, the mean helps reveal its general trend and supports many methods of descriptive and inferential analysis.
@@ -122,3 +124,7 @@ Setting the derivative to zero gives \(c=\bar{x}\), and \(S''=2n>0\) confirms a 
 ### Common mistake
 
 The mean is not resistant. One very large observation pulls it toward the tail, so a mean above most of the data is possible. The median, which depends on position rather than magnitude, is the better summary when the distribution is skewed or contains outliers.
+
+## Related concepts
+
+This lesson builds on Three-digit addition and Basic division without remainder and provides the foundation for Mean squared error loss, Mean absolute error, k-means clustering and Feature scaling.

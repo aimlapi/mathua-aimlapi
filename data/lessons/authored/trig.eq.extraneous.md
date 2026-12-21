@@ -2,6 +2,8 @@
 
 Squaring both sides of a trigonometric equation is irreversible, so it can produce candidates that solve the squared equation and not the original.
 
+This lesson develops Extraneous solutions in trigonometric equations in trigonometry. It brings together Where squaring adds roots, Testing each candidate and Reporting the valid set and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where squaring adds roots
 
 Squaring removes the sign of both sides. That removed sign is what creates the extra roots. Take
@@ -50,3 +52,15 @@ Solve $\sqrt{2}\sin\theta = \cos\theta$ by squaring and check.
 ### Counterexample
 
 Squaring is the classic source of extraneous roots, and the check is not optional. The equation $\sin\theta = -1/2$ squared gives $\sin^2\theta = 1/4$, solved by both $7\pi/6$ and $\pi/6$; the latter has sine $+1/2$ and does not solve the original. Reporting both doubles the answer, and only substitution distinguishes them.
+
+## Definition
+
+Squaring both sides of a trigonometric equation is irreversible, so it can produce candidates that solve the squared equation and not the original.
+
+### Common mistake
+
+A common mistake when working with Extraneous solutions in trigonometric equations is to skip the step "Square both sides of the equation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and Quadratic trigonometric equations and applies them to Extraneous solutions in trigonometric equations.

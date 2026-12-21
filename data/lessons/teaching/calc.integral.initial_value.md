@@ -49,3 +49,11 @@ Solve \(y'=3x^2\) with \(y(1)=4\). Every antiderivative is \(x^3+C\). The condit
 ### Common mistake
 
 The constant \(C\) is not free once an initial value is given. A common error is to write \(y=x^3+C\) and then substitute \(x=1\) into \(x^3\) alone, obtaining \(C=4\) instead of \(C=3\).
+
+## Definition
+
+The constant represents a vertical shift and does not change the derivative.
+
+## Related concepts
+
+This lesson builds on Indefinite integrals and antiderivatives and Definite integrals and area and applies them to Initial value problems for antiderivatives.

@@ -69,3 +69,15 @@ meaning of signed intersections.
 The writhe of a diagram is not an invariant of the knot. Add one kink to a trefoil diagram: the knot
 is still the trefoil, but the writhe has changed from 3 to 4 (for a positive kink). This is
 precisely why the Kauffman bracket must be normalised by $(-A^3)^{-w}$ to produce an invariant.
+
+## Definition
+
+The writhe is the signed count of crossings in an oriented diagram.
+
+### Common mistake
+
+A common mistake when working with Writhe of a diagram is to skip the step "Add the signs" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and provides the foundation for Linking numbers.

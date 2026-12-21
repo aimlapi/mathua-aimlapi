@@ -21,3 +21,11 @@ One form for every entry is the whole method and an exact check protects the clo
 Rounding too early can manufacture a tie. To two places \(\frac{7}{12}\) prints as 0.58, but
 it is larger than 0.58 by \(\frac{7}{12} - \frac{58}{100} = \frac{1}{300}\). Keep an extra
 place for a close pair, or compare the pair exactly as fractions, before fixing the order.
+
+## Definition
+
+A list that mixes fractions and decimals is ordered by converting every entry to one form.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal and Compare fractions: which is larger and applies them to Ordering a mixed list of fractions and decimals.

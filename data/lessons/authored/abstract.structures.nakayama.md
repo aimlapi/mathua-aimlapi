@@ -43,3 +43,15 @@ Apply Nakayama to a module over $\mathbb{Z}_{(p)}$.
 ### Counterexample
 
 Finite generation is essential, and without it the lemma fails. Over $\mathbb{Z}_{(p)}$ the module $\mathbb{Z}_{(p)}[1/p]$ is divisible, so $pM = M$, yet it is nonzero; it is not finitely generated, since clearing denominators would require infinitely many powers of $p$. Nakayama quantifies over finitely generated modules only, and the divisible counterexample is the standard witness.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Nakayama's lemma is to skip the step "State the relation behind nakayama's lemma" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Finitely generated modules and applies them to Nakayama's lemma.

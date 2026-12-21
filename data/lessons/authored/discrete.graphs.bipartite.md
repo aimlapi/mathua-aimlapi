@@ -49,3 +49,11 @@ Colour the 6-cycle $1-2-3-4-5-6-1$ and then the 5-cycle $1-2-3-4-5-1$.
 ### Common mistake
 
 Testing bipartiteness by looking for a triangle is not enough: the 5-cycle has no triangle and is still not bipartite. The obstruction is any odd cycle, and the search must run over the whole component, not just one neighbourhood.
+
+## Definition
+
+A graph is **bipartite** when its vertices split into two parts with every edge running between them.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and Graph coloring and chromatic number and provides the foundation for Matchings and Vertex covers.

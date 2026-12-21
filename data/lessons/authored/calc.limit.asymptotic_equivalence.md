@@ -2,6 +2,8 @@
 
 Two functions are asymptotically equivalent when their ratio tends to 1. The leading term controls the growth and the lower-order terms disappear from the ratio.
 
+This lesson develops Asymptotic equivalence in calc1. It brings together The ratio limit, Leading coefficients and Comparing growth rates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The ratio limit
 
 Write f and g and form the quotient f over g. If the quotient tends to 1, the functions are asymptotically equivalent. The lower-order terms cancel in the ratio even when they are present in both functions.
@@ -52,3 +54,11 @@ so the limit is \(1/2\).
 ### Common mistake
 
 Replacing a factor by an equivalent one inside a sum or difference is invalid. From \(\sin x \sim x\) one might write \((x - \sin x)/x^{3} \sim (x - x)/x^{3} = 0\), but the true limit is \(1/6\). Equivalence controls ratios, not differences.
+
+## Definition
+
+Two functions are asymptotically equivalent when their ratio tends to 1.
+
+## Related concepts
+
+This lesson builds on Big O notation and Little-o notation and provides the foundation for Asymptotic series.

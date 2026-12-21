@@ -41,3 +41,11 @@ Differentiate $Ax=\lambda x$: $\delta A\,x+A\,\delta x=\delta\lambda\,x+\lambda\
 ### Common mistake
 
 assuming every eigenvalue is well conditioned; a symmetric matrix has condition number 1, a defective one is arbitrarily sensitive.
+
+## Definition
+
+An eigenvalue moves when the matrix is perturbed, and the movement depends on the angle between its left and right eigenvectors.
+
+## Related concepts
+
+This lesson builds on The condition number of a problem and applies them to Eigenvalue sensitivity.

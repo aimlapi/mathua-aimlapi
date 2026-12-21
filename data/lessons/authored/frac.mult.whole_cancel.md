@@ -21,3 +21,11 @@ Cancelling first is the same arithmetic, performed while the numbers are still s
 Cancel only a common factor between a numerator and a denominator in the same
 product. Write a whole number as a fraction over 1 first: \(4\times\frac{3}{4}=\frac{4}{1}\times \frac{3}{4}=3\). Cancelling the 4 against a denominator in a sum, as in \(\frac{3}{4}+\frac{3}{4}\),
 is not allowed because there is no product.
+
+## Definition
+
+The cancel divides one numerator and one denominator by the same number, so the value is unchanged.
+
+## Related concepts
+
+This lesson builds on Multiply fraction by a whole number and applies them to Multiplying a whole number by a fraction.

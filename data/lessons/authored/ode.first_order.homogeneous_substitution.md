@@ -2,6 +2,8 @@
 
 A homogeneous first-order equation can be turned into a separable one by substituting y equals vx.
 
+This lesson develops Homogeneous substitutions for first-order ODEs in differential equations. It brings together Identify the substitution, Transform the equation and Solve the separated equation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the substitution
 
 Write the equation so that every term has the same total degree in x and y. The substitution y equals vx makes y prime equal v plus x v prime. This separates the dependence on x from the dependence on v.
@@ -41,3 +43,11 @@ Solve $y'=(x+y)/x$ with $y(1)=2$.
 ### Common mistake
 
 Substituting $y=vx$ but then differentiating as if $v$ were constant, which silently drops the $xv'$ term and produces the wrong family.
+
+## Definition
+
+The result is a separable equation in v and x.
+
+## Related concepts
+
+This lesson builds on Separable differential equations and applies them to Homogeneous substitutions for first-order ODEs.

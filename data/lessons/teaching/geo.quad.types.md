@@ -61,3 +61,15 @@ Each definition adds a condition to the previous, which makes the families neste
 ## Worked example
 
 Classify a quadrilateral with four equal sides and one right angle. **Step 1.** Four equal sides: rhombus. **Step 2.** A right angle forces all angles right in a rhombus. **Step 3.** So it is a square. **Answer.** A square. **Check.** A rhombus with one right angle has opposite angles equal and adjacent supplementary, so all are 90°.
+
+## Definition
+
+A **quadrilateral** is a closed figure with four straight sides.
+
+### Common mistake
+
+A common mistake when working with Types of quadrilaterals is to skip the step "Count parallel pairs: one for trapezoid, two for parallelogram" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of angles: acute, right, obtuse and provides the foundation for Area of rectangles and parallelograms, Perimeter of polygons, The interior-angle sum of a polygon and Properties of special quadrilaterals.

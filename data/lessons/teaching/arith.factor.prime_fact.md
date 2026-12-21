@@ -256,9 +256,9 @@ Determine whether each of the given numbers is a multiple of $3\text{:}$
 | Find the sum of the digits.                   | $1 + 0 + 5 + 1 + 9 = 16$ |
 | Is 16 a multiple of 3?                        | No.                        |
 | So 10,519 is not a multiple of 3 either..     | $645 \div 3$             |
-| We can check this by dividing by 10,519 by 3. | \$\begin{matrix}           
-                                                 {3,506\text{R}1} \\         
-                                                 {310,519\quad}              
+| We can check this by dividing by 10,519 by 3. | \$\begin{matrix}
+                                                 {3,506\text{R}1} \\
+                                                 {310,519\quad}
                                                  \end{matrix}\$              |
 
 When we divide 10,519 by 3, we do not get a counting number, so 10,519 is not the product of a counting number and 3. It is not a multiple of 3.
@@ -493,7 +493,7 @@ Find all the factors of 72.
 
 #### Solution
 
-Divide 72 by each of the counting numbers starting with 1. If the quotient is a whole number, the divisor and quotient are a pair of factors.  
+Divide 72 by each of the counting numbers starting with 1. If the quotient is a whole number, the divisor and quotient are a pair of factors.
 
 The next line would have a divisor of 9 and a quotient of 8. The quotient would be smaller than the divisor, so we stop. If we continued, we would end up only listing the same factors again in reverse order. Listing all the factors from smallest to greatest, we have
 
@@ -590,3 +590,11 @@ The Links to Literacy activities *One Hundred Hungry Ants*, *Spunky Monkeys on P
 ### Common mistake: leaving a composite number in the factorisation
 
 A factor tree is finished only when every leaf is prime. Stopping at nine or fifteen leaves a composite in the product, so the factorisation is incomplete and any conclusion drawn from it is wrong. Continue until no number can be split further.
+
+## Definition
+
+Prime factorisation writes a number as a product of primes, and it is unique up to order, which is why it can be used as a fingerprint for a number.
+
+## Related concepts
+
+This lesson builds on Identify prime numbers and provides the foundation for Greatest common factor, Simplify square roots, Permutations and Euler's totient function.

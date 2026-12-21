@@ -1,3 +1,5 @@
+This lesson develops Systems of equations: elimination method in algebra. It brings together Row operations, Eliminate in order and Worked 3x3 system and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is Gaussian elimination
 
 The Gauss method, or **Gaussian elimination** , is a technique used to solve [systems](<../systems-of-linear-equations/>) of \( n \) linear equations in \( n \) unknowns. The process involves applying a sequence of operations iteratively to eliminate one variable at a time, transforming the system into a form that is easy to solve. Let us consider the following system of equations:
@@ -120,3 +122,7 @@ Adding the equations without scaling first, which cancels nothing when the coeff
 ## Theorem (Gaussian elimination)
 
 Row operations reduce the augmented matrix to row-echelon form, from which back-substitution gives the solution; a row of zeros with a nonzero constant signals inconsistency, and a column without a pivot signals a free variable.
+
+## Definition
+
+The Gauss method, or **Gaussian elimination** , is a technique used to solve [systems](<../systems-of-linear-equations/>) of \( n \) linear equations in \( n \) unknowns.

@@ -25,3 +25,11 @@ Add 2 hours 15 minutes and 1 hour 50 minutes. Minutes: \(15 + 50 = 65\), which i
 ### Common mistake
 
 Writing 65 minutes as part of the answer instead of carrying 60 of them into an hour.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Two-digit subtraction and applies them to Elapsed minutes between two times.

@@ -41,3 +41,11 @@ Van der Pol $x'=y$, $y'=\mu(1-x^2)y-x$ with $\mu>0$ small.
 ### Common mistake
 
 Using eigenvalues alone to conclude a cycle exists. A stable focus has no cycle; instability of an equilibrium only makes one possible.
+
+## Definition
+
+A limit cycle is an isolated closed orbit that nearby trajectories approach or leave.
+
+## Related concepts
+
+This lesson builds on Predator-prey systems and Bifurcations in nonlinear ODEs and provides the foundation for The Poincare-Bendixson theorem.

@@ -2,6 +2,8 @@
 
 An amortised loan is repaid with equal payments whose present value equals the amount borrowed. Each payment covers the interest due and reduces the balance.
 
+This lesson develops Amortisation in precalculus. It brings together The payment formula, Interest and principal and Remaining balance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The payment formula
 
 The payment is the loan amount times the periodic rate divided by one minus the growth factor raised to the negative number of periods.
@@ -49,3 +51,11 @@ A \$20,000 loan at 6\% annual compounded monthly over 5 years.
 ### Common mistake
 
 Dividing the loan by the number of payments ($20{,}000/60\approx333.33$), which ignores interest and cannot repay the loan.
+
+## Definition
+
+An amortised loan is repaid with equal payments whose present value equals the amount borrowed.
+
+## Related concepts
+
+This lesson builds on Annuities and applies them to Amortisation.

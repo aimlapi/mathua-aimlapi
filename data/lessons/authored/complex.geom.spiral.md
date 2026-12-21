@@ -2,6 +2,8 @@
 
 A spiral similarity multiplies by a complex constant, scaling by its modulus and rotating by its argument.
 
+This lesson develops Spiral similarities in complex numbers. It brings together The multiplier, Ratio and angle and Composition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The multiplier
 
 The map \(z\mapsto \lambda z+\mu\) sends every segment to a similar segment, with scale \(|\lambda|\) and turn \(\arg\lambda\).
@@ -43,3 +45,11 @@ Take $a=\tfrac{1+i}{2}$ and $b=1$.
 ### Common mistake
 
 Calling any map with complex $a$ a rotation. A rotation has $\lvert a\rvert=1$; here $\lvert a\rvert=\tfrac{\sqrt2}{2}$ shrinks lengths, so the map is a spiral, not a rotation.
+
+## Definition
+
+For two segments \(ab\) and \(cd\), the multiplier is \((d-c)/(b-a)\).
+
+## Related concepts
+
+This lesson builds on Polar form of complex numbers and applies them to Spiral similarities.

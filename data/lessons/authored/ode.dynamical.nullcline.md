@@ -43,3 +43,7 @@ $x'=x(1-y)$, $y'=y(x-1)$.
 ### Common mistake
 
 Reading nullclines as trajectories. They are not solution curves; they are where one component of the velocity vanishes, and orbits cross them with vertical or horizontal tangents.
+
+## Related concepts
+
+This lesson builds on Linear systems and phase portraits and applies them to Nullclines.

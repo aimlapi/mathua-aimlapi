@@ -2,6 +2,8 @@
 
 A Hessenberg reduction clears every entry below the first subdiagonal with similarity transformations. The spectrum does not change, and the QR algorithm becomes far cheaper.
 
+This lesson develops Hessenberg reduction in numerical analysis. It brings together Similarity transformations, The cost and Why Hessenberg and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Similarity transformations
 
 Applying \(Q^{-1}AQ\) with an orthogonal \(Q\) preserves eigenvalues and symmetry. A single Householder reflector zeroes a whole column segment at once.
@@ -41,3 +43,11 @@ At step $k$ choose a reflector $P_k$ acting on coordinates $k+1,\dots,n$ that ma
 ### Common mistake
 
 applying the reflector only on the left, which changes the eigenvalues instead of preserving them.
+
+## Definition
+
+That cost is paid once, before any iteration begins.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and applies them to Hessenberg reduction.

@@ -63,3 +63,15 @@ On the punctured plane the same form is again closed but not exact, and this sho
 \omega = \frac{-y\,dx + x\,dy}{x^2 + y^2} \quad \text{on } \mathbb{R}^2 \setminus \{0\}.
 \]
 A direct computation gives \(d\omega = 0\), yet integrating over the unit circle parameterised by \((\cos t, \sin t)\) gives \(\int \omega = \int_0^{2\pi} dt = 2\pi \neq 0\), so \(\omega\) is not exact. Any alleged potential would have to be a continuous argument function \(\theta\), and no continuous single-valued argument exists on the punctured plane.
+
+## Definition
+
+De Rham cohomology detects holes with calculus: integrate differential forms over cycles and ask which integrals are forced by topology rather than by the choice of form.
+
+### Common mistake
+
+A common mistake when working with De Rham cohomology is to skip the step "Distinguish closed from exact via the exterior derivative" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cohomology and Orientability of manifolds and applies them to De Rham cohomology.

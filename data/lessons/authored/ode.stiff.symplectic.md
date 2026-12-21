@@ -49,3 +49,11 @@ Take $q(0)=1$, $p(0)=0$, $h=0.1$, so $H=0.5$.
 ### Common mistake
 
 Judging a symplectic method by its one-step local error. Its advantage is long-time structure preservation, and the trade is a modified energy that oscillates instead of the exact one.
+
+## Definition
+
+A step is symplectic when its Jacobian satisfies the same identity as a Hamiltonian flow.
+
+## Related concepts
+
+This lesson builds on Hamiltonian systems and Runge-Kutta 4th order method and applies them to Symplectic integrators.

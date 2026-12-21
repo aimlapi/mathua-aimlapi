@@ -45,3 +45,11 @@ Compute the centre of $D_4$.
 ### Counterexample
 
 A subgroup can be abelian and normal without being central. In $D_4$ the subgroup $N = \{e, s, r^2, r^2s\}$ is normal, since it is the preimage of a subgroup of the abelian quotient $D_4/\langle r^2\rangle$, and it is abelian, as every nonidentity element has order 2. But $s$ is not central: $rs = sr^{-1} \ne sr$. Central means commuting with everything, not merely commuting inside a normal subgroup.
+
+### Common mistake
+
+A common mistake when working with Center of a group is to skip the step "Check gx = xg for every x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definition of a group and Subgroups and cosets and provides the foundation for p-groups.

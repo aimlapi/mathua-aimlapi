@@ -2,6 +2,8 @@
 
 Primal decomposition assigns each shared resource a master variable. The master allocates, and the blocks optimise given the allocation.
 
+This lesson develops Primal decomposition in optimization. It brings together Block count, Coupling rows and Allocation residual and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Blocks and coupling
 
 Each block has local variables and consumes a share of a shared resource. The sum of the shares is the coupling constraint.
@@ -43,3 +45,11 @@ Primal decomposition allocates a shared resource \(t_i\) to each block and lets 
 ### Common mistake
 
 Assuming the master can evaluate \(V_i\) for free at every price. Each evaluation is a full subproblem solve, so a master that queries many prices per iteration multiplies the cost; a cutting-plane master that reuses earlier evaluations is what keeps the method practical.
+
+## Definition
+
+The sum of the shares is the coupling constraint.
+
+## Related concepts
+
+This lesson builds on Dual decomposition and applies them to Primal decomposition.

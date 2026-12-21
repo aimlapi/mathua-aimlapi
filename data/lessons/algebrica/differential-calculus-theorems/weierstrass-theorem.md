@@ -1,3 +1,5 @@
+This lesson develops Weierstrass extreme value theorem in calc1. It brings together Statement, Why closed and bounded matters and The range of a continuous function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 Let \( f : [a,b] \to \mathbb{R} \) be a continuous [function](<../functions/>) on a closed and bounded interval \( [a,b] \). Then there exist points \( x_{\min}, x_{\max} \in [a,b] \) such that:
@@ -90,3 +92,11 @@ Since \(M\) is an upper bound, \(f(c)\le M\), hence \(f(c)=M\). The minimum foll
 ### Common mistake
 
 All three hypotheses matter. On the open interval \((0,1)\), the continuous function \(1/x\) is unbounded, and \(x\) attains neither a maximum nor a minimum. On the unbounded closed set \([0,\infty)\), the continuous function \(x\) has no maximum. And on \([-1,1]\) the discontinuous function \(f(x)=x\) for \(x\neq 0\) with \(f(0)=1\) is bounded but attains no minimum.
+
+## Definition
+
+This result is often referred to as the Extreme Value Theorem.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and provides the foundation for Global maxima and minima on closed intervals.

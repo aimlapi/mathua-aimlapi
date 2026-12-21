@@ -41,3 +41,15 @@ Induce the trivial character from $H = \{e,(12)\}$ to $S_3$ and decompose.
 ### Counterexample
 
 Induction does not preserve irreducibility, and a common error is to assume it does. Inducing the trivial character of $H$ above gives a reducible 3-dimensional representation. Mackey's irreducibility criterion gives the exact condition, involving double cosets and the intersections $H \cap gHg^{-1}$, and without checking it induction can produce any mixture.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Induced representations is to skip the step "State the relation behind induced representations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Characters of group representations and provides the foundation for Restriction of representations and Frobenius reciprocity.

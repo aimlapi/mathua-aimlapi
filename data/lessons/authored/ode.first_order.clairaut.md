@@ -41,3 +41,11 @@ Solve $y=xy'+(y')^2$.
 ### Common mistake
 
 Presenting the singular solution as a member of the one-parameter family. It is not: no choice of $c$ produces the envelope, which is tangent to every line of the family.
+
+## Definition
+
+Differentiate y equals x p plus f of p with respect to x, where p is y prime.
+
+## Related concepts
+
+This lesson builds on First-order linear ODEs and applies them to Clairaut equations.

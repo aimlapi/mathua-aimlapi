@@ -1,5 +1,6 @@
 # Integers
 
+This lesson develops Divisibility rules in number theory. It brings together Definition, The Integers as an algebraic ring and Fundamental properties of the integers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -19,9 +20,9 @@ A rigorous construction models each integer as a class of ordered pairs of natur
 (a,b) \sim (c,d) \quad \longleftrightarrow \quad a + d = b + c
 \]
 
-The pair \((a,b)\) represents the net difference between \(a\) and \(b\):  
+The pair \((a,b)\) represents the net difference between \(a\) and \(b\):
 - Pairs with equal components form the class corresponding to 0.
-- Pairs where the first component dominates form the positive integers.  
+- Pairs where the first component dominates form the positive integers.
 - Pairs where the second dominates form the negative ones.
 
 For example, consider the pair of natural numbers \((2,5).\) In the construction that builds the integers from ordered pairs, this element represents the net amount obtained by comparing its two components. Since the second entry is larger than the first, the pair corresponds to a negative integer:
@@ -158,7 +159,7 @@ In many programming languages, including Java, the modulo operator is written as
 
 ````
 int month = 10; // October
-int result = (month + 3) % 12;  
+int result = (month + 3) % 12;
 System.out.println(result);  // Output: 1  (January)
 // Using modulo 12, the expression (month + 3) does not yield 13.
 // Instead, 13 is reduced to its remainder when divided by 12, which is 1.
@@ -202,3 +203,7 @@ Write $b=ak_1$ and $c=ak_2$. Then $mb+nc = m(ak_1)+n(ak_2) = a(mk_1+nk_2)$, and 
 ### Common mistake
 
 Treating $a\mid(bc)$ as a statement about $a\mid b$ or $a\mid c$. For $6\mid(4\cdot 3)$ neither factor is divisible by 6.
+
+## Related concepts
+
+This lesson builds on Find factors of a number and provides the foundation for Modular arithmetic, Infinitude of primes, Counting divisors and The exponent of a prime in a factorial.

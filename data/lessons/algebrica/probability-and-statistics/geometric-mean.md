@@ -1,3 +1,5 @@
+This lesson develops Geometric mean in statistics. It brings together What is the geometric mean?, Geometric mean logarithmic form and Weighted geometric mean and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the geometric mean?
 
 The **geometric mean** belongs to the family of power means. Unlike the simple [arithmetic mean](<arithmetic-mean/>), it is based on the product of the elements rather than their sum, making it especially useful for measuring average rates of growth, returns over time, or quantities that vary multiplicatively. It captures the central tendency of data that evolves through proportional or percentage changes, offering a more accurate representation than the arithmetic mean when dealing with ratios, indices, or compound phenomena.
@@ -29,14 +31,14 @@ Another useful way to express the geometric mean is through its [logarithmic](<.
 
 Let’s consider the following data set of five positive values:
 
-\(\mathbf{x_i}\)| Values  
----|---  
-\(x_1\)| 2.0  
-\(x_2\)| 3.5  
-\(x_3\)| 4.0  
-\(x_4\)| 5.5  
-\(x_5\)| 6.0  
-  
+\(\mathbf{x_i}\)| Values
+---|---
+\(x_1\)| 2.0
+\(x_2\)| 3.5
+\(x_3\)| 4.0
+\(x_4\)| 5.5
+\(x_5\)| 6.0
+
 In this case, \( n = 5 \). Substituting the values, we get:
 
 \[M_g = (2.0 \times 3.5 \times 4.0 \times 5.5 \times 6.0)^{\frac{1}{5}} \]
@@ -56,14 +58,14 @@ Let’s see how the geometric mean can be applied to determine the overall avera
 
 In the following example, we’ll calculate the geometric mean of Tesla’s monthly returns for the first five months of 2025 to estimate its average monthly performance across the period.
 
-Month (2025)| Return  
----|---  
-January| +12.4%  
-February| –3.8%  
-March| +7.6%  
-April| +2.1%  
-May| +4.5%  
-  
+Month (2025)| Return
+---|---
+January| +12.4%
+February| –3.8%
+March| +7.6%
+April| +2.1%
+May| +4.5%
+
 When dealing with percentage returns, direct multiplication can quickly lead to very small or misleading values, especially when negative returns are involved. To handle this correctly, each percentage return \( x_i \) is first converted into a growth factor by adding 1 (that is, \( 1 + x_i \)). These factors are then multiplied together, the \( n \)-th root is taken, and finally, 1 is subtracted to bring the result back to percentage form.
 
 \[M_g = \left[ \prod_{i=1}^{n} (1 + x_i) \right]^{\frac{1}{n}} - 1 \]
@@ -92,14 +94,14 @@ where \( x_i > 0 \) are the observed values and \( w_i > 0 \) are their associat
 
 Let’s consider the same Tesla example as above, this time applying a set of arbitrary weights chosen according to the rationale shown in the note.
 
-Month| Return| Weight  
----|---|---  
-January| +12.4%| 3  
-February| –3.8%| 1  
-March| +7.6%| 2  
-April| +2.1%| 1  
-May| +4.5%| 3  
-  
+Month| Return| Weight
+---|---|---
+January| +12.4%| 3
+February| –3.8%| 1
+March| +7.6%| 2
+April| +2.1%| 1
+May| +4.5%| 3
+
 ##### January, strong growth period, higher importance. February, Negative month, lower importance. March, partial recovery, medium weight. April, stable month, limited impact. May, positive performance, higher importance.
 
 
@@ -143,3 +145,7 @@ so the logarithm of the geometric mean is the arithmetic mean of the logarithms.
 ### Common mistake
 
 The arithmetic mean of factors answers a different question, the value of a single period whose gain equals the sum of the observed gains. It does not compound, so it overstates the long-run growth whenever the factors vary. Averaging percentage changes directly is worse still: \(+20\%\) and \(-20\%\) average to zero, yet the investment lost 4 percent.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to Geometric mean.

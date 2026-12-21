@@ -2,6 +2,8 @@
 
 Caratheodory's criterion decides which sets are measurable. A set is measurable when it splits every test set additively.
 
+This lesson develops Caratheodory's criterion in real analysis. It brings together Splitting test sets, The sigma-algebra and Measurable sets and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting test sets
 
 A set \(E\) is measurable when \(m^*(A) = m^*(A \cap E) + m^*(A \cap E^c)\) for every set \(A\). Take \(E = [0,1]\) and \(A = [0,2]\). The two pieces have measures 1 and 1, which add to 2. Every interval passes the test.
@@ -41,3 +43,15 @@ Verify the criterion for an interval $E = (a,b)$ in $\mathbb{R}$.
 ### Counterexample
 
 The criterion is not automatic. With a nonmeasurable Vitali set $V$ built from one representative of each coset of $\mathbb{Q}$ in $[0,1]$, taking $A = [0,1]$ gives $m^*(A) = 1$ while $m^*(A \cap V) + m^*(A \cap V^c)$ cannot equal 1 for every rational translate, because countable additivity would force a contradiction with the total length.
+
+## Definition
+
+Caratheodory's criterion decides which sets are measurable.
+
+### Common mistake
+
+A common mistake when working with Caratheodory's criterion is to skip the step "Choose a test set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Outer measure and applies them to Caratheodory's criterion.

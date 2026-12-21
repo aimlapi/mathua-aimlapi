@@ -43,3 +43,15 @@ Solve x/3 + x/4 = 7.
 ### Common mistake
 
 Multiplying by the denominator clears only the fraction it belongs to; the multiplier must be applied to every term. Multiplying x/3 + x/4 = 7 by 3 gives x + 3x/4 = 21, still fractional and easily mishandled. Use a common denominator of all the fractions.
+
+## Definition
+
+Equations with fractional coefficients are cleared by multiplying both sides by a common denominator.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and Arithmetic with negative fractions and applies them to Equations with fractional coefficients.

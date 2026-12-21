@@ -43,3 +43,15 @@ For $z, w \ne 0$, $\arg(zw) \equiv \arg z + \arg w \pmod{2\pi}$ and $\arg(z/w) \
 ## Derivation
 
 Write $z = r_1(\cos\theta_1 + i\sin\theta_1)$ and $w = r_2(\cos\theta_2 + i\sin\theta_2)$. Expanding the product and using the addition formulas for sine and cosine gives $r_1r_2(\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2))$, so the product has argument $\theta_1 + \theta_2$. The congruence, rather than an equality, is essential: the principal branch wraps at $\pm\pi$, and any computation that forgets the wrap can be off by $2\pi$.
+
+## Definition
+
+That single fact explains why multiplication rotates and scales the plane, and it is the bridge between the algebra and the geometry.
+
+### Common mistake
+
+A common mistake when working with Arguments under multiplication is to skip the step "Multiply moduli and add arguments" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Argument of a complex number and Polar form of complex numbers and applies them to Arguments under multiplication.

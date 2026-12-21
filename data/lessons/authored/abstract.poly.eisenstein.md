@@ -43,3 +43,15 @@ Show $x^3 - 3x^2 + 9x - 3$ is irreducible over $\mathbb{Q}$.
 ### Counterexample
 
 The criterion is not necessary, and its failure says nothing. The polynomial $x^2 + x + 1$ is irreducible over $\mathbb{Q}$, but at every prime $p$ either $p \nmid 1$ fails or the lower coefficient 1 is not divisible by $p$; no prime satisfies the hypotheses. Irreducibility can hold for reasons Eisenstein cannot see, and the converse is false.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Eisenstein's criterion is to skip the step "State the relation behind eisenstein's criterion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Irreducible polynomials and applies them to Eisenstein's criterion.

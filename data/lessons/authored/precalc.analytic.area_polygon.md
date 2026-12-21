@@ -2,6 +2,8 @@
 
 The shoelace formula uses the coordinates of a polygon directly. It avoids splitting the figure into triangles.
 
+This lesson develops Area of a polygon from coordinates in precalculus. It brings together The shoelace formula, Triangles and rectangles and Missing coordinates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The shoelace formula
 
 List the vertices in order and repeat the first vertex. Sum the cross products of consecutive coordinates. Half the absolute value of the difference is the area.
@@ -43,3 +45,11 @@ Find the area of the triangle with vertices $(0,0)$, $(4,0)$ and $(1,3)$.
 ### Common mistake
 
 Halving twice, or forgetting that the vertex list must be cyclic. Listing the vertices in an order that crosses itself produces a signed sum that is not the area.
+
+## Definition
+
+Half the absolute value of the difference is the area.
+
+## Related concepts
+
+This lesson builds on The distance formula and applies them to Area of a polygon from coordinates.

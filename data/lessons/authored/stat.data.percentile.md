@@ -40,3 +40,11 @@ which is the generalised inverse of \(F\). For a continuous distribution with st
 ### Common mistake
 
 A percentile is not a percentage of correct answers. Scoring 62 marks and sitting at the 80th percentile says nothing about 62 out of 100; it says that about 80 percent of that group scored lower. Comparing percentiles from two groups of different composition also compares the groups, not the candidates.
+
+## Definition
+
+The kth percentile is a value below which about k percent of the data fall, so the 90th percentile of a score distribution is the mark that nine tenths of the candidates fall short of.
+
+## Related concepts
+
+This lesson builds on Quartiles and applies them to Percentiles.

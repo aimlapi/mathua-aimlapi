@@ -47,3 +47,19 @@ Two triangles have sides 5, 6 and included angle 40°, and sides 5, 6 and includ
 **Answer.** Yes, congruent.
 
 **Check.** Constructing the third side by the law of cosines gives the same value for both, so all three sides match.
+
+## Definition
+
+The Congruence Idea is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Triangle congruence criteria is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of triangles and Triangle angle sum is 180 degrees and applies them to Triangle congruence criteria.

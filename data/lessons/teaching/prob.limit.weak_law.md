@@ -2,6 +2,8 @@
 
 **Weak law of large numbers:** for independent observations with mean $\mu$ and finite variance, the sample mean converges in probability to $\mu$.
 
+This lesson develops The weak law of large numbers in probability theory. It brings together Convergence in probability, Worked: Chebyshev's bound and Weak versus strong and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Convergence in probability
 
 The sample mean converges in probability to the population mean when, for every positive $\varepsilon$, the probability that the two differ by more than $\varepsilon$ tends to zero. This is a statement about the shrinking chance of a departure, not about any single sequence of averages settling down. The word weak marks it against the stronger almost-sure convergence of the strong law.
@@ -33,3 +35,7 @@ When the variance is infinite but the mean is finite, truncate each \(X_i\) at l
 ### Common mistake
 
 The weak law needs a finite mean. The standard Cauchy distribution has no mean, and its sample average has the same Cauchy law for every \(n\); it does not concentrate. A finite variance is sufficient but not necessary, so its absence does not by itself disprove the law.
+
+## Related concepts
+
+This lesson builds on Chebyshev's inequality and provides the foundation for Convergence in probability and The strong law of large numbers.

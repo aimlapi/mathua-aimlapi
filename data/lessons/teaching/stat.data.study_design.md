@@ -2,6 +2,8 @@
 
 Study design determines what a data set can support. A well-designed experiment can support a causal claim. An observational study usually cannot.
 
+This lesson develops Study design in statistics. It brings together Experimental units and groups, Randomized blocks and Proportional allocation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Experimental units and groups
 
 The experimental units are the people, plants or objects that receive a treatment. A treatment group receives one condition. A control group receives a baseline or placebo condition.
@@ -50,3 +52,11 @@ the difference in what the two groups would have done without treatment. Blockin
 ### Common mistake
 
 Randomisation does not guarantee that the groups look alike in any one realised experiment; it guarantees that the assignment is independent of the potential outcomes in expectation. Checking baseline balance is still worth doing, but a chance imbalance is not evidence of a broken design.
+
+## Definition
+
+The experimental units are the people, plants or objects that receive a treatment.
+
+## Related concepts
+
+This lesson builds on Read data from tables and charts and provides the foundation for The paired t test and Missing-data mechanisms and imputation.

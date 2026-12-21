@@ -43,3 +43,11 @@ Let $B = (0,0,1)$ and $A_0 = \tfrac{1}{2}(-y, x, 0)$.
 ### Common mistake
 
 Treating the vector potential as physical. Two different $A$ fields describe the same $B$; only gauge-invariant combinations such as $\oint A\cdot dl$ around a closed loop may be measured, and that equals the enclosed flux.
+
+## Definition
+
+The magnetic field, which is the curl of the potential, does not change.
+
+## Related concepts
+
+This lesson builds on Vector potentials and applies them to Gauge transformations.

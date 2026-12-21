@@ -1,3 +1,5 @@
+This lesson develops Complex logarithm and branches in complex numbers. It brings together Principal value selection, Cuts enable branches and Product law needs correction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The real exponential is a bijection from $\mathbb{R}$ to $(0,\infty),$ and its inverse function is the real logarithm. The complex exponential has period $2\pi i,$ so it is not injective on $\mathbb{C}.$ For every $w\in\mathbb{C}$ and every integer $k\in\mathbb{Z},$ we have:

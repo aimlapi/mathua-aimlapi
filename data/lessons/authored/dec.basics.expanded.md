@@ -37,3 +37,15 @@ Write 407.25 in expanded form.
 ### Common mistake
 
 The digit's value depends on its position, not on the digit alone. Writing 0.25 as "2 + 5" or as "twenty-five hundredths plus five" ignores the place values; the 2 means two tenths and the 5 means five hundredths. Each digit must be multiplied by its own power of ten.
+
+## Definition
+
+Each position to the right of the point is a tenth, then a hundredth, and so on, so the digits multiply powers of ten that get smaller.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Decimal place value and applies them to Expanded form of decimals.

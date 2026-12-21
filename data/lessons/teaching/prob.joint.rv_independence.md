@@ -2,6 +2,8 @@
 
 **Independence:** two random variables are independent when their joint distribution factors into the product of their marginals everywhere, and only then.
 
+This lesson develops Independent random variables in probability theory. It brings together The factorisation, Worked: expectations factor and Stronger than uncorrelatedness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The factorisation
 
 Independence means $p(x, y) = p_X(x) p_Y(y)$ at every pair, with the same statement for densities. Equivalently, the events that $X$ lies in a set and $Y$ lies in another are independent for every choice of the two sets. The joint law is then fully reconstructed from the two margins.
@@ -39,3 +41,7 @@ Finite unions of rectangles generate the product sigma-algebra, so the product r
 ### Common mistake
 
 Zero correlation does not imply independence for general joint densities. Let \(X\) be uniform on \([-1,1]\) and let \(Y=X^2\). Then \(\mathrm{Cov}(X,Y)=\mathbb{E}[X^3]=0\), but \(Y\) is a deterministic function of \(X\), so the joint density is supported on a curve and does not factorise. The implication does hold for jointly Gaussian variables, which is a special property of that family.
+
+## Related concepts
+
+This lesson builds on Marginal distributions and provides the foundation for Convolution of random variables.

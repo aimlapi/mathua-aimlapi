@@ -39,3 +39,7 @@ A Poisson variable with mean $\lambda$ has $p(k)=e^{-\lambda}\lambda^k/k!$. Chec
 ### Common mistake
 
 using $p(k)$ as a probability for ranges, or summing over all integers when the support is only nonnegative.
+
+## Related concepts
+
+This lesson builds on Random variables and provides the foundation for The binomial distribution, Joint probability mass functions, The Poisson distribution and Probability generating functions.

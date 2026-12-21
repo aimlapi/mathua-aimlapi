@@ -64,3 +64,15 @@ splitting: the sequence splits because `Hom(H_n,Z)` is free, but no splitting ca
 be chosen compatibly with all maps, so `H^n` is not a functor isomorphic to
 `Hom(H_n,Z) + Ext(H_{n-1},Z)` in a natural way. Treating the splitting as canonical
 produces wrong answers for induced maps.
+
+## Definition
+
+The Ext term records torsion and vanishes when the homology is free.
+
+### Common mistake
+
+A common mistake when working with The universal coefficient theorem is to skip the step "Read the rank" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cohomology and applies them to The universal coefficient theorem.

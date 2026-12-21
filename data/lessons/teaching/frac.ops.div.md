@@ -705,3 +705,11 @@ Divide, and write the answer in simplified form: $\frac{5}{14} \div \frac{15}{28
 ### Common mistake
 
 Invert the divisor, not the dividend: $\frac{3}{4} \div \frac{1}{8} = \frac{3}{4} \times \frac{8}{1} = 6$, not $\frac{4}{3} \times \frac{1}{8}$. Dividing by a fraction below one enlarges the result, so 6 is the sanity check.
+
+## Definition
+
+Inverting the divisor and multiplying answers the question in one step, which is why $\frac{3}{4} \div \frac{1}{8}$ counts eighths and gives 6.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and provides the foundation for Divide a whole number by a fraction, Fraction division word problems, Complex fractions and How many fractions fit into a whole.

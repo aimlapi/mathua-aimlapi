@@ -45,3 +45,11 @@ which can be written as a two-step recursion or as a single step on an augmented
 ### Common mistake
 
 Reusing a stale gradient indefinitely to save evaluations. The convergence proof requires the gradient to be one step old; an older one changes the recursion and the damping argument no longer applies.
+
+## Definition
+
+The update direction is twice the current gradient minus the previous gradient.
+
+## Related concepts
+
+This lesson builds on The extragradient method and Momentum and applies them to Optimistic gradient.

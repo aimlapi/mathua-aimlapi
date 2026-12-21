@@ -2,6 +2,8 @@
 
 Elliptic functions are meromorphic and doubly periodic. They are the natural functions on a torus.
 
+This lesson develops Elliptic functions in complex numbers. It brings together Find the periods, Locate the poles and Use the addition relation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Find the periods
 
 A nonconstant elliptic function has two independent periods. The period lattice generates all periods. The quotient of the plane by the lattice is a torus.
@@ -43,3 +45,11 @@ Verify the period 2.
 ### Common mistake
 
 The theorem forbids non-constant *entire* doubly periodic functions, not meromorphic ones. Claiming that no doubly periodic function exists ignores $\wp$ and the elliptic functions built from it; the correct statement is that a non-constant elliptic function must have poles, and the sum of the residues in a fundamental parallelogram is zero, so it cannot have a single simple pole.
+
+## Definition
+
+Elliptic functions are meromorphic and doubly periodic.
+
+## Related concepts
+
+This lesson builds on Laurent series and Liouville's theorem and provides the foundation for Modular forms.

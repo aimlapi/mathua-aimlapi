@@ -27,3 +27,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Lining up the right-hand digits instead of the decimal points, which silently changes the place value of every digit.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and applies them to Adding decimals.

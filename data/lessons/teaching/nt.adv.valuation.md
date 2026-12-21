@@ -1,5 +1,7 @@
 # p-adic Valuations
 
+This lesson develops p-adic valuations in number theory. It brings together The p-adic Valuation, Valuations of Factorials and Valuations in Products and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The p-adic Valuation
 
 The p-adic valuation of an integer is the exponent of the prime p in its factorisation. It measures how divisible the integer is by p, and it turns multiplicative questions into additive ones. The valuation of a product is the sum of the valuations, and the valuation of a power is the exponent times the valuation.
@@ -37,3 +39,11 @@ Write $x=p^a u$, $y=p^b v$ with $p\nmid u$, $p\nmid v$. Then $xy=p^{a+b}uv$ and 
 ### Common mistake
 
 Assuming equality always holds for sums. Steps 3 and 4 show that equal valuations can cancel and raise $v_p(x+y)$ above the minimum.
+
+## Definition
+
+The p-adic valuation of an integer is the exponent of the prime p in its factorisation.
+
+## Related concepts
+
+This lesson builds on The exponent of a prime in a factorial and Divisibility rules and applies them to p-adic valuations.

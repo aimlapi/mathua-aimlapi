@@ -1,5 +1,7 @@
 # Edge covers
 
+This lesson develops Edge covers in graph theory. It brings together Covering every vertex, Testing a proposed cover and Edge covers and matchings and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Covering every vertex
 
 An edge cover is a set of edges that touches every vertex of a graph. The minimum edge cover is the smallest such set. A graph with an isolated vertex has no edge cover, so the concept applies to graphs in which every vertex has at least one incident edge. For a star with one centre and k leaves, every leaf needs its own edge, so the minimum has k edges.
@@ -33,3 +35,11 @@ Start from a maximum matching and, for each unmatched vertex, add one incident e
 ### Common mistake
 
 confusing edge covers with vertex covers; the formulas involve different parameters.
+
+## Definition
+
+An edge cover is a set of edges that touches every vertex of a graph.
+
+## Related concepts
+
+This lesson builds on Vertex covers and applies them to Edge covers.

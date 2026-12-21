@@ -15,7 +15,7 @@ When $x$ and $y$ are two variables where the rate of change between any two  poi
 Considering the definition for  rate of change , this means that when $x$ and $y$ are two variables where the rate of change between two points is always the same, then you can calculate slope, $m$, by finding two distinct data points $(x_1,y_1)$ and $(x_2,y_2)$, and calculating
 
 $$
- m=\frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+ m=\frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}
 $$
 
 .
@@ -41,7 +41,7 @@ On Dec. 31, Yara had only $$\$50$$ in her savings account. For the the new year,
 We can model the balance, $y$ (measured in dollars) in Yara's savings account $x$ weeks after she started making deposits with an equation. Since Yara started with $$\$50$$ and adds $$\$20$$ each week, then $x$ weeks after she started making deposits,
 
 $$
- y = 50 + 20x 
+ y = 50 + 20x
 $$
 
 where $y$ is a dollar amount. Notice that the slope, $20\,\frac{\text{dollars}}{\text{wk}}$, is used as the multiplier for $x$, the number of weeks that have passed.
@@ -85,7 +85,7 @@ To find a line's slope using its graph, we first identify two points on it and t
 Notice that the *change* in $y$ is negative, because the amount of gas is decreasing. Since we chose points with integer coordinates, we can easily calculate the slope:
 
 $$
- \text{slope}=\frac{-2\,\text{gallons}}{3\,\text{hours}}=-\frac{2}{3}\,\frac{\text{gal}}{\text{h}} 
+ \text{slope}=\frac{-2\,\text{gallons}}{3\,\text{hours}}=-\frac{2}{3}\,\frac{\text{gal}}{\text{h}}
 $$
 
 . In the given context, this slope implies gas in the tank is *decreasing* at the rate of $\frac{2}{3}$$\text{gallon}/$. Since this slope is written as a fraction, another way to understand it is that Kiran is using 2 gallons of gas every 3 hours.
@@ -169,7 +169,7 @@ Here is a picture-free approach. We know that after $3\,\text{year}$, the height
 Now we can write an alternative to   :
 
 $$
- \text{slope}=m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+ \text{slope}=m=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}
 $$
 
 This is known as the *slope formula*. The following graphs help to understand why  this formula works. Basically, we are still using a slope triangle to calculate the slope.
@@ -189,7 +189,7 @@ A line passes the points $(-5,25)$ and $(4,-2)$. Find this line's slope.
 If you are new to this formula, it may help to label each number before using the formula. The two given points are:
 
 $$
- (\overset{x_1}{-5},\overset{y_1}{25}) \qquad (\overset{x_2}{4},\overset{y_2}{-2}) 
+ (\overset{x_1}{-5},\overset{y_1}{25}) \qquad (\overset{x_2}{4},\overset{y_2}{-2})
 $$
 
 Now apply the  slope formula :
@@ -241,3 +241,7 @@ Find the slope through $(1,2)$ and $(4,11)$.
 ### Common mistake
 
 Subtracting in inconsistent order, such as $y_2-y_1$ over $x_1-x_2$, which flips the sign of the slope.
+
+## Related concepts
+
+This lesson builds on Plot points on the coordinate plane and Solve ax + b = c and provides the foundation for Slope-intercept form y = mx + b, Equation of a line through two points, Average rate of change on an interval and Point-slope form of a line.

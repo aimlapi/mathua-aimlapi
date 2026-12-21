@@ -2,6 +2,8 @@
 
 Rolle's theorem guarantees a horizontal tangent between two points of equal height. It is the engine behind the mean value theorem.
 
+This lesson develops Rolle's theorem in one variable in real analysis. It brings together Equal endpoints, The interior critical point and Proving the mean value theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equal endpoints
 
 Let \(f\) be continuous on \([a,b]\) and differentiable inside, with \(f(a) = f(b)\). Then some \(c\) in \((a,b)\) has \(f'(c) = 0\). The function \(f(t) = t^2 - 4t + 3\) has \(f(0) = f(4) = 3\), and \(f'(t) = 2t - 4\) vanishes at \(c = 2\).
@@ -41,3 +43,15 @@ Apply Rolle to $f(x) = x^2 - 4x + 3$ on $[1,3]$.
 ### Counterexample
 
 Differentiability on the open interval is essential. On $[-1,1]$ the function $f(x) = |x|$ is continuous with $f(-1) = 1 = f(1)$, yet $f'(x) = 1$ for $x > 0$ and $-1$ for $x < 0$, so no interior point has zero derivative. The extremum at 0 is a corner, and Fermat's theorem needs differentiability at that point.
+
+## Definition
+
+It is the engine behind the mean value theorem.
+
+### Common mistake
+
+A common mistake when working with Rolle's theorem in one variable is to skip the step "Check continuity on the closed interval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The mean value theorem and applies them to Rolle's theorem in one variable.

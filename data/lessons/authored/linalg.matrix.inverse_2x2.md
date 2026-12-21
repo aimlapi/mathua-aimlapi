@@ -1,5 +1,7 @@
 # The inverse of a two-by-two matrix
 
+This lesson develops The inverse of a two-by-two matrix in linear algebra. It brings together The two-by-two formula, Why the determinant divides and Inverses of larger matrices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two-by-two formula
 
 For a matrix with entries \(a\), \(b\), \(c\) and \(d\), the inverse is
@@ -47,3 +49,11 @@ Invert $A=\begin{pmatrix}4&7\\2&6\end{pmatrix}$.
 ### Common mistake
 
 Swapping $a$ and $d$ but also swapping $b$ and $c$ without the sign change; the off-diagonal entries must be negated and transposed relative to their original positions.
+
+## Definition
+
+For a matrix with entries \(a\), \(b\), \(c\) and \(d\), the inverse is.
+
+## Related concepts
+
+This lesson builds on Determinant of a 2x2 matrix and provides the foundation for Leontief input-output models and The invertible matrix theorem.

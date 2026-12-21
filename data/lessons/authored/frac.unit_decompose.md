@@ -27,3 +27,11 @@ Decompose \(\frac{5}{6}\) and verify: it is \(\frac{1}{6} + \frac{1}{6} + \frac{
 ### Common mistake
 
 The denominator of \(\frac{3}{4}\) does not become 3 in its decomposition: it is \(\frac{1}{4} + \frac{1}{4} + \frac{1}{4}\), three copies of one quarter. The numerator counts copies, it does not name the size of the part.
+
+## Definition
+
+A unit fraction has numerator one, and it is the building block of every fraction with that denominator.
+
+## Related concepts
+
+This lesson builds on Reciprocals and applies them to Unit fractions.

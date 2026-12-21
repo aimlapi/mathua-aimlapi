@@ -2,6 +2,8 @@
 
 A logarithmic scale reports how many powers of ten separate two values. Equal distances on the scale mean equal multiplicative factors.
 
+This lesson develops Logarithmic scales and orders of magnitude in algebra. It brings together Orders of magnitude, Decades and factors and Reading a logarithm and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Orders of magnitude
 
 One order of magnitude is a factor of 10. A value \(10^k\) times another differs by \(k\) orders of magnitude.
@@ -43,3 +45,11 @@ The distance between $x_1$ and $x_2$ on the scale is proportional to $\log x_2-\
 ### Common mistake
 
 reading a logarithmic scale as linear, so that a step of 1 is mistaken for adding a constant amount.
+
+## Definition
+
+One order of magnitude is a factor of 10.
+
+## Related concepts
+
+This lesson builds on Evaluate logarithms and applies them to Logarithmic scales and orders of magnitude.

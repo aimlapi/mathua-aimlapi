@@ -21,3 +21,11 @@ One form for both terms turns the subtraction into a single step.
 Align the decimal points, not the right-hand digits. For \(1.5-0.25\), pad
 1.5 to 1.50 and subtract to get 1.25. Writing 0.25 under 1.5 flush right
 lines up the tenths with the hundredths and produces a digit string that is not a difference.
+
+## Definition
+
+A fraction and a decimal subtract once both are written in the same form.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and Convert fraction to decimal and applies them to Subtracting a decimal from a fraction.

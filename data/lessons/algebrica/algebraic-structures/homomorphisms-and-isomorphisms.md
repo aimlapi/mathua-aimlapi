@@ -1,3 +1,5 @@
+This lesson develops Group homomorphisms in abstract algebra. It brings together Homomorphisms preserve structure, Kernel detects injectivity and Sign of a permutation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The general idea
 
 Every algebraic structure considered here has an underlying set, one or more operations such as addition, multiplication, or scalar multiplication, and sometimes distinguished elements such as an identity or a zero.
@@ -213,3 +215,15 @@ Compute kernel, image and quotient for $\varphi : \mathbb{Z} \to \mathbb{Z}_6$ w
 ### Counterexample
 
 The image of a normal subgroup need not be normal unless the target map is onto. Let $G = S_3$, let $N = A_3$ (normal), and let $H = S_4$ with $\varphi$ the inclusion into the subgroup fixing 4. Then $\varphi(N) = A_3$ is a subgroup of $S_4$ but not normal there, since conjugating a 3-cycle by a 4-cycle produces $(1\,4\,2)$, outside $A_3$. Normality is preserved under surjections, and the inclusion is not one.
+
+## Definition
+
+A homomorphism is a function between two algebraic structures of the same type.
+
+### Common mistake
+
+A common mistake when working with Group homomorphisms is to skip the step "Check phi(a*b) against phi(a)*phi(b)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subgroups and cosets and What is a function: domain and range and provides the foundation for Quotient rings, Quotient groups and isomorphism theorems, Group automorphisms and Module homomorphisms.

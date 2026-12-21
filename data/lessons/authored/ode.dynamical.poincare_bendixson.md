@@ -41,3 +41,11 @@ $x'=x-y-x(x^2+y^2)$, $y'=x+y-y(x^2+y^2)$.
 ### Common mistake
 
 Applying the theorem in three dimensions. In $\mathbb R^3$ the limit set can be a torus or a strange attractor; the Lorenz system has non-periodic bounded orbits.
+
+## Definition
+
+A trapping region is compact and the flow enters it across the boundary and never leaves.
+
+## Related concepts
+
+This lesson builds on Limit cycles and applies them to The Poincare-Bendixson theorem.

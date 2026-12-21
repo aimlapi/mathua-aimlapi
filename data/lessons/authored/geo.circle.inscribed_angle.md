@@ -1,5 +1,7 @@
 # Inscribed and central angles
 
+This lesson develops Inscribed and central angles in geometry. It brings together The inscribed-angle theorem, The semicircle case and Angles on the same arc and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inscribed-angle theorem
 
 An angle whose vertex lies on a circle and whose sides are chords is inscribed. The theorem says an inscribed angle is half the central angle that subtends the same arc.
@@ -29,3 +31,19 @@ Draw the diameter through the vertex. Each half of the figure forms an isosceles
 ## Worked example
 
 An arc measures 110°. Find an inscribed angle subtending it. **Step 1.** The inscribed angle is half the arc. **Step 2.** 110/2 = 55°. **Step 3.** The central angle would be 110°. **Answer.** 55°. **Check.** 55 × 2 = 110, matching the arc measure.
+
+## Definition
+
+An angle whose vertex lies on a circle and whose sides are chords is inscribed.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Inscribed and central angles is to skip the step "Define an inscribed angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of angles: acute, right, obtuse and provides the foundation for Cyclic quadrilaterals, The tangent-chord angle, Segments in intersecting chords and Arc measure and arc length.

@@ -1,5 +1,7 @@
 # Point-Slope Form of a Line
 
+This lesson develops Point-slope form of a line in algebra. It brings together The Point-Slope Form, Building an Equation and Converting Forms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Point-Slope Form
 
 The point-slope form of a line is y - y1 = m(x - x1), where m is the slope and (x1, y1) is any point on the line. It follows directly from the slope formula: the slope between (x1, y1) and any other point (x, y) is (y - y1)/(x - x1), and setting that equal to m gives the form after multiplying both sides. Because any point on the line works, the same line has many correct point-slope equations.
@@ -37,3 +39,11 @@ Write the line with slope $-3$ through $(4,-2)$, then convert to slope-intercept
 ### Common mistake
 
 Writing $y+y_1=m(x+x_1)$, which uses the wrong signs and moves the line to a different point.
+
+## Definition
+
+The point-slope form of a line is y - y1 = m(x - x1), where m is the slope and (x1, y1) is any point on the line.
+
+## Related concepts
+
+This lesson builds on Slope of a line from two points and Slope-intercept form y = mx + b and applies them to Point-slope form of a line.

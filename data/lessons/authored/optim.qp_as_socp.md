@@ -48,3 +48,11 @@ which is one rotated second-order cone constraint. An equality \(Ax = b\) is two
 ### Common mistake
 
 Dropping the constant \(-\tfrac12 c^\top Q^{-1}c\). The cone constraint is unchanged, but the reported optimal value is then wrong by that amount, which shows up as a solver value that disagrees with a direct evaluation of the objective.
+
+## Definition
+
+A convex quadratic becomes a second-order cone constraint once a square root is moved into a norm.
+
+## Related concepts
+
+This lesson builds on Second-order cone programs and Quadratic programs and applies them to Convex quadratics as cone programs.

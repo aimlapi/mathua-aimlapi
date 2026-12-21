@@ -39,3 +39,7 @@ Calls arrive at rate 2 per minute. Find the probability of exactly 5 calls in 3 
 ### Common mistake
 
 treating the rate as the count. At rate 2 per minute the expected count over 3 minutes is 6, not 2, and the exponential gap mean is half a minute, not two.
+
+## Related concepts
+
+This lesson builds on Poisson distribution and provides the foundation for Renewal theory and Queueing processes.

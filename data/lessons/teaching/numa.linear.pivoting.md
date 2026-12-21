@@ -2,6 +2,8 @@
 
 **Partial pivoting:** at each stage of elimination, interchange rows so that the largest available entry in the current column becomes the pivot.
 
+This lesson develops Partial pivoting in numerical analysis. It brings together Why the pivot size matters, Worked: avoiding a small pivot and The guarantee and its limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why the pivot size matters
 
 Elimination divides by the pivot and multiplies by the multiplier, so a tiny pivot produces a large multiplier and magnifies any rounding error. Choosing the largest available entry in the column as the pivot keeps the multipliers at most one in absolute value, which controls the growth of error. The interchange is recorded and applied to the right-hand side as well.
@@ -35,3 +37,7 @@ The multiplier is the ratio of an entry to the pivot, and the pivot is the maxim
 ### Common mistake
 
 pivoting only when an entry is exactly zero; near-zero pivots are the dangerous case and they are not zero.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and applies them to Partial pivoting.

@@ -2,6 +2,8 @@
 
 An absolute value measures distance. An inequality such as \(|x-h|\le r\) describes all points within a fixed distance of \(h\).
 
+This lesson develops Absolute-value inequalities on a number line in algebra. It brings together Distance on a number line, The interval and Counting integers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Distance on a number line
 
 The expression \(|x-h|\) is the distance from \(x\) to \(h\). The inequality \(|x-h|\le r\) keeps points at most \(r\) away.
@@ -47,3 +49,11 @@ Sketch $y=-2|x-1|+3$.
 ### Common mistake
 
 Plotting the vertex at $(h,k)$ with the wrong sign, or assuming the V always opens upward.
+
+## Definition
+
+An inequality such as \(|x-h|\le r\) describes all points within a fixed distance of \(h\).
+
+## Related concepts
+
+This lesson builds on Inequalities with absolute value and applies them to Absolute-value inequalities on a number line.

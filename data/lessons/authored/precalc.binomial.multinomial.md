@@ -2,6 +2,8 @@
 
 The multinomial theorem expands a power of a sum with more than two terms. Each monomial coefficient counts the ways to choose the exponents.
 
+This lesson develops The multinomial theorem in precalculus. It brings together The multinomial coefficient, Number of terms and Evaluating at one and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The multinomial coefficient
 
 The coefficient of a product of powers is the factorial of the total exponent divided by the product of the factorials of the exponents. The exponents must sum to the total. The coefficient is an integer.
@@ -47,3 +49,11 @@ Count the distinct arrangements of the letters of MISSISSIPPI.
 ### Common mistake
 
 Dividing by $4!4!2!$ but forgetting that each group's permutations are independent, or using $4!$ once for both I and S. Each repeated letter contributes its own factorial.
+
+## Definition
+
+The coefficient of a product of powers is the factorial of the total exponent divided by the product of the factorials of the exponents.
+
+## Related concepts
+
+This lesson builds on Binomial theorem and Pascal's triangle and applies them to The multinomial theorem.

@@ -2,6 +2,8 @@
 
 The Euler-Poincaré formula equates the alternating sum of Betti numbers with the Euler characteristic. It holds for every finite CW complex.
 
+This lesson develops The Euler-Poincare formula in topology. It brings together The formula, The torus and The total Betti number and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 For a finite complex, \(\chi = \sum_k (-1)^k b_k\). The sum is finite because the Betti numbers vanish above the dimension.
@@ -64,3 +66,15 @@ cell in every even dimension, the alternating cell sum is the divergent series
 generated. For infinite-type complexes the Betti sum must be replaced by a
 convergent generating-function identity, and treating the divergent alternating sum
 as an Euler characteristic gives nonsense such as `1/2`.
+
+## Definition
+
+The sum is finite because the Betti numbers vanish above the dimension.
+
+### Common mistake
+
+A common mistake when working with The Euler-Poincare formula is to skip the step "Alternate the Betti numbers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain complexes and applies them to The Euler-Poincare formula.

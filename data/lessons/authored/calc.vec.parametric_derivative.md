@@ -57,3 +57,11 @@ which equals \(3/4\) at \(t = 1\).
 ### Common mistake
 
 The second derivative is not \(y''/x''\). Dividing \(6t\) by 2 would give 3 at \(t=1\), but the correct value is \(3/4\). The extra division by \(x'\) comes from differentiating with respect to \(x\), not \(t\).
+
+## Definition
+
+A parametrised curve describes a path by giving each coordinate as a function of a third variable, \(t\), which is why it can carry loops and vertical stretches that a graph cannot.
+
+## Related concepts
+
+This lesson builds on Chain rule and provides the foundation for The second derivative of a parametric curve, Arc length of a parametrised curve, Curvature and Line integrals.

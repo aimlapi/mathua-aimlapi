@@ -1,5 +1,7 @@
 # nth Roots and Radical Notation
 
+This lesson develops nth roots and radical notation in algebra. It brings together The Meaning of a Root, Roots and Exponents and Domain and Sign and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Meaning of a Root
 
 The nth root of a number a is a value whose nth power is a. In symbols, the nth root of a is written with a radical sign and an index n. When the index is two it is usually omitted and called the square root. The number under the sign is the radicand. Evaluating a root means finding the base that produces the radicand when raised to the index, so the cube root of 27 is 3 because 3^3 = 27.
@@ -37,3 +39,7 @@ Evaluate $\sqrt[3]{-8}$, $\sqrt[4]{16}$ and $\sqrt[4]{-16}$.
 ### Common mistake
 
 Writing $\sqrt{x^2}=x$. It equals $|x|$: at $x=-3$ the root is 3, not $-3$.
+
+## Related concepts
+
+This lesson builds on Simplifying radical expressions and Evaluate simple exponents and applies them to nth roots and radical notation.

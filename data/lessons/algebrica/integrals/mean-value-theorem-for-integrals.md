@@ -1,3 +1,5 @@
+This lesson develops Mean value theorem for integrals in calc2. It brings together Statement of the integral mean value theorem, The average value of a function and Worked averages and weights and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 The mean value theorem for integrals is fairly simple and can be understood intuitively without even examining its formal statement and proof. Consider the graph of a function defined and continuous on a given interval. The function's average value lies between its minimum and maximum and, by continuity, the function attains it at least once. If we regard the horizontal line at this value as a threshold, the area between the graph and the line where the graph lies above it cancels the corresponding area where the graph lies below it. When the function is nonnegative, its integral over the interval is therefore the area of a rectangle whose base is the chosen interval and whose height is the average value. Keep in mind from the outset that the main application of this theorem is in the proof of the first fundamental theorem of calculus, where it converts the difference quotient of the accumulation function into a value of the integrand.
@@ -208,3 +210,15 @@ Since $F(b)-F(a)=\int_a^b f$ and $F'(c)=f(c)$,
 $$\int_a^b f(x)\,dx=f(c)(b-a).$$
 
 This derivation shows why continuity is enough: it guarantees that $F$ is differentiable with derivative $f$, which is exactly the hypothesis Lagrange's theorem needs. The weighted form follows by applying the same argument to the function $G(x)=\int_a^x f(t)g(t)\,dt$ and comparing with $\int_a^x g$, or by the min-max argument given in the lesson.
+
+## Definition
+
+The mean value theorem for integrals is fairly simple and can be understood intuitively without even examining its formal statement and proof.
+
+### Common mistake
+
+A common mistake when working with Mean value theorem for integrals is to skip the step "Read integral of f over [a,b] as f(c)(b-a)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Jensen's inequality for integrals.

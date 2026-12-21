@@ -1,5 +1,7 @@
 # The trace as a sum of eigenvalues
 
+This lesson develops The trace as a sum of eigenvalues in linear algebra. It brings together The trace, Why it is the sum and Using it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The trace
 
 The trace of a square matrix is the sum of its diagonal entries. For a two-by-two matrix it is the sum of the two numbers on the main diagonal, and it takes one glance to compute.
@@ -43,3 +45,11 @@ For $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$.
 ### Common mistake
 
 Using the product of the diagonal entries as the determinant for a non-triangular matrix, or summing eigenvalues without multiplicity when there is a repeated root.
+
+## Definition
+
+The trace of a square matrix is the sum of its diagonal entries.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and provides the foundation for Trace identities.

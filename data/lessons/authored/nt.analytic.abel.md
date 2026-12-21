@@ -46,3 +46,11 @@ Forgetting the boundary term $A(x)f(x)$: summation by parts is a telescoping ide
 **Answer.** At $x=10$: $x\log x-x=23.0259-10=13.0259$, while the exact $\log(10!)=\log 3628800=15.1044$, and the difference 2.0785 is exactly the $O(\log x)$ error from the fractional part.
 
 **Check.** Stirling's formula gives the same expansion, $\log(n!)=n\log n-n+\tfrac12\log(2\pi n)$, and its leading terms agree with the Abel-summation computation.
+
+## Definition
+
+It is the discrete analogue of integration by parts.
+
+## Related concepts
+
+This lesson builds on Arithmetic functions and Dirichlet convolution and applies them to Abel summation.

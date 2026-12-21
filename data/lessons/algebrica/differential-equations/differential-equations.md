@@ -1,3 +1,5 @@
+This lesson develops What is a differential equation in differential equations. It brings together What Are Differential Equations?, Order of a differential equation and Forms and Types of Differential Equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What Are Differential Equations?
 
 An ordinary differential equation is a relation involving a function \( f(x) \), defined on an interval \( I \subset \mathbb{R} \), together with a finite number of its [derivatives](<../derivatives>). The equation is required to hold for all \( x \) in the interval \( I \). The general form of an ordinary differential equation of order \( n \) is:
@@ -183,3 +185,7 @@ Classify $y''+y=0$ and $y'=y^2$.
 ### Common mistake
 
 Counting the number of constants rather than the order, or calling an equation linear because each term looks simple: $y y'=1$ is nonlinear.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and Indefinite integrals and antiderivatives and provides the foundation for Separable differential equations, First-order PDEs and characteristics, Slope fields and solution curves and Existence and uniqueness of solutions.

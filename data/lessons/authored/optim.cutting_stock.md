@@ -41,3 +41,11 @@ The cutting stock problem is a set covering integer program with one variable pe
 ### Common mistake
 
 Rounding each fractional pattern variable up independently and adding the results. That overcounts rolls; the residual demand must be recomputed after rounding, because the rounded patterns already cover part of it.
+
+## Definition
+
+Each cutting pattern is a column, and the pattern set is far too large to list.
+
+## Related concepts
+
+This lesson builds on Column generation and Integer programming and applies them to The cutting stock problem.

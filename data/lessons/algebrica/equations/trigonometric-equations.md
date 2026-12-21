@@ -146,3 +146,15 @@ Solve $2\cos\theta - 1 = 0$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 Dividing by a trigonometric factor can destroy solutions, which is why factoring is safer than cancelling. The equation $\sin\theta\cos\theta = \cos\theta$ has solutions where $\cos\theta = 0$, namely $\pi/2$ and $3\pi/2$, as well as $\sin\theta = 1$; cancelling the cosine loses the first two. Every solution of the cancelled factor must be checked against the original.
+
+## Definition
+
+Trigonometric equations are [equations](<../equations>) in which the unknown appears as the argument of trigonometric functions.
+
+### Common mistake
+
+A common mistake when working with Basic trigonometric equations is to skip the step "Bound solvable sin x = m to |m| <= 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and provides the foundation for Homogeneous trigonometric equations, Trigonometric inequalities, Quadratic trigonometric equations and General solutions of trigonometric equations.

@@ -43,3 +43,15 @@ Compute $\operatorname{Res}(x^2 - 2, x - 1)$.
 ### Counterexample
 
 The resultant can vanish without a common factor in the coefficient field, which is why the theorem says algebraic closure. Over $\mathbb{F}_2$ the polynomials $x^2 + x + 1$ and $x + 1$ have resultant $1 + 1 + 1 = 1$, nonzero, so no issue arises; a genuine subtlety is that $\operatorname{Res}(f, g) = 0$ does not by itself exhibit a common factor in $K[x]$, only a common root after extending scalars, as with $x^2 - 2$ and $x^2 - 2x$ over $\mathbb{Q}$ where the common factor exists but the shared root is clearer geometrically.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Resultants is to skip the step "State the relation behind resultants" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polynomial rings and field extensions and provides the foundation for Discriminants of polynomials.

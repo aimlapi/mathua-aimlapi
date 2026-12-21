@@ -45,3 +45,11 @@ Apply the second theorem to $A = 2\mathbb{Z}$ and $B = 3\mathbb{Z}$ inside $\mat
 ### Counterexample
 
 The isomorphism theorems can fail for modules with a one-sided structure that breaks additivity, so linearity is essential. A map that is additive but not scalar-linear can have a kernel that is not a submodule: on $\mathbb{Z}[x]$ as a $\mathbb{Z}$-module, the map $f \mapsto f(1)$ is $\mathbb{Z}$-linear with kernel $(x-1)$, but a map that ignores the scalar action may produce a kernel closed under addition only. The theorem is about module maps, and dropping the scalar condition removes the conclusion.
+
+### Common mistake
+
+A common mistake when working with Module homomorphisms is to skip the step "Check f(x + y) = f(x) + f(y)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modules: definition, examples, and properties and Group homomorphisms and provides the foundation for Finitely generated modules, Ext and Tor and Exact functors.

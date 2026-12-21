@@ -1,5 +1,7 @@
 # Coterminal angles
 
+This lesson develops Coterminal angles in trigonometry. It brings together The direction an angle names, Reducing to the first turn and Angles below zero and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Turning past a full circle
 
 Angles are directions, and a direction does not care how many times you went around before you
@@ -53,3 +55,15 @@ Reduce $-100^\circ$ to its positive coterminal representative.
 ### Counterexample
 
 Coterminal is not the same as congruent, and a negative angle is not simply the corresponding positive acute one. The angles $30^\circ$ and $-30^\circ$ are not coterminal: their sines are opposite, and their difference is $60^\circ$, not a multiple of $360^\circ$. Reflecting an angle across the axis changes the point, while coterminality keeps it fixed.
+
+## Definition
+
+Angles are directions, and a direction does not care how many times you went around before you stopped.
+
+### Common mistake
+
+A common mistake when working with Coterminal angles is to skip the step "Separate the direction from the number of turns" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion and provides the foundation for Signed angles and clockwise rotation.

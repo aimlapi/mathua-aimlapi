@@ -39,3 +39,11 @@ Solve $3\sin\theta + 4\cos\theta = 5$.
 ### Counterexample
 
 When $|c| > R$ there is no solution, and the algebra still produces a formal answer if the range is ignored. For $3\sin\theta + 4\cos\theta = 6$ the reduced equation reads $\sin(\theta+\phi) = 6/5$, which no angle satisfies. Applying an inverse to $6/5$ returns an undefined value, and treating it as an angle invents a solution.
+
+### Common mistake
+
+A common mistake when working with Linear trigonometric equations is to skip the step "Collect the terms in the function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and Exact values for 30°, 45°, 60° and applies them to Linear trigonometric equations.

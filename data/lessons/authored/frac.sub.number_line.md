@@ -25,3 +25,11 @@ Subtract \(\frac{7}{4} - \frac{3}{4}\) on a line marked in quarters. Start at \(
 ### Common mistake
 
 Moving left by \(\frac{3}{4}\) from \(\frac{7}{4}\) lands on \(\frac{4}{4} = 1\), not \(\frac{10}{4}\): subtraction moves left and the denominator does not change. Adding the numerators would move right instead.
+
+## Definition
+
+When the denominators match, the tick marks already share a size and the move is a count of ticks.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and provides the foundation for Distance between two fractions on the number line.

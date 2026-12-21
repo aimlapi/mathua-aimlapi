@@ -1,5 +1,7 @@
 # Logarithmic Equations
 
+This lesson develops Logarithmic equations in algebra. It brings together Introduction, Simplified forms and Check the domain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Logarithmic equations are [equations](<../equations>) in which the unknown appears inside a [logarithm](<../logarithms>). To solve them, it is crucial to understand the properties of logarithms and how these can be applied to isolate and determine the value of the unknown. A logarithmic equation takes the form:
@@ -51,12 +53,12 @@ The first step is to determine the domain of valid solutions, ensuring that the 
 
 \[2x + 1 > 0 \rightarrow x > -\frac{1}{2} \] \[x^2 > 0 \rightarrow x \neq 0 \]
 
-| \[-\frac{1}{2}\]| \[0\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-  
+| \[-\frac{1}{2}\]| \[0\]|
+---|---|---|---
+| | |
+| | |
+| | |
+
 Therefore, the domain \(D\) is given by the following intervals:
 
 \[\left(-\frac12, 0\right) \;\cup\; (0, +\infty) \]
@@ -110,3 +112,11 @@ Solve $\log_2 x+\log_2(x-2)=3$.
 ### Common mistake
 
 Combining logs before stating the domain, then keeping an inadmissible root.
+
+## Definition
+
+Logarithmic equations are [equations](<../equations>) in which the unknown appears inside a [logarithm](<../logarithms>).
+
+## Related concepts
+
+This lesson builds on Properties of logarithms and provides the foundation for Solving for a logarithm's base.

@@ -1,5 +1,7 @@
 # Zeros and the Graph of a Polynomial
 
+This lesson develops Zeros and the graph of a polynomial in algebra. It brings together What a Zero Is, Multiplicity and Crossing and Sketching from Factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What a Zero Is
 
 A zero of a polynomial P is a number r with P(r) = 0. On the graph, zeros are exactly the x-intercepts, the points where the curve meets the horizontal axis. Factoring is the usual way to find them: a product is zero exactly when one of its factors is zero, so each linear factor x - r contributes the zero r. A polynomial of degree n has at most n real zeros, and counting complex zeros with multiplicity it has exactly n.
@@ -33,3 +35,11 @@ The factor theorem gives the first equivalence since $p(r)=0$ iff the remainder 
 ### Common mistake
 
 counting a repeated zero several times on the graph while reporting one intercept, or missing the zero at the origin.
+
+## Definition
+
+A zero of a polynomial P is a number r with P(r) = 0.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree and Roots of a polynomial and provides the foundation for Zeros and multiplicity.

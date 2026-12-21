@@ -39,3 +39,7 @@ The transformation is affine in the statistics, so a held-out value influences t
 ### Common mistake
 
 fitting the scaler on the concatenated train and test sets; the test distribution then influences the training representation.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and Standard normal distribution and Z-table and provides the foundation for Feature selection, Data leakage and Distribution shift.

@@ -49,3 +49,7 @@ Solve $u_x+2u_y=0$ with $u(x,0)=x$.
 ### Common mistake
 
 Treating $y-cx$ as $y+cx$. The sign comes from $dy/dx=c$, and reversing it satisfies $u_x-cu_y=0$ instead.
+
+## Related concepts
+
+This lesson builds on What is a differential equation and Partial derivatives and provides the foundation for Wave equation and d'Alembert solution and Characteristics in higher dimensions.

@@ -43,3 +43,7 @@ Substitution gives $h(x)=f(g(x))$ by hypothesis. For non-uniqueness, take $u(x)=
 ### Common mistake
 
 Reversing the order, writing $f(x)=\sqrt x$ and $g(x)=x^2+1$ but then evaluating $g(f(x))=x+1$. Composition is not commutative, so the inner function must be the one applied first.
+
+## Related concepts
+
+This lesson builds on Composition of functions and applies them to Decomposing a function.

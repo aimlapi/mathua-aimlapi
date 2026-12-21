@@ -27,3 +27,11 @@ Six is a factor of twelve, not a multiple of it, because twelve is six times two
 ## Worked example
 
 Multiples of 7 are \(7, 14, 21, 28, \dots\), each 7 more than the last. Check whether 84 is a multiple: \(84 \div 7 = 12\), so it is.
+
+## Definition
+
+Multiples are what a number produces when it is multiplied by one, two, three and onwards, which is the opposite direction from factors.
+
+## Related concepts
+
+This lesson builds on Times tables 1 to 12 and Find factors of a number and applies them to Multiples of a number.

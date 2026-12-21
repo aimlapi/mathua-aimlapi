@@ -42,3 +42,15 @@ The same map shows what the theorem is not saying. It is not true that "every co
 The proof shows where each hypothesis is spent. Continuity is used to build the retraction, compactness of the closed ball is what makes the ray hit the boundary, and the dimension appears in the homology of the sphere. A proof of the one-dimensional case can also be given by the intermediate value theorem applied to \(f(x) - x\), which is the same retraction argument written out for an interval.
 
 A practical reading: the theorem is an existence result with strong hypotheses and no constructive content. It is used to prove that equations have solutions, not to compute them. When a problem asks for a fixed point of a specific map, the theorem guarantees one and a separate calculation finds it.
+
+## Definition
+
+This lesson states the theorem exactly, shows what fails when a hypothesis is removed and sketches the proof that a ball cannot retract onto its boundary.
+
+### Common mistake
+
+A common mistake when working with The Brouwer fixed point theorem is to skip the step "State the theorem for the closed unit ball in R^n with the continuity hypothesis" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and applies them to The Brouwer fixed point theorem.

@@ -1,5 +1,7 @@
 # Asymptotes of a rational function
 
+This lesson develops Asymptotes of a rational function in precalculus. It brings together Vertical asymptotes, Horizontal asymptotes and Sketching and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Vertical asymptotes
 
 A rational function has a vertical asymptote where its denominator vanishes and its numerator does not. Solving the denominator for zero gives the location, and the graph rises or falls without bound on each side of it.
@@ -41,3 +43,11 @@ Near $c$ with $p(c)\neq 0$ and $q(c)=0$, the quotient behaves like $p(c)/q(x)$ a
 ### Common mistake
 
 Declaring a vertical asymptote at a zero of the denominator that also cancels with the numerator. That is a hole, not an asymptote, and it disappears once the common factor is removed.
+
+## Definition
+
+For \(f(x) = (3x + 1)/(2x - 8)\) the denominator vanishes at \(x = 4\), so that is the vertical asymptote.
+
+## Related concepts
+
+This lesson builds on The rational-root theorem and provides the foundation for Oblique asymptotes, Holes in rational graphs, Logistic growth models and Sign charts for rational functions.

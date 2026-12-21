@@ -39,3 +39,15 @@ A price including 8% tax is 108. Find the pre-tax price.
 ### Common mistake
 
 Taking 8% off the total overestimates the tax, because 8% applies to the pre-tax amount. Subtracting 0.08 × 108 = 8.64 gives 99.36 instead of 100. Divide by the multiplier to reverse the operation exactly.
+
+## Definition
+
+This is the same operation as finding the original, and it matters whenever a price, score or quantity is quoted after a change.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number and applies them to Reverse percentages.

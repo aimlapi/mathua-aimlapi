@@ -27,3 +27,7 @@ which is independence.
 ### Common mistake
 
 assuming that agreement of the marginals determines the joint law. Two different joint tables can share the same row and column totals; the joint carries the dependence, and the marginals do not.
+
+## Related concepts
+
+This lesson builds on The probability mass function and provides the foundation for Marginal distributions.

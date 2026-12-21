@@ -45,3 +45,11 @@ The inner solve is reused, so the backward pass costs one linear solve rather th
 ### Common mistake
 
 Storing every fixed-point iteration and backpropagating through them. That is correct for the truncated computation but not for the fixed point, and it costs memory proportional to the iteration count, which is the cost the implicit formulation exists to avoid.
+
+## Definition
+
+A differentiable layer is a building block whose output is defined by an optimisation or a fixed point rather than by an explicit formula.
+
+## Related concepts
+
+This lesson builds on Implicit differentiation of layers and Proximal gradient and applies them to Differentiable layers.

@@ -47,3 +47,7 @@ $x'=-x^3$, $V=x^2/2$.
 ### Common mistake
 
 Concluding asymptotic stability from $\dot V\le0$ alone. For $x'=0$, $y'=0$ with $V=x^2$, $\dot V=0$ everywhere and the origin is merely stable, not attracting.
+
+## Related concepts
+
+This lesson builds on Bifurcations in nonlinear ODEs and provides the foundation for Lyapunov exponents and Gradient flows.

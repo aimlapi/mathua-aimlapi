@@ -55,3 +55,11 @@ The secant line has slope $(y_2-y_1)/(x_2-x_1)$ with $y_1=f(a)$ and $y_2=f(b)$. 
 ### Common mistake
 
 Dividing by $a$ instead of by $b-a$. The quotient $f(b)/b=9/3=3$ is not a rate of change; the rate needs the change in the input, not the input itself.
+
+## Definition
+
+It is the slope of the secant line through two points on a graph.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Slope of a line from two points and provides the foundation for Average and instantaneous rates of change.

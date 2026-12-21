@@ -85,7 +85,7 @@
   },
   {
     "concept_id": "abstract.group.examples",
-    "source": "algebrica/algebraic-structures/groups.md"
+    "source": "authored/abstract.group.examples.md"
   },
   {
     "concept_id": "abstract.group.extension",
@@ -141,7 +141,7 @@
   },
   {
     "concept_id": "abstract.group.subgroup",
-    "source": "algebrica/algebraic-structures/groups.md"
+    "source": "authored/abstract.group.subgroup.md"
   },
   {
     "concept_id": "abstract.group.sylow",
@@ -409,7 +409,7 @@
   },
   {
     "concept_id": "alg.eq.vars_both_sides.word",
-    "source": "teaching/alg.eq.vars_both_sides.md"
+    "source": "authored/alg.eq.vars_both_sides.word.md"
   },
   {
     "concept_id": "alg.exp.compound",
@@ -617,7 +617,7 @@
   },
   {
     "concept_id": "alg.ineq.multi_step.word",
-    "source": "algebrica/inequalities/linear-inequalities.md"
+    "source": "authored/alg.ineq.multi_step.word.md"
   },
   {
     "concept_id": "alg.ineq.quadratic",
@@ -693,7 +693,7 @@
   },
   {
     "concept_id": "alg.log.evaluate",
-    "source": "algebrica/powers-radicals-logarithms/logarithms.md"
+    "source": "authored/alg.log.evaluate.md"
   },
   {
     "concept_id": "alg.log.graph",
@@ -705,7 +705,7 @@
   },
   {
     "concept_id": "alg.log.properties",
-    "source": "algebrica/powers-radicals-logarithms/logarithms.md"
+    "source": "authored/alg.log.properties.md"
   },
   {
     "concept_id": "alg.log.scale",
@@ -941,11 +941,11 @@
   },
   {
     "concept_id": "alg.seq.sum_geo",
-    "source": "algebrica/series/geometric-series.md"
+    "source": "authored/alg.seq.sum_geo.md"
   },
   {
     "concept_id": "alg.systems.concept",
-    "source": "algebrica/linear-systems/systems-of-linear-equations.md"
+    "source": "authored/alg.systems.concept.md"
   },
   {
     "concept_id": "alg.systems.cramer",
@@ -957,7 +957,7 @@
   },
   {
     "concept_id": "alg.systems.gaussian",
-    "source": "algebrica/linear-systems/solving-linear-systems-using-gaussian-elimination.md"
+    "source": "authored/alg.systems.gaussian.md"
   },
   {
     "concept_id": "alg.systems.graphing",
@@ -1073,7 +1073,7 @@
   },
   {
     "concept_id": "arith.exp.evaluate",
-    "source": "algebrica/powers-radicals-logarithms/powers.md"
+    "source": "authored/arith.exp.evaluate.md"
   },
   {
     "concept_id": "arith.exp.neg",
@@ -1093,15 +1093,15 @@
   },
   {
     "concept_id": "arith.exp.power_rule",
-    "source": "algebrica/powers-radicals-logarithms/powers.md"
+    "source": "authored/arith.exp.power_rule.md"
   },
   {
     "concept_id": "arith.exp.product_rule",
-    "source": "algebrica/powers-radicals-logarithms/powers.md"
+    "source": "authored/arith.exp.product_rule.md"
   },
   {
     "concept_id": "arith.exp.quotient_rule",
-    "source": "algebrica/powers-radicals-logarithms/powers.md"
+    "source": "authored/arith.exp.quotient_rule.md"
   },
   {
     "concept_id": "arith.exp.sci_notation",
@@ -1385,7 +1385,7 @@
   },
   {
     "concept_id": "calc.deriv.chain_multi",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.chain_multi.md"
   },
   {
     "concept_id": "calc.deriv.chain_power",
@@ -1397,7 +1397,7 @@
   },
   {
     "concept_id": "calc.deriv.clairaut",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.clairaut.md"
   },
   {
     "concept_id": "calc.deriv.concept",
@@ -1417,7 +1417,7 @@
   },
   {
     "concept_id": "calc.deriv.curve_sketch",
-    "source": "algebrica/derivatives/maximum-minimum-and-inflection-points.md"
+    "source": "authored/calc.deriv.curve_sketch.md"
   },
   {
     "concept_id": "calc.deriv.definition",
@@ -1425,7 +1425,7 @@
   },
   {
     "concept_id": "calc.deriv.diff_continuity",
-    "source": "algebrica/derivatives/differential-of-a-function.md"
+    "source": "authored/calc.deriv.diff_continuity.md"
   },
   {
     "concept_id": "calc.deriv.difference_quotient",
@@ -1437,7 +1437,7 @@
   },
   {
     "concept_id": "calc.deriv.directional",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.directional.md"
   },
   {
     "concept_id": "calc.deriv.elasticity",
@@ -1449,7 +1449,7 @@
   },
   {
     "concept_id": "calc.deriv.error_prop",
-    "source": "authored/calc.deriv.newton.md"
+    "source": "authored/calc.deriv.error_prop.md"
   },
   {
     "concept_id": "calc.deriv.exp_log",
@@ -1469,15 +1469,15 @@
   },
   {
     "concept_id": "calc.deriv.general_exp",
-    "source": "teaching/calc.deriv.exp_log.md"
+    "source": "authored/calc.deriv.general_exp.md"
   },
   {
     "concept_id": "calc.deriv.global_extrema",
-    "source": "algebrica/derivatives/maximum-minimum-and-inflection-points.md"
+    "source": "authored/calc.deriv.global_extrema.md"
   },
   {
     "concept_id": "calc.deriv.gradient",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.gradient.md"
   },
   {
     "concept_id": "calc.deriv.graph_reading",
@@ -1485,7 +1485,7 @@
   },
   {
     "concept_id": "calc.deriv.higher_order",
-    "source": "algebrica/derivatives/derivatives.md"
+    "source": "authored/calc.deriv.higher_order.md"
   },
   {
     "concept_id": "calc.deriv.higher_order_value",
@@ -1501,15 +1501,15 @@
   },
   {
     "concept_id": "calc.deriv.implicit_second",
-    "source": "teaching/calc.deriv.implicit.md"
+    "source": "authored/calc.deriv.implicit_second.md"
   },
   {
     "concept_id": "calc.deriv.inflection",
-    "source": "algebrica/derivatives/maximum-minimum-and-inflection-points.md"
+    "source": "authored/calc.deriv.inflection.md"
   },
   {
     "concept_id": "calc.deriv.inverse_func",
-    "source": "algebrica/derivatives/derivatives.md"
+    "source": "authored/calc.deriv.inverse_func.md"
   },
   {
     "concept_id": "calc.deriv.inverse_hyperbolic",
@@ -1517,19 +1517,19 @@
   },
   {
     "concept_id": "calc.deriv.inverse_trig",
-    "source": "algebrica/derivatives/derivatives.md"
+    "source": "authored/calc.deriv.inverse_trig.md"
   },
   {
     "concept_id": "calc.deriv.jacobian",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.jacobian.md"
   },
   {
     "concept_id": "calc.deriv.linear_approx",
-    "source": "algebrica/derivatives/differential-of-a-function.md"
+    "source": "authored/calc.deriv.linear_approx.md"
   },
   {
     "concept_id": "calc.deriv.log_diff",
-    "source": "teaching/calc.deriv.exp_log.md"
+    "source": "authored/calc.deriv.log_diff.md"
   },
   {
     "concept_id": "calc.deriv.marginal_analysis",
@@ -1561,7 +1561,7 @@
   },
   {
     "concept_id": "calc.deriv.optimization",
-    "source": "algebrica/derivatives/maximum-minimum-and-inflection-points.md"
+    "source": "authored/calc.deriv.optimization.md"
   },
   {
     "concept_id": "calc.deriv.optimization_cylinder",
@@ -1589,7 +1589,7 @@
   },
   {
     "concept_id": "calc.deriv.partial_higher",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.partial_higher.md"
   },
   {
     "concept_id": "calc.deriv.piecewise",
@@ -1597,7 +1597,7 @@
   },
   {
     "concept_id": "calc.deriv.power_rule",
-    "source": "algebrica/polynomials/polynomials.md"
+    "source": "authored/calc.deriv.power_rule.md"
   },
   {
     "concept_id": "calc.deriv.product_rule",
@@ -1637,7 +1637,7 @@
   },
   {
     "concept_id": "calc.deriv.second_test",
-    "source": "algebrica/derivatives/maximum-minimum-and-inflection-points.md"
+    "source": "authored/calc.deriv.second_test.md"
   },
   {
     "concept_id": "calc.deriv.sign",
@@ -1649,11 +1649,11 @@
   },
   {
     "concept_id": "calc.deriv.tangent_line",
-    "source": "algebrica/derivatives/derivatives.md"
+    "source": "authored/calc.deriv.tangent_line.md"
   },
   {
     "concept_id": "calc.deriv.total_diff",
-    "source": "algebrica/derivatives/partial-derivatives.md"
+    "source": "authored/calc.deriv.total_diff.md"
   },
   {
     "concept_id": "calc.deriv.trig",
@@ -1661,7 +1661,7 @@
   },
   {
     "concept_id": "calc.deriv.trig_other",
-    "source": "algebrica/derivatives/derivatives.md"
+    "source": "authored/calc.deriv.trig_other.md"
   },
   {
     "concept_id": "calc.integral.absolute_value",
@@ -1757,7 +1757,7 @@
   },
   {
     "concept_id": "calc.integral.improper_compare",
-    "source": "algebrica/integrals/improper-integrals.md"
+    "source": "authored/calc.integral.improper_compare.md"
   },
   {
     "concept_id": "calc.integral.indefinite",
@@ -1805,7 +1805,7 @@
   },
   {
     "concept_id": "calc.integral.net_change",
-    "source": "algebrica/integrals/fundamental-theorem-of-calculus.md"
+    "source": "authored/calc.integral.net_change.md"
   },
   {
     "concept_id": "calc.integral.numerical",
@@ -1817,7 +1817,7 @@
   },
   {
     "concept_id": "calc.integral.p_test",
-    "source": "algebrica/integrals/improper-integrals.md"
+    "source": "authored/calc.integral.p_test.md"
   },
   {
     "concept_id": "calc.integral.pappus",
@@ -1873,7 +1873,7 @@
   },
   {
     "concept_id": "calc.integral.simpson",
-    "source": "algebrica/integrals/numerical-integration.md"
+    "source": "authored/calc.integral.simpson.md"
   },
   {
     "concept_id": "calc.integral.strategy",
@@ -1905,7 +1905,7 @@
   },
   {
     "concept_id": "calc.integral.trapezoid",
-    "source": "algebrica/integrals/numerical-integration.md"
+    "source": "authored/calc.integral.trapezoid.md"
   },
   {
     "concept_id": "calc.integral.trig_integrals",
@@ -1917,7 +1917,7 @@
   },
   {
     "concept_id": "calc.integral.variable_limits",
-    "source": "algebrica/integrals/fundamental-theorem-of-calculus.md"
+    "source": "authored/calc.integral.variable_limits.md"
   },
   {
     "concept_id": "calc.integral.volume",
@@ -1937,7 +1937,7 @@
   },
   {
     "concept_id": "calc.integral.work",
-    "source": "authored/calc.integral.applied.md"
+    "source": "authored/calc.integral.work.md"
   },
   {
     "concept_id": "calc.limit.absolute_value",
@@ -2001,7 +2001,7 @@
   },
   {
     "concept_id": "calc.limit.exp_limit",
-    "source": "algebrica/limits/remarkable-limits.md"
+    "source": "authored/calc.limit.exp_limit.md"
   },
   {
     "concept_id": "calc.limit.indeterminate",
@@ -2009,7 +2009,7 @@
   },
   {
     "concept_id": "calc.limit.infinite",
-    "source": "algebrica/limits/limits.md"
+    "source": "authored/calc.limit.infinite.md"
   },
   {
     "concept_id": "calc.limit.infinity",
@@ -2037,7 +2037,7 @@
   },
   {
     "concept_id": "calc.limit.one_sided",
-    "source": "algebrica/limits/limits.md"
+    "source": "authored/calc.limit.one_sided.md"
   },
   {
     "concept_id": "calc.limit.oscillation",
@@ -2049,11 +2049,11 @@
   },
   {
     "concept_id": "calc.limit.properties",
-    "source": "algebrica/limits/limits.md"
+    "source": "authored/calc.limit.properties.md"
   },
   {
     "concept_id": "calc.limit.sine_limit",
-    "source": "algebrica/limits/remarkable-limits.md"
+    "source": "authored/calc.limit.sine_limit.md"
   },
   {
     "concept_id": "calc.limit.squeeze",
@@ -2237,7 +2237,7 @@
   },
   {
     "concept_id": "calc.seq.convergence",
-    "source": "algebrica/sequences/convergent-and-divergent-sequences.md"
+    "source": "authored/calc.seq.convergence.md"
   },
   {
     "concept_id": "calc.seq.euler",
@@ -2269,7 +2269,7 @@
   },
   {
     "concept_id": "calc.series.absolute",
-    "source": "algebrica/integrals/improper-integrals.md"
+    "source": "authored/calc.series.absolute.md"
   },
   {
     "concept_id": "calc.series.alternating",
@@ -2313,7 +2313,7 @@
   },
   {
     "concept_id": "calc.series.direct_compare",
-    "source": "algebrica/series/series-with-positive-terms.md"
+    "source": "authored/calc.series.direct_compare.md"
   },
   {
     "concept_id": "calc.series.dirichlet_series",
@@ -2377,7 +2377,7 @@
   },
   {
     "concept_id": "calc.series.limit_compare",
-    "source": "algebrica/series/series-with-positive-terms.md"
+    "source": "authored/calc.series.limit_compare.md"
   },
   {
     "concept_id": "calc.series.maclaurin",
@@ -2385,7 +2385,7 @@
   },
   {
     "concept_id": "calc.series.nth_term",
-    "source": "algebrica/series/series.md"
+    "source": "authored/calc.series.nth_term.md"
   },
   {
     "concept_id": "calc.series.operations",
@@ -2417,7 +2417,7 @@
   },
   {
     "concept_id": "calc.series.radius",
-    "source": "algebrica/series/power-series.md"
+    "source": "authored/calc.series.radius.md"
   },
   {
     "concept_id": "calc.series.ratio_test",
@@ -2425,7 +2425,7 @@
   },
   {
     "concept_id": "calc.series.remainder",
-    "source": "algebrica/series/leibniz-criterion.md"
+    "source": "authored/calc.series.remainder.md"
   },
   {
     "concept_id": "calc.series.root_test",
@@ -2445,7 +2445,7 @@
   },
   {
     "concept_id": "calc.series.telescoping",
-    "source": "algebrica/series/series.md"
+    "source": "authored/calc.series.telescoping.md"
   },
   {
     "concept_id": "calc.series.termwise",
@@ -2873,11 +2873,11 @@
   },
   {
     "concept_id": "complex.ops.conjugate",
-    "source": "algebrica/complex-numbers/operations-with-complex-numbers.md"
+    "source": "authored/complex.ops.conjugate.md"
   },
   {
     "concept_id": "complex.ops.divide",
-    "source": "algebrica/complex-numbers/operations-with-complex-numbers.md"
+    "source": "authored/complex.ops.divide.md"
   },
   {
     "concept_id": "complex.ops.modulus",
@@ -2885,7 +2885,7 @@
   },
   {
     "concept_id": "complex.ops.mult",
-    "source": "algebrica/complex-numbers/operations-with-complex-numbers.md"
+    "source": "authored/complex.ops.mult.md"
   },
   {
     "concept_id": "complex.series.laurent",
@@ -2933,7 +2933,7 @@
   },
   {
     "concept_id": "dec.ops.add.word",
-    "source": "teaching/dec.ops.add.md"
+    "source": "authored/dec.ops.add.word.md"
   },
   {
     "concept_id": "dec.ops.div",
@@ -2941,7 +2941,7 @@
   },
   {
     "concept_id": "dec.ops.div.word",
-    "source": "teaching/dec.ops.div.md"
+    "source": "authored/dec.ops.div.word.md"
   },
   {
     "concept_id": "dec.ops.div_decimal",
@@ -2957,7 +2957,7 @@
   },
   {
     "concept_id": "dec.ops.mult.word",
-    "source": "teaching/dec.ops.mult.md"
+    "source": "authored/dec.ops.mult.word.md"
   },
   {
     "concept_id": "dec.ops.powers_ten",
@@ -2973,7 +2973,7 @@
   },
   {
     "concept_id": "dec.ops.sub.word",
-    "source": "teaching/dec.ops.sub.md"
+    "source": "authored/dec.ops.sub.word.md"
   },
   {
     "concept_id": "discrete.algorithms.dynamic_programming",
@@ -3105,7 +3105,7 @@
   },
   {
     "concept_id": "discrete.combinatorics.pascal",
-    "source": "algebrica/sets-and-numbers/binomial-coefficient.md"
+    "source": "authored/discrete.combinatorics.pascal.md"
   },
   {
     "concept_id": "discrete.combinatorics.permutation_statistics",
@@ -3697,7 +3697,7 @@
   },
   {
     "concept_id": "geo.coord.polar",
-    "source": "algebrica/lines-planes-conic-sections/polar-coordinates.md"
+    "source": "authored/geo.coord.polar.md"
   },
   {
     "concept_id": "geo.coord.section",
@@ -3921,7 +3921,7 @@
   },
   {
     "concept_id": "geo.triangle.pythagorean.word",
-    "source": "algebrica/trigonometry/pythagorean-theorem.md"
+    "source": "authored/geo.triangle.pythagorean.word.md"
   },
   {
     "concept_id": "geo.triangle.pythagorean_converse",
@@ -4257,7 +4257,7 @@
   },
   {
     "concept_id": "linalg.det.3x3",
-    "source": "algebrica/vectors-and-matrices/determinant-of-a-square-matrix.md"
+    "source": "authored/linalg.det.3x3.md"
   },
   {
     "concept_id": "linalg.det.properties",
@@ -4277,7 +4277,7 @@
   },
   {
     "concept_id": "linalg.eigen.concept",
-    "source": "algebrica/vectors-and-matrices/eigenvalues-and-eigenvectors.md"
+    "source": "authored/linalg.eigen.concept.md"
   },
   {
     "concept_id": "linalg.eigen.det_product",
@@ -4333,7 +4333,7 @@
   },
   {
     "concept_id": "linalg.matrix.concept",
-    "source": "algebrica/vectors-and-matrices/matrices.md"
+    "source": "authored/linalg.matrix.concept.md"
   },
   {
     "concept_id": "linalg.matrix.condition",
@@ -4373,7 +4373,7 @@
   },
   {
     "concept_id": "linalg.matrix.mult",
-    "source": "algebrica/vectors-and-matrices/matrices.md"
+    "source": "authored/linalg.matrix.mult.md"
   },
   {
     "concept_id": "linalg.matrix.nilpotent",
@@ -4501,7 +4501,7 @@
   },
   {
     "concept_id": "linalg.vec.basis",
-    "source": "algebrica/vectors-and-matrices/linear-combinations.md"
+    "source": "authored/linalg.vec.basis.md"
   },
   {
     "concept_id": "linalg.vec.norm_squared",
@@ -4509,7 +4509,7 @@
   },
   {
     "concept_id": "linalg.vec.span",
-    "source": "algebrica/vectors-and-matrices/linear-combinations.md"
+    "source": "authored/linalg.vec.span.md"
   },
   {
     "concept_id": "linalg.vector.add",
@@ -4517,7 +4517,7 @@
   },
   {
     "concept_id": "linalg.vector.concept",
-    "source": "algebrica/vectors-and-matrices/vectors.md"
+    "source": "authored/linalg.vector.concept.md"
   },
   {
     "concept_id": "linalg.vector.cosine_similarity",
@@ -4529,7 +4529,7 @@
   },
   {
     "concept_id": "linalg.vector.dot",
-    "source": "algebrica/vectors-and-matrices/vectors.md"
+    "source": "authored/linalg.vector.dot.md"
   },
   {
     "concept_id": "linalg.vector.parametric",
@@ -5089,7 +5089,7 @@
   },
   {
     "concept_id": "nt.basics.modular",
-    "source": "algebrica/sets-and-numbers/modulo-operator.md"
+    "source": "authored/nt.basics.modular.md"
   },
   {
     "concept_id": "nt.basics.order_mod",
@@ -5897,7 +5897,7 @@
   },
   {
     "concept_id": "precalc.binomial_theorem",
-    "source": "algebrica/polynomials/binomial-theorem.md"
+    "source": "authored/precalc.binomial_theorem.md"
   },
   {
     "concept_id": "precalc.conic.circle_radius",
@@ -5909,7 +5909,7 @@
   },
   {
     "concept_id": "precalc.conic.ellipse",
-    "source": "algebrica/lines-planes-conic-sections/ellipse.md"
+    "source": "authored/precalc.conic.ellipse.md"
   },
   {
     "concept_id": "precalc.conic.general",
@@ -5917,11 +5917,11 @@
   },
   {
     "concept_id": "precalc.conic.hyperbola",
-    "source": "algebrica/lines-planes-conic-sections/hyperbola.md"
+    "source": "authored/precalc.conic.hyperbola.md"
   },
   {
     "concept_id": "precalc.conic.parabola",
-    "source": "algebrica/lines-planes-conic-sections/parabola.md"
+    "source": "authored/precalc.conic.parabola.md"
   },
   {
     "concept_id": "precalc.conic.parametric",
@@ -5969,7 +5969,7 @@
   },
   {
     "concept_id": "precalc.func.arith_combine",
-    "source": "algebrica/functions/functions.md"
+    "source": "authored/precalc.func.arith_combine.md"
   },
   {
     "concept_id": "precalc.func.average_rate",
@@ -6005,7 +6005,7 @@
   },
   {
     "concept_id": "precalc.func.piecewise",
-    "source": "algebrica/functions/sign-function.md"
+    "source": "authored/precalc.func.piecewise.md"
   },
   {
     "concept_id": "precalc.func.piecewise_operations",
@@ -6013,11 +6013,11 @@
   },
   {
     "concept_id": "precalc.func.transformations",
-    "source": "algebrica/functions/analyzing-the-graphs-of-functions.md"
+    "source": "authored/precalc.func.transformations.md"
   },
   {
     "concept_id": "precalc.induction",
-    "source": "algebrica/sequences/principle-of-mathematical-induction.md"
+    "source": "authored/precalc.induction.md"
   },
   {
     "concept_id": "precalc.log.equation",
@@ -6037,11 +6037,11 @@
   },
   {
     "concept_id": "precalc.parametric.equations",
-    "source": "algebrica/lines-planes-conic-sections/vector-and-parametric-equations-of-a-line.md"
+    "source": "authored/precalc.parametric.equations.md"
   },
   {
     "concept_id": "precalc.parametric.graph",
-    "source": "algebrica/lines-planes-conic-sections/vector-and-parametric-equations-of-a-line.md"
+    "source": "authored/precalc.parametric.graph.md"
   },
   {
     "concept_id": "precalc.parametric.projectile",
@@ -6065,7 +6065,7 @@
   },
   {
     "concept_id": "precalc.polar.graph",
-    "source": "algebrica/lines-planes-conic-sections/polar-coordinates.md"
+    "source": "authored/precalc.polar.graph.md"
   },
   {
     "concept_id": "precalc.polar.intersection",
@@ -6129,7 +6129,7 @@
   },
   {
     "concept_id": "precalc.seq.arithmetic",
-    "source": "algebrica/sequences/arithmetic-sequence.md"
+    "source": "authored/precalc.seq.arithmetic.md"
   },
   {
     "concept_id": "precalc.seq.explicit",
@@ -6137,7 +6137,7 @@
   },
   {
     "concept_id": "precalc.seq.geometric",
-    "source": "algebrica/sequences/geometric-sequence.md"
+    "source": "authored/precalc.seq.geometric.md"
   },
   {
     "concept_id": "precalc.seq.power_sums",
@@ -6145,7 +6145,7 @@
   },
   {
     "concept_id": "precalc.seq.summation",
-    "source": "algebrica/sequences/sequences.md"
+    "source": "authored/precalc.seq.summation.md"
   },
   {
     "concept_id": "precalc.seq.summation_properties",
@@ -6153,15 +6153,15 @@
   },
   {
     "concept_id": "precalc.series.arithmetic",
-    "source": "algebrica/series/series.md"
+    "source": "authored/precalc.series.arithmetic.md"
   },
   {
     "concept_id": "precalc.series.geom_infinite",
-    "source": "algebrica/series/geometric-series.md"
+    "source": "authored/precalc.series.geom_infinite.md"
   },
   {
     "concept_id": "precalc.series.geometric",
-    "source": "algebrica/series/geometric-series.md"
+    "source": "authored/precalc.series.geometric.md"
   },
   {
     "concept_id": "precalc.systems.nonlinear",
@@ -6173,7 +6173,7 @@
   },
   {
     "concept_id": "precalc.vector.basics",
-    "source": "algebrica/vectors-and-matrices/vectors.md"
+    "source": "authored/precalc.vector.basics.md"
   },
   {
     "concept_id": "precalc.vector.direction_cosines",
@@ -6181,11 +6181,11 @@
   },
   {
     "concept_id": "precalc.vector.dot",
-    "source": "algebrica/vectors-and-matrices/vectors.md"
+    "source": "authored/precalc.vector.dot.md"
   },
   {
     "concept_id": "precalc.vector.ops",
-    "source": "algebrica/vectors-and-matrices/linear-combinations.md"
+    "source": "authored/precalc.vector.ops.md"
   },
   {
     "concept_id": "precalc.vector.orthogonal_decomposition",
@@ -6901,7 +6901,7 @@
   },
   {
     "concept_id": "ratio.ops.proportion.word",
-    "source": "teaching/ratio.ops.proportion.md"
+    "source": "authored/ratio.ops.proportion.word.md"
   },
   {
     "concept_id": "ratio.ops.proportional_graph",
@@ -6913,7 +6913,7 @@
   },
   {
     "concept_id": "ratio.ops.rate.word",
-    "source": "teaching/ratio.ops.rate.md"
+    "source": "authored/ratio.ops.rate.word.md"
   },
   {
     "concept_id": "ratio.ops.scale",
@@ -7769,7 +7769,7 @@
   },
   {
     "concept_id": "trig.basics.special_angles",
-    "source": "algebrica/trigonometry/reduction-formulas-and-reference-angles.md"
+    "source": "authored/trig.basics.special_angles.md"
   },
   {
     "concept_id": "trig.basics.tan_def",
@@ -7857,7 +7857,7 @@
   },
   {
     "concept_id": "trig.graph.cos",
-    "source": "algebrica/trigonometry/sine-and-cosine.md"
+    "source": "authored/trig.graph.cos.md"
   },
   {
     "concept_id": "trig.graph.frequency",
@@ -7885,7 +7885,7 @@
   },
   {
     "concept_id": "trig.graph.sin",
-    "source": "algebrica/trigonometry/sine-and-cosine.md"
+    "source": "authored/trig.graph.sin.md"
   },
   {
     "concept_id": "trig.graph.sinusoidal_model",

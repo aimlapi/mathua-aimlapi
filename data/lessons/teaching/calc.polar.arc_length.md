@@ -51,3 +51,7 @@ $2\pi$.
 Using $\int r\,d\theta$ (which computes area-like quantities, not length) or
 $\int r'\,d\theta$, which is zero for the circle and would report length 0.
 The integrand must be $\sqrt{r^2+r'^2}$.
+
+## Related concepts
+
+This lesson builds on Arc length of a curve and The slope of a polar curve and applies them to Arc length in polar coordinates.

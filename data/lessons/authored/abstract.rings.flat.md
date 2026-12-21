@@ -2,6 +2,8 @@
 
 A module is flat when tensoring with it preserves injective maps. Flatness is the module-level form of having no torsion obstructions.
 
+This lesson develops Flat modules in abstract algebra. It brings together Definition, Examples and Local test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 An exact sequence stays exact after tensoring with a flat module, for every choice of the other module.
@@ -45,3 +47,11 @@ Decide flatness of $\mathbb{Z}/n\mathbb{Z}$ over $\mathbb{Z}$.
 ### Counterexample
 
 Flatness is not preserved by products in general, and passing to a quotient can destroy it. The product $\prod_p \mathbb{Z}/p$ over all primes is not flat over $\mathbb{Z}$ although each factor is not flat either, so this does not isolate the phenomenon; a cleaner example is that $\mathbb{Q}$ is flat while $\mathbb{Q}/\mathbb{Z}$ is not, because the latter is torsion. Tensor products of flat modules are flat, but arbitrary products need care.
+
+### Common mistake
+
+A common mistake when working with Flat modules is to skip the step "Tensor a sequence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tensor products of modules and applies them to Flat modules.

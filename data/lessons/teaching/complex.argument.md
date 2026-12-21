@@ -48,3 +48,11 @@ Find $\arg(-3 + 3i)$ in $(-\pi, \pi]$.
 The argument is defined only modulo $2\pi$, since $(\cos\theta, \sin\theta)$ is $2\pi$-periodic. Choosing the branch $(-\pi, \pi]$ and writing $\arctan$ with quadrant corrections,
 $\arg(a + bi) = \operatorname{atan2}(b, a)$,
 which satisfies $\tan(\arg z) = b/a$ where $a \ne 0$ but also distinguishes the signs of $a$ and $b$. The principal value is discontinuous across the negative real axis, where the argument jumps from $\pi$ to $-\pi$; this jump is the origin of branch cuts in the complex logarithm.
+
+### Common mistake
+
+A common mistake when working with Argument of a complex number is to skip the step "Locate the quadrant of 1+i" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modulus of a complex number and Unit circle: sine and cosine of standard angles and provides the foundation for Arguments under multiplication and The winding number.

@@ -2,6 +2,8 @@
 
 The Moore-Penrose pseudoinverse extends the inverse to matrices that are not square or not invertible. On a diagonal matrix it simply inverts the nonzero diagonal entries.
 
+This lesson develops Moore-Penrose pseudoinverse in linear algebra. It brings together Diagonal pseudoinverse, Rank and The product D D plus and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Diagonal pseudoinverse
 
 For a diagonal matrix D, the pseudoinverse D plus has the reciprocal of each nonzero diagonal entry and zero elsewhere. A zero diagonal entry stays zero. This is the simplest case of the singular-value construction.
@@ -41,3 +43,11 @@ Take $A=\begin{pmatrix}1&2\end{pmatrix}$ (one row).
 ### Common mistake
 
 Inverting zero singular values, or computing $(A^{\mathsf T}A)^{-1}A^{\mathsf T}$ when $A^{\mathsf T}A$ is singular.
+
+## Definition
+
+The Moore-Penrose pseudoinverse extends the inverse to matrices that are not square or not invertible.
+
+## Related concepts
+
+This lesson builds on Singular value decomposition and applies them to Moore-Penrose pseudoinverse.

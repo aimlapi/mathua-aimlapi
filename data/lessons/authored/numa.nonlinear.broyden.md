@@ -2,6 +2,8 @@
 
 Broyden's method updates an approximate Jacobian by a rank-one correction instead of recomputing it. It keeps superlinear convergence at a fraction of the cost per step.
 
+This lesson develops Broyden's method in numerical analysis. It brings together The update, Cost and Trade-off and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The update
 
 \(B_{k+1}=B_k+\frac{(y_k-B_ks_k)s_k^{T}}{s_k^{T}s_k}\), where \(s_k\) is the step and \(y_k\) the change in the residual. The new matrix satisfies the secant condition.
@@ -43,3 +45,11 @@ Applying the update to $s_k$: $B_{k+1}s_k=B_ks_k+(y_k-B_ks_k)(s_k^{\mathsf T}s_k
 ### Common mistake
 
 using the bad Broyden update, which enforces the secant condition on the inverse and does not preserve the correct scaling of the model.
+
+## Definition
+
+\(B_{k+1}=B_k+\frac{(y_k-B_ks_k)s_k^{T}}{s_k^{T}s_k}\), where \(s_k\) is the step and \(y_k\) the change in the residual.
+
+## Related concepts
+
+This lesson builds on Newton's method for systems and provides the foundation for The secant condition.

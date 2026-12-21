@@ -39,3 +39,7 @@ Solve $y=x^2$ and $y=x+2$.
 ### Common mistake
 
 Reporting only the $x$-values, or discarding a negative root because the context seems to demand positive quantities.
+
+## Related concepts
+
+This lesson builds on Systems of equations: substitution method and applies them to Nonlinear systems.

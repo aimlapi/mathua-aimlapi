@@ -43,3 +43,11 @@ Describe the subspace topology on $\mathbb{Z} \subseteq \mathbb{R}$.
 ### Counterexample
 
 Completeness and compactness are not inherited by subspaces. $(0,1)$ is an open subspace of the complete space $\mathbb{R}$ and is not complete, since $1/n$ has no limit in it; it is also bounded but not compact, since the cover by $(1/n,1)$ has no finite subcover. Subspace topology preserves openness and closedness relative to $Y$, not metric completeness.
+
+### Common mistake
+
+A common mistake when working with The subspace topology is to skip the step "Trace ambient opens with A" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and provides the foundation for Connected components and Manifolds with boundary.

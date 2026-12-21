@@ -57,3 +57,11 @@ while its instantaneous velocity at \(t=3\) is \(s'(3)=2(3)=6\ \text{m/s}\).
 ### Common mistake
 
 The average rate is not the derivative at the midpoint. For \(s(t)=t^2\) on \([2,5]\) the average is 7, while \(s'(3.5)=7\) happens to match here only because \(t^2\) is quadratic. For a cubic the midpoint derivative and the secant slope differ.
+
+## Definition
+
+The average rate of change over an interval is the change in output divided by the change in input.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and Average rate of change and applies them to Average and instantaneous rates of change.

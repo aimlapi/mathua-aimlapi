@@ -2,6 +2,8 @@
 
 The quadratic variation of a process accumulates squared increments. Brownian motion has finite quadratic variation even though its paths have infinite total variation.
 
+This lesson develops Quadratic variation in probability theory. It brings together Definition, Why it matters and Computing it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For a partition with mesh tending to zero, the sum of squared increments converges in probability to the quadratic variation. For Brownian motion on \([0,t]\), that limit is \(t\).
@@ -55,3 +57,7 @@ The first term tends to 1, the second is \((2/n)B_1\to0\), and the third is \(1/
 ### Common mistake
 
 The quadratic variation is not \((\int_0^t\sigma_sds)^2\). That expression is the square of a time integral and is not adapted in the right way; the correct object integrates \(\sigma^2\), not \(\sigma\). For constant \(\sigma=1\) on \([0,1]\) the two agree numerically, which is why the error survives simple checks.
+
+## Related concepts
+
+This lesson builds on Brownian motion and provides the foundation for The Ito formula.

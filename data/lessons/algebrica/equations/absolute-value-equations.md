@@ -1,3 +1,5 @@
+This lesson develops Equations involving absolute value in algebra. It brings together Introduction, Properties and Solving absolute value equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Absolute value equations are a particular class of [equations](<../equations>) in which the variable \( x \) appears within an [absolute value](<../absolute-value>) expression. The absolute value represents how far a [number](<../types-of-numbers>) is from zero on the number line, regardless of its sign. It transforms any real number into its non-negative counterpart according to the following rule:
@@ -141,3 +143,11 @@ Solve $|2x-5|=7$.
 ### Common mistake
 
 Solving only the positive case, which loses the second branch.
+
+## Definition
+
+Absolute value equations are a particular class of [equations](<../equations>) in which the variable \( x \) appears within an [absolute value](<../absolute-value>) expression.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and applies them to Equations involving absolute value.

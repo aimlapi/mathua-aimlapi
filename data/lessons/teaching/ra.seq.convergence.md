@@ -39,3 +39,11 @@ Show $x_n = (2n+1)/(n+3) \to 2$.
 ### Counterexample
 
 Boundedness is not convergence: $x_n = (-1)^n$ is bounded by 1 and has no limit. Taking $\varepsilon = 1$, any candidate $L$ would need all sufficiently large terms within 1 of $L$, but consecutive terms differ by 2, so the odd and even subsequences force two different limits. Uniqueness of the limit is what forbids this, and the sequence is the standard witness.
+
+### Common mistake
+
+A common mistake when working with Convergence of sequences is to skip the step "Fix an arbitrary positive epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Monotone convergence, Subsequences, Cauchy sequences and The sequential criterion.

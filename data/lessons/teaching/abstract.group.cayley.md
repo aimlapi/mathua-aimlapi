@@ -1,5 +1,7 @@
 # Cayley's theorem
 
+This lesson develops Cayley's theorem in abstract algebra. It brings together Left Multiplication, The Symmetric Group and What the Theorem Says and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Left Multiplication
 
 Let a group act on itself by left multiplication. Each group element sends another element to a product.
@@ -53,3 +55,15 @@ Embed $C_3 = \{0,1,2\}$ additively into $S_3$.
 ### Counterexample
 
 The embedding need not be onto, and the bound is sharp only for small $n$. The cyclic group $C_6$ embeds in $S_6$ by Cayley, but it also embeds in $S_5$, since it acts faithfully on five points by rotations of a pentagon plus a fixed centre. The theorem guarantees an embedding of size $n$, not the smallest possible one, and the minimal faithful degree can be much smaller.
+
+## Definition
+
+The action is faithful because only the identity fixes every element.
+
+### Common mistake
+
+A common mistake when working with Cayley's theorem is to skip the step "Let a group act on itself by left multiplication" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group actions and orbit-stabilizer and Symmetric groups S_n and applies them to Cayley's theorem.

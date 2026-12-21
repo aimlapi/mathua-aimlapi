@@ -45,3 +45,11 @@ Let the list begin $0.5000\ldots$, $0.3141\ldots$, $0.9990\ldots$.
 ### Common mistake
 
 Applying the diagonal argument to the rationals in $(0,1)$ and concluding they are uncountable. The construction produces a real that is missing from a *given* list; it says nothing about whether a different listing could include it.
+
+## Definition
+
+Given any listing, a number is constructed to differ from the \(n\)-th entry at the \(n\)-th digit.
+
+## Related concepts
+
+This lesson builds on Proof by cases and applies them to Cantor's diagonal argument.

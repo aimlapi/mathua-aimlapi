@@ -68,3 +68,15 @@ Two angles of a triangle are 48° and 67°. Find the third.
 **Answer.** 65°.
 
 **Check.** 48 + 67 + 65 = 180, and the largest angle is below 90°, so the triangle is acute.
+
+## Definition
+
+This is why the sum never changes: it is forced by the parallel lines.
+
+### Common mistake
+
+A common mistake when working with Triangle angle sum is 180 degrees is to skip the step "Slide the triangle angles onto one straight line" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of triangles and Measuring angles in degrees and provides the foundation for The exterior angle theorem, Isosceles triangles, Triangle congruence criteria and Similarity criteria.

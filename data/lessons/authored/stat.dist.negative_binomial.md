@@ -65,3 +65,11 @@ The expectation can be obtained by writing \(X\) as the sum of \(r\) independent
 ### Common mistake
 
 The negative binomial counts trials, not failures. The expected number of failures before the \(r\)-th success is \(r(1-p)/p\), which is smaller than \(r/p\) by exactly \(r\). Mixing the two conventions shifts the distribution by \(r\).
+
+## Definition
+
+It is the natural extension of the geometric distribution, which waits for one success, and it appears whenever a process is repeated until a quota is met.
+
+## Related concepts
+
+This lesson builds on Binomial distribution and applies them to Negative binomial distribution.

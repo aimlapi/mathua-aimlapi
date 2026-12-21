@@ -2,6 +2,8 @@
 
 The heat kernel is the temperature profile produced by a unit of heat released at a single point.
 
+This lesson develops The heat kernel on the real line in calc3. It brings together The heat equation, The Gaussian kernel and The convolution formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The heat equation
 
 The heat equation is \(u_{t}=u_{xx}\) for a rod with unit diffusivity.
@@ -53,3 +55,11 @@ Compute $u(0,1)$ when $f=\mathbf{1}_{[-1,1]}$.
 ### Common mistake
 
 Applying the heat kernel on a bounded interval. $K_t$ is the kernel for the whole line; on $[0,1]$ with Dirichlet ends the correct kernel is a periodic sum of Gaussians (the method of images), and using $K_t$ alone ignores the heat reflected back from the boundary.
+
+## Definition
+
+The heat kernel is the temperature profile produced by a unit of heat released at a single point.
+
+## Related concepts
+
+This lesson builds on Green functions for the Laplacian and Multivariable Fourier transform and applies them to The heat kernel on the real line.

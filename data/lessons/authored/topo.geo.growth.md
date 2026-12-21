@@ -49,3 +49,15 @@ Take $G = \mathbb{Z}^2$ with the standard generators and compute $\beta(n)$.
 ### Counterexample
 
 Growth is not defined without finite generation. Let $G$ be the direct sum $\bigoplus_{\mathbb{N}} \mathbb{Z}$, the group of finitely supported integer sequences, with the generating set $S$ consisting of all standard basis vectors. Every element of $S$ has word length 1, but $S$ is infinite, so $\beta_S(1)$ is infinite and every finite ball contains infinitely many vertices. The comparison argument above fails exactly at the step where $\max_{t \in T}\ell(t)$ was assumed finite, and indeed an infinitely generated group has no growth type at all.
+
+## Definition
+
+Abelian groups grow polynomially, free groups grow exponentially, and the degree is a quasi-isometry invariant.
+
+### Common mistake
+
+A common mistake when working with Growth rates of groups is to skip the step "Read the dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cayley graphs and provides the foundation for Hyperbolic groups, Dehn functions and Amenable groups.

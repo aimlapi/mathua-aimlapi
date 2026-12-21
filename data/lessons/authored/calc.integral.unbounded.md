@@ -1,5 +1,7 @@
 # Improper integrals with unbounded integrands
 
+This lesson develops Improper integrals with unbounded integrands in calc2. It brings together An unbounded integrand, The comparison test and When the integral converges and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## An unbounded integrand
 
 An integrand can be unbounded at an endpoint and still have finite area. For \(\int_0^1 x^{-1/2} dx\) the antiderivative is \(2\sqrt{x}\), so the integral from \(a\) to 1 is \(2 - 2\sqrt{a}\), which tends to 2 as \(a\) falls to zero. The area under the spike is finite.
@@ -35,3 +37,11 @@ An improper integral at an endpoint is the limit of proper integrals over $[a,1]
 $$\int_a^1 x^{-p}\,dx=\frac{1-a^{1-p}}{1-p}\quad(p\ne1),\qquad \int_a^1\frac{dx}{x}=-\ln a.$$
 
 For $p<1$ the power $a^{1-p}\to0$, so the limit is $1/(1-p)$. For $p=1$ the limit is infinite. For $p>1$ the expression diverges. The comparison test follows from monotonicity: if $0\le f\le g$ on $(0,1]$, then $\int_a^1 f\le\int_a^1 g$, and a bounded increasing function of $a$ has a finite limit. Hence a dominating convergent integral forces the smaller one to converge, while a diverging minorant forces divergence.
+
+### Common mistake
+
+A common mistake when working with Improper integrals with unbounded integrands is to skip the step "Write an improper integral at an endpoint" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and applies them to Improper integrals with unbounded integrands.

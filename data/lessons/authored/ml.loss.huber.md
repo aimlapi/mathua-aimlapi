@@ -1,5 +1,7 @@
 # Huber loss
 
+This lesson develops Huber loss in machine learning. It brings together Below the threshold, Above the threshold and Comparing losses and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Below the threshold
 
 For a residual within the threshold delta, Huber loss is one half of the squared residual. This is the same as squared error near zero, so small errors are smoothed.
@@ -43,3 +45,11 @@ Both pieces match in value and first derivative at $|r|=\delta$: the quadratic g
 ### Common mistake
 
 choosing $\delta$ after seeing the residuals and then reporting the loss as if $\delta$ were fixed; the threshold is a model choice and must be validated.
+
+## Definition
+
+For a residual within the threshold delta, Huber loss is one half of the squared residual.
+
+## Related concepts
+
+This lesson builds on Mean absolute error and Mean squared error loss and applies them to Huber loss.

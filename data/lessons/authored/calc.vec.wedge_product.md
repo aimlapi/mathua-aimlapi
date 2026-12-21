@@ -2,6 +2,8 @@
 
 The wedge product multiplies differential forms. It is bilinear and alternating, so a repeated direction vanishes and reversing the order changes the sign.
 
+This lesson develops The wedge product in calc3. It brings together The wedge of two one-forms, Order reversal and Wedge products in three dimensions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The wedge of two one-forms
 
 For one-forms a dx plus b dy and c dx plus d dy, the wedge product expands by distributivity. The dx wedge dx and dy wedge dy terms vanish because the product is alternating. The surviving coefficient of dx wedge dy is a d minus b c, the determinant of the coefficient matrix.
@@ -41,3 +43,11 @@ Let $\alpha = dx + dy$ and $\beta = dx \wedge dz$ in $\mathbb{R}^3$.
 ### Common mistake
 
 Assuming forms commute. A 1-form and a 2-form anticommute, and two 1-forms anticommute; only even-degree forms commute with everything.
+
+## Definition
+
+It is bilinear and alternating, so a repeated direction vanishes and reversing the order changes the sign.
+
+## Related concepts
+
+This lesson builds on Differential forms and provides the foundation for The Hodge star operator.

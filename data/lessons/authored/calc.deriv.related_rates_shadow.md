@@ -2,6 +2,8 @@
 
 A shadow problem relates the motion of a person to the motion of the shadow tip through similar triangles.
 
+This lesson develops Related rates: shadow length in calc1. It brings together Similar triangles, Shadow rate and The tip distance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Similar triangles
 
 The height of the light and the height of the person form similar triangles with the shadow. The ratio of heights equals the ratio of distances. The shadow length is proportional to the person's distance from the light.
@@ -51,3 +53,11 @@ A 6 m lamp and a 2 m person walk apart at 1.5 m/s. Then \(s=\frac{2}{4}x=\frac{x
 ### Common mistake
 
 The shadow does not grow at the walking speed. It grows at the fraction \(h/(H-h)\) of it. A second error is to measure the shadow from the lamp instead of from the person, which changes the similar-triangle ratio.
+
+## Definition
+
+The shadow length is proportional to the person's distance from the light.
+
+## Related concepts
+
+This lesson builds on Related rates and applies them to Related rates: shadow length.

@@ -31,3 +31,19 @@ Both follow from proportionality to the full circle: s = 2πr·(θ/2π) and A = 
 ## Worked example
 
 Find the arc length and sector area for r = 6 and θ = π/3. **Step 1.** s = 6·π/3 = 2π. **Step 2.** A = ½·36·π/3 = 6π. **Step 3.** Numerically 6.28 and 18.85. **Answer.** 2π and 6π. **Check.** The sector is one sixth of the circle, and 2πr/6 = 2π while πr²/6 = 6π.
+
+## Definition
+
+An arc is a fraction of the circumference and a sector is the same fraction of the disc.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Arcs and sectors is to skip the step "Form the angle fraction" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arc measure and arc length and provides the foundation for Circular segments.

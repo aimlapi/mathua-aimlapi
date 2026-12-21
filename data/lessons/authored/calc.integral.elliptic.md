@@ -2,6 +2,8 @@
 
 Elliptic integrals arise when arc lengths and periods cannot be written with elementary functions. The two complete integrals of Legendre are the most common.
 
+This lesson develops Elliptic integrals in calc2. It brings together The first kind, The second kind and The arithmetic-geometric mean and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The first kind
 
 The complete elliptic integral of the first kind is
@@ -71,3 +73,15 @@ gives
 $$K(k)=\frac{\pi}{2}\sum_{n=0}^\infty\left(\frac{(2n)!}{2^{2n}(n!)^2}\right)^2 k^{2n}.$$
 
 The same expansion with exponent $+1/2$ produces the series for $E$, whose $n$-th correction carries an extra factor $1/(1-2n)$ because $\int_0^{\pi/2}\sin^{2n}\theta\,d\theta$ is divided by that factor after integration of the term. The radius of convergence is 1, and $K$ diverges as $k\to 1^{-}$ like $\ln\frac{4}{\sqrt{1-k^2}}$.
+
+## Definition
+
+The two complete integrals of Legendre are the most common.
+
+### Common mistake
+
+A common mistake when working with Elliptic integrals is to skip the step "Write the defining integral" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trigonometric substitution for integrals and applies them to Elliptic integrals.

@@ -1,5 +1,7 @@
 # Separable extensions
 
+This lesson develops Separable extensions in abstract algebra. It brings together Repeated Roots, Characteristic Zero and Characteristic p and Finite Fields and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Repeated Roots
 
 A polynomial is separable when it has no repeated root in an algebraic closure.
@@ -51,3 +53,15 @@ Check separability of $x^3 - 2$ over $\mathbb{Q}$.
 ### Counterexample
 
 Irreducibility does not give separability in characteristic $p$, and the standard example is $x^p - t$ over $\mathbb{F}_p(t)$. Its derivative is $px^{p-1} = 0$, so $f$ and $f'$ share a factor trivially, and in a splitting field the polynomial has the single root $\sqrt[p]{t}$ repeated $p$ times. The ground field is imperfect, which is exactly what allows this.
+
+## Definition
+
+A polynomial is separable when it has no repeated root in an algebraic closure.
+
+### Common mistake
+
+A common mistake when working with Separable extensions is to skip the step "A polynomial is separable when it has no repeated root in an algebraic closure" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Field extensions and splitting fields and Polynomial rings and field extensions and provides the foundation for Perfect fields.

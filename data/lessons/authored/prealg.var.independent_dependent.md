@@ -37,3 +37,11 @@ A plant grows 1.5 cm per week from 12 cm. Identify the variables.
 ### Common mistake
 
 The dependent variable is the one measured as a result, not the one that appears second in the sentence. If a graph plots cost against quantity, quantity is independent and cost dependent regardless of the wording order. Decide which quantity is controlled.
+
+## Definition
+
+In a relationship between two quantities, the independent variable is the input you choose and the dependent variable is the output determined by it.
+
+## Related concepts
+
+This lesson builds on Function tables and applies them to Independent and dependent variables.

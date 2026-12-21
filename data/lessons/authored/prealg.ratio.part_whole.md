@@ -31,3 +31,15 @@ In a bag of 20 marbles, 8 are red. Give the part-to-part and part-to-whole ratio
 ### Common mistake
 
 Part-to-part is not part-to-whole. Saying "2 out of 3 are red" from the ratio 2 : 3 misreads the denominator; 2 : 3 means 2 red for every 3 not red, so 2 out of every 5 are red. Add the parts to get the whole.
+
+## Definition
+
+Converting between them requires adding or subtracting the parts, which is the most common source of error.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on What is a ratio and applies them to Part-to-whole ratios.

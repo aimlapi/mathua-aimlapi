@@ -55,3 +55,15 @@ The trefoil with the standard three-crossing diagram.
 ### Counterexample
 
 Seifert's algorithm does not always give minimal genus. For a diagram with many crossings of a link that is actually unknotted, the algorithm can produce a high-genus surface: the unknot drawn with a single kink gives $c = 1$, $s = 1$, so $g = (1 - 1 + 1)/2 = 1$, but the unknot bounds a disc. Seifert's construction is an upper bound, and the diagram, not the link, determines its output.
+
+## Definition
+
+Seifert surfaces studies a Seifert surface is an orientable surface whose boundary is a given link.
+
+### Common mistake
+
+A common mistake when working with Seifert surfaces is to skip the step "State the relation behind seifert surfaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and provides the foundation for The Seifert genus.

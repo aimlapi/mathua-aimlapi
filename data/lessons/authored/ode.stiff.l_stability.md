@@ -43,3 +43,11 @@ Solve $y'=-1000(y-\cos t)-\sin t$, whose exact solution is $\cos t$ plus a fast 
 ### Common mistake
 
 Assuming every A-stable method handles stiffness equally. For output at moderate accuracy the non-L-stable method can need far smaller steps to hide the oscillation.
+
+## Definition
+
+A very stiff mode is then annihilated in one step instead of being answered with a slowly decaying numerical ringing.
+
+## Related concepts
+
+This lesson builds on A-stability and applies them to L-stability.

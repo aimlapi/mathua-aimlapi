@@ -2,6 +2,8 @@
 
 The direction cosines of a vector are its components divided by its length. Their squares sum to one.
 
+This lesson develops Direction cosines in precalculus. It brings together The direction-cosine formula, The identity and Recovering a component and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The direction-cosine formula
 
 For a vector with components a, b and c, the cosine with the x-axis is a divided by the length. The other two cosines use b and c. Each cosine is between minus one and one.
@@ -44,3 +46,11 @@ Take $\mathbf v=(1,2,2)$.
 ### Common mistake
 
 Taking the components themselves as cosines ignores the length; only the ratios $a/|\mathbf v|$ are cosines.
+
+## Definition
+
+The direction cosines of a vector are its components divided by its length.
+
+## Related concepts
+
+This lesson builds on Vectors in three dimensions and applies them to Direction cosines.

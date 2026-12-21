@@ -27,3 +27,11 @@ Minus seven is smaller than minus three, although seven is larger than three. Th
 ## Worked example
 
 Compare \(-7\) and \(-2\). On a number line, \(-7\) is further left, so \(-7 < -2\). The absolute value works the other way: \(|-7| = 7\) is greater than \(|-2| = 2\). The larger digit means the smaller temperature.
+
+## Definition
+
+Negative numbers order by position on the line, so the number further left is smaller even when its digits look larger.
+
+## Related concepts
+
+This lesson builds on Negative numbers on number line and Compare and order whole numbers and applies them to Comparing negative numbers.

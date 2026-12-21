@@ -2,6 +2,8 @@
 
 Averaging the iterates of a stochastic method reduces the variance of the final estimate without changing the steps.
 
+This lesson develops Stochastic averaging in optimization. It brings together The average, Variance and Weighting and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The average
 
 The returned point is the mean of the iterates rather than the last iterate. The mean cancels part of the noise that the last point carries.
@@ -41,3 +43,11 @@ For averaged iterates the variance of the averaged estimate falls as \(1/k\), pr
 ### Common mistake
 
 Averaging from the first iterate. Early iterates carry the transient bias, and including them shifts the average; the usual rule averages the tail or uses a weighted average.
+
+## Definition
+
+The returned point is the mean of the iterates rather than the last iterate.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and applies them to Stochastic averaging.

@@ -65,3 +65,15 @@ cancels the $h^2$ term and leaves an error of order $h^4$. Repeating the argumen
 $$R_{k,j}=R_{k,j-1}+\frac{R_{k,j-1}-R_{k-1,j-1}}{4^{j-1}-1}.$$
 
 The denominator for the second column is $4^2-1=15$, and each later column removes one more even power of $h$.
+
+## Definition
+
+Richardson extrapolation removes the leading error term at each stage, and the result is a triangular table of increasingly accurate values.
+
+### Common mistake
+
+A common mistake when working with Romberg extrapolation is to skip the step "Form the first extrapolation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trapezoidal rule for numerical integration and applies them to Romberg extrapolation.

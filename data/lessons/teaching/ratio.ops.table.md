@@ -43,3 +43,15 @@ Three notebooks cost 7.50. Build a table for 1, 3 and 6 notebooks.
 ### Common mistake
 
 Doubling one column requires doubling the other; adding a constant to both breaks the ratio. The table for 6 notebooks is not 7.50 + 3, but 7.50 × 2. Multiply or divide, never add, when extending a proportional table.
+
+## Definition
+
+It is the pre-algebraic form of the proportional relationship.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and Function tables and applies them to Ratio tables.

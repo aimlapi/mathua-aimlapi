@@ -2,6 +2,8 @@
 
 A differential form is integrated by pulling it back to a parameter domain.
 
+This lesson develops Integrating differential forms in calc3. It brings together Pulling back to a parameter domain, The integral of a two-form and A worked flux and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pulling back to a parameter domain
 
 A parameterization maps a plane domain into a surface. The pullback substitutes it into the form.
@@ -49,3 +51,11 @@ Let $\omega = x\, dy$ on $\mathbb{R}^2$ and integrate along the unit circle.
 ### Common mistake
 
 Choosing an arbitrary parametrisation and expecting the same number. Orientation matters: a chain and its reverse give opposite integrals even though the underlying set is identical.
+
+## Definition
+
+A differential form is integrated by pulling it back to a parameter domain.
+
+## Related concepts
+
+This lesson builds on Differential forms and Pullback of a differential form and provides the foundation for Stokes' theorem on manifolds.

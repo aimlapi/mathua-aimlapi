@@ -41,3 +41,11 @@ Simulating a two-tape machine that copies its input on tape 2 and compares, on i
 ### Common mistake
 
 Assuming a single tape can do everything in the same time hides the factor $t(n)$. The classes P and NP are robust under this slowdown because a polynomial squared is still a polynomial, which is why the model choice does not matter for computability or for polynomial time.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Pushdown automata and provides the foundation for Decidable and undecidable languages, The halting problem and Polynomial-time reductions.

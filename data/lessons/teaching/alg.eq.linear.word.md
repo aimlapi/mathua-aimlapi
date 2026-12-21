@@ -1,5 +1,7 @@
 # Linear Equation Word Problems
 
+This lesson develops Linear equation word problems in algebra. It brings together Translating Words, Building the Equation and Solving and Checking and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Translating Words
 
 A linear equation word problem starts with a relationship that stays the same while quantities change. Common examples are two plans with a fixed fee and a per-unit charge, a total cost made of a base price plus a rate, or two quantities that add to a fixed total. The work is to translate the words into expressions and then into one equation that sets two descriptions of the same quantity equal.
@@ -35,3 +37,11 @@ Solve $3x+5=2x+11$.
 ### Common mistake
 
 Dividing by $a-c$ without noticing that $a=c$; that case has no unique solution to divide into.
+
+## Definition
+
+Common examples are two plans with a fixed fee and a per-unit charge, a total cost made of a base price plus a rate, or two quantities that add to a fixed total.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and Slope-intercept form y = mx + b and applies them to Linear equation word problems.

@@ -2,6 +2,8 @@
 
 A line search chooses a step length along a search direction. An exact search minimizes the one-dimensional restriction of the objective.
 
+This lesson develops Line search in numerical analysis. It brings together The exact step for a quadratic, Inexact line searches and Strong Wolfe and cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The exact step for a quadratic
 
 For \(f(x)=(x-c)^2\) and direction \(d\), the exact step is \(\alpha=(c-x_0)d\). It reaches the minimum in one step.
@@ -47,3 +49,11 @@ The function $\phi(\alpha)=f(x+\alpha d)$ has $\phi'(0)<0$ and is bounded below 
 ### Common mistake
 
 using only the decrease condition; without curvature control the accepted step can be arbitrarily short and the quasi-Newton model degrades.
+
+## Definition
+
+For \(f(x)=(x-c)^2\) and direction \(d\), the exact step is \(\alpha=(c-x_0)d\).
+
+## Related concepts
+
+This lesson builds on The condition number of a problem and provides the foundation for Trust-region methods, Armijo sufficient decrease and Anderson acceleration.

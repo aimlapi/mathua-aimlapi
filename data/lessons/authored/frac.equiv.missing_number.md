@@ -21,3 +21,11 @@ The missing number is the one that keeps both cross products equal.
 The scale factor is a ratio, not a difference. Growing the denominator of \(\frac{3}{5}\) to
 20 multiplies it by 4, so the numerator becomes 12. Adding the difference 15 to
 the numerator gives 18, and \(\frac{18}{20}\) is not equal to \(\frac{3}{5}\).
+
+## Definition
+
+A missing part of an equivalent pair is found by matching the scale factor between the known parts.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and applies them to Finding a missing numerator or denominator.

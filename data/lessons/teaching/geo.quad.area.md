@@ -64,3 +64,15 @@ A parallelogram shears into a rectangle of the same base and height. A trapezoid
 ## Worked example
 
 Find the area of a trapezoid with parallel sides 6 and 10 and height 4. **Step 1.** Average the parallels: 8. **Step 2.** Multiply by height: 32. **Step 3.** Units are square. **Answer.** 32 square units. **Check.** Splitting into a 6×4 rectangle and two triangles of total area 8 gives 32.
+
+## Definition
+
+A rectangle with length $l$ and width $w$ is covered by $l$ rows of $w$ squares, so:.
+
+### Common mistake
+
+A common mistake when working with Area of rectangles and parallelograms is to skip the step "Tile l rows of w unit squares" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of quadrilaterals and Multiply two-digit numbers and provides the foundation for Volume of rectangular prism, The volume of a prism, The area of a trapezoid and Areas of composite figures.

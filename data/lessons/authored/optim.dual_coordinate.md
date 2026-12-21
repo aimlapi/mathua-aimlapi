@@ -2,6 +2,8 @@
 
 Dual coordinate ascent updates one dual variable at a time while holding the others fixed. Each update is cheap and often has a closed form.
 
+This lesson develops Dual coordinate ascent in optimization. It brings together One coordinate at a time, The update and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One coordinate at a time
 
 Fixing every other multiplier reduces the dual to a function of one variable. Maximising that function gives the new value.
@@ -41,3 +43,11 @@ For a positive definite kernel matrix, each coordinate update is a closed-form o
 ### Common mistake
 
 Forgetting the constraint box in a support vector machine dual. The update there must also be clipped to \([0,C]\), and an unclipped step can leave the feasible set.
+
+## Definition
+
+Each update is cheap and often has a closed form.
+
+## Related concepts
+
+This lesson builds on The dual linear program and applies them to Dual coordinate ascent.

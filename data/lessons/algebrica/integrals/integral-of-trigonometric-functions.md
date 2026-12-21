@@ -1,3 +1,5 @@
+This lesson develops Integrals of trigonometric functions in calc2. It brings together Introduction, Integrals of trigonometric powers with \\(n\\) even and Integrals of trigonometric powers with \\(n\\) odd and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 On the individual [function](<../functions/>) pages, such as those for [sine](<../sine-function/>), [cosine](<../cosine-function/>), [tangent](<../tangent-function/>), and [cotangent](<../cotangent-function/>), the corresponding antiderivatives are stated alongside the other defining properties. These integrals are straightforward to compute and worth keeping in mind, since they appear constantly in problem solving. The list below collects the antiderivatives of all the main trigonometric functions, giving an immediate overall view of the essential results. The final six entries record the corresponding [hyperbolic](<../?s=hyperbolic+functions>) integrals, included here for completeness because they arise from the same techniques and are often needed alongside their circular counterparts.
@@ -285,3 +287,11 @@ Requires
 Enables
 
 The following concepts, [Indefinite Integrals](https://algebrica.org/indefinite-integrals/), are required as prerequisites for this entry.
+
+### Common mistake
+
+A common mistake when working with Integrals of trigonometric functions is to skip the step "Sort by even vs odd power" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Indefinite integrals and antiderivatives and provides the foundation for Wallis integrals.

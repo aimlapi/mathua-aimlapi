@@ -45,3 +45,7 @@ The dot products $q^{\mathsf T}k$ have variance $d_k$ under independent unit-var
 ### Common mistake
 
 omitting the $1/\sqrt{d_k}$ scaling and using a large head dimension; the softmax then saturates and the gradients vanish.
+
+## Related concepts
+
+This lesson builds on Recurrent neural networks and provides the foundation for Transformers for NLP and Q-learning.

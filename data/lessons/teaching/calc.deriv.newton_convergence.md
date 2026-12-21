@@ -53,3 +53,7 @@ The errors are 0.4142, 0.0858 and 0.00245, so each error is roughly the square o
 ### Common mistake
 
 Newton's method does not converge from every starting point. For \(f(x)=x^2-2\) started at 0 the derivative vanishes and the first step is undefined. For \(f(x)=x^3-2x+2\) started at 0 the iterates cycle between 0 and 1. Quadratic convergence is a local statement.
+
+## Related concepts
+
+This lesson builds on Newton's method for approximating roots and applies them to Convergence of Newton's method.

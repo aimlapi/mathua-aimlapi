@@ -51,3 +51,11 @@ which for \(\alpha=3\) decays as the inverse square of the threshold.
 ### Common mistake
 
 For \(\alpha\le1\) the mean is infinite, and for \(\alpha\le2\) the variance is infinite. Reporting a sample mean in those regimes is misleading, because the sample mean does not settle as the sample grows.
+
+## Definition
+
+A Pareto distribution describes a positive quantity whose tail decays as a power of the value, so a small share of cases can hold a large share of the total.
+
+## Related concepts
+
+This lesson builds on Exponential distribution and applies them to The Pareto distribution.

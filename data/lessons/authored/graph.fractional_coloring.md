@@ -2,6 +2,8 @@
 
 Fractional colouring allows colours to be shared, and the resulting optimum lies between the clique number and the chromatic number.
 
+This lesson develops Fractional coloring in graph theory. It brings together The relaxation, Bounds and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The relaxation
 
 Assign a nonnegative weight to each independent set so that every vertex receives total weight at least one. The fractional chromatic number is the minimum total weight, written \(\chi_f(G)\).
@@ -45,3 +47,11 @@ Compute $\chi_f(C_5)$.
 ### Common mistake
 
 Confusing fractional colouring with allowing each vertex several colours; the weights live on independent sets, not on vertices.
+
+## Definition
+
+The fractional chromatic number is the minimum total weight, written \(\chi_f(G)\).
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and Perfect graphs and applies them to Fractional coloring.

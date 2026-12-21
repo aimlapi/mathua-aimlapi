@@ -548,3 +548,11 @@ Subtract: $10\frac{3}{7} - 22\frac{4}{9}.$
 ### Common mistake
 
 The denominators name the size of the parts and do not add: \(2\frac{3}{4} + 1\frac{3}{4} = 3\frac{6}{4} = 4\frac{1}{2}\), not \(3\frac{6}{8}\). Add the fractions over the shared denominator, then carry a whole when the total reaches it.
+
+## Definition
+
+Adding two mixed numbers means adding the whole parts together and the fraction parts together, then repairing any fraction that has grown past one whole.
+
+## Related concepts
+
+This lesson builds on Convert mixed number to improper fraction and Add fractions with different denominators and provides the foundation for Subtract mixed numbers, Mixed number word problems, Adding mixed numbers with carrying and Estimating with mixed numbers.

@@ -2,6 +2,8 @@
 
 An accumulation function adds up a rate from a fixed starting point. The Fundamental Theorem connects it to an antiderivative.
 
+This lesson develops Accumulation functions in calc1. It brings together The definition, The derivative and Solving for an endpoint and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 \(F(x)=\int_a^x f(t)dt\) is the accumulated change from \(a\) to \(x\). The variable \(t\) is a dummy variable.
@@ -53,3 +55,7 @@ At \(x=2\) the accumulation grows at rate 4 per unit of \(x\).
 ### Common mistake
 
 The lower limit \(a\) shifts \(A\) by a constant and does not change \(A'\). A common error is to differentiate the upper limit only and forget that the integrand is evaluated there: the derivative is \(f(x)\), not \(f'(x)\).
+
+## Related concepts
+
+This lesson builds on Fundamental Theorem of Calculus and applies them to Accumulation functions.

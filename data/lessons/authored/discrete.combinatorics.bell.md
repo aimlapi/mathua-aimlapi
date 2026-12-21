@@ -1,5 +1,7 @@
 # Bell numbers
 
+This lesson develops Bell numbers in discrete math. It brings together Partitions of a set, Summing the Stirling numbers and Why it grows so fast and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partitions of a set
 
 The Bell number \(B(n)\) counts all the ways to split \(n\) distinct items into non-empty groups, with no fixed number of groups and the groups unlabelled. For three items the partitions are one group of three and the three ways to make a pair plus a single, giving \(B(3) = 5\).
@@ -43,3 +45,11 @@ Find $B_4$ from the recurrence.
 ### Common mistake
 
 Using $\binom{n+1}{k}$ instead of $\binom{n}{k}$ in the recurrence, which counts the distinguished element twice and produces 52 instead of 15 at $n=4$.
+
+## Definition
+
+For three items the partitions are one group of three and the three ways to make a pair plus a single, giving \(B(3) = 5\).
+
+## Related concepts
+
+This lesson builds on Stirling numbers of the second kind and applies them to Bell numbers.

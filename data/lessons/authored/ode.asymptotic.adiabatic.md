@@ -43,3 +43,11 @@ A pendulum whose length shortens so that $\omega$ rises from 2 to 1; the amplitu
 ### Common mistake
 
 Assuming the energy is conserved. For a slow change of frequency the action is the adiabatic invariant, not the energy.
+
+## Definition
+
+An adiabatic invariant is a quantity that stays nearly constant when a parameter of a Hamiltonian system changes slowly.
+
+## Related concepts
+
+This lesson builds on Averaging and applies them to Adiabatic invariants.

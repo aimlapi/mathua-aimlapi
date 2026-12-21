@@ -35,7 +35,7 @@ Now that we've spent time making sure we understand the meaning of the numbers i
 What will the equation look like? For this example, let's return to the table we made earlier. Was there a pattern connecting the left column to the right column? For example in the left column there is a row where 3 months have passed. At that time, we have $$\$950$$. How did that $$\$950$$ come about? Well, we started with $$\$500$$ and then added $$\$150$$ not once, not twice, but three times. As an equation:
 
 $$
- 500+150(3)=950 
+ 500+150(3)=950
 $$
 
 Thinking in this manner, we can grow the table to show this pattern and extend it to when $m$ months have passed, even without a value in mind for $m$.
@@ -45,7 +45,7 @@ Thinking in this manner, we can grow the table to show this pattern and extend i
 We want there to be $$\$1700$$ at the end, so apparently we want:
 
 $$
- 500 + 150m = 1700 
+ 500 + 150m = 1700
 $$
 
 And that was our objective: to write down that equation. Right now we are not interested in actually solving this equation. The skill of *setting up* that equation is challenging enough, and this section only focuses on that setup.
@@ -53,7 +53,7 @@ And that was our objective: to write down that equation. Right now we are not in
 There are some things worth noticing in this last example. There was a *starting value* for the account balance ($$\$500$$), a *rate* at which the account balance was changing ($150\,\frac{\text{dollars}}{\text{month}}$), and a *final value* (*\$1700*). In the end, we had the equation
 
 $$
- (\text{initial value}) \pm (\text{rate})\cdot\text{variable} = (\text{final value}) 
+ (\text{initial value}) \pm (\text{rate})\cdot\text{variable} = (\text{final value})
 $$
 
 and the variable represented how much the other quantity (time in this case, not the account balance) has changed. The $\pm$ is a $+$ if the quantity is growing, and is a $-$ if the quantity is reducing. This is a common setup for modeling with rates.
@@ -67,7 +67,7 @@ In this example, we have an initial amount of water ($2.5\,\text{ft}^{3}$), a ra
 We should clearly identify the variable first though. The solution is supposed to represent an amount of time. So a reasonable variable to use is $t$. Let $t$ be the amount of time, in minutes, that it takes for the tub to reach $6.25\,\text{ft}^{3}$. And we have the equation:
 
 $$
- 2.5 + 1.75t = 6.25 
+ 2.5 + 1.75t = 6.25
 $$
 
 (We are not concerned with solving this equation at this time.)
@@ -85,13 +85,13 @@ As soon as you understand that the solution will be Jakobi's salary from last ye
 To set up the equation, we need to think about how he arrived at this year's salary. His employer took last year's salary and added $4\%$ to that. In a diagram, we have:
 
 $$
- (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary}) 
+ (\text{last year's salary})+(4\%\text{ of last year's salary}) = (\text{this year's salary})
 $$
 
 We represent "$4\%$ of last year's salary" with $0.04S$ since 0.04 is the decimal equivalent to $4\%$. So out equation is:
 
 $$
- S + 0.04S = 73290 
+ S + 0.04S = 73290
 $$
 
 For now we are not trying to solve this equation, just practice setting it up.
@@ -99,7 +99,7 @@ For now we are not trying to solve this equation, just practice setting it up.
 We can see a pattern here that may help with future percent applications.
 
 $$
- (\text{initial value}) \pm (\text{percent as decimal})\cdot(\text{initial value}) = (\text{final value}) 
+ (\text{initial value}) \pm (\text{percent as decimal})\cdot(\text{initial value}) = (\text{final value})
 $$
 
 In Jakobi's situation, his salary rose, so the $\pm$ symbols would be a $+$. We can imagine other applications (like a discount at a clothing store) where the initial value is reduced, and then the $\pm$ symbol would be a $-$.
@@ -113,13 +113,13 @@ The cost of a refrigerator after a $15\%$ discount is $$\$612$$. Write a linear 
 We'll let $p$ be the original price of the refrigerator. To obtain the discounted price, we would have to take the original price and *subtract*$15\%$ of that amount. In a diagram, we have:
 
 $$
- (\text{original price})-(15\%\text{ of the original price}) = (\text{discounted price}) 
+ (\text{original price})-(15\%\text{ of the original price}) = (\text{discounted price})
 $$
 
 So given the details of this refrigerator sale and our choice to use $p$ to represent the original price, we have:
 
 $$
- p - 0.15p = 612 
+ p - 0.15p = 612
 $$
 
 We are happy to write this equation down and do not need to solve it for now.
@@ -165,3 +165,11 @@ Is there any difference between these three phrases, or do they all mean the sam
 ### Common mistake
 
 The equation must model the situation, not the order of the words. "Five less than three times a number is 16" becomes 3n − 5 = 16, not 5 − 3n = 16; reversing the subtraction changes the meaning. Define the variable, translate each phrase, then check with a value.
+
+## Definition
+
+One reason why math is important is that it allows you to model real-life situations and then use that model to ask and answer questions about the real world.
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and provides the foundation for Applications: velocity and acceleration and Related rates.

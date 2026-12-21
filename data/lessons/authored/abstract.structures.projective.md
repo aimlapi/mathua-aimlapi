@@ -2,6 +2,8 @@
 
 A projective module is a direct summand of a free module. It lifts maps along surjections, which makes it the right notion for splitting sequences.
 
+This lesson develops Projective modules in abstract algebra. It brings together Definition, Lifting and Rank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Every surjection onto a projective module splits, so the module is a direct summand of a free module.
@@ -45,3 +47,11 @@ Show that a vector space is projective over a field.
 ### Counterexample
 
 Projective does not imply free, so the summand criterion is strictly weaker than freeness. Over $R = \mathbb{Z}/6$, the Chinese remainder decomposition gives $\mathbb{Z}/6 \cong \mathbb{Z}/2 \oplus \mathbb{Z}/3$, so $\mathbb{Z}/2$ is projective as an $R$-module, being a summand of the free module $R$. But $\mathbb{Z}/2$ is not free, since it has two elements and any free module over $R$ has a multiple of six elements. Projectivity is a splitting property, not a basis property.
+
+### Common mistake
+
+A common mistake when working with Projective modules is to skip the step "Find a free cover" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modules: definition, examples, and properties and applies them to Projective modules.

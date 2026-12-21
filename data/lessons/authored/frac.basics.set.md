@@ -31,3 +31,11 @@ The denominator 6 names six equal groups, so each group holds $24 \div 6 = 4$ le
 ### Common mistake
 
 The denominator does not name the number of objects in each group. For a set of 24 divided into six groups, $5/6$ is not five groups of six learners. Each group holds $24 \div 6 = 4$ learners, so five groups hold 20. Divide by the denominator first, then multiply by the numerator.
+
+## Definition
+
+The denominator names the number of equal groups and the numerator names how many groups are selected.
+
+## Related concepts
+
+This lesson builds on A fraction of a whole number and applies them to A fraction of a set.

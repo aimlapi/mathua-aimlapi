@@ -1,5 +1,7 @@
 # Quadratic residues
 
+This lesson develops Quadratic residues in number theory. It brings together Squaring pairs the residues, Why exactly half and The Legendre symbol and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Squaring pairs the residues
 
 Squaring the non-zero residues modulo a prime sends a residue and its negative to the same square. So the squares come in from pairs of residues, and the number of distinct squares is the number of those pairs.
@@ -41,3 +43,11 @@ Consider the map $x\mapsto x^2$ on the group $(\mathbb Z/p)^\times$ of order $p-
 ### Common mistake
 
 Counting 0 as a nonzero residue, or concluding there are $(p-1)$ residues because each $x$ gives a square. The map is two-to-one, so the image is half the group.
+
+## Definition
+
+So the squares come in from pairs of residues, and the number of distinct squares is the number of those pairs.
+
+## Related concepts
+
+This lesson builds on Legendre symbol and provides the foundation for Square roots modulo a prime, Sums of two squares and Lagrange's four-square theorem.

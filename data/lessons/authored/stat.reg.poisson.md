@@ -2,6 +2,8 @@
 
 Poisson regression models a count with a log link. The mean count is the exponential of the linear predictor.
 
+This lesson develops Poisson regression in statistics. It brings together Apply the log link, Compute a rate and Interpret a coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Apply the log link
 
 The model says the log of the mean count is a linear function of the predictors. The mean is therefore the exponential of that linear function. The link keeps the mean positive.
@@ -41,3 +43,15 @@ so the fitted mean satisfies $\sum_i (y_i - \hat{\mu}_i)x_i = 0$. The Hessian is
 The log link is used because the mean of a count must be positive. Modelling $\log \mu$ as linear keeps $\mu = e^{x^\top\beta}$ positive for every real value of the linear predictor, and it turns a unit change in $x_j$ into a multiplicative change $e^{b_j}$ in the mean.
 
 The Poisson model forces the variance to equal the mean. When the observed variance is larger, the standard errors from the Poisson fit are too small and quasi-Poisson or negative binomial models are used instead. The coefficient estimates stay consistent under the mean model; only the inference changes.
+
+## Definition
+
+The mean count is the exponential of the linear predictor.
+
+### Common mistake
+
+A common mistake when working with Poisson regression is to skip the step "State the governing relation for poisson regression" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Logistic regression for binary outcomes and Poisson distribution and applies them to Poisson regression.

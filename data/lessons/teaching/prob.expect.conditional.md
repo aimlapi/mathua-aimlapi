@@ -39,3 +39,7 @@ Roll a fair die; if the result is $y$, toss $y$ fair coins and let $X$ be the nu
 ### Common mistake
 
 averaging the conditional means with equal weights when the conditioning variable is not uniform. Here $Y$ happens to be uniform, but for a loaded die the weights are $P(Y=y)$.
+
+## Related concepts
+
+This lesson builds on Marginal distributions and provides the foundation for The Bellman equation, The law of total expectation, Martingales and Conditional densities.

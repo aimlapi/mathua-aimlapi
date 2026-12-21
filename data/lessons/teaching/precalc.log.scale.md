@@ -41,3 +41,7 @@ Place 3 and 300 on a base-10 log axis and find the distance between them and the
 ### Common mistake
 
 Taking the arithmetic mean 151.5 as the midpoint. That number is far to the right of centre: $\log_{10}151.5\approx 2.18$, which is 1.71 decades above 3 and only 0.29 below 300.
+
+## Related concepts
+
+This lesson builds on Evaluating logarithms and provides the foundation for The Richter scale and The pH scale.

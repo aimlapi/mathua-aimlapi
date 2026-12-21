@@ -1,5 +1,7 @@
 # Ordinary generating functions as series
 
+This lesson develops Ordinary generating functions as series in calc2. It brings together From sequence to series, Extracting a coefficient and The geometric generating function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From sequence to series
 
 A generating function packs a sequence into a power series: \(G(x) = \sum a_n x^n\). For \(a_n = n\) the series is \(x + 2x^2 + 3x^3 + \cdots\), which sums to \(x/(1-x)^2\) inside the unit interval. At \(x = 0.1\) the first three terms give 0.12 against the closed value 0.1235.
@@ -37,3 +39,15 @@ With \(F_0=0\) and \(F_1=1\),
 G(1-x-x^2)=x,\qquad G=\frac{x}{1-x-x^2}.
 \]
 More generally, every linear recurrence with constant coefficients produces a rational generating function whose denominator is the characteristic polynomial read backwards. The coefficient extraction \(a_n=G^{(n)}(0)/n!\) is Taylor's theorem, and partial fractions turn the rational function into a sum of geometric series, one per root of the denominator. The radius is the modulus of the nearest singularity, which is the smallest root of the denominator.
+
+## Definition
+
+For \(a_n = n\) the series is \(x + 2x^2 + 3x^3 + \cdots\), which sums to \(x/(1-x)^2\) inside the unit interval.
+
+### Common mistake
+
+A common mistake when working with Ordinary generating functions as series is to skip the step "Define the ordinary generating function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Geometric series and its sum and applies them to Ordinary generating functions as series.

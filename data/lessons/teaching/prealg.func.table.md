@@ -43,3 +43,15 @@ Complete the table for f(x) = 3x − 2 at x = −1, 0, 1, 2.
 ### Common mistake
 
 A table only defines a function when every input appears once. Repeating an input with different outputs means the pairing is not a function, and ignoring the repetition hides the problem. Check the inputs for duplicates before trusting the table.
+
+## Definition
+
+Each input has exactly one output, which is what makes the rule a function.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on What is a variable and Evaluate expression at given value of x and provides the foundation for Ratio tables, Independent and dependent variables, Function notation and Writing a function rule from a table.

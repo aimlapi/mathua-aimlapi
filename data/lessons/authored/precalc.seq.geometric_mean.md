@@ -2,6 +2,8 @@
 
 A geometric mean between two numbers is the middle term that makes the three numbers a geometric sequence. Its square equals the product of the endpoints.
 
+This lesson develops Geometric means in precalculus. It brings together The mean, Several means and Growth averages and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The mean
 
 The geometric mean of a and b is the positive square root of their product, which lies between them when both are positive.
@@ -43,3 +45,11 @@ The inequality follows from $(\sqrt a - \sqrt b)^2 \ge 0$, which expands to $a -
 ### Common mistake
 
 Averaging percentage changes arithmetically. Three years of growth $+50\%$, $+50\%$, $-50\%$ multiply the value by $1.5\cdot1.5\cdot0.5 = 1.125$, an average factor of $1.125^{1/3} \approx 1.0400$, that is $4.0\%$ per year, not the arithmetic average $16.7\%$ of the three rates.
+
+## Definition
+
+A geometric mean between two numbers is the middle term that makes the three numbers a geometric sequence.
+
+## Related concepts
+
+This lesson builds on Geometric sequences: common ratio and nth term and applies them to Geometric means.

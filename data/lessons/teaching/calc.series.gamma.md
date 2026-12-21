@@ -40,3 +40,11 @@ The boundary term vanishes at both ends for \(x>0\). Since \(\Gamma(1)=\int_0^\i
 =2\int_0^\infty e^{-u^2}\,du=\sqrt\pi,
 \]
 using the Gaussian integral. The recurrence then fixes every half-integer. Solving \(\Gamma(x)=\Gamma(x+1)/x\) for negative non-integer \(x\) extends the function leftward, and the poles appear where the iteration reaches zero. The reflection formula \(\Gamma(x)\Gamma(1-x)=\pi/\sin(\pi x)\) and the duplication formula follow from the same integral by a change of variable and a beta integral.
+
+### Common mistake
+
+A common mistake when working with The gamma function is to skip the step "Integrate by parts once" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and provides the foundation for The beta-gamma relation and The gamma function and its integral.

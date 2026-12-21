@@ -2,6 +2,8 @@
 
 Two elements are conjugate when some inner automorphism carries one to the other. Conjugacy classes partition a group and index its irreducible characters.
 
+This lesson develops Conjugacy classes in abstract algebra. It brings together Counting classes, Dihedral classes and Abelian case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting classes
 
 For the symmetric group \(S_n\), conjugacy classes correspond to partitions of \(n\), because a permutation is determined up to conjugacy by its cycle type.
@@ -45,3 +47,15 @@ Find the conjugacy classes of $S_3$.
 ### Counterexample
 
 Conjugacy classes need not be closed under multiplication, and their sizes need not divide the group order in a naive way. In $S_3$ the product of two transpositions $(12)(13) = (132)$ lies in the class of 3-cycles, so a product of class elements leaves the class. A union of classes is a normal subgroup only when the union is itself closed, which is why normality is a real condition rather than a bookkeeping one.
+
+## Definition
+
+Two elements are conjugate when some inner automorphism carries one to the other.
+
+### Common mistake
+
+A common mistake when working with Conjugacy classes is to skip the step "Count partitions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group actions and orbit-stabilizer and applies them to Conjugacy classes.

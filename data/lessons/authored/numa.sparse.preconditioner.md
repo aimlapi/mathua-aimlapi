@@ -41,3 +41,11 @@ The convergence bound for conjugate gradients depends on $\kappa(M^{-1}A)$, and 
 ### Common mistake
 
 building an expensive preconditioner whose application costs as much as the original solve; the total time then rises even though the iterations fall.
+
+## Definition
+
+A preconditioner is judged by the conditioning it leaves behind and the cost it adds.
+
+## Related concepts
+
+This lesson builds on The conjugate gradient method and applies them to Preconditioners.

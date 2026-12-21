@@ -45,3 +45,11 @@ Take $n = 3$ and $\omega = x\, dy \wedge dz + y\, dz \wedge dx + z\, dx \wedge d
 ### Common mistake
 
 Writing $dx \wedge dx$ as a nonzero basis element. A repeated index is zero by alternation, not a second symbol; an expression like $dx \wedge dx \wedge dy$ is identically zero.
+
+## Definition
+
+A differential form is a field of alternating multilinear maps.
+
+## Related concepts
+
+This lesson builds on Vector identities and provides the foundation for The wedge product, The exterior derivative, Pullback of a differential form and Integrating differential forms.

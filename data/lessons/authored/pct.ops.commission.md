@@ -45,3 +45,11 @@ A salesperson earns 250 per week plus 6% commission on sales of 4200. Find the w
 ### Common mistake
 
 Applying the commission rate to the base pay instead of to sales gives a meaningless number; 6% of 250 is 15, not the commission. The base for commission is the amount sold, and the fixed pay is added afterwards, not multiplied by the rate.
+
+## Definition
+
+Commission is a percentage of a sales amount paid as earnings, so it is computed on the value sold rather than on a salary base.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number and Multiply decimals and applies them to Commission.

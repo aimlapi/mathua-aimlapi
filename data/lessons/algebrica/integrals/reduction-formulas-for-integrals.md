@@ -1,5 +1,7 @@
 # Reduction Formulas for Integrals
 
+This lesson develops Reduction formulas for integrals in calc2. It brings together Products of powers of x with exponentials, Powers of sine and cosine and Recurrences for definite integrals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The reduction formulas introduced below can make integrals that initially appear difficult much easier to evaluate. They are useful for evaluating certain integrals involving exponential or trigonometric functions.
@@ -229,3 +231,15 @@ The formula expresses $I_n$ through $I_{n-1}$, so repeated application reaches $
 $$W_n=\frac{n-1}{n}W_{n-2},$$
 
 which lowers the exponent by two. For a general integrand $f(x)g^{(n)}(x)$, repeated parts move derivatives from one factor to the other and produce a finite sum when one factor is a polynomial. The boundary terms must be evaluated at both limits at every step, and they often vanish at the endpoints of a definite integral.
+
+## Definition
+
+They are useful for evaluating certain integrals involving exponential or trigonometric functions.
+
+### Common mistake
+
+A common mistake when working with Reduction formulas for integrals is to skip the step "Set u=x^n, dv=e^(ax)dx to lower the degree by one" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integration by parts and applies them to Reduction formulas for integrals.

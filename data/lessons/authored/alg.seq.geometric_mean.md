@@ -51,3 +51,11 @@ Insert one geometric mean between 4 and 25.
 ### Common mistake
 
 Using the arithmetic mean 14.5, which does not preserve a constant ratio.
+
+## Definition
+
+Inserting means is a question about equal multiplicative steps, so the arithmetic uses roots and powers.
+
+## Related concepts
+
+This lesson builds on Geometric sequences and applies them to Geometric means between terms.

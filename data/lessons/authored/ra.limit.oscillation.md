@@ -2,6 +2,8 @@
 
 The oscillation of a function measures how much it moves near a point. It turns the qualitative idea of a jump into a number.
 
+This lesson develops Oscillation in real analysis. It brings together Oscillation at a point, Discontinuities as oscillation and Oscillation and integrability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Oscillation at a point
 
 On an interval \(I\) around \(x\), the oscillation is the supremum of \(f\) on \(I\) minus its infimum there. The oscillation at \(x\) is the limit of these numbers as the interval shrinks to \(x\). For \(f(t) = \sin(1/t)\) near 0 every interval meets both 1 and -1, so the oscillation is 2.
@@ -41,3 +43,15 @@ Compute the oscillation of $f(x) = x^2$ at $a = 1$.
 ### Counterexample
 
 Positive oscillation detects discontinuity even when one-sided limits exist. For the step function $f = 0$ below 0 and 1 at and above 0, every ball about 0 contains values 0 and 1, so the inner supremum is 1 for every $\delta$ and $\omega_f(0) = 1$. The jump is quantified exactly by the oscillation.
+
+## Definition
+
+On an interval \(I\) around \(x\), the oscillation is the supremum of \(f\) on \(I\) minus its infimum there.
+
+### Common mistake
+
+A common mistake when working with Oscillation is to skip the step "Take the infimum over neighbourhoods" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and its algebra and applies them to Oscillation.

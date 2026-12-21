@@ -39,3 +39,11 @@ Write the expectation for a single example with true probability $q$: $-q\log p-
 ### Common mistake
 
 comparing log loss across datasets with different class balances; the baseline changes with the prevalence.
+
+## Definition
+
+It is a proper scoring rule, so honest probabilities are rewarded over confident guesses.
+
+## Related concepts
+
+This lesson builds on Cross-entropy loss and Calibration and reliability diagrams and applies them to Log loss and proper scoring rules.

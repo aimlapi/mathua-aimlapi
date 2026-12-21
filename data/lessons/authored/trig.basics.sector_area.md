@@ -1,5 +1,7 @@
 # Sector area
 
+This lesson develops Sector area in trigonometry. It brings together A slice of the circle, The sector area formula and The whole circle case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A slice of the circle
 
 A sector is the region an arc sweeps out along with the two radii that reach its ends. It is a
@@ -52,3 +54,15 @@ Find the area of a sector of radius 6 with angle $150^\circ$.
 ### Counterexample
 
 The sector area is not the triangle area $\frac12 r^2\sin\theta$, and the difference is the circular segment. For $\theta = \pi/2$ the sector is $\pi/4 \approx 0.785$ while the triangle is $1/2$; the segment between chord and arc accounts for the gap. Using the triangle formula underestimates every sector with a curved boundary.
+
+## Definition
+
+A sector is the region an arc sweeps out along with the two radii that reach its ends.
+
+### Common mistake
+
+A common mistake when working with Sector area is to skip the step "Describe a sector as an arc plus two radii" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arc length and provides the foundation for Areas of circular segments.

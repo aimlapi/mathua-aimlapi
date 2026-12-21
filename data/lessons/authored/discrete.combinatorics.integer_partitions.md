@@ -1,5 +1,7 @@
 # Integer partitions
 
+This lesson develops Integer partitions in discrete math. It brings together Order does not matter, No closed form and Counting by largest part and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Order does not matter
 
 A partition of \(n\) is a way of writing it as a sum of positive integers where the order is ignored, so \(1+2\) and \(2+1\) are the same partition of 3. The partition numbers begin \(1, 2, 3, 5, 7, 11, 15, 22, 30, 42\) for \(n = 1\) through 10.
@@ -46,3 +48,11 @@ List the partitions of 6 and count them.
 ### Common mistake
 
 Counting compositions instead of partitions, which treats $3+2+1$ and $1+2+3$ as different. That over-counts: there are 32 compositions of 6 but only 11 partitions.
+
+## Definition
+
+A partition of \(n\) is a way of writing it as a sum of positive integers where the order is ignored, so \(1+2\) and \(2+1\) are the same partition of 3.
+
+## Related concepts
+
+This lesson builds on Compositions of an integer and provides the foundation for Standard Young tableaux and Gaussian binomial coefficients.

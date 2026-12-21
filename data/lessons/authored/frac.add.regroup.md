@@ -19,3 +19,11 @@ A carry is the only difference between the mixed method and the improper method,
 ### Common mistake
 
 A carry is triggered by the fractional total reaching 1, not by one numerator exceeding one denominator. Adding $2\frac{3}{4}$ and $1\frac{5}{6}$ gives $\frac{19}{12}$ in the fraction column, and that whole 1 must move to the whole column, giving $4\frac{7}{12}$. Leaving $3\frac{19}{12}$ keeps a fractional part above 1 and is not standard mixed form.
+
+## Definition
+
+If the fraction sum is at least 1, write it as a mixed number and add its whole part to the whole total.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and applies them to Regrouping an improper sum.

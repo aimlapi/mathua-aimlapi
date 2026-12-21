@@ -45,3 +45,11 @@ How many integers from 1 to 100 are divisible by neither 2 nor 3?
 ### Common mistake
 
 Subtracting the two counts without adding back the overlap, which double-counts multiples of 6.
+
+## Definition
+
+When the objects you want are awkward to describe and the ones you do not want are easy, count the whole and subtract.
+
+## Related concepts
+
+This lesson builds on The product and sum rules for counting and Set operations: union, intersection, complement and applies them to Counting by complement.

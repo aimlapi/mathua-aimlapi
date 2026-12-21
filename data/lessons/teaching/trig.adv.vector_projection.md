@@ -39,3 +39,11 @@ Project $(4,3)$ onto $(1,0)$ and onto $(1,1)$.
 ### Counterexample
 
 The vector projection is not the scalar projection times the original vector, and the direction matters. Projecting onto $\mathbf{u}$ divides by $\|\mathbf{u}\|^2$, so a long direction vector yields a small coefficient but the same geometric projection. Using $\mathbf{v}$ instead of $\mathbf{u}$ in the formula gives a vector in the wrong direction entirely.
+
+### Common mistake
+
+A common mistake when working with Scalar projection of a vector is to skip the step "Take the dot product" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Dot product and Magnitude of a vector and applies them to Scalar projection of a vector.

@@ -1,5 +1,7 @@
 # Distance in three dimensions
 
+This lesson develops Distance in three dimensions in geometry. It brings together Adding the third dimension, A Pythagorean quadruple and The same formula everywhere and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Adding the third dimension
 
 The distance formula extends to space by adding one more squared difference:
@@ -33,3 +35,15 @@ Apply the Pythagorean theorem twice: first to the horizontal displacement, then 
 ## Worked example
 
 Find the distance between (1,2,3) and (4,6,3). **Step 1.** Differences 3, 4, 0. **Step 2.** √(9+16) = 5. **Step 3.** The points share a z-coordinate, so the problem is planar. **Answer.** 5. **Check.** 3-4-5 forms a right triangle in the plane z = 3.
+
+## Definition
+
+The argument is Pythagoras applied twice: first within one face of the box the two points span, and then across the diagonal.
+
+### Common mistake
+
+A common mistake when working with Distance in three dimensions is to skip the step "Write the three-dimensional formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Distance between two points and provides the foundation for Equations of spheres.

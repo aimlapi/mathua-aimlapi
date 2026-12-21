@@ -50,3 +50,7 @@ Suppose every box held at most $\lceil n/k\rceil-1$ objects. Then the total woul
 ### Common mistake
 
 Reading the principle as "every box has two", when it guarantees only that at least one box does.
+
+## Related concepts
+
+This lesson builds on Combinations and provides the foundation for Stars and bars and Schur numbers.

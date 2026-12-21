@@ -1,5 +1,7 @@
 # Resolution
 
+This lesson develops Resolution in discrete math. It brings together Clauses and Resolvents, Deriving the Empty Clause and Reading a Refutation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Clauses and Resolvents
 
 Resolution works with clauses, which are disjunctions of literals. A literal is a variable or its negation. A formula in conjunctive normal form is a set of clauses that must all be true.
@@ -51,3 +53,11 @@ Refute $\{p\vee q,\ \neg p\vee r,\ \neg q\vee r,\ \neg r\}$.
 ### Common mistake
 
 Resolving on two literals at once, or resolving clauses that share no complementary pair, produces a clause that is not a logical consequence; resolution is strictly pairwise on one variable. Dropping the requirement that the empty clause be reached turns a refutation into a mere derivation and proves nothing.
+
+## Definition
+
+Resolution works with clauses, which are disjunctions of literals.
+
+## Related concepts
+
+This lesson builds on Logical equivalence, De Morgan and normal forms and Valid argument forms and fallacies and applies them to Resolution.

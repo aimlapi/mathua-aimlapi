@@ -2,6 +2,8 @@
 
 Fatou's lemma gives a lower bound for the limit inferior of integrals. It does not require monotonicity, only nonnegativity.
 
+This lesson develops Fatou's lemma in real analysis. It brings together The lower bound, A strict example and Nonnegative sequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The lower bound
 
 The limit inferior of the integrals is at least the integral of the pointwise limit inferior. The inequality can be strict. It is the first convergence theorem that does not assume monotonicity.
@@ -41,3 +43,15 @@ Apply Fatou to $f_n = \mathbf{1}_{[n, n+1]}$ on $\mathbb{R}$.
 ### Counterexample
 
 The inequality cannot be reversed. For the same sequence, $\limsup \int f_n = 1$ while $\int \limsup f_n = 0$, so no bound of the form $\int \limsup f_n \ge \limsup \int f_n$ holds. Fatou is a one-sided statement, and its strictness is exactly mass escaping through the domain or through oscillation.
+
+## Definition
+
+The limit inferior of the integrals is at least the integral of the pointwise limit inferior.
+
+### Common mistake
+
+A common mistake when working with Fatou's lemma is to skip the step "Write the governing relation for fatou's lemma" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The monotone convergence theorem and applies them to Fatou's lemma.

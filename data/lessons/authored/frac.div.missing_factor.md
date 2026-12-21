@@ -34,3 +34,11 @@ Two thirds of a number is \(\frac{4}{5}\). Find the number.
 The unknown factor is found by division, not multiplication. Multiplying \(\frac{4}{5}\) by
 \(\frac{2}{3}\) gives \(\frac{8}{15}\), which is two thirds of the answer, not the answer. Check by
 substituting: \(\frac{2}{3}\cdot\frac{6}{5}=\frac{12}{15}=\frac{4}{5}\).
+
+## Definition
+
+Because division undoes multiplication, the unknown factor is the product divided by the known factor.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Division as a missing factor.

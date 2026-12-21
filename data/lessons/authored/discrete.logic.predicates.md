@@ -45,3 +45,11 @@ Negate the continuity statement "for every $\varepsilon>0$ there is $\delta>0$ s
 ### Common mistake
 
 Pushing a negation through two quantifiers while keeping their types, writing $\exists\varepsilon\,\exists\delta$, is the classic error: the order $\exists\varepsilon\,\forall\delta$ is what makes the statement a failure of continuity, because the same $\varepsilon$ must survive every attempt to repair it.
+
+## Definition
+
+\(\forall x\, \exists y\, (x < y)\) says every \(x\) has some larger \(y\); \(\exists y\, \forall x\, (x < y)\) says one \(y\) is larger than every \(x\).
+
+## Related concepts
+
+This lesson builds on Quantifiers: universal and existential and Logical equivalence, De Morgan and normal forms and applies them to Nested quantifiers and their negations.

@@ -1,5 +1,7 @@
 # The Cantor Set
 
+This lesson develops The Cantor set in real analysis. It brings together Constructing the Cantor set, What is removed and Properties of the remainder and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Constructing the Cantor set
 
 Begin with the closed interval from 0 to 1. Remove the open middle third, leaving two closed thirds. Remove the middle third of each remaining interval, and continue indefinitely. The Cantor set is the intersection of all the stages. It is closed because it is an intersection of closed sets, and it is bounded, hence compact.
@@ -43,3 +45,15 @@ Locate the point 0.1 and verify it is not in $C$.
 ### Counterexample
 
 Measure zero does not force small cardinality, and the Cantor set is uncountable. Conversely a Cantor-like construction removing intervals of total length less than 1 produces a fat Cantor set with positive measure yet the same topological structure, so the measure and the topology are independent. Neither property determines the other.
+
+## Definition
+
+The Cantor set is the intersection of all the stages.
+
+### Common mistake
+
+A common mistake when working with The Cantor set is to skip the step "Explain the main idea of constructing the cantor set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sets of measure zero and The uncountability of the reals and provides the foundation for The Cantor function.

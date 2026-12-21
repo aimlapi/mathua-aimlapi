@@ -22,3 +22,11 @@ Regroup one whole as \(\frac{b}{b}\), not as \(\frac{1}{b}\). For
 \(3-\frac{1}{4}\), write \(3=2+\frac{4}{4}\), so the difference is \(2\frac{3}{4}\). Subtracting the
 numerator from the whole and keeping the denominator gives \(2\frac{1}{4}\), which is too small by
 \(\frac{1}{2}\).
+
+## Definition
+
+Write the whole number \(n\) as \((n - 1) + \frac{b}{b}\), where \(b\) is the denominator of the fraction being subtracted.
+
+## Related concepts
+
+This lesson builds on Subtracting a fraction from a whole number and applies them to Regrouping a whole number to subtract.

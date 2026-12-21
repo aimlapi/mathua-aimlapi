@@ -39,3 +39,11 @@ The regularised Newton step solves \((H + \delta I)s = -g\) instead of \(H s = -
 ### Common mistake
 
 Shrinking \(\delta\) unconditionally as the iteration proceeds. A step that reduces the objective justifies a smaller \(\delta\), but a failed step must raise it; a monotone schedule ignores the information the trial step provides.
+
+## Definition
+
+Adding a multiple of the identity makes it positive definite and bounds the step, which is the principle behind Levenberg-Marquardt.
+
+## Related concepts
+
+This lesson builds on Newton's method for minimization and Inertia correction and applies them to Regularised Newton systems.

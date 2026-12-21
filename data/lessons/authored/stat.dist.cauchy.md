@@ -2,6 +2,8 @@
 
 The Cauchy distribution has density \(1/(\pi(1+x^2))\) centred at its median and no finite mean, so its tails are heavy enough to defeat averaging.
 
+This lesson develops The Cauchy distribution in statistics. It brings together Heavy tails, The quartiles and A worked spread and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Heavy tails
 
 The density decays like \(1/x^2\), far slower than the normal's \(\exp(-x^2/2)\). The probability of a value beyond 100 is about 0.0064, so about 6 observations in 1000 land more than 100 units from the centre. No finite mean exists because the integral of \(x f(x)\) diverges.
@@ -55,3 +57,11 @@ Because the positive part diverges, no rearrangement of the integral can assign 
 ### Common mistake
 
 A symmetric density does not guarantee a mean. The principal value \(\lim_{R\to\infty}\int_{-R}^{R}x f(x)dx=0\) is not the mean, because the definition requires the two tails to converge separately. The law of large numbers also fails: the sample mean of Cauchy draws has the same Cauchy distribution as one draw, however large the sample.
+
+## Definition
+
+The Cauchy distribution has density \(1/(\pi(1+x^2))\) centred at its median and no finite mean, so its tails are heavy enough to defeat averaging.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and applies them to The Cauchy distribution.

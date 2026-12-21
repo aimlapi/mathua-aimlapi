@@ -19,3 +19,11 @@ Regrouping is legal because the sum ignores the order in which the parts are cou
 ### Common mistake
 
 The freedom to regroup belongs to addition alone. Subtraction is not associative, so $(\frac{1}{2} - \frac{1}{3}) + \frac{1}{6} = \frac{1}{3}$ while $\frac{1}{2} - (\frac{1}{3} + \frac{1}{6}) = 0$. Reorder and regroup only the addends of a sum, and convert any subtraction to addition of the opposite before moving terms.
+
+## Definition
+
+Addition is associative and commutative, so three fractions may be grouped in any order.
+
+## Related concepts
+
+This lesson builds on Adding three fractions and applies them to Adding three fractions in a different order.

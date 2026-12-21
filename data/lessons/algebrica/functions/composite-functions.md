@@ -1,3 +1,5 @@
+This lesson develops Composite functions in algebra. It brings together What are composite functions, Example and Composition with the inverse and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are composite functions
 
 When we talk about composite functions, we refer to the process of applying one [function](<../functions>) to the result of another. In other words, given two functions \( f(x) \) and \( g(x) \), a composite function is formed by evaluating \( g \) at the output of \( f \). This is denoted by:
@@ -95,3 +97,7 @@ $(f\\circ g)(x)=f(g(x))$: evaluate $g$ at $x$, then $f$ at that output. Composit
 ### Common mistake
 
 Reading $f\circ g$ as the product $fg$ instead of the composition.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and provides the foundation for Inverse functions, Injective, surjective, and bijective functions, Domain of a composite function and Composition from graphs.

@@ -1,3 +1,5 @@
+This lesson develops Normal (Gaussian) distribution in statistics. It brings together Definition of the normal distribution, Key features and Probability density function of the normal distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition of the normal distribution
 
 The **normal distribution** , also known as the Gaussian distribution, is one of the most important continuous probability distributions in both probability and statistics. It plays a central role in modeling real-world phenomena where values tend to cluster around a mean, following a characteristic bell-shaped curve. Mathematically, the normal distribution is defined by two parameters: the [mean](<../introduction-to-the-mean/>) \( \mu \), which determines the center of the distribution, and the [standard deviation](<../variance/>) \( \sigma \), which controls its spread. It is usually denoted as:
@@ -80,7 +82,7 @@ This formulation highlights how the process of standardization provides a direct
 
 ## Three-sigma rule
 
-In a normal distribution, probabilities are symmetrically arranged around the mean.  
+In a normal distribution, probabilities are symmetrically arranged around the mean.
 There exists a fundamental relationship between these probabilities and their distance from the mean, known as the 68–95–99.7 rule or three-sigma rule, which describes how most of the probability mass is concentrated near the center of the distribution.
 
 ![](/diagrams/algebrica/normal-distribution-3.png)
@@ -164,3 +166,7 @@ so \(I=\sqrt{2\pi}\). Substituting \(t=(x-\mu)/\sigma\) then shows that the dens
 ### Common mistake
 
 A normal distribution is determined by its mean and variance, so two parameters describe it completely. A histogram that is skewed or has two peaks is not normal, however well its mean and variance are estimated.
+
+## Related concepts
+
+This lesson builds on Continuous random variables and provides the foundation for Expectation-maximization, The exponential family, The normal distribution and Standard normal distribution and Z-table.

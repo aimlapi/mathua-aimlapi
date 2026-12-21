@@ -2,6 +2,8 @@
 
 An instrument affects the treatment but reaches the outcome only through it. Under that exclusion restriction the instrument identifies a causal effect despite unmeasured confounding.
 
+This lesson develops Instrumental variables in machine learning. It brings together The three conditions, Two-stage least squares and Weak instruments and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three conditions
 
 Relevance, exclusion and independence must all hold. Relevance is testable, and the other two are assumptions.
@@ -41,3 +43,11 @@ Under exclusion, the only route from $Z$ to $Y$ is through $X$, so $\mathrm{Cov}
 ### Common mistake
 
 using a weak instrument; the first stage near zero makes the ratio explode and the estimate is biased toward the observational one.
+
+## Definition
+
+Relevance is testable, and the other two are assumptions.
+
+## Related concepts
+
+This lesson builds on Confounding and applies them to Instrumental variables.

@@ -37,3 +37,11 @@ Draw a unit square, split it into three columns of equal width and five rows of 
 ### Common mistake
 
 The overlap does not count whole squares of a different grid. In the 3-by-5 grid the answer is 6 cells out of 15, not 6 out of 8. The denominator of the product is the total number of equal cells, which is the product of the two denominators.
+
+## Definition
+
+A rectangle is divided one way by the first denominator and the other way by the second, and the overlap is the product.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Multiplying fractions with an area model.

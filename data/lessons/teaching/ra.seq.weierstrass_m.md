@@ -1,5 +1,7 @@
 # The Weierstrass M-test
 
+This lesson develops The Weierstrass M-test in real analysis. It brings together Majorants for function series, The M-test and Uniform convergence consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Majorants for function series
 
 A series of functions converges uniformly when its partial sums converge uniformly. The M-test replaces the functions by nonnegative numbers that bound them: if the absolute value of the n-th function is at most M_n everywhere, and the numerical series with terms M_n converges, then the function series converges uniformly and absolutely.
@@ -43,3 +45,15 @@ Show $\sum_{n=1}^{\infty} \frac{\sin(nx)}{n^2}$ converges uniformly on $\mathbb{
 ### Counterexample
 
 Pointwise convergence does not give uniform convergence, and the M-test detects the difference. Take $f_n(x) = x^n$ on $[0,1)$. For fixed $x$ the series $\sum x^n$ converges to $x/(1-x)$, but the tail $\sum_{n>N} x^n = x^{N+1}/(1-x)$ is unbounded over the interval: at $x = 1 - 1/(N+1)$ it is about $e^{-1}(N+1)$. No summable $M_n$ dominates, and the convergence is not uniform.
+
+## Definition
+
+The M-test replaces the functions by nonnegative numbers that bound them: if the absolute value of the n-th function is at most M_n everywhere, and the numerical series with terms M_n converges, then the function series converges uniformly and absolutely.
+
+### Common mistake
+
+A common mistake when working with The Weierstrass M-test is to skip the step "Explain the main idea of majorants for function series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Bolzano-Weierstrass theorem and Uniform convergence and applies them to The Weierstrass M-test.

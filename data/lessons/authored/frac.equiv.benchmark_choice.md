@@ -22,3 +22,11 @@ Equal distances from a benchmark do not make fractions equal when they lie on op
 The fractions \(\frac{2}{5}\) and \(\frac{3}{5}\) are each \(\frac{1}{10}\) from \(\frac{1}{2}\),
 yet \(\frac{2}{5} < \frac{3}{5}\). Use the side of the benchmark first, and distances only
 between fractions on the same side.
+
+## Definition
+
+A benchmark is a familiar value such as 0, \(\frac{1}{2}\) or 1 that a fraction can be measured against.
+
+## Related concepts
+
+This lesson builds on Benchmark fractions: closer to 0, 1/2, or 1 and applies them to Choosing a benchmark to compare fractions.

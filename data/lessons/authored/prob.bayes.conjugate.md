@@ -75,3 +75,11 @@ The right side has the kernel of a Beta\((a+s,b+n-s)\) density. Since the poster
 ### Common mistake
 
 Conjugacy does not mean the posterior mean equals the prior mean. With a Beta\((2,2)\) prior and one success, the posterior is Beta\((3,2)\), whose mean is \(3/5=0.6\) rather than \(1/2\). The data pulled the mean, as it should. Conjugacy preserves the family, not the summary numbers.
+
+## Definition
+
+A prior is conjugate to a likelihood when the posterior stays in the same family as the prior, so an update is a change of parameters rather than a new distribution.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem with priors and Beta distribution and provides the foundation for Posterior predictive distributions.

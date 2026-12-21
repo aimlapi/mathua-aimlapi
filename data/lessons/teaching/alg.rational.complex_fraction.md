@@ -2,6 +2,8 @@
 
 **Complex fraction:** a fraction whose numerator or denominator is itself a fraction; it is simplified by rewriting the division as a multiplication by the reciprocal.
 
+This lesson develops Simplifying complex fractions in algebra. It brings together Dividing is multiplying by the reciprocal, Combining the inner parts first and Keeping track of restrictions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dividing is multiplying by the reciprocal
 
 A fraction divided by a fraction is the product of the first and the reciprocal of the second, so a complex fraction collapses to a single fraction in one step. The numerator goes on top of the result and the denominator's numerator and denominator swap below. Clearing the inner fractions this way is faster and less error-prone than multiplying every part by a common denominator.
@@ -39,3 +41,7 @@ Simplify $\dfrac{\frac1x+\frac1y}{\frac1x-\frac1y}$.
 ### Common mistake
 
 Multiplying only the top by $xy$, which changes the value instead of preserving it.
+
+## Related concepts
+
+This lesson builds on Add and subtract rational expressions and applies them to Simplifying complex fractions.

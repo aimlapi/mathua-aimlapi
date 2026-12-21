@@ -41,3 +41,15 @@ Show $S_3 \cong C_3 \rtimes C_2$.
 ### Counterexample
 
 Both factors normal forces the direct product, and dropping that condition can produce something else entirely. In $S_3$ the subgroups $N = A_3$ and $H = \{e,(12)\}$ generate the group with trivial intersection, but $G$ is not $C_3 \times C_2 \cong C_6$, because $C_6$ is abelian. The twisting action is real, and the semidirect product is genuinely different from the direct one.
+
+## Definition
+
+It is the smallest construction that records both a normal subgroup and a compatible action.
+
+### Common mistake
+
+A common mistake when working with Semidirect products is to skip the step "State the relation for semidirect products" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Direct products of groups and Group automorphisms and provides the foundation for Wreath products and Group extensions.

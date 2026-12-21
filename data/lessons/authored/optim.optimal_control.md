@@ -47,3 +47,11 @@ and integration by parts moves the derivative from \(x\) onto \(p\), producing t
 ### Common mistake
 
 Setting \(p(T) = 0\) without checking whether the terminal state is free. A fixed terminal state makes \(p(T)\) free and adds the transversality condition on \(x(T)\); using the wrong one of the two produces a trajectory that misses the boundary data.
+
+## Definition
+
+The state evolves under a differential equation, the control is bounded, and the cost accumulates over time.
+
+## Related concepts
+
+This lesson builds on Anatomy of an optimization problem and Equality-constrained optimization and provides the foundation for The control Hamiltonian, The linear quadratic regulator and Single shooting.

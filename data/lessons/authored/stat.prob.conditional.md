@@ -1,5 +1,7 @@
 # Conditional probability
 
+This lesson develops Conditional probability in statistics. It brings together Restricting to a condition, The ratio of two probabilities and Why the order matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Restricting to a condition
 
 Conditional probability is the probability of one event given that another has happened. The condition restricts attention to the part of the sample space where it holds, so every probability is recomputed within that smaller space.
@@ -47,3 +49,15 @@ Rearranging gives the multiplication rule $P(A \cap B) = P(B)P(A \mid B)$, and i
 $$P(A_1 \cap \cdots \cap A_n) = P(A_1)P(A_2 \mid A_1)\cdots P(A_n \mid A_1 \cap \cdots \cap A_{n-1}).$$
 
 Conditioning on $B$ cannot change the probability of $A$ exactly when $P(A \mid B) = P(A)$, which is the product criterion for independence. The denominator $P(B) > 0$ is essential; conditioning on an impossible event is undefined, not zero.
+
+## Definition
+
+Conditional probability is the probability of one event given that another has happened.
+
+### Common mistake
+
+A common mistake when working with Conditional probability is to skip the step "Describe the restriction" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and Compound events: and / or and provides the foundation for Conditional probability of an event, Independent events and Total probability from a partition.

@@ -2,6 +2,8 @@
 
 Aitken acceleration estimates the limit of a slowly converging sequence from three consecutive terms. It removes the dominant geometric error.
 
+This lesson develops Aitken's Δ² acceleration in numerical analysis. It brings together The delta-squared correction, Why it works for geometric error and When it helps and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The delta-squared correction
 
 For three iterates, the correction uses \(\Delta x_n=x_{n+1}-x_n\) and \(\Delta^2x_n=x_{n+2}-2x_{n+1}+x_n\).
@@ -50,3 +52,11 @@ Accelerate the sequence $x_k=1+2^{-k}$ from $x_0=1.5$, $x_1=1.25$, $x_2=1.125$.
 ### Common mistake
 
 Applying Aitken to a sequence that is not linearly convergent, where the model $C\lambda^k$ does not hold and the correction can make the estimate worse.
+
+## Definition
+
+The accelerated estimate is \(x_n-(\Delta x_n)^2/\Delta^2x_n\).
+
+## Related concepts
+
+This lesson builds on The secant method and applies them to Aitken's Δ² acceleration.

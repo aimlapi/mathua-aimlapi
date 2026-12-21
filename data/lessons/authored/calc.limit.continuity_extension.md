@@ -45,3 +45,11 @@ is undefined at 3. For \(x \neq 3\), \(f(x) = x + 3\), so \(\lim_{x \to 3} f(x) 
 ### Common mistake
 
 A removable discontinuity is not a jump. The function \(g(x) = |x|/x\) has one-sided limits \(-1\) and 1 at 0, so no single value at 0 makes it continuous; that discontinuity is a jump, not removable. Simplifying a formula also does not make the original function continuous at the excluded point.
+
+## Definition
+
+A removable discontinuity has a finite limit that differs from the function value or is not assigned.
+
+## Related concepts
+
+This lesson builds on Types of discontinuities and Continuity and types of discontinuity and applies them to Removable discontinuities and continuous extensions.

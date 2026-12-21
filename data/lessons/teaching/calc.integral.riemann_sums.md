@@ -2,6 +2,8 @@
 
 A Riemann sum turns a continuous function into a finite sum of rectangles. It is the bridge between adding values and integrating a function.
 
+This lesson develops Riemann sums in calc1. It brings together Partitioning an interval, Building a Riemann sum and The definite integral as a limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partitioning an interval
 
 A partition of \([a,b]\) divides the interval into subintervals. If the subintervals have equal width and there are \(n\) of them, the width is \(\Delta x=(b-a)/n\). Choose one sample point in each subinterval, such as the left endpoint, the right endpoint or the midpoint.
@@ -49,3 +51,11 @@ The expression simplifies to \(\frac{8}{3}\left(1+\frac1n\right)\left(1+\frac1{2
 ### Common mistake
 
 A Riemann sum is not equal to the integral for a finite partition; it only converges as the mesh shrinks. The choice of sample points changes each finite sum but not the limit for a continuous function, so an answer that depends on the tags signals an error in the limit.
+
+## Definition
+
+It is the bridge between adding values and integrating a function.
+
+## Related concepts
+
+This lesson builds on Power rule for integration and Concept of a limit and provides the foundation for Definite integrals and area, Riemann-Stieltjes integrals and Holder's inequality for integrals.

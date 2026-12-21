@@ -1,5 +1,7 @@
 # The tangent plane and linear approximation
 
+This lesson develops The tangent plane and linear approximation in calc3. It brings together The plane that matches the surface, Linear approximation and Where the approximation is exact and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The plane that matches the surface
 
 The tangent plane to a surface at a point is the plane that matches the surface's value and both of its slopes there:
@@ -53,3 +55,11 @@ Let $f(x,y)=x^2y$ at $a=(1,2)$.
 ### Common mistake
 
 Using the normal $(f_x,f_y,1)$ flips the plane's tilt. For $f=x^2y$ at $(1,2)$ that would give $z=2-4(x-1)-(y-2)$, which decreases where the surface rises.
+
+## Definition
+
+The tangent plane to a surface at a point is the plane that matches the surface's value and both of its slopes there:.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and Linear approximation of functions and provides the foundation for Second-order Taylor approximation, Tangent planes to parameterized surfaces and Normal lines to surfaces.

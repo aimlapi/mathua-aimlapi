@@ -43,3 +43,7 @@ Check $z=-2.5$ for three methods.
 ### Common mistake
 
 Testing stability on the real axis only. Many explicit methods have regions that pinch near the imaginary axis, so a purely imaginary eigenvalue of size just beyond the real-axis extent is enough to destabilise.
+
+## Related concepts
+
+This lesson builds on A-stability and applies them to Stability regions.

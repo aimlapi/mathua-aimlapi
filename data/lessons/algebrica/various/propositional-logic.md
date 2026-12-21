@@ -1,3 +1,5 @@
+This lesson develops Propositional logic: statements and truth values in discrete math. It brings together Decide if a sentence is a proposition, Sort true, false, and non-propositions and Apply the proposition test at speed and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Propositional language
 
 1.Propositional logic studies arguments whose validity depends on how propositional connectives combine propositions. It treats each atomic proposition as either true or false and determines the truth value of a compound proposition from the truth values of its components.
@@ -91,7 +93,7 @@ $$ \neg \quad \wedge \quad \lor \quad \rightarrow \quad \leftrightarrow $$
 23.The formula $\neg p \wedge q \rightarrow r$ is therefore an abbreviation of $((\neg p) \wedge q) \rightarrow r.$ Connectives of equal precedence associate to the left, so $p \wedge q \wedge r$ abbreviates $(p \wedge q) \wedge r.$ The grouping is immaterial for $\wedge$ and $\lor,$ which are associative, and it is not immaterial for $\rightarrow.$ Under $M(p) = M(q) = M(r) = F$ the formula $(p \rightarrow q) \rightarrow r$ is false while $p \rightarrow (q \rightarrow r)$ is true.
 
 > 24.
-> 
+>
 > Several texts read a chain of conditionals to the right, so that $p \rightarrow q \rightarrow r$ abbreviates $p \rightarrow (q \rightarrow r).$ The two conventions disagree, and explicit parentheses on nested conditionals avoid the ambiguity.
 
 ## Semantics
@@ -250,3 +252,15 @@ Requires
 Enables
 
 The following concepts, [Functions](https://algebrica.org/functions/), [Sets](https://algebrica.org/sets/), are required as prerequisites for this entry.
+
+## Definition
+
+2.The subject matter of an atomic proposition is irrelevant to this calculation.
+
+### Common mistake
+
+A common mistake when working with Propositional logic: statements and truth values is to skip the step "Test for a declarative sentence form" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on What is a variable and provides the foundation for Logical connectives: AND, OR, NOT, IMPLIES and Set operations: union, intersection, complement.

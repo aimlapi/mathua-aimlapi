@@ -1,5 +1,7 @@
 # The Bellman equation
 
+This lesson develops The Bellman equation in machine learning. It brings together Value of a state, Optimality and State-action values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Value of a state
 
 The value of a state under a policy is the expected discounted return starting from that state. The Bellman equation writes this value recursively as the immediate reward plus the discounted value of the next state.
@@ -41,3 +43,11 @@ For any two value functions, $|(TV)(s)-(TU)(s)|\le\gamma\max_a\sum_{s'}P(s'\mid 
 ### Common mistake
 
 using $\gamma=1$ in an undiscounted task with no terminal state; the operator is then not a contraction and the value can diverge.
+
+## Definition
+
+The value of a state under a policy is the expected discounted return starting from that state.
+
+## Related concepts
+
+This lesson builds on Q-learning and Conditional expectation and applies them to The Bellman equation.

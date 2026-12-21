@@ -2,6 +2,8 @@
 
 A damped sinusoid multiplies a wave by a decaying factor, so its amplitude shrinks while its period stays fixed.
 
+This lesson develops Damped sinusoidal graphs in trigonometry. It brings together The decaying envelope, Half-lives of amplitude and Reading a damped graph and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The decaying envelope
 
 The factor is an exponential that bounds the wave from above and below. For
@@ -52,3 +54,15 @@ Take $m = 1$, $k = 4$, $c = 0.4$ and initial displacement 1.
 ### Counterexample
 
 Damping does not change the period of an undamped system by a small amount, but it does change it, and ignoring the correction drifts. The damped frequency $\omega_d$ is strictly below $\sqrt{k/m}$, so the period is slightly longer. A model that set $\omega_d = \sqrt{k/m}$ would predict peaks at the wrong times for a strongly damped system.
+
+## Definition
+
+The factor is an exponential that bounds the wave from above and below.
+
+### Common mistake
+
+A common mistake when working with Damped sinusoidal graphs is to skip the step "Write the exponential factor beside the wave" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Transformations of sinusoidal graphs and Amplitude of a graph and applies them to Damped sinusoidal graphs.

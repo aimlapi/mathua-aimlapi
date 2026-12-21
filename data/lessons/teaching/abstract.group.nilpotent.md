@@ -49,3 +49,11 @@ Check that $D_4$ is nilpotent.
 ### Counterexample
 
 Solvable does not imply nilpotent. $S_3$ is solvable, with derived series $S_3 \trianglerighteq A_3 \trianglerighteq \{e\}$, but $Z(S_3) = \{e\}$, so no nontrivial centre exists and $S_3$ is not nilpotent. Nilpotency is strictly stronger, and the trivial centre is the fastest way to detect the difference.
+
+### Common mistake
+
+A common mistake when working with Nilpotent and solvable groups is to skip the step "Read 8 as 2^3" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sylow theorems and provides the foundation for Solvable groups and composition series.

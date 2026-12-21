@@ -35,3 +35,7 @@ Necessity: both $K_5$ and $K_{3,3}$ are nonplanar, and planarity is preserved by
 ### Common mistake
 
 Checking only $m\le 3n-6$ and declaring a graph planar; the counting bound is necessary, never sufficient.
+
+## Related concepts
+
+This lesson builds on Planar graphs and Euler's formula and provides the foundation for Graph minors, Planar dual graphs, The four color theorem and Graph thickness.

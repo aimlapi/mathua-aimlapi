@@ -31,3 +31,19 @@ The segment is the sector minus the isosceles triangle formed by the radii. The 
 ## Worked example
 
 Find the segment area for r = 4 and θ = π/2. **Step 1.** Sector ½·16·π/2 = 4π. **Step 2.** Triangle ½·16·1 = 8. **Step 3.** Segment 4π − 8 ≈ 4.566. **Answer.** 4π − 8. **Check.** The value is positive and smaller than the sector, as a difference of two positive parts must be.
+
+## Definition
+
+A segment is the part of a disc between a chord and its arc.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Circular segments is to skip the step "Name the two pieces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arcs and sectors and applies them to Circular segments.

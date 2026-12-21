@@ -1,5 +1,7 @@
 # The Gauss-Newton Method
 
+This lesson develops The Gauss-Newton method in numerical analysis. It brings together Nonlinear Least Squares, The Normal Equations and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Nonlinear Least Squares
 
 Nonlinear least squares minimizes a sum of squared residuals that depend nonlinearly on the parameters. The Gauss-Newton method linearizes the residuals at the current estimate.
@@ -45,3 +47,11 @@ Linearise $r(x+p)\approx r+Jp$ and minimise $\|r+Jp\|^2$ over $p$, which is the 
 ### Common mistake
 
 applying Gauss-Newton to a problem with a large residual and expecting quadratic convergence; the method then converges linearly at best.
+
+## Definition
+
+The step is then added to the current estimate and the process repeats.
+
+## Related concepts
+
+This lesson builds on The normal equations and Newton's method and provides the foundation for Levenberg-Marquardt.

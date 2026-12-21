@@ -39,3 +39,7 @@ Each prediction falls into exactly one cell, determined by the true label and th
 ### Common mistake
 
 quoting accuracy alone on an imbalanced problem; the matrix reveals the failure that accuracy hides.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and Read data from tables and charts and provides the foundation for Multiclass classification and Fairness metrics.

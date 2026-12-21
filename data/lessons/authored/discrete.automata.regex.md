@@ -39,3 +39,11 @@ Find a regular expression for binary strings with an even number of 1s.
 ### Common mistake
 
 Writing $(0|1)^*1(0|1)^*1(0|1)^*$ as "two 1s" accepts words with three 1s as well, because the middle section may contain another 1. The star must be applied to a complete even block, not to the whole alphabet.
+
+## Definition
+
+Its accepted language is regular.
+
+## Related concepts
+
+This lesson builds on Finite state machines and applies them to Regular expressions and finite automata.

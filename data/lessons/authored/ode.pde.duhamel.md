@@ -2,6 +2,8 @@
 
 Duhamel's principle builds the response to a time-dependent forcing from the response to an impulse.
 
+This lesson develops Duhamel's principle in differential equations. It brings together Identify the impulse response, Write the convolution and Evaluate the response and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the impulse response
 
 Solve the homogeneous problem with a unit impulse at time zero. The response is the fundamental solution. It is the building block for every later forcing.
@@ -43,3 +45,11 @@ Solve $u_t=u_{xx}+\sin x$ on $(0,\pi)$ with zero boundary values and $u(0)=0$.
 ### Common mistake
 
 Convolving with $S(t)$ instead of $S(t-s)$. The forcing applied at time $s$ only evolves for the remaining $t-s$.
+
+## Definition
+
+The response is the fundamental solution.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Heaviside steps and impulses and applies them to Duhamel's principle.

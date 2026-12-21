@@ -48,3 +48,15 @@ a power of time. For \(k=1\) the hazard is constant and the distribution is expo
 E[T]=\lambda\Gamma\left(1+\frac1k\right),
 \]
 so the scale is not the mean unless \(\Gamma(1+1/k)=1\), which happens only in the exponential limit \(k=1\).
+
+## Definition
+
+The survival function is \(S(t) = \exp(-(t/\lambda)^k)\), the probability that a unit survives past time t, with scale \(\lambda\) and shape k.
+
+### Common mistake
+
+A common mistake when working with Weibull lifetime distributions is to skip the step "Write survival as a power of time" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exponential distribution and applies them to Weibull lifetime distributions.

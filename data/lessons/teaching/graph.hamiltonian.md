@@ -1,5 +1,7 @@
 # Hamiltonian Cycles
 
+This lesson develops Hamiltonian cycles in graph theory. It brings together Visiting Every Vertex Once, Dirac's Sufficient Condition and Counting Cycles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Visiting Every Vertex Once
 
 A Hamiltonian cycle is a closed walk that visits every vertex of a graph exactly once and returns to its starting point. The definition is about vertices rather than edges, which is what separates it from an Eulerian circuit. A graph that has such a cycle is called Hamiltonian.
@@ -39,3 +41,11 @@ A Hamiltonian cycle is a spanning cycle, which is 2-connected, so $G$ containing
 ### Common mistake
 
 concluding Hamiltonicity from high connectivity; 3-connected graphs can still be non-Hamiltonian.
+
+## Definition
+
+A Hamiltonian cycle is a closed walk that visits every vertex of a graph exactly once and returns to its starting point.
+
+## Related concepts
+
+This lesson builds on Eulerian trails, Hamiltonian and coloring and Distance and diameter and provides the foundation for Dirac's theorem and Ore's theorem.

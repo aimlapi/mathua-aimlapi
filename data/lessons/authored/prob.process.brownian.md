@@ -2,6 +2,8 @@
 
 Brownian motion is the continuous-time limit of a random walk. Its increments are Gaussian, independent over disjoint intervals and stationary.
 
+This lesson develops Brownian motion in probability theory. It brings together Gaussian increments, Covariance and Hitting probabilities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Gaussian increments
 
 Standard Brownian motion starts at zero. The increment over an interval of length t has mean zero and variance t. Disjoint increments are independent, which makes the process a continuous Gaussian process.
@@ -55,3 +57,11 @@ so the standard deviation is \(\sqrt{0.02}\approx0.1414\).
 ### Common mistake
 
 Brownian paths are continuous, but their total variation is infinite on every interval almost surely. Quadratic variation is the finite quantity: it equals the elapsed time, which is why stochastic integrals are built on squared increments rather than on ordinary lengths.
+
+## Definition
+
+Brownian motion is the continuous-time limit of a random walk.
+
+## Related concepts
+
+This lesson builds on The central limit theorem and Random walks and provides the foundation for Ito integrals and Quadratic variation.

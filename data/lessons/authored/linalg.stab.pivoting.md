@@ -2,6 +2,8 @@
 
 Pivoting reorders rows or columns during elimination to keep multipliers small. Partial pivoting is the default compromise between stability and cost.
 
+This lesson develops Pivoting strategies in linear algebra. It brings together Partial, Complete and Permutations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partial
 
 At each column choose the largest available entry in that column as the pivot. This guarantees multipliers no larger than one in magnitude.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}10^{-20}&1\\1&1\end{pmatrix}$.
 ### Common mistake
 
 Using partial pivoting as a cure for conditioning. It controls growth, not $\kappa(A)$; an ill-conditioned system stays ill-conditioned after pivoting.
+
+## Definition
+
+Partial pivoting is the default compromise between stability and cost.
+
+## Related concepts
+
+This lesson builds on Growth factors and applies them to Pivoting strategies.

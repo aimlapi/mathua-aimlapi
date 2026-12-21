@@ -68,3 +68,7 @@ Solve $(2x+y)\,dx+(x+2y)\,dy=0$ through $(1,2)$.
 ### Common mistake
 
 Writing the potential as $x^2+xy+y^2$ without checking both partials, or applying the criterion on a domain with a hole where a closed form need not be exact.
+
+## Related concepts
+
+This lesson builds on First-order linear ODEs and Implicit differentiation and applies them to Exact equations.

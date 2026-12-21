@@ -1,5 +1,7 @@
 # The double-angle formulas
 
+This lesson develops The double-angle formula in trigonometry. It brings together One angle, written twice, The two formulas and Signs after doubling and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Two angles that are the same
 
 Writing \(2\theta\) does not introduce a new angle. It asks for the sine or cosine at an angle that
@@ -54,3 +56,15 @@ Given $\sin\theta = 3/5$ with $\theta$ acute, find $\sin 2\theta$ and $\cos 2\th
 ### Counterexample
 
 $\sin 2\theta \ne 2\sin\theta$, and the error grows with the angle. At $\theta = \pi/4$ the left side is $\sin(\pi/2) = 1$ while the right is $2\cdot\sqrt2/2 = \sqrt2 \approx 1.414$. The doubling applies to the argument, not to the value, and only the product formula is correct.
+
+## Definition
+
+So the input is a ratio at \(\theta\) and the output is a ratio at \(2\theta\), with no need to know \(\theta\) itself.
+
+### Common mistake
+
+A common mistake when working with The double-angle formula is to skip the step "Read 2 theta as twice a known angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean identity sin²θ + cos²θ = 1 and provides the foundation for Rotated conic sections, Half-angle formulas, Triple-angle formulas and Power-reduction formulas.

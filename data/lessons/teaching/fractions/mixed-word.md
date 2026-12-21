@@ -41,3 +41,11 @@ Maya runs \(3\frac{1}{4}\) km on Saturday and \(2\frac{1}{2}\) km on Sunday. Con
 ### Common mistake
 
 The whole parts add to 5, but the fractions still need a common denominator: \(\frac{1}{4} + \frac{1}{2} = \frac{3}{4}\), so the total is \(5\frac{3}{4}\) km. Writing \(5\frac{2}{6}\) adds unlike denominators and undercounts the distance.
+
+## Definition
+
+Mixed-number word problems ask about whole-plus-fraction quantities: "how much fabric for 3 curtains needing \(2\frac{1}{2}\) yards each?" The reading is always the same, a mixed number is a whole plus a fraction, so the real work is converting: improper fractions multiply and divide, mixed numbers add and subtract, and the final answer usually goes back to mixed form.
+
+## Related concepts
+
+This lesson builds on Add mixed numbers and Subtract mixed numbers and applies them to Mixed number word problems.

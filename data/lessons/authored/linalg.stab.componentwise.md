@@ -2,6 +2,8 @@
 
 Componentwise analysis bounds each entry of the error separately. It is sharper than a norm bound when the data have widely different scales.
 
+This lesson develops Componentwise stability in linear algebra. It brings together Perturbation, Condition and Scaling and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Perturbation
 
 Componentwise backward error perturbs each data entry by a relative amount. The bound is expressed with absolute values entry by entry.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}2&1\\1&1\end{pmatrix}$, so $A^{-1}=\begin{pmatrix}1&-1\\-1&2\e
 ### Common mistake
 
 Using the normwise bound when only some entries of $b$ are perturbed; the componentwise bound is then much sharper and should be used.
+
+## Definition
+
+It is sharper than a norm bound when the data have widely different scales.
+
+## Related concepts
+
+This lesson builds on Residual bounds and applies them to Componentwise stability.

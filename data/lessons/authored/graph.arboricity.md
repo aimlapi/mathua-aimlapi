@@ -1,5 +1,7 @@
 # Arboricity
 
+This lesson develops Arboricity in graph theory. It brings together Forests, The edge bound and Complete graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Forests
 
 A forest is an acyclic graph. The arboricity of a graph is the smallest number of forests needed to cover all of its edges. Every graph has an arboricity.
@@ -42,3 +44,11 @@ Each forest on $v$ vertices has at most $v-1$ edges, so any decomposition into $
 ### Common mistake
 
 using $e/v$ instead of $e/(v-1)$; a connected forest on $v$ vertices has exactly $v-1$ edges, not $v$.
+
+## Definition
+
+A forest is an acyclic graph.
+
+## Related concepts
+
+This lesson builds on Graph degeneracy and applies them to Arboricity.

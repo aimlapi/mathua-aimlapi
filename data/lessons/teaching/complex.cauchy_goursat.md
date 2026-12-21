@@ -59,3 +59,7 @@ Compute $\displaystyle\oint_{|z|=1} \frac{e^{z^2}}{z-3}\,dz$.
 ### Common mistake
 
 Applying the theorem to $1/z$ on $|z| = 1$. The function is analytic on the punctured plane but not at 0, which lies inside the curve, so the hypothesis fails and indeed $\oint dz/z = 2\pi i \ne 0$.
+
+## Related concepts
+
+This lesson builds on Analytic functions and provides the foundation for Cauchy integral formula and Morera's theorem.

@@ -1,5 +1,7 @@
 # Oblique asymptotes
 
+This lesson develops Oblique asymptotes in precalculus. It brings together When the degree is one higher, Finding the slope and The polynomial division behind it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## When the degree is one higher
 
 A rational function whose numerator's degree exceeds its denominator's by exactly one has an oblique asymptote: the graph approaches a slanted line rather than a horizontal one. If the difference is larger there is no asymptote at all, only higher-degree growth.
@@ -45,3 +47,11 @@ The division algorithm gives the identity. Dividing by $q$ yields $f=s+r/q$, and
 ### Common mistake
 
 Taking the asymptote to be the ratio of leading coefficients. That rule applies only when the degrees are equal; with a degree difference of one, the asymptote is the quotient line, not a constant.
+
+## Definition
+
+If the difference is larger there is no asymptote at all, only higher-degree growth.
+
+## Related concepts
+
+This lesson builds on Asymptotes of a rational function and provides the foundation for Intersections with an oblique asymptote.

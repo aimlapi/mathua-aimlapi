@@ -41,3 +41,11 @@ Applying the symbolic factorisation first determines the nonzero pattern of $L$ 
 ### Common mistake
 
 allocating storage for $A$ and using it for the factors; the factors need their own symbolic pattern and usually more space.
+
+## Definition
+
+The work is proportional to the number of nonzeros in \(L\) and \(U\), not to \(n^{3}\).
+
+## Related concepts
+
+This lesson builds on Fill-in and applies them to Sparse LU factorisation.

@@ -41,3 +41,7 @@ which is exactly the defining property of the conditional density. The denominat
 ### Common mistake
 
 The normalising constant \(m(x)\) may not be dropped. The function \(\theta\mapsto f(x\mid\theta)\pi(\theta)\) is not a density until it is divided by its integral. Writing "the posterior is proportional to the likelihood times the prior" is correct only as a statement about the kernel; the proportionality constant is data dependent.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem and The law of total probability and provides the foundation for Gaussian process priors, Markov chain Monte Carlo, Dirichlet priors and Differential privacy.

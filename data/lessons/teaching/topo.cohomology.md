@@ -97,3 +97,15 @@ H^1(\mathbb{RP}^2;\mathbb{Z}) \cong \operatorname{Hom}(H_1, \mathbb{Z}) \oplus \
 since every homomorphism out of a finite group into \(\mathbb{Z}\) is zero.
 
 **Check.** For a free group the two agree: on the torus \(H_1 \cong \mathbb{Z}^2\) and \(H^1 \cong \mathbb{Z}^2\). The discrepancy appears exactly where torsion does, and it is why the cup product and the Ext term are not optional decorations.
+
+## Definition
+
+The **cochain group** is \[ C^k = \operatorname{Hom}(C_k, G), \] and the **coboundary** \(\delta^{k} \colon C^k \to C^{k+1}\) is defined by precomposition with \(\partial_{k+1}\): \[ (\delta\varphi)(c) = \varphi(\partial c) \qquad \text{for } c \in C_{k+1}.
+
+### Common mistake
+
+A common mistake when working with Cohomology is to skip the step "Define C^k as homomorphisms from chains and delta by precomposition with the boundary" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and Cellular homology and provides the foundation for De Rham cohomology, The Mayer-Vietoris sequence, The cup product and Poincare duality.

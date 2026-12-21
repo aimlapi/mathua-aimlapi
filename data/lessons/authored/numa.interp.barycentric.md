@@ -2,6 +2,8 @@
 
 Barycentric interpolation writes the interpolating polynomial as a weighted average of the data values. The weights depend only on the nodes.
 
+This lesson develops Barycentric interpolation in numerical analysis. It brings together Barycentric weights, Evaluating at a node and Degree and node count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Barycentric weights
 
 For nodes \(x_i\), the barycentric weight is \(w_i=1/\prod_{j\ne i}(x_i-x_j)\). For equally spaced nodes, its absolute denominator is \(i!(n-i)!\).
@@ -49,3 +51,11 @@ Multiply the Lagrange form by $\prod_j(x-x_j)/\prod_j(x-x_j)$: the $i$-th term b
 ### Common mistake
 
 using the weights without normalising, which gives a polynomial scaled by the product and wrong at every point except the nodes.
+
+## Definition
+
+For nodes \(x_i\), the barycentric weight is \(w_i=1/\prod_{j\ne i}(x_i-x_j)\).
+
+## Related concepts
+
+This lesson builds on Lagrange interpolation and applies them to Barycentric interpolation.

@@ -56,3 +56,7 @@ since the two factors are conjugates. So the real axis, which is the boundary of
 ### Common mistake
 
 A fractional linear formula with $ad-bc=0$ is not a Möbius transformation at all: $T(z)=\dfrac{2z+2}{z+1}=2$ for $z\neq -1$ collapses the plane to a point. Always check the determinant before reasoning about circles and discs.
+
+## Related concepts
+
+This lesson builds on Riemann sphere and stereographic projection and provides the foundation for Fixed points of Moebius transformations, The cross-ratio and The Schwarz-Christoffel mapping.

@@ -2,6 +2,8 @@
 
 Restriction turns a representation of a group into one of a subgroup. Induction goes the other way and the two are adjoint.
 
+This lesson develops Restriction of representations in abstract algebra. It brings together Definition, Dimension and Index and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Restriction forgets the action of elements outside the subgroup.
@@ -45,3 +47,11 @@ Restrict the standard representation of $S_3$ to $A_3$.
 ### Counterexample
 
 Restriction need not stay irreducible, and the trivial representation restricted to a subgroup is still trivial, so irreducibility can persist; the failure is in the other direction. Restricting the 2-dimensional irreducible of $S_3$ to the order-2 subgroup gives two copies of the trivial character, since the transposition acts with trace 0 and eigenvalues $1, -1$; two distinct eigenvalues mean the restriction splits completely. Clifford's theorem describes the general structure.
+
+### Common mistake
+
+A common mistake when working with Restriction of representations is to skip the step "Keep the subgroup action" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Induced representations and applies them to Restriction of representations.

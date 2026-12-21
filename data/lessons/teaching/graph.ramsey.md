@@ -35,3 +35,7 @@ The bound follows from Pascal's identity: in a colouring of $K_n$ with $n=\binom
 ### Common mistake
 
 confusing $R(s,t)$ with the number of colourings; it is the threshold size of the complete graph.
+
+## Related concepts
+
+This lesson builds on Graph coloring and chromatic number and applies them to Ramsey numbers.

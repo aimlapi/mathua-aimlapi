@@ -42,3 +42,11 @@ Estimate the backward error of $\hat x=1.414$ for $f(x)=x^2-2$.
 ### Common mistake
 
 Confusing the residual $|f(\hat x)|$ with the error in $x$; they differ by the slope, which can be tiny at a multiple root.
+
+## Definition
+
+Forward error asks how far the computed answer is from the true answer.
+
+## Related concepts
+
+This lesson builds on Absolute and relative error and applies them to Backward and forward error.

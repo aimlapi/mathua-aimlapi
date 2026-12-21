@@ -2,6 +2,8 @@
 
 Dinic's algorithm augments along shortest paths in a layered network and finishes in a bounded number of phases.
 
+This lesson develops Dinic's algorithm in graph theory. It brings together The level graph, The phase count and The running time and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The level graph
 
 Breadth-first search labels each vertex with its distance from the source. The level graph keeps only edges that advance one level, and a blocking flow saturates every source-sink path in it.
@@ -39,3 +41,11 @@ After a blocking flow, no $s$-$t$ path remains in the current level graph, so th
 ### Common mistake
 
 augmenting one path per BFS instead of a whole blocking flow, which loses the phase bound.
+
+## Definition
+
+The distance from source to sink strictly increases after each blocking flow, so there are at most \(n-1\) phases.
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to Dinic's algorithm.

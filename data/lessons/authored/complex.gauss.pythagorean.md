@@ -2,6 +2,8 @@
 
 Squaring a+bi gives (a^2-b^2)+2abi, and its modulus gives a Pythagorean triple. Every primitive triple arises this way.
 
+This lesson develops Pythagorean triples from squares in complex numbers. It brings together Squaring, The triple and Perimeter and hypotenuse and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Squaring
 
 The square of \(a+bi\) has real part \(a^{2}-b^{2}\) and imaginary part \(2ab\), so its norm is \((a^{2}+b^{2})^{2}\).
@@ -43,3 +45,15 @@ Every primitive Pythagorean triple $(a, b, c)$ with $a$ odd arises uniquely as $
 ## Derivation
 
 If $a^2 + b^2 = c^2$ then $(a + bi)(a - bi) = c^2$. In $\mathbb{Z}[i]$ the two factors are coprime when the triple is primitive, because a common Gaussian prime would divide $2a$ and $2b$; since $a$ is odd the only possible common factor is $1 + i$, excluded by primitivity. Coprime factors whose product is a square are themselves squares up to units, so $a + bi = u(m+ni)^2$. Expanding, $a = m^2 - n^2$, $b = 2mn$, $c = m^2 + n^2$, and the parity and coprimality conditions on $m, n$ are exactly what makes the triple primitive.
+
+## Definition
+
+The square of \(a+bi\) has real part \(a^{2}-b^{2}\) and imaginary part \(2ab\), so its norm is \((a^{2}+b^{2})^{2}\).
+
+### Common mistake
+
+A common mistake when working with Pythagorean triples from squares is to skip the step "Compute the real part" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Norm in the Gaussian integers and applies them to Pythagorean triples from squares.

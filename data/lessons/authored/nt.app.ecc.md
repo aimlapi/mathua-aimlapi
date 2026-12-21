@@ -47,3 +47,11 @@ Work on $E:y^{2}=x^{3}+x+1$ over $\mathbb F_{5}$.
 ### Common mistake
 
 Adding coordinates componentwise. On a curve, $(x_1,y_1)+(x_2,y_2)\ne(x_1+x_2,\,y_1+y_2)$; the second point must lie on the same line first. The other classic error is using the $y=1$ chord rule when the two $y$-values differ and then forgetting to negate the third intersection.
+
+## Definition
+
+The group law is geometric, and the discrete logarithm problem becomes harder for the same key size.
+
+## Related concepts
+
+This lesson builds on Elliptic curves and BSD and Modular inverses and applies them to Elliptic curve cryptography.

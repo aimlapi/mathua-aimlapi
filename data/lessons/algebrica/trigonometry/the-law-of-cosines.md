@@ -1,5 +1,6 @@
 # The Law of Cosines
 
+This lesson develops Law of cosines in trigonometry. It brings together Definition, Vector interpretation and Law of cosines and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -125,3 +126,11 @@ A triangle has $a = 7$, $b = 9$ and included angle $C = 60^\circ$. Find $c$.
 ### Counterexample
 
 The law of cosines does not reduce to the Pythagorean theorem unless the angle is right, and using $c^2 = a^2 + b^2$ for an obtuse angle underestimates badly. At $C = 120^\circ$ the cross term is positive, giving $c^2 = a^2 + b^2 + ab$; for $a = b = 1$ this is 3, so $c = \sqrt3$, not $\sqrt2$. The sign of the cosine encodes the obtuse case.
+
+### Common mistake
+
+A common mistake when working with Law of cosines is to skip the step "Square the side via c^2 = a^2 + b^2 - 2ab*cos(theta)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and Quadratic formula and provides the foundation for Area from three sides, The law of tangents, Mollweide's formulas and The half-side formulas.

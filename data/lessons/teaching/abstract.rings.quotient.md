@@ -49,3 +49,11 @@ Apply the first theorem to $\varphi : \mathbb{Z} \to \mathbb{Z}_5$.
 ### Counterexample
 
 The correspondence between ideals of the quotient and ideals of the ring containing the kernel can fail without surjectivity. Let $\varphi : \mathbb{Z} \to \mathbb{Z}[x]$ be the inclusion, which is not onto its target's ideals: the ideal $(2, x)$ of $\mathbb{Z}[x]$ does not contain the image $2\mathbb{Z}$ in a way that corresponds to an ideal of $\mathbb{Z}$ alone, and its contraction is $(2)$, which is strictly smaller than $(2,x)$. Surjectivity is what makes the lattice correspondence exact.
+
+### Common mistake
+
+A common mistake when working with Quotient rings is to skip the step "List cosets 0 through 5" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ideals in rings and Group homomorphisms and provides the foundation for Quotient groups and isomorphism theorems, Field extensions and splitting fields and Prime and maximal ideals.

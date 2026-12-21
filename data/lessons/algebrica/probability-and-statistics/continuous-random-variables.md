@@ -1,3 +1,5 @@
+This lesson develops Continuous random variables in statistics. It brings together Definition of a continuous random variable, Probability from the density function and Cumulative distribution function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition of a continuous random variable
 
 A **continuous random variable** is a function that assigns a real number to each element of a continuous sample space. Unlike [discrete random variables](<../discrete-random-variables>), it can take on infinitely many values within a given interval. Formally, a continuous random variable is a function:
@@ -121,3 +123,11 @@ so $F$ is nondecreasing, runs from 0 to 1, and $F'(x) = f(x)$ at every point whe
 $$E[X] = \int_{-\infty}^{\infty} x f(x)\,dx, \qquad \operatorname{Var}(X) = \int_{-\infty}^{\infty} (x - \mu)^2 f(x)\,dx = E[X^2] - \mu^2.$$
 
 The density itself is not a probability. It may exceed 1 on a short interval, and only its integral over an interval has probability units.
+
+### Common mistake
+
+A common mistake when working with Continuous random variables is to skip the step "Map each outcome to a real X value" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and provides the foundation for The distribution function, Uniform distribution, Normal (Gaussian) distribution and Exponential distribution.

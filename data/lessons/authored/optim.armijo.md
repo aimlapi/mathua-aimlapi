@@ -37,3 +37,11 @@ Taylor's theorem gives \(f(x+\alpha p)=f(x)+\alpha g^\top p+O(\alpha^2)\). For s
 ### Common mistake
 
 Choosing \(c_1\) close to one. The condition then demands nearly the whole predicted decrease, the search shrinks to a tiny step and progress stalls.
+
+## Definition
+
+It prevents a line search from accepting a step that is technically downhill but barely so, and it is the sufficient-decrease half of the Wolfe conditions.
+
+## Related concepts
+
+This lesson builds on Step size and convergence and provides the foundation for The Wolfe conditions and Interpolation line search.

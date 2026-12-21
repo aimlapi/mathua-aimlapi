@@ -2,6 +2,8 @@
 
 Quicksort partitions an array around a pivot, then sorts the two sides recursively. Its expected running time is linearithmic, and its worst case is quadratic.
 
+This lesson develops Quicksort in discrete math. It brings together Partitioning, Expected cost and Worst case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partitioning
 
 A partition pass moves every element smaller than the pivot to its left and every larger element to its right. The pivot then sits in its final position.
@@ -47,3 +49,11 @@ Sort $[3,6,1,8,2]$ by always choosing the last element as pivot.
 ### Common mistake
 
 Reporting quicksort as $\Theta(n\log n)$ without qualification hides the quadratic worst case that a sorted input triggers under a first- or last-element pivot. The fix is a random or median-of-three pivot, and the honest statement is "quadratic worst case, $n\log n$ expected".
+
+## Definition
+
+Its expected running time is linearithmic, and its worst case is quadratic.
+
+## Related concepts
+
+This lesson builds on Dynamic programming and provides the foundation for Quicksort: partitioning and expected time.

@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 A denominator does not choose the whole-number interval of a point. To place $7/4$, a learner may mark 7 on the line and then move four steps. Convert first: $7/4 = 1\frac{3}{4}$, so the point lies between 1 and 2, three quarters of the way across. The denominator divides each unit interval; it never selects the interval.
+
+## Definition
+
+A proper fraction falls between 0 and 1, a mixed number falls between two consecutive whole numbers, and a negative fraction is the mirror image of its positive counterpart.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and provides the foundation for Improper fractions on the number line and Density of fractions on the number line.

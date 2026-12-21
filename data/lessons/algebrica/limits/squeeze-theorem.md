@@ -1,3 +1,5 @@
+This lesson develops Squeeze theorem in calc1. It brings together What is the Squeeze Theorem, Statement and Proof of the Squeeze Theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the Squeeze Theorem
 
 The **Squeeze Theorem** , also referred to as the Sandwich Theorem, provides a method for determining the [limit](<../limits/>) of a [function](<../functions/>) when direct evaluation is challenging or when the function displays complex oscillatory behaviour near a specific point. This theorem is frequently applied to functions involving [sine and cosine](<../sine-and-cosine/>), particularly when these trigonometric terms exhibit oscillatory behaviour that precludes straightforward limit evaluation, such as:
@@ -146,3 +148,15 @@ we obtain
   * **MIT OpenCourseWare, C. Rodriguez**. [The Squeeze Theorem](https://ocw.mit.edu/courses/18-100a-real-analysis-fall-2020/mit18_100af20_lec8.pdf)
   * **University of California, Berkeley, A. Vizeff**. [Limit Laws and the Squeeze Theorem](https://math.berkeley.edu/~avizeff/calculus-I-F22/lecture-4.pdf)
   * **OpenStax, Calculus Volume 1, §2.3**. [The Squeeze Theorem](https://openstax.org/books/calculus-volume-1/pages/2-3-the-limit-laws)
+
+## Definition
+
+The **Squeeze Theorem** , also referred to as the Sandwich Theorem, provides a method for determining the [limit](<../limits/>) of a [function](<../functions/>) when direct evaluation is challenging or when the function displays complex oscillatory behaviour near a specific point.
+
+### Common mistake
+
+A common mistake when working with Squeeze theorem is to skip the step "Trap g between f <= g <= h" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and applies them to Squeeze theorem.

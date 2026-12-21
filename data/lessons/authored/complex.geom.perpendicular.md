@@ -2,6 +2,8 @@
 
 Two vectors are perpendicular when their dot product vanishes, and parallel when their determinant vanishes.
 
+This lesson develops Perpendicularity conditions in complex numbers. It brings together Dot product, Determinant and Right angles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dot product
 
 For \(u=a+bi\) and \(v=c+di\), the dot product is \(ac+bd\), the real part of \(u\bar v\).
@@ -43,3 +45,11 @@ Decide whether $z=2+i$ and $w=1-2i$ are perpendicular.
 ### Common mistake
 
 Using $\operatorname{Im}(\overline z w)=0$ instead. That condition says the vectors are parallel, since the imaginary part is the two-dimensional cross product, which vanishes exactly for parallel vectors.
+
+## Definition
+
+Two vectors are perpendicular when their dot product vanishes, and parallel when their determinant vanishes.
+
+## Related concepts
+
+This lesson builds on Divide complex numbers and applies them to Perpendicularity conditions.

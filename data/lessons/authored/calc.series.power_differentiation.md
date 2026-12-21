@@ -55,3 +55,15 @@ Its radius is the same, because
 \limsup_{n\to\infty}|na_n|^{1/n}=\limsup_{n\to\infty}|a_n|^{1/n},
 \]
 using \(n^{1/n}\to 1\). Hence \(g\) converges exactly on the same open interval, and \(f'=g\) there. The endpoint behaviour can change, because the factor \(n\) may destroy conditional convergence at an endpoint while the radius stays fixed. Repeating the argument differentiates any number of times inside the radius, and integrating term by term is justified by the same uniform convergence.
+
+## Definition
+
+\] The coefficient of \(x^{n-1}\) is \(n a_n\).
+
+### Common mistake
+
+A common mistake when working with Differentiating power series is to skip the step "Differentiate one term" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and applies them to Differentiating power series.

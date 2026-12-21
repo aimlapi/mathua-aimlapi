@@ -1,5 +1,7 @@
 # The Transpose of a Matrix
 
+This lesson develops The transpose of a matrix in linear algebra. It brings together Reading a transpose, Transpose rules and Symmetric matrices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reading a transpose
 
 A transpose turns each row into a column while keeping the order of the entries. The entry in row i and column j of the original matrix becomes the entry in row j and column i of the transpose, and the shape swaps from m by n to n by m.
@@ -55,3 +57,11 @@ Take $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$, $B=\begin{pmatrix}0&1\\1&0\end{pm
 ### Common mistake
 
 Writing $(AB)^{\mathsf T}=A^{\mathsf T}B^{\mathsf T}$. The reversal is the whole content of the identity.
+
+## Definition
+
+The identity (AB)^T = B^T A^T matters because matrix multiplication is not commutative, and the double transpose returns the original matrix.
+
+## Related concepts
+
+This lesson builds on Matrices: rows, columns, and entries and applies them to The transpose of a matrix.

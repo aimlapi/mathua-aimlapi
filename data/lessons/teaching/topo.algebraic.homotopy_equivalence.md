@@ -1,5 +1,7 @@
 # Homotopy equivalence
 
+This lesson develops Homotopy equivalence in topology. It brings together Homotopy and Deformation, The Homotopy Category and Invariants That Survive and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Homotopy and Deformation
 
 A homotopy between two maps is a continuous family of maps parametrised by an interval. Two spaces are homotopy equivalent when there are maps in both directions whose composites are homotopic to the identities. This is weaker than homeomorphism and captures the idea of deforming one space into another.
@@ -53,3 +55,15 @@ Let \(X = S^1\), \(Y = \mathbb{R}^2 \setminus \{0\}\), and \(i : S^1 \hookrighta
 ### Counterexample
 
 A map can be a homology equivalence without being a homotopy equivalence, so the theorem genuinely needs homotopy groups rather than homology. The lens spaces \(L(7,1)\) and \(L(7,2)\) are homotopy equivalent but not homeomorphic, which shows that even homotopy equivalence is weaker than homeomorphism. Conversely, a degree-one map of surfaces that is not injective on \(\pi_1\) (for instance a pinch map from a genus-two surface onto a wedge followed by the fold to a circle) induces an isomorphism on \(H_1\) after abelianising while failing to be a homotopy equivalence: the kernel of \(\pi_1\) is invisible to homology.
+
+## Definition
+
+A homotopy between two maps is a continuous family of maps parametrised by an interval.
+
+### Common mistake
+
+A common mistake when working with Homotopy equivalence is to skip the step "Explain homotopy and deformation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and Fundamental group calculations and applies them to Homotopy equivalence.

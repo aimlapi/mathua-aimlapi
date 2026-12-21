@@ -45,3 +45,7 @@ Subtracting the batch mean and dividing by the batch standard deviation makes ea
 ### Common mistake
 
 using batch statistics at inference time; predictions then depend on the other examples in the batch, which is wrong for deployment.
+
+## Related concepts
+
+This lesson builds on Momentum and Adam optimization and applies them to Batch normalization.

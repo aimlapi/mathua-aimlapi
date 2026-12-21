@@ -25,3 +25,11 @@ A jar holds 60 sweets. Ali eats \(\frac{1}{3}\), leaving 40, then eats \(\frac{1
 ### Common mistake
 
 Taking \(\frac{1}{4}\) of the original 60 would remove 15 and leave 25; the problem says of the remainder, so 10 is removed and 30 remain. Identify the base before multiplying, and check that the parts add back to the whole.
+
+## Definition
+
+Two-step remainder problems take a fraction of a quantity, then a fraction of what is left.
+
+## Related concepts
+
+This lesson builds on The fraction remaining and Multi-step fraction word problems and applies them to Two-step fraction remaining problems.

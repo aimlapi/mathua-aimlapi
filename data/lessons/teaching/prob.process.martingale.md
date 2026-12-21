@@ -2,6 +2,8 @@
 
 **Martingale:** a sequence whose next value, given the whole past, has conditional expectation equal to the present value, the mathematical model of a fair game.
 
+This lesson develops Martingales in probability theory. It brings together The conditional-mean property, Examples and Optional stopping and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The conditional-mean property
 
 For a martingale the best forecast of tomorrow given everything known today is today's value. Taking expectations of the defining identity shows that the mean is constant over time, so a martingale has no drift. This is the precise sense in which a fair game offers no advantage.
@@ -56,3 +58,7 @@ E[M_{n+1}^{2}-(n+1)\mid\mathcal{F}_n]=M_n^{2}+1-n-1=M_n^{2}-n.
 ### Common mistake
 
 A martingale has constant expectation, but it need not return to its starting value. The product of independent variables that equal 2 or 0 with probability one half each is a martingale with mean 1 that converges to 0 almost surely. Constant expectation does not prevent the paths from drifting away; it only prevents the average from doing so.
+
+## Related concepts
+
+This lesson builds on Conditional expectation and provides the foundation for Optional stopping.

@@ -43,3 +43,11 @@ Take $X=\mathbb{R}^2$ with $d_1((x_1,y_1),(x_2,y_2)) = |x_1-x_2|+|y_1-y_2|$ and 
 ### Counterexample
 
 Closed balls are not the closures of open balls in general. On $\mathbb{R}$ let $d(x,y)=\min(|x-y|,1)$. Then $B(0,1)=(-1,1)$, whose closure is $[-1,1]$, but the closed ball $\{y : d(0,y)\le 1\}$ is all of $\mathbb{R}$, since $d$ never exceeds 1. So "closed ball" is a metric notion that does not agree with "closure of the open ball" unless the metric has extra structure.
+
+### Common mistake
+
+A common mistake when working with Open balls is to skip the step "Compute the Euclidean distance" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and applies them to Open balls.

@@ -69,3 +69,15 @@ counting crossings in one good picture is enough for these two knots.
 The number of crossings *in a diagram* is not the crossing number. Draw the unknot as a circle
 with two kinks: that diagram has 4 crossings, yet $c(\text{unknot}) = 0$. A single picture gives
 an upper bound; only a minimality argument, such as the theorem above, gives the exact value.
+
+## Definition
+
+The crossing number is the minimum number of double points in any diagram of a knot.
+
+### Common mistake
+
+A common mistake when working with Crossing numbers is to skip the step "Multiply the parameters" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and provides the foundation for Unknotting numbers.

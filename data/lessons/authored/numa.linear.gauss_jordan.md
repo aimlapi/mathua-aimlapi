@@ -2,6 +2,8 @@
 
 Gauss-Jordan elimination reduces an augmented matrix to reduced row echelon form, so the solution is read directly from the last column.
 
+This lesson develops Gauss-Jordan elimination in numerical analysis. It brings together The augmented matrix, Elimination and back substitution and Singular systems and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The augmented matrix
 
 Write each equation as a row, with the constants in an extra column. Row operations preserve the solution set.
@@ -47,3 +49,11 @@ Each row operation is left multiplication by an invertible elementary matrix. Wh
 ### Common mistake
 
 using Gauss-Jordan to solve many right-hand sides when an LU factorisation would be cheaper and equally accurate.
+
+## Definition
+
+Gauss-Jordan elimination reduces an augmented matrix to reduced row echelon form, so the solution is read directly from the last column.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and applies them to Gauss-Jordan elimination.

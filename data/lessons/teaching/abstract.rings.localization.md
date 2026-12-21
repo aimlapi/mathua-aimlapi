@@ -49,3 +49,11 @@ Localise $\mathbb{Z}$ at the multiplicative set of odd numbers.
 ### Counterexample
 
 Localisation can collapse a ring to zero, which is why the multiplicative set must be respected. If $0 \in S$ then every fraction is equivalent: $r/s \sim r'/s'$ because $0\cdot(rs' - r's) = 0$, so $S^{-1}R = 0$. The universal property still holds vacuously, since the zero ring receives a unique map, but the construction has destroyed all information.
+
+### Common mistake
+
+A common mistake when working with Localization of rings is to skip the step "Take denominator 4" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Unique factorization domains and provides the foundation for Tensor products of modules and Noetherian rings and Hilbert basis theorem.

@@ -2,6 +2,8 @@
 
 The first variation measures how a functional changes under a small perturbation of its argument. Setting it to zero gives the stationary condition.
 
+This lesson develops The first variation in calc3. It brings together Variation of a functional, Stationary path and Boundary term and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Variation of a functional
 
 Perturb the curve by a small function delta y. The linear term in the expansion is the first variation. It contains an interior term and a boundary term after integration by parts.
@@ -47,3 +49,11 @@ For $J[y]=\int_0^1\left(y'^2+2y\right)dx$ with $y(0)=y(1)=0$, find the critical 
 ### Common mistake
 
 Concluding that a critical curve minimises. The first variation only tests stationarity; the second variation decides. On $J[y]=\int_0^1 y'^2\,dx$ every straight line is critical, and all of them give the same value, so stationarity alone says nothing about which, if any, is a strict minimum.
+
+## Definition
+
+The linear term in the expansion is the first variation.
+
+## Related concepts
+
+This lesson builds on The Euler-Lagrange equation and provides the foundation for Geodesics and Minimal surfaces.

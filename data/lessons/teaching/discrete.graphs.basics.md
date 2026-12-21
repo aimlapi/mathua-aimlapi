@@ -1,5 +1,7 @@
 # Graph Theory Basics
 
+This lesson develops Graphs: vertices, edges, and degrees in discrete math. It brings together Section 4.1 Definitions, Graph Definition. and Isomorphic Graphs. and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 4.1 Definitions
 
 ######  Investigate!
@@ -319,3 +321,11 @@ An assignment of colors to each of the vertices of a graph. A vertex coloring is
 Walk
 
 A sequence of vertices such that consecutive vertices (in the sequence) are adjacent (in the graph). A walk in which no edge is repeated is called a trail, and a trail in which no vertex is repeated (except possibly the first and last) is called a path.
+
+### Common mistake
+
+A common mistake when working with Graphs: vertices, edges, and degrees is to skip the step "List the vertex set V" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Set operations: union, intersection, complement and provides the foundation for Paths, cycles, and connectivity, Bipartite graphs and matchings, Planar graphs and Euler's formula and Degree sequences.

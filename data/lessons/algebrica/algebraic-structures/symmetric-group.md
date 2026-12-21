@@ -1,3 +1,5 @@
+This lesson develops Symmetric groups S_n in abstract algebra. It brings together Cycle notation compresses permutations, Order from cycle lengths and Sign via transposition count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Let $X_n = \{\ 1, 2, \ldots, n \ \}.$ A permutation of $X_n$ is a bijection $\sigma : X_n \to X_n.$ The set of all permutations of $X_n,$ equipped with composition of functions, is the symmetric group on $n$ elements and is denoted $S_n.$
@@ -133,3 +135,11 @@ Decompose $\sigma = (1\,2\,3\,4\,5)(1\,2)$ in $S_5$ and find its order.
 ### Counterexample
 
 Cycle lengths do not determine the conjugacy class within a different symmetric group, and the lcm formula fails for non-disjoint cycles. Take $\sigma = (1\,2)(1\,3)$ in $S_3$: the cycles are not disjoint, and multiplying them gives $(1\,3\,2)$, of order 3, not $\operatorname{lcm}(2,2) = 2$. Disjointness is the hypothesis that makes the order formula valid.
+
+### Common mistake
+
+A common mistake when working with Symmetric groups S_n is to skip the step "Follow one element until the cycle closes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definition of a group and Examples of groups and provides the foundation for Dihedral groups, Group automorphisms and Cayley's theorem.

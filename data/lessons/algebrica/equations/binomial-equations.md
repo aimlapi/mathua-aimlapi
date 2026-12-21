@@ -1,3 +1,5 @@
+This lesson develops Binomial equations in algebra. It brings together What are binomial equations, Degree less than two and Degree greater than two and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are binomial equations
 
 Binomial equations are a specific type of algebraic [equations](<../equations>) that involve only two terms, typically expressed in the form:
@@ -102,3 +104,11 @@ Solve $(x-3)^2=16$.
 ### Common mistake
 
 Taking only the positive root, which loses one of the two solutions.
+
+## Definition
+
+Binomial equations are a specific type of algebraic [equations](<../equations>) that involve only two terms, typically expressed in the form:.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and applies them to Binomial equations.

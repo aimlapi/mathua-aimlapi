@@ -40,3 +40,11 @@ The trimming count is a share of the whole sample applied to each tail, not a sh
 ### Common mistake
 
 The trimmed mean is not the mean of the values inside the fences of a box plot. The fences depend on the quartiles and the sample, while the trim removes a fixed count chosen in advance. Report the share trimmed, since 5 percent and 20 percent trimming can answer different questions.
+
+## Definition
+
+Nine measurements near 20 with a single reading of 900 have a mean of 108, while the median is 20.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to The trimmed mean.

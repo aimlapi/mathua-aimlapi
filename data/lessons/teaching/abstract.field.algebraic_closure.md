@@ -87,3 +87,11 @@ The divisibility rule follows from the same count. If \(\mathbb{F}_{2^m} \subset
 The closure \(\overline{\mathbb{F}_2}\) is infinite: it contains a subfield of size \(2^n\) for every \(n\), and these sizes are unbounded. Every element of the closure is algebraic over \(\mathbb{F}_2\), because it already lies in some finite field \(\mathbb{F}_{2^n}\), which is finite-dimensional over \(\mathbb{F}_2\).
 
 A question about the closure often asks only for one finite subfield. The subfield of size \(2^d\) lies inside the closure for every positive \(d\), and its size and degree are read from \(d\) directly: \([\mathbb{F}_{2^d} : \mathbb{F}_2] = d\). Do not confuse the closure, which is infinite, with any of its finite subfields.
+
+### Common mistake
+
+A common mistake when working with Algebraic closure is to skip the step "Define algebraically closed, algebraic extension and algebraic closure, and write the closure as F-bar" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Algebraic and transcendental elements and Field extensions and splitting fields and applies them to Algebraic closure.

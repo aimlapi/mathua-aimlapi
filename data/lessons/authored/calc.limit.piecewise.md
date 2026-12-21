@@ -43,3 +43,11 @@ continuous at 1. From the left, \(x^{2} + 1 \to 2\). From the right, \(ax + 3 \t
 ### Common mistake
 
 Matching the two formulas at the breakpoint is not enough; the common value must also equal the assigned value \(f(a)\). A piecewise function can have equal one-sided limits and still fail to be continuous at \(a\) when \(f(a)\) is defined differently or left undefined.
+
+## Definition
+
+The boundary value itself is irrelevant to either limit, because a limit describes the approach, not the arrival.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and applies them to Limits of piecewise functions.

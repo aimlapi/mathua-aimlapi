@@ -43,3 +43,11 @@ If $f$ is one-to-one then $(a,b)$ on the graph of $f$ corresponds to $(b,a)$ on 
 ### Common mistake
 
 Drawing the reflection in the $x$-axis, which is the graph of $-f$ instead.
+
+## Definition
+
+On a graph the relationship is geometric: the graph of \(f^{-1}\) is the reflection of the graph of \(f\) across the line \(y = x\).
+
+## Related concepts
+
+This lesson builds on Inverse functions and applies them to Graphs of inverse functions.

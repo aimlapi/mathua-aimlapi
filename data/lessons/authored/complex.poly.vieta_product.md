@@ -2,6 +2,8 @@
 
 The product of the roots is (-1)^n times the constant term divided by the leading coefficient.
 
+This lesson develops Products of roots in complex numbers. It brings together Quadratic, Cubic and Roots of unity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quadratic
 
 For \(az^{2}+bz+c\) the product of the roots is \(c/a\).
@@ -46,3 +48,11 @@ For $p(z) = z^3 - 6z^2 + 11z - 6$, find the product of the roots.
 ### Common mistake
 
 Losing the sign. For a cubic with $a_0 > 0$ the product is negative; forgetting $(-1)^n$ gives the wrong sign for every odd degree.
+
+## Definition
+
+The product of the roots is (-1)^n times the constant term divided by the leading coefficient.
+
+## Related concepts
+
+This lesson builds on The fundamental theorem for complex polynomials and provides the foundation for Resultants of split polynomials.

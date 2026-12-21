@@ -89,3 +89,11 @@ The horizontal and vertical differences are the legs of a right triangle whose h
 ## Worked example
 
 Find the distance between (1,2) and (4,6). **Step 1.** Differences 3 and 4. **Step 2.** √(9+16) = 5. **Step 3.** The unit is the axis unit. **Answer.** 5. **Check.** 3-4-5 is a Pythagorean triple.
+
+### Common mistake
+
+A common mistake when working with Distance between two points is to skip the step "Move east-west first, then north-south" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Plot points on the coordinate plane and Pythagorean theorem and provides the foundation for Polar coordinates, Distance in three dimensions, Circle equations from centre and radius and The shoelace formula.

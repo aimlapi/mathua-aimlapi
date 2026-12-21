@@ -41,3 +41,15 @@ Let $K$ be the boundary of a tetrahedron, with vertices $v_0, \dots, v_3$ and fo
 ### Counterexample
 
 Present the annulus as one vertex $v$, one edge $e$ from $v$ to $v$, and one 2-cell glued along $e$. The resulting chain groups give $H_1 = \mathbb{Z}$ and $H_2 = \mathbb{Z}$, and $\chi = 1 - 1 + 1 = 1$. The true annulus has $H_2 = 0$ and $\chi = 0$. A cell structure whose attaching map does not match the declared incidence data is not a valid triangulation, and its homology is not the homology of the space.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Simplicial homology is to skip the step "State the relation behind simplicial homology" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cellular homology and provides the foundation for Singular homology and Chain complexes.

@@ -67,3 +67,11 @@ Adadelta divides the root-mean-square gradient by the root-mean-square of recent
 ### Common mistake
 
 Setting a large epsilon to avoid division by zero, then expecting the same behaviour. The epsilon then dominates the early steps and changes the effective rate.
+
+## Definition
+
+The first is the exponential moving average of the squared gradient: it tracks how large the gradient has been, with older values fading by a factor \(\rho\) per step.
+
+## Related concepts
+
+This lesson builds on Adaptive step sizes and provides the foundation for RMSProp.

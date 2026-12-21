@@ -2,6 +2,8 @@
 
 A line can be written in slope-intercept, point-slope or standard form. Each form displays different information and converts to the others by rearrangement.
 
+This lesson develops Forms of a line in precalculus. It brings together Slope-intercept, Point-slope and Standard form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Slope-intercept
 
 The form y = mx + b displays the slope and the y-intercept directly, which suits graphing.
@@ -45,3 +47,11 @@ Write the line through $(2,-3)$ with slope $\frac{1}{2}$ in point-slope, slope-i
 ### Common mistake
 
 Dropping the sign when the point has a negative coordinate. The point-slope form is $y - y_0$ with $y_0 = -3$, which is $y+3$, not $y-3$.
+
+## Definition
+
+The same line has infinitely many equations, so a form is a presentation rather than a fact.
+
+## Related concepts
+
+This lesson builds on Slope and inclination and applies them to Forms of a line.

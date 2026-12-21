@@ -2,6 +2,8 @@
 
 A rank-revealing factorisation exposes the numerical rank of a matrix. Small singular values are separated from large ones by a threshold.
 
+This lesson develops Rank-revealing factorisations in linear algebra. It brings together Numerical rank, Factorisations and Truncation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Numerical rank
 
 The numerical rank counts singular values above a tolerance. The tolerance is usually a multiple of machine epsilon times the largest singular value.
@@ -43,3 +45,11 @@ $A=\mathrm{diag}(1,\,10^{-3},\,0)$ with $\tau=10^{-6}$.
 ### Common mistake
 
 Choosing $\tau$ smaller than the rounding level of the data, which reports noise as rank.
+
+## Definition
+
+Small singular values are separated from large ones by a threshold.
+
+## Related concepts
+
+This lesson builds on Singular value decomposition and applies them to Rank-revealing factorisations.

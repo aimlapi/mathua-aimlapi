@@ -46,3 +46,19 @@ The three medians of a triangle are concurrent at the centroid, which divides ea
 ## Derivation
 
 Place the triangle in vectors with one vertex at the origin; the midpoint of the opposite side is half the sum of the other two vertex vectors, and the point two thirds of the way from the vertex is one third of the sum of all three. That value is symmetric in the vertices, so all three medians pass through it.
+
+## Definition
+
+Medians is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Medians and the centroid is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of a triangle and Midpoint of a line segment and provides the foundation for Ceva's theorem, Apollonius's theorem and Euler line.

@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding zeros to the end of a decimal, which changes 3.5 into 3.5000 with no multiplication at all.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Multiply and divide by powers of ten and applies them to Multiplying by powers of ten.

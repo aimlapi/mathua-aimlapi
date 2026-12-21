@@ -1,5 +1,7 @@
 # Convergence of Iterative Methods
 
+This lesson develops Convergence of iterative methods in numerical analysis. It brings together Iteration Matrices, Spectral Radius and Practical Tests and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Iteration Matrices
 
 A stationary iteration rewrites the system as x_new = T x_old + c. The matrix T is the iteration matrix, and its powers determine how the error changes from step to step.
@@ -45,3 +47,11 @@ The error satisfies $e_k=T^ke_0$, and for any $\varepsilon>0$ there is a norm wi
 ### Common mistake
 
 using $\rho$ itself as the error after one step; the error after $k$ steps is $\rho^k$, which decays geometrically.
+
+## Definition
+
+The matrix T is the iteration matrix, and its powers determine how the error changes from step to step.
+
+## Related concepts
+
+This lesson builds on The Jacobi method and The Gauss-Seidel method and applies them to Convergence of iterative methods.

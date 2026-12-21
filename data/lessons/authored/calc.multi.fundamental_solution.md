@@ -2,6 +2,8 @@
 
 The fundamental solution of the Laplacian is the potential produced by a point source. Its singularity encodes the delta function on the right-hand side.
 
+This lesson develops The fundamental solution in calc3. It brings together The power law, Normalisation and Source flux and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The power law
 
 In dimension n, the fundamental solution grows or decays like r to the power 2 minus n. In two dimensions it is logarithmic. The exponent is the only part that depends on dimension.
@@ -45,3 +47,11 @@ In three dimensions let $u = \Phi$ and compute the flux through the sphere of ra
 ### Common mistake
 
 In two dimensions the denominator carries $2\pi$, not $4\pi$, and the profile is a logarithm rather than a reciprocal. Reusing the three-dimensional constant in the plane gives a flux of $\tfrac12$ and a Green's function that is off by a factor of two.
+
+## Definition
+
+The fundamental solution of the Laplacian is the potential produced by a point source.
+
+## Related concepts
+
+This lesson builds on The Poisson equation and provides the foundation for Green functions for the Laplacian and The Dirac delta in several variables.

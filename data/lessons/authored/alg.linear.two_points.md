@@ -53,3 +53,11 @@ Find the line through $(2,1)$ and $(5,7)$.
 ### Common mistake
 
 Computing the slope correctly but substituting the wrong point into the point-slope form, which shifts the line.
+
+## Definition
+
+The slope is the change in \(y\) divided by the change in \(x\):.
+
+## Related concepts
+
+This lesson builds on Slope of a line from two points and Slope-intercept form y = mx + b and applies them to Equation of a line through two points.

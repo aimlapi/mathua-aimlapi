@@ -37,3 +37,11 @@ Graph x ≥ −2 and x < 3.
 ### Common mistake
 
 The circle style encodes whether the endpoint is included, and using a filled circle for a strict inequality includes a value that does not satisfy it. For x < 3 the point 3 is excluded, so the circle is open; a filled circle would wrongly include it.
+
+## Definition
+
+The graph of a one-variable inequality is a ray or segment on a number line, with an open circle for a strict bound and a closed circle for an included one.
+
+## Related concepts
+
+This lesson builds on Solve one-step inequalities and Real numbers and the number line and applies them to Graph an inequality on a number line.

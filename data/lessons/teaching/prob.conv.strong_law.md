@@ -28,3 +28,7 @@ and Borel-Cantelli gives $S_n/n\to0$ almost surely along all $n$. For general bo
 ### Common mistake
 
 believing that a finite mean is a technical convenience that can be dropped. The Cauchy distribution has a symmetric density and no mean, and its running average does not settle: the average of $n$ independent standard Cauchy variables is again standard Cauchy, so it keeps the same spread at every $n$.
+
+## Related concepts
+
+This lesson builds on The weak law of large numbers and applies them to The strong law of large numbers.

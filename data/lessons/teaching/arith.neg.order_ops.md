@@ -60,19 +60,19 @@ Add Two Negative Numbers
 If you needed to add $-18$ and $-7$, note that both are negative. Maybe you have this expression in front of you:
 
 $$
- -18+-7 
+ -18+-7
 $$
 
 That "plus minus" is awkward, and in this book you are more likely to see this expression:
 
 $$
- -18+(-7) 
+ -18+(-7)
 $$
 
 with extra parentheses. Since *both* terms are *negative*, we can add 18 and 7 to get 25 but realize that our final result should be negative. So our result is $-25$:
 
 $$
- -18+(-7)=-25 
+ -18+(-7)=-25
 $$
 
 This approach works because adding numbers is like having two people tugging on a rope, with strength indicated by each number. In  the example  we have two people pulling to the left, one with strength 18 and the other with strength 7. Their forces combine to pull *left* with strength 25, giving us our total of $-25$, as illustrated in  the figure .
@@ -243,13 +243,13 @@ Any number multiplied by 0 is 0.
 Negative numbers can arise as the *base* of a power. An exponent is shorthand for how many times to multiply the base together. For example, $(-2)^5$ means
 
 $$
- \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instances}} 
+ \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instances}}
 $$
 
 Will the result here be positive or negative? Since we can view $(-2)^5$ as repeated multiplication, and since multiplying two negatives gives a positive result, this expression can be thought of this way:
 
 $$
- \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positive}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positive}}}_{\text{positive}}\cdot(-2) 
+ \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positive}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positive}}}_{\text{positive}}\cdot(-2)
 $$
 
 and that last unmatched negative number will be responsible for making the final product negative.
@@ -259,7 +259,7 @@ More generally, if the base of a power is negative, then whether or not the resu
 Once you understand whether the result is positive or negative, for a moment you may forget about signs. Returning to the example, you could calculate that $2^5=32$, and then since we separately know that $(-2)^5$ should be negative, you can conclude:
 
 $$
- (-2)^5=-32 
+ (-2)^5=-32
 $$
 
 **Warning**
@@ -306,3 +306,11 @@ Be careful: here we are raising *positive*5 to the second power to get 25 and *t
 ### Common mistake: squaring the sign along with the number
 
 Minus three squared means the negative of three squared, which is minus nine, while minus three in brackets squared is nine. The exponent applies to what it is written against. Read the brackets before applying a power to a negative number.
+
+## Definition
+
+Order of operations decides which part of an expression is computed first, and negative numbers make that decision visible because the sign can belong to the base or to the whole power.
+
+## Related concepts
+
+This lesson builds on BODMAS with exponents and Multiply and divide with negatives and applies them to Order of operations with negatives.

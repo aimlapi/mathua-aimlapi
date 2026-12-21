@@ -45,3 +45,7 @@ Each layer applies a matrix to the previous activation vector, which costs $n_ln
 ### Common mistake
 
 counting only the weights and forgetting the biases; they are negligible in count but must be added per unit.
+
+## Related concepts
+
+This lesson builds on Perceptron and Matrix multiplication and provides the foundation for Backpropagation in neural networks, Convolutional neural networks, Nearest-neighbour distance and Sigmoid activation.

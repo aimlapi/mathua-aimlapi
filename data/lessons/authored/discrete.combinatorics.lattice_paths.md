@@ -1,5 +1,7 @@
 # Lattice paths
 
+This lesson develops Lattice paths in discrete math. It brings together Shortest paths on a grid, Words and paths and Paths that stay on one side and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Shortest paths on a grid
 
 A shortest path from \((0,0)\) to \((m,n)\) that steps only right and up uses exactly \(m\) right steps and \(n\) up steps, in some order. Choosing which of the \(m+n\) positions hold the right steps determines the path, so the number is
@@ -41,3 +43,11 @@ Count the paths from $(0,0)$ to $(5,3)$ that avoid the point $(2,2)$.
 ### Common mistake
 
 Forgetting that a path is determined by one letter's positions and writing $\binom{m+n}{m}\binom{m+n}{n}$, which squares the count: for $(5,3)$ that gives 3136 instead of 56.
+
+## Definition
+
+Choosing which of the \(m+n\) positions hold the right steps determines the path, so the number is.
+
+## Related concepts
+
+This lesson builds on Combinations and applies them to Lattice paths.

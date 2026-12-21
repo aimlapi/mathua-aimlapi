@@ -2,6 +2,8 @@
 
 Derived functors measure the failure of a functor to be exact. Ext and Tor are the standard examples.
 
+This lesson develops Derived functors in abstract algebra. It brings together Construction, Vanishing and Length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 Take a projective resolution, apply the functor and take homology of the resulting complex.
@@ -45,3 +47,15 @@ Compute $\operatorname{Tor}_1^{\mathbb{Z}}(\mathbb{Z}/2, \mathbb{Z}/3)$.
 ### Counterexample
 
 Derived functors depend on the side of exactness, so using the wrong resolution gives the wrong answer. For a right exact functor one must use left derived functors with projective resolutions; applying a projective resolution to a contravariant functor such as $\operatorname{Hom}(-,N)$ computes the wrong groups, and one needs an injective resolution of $N$ instead. The variance dictates the construction, and mixing them produces nonsense.
+
+## Definition
+
+Ext and Tor are the standard examples.
+
+### Common mistake
+
+A common mistake when working with Derived functors is to skip the step "Resolve the module" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ext and Tor and applies them to Derived functors.

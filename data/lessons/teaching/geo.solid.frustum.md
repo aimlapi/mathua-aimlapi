@@ -2,6 +2,8 @@
 
 Frustums is part of the geometry curriculum. This lesson develops the idea in three sections, from the defining picture through the main computation to the interpretation.
 
+This lesson develops Frustums in geometry. It brings together Slicing a Cone, Volume of a Frustum and Surface Area and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Slicing a Cone
 
 A frustum is the part of a cone or pyramid that remains after a parallel slice removes the top. The two circular faces are parallel, and their radii are usually written R for the larger base and r for the smaller one. The height h is the perpendicular distance between the faces, not the slanted distance along the side. Keeping those three quantities separate avoids most errors in frustum problems.
@@ -37,3 +39,19 @@ The frustum is the difference between a large cone and a similar small one remov
 ## Worked example
 
 Find the volume of a frustum with R = 6, r = 3 and h = 4. **Step 1.** R² + Rr + r² = 36 + 18 + 9 = 63. **Step 2.** V = ⅓π·4·63 = 84π. **Step 3.** Numerically 263.9. **Answer.** 84π cubic units. **Check.** The value lies between the volumes of cylinders of radii 3 and 6 with the same height, 36π and 144π.
+
+## Definition
+
+Frustums is part of the geometry curriculum.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Frustums is to skip the step "Explain slicing a cone" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cones and Cylinders and provides the foundation for Truncated cones.

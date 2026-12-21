@@ -1,5 +1,7 @@
 # Rational Equation Word Problems
 
+This lesson develops Rational equation word problems in algebra. It brings together Setting Up the Equation, Solving the Equation and Checking the Answer and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Setting Up the Equation
 
 Rational equation word problems describe situations with rates, shared work, or proportions. The first step is to name the unknown and write the quantities that depend on it. A work problem might say one machine finishes a job in x hours and another in x + 3 hours, so their rates are 1/x and 1/(x + 3) jobs per hour. The equation comes from adding rates or from equating a combined rate to a total time.
@@ -37,3 +39,11 @@ A pipe fills a tank in 6 hours, a second in 4 hours. How long together?
 ### Common mistake
 
 Averaging the times, $(6+4)/2=5$ hours, which is slower than either pipe alone and therefore impossible.
+
+## Definition
+
+The first step is to name the unknown and write the quantities that depend on it.
+
+## Related concepts
+
+This lesson builds on Rational equations and Solving proportions and applies them to Rational equation word problems.

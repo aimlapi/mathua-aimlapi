@@ -49,3 +49,15 @@ Compute the Dehn function of $\mathbb{Z}^2 = \langle a, b \mid [a,b] \rangle$.
 ### Counterexample
 
 Linear Dehn function is not shared by all groups with quadratic growth; the two invariants are genuinely different. The Heisenberg group $\mathrm{Heis}(\mathbb{Z}) = \langle x,y,z \mid [x,y] = z,\ [x,z] = [y,z] = e \rangle$ has cubic growth of balls, yet its Dehn function is $n^2$, not $n^3$: the word $[x^n, y^n] = z^{n^2}$ has length about $4n$ and area $n^2$. So growth degree and Dehn function degree need not agree, and neither determines the other; a group with linear Dehn function is hyperbolic by the theorem regardless of its growth.
+
+## Definition
+
+Linear Dehn function means the group is hyperbolic, and quadratic means the filling is Euclidean.
+
+### Common mistake
+
+A common mistake when working with Dehn functions is to skip the step "Read the exponent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Growth rates of groups and applies them to Dehn functions.

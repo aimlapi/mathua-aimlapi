@@ -62,3 +62,11 @@ Under \(H_0\) the numerator has mean zero, and the central limit theorem makes t
 ### Common mistake
 
 The test is not the same as checking whether a confidence interval contains \(p_0\) when the interval uses the sample standard error. The two agree closely in large samples but can differ in small ones because they use different denominators.
+
+## Definition
+
+It is the proportion analogue of the one-sample z test for a mean.
+
+## Related concepts
+
+This lesson builds on Standard error of a proportion and The one-sample z statistic and applies them to The one-proportion z test.

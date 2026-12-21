@@ -35,3 +35,7 @@ Uniqueness: if \(\pi\) and \(\nu\) are stationary, then for every \(n\), \(\pi=\
 ### Common mistake
 
 A stationary distribution does not imply that the chain converges to it from every starting state. A periodic chain, such as the two-state chain that alternates deterministically, has a stationary distribution \((1/2,1/2)\) but the law at even times is always concentrated on one state. Convergence needs aperiodicity as well.
+
+## Related concepts
+
+This lesson builds on Transition matrices and provides the foundation for Recurrence and return times.

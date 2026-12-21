@@ -2,6 +2,8 @@
 
 The Fibonacci sequence starts with two ones and adds the previous two terms. Its ratios approach the golden ratio and its closed form involves that ratio.
 
+This lesson develops Fibonacci numbers in precalculus. It brings together The recurrence, The golden ratio and Identities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The recurrence
 
 Each term is the sum of the two before it, so the sequence grows exponentially rather than linearly.
@@ -49,3 +51,11 @@ using the defining recursion. By induction the identity holds for every $n \ge 1
 ### Common mistake
 
 Guessing $\sum_{k=1}^{n} F_k = F_{n+1}$, which is short by one. For $n = 6$ that guess gives 13 against the true 20. The correct shift is $F_{n+2} - 1$; a pattern read from only the first two cases ($1 = F_2$ and $1+1 = F_3$) invites exactly this error.
+
+## Definition
+
+Each term is the sum of the two before it, so the sequence grows exponentially rather than linearly.
+
+## Related concepts
+
+This lesson builds on Closed forms for first-order recurrences and applies them to Fibonacci numbers.

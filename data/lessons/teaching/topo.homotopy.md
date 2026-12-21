@@ -2,6 +2,8 @@
 
 **Homotopy:** A continuous deformation $H:X\times[0, 1]\to Y$ with $H(x, 0)=f(x)$ and $H(x, 1)=g(x)$. Loops up to homotopy form the fundamental group $\pi_1(X)$ under concatenation.
 
+This lesson develops Homotopy and fundamental group in topology. It brings together Worked: winding number on the circle, Worked: the sphere is simply connected and Worked: maps into Euclidean space and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: winding number on the circle
 
 Classify a loop $w$ on $S^1$ going twice around:
@@ -63,3 +65,11 @@ Take $X = S^1$, $\gamma(t) = e^{2\pi i t}$, and compute $[\gamma]^2 \cdot [\gamm
 ### Counterexample
 
 Homotopy classes of loops do not form a group without a base point constraint. In $S^1$ consider the loop based at 1 and the loop based at $-1$ given by $t \mapsto e^{2\pi i t + i\pi}$. Each is a representative of a class in $\pi_1$ at its own base point, but they cannot be concatenated: the second loop starts where the first ends only after a reparametrisation, and the class of the concatenation depends on a choice of path between the base points, which is a torsor over $\pi_1$ rather than a group element. The fundamental groupoid, not a group, is the invariant available without fixing $x_0$.
+
+### Common mistake
+
+A common mistake when working with Homotopy and fundamental group is to skip the step "Lift the loop to the real line" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Path-connected spaces and Definition of a group and provides the foundation for Topological manifolds, Fundamental group calculations, Covering spaces and Homotopy equivalence.

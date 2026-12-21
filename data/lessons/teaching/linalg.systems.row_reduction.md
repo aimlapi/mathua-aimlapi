@@ -43,3 +43,11 @@ Solve $x+y=3$, $2x-y=0$.
 ### Common mistake
 
 Scaling a row by zero, which is not an elementary operation and destroys information, or adding a multiple of a row to itself rather than to another row.
+
+## Definition
+
+Row reduction is the standard algorithm for solving a linear system.
+
+## Related concepts
+
+This lesson builds on Solving systems with matrices and Systems of equations: elimination method and provides the foundation for Rank of a matrix, Homogeneous linear systems, Least-squares solutions and Elementary matrices.

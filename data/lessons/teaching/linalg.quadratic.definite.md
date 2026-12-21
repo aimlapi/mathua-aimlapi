@@ -41,3 +41,7 @@ Test $A=\begin{pmatrix}2&1\\1&3\end{pmatrix}$.
 ### Common mistake
 
 Checking the diagonal entries only. The matrix $[[1,2],[2,1]]$ has positive diagonal and eigenvalues $3,-1$, so it is indefinite.
+
+## Related concepts
+
+This lesson builds on The spectral theorem for symmetric matrices and Determinant of a 2x2 matrix and provides the foundation for Cholesky decomposition and Conjugate gradients.

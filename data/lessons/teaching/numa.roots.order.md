@@ -36,3 +36,7 @@ Compare the step counts to reach $10^{-9}$ from error $10^{-1}$.
 ### Common mistake
 
 Reading the order as a guaranteed digit count per step regardless of the starting point; the asymptotic constant and the basin matter.
+
+## Related concepts
+
+This lesson builds on Newton's method and applies them to Order of convergence.

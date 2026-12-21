@@ -51,3 +51,15 @@ Solve $\sec\theta = 2$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 Clearing denominators can introduce solutions where the original is undefined. Solving $\cot\theta = 0$ by writing $\cos\theta = 0$ gives $\theta = \pi/2$ and $3\pi/2$, which are indeed solutions; but solving $\csc\theta = \sin\theta$ by multiplying by $\sin\theta$ gives $\sin^2\theta = 1$, whose solutions include $\theta = \pi/2$, where $\csc$ is defined, and also points where the multiplication was invalid unless checked. Domain checking is the safeguard.
+
+## Definition
+
+The equation \(\sec x = 2\) becomes \(\cos x = 1/2\), whose solutions in one turn are 60 and 300 degrees.
+
+### Common mistake
+
+A common mistake when working with Equations with reciprocal trigonometric functions is to skip the step "Replace secant with the reciprocal of cosine" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reciprocal trig functions: csc, sec, cot and Basic trigonometric equations and applies them to Equations with reciprocal trigonometric functions.

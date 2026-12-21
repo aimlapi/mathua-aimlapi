@@ -52,3 +52,7 @@ The powers $a^0,a^1,\dots$ take only $\varphi(m)$ distinct invertible values, so
 ### Common mistake
 
 Assuming the order is $\varphi(m)$ itself. For $m=8$ and $a=3$, $\varphi(8)=4$ but $3^2=9\equiv 1$, so the order is 2.
+
+## Related concepts
+
+This lesson builds on Chinese remainder theorem and provides the foundation for Primitive roots and Continued fractions.

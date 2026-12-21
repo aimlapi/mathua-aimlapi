@@ -45,3 +45,11 @@ For small $w$ the equation $f(z) = w_0 + w$ becomes $(z-z_0)^k = w/h(z)$, which 
 ### Common mistake
 
 Assuming analytic maps send boundaries to boundaries of images. $z^2$ sends the unit circle onto the unit circle here, but $f(z) = z + 1/z$ on an annulus folds boundary arcs into the interior of the image.
+
+## Definition
+
+The image of an open disk under a nonconstant analytic map is open.
+
+## Related concepts
+
+This lesson builds on Analytic functions and The maximum modulus principle and applies them to The open mapping theorem.

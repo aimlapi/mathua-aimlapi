@@ -43,3 +43,15 @@ Decompose $(6)$ in $\mathbb{Z}$.
 ### Counterexample
 
 Primary decompositions need not be unique as lists of ideals. In $k[x,y]$ the ideal $(x^2, xy) = (x) \cap (x,y)^2$ can also be written $(x) \cap (x^2, y)$, and the second components differ although both are primary with radical $(x,y)$. Uniqueness holds for the associated primes and for the minimal components only, and $(x,y)$ here is embedded, which is where the ambiguity lives.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Primary decomposition is to skip the step "State the relation behind primary decomposition" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ideals in rings and Prime and maximal ideals and applies them to Primary decomposition.

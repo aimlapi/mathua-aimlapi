@@ -41,3 +41,15 @@ A domain in $\mathbb{C}$ is a nonempty open connected subset of $\mathbb{C}$. Eq
 ## Derivation
 
 Openness is required so that differentiability, a limit over a neighbourhood, makes sense at every point. Connectedness is required so that the identity theorem has something to act on: if $f$ is holomorphic on a domain and vanishes on a set with an accumulation point, then $f$ vanishes identically, and the proof propagates vanishing along paths, which needs path connectedness inside the domain. For open subsets of $\mathbb{C}$, connectedness and path connectedness coincide, because open connected subsets of a locally path-connected space are path connected; the plane is locally path connected, so the two notions agree.
+
+## Definition
+
+A **domain** is a set that is both open and connected.
+
+### Common mistake
+
+A common mistake when working with Domains in the complex plane is to skip the step "Every point has a disk inside" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets in the plane and Connected spaces and provides the foundation for The Riemann mapping theorem.

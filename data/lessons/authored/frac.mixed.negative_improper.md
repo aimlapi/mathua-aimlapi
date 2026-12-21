@@ -22,3 +22,11 @@ The minus sign applies to the whole mixed number, so the fraction part is added 
 before the sign. For \(-2\frac{3}{4}\) the magnitude is \(2 + \frac{3}{4} = \frac{11}{4}\), and
 the value is \(-\frac{11}{4}\). Subtracting instead gives \(-\frac{5}{4}\), which is only
 negative one and a quarter.
+
+## Definition
+
+The fraction part is not subtracted.
+
+## Related concepts
+
+This lesson builds on Convert mixed number to improper fraction and Arithmetic with negative fractions and applies them to Negative mixed numbers as improper fractions.

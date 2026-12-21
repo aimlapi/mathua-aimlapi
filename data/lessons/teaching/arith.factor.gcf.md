@@ -56,24 +56,24 @@ Factor the polynomial $3x^3+3x^2-9$.
 1. We identify the greatest common factor as 3, because 3 is the only common factor between $3x^3$, $3x^2$ and 9.
 2. We write:
    $$
-    3x^3+3x^2-9=3(\phantom{x^2}+\phantom{x^2}-\phantom{3}) 
+    3x^3+3x^2-9=3(\phantom{x^2}+\phantom{x^2}-\phantom{3})
    $$
    .
 3. We ask the question "3 times what gives $3x^3$?" The answer is $x^3$. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+\phantom{x^2}-\phantom{3}) 
+    3x^3+3x^2-9=3(x^3+\phantom{x^2}-\phantom{3})
    $$
    .
 
    We ask the question "3 times what gives $3x^2$?" The answer is $x^2$. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+x^2-\phantom{3}) 
+    3x^3+3x^2-9=3(x^3+x^2-\phantom{3})
    $$
    .
 
    We ask the question "3 times what gives 9?" The answer is 3. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+x^2-3) 
+    3x^3+3x^2-9=3(x^3+x^2-3)
    $$
    .
 
@@ -119,7 +119,7 @@ Factor $14-7n^2+28n^4-21n$.
 Notice that the terms are not in a standard order, with powers of $n$ decreasing as you read left to right. It is usually a best practice to rearrange the terms into the standard order first.
 
 $$
- 14-7n^2+28n^4-21n=28n^4-7n^2-21n+14 
+ 14-7n^2+28n^4-21n=28n^4-7n^2-21n+14
 $$
 
 .
@@ -168,3 +168,11 @@ If a simplified polynomial has four terms, and you factor out its greatest commo
 ### Common mistake: stopping at any common factor
 
 Two numbers can share several factors, and simplifying by a smaller one leaves a fraction that still needs work. If both numbers still share a factor, the greatest common factor has not been found. Check the result: a simplified fraction has no common factor left except one.
+
+## Definition
+
+The greatest common factor is the largest whole number that divides two or more numbers exactly, and it is the number used to simplify a fraction in one step.
+
+## Related concepts
+
+This lesson builds on Prime factorization and provides the foundation for Factor out the greatest common factor, Least common multiple, GCF and LCM word problems and Reduce fraction to lowest terms.

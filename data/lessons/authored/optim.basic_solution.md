@@ -39,3 +39,11 @@ If a linear program has an optimal solution, it has one at a basic feasible solu
 ### Common mistake
 
 Assuming every choice of columns gives a basic solution. A singular basis has no solution, and a nonsingular one can still produce negative entries, which is a basic solution but not a basic feasible solution.
+
+## Definition
+
+It is basic feasible when the solved values are non-negative.
+
+## Related concepts
+
+This lesson builds on Linear programming standard form and Row reduction and echelon forms and provides the foundation for The simplex pivot.

@@ -43,3 +43,11 @@ Take $\lambda_{\max}=-10^{4}$ and an explicit method with stability interval $[-
 ### Common mistake
 
 Blaming the error estimator when steps are rejected repeatedly on a stiff problem. The cause is the stability ceiling, and the fix is a different method, not a smaller tolerance.
+
+## Definition
+
+Their difference estimates the local error, and the estimate is compared with the tolerance after scaling by the solution size.
+
+## Related concepts
+
+This lesson builds on Runge-Kutta-Fehlberg methods and applies them to Step-size control.

@@ -1,5 +1,7 @@
 # Graph Automorphisms
 
+This lesson develops Graph automorphisms in graph theory. It brings together Symmetries of a Graph, Counting Automorphisms and Automorphism Groups and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Symmetries of a Graph
 
 An automorphism is a bijection from a graph to itself that preserves adjacency. Automorphisms are exactly the isomorphisms whose domain and codomain are the same graph. They describe the symmetries that survive when the labels are ignored.
@@ -41,3 +43,11 @@ Composition of automorphisms is an automorphism and the inverse of a bijective a
 ### Common mistake
 
 counting only rotations for a cycle and forgetting the $n$ reflections.
+
+## Definition
+
+An automorphism is a bijection from a graph to itself that preserves adjacency.
+
+## Related concepts
+
+This lesson builds on Graph isomorphism and The complement of a graph and applies them to Graph automorphisms.

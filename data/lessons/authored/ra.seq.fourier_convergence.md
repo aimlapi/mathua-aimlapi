@@ -2,6 +2,8 @@
 
 Fourier coefficients measure the frequency content of a periodic function. Their decay controls the convergence of the Fourier series.
 
+This lesson develops Convergence of Fourier series in real analysis. It brings together Coefficient decay, The Dirichlet kernel and Pointwise values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Coefficient decay
 
 Smooth functions have rapidly decaying Fourier coefficients. A coefficient of the form a over n to the p decays at rate p. The exponent is the relevant convergence parameter.
@@ -43,3 +45,15 @@ Expand the square wave $f(x) = -1$ on $(-\pi, 0)$ and $f(x) = 1$ on $(0, \pi)$.
 ### Counterexample
 
 Continuity alone does not force convergence of the Fourier series. Du Bois-Reymond constructed a continuous $2\pi$-periodic function whose Fourier series diverges at a point, and later examples diverge on a dense set. The theorem above needs the piecewise differentiability, and Carleson's theorem shows that mere square-integrability gives convergence almost everywhere, so the boundary between the two is delicate.
+
+## Definition
+
+The exponent is the relevant convergence parameter.
+
+### Common mistake
+
+A common mistake when working with Convergence of Fourier series is to skip the step "Write the governing relation for convergence of fourier series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fourier series and Uniform convergence and applies them to Convergence of Fourier series.

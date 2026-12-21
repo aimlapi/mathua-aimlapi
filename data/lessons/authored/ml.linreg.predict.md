@@ -1,5 +1,7 @@
 # Prediction from a fitted model
 
+This lesson develops Prediction from a fitted model in machine learning. It brings together Substituting into the model, What a prediction is not and Extrapolation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Substituting into the model
 
 Once a model has been fitted, prediction is arithmetic: put the new input into the formula and evaluate. For the line \(\hat{y} = 3x + 2\), the prediction at an input of 4 is 14.
@@ -39,3 +41,11 @@ The fitted coefficients are linear in $y$, so the prediction is $\hat y_*=x_*^{\
 ### Common mistake
 
 reporting a prediction interval for the mean response as if it were a prediction interval for a new observation; the latter adds $\sigma^2$.
+
+## Definition
+
+Once a model has been fitted, prediction is arithmetic: put the new input into the formula and evaluate.
+
+## Related concepts
+
+This lesson builds on The least-squares line and applies them to Prediction from a fitted model.

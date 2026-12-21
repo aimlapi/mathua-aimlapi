@@ -2,6 +2,8 @@
 
 Gauss-Seidel uses each new value as soon as it is computed. The sequential order usually halves the iteration count of Jacobi.
 
+This lesson develops Gauss-Seidel iteration in optimization. It brings together Updated value, Sweep count and Method ratio and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sequential updates
 
 The first block uses the previous sweep, the second uses the new first block, and so on. Information travels through the sweep.
@@ -43,3 +45,11 @@ With \(A = D + L + U\), Gauss-Seidel uses \((D + L)x^{k+1} = b - Ux^k\), so the 
 ### Common mistake
 
 Parallelising the inner loop as if it were Jacobi. Two components that share a row must not be updated simultaneously with stale values while claiming Gauss-Seidel's convergence rate; the guarantee is for the sequential update.
+
+## Definition
+
+Gauss-Seidel uses each new value as soon as it is computed.
+
+## Related concepts
+
+This lesson builds on Block coordinate descent and applies them to Gauss-Seidel iteration.

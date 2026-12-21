@@ -1,5 +1,7 @@
 # Exterior angles of a regular polygon
 
+This lesson develops Exterior angles of a regular polygon in geometry. It brings together Exterior angles add to 360, One angle of a regular polygon and Why the walk turns once and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Exterior angles add to 360
 
 An exterior angle is formed by one side and the extension of the next. Walking around any convex polygon, the direction turns through the exterior angle at every vertex, and one full circuit is a turn of 360 degrees, so the exterior angles always add to 360.
@@ -29,3 +31,15 @@ Walking once around the polygon turns through the exterior angle at each vertex 
 ## Worked example
 
 Find the exterior and interior angles of a regular 12-gon. **Step 1.** Exterior 360/12 = 30°. **Step 2.** Interior 180 − 30 = 150°. **Step 3.** The interior sum is 10·180 = 1800°. **Answer.** 30° and 150°. **Check.** 12·150 = 1800, matching the polygon sum formula.
+
+## Definition
+
+An exterior angle is formed by one side and the extension of the next.
+
+### Common mistake
+
+A common mistake when working with Exterior angles of a regular polygon is to skip the step "Define an exterior angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The interior-angle sum of a polygon and applies them to Exterior angles of a regular polygon.

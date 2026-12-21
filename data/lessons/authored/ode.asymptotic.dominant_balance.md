@@ -43,3 +43,11 @@ Take $\varepsilon=0.01$, so $\delta=0.1$.
 ### Common mistake
 
 Assuming every boundary layer is $O(\varepsilon)$. The width is set by the balance, and a coefficient that vanishes at the boundary changes it.
+
+## Definition
+
+The independent and dependent variables are scaled by powers of the parameter.
+
+## Related concepts
+
+This lesson builds on Singular perturbation and applies them to Dominant balance.

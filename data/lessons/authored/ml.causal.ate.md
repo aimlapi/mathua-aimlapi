@@ -2,6 +2,8 @@
 
 The average treatment effect is the mean difference between treated and control potential outcomes. It is the most common single-number summary of a causal question.
 
+This lesson develops Average treatment effects in machine learning. It brings together The definition, The ATT and Estimation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The effect is the mean treated outcome minus the mean control outcome. It averages over the whole population, not only the treated.
@@ -41,3 +43,7 @@ Randomisation gives $(Y(1),Y(0))\perp X$, so $E[Y\mid X=1]=E[Y(1)]$ and $E[Y\mid
 ### Common mistake
 
 reporting the ATE when the policy affects only the treated; the relevant quantity is then the ATT, which can differ.
+
+## Related concepts
+
+This lesson builds on Counterfactuals and applies them to Average treatment effects.

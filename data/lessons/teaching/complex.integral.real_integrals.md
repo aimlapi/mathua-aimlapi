@@ -1,5 +1,7 @@
 # Real Integrals by Residues
 
+This lesson develops Real integrals by residues in complex numbers. It brings together Contour and residues, Rational integrands and Choosing the contour and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Contour and residues
 
 Residues evaluate many definite integrals of real functions by closing the integration path with a complex contour. The real integral becomes one piece of a closed contour, and the residue theorem replaces the contour integral by a sum over enclosed singularities. The remaining pieces must tend to zero or be computable.
@@ -52,3 +54,11 @@ Compute $\displaystyle\int_{-\infty}^{\infty}\frac{dx}{1+x^2}$.
 ### Common mistake
 
 Applying the rule when the degrees are equal, as in $\int dx/(1+x)$: the arc integral no longer vanishes and the improper integral diverges. A principal value is not the same object as a convergent integral.
+
+## Definition
+
+The residues inside the unit disc then determine the answer, and the orientation is counterclockwise.
+
+## Related concepts
+
+This lesson builds on Residues and the residue theorem and Contour integration and provides the foundation for Jordan's lemma.

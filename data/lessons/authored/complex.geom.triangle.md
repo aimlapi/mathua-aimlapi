@@ -2,6 +2,8 @@
 
 The triangle inequality |z+w| <= |z|+|w| follows from the geometry of vector addition.
 
+This lesson develops The triangle inequality for moduli in complex numbers. It brings together The inequality, Squared form and Equality case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inequality
 
 The length of a sum is at most the sum of the lengths, with strict inequality unless the vectors point the same way.
@@ -45,3 +47,11 @@ Test $z_1=0$, $z_2=1$, $z_3=\tfrac12+\tfrac{\sqrt3}{2}i$.
 ### Common mistake
 
 Using the identity with the side vectors instead of the vertices. The side-vector form is $\sum (z_{k+1}-z_k)^{2}=0$; applied to the vertices of a right isosceles triangle it is nonzero, which is the expected refusal.
+
+## Definition
+
+The length of a sum is at most the sum of the lengths, with strict inequality unless the vectors point the same way.
+
+## Related concepts
+
+This lesson builds on Modulus of a complex number and applies them to The triangle inequality for moduli.

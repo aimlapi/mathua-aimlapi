@@ -10,10 +10,10 @@ Euler's formula gives a relation between the exponential function and the trigon
 
 $$e^{i\theta} = \cos\theta + i\sin\theta$$
 
-This relation underlies both the [exponential form](../complex-numbers-exponential-form/) and the [trigonometric form](../complex-numbers-trigonometric-form/) of a complex number, and it is the fact from which [De Moivre's theorem](../de-moivre-theorem/) and the description of the [roots of unity](../roots-of-unity/) follow. The status of the formula admits two readings. 
+This relation underlies both the [exponential form](../complex-numbers-exponential-form/) and the [trigonometric form](../complex-numbers-trigonometric-form/) of a complex number, and it is the fact from which [De Moivre's theorem](../de-moivre-theorem/) and the description of the [roots of unity](../roots-of-unity/) follow. The status of the formula admits two readings.
 
-+ In the first, the complex exponential is defined through its [Taylor series](../taylor-series/) for an arbitrary complex argument, and Euler's identity is then established as a theorem. 
-+ In the second, the formula is taken as the very definition of $e^{i\theta}$, and what becomes a theorem is the consistency of this definition with the algebraic properties of the real exponential. 
++ In the first, the complex exponential is defined through its [Taylor series](../taylor-series/) for an arbitrary complex argument, and Euler's identity is then established as a theorem.
++ In the second, the formula is taken as the very definition of $e^{i\theta}$, and what becomes a theorem is the consistency of this definition with the algebraic properties of the real exponential.
 
 > These viewpoints are equivalent and lead to the same object. In what follows we adopt the first reading, since it places the formula within the broader analytic framework already used in the construction of the [exponential function](../exponential-function/).
 
@@ -121,7 +121,7 @@ Rearranging the equality produces the more familiar form:
 
 $$e^{i\pi} + 1 = 0$$
 
-This identity combines five fundamental constants of mathematics in a single equation: 
+This identity combines five fundamental constants of mathematics in a single equation:
 
 + the additive identity 0
 + the multiplicative identity 1

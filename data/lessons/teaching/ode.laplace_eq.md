@@ -49,3 +49,7 @@ On the unit square with $u=0$ on three sides and $u(x,1)=\sin\pi x$.
 ### Common mistake
 
 Using $\sinh$ in $x$ and $\sin$ in $y$, which swaps the roles and generally violates the boundary conditions that were imposed first.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and provides the foundation for The method of images, The parabolic maximum principle, Green's identities for the Laplacian and The harmonic mean value property.

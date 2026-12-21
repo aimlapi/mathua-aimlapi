@@ -2,6 +2,8 @@
 
 An estimator is a statistic used to guess a population parameter. It is a random variable because it depends on the sample.
 
+This lesson develops Estimators in probability theory. It brings together Definition, Examples and Quality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A point estimator maps the sample to a value in the parameter space. Its distribution is the sampling distribution.
@@ -68,3 +70,7 @@ So \(B\) has the smaller mean squared error despite being biased.
 ### Common mistake
 
 The smallest variance does not automatically give the best estimator. An unbiased estimator with variance 4 is worse in mean squared error than a biased estimator with variance 1 and bias 1. The choice of loss function decides the ranking, and unbiasedness is not a universal requirement.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and provides the foundation for Bias of an estimator and Sufficient statistics.

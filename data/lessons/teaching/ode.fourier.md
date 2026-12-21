@@ -48,3 +48,7 @@ Transform $f(t)=e^{-a|t|}$ with $a>0$.
 ### Common mistake
 
 Mixing transform conventions. A factor $1/(2\pi)$ or a plus sign in the exponent changes the derivative rule to $-i\omega$ and the inversion constant; state the convention once and stay with it.
+
+## Related concepts
+
+This lesson builds on Convolution and Laplace transforms and provides the foundation for Green's functions.

@@ -1,3 +1,5 @@
+This lesson develops Epsilon-delta definition of a limit in calc1. It brings together Epsilon-delta definition, Linear proof pattern and Limit properties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Understanding limits in calculus
 
 The concept of a **limit** is fundamental in mathematics. Intuitively, the limit of a [function](<../functions>) \( f(x) \) as \( x \) approaches a point \( x_0 \) allows us to analyse the behaviour of the function as the values of \( x \) get arbitrarily close to \( x_0 \).
@@ -266,3 +268,7 @@ Cancelling \((x-2)/(x-2)\) is valid only for \(x\neq 2\), and the limit
 never evaluates the function at 2. The conclusion is not that the original
 quotient equals 4 at \(x=2\); it is undefined there. A form \(0/0\) is
 indeterminate, not evidence that the limit fails to exist.
+
+## Related concepts
+
+This lesson builds on Concept of a limit and provides the foundation for The limit of a function.

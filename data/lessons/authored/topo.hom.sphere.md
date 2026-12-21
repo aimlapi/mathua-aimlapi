@@ -2,6 +2,8 @@
 
 The homology of the \(n\)-sphere is concentrated in degrees zero and \(n\). Every intermediate group vanishes, which makes spheres the simplest nontrivial examples.
 
+This lesson develops Homology of spheres in topology. It brings together The two generators, Vanishing degrees and Euler characteristic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two generators
 
 The \(n\)-sphere has \(H_0 \cong \mathbb{Z}\) and \(H_n \cong \mathbb{Z}\), with all other reduced groups zero. The total Betti number is two.
@@ -64,3 +66,15 @@ homology in all degrees the conclusion fails: `S^2 vee S^2 vee S^2` has
 homology groups and are not homotopy equivalent. Homology is a coarse invariant;
 the fundamental group and the ring structure of cohomology are needed to tell such
 spaces apart.
+
+## Definition
+
+The homology of the \(n\)-sphere is concentrated in degrees zero and \(n\).
+
+### Common mistake
+
+A common mistake when working with Homology of spheres is to skip the step "Count the nonzero groups" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Singular homology and applies them to Homology of spheres.

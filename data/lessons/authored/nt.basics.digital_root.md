@@ -39,3 +39,11 @@ Since $10\equiv1\pmod 9$, we have $10^k\equiv1$, so a number with digits $d_k$ s
 ### Common mistake
 
 Reporting 0 as a digital root. A positive number divisible by 9, such as 999, has digital root 9, because digits are in $1,\dots,9$.
+
+## Definition
+
+A digital root is the single digit left after repeatedly summing digits.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for Happy numbers.

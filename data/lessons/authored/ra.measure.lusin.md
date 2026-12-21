@@ -2,6 +2,8 @@
 
 Lusin's theorem says a measurable function is continuous once a small set is removed. Measurability is almost continuity.
 
+This lesson develops Lusin's theorem in real analysis. It brings together Approximation by continuous functions, Closed sets and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Approximation by continuous functions
 
 On a finite measure space, for every \(\varepsilon > 0\) there is a closed set \(F\) with \(\mu(E \setminus F) < \varepsilon\) such that the restriction of \(f\) to \(F\) is continuous. The function need not be continuous on the whole space.
@@ -41,3 +43,15 @@ Apply Luzin to the Dirichlet function on $[0,1]$.
 ### Counterexample
 
 The theorem does not make $f$ continuous, only continuous when restricted. The Dirichlet function is discontinuous at every point of $[0,1]$, since every interval contains both rationals and irrationals, yet each restriction to a suitable closed set is continuous. The removed set is small in measure and dense in the domain, which is why the global discontinuity survives.
+
+## Definition
+
+Lusin's theorem says a measurable function is continuous once a small set is removed.
+
+### Common mistake
+
+A common mistake when working with Lusin's theorem is to skip the step "Approximate a measurable function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measurable functions and applies them to Lusin's theorem.

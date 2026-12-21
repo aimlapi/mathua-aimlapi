@@ -49,3 +49,11 @@ Show that $\mathbb{R}$ with the usual metric has a countable basis built from $\
 ### Counterexample
 
 Let $X$ be an uncountable set with the discrete metric $d(x,y)=1$ for $x \ne y$. Every subset is open, so a basis must contain the singleton $\{x\}$ for every $x$, and no countable family can do that. The space has no countable basis even though every ball is as small as possible: separability, not local size, is what a countable basis needs.
+
+### Common mistake
+
+A common mistake when working with Bases and subbases is to skip the step "Check every open is a union of basis elements" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and applies them to Bases and subbases.

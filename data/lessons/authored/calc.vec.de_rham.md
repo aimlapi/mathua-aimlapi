@@ -2,6 +2,8 @@
 
 De Rham cohomology measures the closed forms that are not exact.
 
+This lesson develops The de Rham cohomology in calc3. It brings together Closed and exact forms, The cohomology groups and The circle and the punctured plane and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Closed and exact forms
 
 A form is closed when its exterior derivative is zero. It is exact when it is the derivative of another form.
@@ -53,3 +55,11 @@ Compute $H^1_{dR}(S^1)$.
 ### Common mistake
 
 Treating $d\theta$ as a globally defined exact form. It is not: $\theta$ is not a single-valued function on the circle, which is exactly why its class is nonzero.
+
+## Definition
+
+De Rham cohomology measures the closed forms that are not exact.
+
+## Related concepts
+
+This lesson builds on Closed and exact forms and Stokes' theorem on manifolds and applies them to The de Rham cohomology.

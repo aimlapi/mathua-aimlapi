@@ -2,6 +2,8 @@
 
 **Moore bound:** A graph with maximum degree $d$ and diameter two has at most $d^2 + 1$ vertices.
 
+This lesson develops Moore bound in graph theory. It brings together Degree and diameter, Worked: the Petersen graph and Moore graphs and the degree-diameter problem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Degree and diameter
 
 Fix a vertex $v$. It contributes one vertex at distance zero, at most $d$ neighbours at distance one, and at most $d(d-1)$ vertices at distance two, because each neighbour has at most $d-1$ further neighbours. A graph of diameter two contains every vertex within that reach, so the total is at most $1 + d + d(d-1) = d^2 + 1$. The argument extends to any diameter $k$ and gives the Moore bound for the degree-diameter problem.
@@ -35,3 +37,7 @@ Breadth-first search from any vertex reaches at most $\Delta$ vertices at distan
 ### Common mistake
 
 using $\Delta^i$ for the layer sizes; after the first layer each vertex has only $\Delta-1$ new neighbours.
+
+## Related concepts
+
+This lesson builds on Distance and diameter and applies them to Moore bound.

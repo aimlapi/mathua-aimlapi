@@ -2,6 +2,8 @@
 
 Additive energy counts the solutions of a plus b equals c plus d inside a set. It measures how many additive coincidences the set contains.
 
+This lesson develops Additive energy in number theory. It brings together The definition, Bounds and Structure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The energy is the number of ordered quadruples with equal sums. Every quadruple is counted, including the trivial ones where the pairs coincide.
@@ -49,3 +51,7 @@ Let $A=B=\{0,1,2\}$ in $\mathbb Z$.
 ### Common mistake
 
 Counting ordered pairs of sums rather than ordered quadruples. The definition pairs $(a,a')$ and $(b,b')$, so $E$ counts quadruples.
+
+## Related concepts
+
+This lesson builds on Sumsets and applies them to Additive energy.

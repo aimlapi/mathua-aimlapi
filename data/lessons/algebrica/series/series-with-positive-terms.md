@@ -1,3 +1,5 @@
+This lesson develops Series with positive terms in calc2. It brings together What is a series with positive terms?, Comparison test and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a series with positive terms?
 
 A series with positive terms is one in which every term \( a_k \) satisfies \( a_k > 0 \) for all \( k \in \mathbb{N} \). As a result, the sequence of partial sums:
@@ -111,3 +113,15 @@ $$A_N\le\sum_{n=1}^N b_n\le B,$$
 so the increasing sequence $A_N$ is bounded above and therefore converges. That proves the first half of the test. For the second half, if $\sum a_n$ diverges then $A_N\to\infty$, and since the partial sums of $\sum b_n$ dominate $A_N$, they also tend to infinity.
 
 The comparison is usually applied asymptotically. If $a_n\sim c\,b_n$ with $c>0$, then for large $n$ the terms satisfy $\frac c2b_n\le a_n\le2c\,b_n$, and either inequality is enough to transfer convergence or divergence. The benchmark family is $b_n=1/n^p$, whose series converges for $p>1$ and diverges for $p\le1$, as the integral test shows. Choosing the right power is a matter of comparing the dominant growth of the numerator and denominator.
+
+## Definition
+
+A series with positive terms is one in which every term \( a_k \) satisfies \( a_k > 0 \) for all \( k \in \mathbb{N} \).
+
+### Common mistake
+
+A common mistake when working with Series with positive terms is to skip the step "Confirm a_n >= 0 for all n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for Integral test for series convergence, Root test for series convergence, Ratio test for series convergence and Direct comparison test for series.

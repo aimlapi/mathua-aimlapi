@@ -49,3 +49,15 @@ Solve $|\sin\theta| = 1/2$ for $\theta \in [0, 2\pi)$.
 ### Counterexample
 
 Dropping the negative case loses half the solutions, and the loss is systematic. Solving $|\cos\theta| = 1/2$ with only $\cos\theta = 1/2$ gives $\pi/3$ and $5\pi/3$, missing $2\pi/3$ and $4\pi/3$, where the cosine is $-1/2$. The absolute value doubles the solution set on a full turn, and ignoring the second case halves it.
+
+## Definition
+
+The split into two equations is the whole method.
+
+### Common mistake
+
+A common mistake when working with Equations with absolute values of trigonometric functions is to skip the step "Write the two signed equations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and Trigonometric inequalities and applies them to Equations with absolute values of trigonometric functions.

@@ -45,3 +45,11 @@ In $\mathbb R^3$ with the standard basis, consider $\varphi(x,y,z)=2x-3y+z$.
 ### Common mistake
 
 Identifying $V$ with $V^*$ using coordinates when no inner product has been fixed; the correspondence needs a form such as the Riesz map.
+
+## Definition
+
+The dual space consists of all linear functionals on a vector space.
+
+## Related concepts
+
+This lesson builds on Basis and dimension and provides the foundation for Annihilators and Riesz representation for inner products.

@@ -39,3 +39,7 @@ Sketch $\arccos x$ and identify its intercepts.
 ### Counterexample
 
 Reflecting the full sine wave without restricting the branch does not give a function. The full graph fails the horizontal line test, so its reflection fails the vertical line test, and a single $x$ would have infinitely many arcsine values. The branch restriction is what makes the inverse a function at all.
+
+## Related concepts
+
+This lesson builds on Inverse trig functions and Arcsine function: inverse properties and calculus and applies them to Graphs of inverse trigonometric functions.

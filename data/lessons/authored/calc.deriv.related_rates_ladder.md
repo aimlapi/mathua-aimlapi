@@ -2,6 +2,8 @@
 
 A sliding ladder links the horizontal and vertical distances through the Pythagorean theorem. Differentiating that relation connects the rates.
 
+This lesson develops Related rates: sliding ladder in calc1. It brings together The geometric relation, Solving for a rate and Direction and speed and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The geometric relation
 
 For a ladder of length \(L\), \(x^2+y^2=L^2\). The length is constant, so its derivative is zero.
@@ -57,3 +59,11 @@ The top descends at 0.75 m/s.
 ### Common mistake
 
 The speed of the top is not the same as the speed of the foot. The ratio \(x/y\) converts one into the other and changes as the ladder slides. A second error is to treat \(L\) as varying; the ladder is rigid.
+
+## Definition
+
+The length is constant, so its derivative is zero.
+
+## Related concepts
+
+This lesson builds on Related rates and applies them to Related rates: sliding ladder.

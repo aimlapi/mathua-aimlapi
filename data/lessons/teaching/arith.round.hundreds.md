@@ -117,7 +117,7 @@ There are 2 hundreds squares, which is 200.
 
 There is 1 tens rod, which is 10.
 
-There are 5 ones blocks, which is 5.  
+There are 5 ones blocks, which is 5.
 
 | Digit | Place value | Number | Value   | Total value |
 |-------|-------------|--------|---------|-------------|
@@ -172,7 +172,7 @@ In the number $63,407,218;$ find the place value of each of the following digits
 
 #### Solution
 
-Write the number in a place value chart, starting at the right.  
+Write the number in a place value chart, starting at the right.
 
 - (a) The 7 is in the thousands place.
 - (b) The 0 is in the ten thousands place.
@@ -245,7 +245,7 @@ A student conducted research and found that the number of mobile phone users in 
 
 #### Solution
 
-Identify the periods associated with the number.  
+Identify the periods associated with the number.
 
 Name the number in each period, followed by the period name. Put the commas in to separate the periods.
 
@@ -290,7 +290,7 @@ Write the following numbers using digits.
 
 Except for the first period, all other periods must have three places. Draw three blanks to indicate the number of places needed in each period. Separate the periods by commas.
 
-Then write the digits in each period.  
+Then write the digits in each period.
 
 Put the numbers together, including the commas. The number is 53,401,742.
 
@@ -298,7 +298,7 @@ Put the numbers together, including the commas. The number is 53,401,742.
 
 Except for the first period, all other periods must have three places. Draw three blanks to indicate the number of places needed in each period. Separate the periods by commas.
 
-Then write the digits in each period.  
+Then write the digits in each period.
 
 The number is 9,246,073,189.
 
@@ -322,7 +322,7 @@ A state budget was about $\text{\$77}$ billion. Write the budget in standard for
 
 #### Solution
 
-Identify the periods. In this case, only two digits are given and they are in the billions period. To write the entire number, write zeros for all of the other periods.  
+Identify the periods. In this case, only two digits are given and they are in the billions period. To write the entire number, write zeros for all of the other periods.
 
 So the budget was about $\text{\$77,000,000,000.}$
 
@@ -550,3 +550,11 @@ Round to the nearest thousand: 156,437.
 ### Common mistake: looking at the wrong digit when rounding hundreds
 
 For rounding to hundreds the tens digit decides, not the ones digit. In 3,450 the tens digit is five, so the number rounds up to 3,500, and looking at the ones digit would leave it at 3,400. Identify the target place first, then read the digit immediately to its right.
+
+## Definition
+
+Rounding to the nearest hundred replaces a number with the multiple of one hundred closest to it, which is useful when only the size of a quantity matters.
+
+## Related concepts
+
+This lesson builds on Hundreds place value and provides the foundation for Round to nearest 1000 and Estimate sums and differences.

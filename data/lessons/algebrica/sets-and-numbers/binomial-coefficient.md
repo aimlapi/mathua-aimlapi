@@ -1,5 +1,6 @@
 # Binomial Coefficient
 
+This lesson develops Combinations in discrete math. It brings together Introduction, Pascal's triangle and Fundamental properties of the binomial coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -283,3 +284,11 @@ Using ordered selections and stopping there reports 720, which counts each commi
 ## Theorem (Pascal's rule)
 
 For $1\le k\le n$, $\binom{n}{k}=\binom{n-1}{k-1}+\binom{n-1}{k}$.
+
+## Definition
+
+It is denoted by the notation \(n\) choose \(k\), and its formula is:.
+
+## Related concepts
+
+This lesson builds on Permutations and provides the foundation for Pascal's triangle and binomial theorem, Binomial theorem, Pigeonhole principle and Catalan numbers.

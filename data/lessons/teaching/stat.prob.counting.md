@@ -1,3 +1,5 @@
+This lesson develops Fundamental counting principle in statistics. It brings together Counting outcomes, Worked example and Derivation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting outcomes
 
 Many probability questions reduce to counting. If a sample space has equally likely outcomes, the probability of an event is the number of outcomes in the event divided by the number of outcomes in the space, so an error in the count is an error in the probability. The multiplication principle counts sequences of choices: if one stage has $m$ options and the next has $n$ for each of them, the pair has $mn$. The addition principle counts alternatives within one choice, and it applies only when the alternatives do not overlap. The common mistake is to add counts that belong to consecutive stages, or to multiply counts that describe two ways of splitting the same set into cases.
@@ -30,3 +32,11 @@ Permutations and combinations are the two principles applied in order. Arrangeme
 2. From six runners, in how many ways can first, second and third place be filled?
 
 Answers: (1) $10^4 = 10{,}000$. (2) $6 \cdot 5 \cdot 4 = 120$.
+
+## Definition
+
+If a sample space has equally likely outcomes, the probability of an event is the number of outcomes in the event divided by the number of outcomes in the space, so an error in the count is an error in the probability.
+
+## Related concepts
+
+This lesson builds on Compound events: and / or and provides the foundation for Permutations, Counting ordered arrangements and Counting unordered selections.

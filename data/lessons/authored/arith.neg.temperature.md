@@ -25,3 +25,11 @@ At \(-5\) degrees the temperature rises 9 degrees. The new reading is \(-5 + 9 =
 ### Common mistake
 
 Adding the rise to the size of the negative number, giving 14 instead of 4.
+
+## Definition
+
+Temperature gives negative numbers a physical meaning: below zero is colder than zero, not a smaller amount.
+
+## Related concepts
+
+This lesson builds on Add and subtract negative numbers and applies them to Temperature change.

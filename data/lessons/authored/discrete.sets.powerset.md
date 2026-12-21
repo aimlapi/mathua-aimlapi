@@ -43,3 +43,11 @@ Let $A = \{1,2,3,4\}$.
 ### Common mistake
 
 Writing $2n$ instead of $2^n$. For $n=4$ that gives 8, but the subsets of size two alone already number six.
+
+## Definition
+
+The **power set** of \(A\), written \(\mathcal{P}(A)\), is the set of all subsets of \(A\).
+
+## Related concepts
+
+This lesson builds on Set operations: union, intersection, complement and Combinations and provides the foundation for Hamming codes.

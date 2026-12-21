@@ -37,3 +37,11 @@ If the model is a second-order Taylor expansion, the ratio tends to 1 as the ste
 ### Common mistake
 
 Enlarging the radius on a large ratio caused by a lucky step in a bad model. The ratio measures agreement with the model, not the size of the decrease, so it is trusted only together with a step that actually met the model.
+
+## Definition
+
+That ratio decides whether the step is accepted and whether the radius grows, shrinks or stays.
+
+## Related concepts
+
+This lesson builds on Second-order optimality and saddle points and The Hessian matrix and provides the foundation for The trust-region subproblem and Global convergence of trust region.

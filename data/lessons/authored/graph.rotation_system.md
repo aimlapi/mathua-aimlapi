@@ -2,6 +2,8 @@
 
 A rotation system records the cyclic order of edges around each vertex, and that order determines the faces of an embedding.
 
+This lesson develops Rotation systems in graph theory. It brings together Darts, Faces from the rotation and Genus and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Darts
 
 Each edge has two darts, one in each direction. A graph with \(m\) edges has \(2m\) darts, and a rotation system orders the darts out of each vertex cyclically.
@@ -41,3 +43,11 @@ Walking around a face means entering a vertex along an edge, then leaving along 
 ### Common mistake
 
 forgetting the edge reversal in the face permutation, which makes each orbit a single vertex rather than a face.
+
+## Definition
+
+Following the rule that the next dart is the successor of the reverse dart traces the faces.
+
+## Related concepts
+
+This lesson builds on Planar dual graphs and applies them to Rotation systems.

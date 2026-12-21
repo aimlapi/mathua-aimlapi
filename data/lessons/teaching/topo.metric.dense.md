@@ -49,3 +49,11 @@ Show that the dyadic rationals $D=\{m/2^k : m \in \mathbb{Z},\ k \ge 0\}$ are de
 ### Counterexample
 
 In an uncountable set with the discrete metric, the only dense subset is the whole space: a singleton $\{x\}$ is already open, so $\overline{\{x\}}=\{x\} \ne X$. Density is therefore not a size condition on $D$ alone; it depends on how many open sets the topology provides.
+
+### Common mistake
+
+A common mistake when working with Dense sets and separability is to skip the step "Show every nonempty open set meets D" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Interior, closure and boundary and applies them to Dense sets and separability.

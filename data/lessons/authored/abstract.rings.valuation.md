@@ -43,3 +43,15 @@ Check that $\mathbb{Z}_{(p)}$ is a valuation ring.
 ### Counterexample
 
 Not every local domain is a valuation ring, so the comparability condition is a real restriction. In the local ring $k[x,y]_{(x,y)}$ the ideals $(x)$ and $(y)$ are incomparable: neither contains the other, and neither $x/y$ nor $y/x$ lies in the ring. Local does not imply valuation, and the missing comparability is exactly what the extra axiom supplies.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Valuation rings is to skip the step "State the relation behind valuation rings" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integral domains and provides the foundation for Discrete valuation rings and Local fields.

@@ -51,3 +51,11 @@ Fitting a straight line to $(t,N)$ and then exponentiating the result. A line th
 ## Theorem (the logarithmic scale compares ratios, not differences)
 
 On a base-10 logarithmic axis the distance between marks $a$ and $b$ measures $\log_{10}(b/a)$: one decade per factor of ten. The geometric midpoint of the interval has value $\sqrt{ab}$.
+
+## Definition
+
+An exponential model is fitted from two data points by solving for the growth factor and then for the initial value.
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and Solving exponential equations and applies them to Fitting an exponential model.

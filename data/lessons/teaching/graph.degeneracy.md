@@ -1,5 +1,7 @@
 # Graph Degeneracy
 
+This lesson develops Graph degeneracy in graph theory. It brings together The Degeneracy Number, Small Families and Colouring by Degeneracy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Degeneracy Number
 
 A graph is k-degenerate if every subgraph has a vertex of degree at most k. The degeneracy is the smallest such k. Equivalently, repeatedly remove a vertex of minimum degree; the largest minimum degree seen is the degeneracy.
@@ -39,3 +41,11 @@ The elimination ordering produced by repeatedly deleting a vertex of degree at m
 ### Common mistake
 
 using the maximum degree instead of the degeneracy; a 5-regular planar graph would give 6 colours either way, but trees show the difference sharply.
+
+## Definition
+
+A graph is k-degenerate if every subgraph has a vertex of degree at most k.
+
+## Related concepts
+
+This lesson builds on Subgraphs and induced subgraphs and Distance and diameter and provides the foundation for Arboricity.

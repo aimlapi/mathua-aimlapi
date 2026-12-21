@@ -36,3 +36,7 @@ Solve $x^2-2x+1=0$ by the school formula versus a stable variant.
 ### Common mistake
 
 Calling an algorithm unstable because one root is inaccurate; stability is a statement about the whole computation, and the perturbation here is in the problem, not the formula.
+
+## Related concepts
+
+This lesson builds on The condition number of a problem and applies them to Stability of an algorithm.

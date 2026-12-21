@@ -45,3 +45,7 @@ Weight sharing is the definition: the same $k^2cf$ numbers are reused at every s
 ### Common mistake
 
 flattening the image before the first convolutional layer; that discards the locality the weight sharing depends on.
+
+## Related concepts
+
+This lesson builds on Forward pass and provides the foundation for Recurrent neural networks and Generative adversarial networks.

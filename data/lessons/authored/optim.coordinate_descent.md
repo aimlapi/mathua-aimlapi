@@ -37,3 +37,11 @@ If \(f\) is continuously differentiable and convex, every limit point of coordin
 ### Common mistake
 
 Assuming coordinate-wise optimality is global optimality. A point can be best along every axis and still be improved along a diagonal.
+
+## Definition
+
+Each subproblem is one-dimensional, often with a closed-form solution, so the method is cheap per step and easy to implement.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and provides the foundation for The BFGS update and Block coordinate descent.

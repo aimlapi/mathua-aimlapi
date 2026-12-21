@@ -41,3 +41,11 @@ The predictive distribution is the posterior expectation of the likelihood, by t
 ### Common mistake
 
 treating the softmax output of a standard network as a calibrated uncertainty; it reflects neither the weight uncertainty nor the noise model.
+
+## Definition
+
+The posterior is proportional to the likelihood times the prior.
+
+## Related concepts
+
+This lesson builds on Adam optimizer details and applies them to Bayesian neural networks.

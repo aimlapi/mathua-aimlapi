@@ -41,3 +41,7 @@ The 2-norm is the largest factor by which $A$ stretches a vector, which is $\sig
 ### Common mistake
 
 computing the condition number from the determinant or the entries; only the singular value ratio gives the normwise condition number.
+
+## Related concepts
+
+This lesson builds on The condition number of a matrix and applies them to Conditioning from singular values.

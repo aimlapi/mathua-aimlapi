@@ -43,3 +43,11 @@ For a single hypothesis Hoeffding gives a deviation bound of $2e^{-2m\varepsilon
 ### Common mistake
 
 applying the finite-class bound to an infinite class; the union bound is over infinitely many hypotheses and gives nothing.
+
+## Definition
+
+Probably approximately correct learning asks for a hypothesis that is close to the best in the class with high probability.
+
+## Related concepts
+
+This lesson builds on VC dimension and provides the foundation for Sample complexity of learning.

@@ -2,6 +2,8 @@
 
 The nonorientable genus counts the crosscaps needed to embed a graph, and one crosscap sometimes replaces two handles.
 
+This lesson develops The nonorientable genus in graph theory. It brings together The Euler formula, Projective plane and Comparison with orientable genus and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Euler formula
 
 On a nonorientable surface with \(k\) crosscaps, a connected embedding satisfies \(n-m+f=2-k\). The nonorientable genus is the smallest such \(k\).
@@ -41,3 +43,11 @@ Attaching a crosscap lowers the Euler characteristic by 1, so the sphere identit
 ### Common mistake
 
 Assuming the projective plane is the only nonorientable surface, or applying the orientable bound $m\\le3n-6$ to a bipartite graph.
+
+## Definition
+
+The nonorientable genus is the smallest such \(k\).
+
+## Related concepts
+
+This lesson builds on Graph genus and applies them to The nonorientable genus.

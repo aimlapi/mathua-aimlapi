@@ -2,6 +2,8 @@
 
 The quadratic sieve collects smooth values of a quadratic polynomial and combines them into a congruence of squares. It is the classical subexponential factorisation method.
 
+This lesson develops The quadratic sieve in number theory. It brings together The factor base, Relations and Linear algebra and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The factor base
 
 The algorithm chooses a smoothness bound and keeps primes for which n is a quadratic residue. Those primes form the factor base.
@@ -45,3 +47,11 @@ Factor $n=91$ with the factor base $\{2,3,5,7,13\}$.
 ### Common mistake
 
 Combining relations without tracking exponent parity, so the product is not a square and the gcd returns $n$ or 1. Each column is reduced mod 2 before the linear algebra.
+
+## Definition
+
+It is the classical subexponential factorisation method.
+
+## Related concepts
+
+This lesson builds on Pollard rho and Sieve of Eratosthenes and Brun's sieve and provides the foundation for The number field sieve.

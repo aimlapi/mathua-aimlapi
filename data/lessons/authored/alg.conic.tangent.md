@@ -51,3 +51,11 @@ Find the tangent to $x^2+y^2=25$ at $(3,4)$.
 ### Common mistake
 
 Using the point-slope form with the radius slope instead of its negative reciprocal.
+
+## Definition
+
+A tangent line touches a conic at exactly one point, and its slope is the slope of the curve there.
+
+## Related concepts
+
+This lesson builds on Classifying a conic from its equation and applies them to Tangent lines to conics.

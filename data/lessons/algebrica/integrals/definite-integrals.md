@@ -1,5 +1,6 @@
 # Definite integrals
 
+This lesson develops Definite integrals and area in calc1. It brings together Area under a function: from curve to integral, Approximating area with rectangular sums and Computing definite integrals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Area under a function: from curve to integral
 
@@ -128,7 +129,7 @@ F(3) - F(0) &= \left( \frac{3 \cdot 9}{2} - \frac{27}{3} \right) - \left( \frac{
 
 > For a systematic treatment of antiderivatives and their properties, see the page on indefinite integrals.
 
-The area of the region bounded by the graph of \( f(x) = 3x - x^2 \) and the x-axis over \( [0, 3] \) is equal to: 
+The area of the region bounded by the graph of \( f(x) = 3x - x^2 \) and the x-axis over \( [0, 3] \) is equal to:
 
 \[ \dfrac{9}{2} \]
 
@@ -206,3 +207,11 @@ The standard Riemann integral cannot handle these cases directly. The approach i
 When the limit exists and is finite, the integral converges; otherwise it diverges. These cases are treated in the dedicated page on improper integrals.
 
 > The definite integral, as developed on this page, measures signed area and provides a precise way to compute accumulated quantities. One of the most direct applications is finding the area of regions bounded by curves, a problem that reduces entirely to setting up and evaluating definite integrals of the kind studied here. This is covered in detail in the dedicated page on finding areas by integration.
+
+### Common mistake
+
+A common mistake when working with Definite integrals and area is to skip the step "Read definite integral as signed area under f" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Riemann sums and provides the foundation for Fundamental Theorem of Calculus, Properties of definite integrals, Initial value problems for antiderivatives and Symmetry and definite integrals.

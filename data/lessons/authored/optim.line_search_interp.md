@@ -45,3 +45,11 @@ which for the example gives 3. The step is accepted when it satisfies the Wolfe 
 ### Common mistake
 
 Accepting an interpolated step that satisfies decrease but not the curvature condition. A step that is too short still decreases the function, but the next iteration starts with almost the same slope and the method crawls.
+
+## Definition
+
+The interpolation is bracketed by a minimum and maximum step, so a bad fit cannot produce a wild trial.
+
+## Related concepts
+
+This lesson builds on The Armijo condition and The Wolfe conditions and applies them to Interpolation line search.

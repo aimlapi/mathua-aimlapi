@@ -2,6 +2,8 @@
 
 **Gauss-Seidel method:** like Jacobi, but each updated value is used immediately in the equations that follow, which usually converges faster.
 
+This lesson develops The Gauss-Seidel method in numerical analysis. It brings together Using fresh values at once, Worked: the second unknown and Its guarantee and its matrix form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Using fresh values at once
 
 Gauss-Seidel visits the unknowns in order and, as soon as a new value is computed, uses it in the equations that come after in the same sweep. The information therefore travels across the mesh within one sweep rather than waiting for the next. This small change of bookkeeping often roughly halves the number of iterations.
@@ -35,3 +37,7 @@ For SPD $A$ the matrix $D-L$ is invertible and $(D-L)^{-1}U$ is similar to a sym
 ### Common mistake
 
 claiming Gauss-Seidel is always faster; for some matrices the spectral radii coincide or Jacobi wins.
+
+## Related concepts
+
+This lesson builds on The Jacobi method and provides the foundation for Successive over-relaxation and Convergence of iterative methods.

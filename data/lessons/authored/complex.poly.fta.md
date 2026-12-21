@@ -2,6 +2,8 @@
 
 Every nonconstant polynomial with complex coefficients has a root, so degree n counts n roots with multiplicity.
 
+This lesson develops The fundamental theorem for complex polynomials in complex numbers. It brings together Statement, Counting roots and Multiplicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 A polynomial of degree \(n\ge1\) factors into \(n\) linear factors over the complex numbers.
@@ -45,3 +47,11 @@ Factor $p(z) = z^3 - 1$ completely and locate its roots.
 ### Common mistake
 
 Believing the theorem guarantees distinct roots. $p(z) = (z-1)^3$ has one root of multiplicity three; the theorem counts roots with multiplicity, not distinct values.
+
+## Definition
+
+The complex numbers are algebraically closed, and degree measures the full root count.
+
+## Related concepts
+
+This lesson builds on Roots of complex numbers and provides the foundation for Sums of roots, Products of roots and Roots and multiplicity.

@@ -43,3 +43,15 @@ A distance-time graph is a straight line through (0,0) and (2,120). Interpret it
 ### Common mistake
 
 The slope's units are vertical over horizontal, and reversing them gives the reciprocal rate. Reading 2/120 as the speed would say 1/60 units per time unit. Label the axes and divide the change in the vertical quantity by the change in the horizontal one.
+
+## Definition
+
+Reading a graph means connecting points to the quantities they represent: an input on the horizontal axis and its output on the vertical.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Real numbers and the number line and Plot points on the coordinate plane and applies them to Reading graphs of relationships.

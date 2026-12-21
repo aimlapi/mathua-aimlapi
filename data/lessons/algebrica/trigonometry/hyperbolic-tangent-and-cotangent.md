@@ -2,6 +2,8 @@
 
 ![Hyperbolic functions graph](/diagrams/algebrica/hyperbolic-functions.svg)
 
+This lesson develops Hyperbolic tangent and cotangent functions in trigonometry. It brings together Introduction, Fundamental hyperbolic identity for tangent and cotangent and Hyperbolic identities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The hyperbolic tangent and cotangent arise from the hyperbolic sine and cosine in exactly the same way that the circular tangent and cotangent arise from the circular sine and cosine. Given the hyperbolic sine and cosine, both introduced in relation to the right branch of the equilateral hyperbola:
@@ -165,3 +167,11 @@ Find $\tanh 0.5$ and verify the derivative formula.
 ### Counterexample
 
 Hyperbolic tangent does not have a period, and treating it as a shifted circular tangent is wrong. The circular tangent has period $\pi$, while $\tanh$ is strictly increasing with horizontal asymptotes and no repetition. A modelling step that assumed periodicity would predict oscillation where the function simply saturates.
+
+### Common mistake
+
+A common mistake when working with Hyperbolic tangent and cotangent functions is to skip the step "Divide sinh by cosh for tanh x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic sine and cosine functions and provides the foundation for Inverse hyperbolic functions, Derivatives of hyperbolic functions, The Gudermannian function and The catenary curve.

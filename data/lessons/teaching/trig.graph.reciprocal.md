@@ -39,3 +39,11 @@ Sketch $y = \csc x$ on $(0, 2\pi)$.
 ### Counterexample
 
 The reciprocal graph is not the inverse graph, and mistaking the shapes is a common error. The graph of $\csc x$ has asymptotes and repeats every $2\pi$, while the graph of $\arcsin x$ is a bounded curve on $[-1,1]$ with no asymptotes. The notation invites the confusion, but the two constructions are entirely different.
+
+### Common mistake
+
+A common mistake when working with Graphs of the reciprocal trigonometric functions is to skip the step "Invert the values" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Secant function: reciprocal properties and calculus and Cosecant function: reciprocal properties and calculus and applies them to Graphs of the reciprocal trigonometric functions.

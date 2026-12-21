@@ -1,5 +1,7 @@
 # AdaGrad optimization
 
+This lesson develops AdaGrad optimization in machine learning. It brings together Accumulating squared gradients, The first update and Later updates and diminishing steps and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Accumulating squared gradients
 
 AdaGrad adapts the learning rate to each parameter. It accumulates the squares of past gradients and divides the current gradient by the square root of that accumulator. At step t, add the square of the current gradient to the accumulator: G_t = G_{t-1} + g_t^2. A first gradient of 3 gives G_1 = 9. A second gradient of 4 gives G_2 = 9 + 16 = 25.
@@ -33,3 +35,11 @@ Dividing by $\sqrt{G_k}$ normalises each coordinate by the root-mean-square of i
 ### Common mistake
 
 using Adagrad for a long training run; the monotone decay of the step eventually stalls learning, which RMSprop and Adam fix.
+
+## Definition
+
+The first update is w_1 = w_0 - eta g_1 / sqrt(G_1).
+
+## Related concepts
+
+This lesson builds on Stochastic gradient descent and provides the foundation for RMSProp optimization.

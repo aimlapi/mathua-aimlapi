@@ -2,6 +2,8 @@
 
 **Conditional probability** is the chance of an event after the sample space has been restricted to another event.
 
+This lesson develops Conditional probability of an event in probability theory. It brings together Conditioning on an event, The conditional probability formula and Updating a sample space and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conditioning on an event
 
 For events $A$ and $B$ with $P(B)>0$, the conditional probability of $A$ given $B$ is
@@ -45,3 +47,11 @@ Two fair dice are rolled. Find the probability that the total is 8 given that th
 ### Common mistake
 
 reversing the conditioning, computing $P(B\mid A)=1/5$ instead, since five outcomes give total 8 and only one has first die 3.
+
+## Definition
+
+**Conditional probability** is the chance of an event after the sample space has been restricted to another event.
+
+## Related concepts
+
+This lesson builds on Conditional probability and provides the foundation for Naive Bayes classifiers, Causal graphs, The multiplication rule and The law of total probability.

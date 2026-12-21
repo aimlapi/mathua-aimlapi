@@ -1,3 +1,5 @@
+This lesson develops Solve multi-step inequalities in algebra. It brings together Introduction to inequalities, Geometric interpretation and Absolute value inequalities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to inequalities
 
 An inequality is a mathematical statement involving algebraic expressions for which we seek the values of the variables that make the inequality true. In general, an inequality between two algebraic expressions \( A(x) \) and \( B(x) \) is defined as the relation:
@@ -13,15 +15,15 @@ Given two real numbers \( a \) and \( b \) with \( a < b \), a bounded interval 
 
 The inequality sign determines whether the solution interval is open or closed at its boundary. A strict inequality, expressed with \( > \) or \( < \), excludes the boundary value, yielding an open interval. A non-strict inequality, expressed with \( \geq \) or \( \leq \), includes it, yielding a closed or half-open interval.
 
-Inequality| Interval  
----|---  
-\( x > a \)| \( (a, +\infty) \)  
-\( x \geq a \)| \( [a, +\infty) \)  
-\( x < a \)| \( (-\infty, a) \)  
-\( x \leq a \)| \( (-\infty, a] \)  
-\( a < x < b \)| \( (a, b) \)  
-\( a \leq x \leq b \)| \( [a, b] \)  
-  
+Inequality| Interval
+---|---
+\( x > a \)| \( (a, +\infty) \)
+\( x \geq a \)| \( [a, +\infty) \)
+\( x < a \)| \( (-\infty, a) \)
+\( x \leq a \)| \( (-\infty, a] \)
+\( a < x < b \)| \( (a, b) \)
+\( a \leq x \leq b \)| \( [a, b] \)
+
 ###### The previous table summarizes the correspondence between the inequality sign and the resulting interval notation for a single-variable linear inequality.
 
 
@@ -51,11 +53,11 @@ The solution set of a linear inequality always corresponds to a half-line on the
 
 Consider, for instance, the simple inequality \( x \geq 1 \). Its solution set is the closed half-line \( [1, +\infty) \), represented below.
 
-| \[1 \]|   
----|---|---  
-| |   
-| |   
-  
+| \[1 \]|
+---|---|---
+| |
+| |
+
 This geometric reading clarifies why the solution of a first-degree inequality is never an isolated point or a bounded interval: the linear structure of the expression \( ax - b \) ensures that its sign changes exactly once, at \( x = b/a \), dividing the real line into precisely two regions, one of which constitutes the solution.
 
 ## Example 1
@@ -136,13 +138,13 @@ Substituting the first branch into the inequality and solving yields the followi
 
 \[\begin{cases} x \geq 1 \\\\[6pt] x - 1 < 2x + 4 \end{cases} \]
 
-| \[-5\]| \[1\]|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-| | |   
-  
+| \[-5\]| \[1\]|
+---|---|---|---
+| | |
+| | |
+| | |
+| | |
+
 The second inequality reduces to \( x > -5 \). The solution of the system is the intersection of \( x \geq 1 \) and \( x > -5 \), which is \( x \geq 1 \).
 
 
@@ -150,12 +152,12 @@ Substituting the second branch into the inequality and solving yields the follow
 
 \[\begin{cases} x < 1 \\\\[6pt] -x + 1 < 2x + 4 \end{cases} \]
 
-| \( -1 \)| 1|   
----|---|---|---  
-| | |   
-| | |   
-| | |   
-  
+| \( -1 \)| 1|
+---|---|---|---
+| | |
+| | |
+| | |
+
 The second inequality reduces to \( x > -1 \). The solution of the system is the intersection of \( x < 1 \) and \( x > -1 \), which is the open interval \( (-1, 1) \).
 
 The complete solution is obtained by taking the union of the two partial solution sets. Since \( x \geq 1 \) and \( (-1, 1) \) are adjacent intervals that together cover all values greater than \( -1 \), the solution to the inequality is the following.
@@ -201,3 +203,7 @@ Dividing by a negative without flipping the sign, which reports the complement o
 ## Theorem (translating comparison phrases)
 
 "At least" means $\ge$, "at most" means $\le$, "more than" means $>$, "fewer than" means $<$, and "no more than" means $\le$. A word problem is solved by naming the unknown, writing one inequality from the phrase, then solving it.
+
+## Related concepts
+
+This lesson builds on Solve two-step inequalities and Solve multi-step equations and provides the foundation for Inequality word problems: at most, Compound inequalities, Interval notation and Quadratic inequalities.

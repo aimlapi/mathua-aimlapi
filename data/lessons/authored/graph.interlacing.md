@@ -2,6 +2,8 @@
 
 Deleting a vertex interlaces the adjacency eigenvalues, which bounds how far one deletion can move the spectrum.
 
+This lesson develops Eigenvalue interlacing in graph theory. It brings together Cauchy interlacing, Repeated deletion and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cauchy interlacing
 
 If \(H\) is obtained from \(G\) by deleting a vertex, the adjacency eigenvalues interlace: \(\lambda_1(G)\ge\lambda_1(H)\ge\lambda_2(G)\ge\cdots\). Each eigenvalue of the subgraph is trapped between two consecutive eigenvalues of the larger graph.
@@ -39,3 +41,11 @@ $A_H$ is the compression of $A_G$ to the coordinate subspace of the remaining ve
 ### Common mistake
 
 expecting a deleted eigenvalue to be an eigenvalue of the smaller graph; the eigenvalues shift and only the ordering is constrained.
+
+## Definition
+
+If \(H\) is obtained from \(G\) by deleting a vertex, the adjacency eigenvalues interlace: \(\lambda_1(G)\ge\lambda_1(H)\ge\lambda_2(G)\ge\cdots\).
+
+## Related concepts
+
+This lesson builds on Spectral radius and applies them to Eigenvalue interlacing.

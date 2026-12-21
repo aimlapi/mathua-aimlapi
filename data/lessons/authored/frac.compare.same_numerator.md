@@ -34,3 +34,11 @@ As a check, \(\frac{3}{5}=0.6\) and \(\frac{3}{8}=0.375\).
 With the same numerator, a larger denominator gives a smaller fraction. The same-denominator
 rule, where a larger numerator means a larger fraction, does not transfer: \(\frac{3}{8}<\frac{3}{5}\)
 because eighths are smaller parts than fifths, not because 8 is a larger count of parts.
+
+## Definition
+
+When two fractions share a numerator, the denominators decide which is larger.
+
+## Related concepts
+
+This lesson builds on Compare fractions: which is larger and applies them to Comparing fractions with the same numerator.

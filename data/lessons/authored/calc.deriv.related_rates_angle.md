@@ -2,6 +2,8 @@
 
 An angle of elevation changes as an object moves. The tangent ratio connects the height and the horizontal distance.
 
+This lesson develops Related rates: angle of elevation in calc1. It brings together The tangent ratio, Differentiating and The angle rate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The tangent ratio
 
 Tangent theta equals height divided by horizontal distance. The height is constant when the observer moves. The angle is a function of the distance.
@@ -49,3 +51,11 @@ The angle is shrinking at about 0.04 radians per second.
 ### Common mistake
 
 Forgetting the chain rule through \(\theta\) gives \(\sec^2\theta\) in the wrong place. Another error is to use \(\sin\theta=h/r\) with \(r\) constant: the distance to the drone grows, so \(r\) is not fixed. The sign must also match the geometry: a receding drone lowers the angle.
+
+## Definition
+
+The height is constant when the observer moves.
+
+## Related concepts
+
+This lesson builds on Related rates and Tangent definition and ratio identity and applies them to Related rates: angle of elevation.

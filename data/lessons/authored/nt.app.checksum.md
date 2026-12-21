@@ -2,6 +2,8 @@
 
 A checksum appends a digit that makes a weighted sum vanish modulo a small number. The modulus catches single-digit errors and many transpositions.
 
+This lesson develops Modular checksums in number theory. It brings together ISBN-10, ISBN-13 and The Luhn check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## ISBN-10
 
 The ten digits are weighted from ten down to one, and the total is zero modulo eleven. The final digit is chosen to satisfy that congruence.
@@ -53,3 +55,11 @@ $10\cdot0+9\cdot3+8\cdot0+7\cdot6+6\cdot4+5\cdot0+4\cdot6+3\cdot1+2\cdot5$.
 ### Common mistake
 
 Treating the checksum as a parity count of digits. It is a weighted sum mod 11, so a digit error is caught unless the weight times the difference is a multiple of 11 — which cannot happen for a single-digit change. Dropping the weights (summing digits mod 10) catches only about nine tenths of transpositions, which is exactly the Luhn failure mode.
+
+## Definition
+
+The ten digits are weighted from ten down to one, and the total is zero modulo eleven.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and provides the foundation for Reed-Solomon error correction.

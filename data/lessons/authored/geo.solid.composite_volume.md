@@ -2,6 +2,8 @@
 
 A composite solid is built from pieces whose volumes add. Overlaps must be subtracted, and the pieces may be prisms, pyramids, cylinders or spheres.
 
+This lesson develops Composite solids in geometry. It brings together Adding the pieces, Subtracting overlaps and Choosing a split and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Adding the pieces
 
 Split the solid into non-overlapping pieces, compute each volume and add them. The split is a modelling choice, not a property of the solid.
@@ -31,3 +33,19 @@ Volume is additive on disjoint pieces, and a cavity is subtracted. Splitting at 
 ## Worked example
 
 Find the volume of a cylinder of radius 3 and height 10 with a cone of the same base and height removed from the top. **Step 1.** Cylinder 90π. **Step 2.** Cone 30π. **Step 3.** Difference 60π. **Answer.** 60π cubic units. **Check.** The remaining solid is two thirds of the cylinder, consistent with the cone being one third.
+
+## Definition
+
+A composite solid is built from pieces whose volumes add.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Composite solids is to skip the step "Split the solid" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of rectangular prism and applies them to Composite solids.

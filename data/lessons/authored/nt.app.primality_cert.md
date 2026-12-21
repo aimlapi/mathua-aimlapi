@@ -2,6 +2,8 @@
 
 A primality certificate is a short proof that a number is prime. It is verified faster than the number can be tested from scratch.
 
+This lesson develops Primality certificates in number theory. It brings together Pratt certificates, Certificate size and Verification and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pratt certificates
 
 A Pratt certificate exhibits a primitive root and factors p minus one recursively. Each prime factor comes with its own certificate.
@@ -51,3 +53,11 @@ Certify $n=31$ with $F=30=2\cdot3\cdot5$ and $a=3$.
 ### Common mistake
 
 Supplying a witness $a$ only for some of the primes dividing $F$. A single missing $q$ leaves the possibility that $p-1$ gains only the other prime factors, so the conclusion $p>\sqrt n$ collapses. The other error is a partially factored $F$: Pocklington needs $F>\sqrt n$ **with** known factorisation, so an unfactored cofactor cannot simply be counted into $F$.
+
+## Definition
+
+A primality certificate is a short proof that a number is prime.
+
+## Related concepts
+
+This lesson builds on The Miller-Rabin test and provides the foundation for Pratt certificates.

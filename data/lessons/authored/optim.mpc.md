@@ -43,3 +43,11 @@ MPC solves a finite-horizon optimal control problem at each sampling instant, ap
 ### Common mistake
 
 Assuming a longer horizon always means better behaviour. A long horizon without a terminal cost can leave the tail unconstrained, and the first move may be chosen to exploit that; the guarantee needs the terminal condition, not just more steps.
+
+## Definition
+
+The horizon recedes, so the plan is always recomputed from the measured state.
+
+## Related concepts
+
+This lesson builds on The linear quadratic regulator and Active-set methods and applies them to Model predictive control.

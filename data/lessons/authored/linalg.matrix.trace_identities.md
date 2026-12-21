@@ -2,6 +2,8 @@
 
 The trace is the sum of the diagonal entries. It is linear and invariant under cyclic permutations of a product.
 
+This lesson develops Trace identities in linear algebra. It brings together Trace of a product, Trace of a square and Linearity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Trace of a product
 
 The trace of A B equals the sum over i and j of A sub i j times B sub j i. This is the sum of the diagonal entries of the product. It also equals the trace of B A.
@@ -43,3 +45,11 @@ Let $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$, $B=\begin{pmatrix}5&6\\7&8\end{pma
 ### Common mistake
 
 Concluding $AB=BA$ from equal traces, or assuming $\mathrm{tr}(ABC)=\mathrm{tr}(ACB)$ for every order; only cyclic rotations preserve the trace.
+
+## Definition
+
+The trace is the sum of the diagonal entries.
+
+## Related concepts
+
+This lesson builds on The trace as a sum of eigenvalues and applies them to Trace identities.

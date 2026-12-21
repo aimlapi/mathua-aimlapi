@@ -2,6 +2,8 @@
 
 Amicable numbers form pairs in which each number is the aliquot sum of the other. The smallest pair is 220 and 284.
 
+This lesson develops Amicable numbers in number theory. It brings together Aliquot sums, Amicable pairs and Finding the partner and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Aliquot sums
 
 The aliquot sum s of n adds the proper divisors of n. It is the first half of the amicable test. The sum can be smaller, equal or larger than n.
@@ -41,3 +43,11 @@ Verify the pair $(220,284)$.
 ### Common mistake
 
 Checking only $s(a)=b$. Amicability is symmetric by definition, so a single direction only shows $a$ maps to $b$; both must be verified, and $a=b$ is excluded because a perfect number is not an amicable partner of itself.
+
+## Definition
+
+Amicable numbers form pairs in which each number is the aliquot sum of the other.
+
+## Related concepts
+
+This lesson builds on Aliquot sums and applies them to Amicable numbers.

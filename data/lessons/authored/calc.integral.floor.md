@@ -2,6 +2,8 @@
 
 The integral of a floor function is a sum of constant pieces. Each integer interval contributes its floor value times its length.
 
+This lesson develops Integrals of floor functions in calc1. It brings together Staircase integrals, Counting jumps and The exact sum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Staircase integrals
 
 Between consecutive integers the floor is constant. The integral over an interval is the sum of the values times the subinterval lengths. The result is exact.
@@ -41,3 +43,11 @@ Compute \(\int_0^3 \lfloor t\rfloor\,dt\). The breakpoints are 0,1,2,3. On \([0,
 ### Common mistake
 
 The floor function is not continuous, but that does not prevent it from being integrable: it has only jump discontinuities at integers. A common error is to keep the value 3 on the last interval; \(\lfloor t\rfloor = 2\) on \([2,3)\). For a negative interval, \(\int_{-1}^{0}\lfloor t\rfloor\,dt = -1\), because the value there is \(-1\).
+
+## Definition
+
+The integral of a floor function is a sum of constant pieces.
+
+## Related concepts
+
+This lesson builds on Integrals of piecewise functions and Floor and ceiling functions and applies them to Integrals of floor functions.

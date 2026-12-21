@@ -45,3 +45,11 @@ An $8\times 8$ board has two opposite corners removed, leaving 62 squares. Can i
 ### Common mistake
 
 Choosing a quantity that the moves do change. An invariant must be preserved by every legal move, which is exactly what makes it useful.
+
+## Definition
+
+A loop invariant is a statement true before the loop, preserved by every iteration, and strong enough at exit to prove the postcondition.
+
+## Related concepts
+
+This lesson builds on Proof by cases and provides the foundation for Cost models and asymptotic notation and Arrays, loops and loop invariants.

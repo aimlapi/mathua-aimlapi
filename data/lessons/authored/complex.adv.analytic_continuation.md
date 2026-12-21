@@ -2,6 +2,8 @@
 
 Analytic continuation extends a power series beyond its original disk along paths that avoid singularities.
 
+This lesson develops Analytic continuation in complex numbers. It brings together Continue a power series, Find the new radius and Identify the obstruction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Continue a power series
 
 Re-expand the function around a new centre inside the old disk. The new series has its own radius. Repeating the process follows a path through the domain.
@@ -41,3 +43,11 @@ The geometric series $f(z)=\sum_{n\ge0}z^n$ converges to $1/(1-z)$ for $|z|<1$.
 ### Common mistake
 
 Uniqueness needs a connected domain and an accumulation point inside it. On the disconnected set $\{|z|<1\}\cup\{|z-5|<1\}$ the zero function and the function that is 0 on the first disc and $z-5$ on the second are both analytic and agree on the first disc but differ elsewhere, so no uniqueness holds.
+
+## Definition
+
+The radius is the distance from the new centre to the nearest singularity.
+
+## Related concepts
+
+This lesson builds on Analytic functions and Power series and radius of convergence and provides the foundation for Monodromy, Riemann surfaces and Zeta at even integers.

@@ -2,6 +2,8 @@
 
 The minimal polynomial of a matrix is the monic polynomial of least degree that annihilates it. It divides the characteristic polynomial and shares its roots.
 
+This lesson develops The minimal polynomial in linear algebra. It brings together Degree, Roots and Divisibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Degree
 
 The minimal polynomial has degree at most the size of the matrix. Equality holds exactly when the matrix is cyclic.
@@ -45,3 +47,11 @@ Let $A=\mathrm{diag}(2,2,3)$.
 ### Common mistake
 
 Assuming $m_T=\chi_T$ always; repeated eigenvalues on distinct blocks, as here, make the minimal polynomial smaller.
+
+## Definition
+
+The minimal polynomial of a matrix is the monic polynomial of least degree that annihilates it.
+
+## Related concepts
+
+This lesson builds on The Cayley-Hamilton theorem and applies them to The minimal polynomial.

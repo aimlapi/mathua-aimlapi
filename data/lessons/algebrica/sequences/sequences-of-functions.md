@@ -1,3 +1,5 @@
+This lesson develops Sequences of functions in calc3. It brings together Introduction, Pointwise convergence and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Imagine you have a list of different [functions](<../functions>), where each function in the list is linked to a number \(n = 1, 2, 3… \in \mathbb{N} \). So, for each \(n\), you get a different function, and that ordered list of functions is essentially what a [sequence](<../sequences>) of functions is. In formal terms, let \( A \subseteq \mathbb{R} \) be a non-empty subset and suppose that for each \( n \in \mathbb{N} \) we have a function \( f_n: A \rightarrow \mathbb{R} \). We then say that \( (f_n) = (f_1, f_2, f_3, \dots) \) is a **sequence of functions** on \( A. \)
@@ -157,3 +159,7 @@ Assuming that a pointwise limit of continuous functions is continuous. The
 theorem needs uniformity; $x^n$ is the standard witness that pointwise is not
 enough. A second error is checking convergence at finitely many points, which
 never detects a moving maximum.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Multivariable Fourier transform and Sturm-Liouville problems.

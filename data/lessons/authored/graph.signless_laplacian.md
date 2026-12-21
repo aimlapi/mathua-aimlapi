@@ -2,6 +2,8 @@
 
 The signless Laplacian adds the adjacency to the degree matrix, and its smallest eigenvalue detects bipartiteness.
 
+This lesson develops The signless Laplacian in graph theory. It brings together The definition, The spectrum and Comparison and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The signless Laplacian is \(Q=D+A\). It is positive semidefinite, and its row sums are the degrees, so the all-ones vector is an eigenvector with eigenvalue zero only when the graph has no edges.
@@ -41,3 +43,7 @@ The quadratic form identity shows positive semidefiniteness. A vector $x$ lies i
 ### Common mistake
 
 confusing $Q$ with $L$; the sign in front of $A$ is what turns the kernel into a bipartiteness test.
+
+## Related concepts
+
+This lesson builds on Laplacian matrix and applies them to The signless Laplacian.

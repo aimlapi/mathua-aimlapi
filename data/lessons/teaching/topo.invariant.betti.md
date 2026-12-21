@@ -47,3 +47,11 @@ Compute $b_k$ for $\mathbb{RP}^2$ with its cell decomposition $1 + 1 + 1$.
 ### Counterexample
 
 Betti numbers do not see torsion, so they cannot distinguish spaces whose homology differs only in finite summands. Over $\mathbb{Q}$ the real projective plane has $H_0 = \mathbb{Q}$, $H_1 = 0$ because $H_1(\mathbb{RP}^2;\mathbb{Z}) = \mathbb{Z}/2$ is pure torsion, and $H_2 = 0$. So its Betti numbers are $(1, 0, 0)$, exactly those of a single point, and yet the two spaces are not homotopy equivalent: $\mathbb{RP}^2$ is not contractible, as its fundamental group is $\mathbb{Z}/2$. The rational Betti numbers therefore lose both the torsion and the fundamental group, and the full integral homology is needed to recover either.
+
+### Common mistake
+
+A common mistake when working with Betti numbers is to skip the step "Count connected components for b0" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler characteristic and Cellular homology and applies them to Betti numbers.

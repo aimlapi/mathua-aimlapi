@@ -1,5 +1,6 @@
 # Operations with Complex Numbers
 
+This lesson develops Add and subtract complex numbers in complex numbers. It brings together Introduction, Sum and difference of complex numbers and Product of complex numbers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -217,3 +218,11 @@ Compute $(7 - 3i) - (2 + 5i) + (-1 + i)$.
 ## Derivation
 
 Addition is defined by $(a + bi) + (c + di) = (a + c) + (b + d)i$. Since 1 and $i$ are fixed, every coefficient comparison is a computation in $\mathbb{R}$, so the operation is commutative, associative, has identity $0 + 0i$, and every $z$ has an inverse $-z$. Identifying $a + bi$ with the pair $(a, b)$ makes addition exactly vector addition in $\mathbb{R}^2$, which is the geometric reading: complex addition is translation.
+
+### Common mistake
+
+A common mistake when working with Add and subtract complex numbers is to skip the step "Split each z into a + bi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Imaginary unit i and complex numbers and provides the foundation for Multiply complex numbers and Centroids and averages.

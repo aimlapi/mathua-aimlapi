@@ -2,6 +2,8 @@
 
 **Error bound:** the guaranteed maximum error of the trapezoid and Simpson rules, read from a derivative of the integrand and the step size.
 
+This lesson develops Error bounds for numerical integration in calc2. It brings together Where the bound comes from, Doubling the subintervals and Reading the estimate honestly and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where the bound comes from
 
 The trapezoid rule replaces the curve on each subinterval by a chord. Repeating this on every subinterval and summing the local errors is what leaves the global error, and the local error on one subinterval is governed by the second derivative of the integrand. This gives a bound equal to the maximum size of the second derivative, times the cube of the interval length, divided by twelve times the square of the number of subintervals. The bound is therefore smaller when the curve is straighter and when the subintervals are finer.
@@ -39,3 +41,11 @@ for some $\xi$ in the subinterval. Summing over the $n$ subintervals with $h=(b-
 $$E_T=-\frac{h^2}{12}\sum_{i=1}^n h\,f''(\xi_i)=-\frac{(b-a)h^2}{12}f''(\bar\xi)$$
 
 for some $\bar\xi$ in $[a,b]$, by the mean value property of continuous $f''$. The same argument with the cubic interpolant gives $E_S=-(b-a)h^4f''''(\bar\xi)/180$ for Simpson's rule, which is why its error carries the fourth power of the step.
+
+### Common mistake
+
+A common mistake when working with Error bounds for numerical integration is to skip the step "Replace the curve by chords" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trapezoidal rule for numerical integration and applies them to Error bounds for numerical integration.

@@ -39,3 +39,11 @@ Convert $(-2, 2\sqrt3)$ to polar form.
 ### Counterexample
 
 Polar representation is not unique, and a single angle range is a convention rather than a mathematical fact. The point $(1,0)$ is $(1,0)$, $(1,2\pi)$ and $(-1,\pi)$, and equations in polar form can have duplicate solutions for this reason. A solver that assumes uniqueness will overcount or misstate the solution set.
+
+### Common mistake
+
+A common mistake when working with Polar coordinates is to skip the step "Measure the distance from the origin" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and Unit circle: sine and cosine of standard angles and applies them to Polar coordinates.

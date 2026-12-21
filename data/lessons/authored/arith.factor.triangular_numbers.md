@@ -31,3 +31,11 @@ The fifth triangular number is \(1+2+3+4+5 = 15\), and the shortcut is \(5 \time
 ### Common mistake
 
 Multiplying the position by itself instead of by the next number, which gives squares rather than triangles.
+
+## Definition
+
+Since one of \(n\) or \(n+1\) is always even, divide the even factor by 2 before multiplying to keep the numbers small.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and applies them to Triangular numbers.

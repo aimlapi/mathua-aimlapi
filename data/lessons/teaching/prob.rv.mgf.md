@@ -27,3 +27,7 @@ The uniqueness statement is the converse of the moment problem under the stated 
 ### Common mistake
 
 concluding that equal moments imply equal distributions without a finiteness condition. Moment sequences can coincide for variables whose generating functions are infinite near zero, so the uniqueness clause is not automatic.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and provides the foundation for Characteristic functions, Probability generating functions and Chernoff bounds.

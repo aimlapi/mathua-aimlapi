@@ -2,6 +2,8 @@
 
 A preconditioner multiplies the system by an approximate inverse. A good one reduces the condition number and with it the iteration count.
 
+This lesson develops Preconditioning in optimization. It brings together The idea, Condition number and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Solving a transformed system with the same solution can be easier. The preconditioner should be cheap to apply and close to the inverse of the matrix.
@@ -41,3 +43,11 @@ Preconditioning replaces the system \(Ax=b\) by \(M^{-1}Ax=M^{-1}b\), and the co
 ### Common mistake
 
 Choosing a preconditioner that is accurate but expensive. The total cost is iterations times the preconditioner's cost, and an exact inverse is never worth it.
+
+## Definition
+
+A strong preconditioner that is expensive can lose to a weak cheap one.
+
+## Related concepts
+
+This lesson builds on Matrix-free methods and applies them to Preconditioning.

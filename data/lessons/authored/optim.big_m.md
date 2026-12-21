@@ -42,3 +42,11 @@ A big-M formulation encodes a logical disjunction by adding a binary variable an
 ### Common mistake
 
 Choosing a round number for \(M\) without checking it against the variable bounds. Too small makes the formulation exclude feasible points; too large weakens the relaxation and can make the model numerically unstable.
+
+## Definition
+
+The constant M must be large enough to make the constraint vacuous when the switch is off and as small as possible for the relaxation.
+
+## Related concepts
+
+This lesson builds on Integer programming and LP relaxation and provides the foundation for SOS1 constraints.

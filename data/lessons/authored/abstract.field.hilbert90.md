@@ -112,3 +112,15 @@ Solve $x\bar x = 1$ in $\mathbb{C}/\mathbb{R}$.
 ### Counterexample
 
 The theorem needs the extension to be cyclic; for a general abelian group the norm-one set is not the set of ratios by a single element. For $L = \mathbb{Q}(\sqrt2,\sqrt3)$ with group $C_2 \times C_2$, an element with norm one under both generators need not be of the form $y/\sigma(y)$ for one fixed $\sigma$, because $H^1$ of the group is larger and the statement becomes a cohomological vanishing that holds only for cyclic groups.
+
+## Definition
+
+In the cyclic case they are exactly the ratios \(x/\sigma(x)\), a statement that looks like a curiosity until it is used to parametrise Kummer extensions and to show that a cyclic norm-one equation is solvable.
+
+### Common mistake
+
+A common mistake when working with Hilbert's theorem 90 is to skip the step "Write L/K, G, the generator sigma and the norm N(x)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Galois groups of polynomials and applies them to Hilbert's theorem 90.

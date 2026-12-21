@@ -2,6 +2,8 @@
 
 The repeating part of a rational decimal is governed by the order of 10 modulo the denominator after the factors 2 and 5 are removed.
 
+This lesson develops Repeating decimal periods in number theory. It brings together The period as an order, Reducing the fraction and Removing terminating factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The period as an order
 
 For a denominator n coprime to 10, the decimal of 1 over n repeats with the smallest k such that 10 to the k is congruent to 1 modulo n. That k is the multiplicative order of 10 modulo n. The repetend then has exactly k digits.
@@ -39,3 +41,11 @@ Long division keeps a remainder $r_k$ with $10^k=aq+r_k$, so $r_k\equiv10^k\pmod
 ### Common mistake
 
 Claiming the period always equals $\varphi(q)$. For $q=13$, $\varphi(13)=12$ but $10^6\equiv1\pmod{13}$, so the period of $1/13$ is 6.
+
+## Definition
+
+The repeating part of a rational decimal is governed by the order of 10 modulo the denominator after the factors 2 and 5 are removed.
+
+## Related concepts
+
+This lesson builds on Modular inverses and applies them to Repeating decimal periods.

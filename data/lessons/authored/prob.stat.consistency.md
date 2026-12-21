@@ -2,6 +2,8 @@
 
 An estimator is consistent when it converges in probability to the parameter as the sample grows.
 
+This lesson develops Consistency in probability theory. It brings together Definition, Sufficient conditions and Failure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Consistency requires that for every positive tolerance, the probability of an error larger than that tolerance tends to zero.
@@ -66,3 +68,7 @@ P\left(|\bar X-p|\ge0.1\right)
 ### Common mistake
 
 Unbiasedness at every sample size does not imply consistency. The estimator \(\hat\theta_n=X_1\), which ignores all but the first observation, is unbiased but has variance \(\sigma^{2}\) for every \(n\), so it does not concentrate. Consistency needs the variance, or the mean squared error, to vanish.
+
+## Related concepts
+
+This lesson builds on Bias of an estimator and applies them to Consistency.

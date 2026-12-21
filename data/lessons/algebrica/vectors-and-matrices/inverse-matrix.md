@@ -1,6 +1,7 @@
 
 # Inverse Matrix
 
+This lesson develops Identity matrix and matrix inverses in linear algebra. It brings together Definition, Properties of the inverse and Computing the inverse: the cofactor method and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -256,3 +257,7 @@ Take $A=\begin{pmatrix}2&5\\1&3\end{pmatrix}$.
 ### Common mistake
 
 Using a single identity for every shape. The sizes must match, $I_m$ on the left and $I_n$ on the right.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and provides the foundation for Solving systems with matrices, LU decomposition, Injective, surjective and invertible maps and Permutation matrices.

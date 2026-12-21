@@ -61,3 +61,7 @@ Evaluate $\left(\frac{17}{61}\right)$.
 ### Common mistake
 
 Forgetting the sign $(-1)^{(p-1)(q-1)/4}$ when both primes are $3\bmod 4$; for instance $\left(\frac{3}{7}\right)=-\left(\frac{7}{3}\right)$.
+
+## Related concepts
+
+This lesson builds on Legendre symbol and applies them to Quadratic reciprocity.

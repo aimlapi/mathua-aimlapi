@@ -54,3 +54,7 @@ Map $f(z)=z^2$ and look at $z_0=i$.
 ### Common mistake
 
 The condition $f'(z_0)\ne0$ is essential, and its failure can multiply angles by an integer. At $z_0=0$ the map $f(z)=z^2$ sends the half-lines at angles 0 and $\pi$ to the same ray, so an angle of $\pi$ becomes 0 and angles are doubled rather than preserved; $z\mapsto z^n$ multiplies angles at the origin by $n$.
+
+## Related concepts
+
+This lesson builds on Analytic functions and provides the foundation for Schwarz lemma, The Riemann mapping theorem and The Schwarz-Christoffel mapping.

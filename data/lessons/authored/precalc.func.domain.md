@@ -45,3 +45,11 @@ Find the domain of $f(x) = \frac{\sqrt{x-1}}{x-3}$.
 ### Common mistake
 
 Writing $x \ge 1$ and stopping. The denominator excludes a single point inside that interval, and a domain written as one interval silently admits an undefined value.
+
+## Definition
+
+The domain of a function is the set of inputs for which its rule produces a real output.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and applies them to The domain of a function.

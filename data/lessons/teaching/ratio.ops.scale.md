@@ -375,7 +375,7 @@ Translate to a proportion. What number is $\text{75\%}$ of $90?$
 
 #### Solution
 
-If you look for the word "of", it may help you identify the base.  
+If you look for the word "of", it may help you identify the base.
 
 |  |  |
 |----|----|

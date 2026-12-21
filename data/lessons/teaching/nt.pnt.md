@@ -42,3 +42,7 @@ so $\psi(x)\sim x$ implies $\pi(x)\sim x/\log x$ by splitting the integral at $x
 ### Common mistake
 
 Using $x/\log x$ as an exact formula: it is asymptotic, and at $10^3$ it undercounts by 23 primes while $\mathrm{li}(x)$ is within 10.
+
+## Related concepts
+
+This lesson builds on Möbius function and inversion and Infinitude of primes and provides the foundation for Sieve of Eratosthenes and Brun's sieve, Riemann zeta function and The prime-counting function.

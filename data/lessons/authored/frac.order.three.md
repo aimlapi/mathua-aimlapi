@@ -39,3 +39,11 @@ Comparing numerators, \(66 < 70 < 75\).
 ### Common mistake
 
 A larger numerator does not mean a larger fraction. \(\frac{11}{15}\) has the largest numerator of the three but is the smallest fraction, because its denominator is large too. Compare on a common denominator or by cross multiplication.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Compare fractions: which is larger and applies them to Ordering three fractions.

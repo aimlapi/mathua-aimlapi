@@ -2,6 +2,8 @@
 
 Dirac's theorem turns a minimum-degree condition into a Hamiltonian cycle. Half the vertices is enough, and the bound is tight.
 
+This lesson develops Dirac's theorem in graph theory. It brings together The threshold, The edge count and Tightness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The threshold
 
 If a graph on \(n\ge 3\) vertices has minimum degree at least \(n/2\), it has a Hamiltonian cycle. The ceiling form \(\lceil n/2\rceil\) is the useful integer statement.
@@ -41,3 +43,11 @@ Take a longest cycle $C$ and suppose it misses a vertex $v$. Since $C$ is longes
 ### Common mistake
 
 applying Dirac to a bipartite graph with unequal parts; the degree condition still suffices, but the example should not be assumed Hamiltonian by part sizes.
+
+## Definition
+
+Half the vertices is enough, and the bound is tight.
+
+## Related concepts
+
+This lesson builds on Hamiltonian cycles and applies them to Dirac's theorem.

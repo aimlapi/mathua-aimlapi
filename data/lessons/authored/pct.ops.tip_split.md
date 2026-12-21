@@ -37,3 +37,11 @@ Four friends share a 96 bill with 20% tip. Find each person's payment.
 ### Common mistake
 
 Splitting first and tipping after gives a different, usually smaller, tip because the rate is then applied to each share separately and rounding compounds. Worse, rounding each share can leave the group short. Compute the total once and split that, then settle the rounding difference.
+
+## Definition
+
+A split bill divides the total after tax and tip are computed, so each person pays an equal share of the final amount.
+
+## Related concepts
+
+This lesson builds on Tax and tip calculations and applies them to Splitting a bill that includes a tip.

@@ -1,3 +1,5 @@
+This lesson develops What is a function: domain and range in algebra. It brings together What is a function, What is not a function and Codomain vs range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a function
 
 A function is a mathematical rule that connects two non-empty [subsets](<../sets/>) of the [real numbers](<../real-numbers/>), typically denoted as \( A \subseteq \mathbb{R} \) and \( B \subseteq \mathbb{R} \). A function \( f \) from \( A \) to \( B \) assigns exactly one real number in \( B \) to each real number in \( A \). This relationship is written as: \[f \colon A \to B \]
@@ -36,10 +38,10 @@ In the image, a single element of the domain, denoted by \( x_0 \), corresponds 
 
 In this case, there exist \( y_1, y_2 \in B \) with \( y_1 \ne y_2 \) such that \((x_0, y_1) \in R\) and \((x_0, y_2) \in R\) which violates the condition of uniqueness required for \( R \) to be a function. In simpler terms, imagine a situation where certain values of \(x\) are associated with corresponding values of \(y\), as shown in the following table.
 
-X| -3| 1| -3| 5| 2  
----|---|---|---|---|---  
-Y| 7| 4| 10| -2| 8  
-  
+X| -3| 1| -3| 5| 2
+---|---|---|---|---|---
+Y| 7| 4| 10| -2| 8
+
 In this case, the relation does not represent a function because for the same value \( x = -3 \), there are two different corresponding values of \( y \), namely \( y = 7 \) and \( y = 10 \). This violates the fundamental definition of a function, which requires that each element of the domain be associated with one and only one element of the codomain.
 
 
@@ -96,7 +98,7 @@ It is important to distinguish between the notion of a bounded function and the 
 
 Of course, if a function has a global maximum, then it is automatically bounded from above. Similarly, the presence of a global minimum ensures that it is bounded from below. However, the converse is not true: a function may be bounded without attaining any maxima or minima. A typical example is:
 
-\[f(x) = \sin\\!\left(\frac{1}{x}\right) \quad x \neq 0  
+\[f(x) = \sin\\!\left(\frac{1}{x}\right) \quad x \neq 0
 \]
 
 This function always stays between \(-1\) and 1, so it is indeed bounded. Nevertheless, it has neither a global maximum nor a global minimum, because as \(x\) approaches 0 the oscillations become arbitrarily rapid and the function never reaches its extreme values.
@@ -114,7 +116,7 @@ In the analysis of real-valued functions, understanding whether a function incre
 
 ## Periodic functions
 
-A function is called periodic when its values repeat after a fixed horizontal shift. More formally, if \(X \subseteq \mathbb{R}\) and \(T > 0\) is such that \(x + T \in X\) whenever \(x \in X\), a function: \[f : X \to \mathbb{R} \] is periodic with period \(T\) when \(T\) is the smallest positive number for which  
+A function is called periodic when its values repeat after a fixed horizontal shift. More formally, if \(X \subseteq \mathbb{R}\) and \(T > 0\) is such that \(x + T \in X\) whenever \(x \in X\), a function: \[f : X \to \mathbb{R} \] is periodic with period \(T\) when \(T\) is the smallest positive number for which
 \[f(x + T) = f(x) \] holds \(\forall \; x\) in the domain. As a simple illustration, the [sine](<../sine-function/>) and [cosine functions](<../cosine-function/>) are periodic: both repeat their entire pattern after an interval of length \(2\pi\).
 
 ## Classification of functions
@@ -226,19 +228,19 @@ This ensures that the result of the expression remains within the set of real nu
 
 For trigonometric functions, the following domains apply:
 
-\( y = \sin x, \quad y = \cos x \)  
+\( y = \sin x, \quad y = \cos x \)
 Domain: \( \mathbb{R} \)
 
-\( y = \tan x \)  
+\( y = \tan x \)
 Domain: \( \mathbb{R} \setminus \left\lbrace \dfrac{\pi}{2} + k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
 
-\( y = \cot x \)  
+\( y = \cot x \)
 Domain: \( \mathbb{R} \setminus \left\lbrace k\pi \right\rbrace, \quad k \in \mathbb{Z} \)
 
-\( y = \arcsin x, \quad y = \arccos x \)  
+\( y = \arcsin x, \quad y = \arccos x \)
 Domain: \( [-1, 1] \)
 
-\( y = \arctan x, \quad y = \text{arccot}\,x \)  
+\( y = \arctan x, \quad y = \text{arccot}\,x \)
 Domain: \( \mathbb{R} \)
 
 > Understanding the domain of a function is a crucial step in solving equations, inequalities, and in [analyzing functions](<../analyzing-the-graphs-of-functions/>). In most cases, identifying the domain involves recognizing a few fundamental situations, summarized below.
@@ -309,3 +311,7 @@ Let $f(x)=\sqrt{x}$ and $g(x)=\dfrac{1}{x-2}$.
 ### Common mistake
 
 Taking the union of the domains because the expression "uses both functions". The combined function is defined only where every ingredient is defined, so the domain shrinks, never grows.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Group homomorphisms, Function notation f(x), Determining the domain of a function and Even and odd functions.

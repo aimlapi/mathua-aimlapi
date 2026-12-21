@@ -2,6 +2,8 @@
 
 Perturbation methods expand a solution in a small parameter. The leading term solves a simpler problem and later terms correct it.
 
+This lesson develops Perturbation methods in differential equations. It brings together Find the leading term, Compute the first correction and Check the validity range and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Find the leading term
 
 Set the small parameter to zero and solve the reduced problem. This gives the zeroth-order approximation. It is the base around which the correction is built.
@@ -39,3 +41,11 @@ Same problem with $\varepsilon=0.1$.
 ### Common mistake
 
 Using the regular expansion on a long interval. When the correction grows like $t e^{-t}$ or the frequency shifts, one needs multiple scales or averaging; pretending the series is uniform in $t$ gives wrong asymptotics.
+
+## Definition
+
+It is the base around which the correction is built.
+
+## Related concepts
+
+This lesson builds on Bifurcations in nonlinear ODEs and provides the foundation for Regular perturbation.

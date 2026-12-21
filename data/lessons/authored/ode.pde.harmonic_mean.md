@@ -43,3 +43,11 @@ For $u(x,y)=x^2-y^2$ on the unit disc centred at the origin.
 ### Common mistake
 
 Applying the property to a function that is merely continuous, or outside the domain of harmonicity. Near a singularity, as with $\log r$ at the origin, it fails.
+
+## Definition
+
+The mean value property is equivalent to harmonicity and gives the maximum principle without any differentiability argument.
+
+## Related concepts
+
+This lesson builds on Laplace equation and Green's identities for the Laplacian and applies them to The harmonic mean value property.

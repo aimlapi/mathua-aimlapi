@@ -41,3 +41,11 @@ The Koksma-Hlawka inequality bounds the quadrature error by the variation of $f$
 ### Common mistake
 
 using a quasi-random sequence in 100 dimensions and expecting the same gain; the $(\log N)^d$ factor overwhelms the $1/N$ rate when $d$ is large.
+
+## Definition
+
+For a smooth integrand the error is about \(O((\log N)^{d}/N)\), better than \(N^{-1/2}\) when d is modest.
+
+## Related concepts
+
+This lesson builds on Monte Carlo integration and provides the foundation for Pseudorandom generators.

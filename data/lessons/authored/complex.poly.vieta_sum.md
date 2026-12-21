@@ -2,6 +2,8 @@
 
 The sum of the roots is minus the coefficient of z^{n-1} divided by the leading coefficient.
 
+This lesson develops Sums of roots in complex numbers. It brings together Quadratic case, General case and Roots of unity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quadratic case
 
 For \(az^{2}+bz+c\) the two roots sum to \(-b/a\).
@@ -46,3 +48,11 @@ For $p(z) = 2z^3 - 6z^2 + 4z - 8$, find the sum of its roots.
 ### Common mistake
 
 Dropping the leading coefficient. For $2z^3 - 6z^2 + \cdots$ the sum is 3, not 6; Vieta always divides by $a_n$ first.
+
+## Definition
+
+The sum of the roots is minus the coefficient of z^{n-1} divided by the leading coefficient.
+
+## Related concepts
+
+This lesson builds on The fundamental theorem for complex polynomials and provides the foundation for The discriminant.

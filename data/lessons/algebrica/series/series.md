@@ -1,3 +1,5 @@
+This lesson develops Series: definition and convergence in calc2. It brings together What is a series, Nature of a series and Necessary condition for convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a series
 
 The concept of a **series** is closely tied to infinite [sequences](<../sequences>) of [real numbers](<../types-of-numbers>), with the main goal of studying the behavior of their infinite sum. This involves determining whether the sum approaches a finite [limit](<../limits>) (convergence) or grows without bound (divergence). From a formal point of view, let \(\lbrace a_n \rbrace_{n \in \mathbb{N}}\) be a sequence of real numbers. We define the partial sums of the sequence as follows:
@@ -148,3 +150,7 @@ Sum $1+2+\cdots+100$ and decide whether the infinite series converges.
 ### Common mistake
 
 Concluding convergence because the terms go to zero. Here $a_k=k\to\infty$ is not even needed: even $a_k=1/k$ diverges, and vanishing terms are necessary but not sufficient.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Harmonic series, Series with positive terms, Alternating series and Leibniz criterion and Series of functions.

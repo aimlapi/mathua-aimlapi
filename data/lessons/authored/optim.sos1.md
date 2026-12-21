@@ -39,3 +39,11 @@ An SOS1 set is a set of variables of which at most one may be nonzero. It is not
 ### Common mistake
 
 Adding SOS1 to a model that still needs the constraint to hold in the LP relaxation. An SOS1 set does nothing to the LP relaxation until branching; if the relaxation matters for the bound, a big-M or convex-hull formulation is stronger.
+
+## Definition
+
+The solver enforces that at most one member of the ordered set is nonzero.
+
+## Related concepts
+
+This lesson builds on Big-M formulations and LP relaxation and applies them to SOS1 constraints.

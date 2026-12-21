@@ -44,3 +44,11 @@ On the unit sphere take $\theta$ (polar) and $\phi$ (azimuth), so $E=1$, $F=0$, 
 ### Common mistake
 
 Minimising length directly and forgetting that reparametrisation leaves it unchanged, which makes the second variation degenerate. The energy functional has a nondegenerate second variation and is the safer object.
+
+## Definition
+
+A geodesic is a curve of stationary length, and its equation follows from the Euler-Lagrange equation of the length functional.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and applies them to Geodesic equations.

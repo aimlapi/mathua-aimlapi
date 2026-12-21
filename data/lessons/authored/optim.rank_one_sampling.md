@@ -37,3 +37,11 @@ Sampling a rank-one term with probability proportional to its squared norm minim
 ### Common mistake
 
 Ignoring the scaling factor. A single sampled term must be multiplied by the number of terms to estimate the sum, and omitting the factor shrinks every step.
+
+## Definition
+
+Some objectives are sums of rank-one terms, as in matrix factorisation.
+
+## Related concepts
+
+This lesson builds on Importance sampling and applies them to Rank-one sampling.

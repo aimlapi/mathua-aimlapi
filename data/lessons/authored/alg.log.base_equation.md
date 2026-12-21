@@ -47,3 +47,11 @@ Exponentiating both sides with base $b$ is the inverse operation to $\log_b$, an
 ### Common mistake
 
 exponentiating and keeping a root with a negative argument.
+
+## Definition
+
+When the argument and the logarithm's value are known, the base is the only unknown, and solving for it is a root problem.
+
+## Related concepts
+
+This lesson builds on Logarithmic equations and applies them to Solving for a logarithm's base.

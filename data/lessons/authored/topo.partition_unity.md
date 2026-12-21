@@ -41,3 +41,15 @@ Cover $S^1$ by $U_1 = S^1 \setminus \{(0,1)\}$ and $U_2 = S^1 \setminus \{(0,-1)
 ### Counterexample
 
 Cover $\mathbb{R}$ by $U_n = (n, n+2)$, which is not locally finite: every point lies in infinitely many $U_n$. Bump functions $\psi_n$ supported in $U_n$ cannot be normalised, because $\sum_n \psi_n(x)$ is an infinite sum that diverges at every $x$. Local finiteness is the hypothesis that makes the denominator finite.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Partitions of unity is to skip the step "State the relation behind partitions of unity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Paracompact spaces and applies them to Partitions of unity.

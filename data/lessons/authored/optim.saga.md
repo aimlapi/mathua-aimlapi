@@ -39,3 +39,11 @@ SAGA converges linearly for strongly convex objectives with a step \(O(1/(L+\mu 
 ### Common mistake
 
 Letting the table drift without updates. Every sampled index must overwrite its entry, or the estimator is biased by stale gradients.
+
+## Definition
+
+The corrected direction is the new sample gradient minus the old stored entry plus the running table average.
+
+## Related concepts
+
+This lesson builds on Stochastic variance-reduced gradients and provides the foundation for The SAG estimator.

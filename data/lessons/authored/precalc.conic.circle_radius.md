@@ -1,5 +1,7 @@
 # The circle in general form
 
+This lesson develops The circle in general form in precalculus. It brings together Completing the square, Reading the radius and From the general form to the standard one and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Completing the square
 
 A circle written as \(x^2 + y^2 + Dx + Ey + F = 0\) does not show its centre or its radius, and completing the square in \(x\) and in \(y\) puts it in the form
@@ -47,3 +49,11 @@ $x^2+y^2+4x-6y-12=0$.
 ### Common mistake
 
 Taking the radius as 25 instead of 5: the standard form has $r^2$ on the right.
+
+## Definition
+
+where the centre is \((h,k)\).
+
+## Related concepts
+
+This lesson builds on Special products: difference of squares and perfect squares and provides the foundation for Completing the square for circles.

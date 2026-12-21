@@ -45,3 +45,11 @@ Find the intercepts of $y=2x-6$.
 ### Common mistake
 
 Calling the constant term the $x$-intercept; it is the $y$-intercept.
+
+## Definition
+
+An intercept is a point where the line meets an axis.
+
+## Related concepts
+
+This lesson builds on Standard form of a linear equation Ax + By = C and Slope-intercept form y = mx + b and applies them to x- and y-intercepts of a line.

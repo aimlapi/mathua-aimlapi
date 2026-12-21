@@ -1,3 +1,5 @@
+This lesson develops Derivatives of e^x and ln(x) in calc1. It brings together 3.9 Derivatives of Exponential and Logarithmic Functions, Derivative of the Exponential Function and Theorem 3.14 and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 3.9 Derivatives of Exponential and Logarithmic Functions
 
 ### Learning Objectives
@@ -288,22 +290,22 @@ Now that we can differentiate the natural logarithmic function, we can use this 
 
 Let $b > 0,b \neq 1,$ and let $g(x)$ be a differentiable function.
 
-1.  If, $y = \text{log}_{b}x,$ then  
+1.  If, $y = \text{log}_{b}x,$ then
     ``` math
     \frac{dy}{dx} = \frac{1}{x\text{ln} b}.
     ```
-    (3.32)  
-    More generally, if $h(x) = \text{log}_{b}\left( {g(x)} \right),$ then for all values of *x* for which $g(x) > 0,$  
+    (3.32)
+    More generally, if $h(x) = \text{log}_{b}\left( {g(x)} \right),$ then for all values of *x* for which $g(x) > 0,$
     ``` math
     h'(x) = \frac{g'(x)}{g(x)\text{ln} b}.
     ```
     (3.33)
-2.  If $y = b^{x},$ then  
+2.  If $y = b^{x},$ then
     ``` math
     \frac{dy}{dx} = b^{x}\text{ln} b.
     ```
-    (3.34)  
-    More generally, if $h(x) = b^{g(x)},$ then  
+    (3.34)
+    More generally, if $h(x) = b^{g(x)},$ then
     ``` math
     h'(x) = b^{g(x)}g\text{'}(x)\text{ln} b.
     ```
@@ -458,3 +460,15 @@ Use logarithmic differentiation to find the derivative of $y = x^{x}.$
 ### Checkpoint 3.55
 
 Find the derivative of $y = \left( {\text{tan} x} \right)^{\pi}.$
+
+## Definition
+
+Logarithmic functions can help rescale large quantities and are particularly helpful for rewriting complicated expressions.
+
+### Common mistake
+
+A common mistake when working with Derivatives of e^x and ln(x) is to skip the step "Contrast d/dx e^x = e^x with d/dx ln x = 1/x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain rule and Properties of logarithms and provides the foundation for Derivatives of exponential functions with general base, Logarithmic differentiation, Derivatives of hyperbolic functions and First-order linear ODEs.

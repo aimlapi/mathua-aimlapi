@@ -1,3 +1,5 @@
+This lesson develops Power functions x^a in algebra. It brings together Even natural exponents, Odd natural exponents and Negative integer exponents and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A power function is a function of the form:
@@ -264,3 +266,7 @@ For even $n$, $(-x)^n=x^n$; for odd $n$, $(-x)^n=-x^n$. The monotonicity follows
 ### Common mistake
 
 treating $x^2$ as odd because its graph looks tilted near the origin.
+
+## Related concepts
+
+This lesson builds on Evaluate a function at a given value and Evaluate simple exponents and applies them to Power functions x^a.

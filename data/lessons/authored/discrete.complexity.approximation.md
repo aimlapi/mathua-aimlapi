@@ -45,3 +45,11 @@ Take the path $1-2-3-4-5$ and find a maximal matching and cover.
 ### Common mistake
 
 Assuming every NP-hard problem admits a constant-factor approximation. Maximum clique has no constant-factor approximation unless P = NP, and set cover has only a logarithmic one; the guarantee must be proved per problem.
+
+## Definition
+
+An approximation algorithm returns a feasible solution whose value is within a proven factor of the optimum.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to Approximation algorithms.

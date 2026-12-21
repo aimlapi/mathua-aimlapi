@@ -37,3 +37,11 @@ Check a division by multiplying the result by the same power: \(42 \times 100 = 
 ### Common mistake
 
 Counting the exponent as the number of zeros to add, which fails as soon as a decimal is involved.
+
+## Definition
+
+Each power of ten moves the decimal point one place, so multiplying and dividing by ten is a movement, not a calculation.
+
+## Related concepts
+
+This lesson builds on Thousands place value and Times tables 1 to 12 and provides the foundation for Estimate products by rounding, Multiplying by powers of ten, Convert metric units and Decimal place value.

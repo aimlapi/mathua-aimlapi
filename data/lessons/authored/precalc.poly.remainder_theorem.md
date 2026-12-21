@@ -1,5 +1,7 @@
 # The remainder and factor theorems
 
+This lesson develops The remainder and factor theorems in precalculus. It brings together The remainder theorem, Why it works and Finding zeros and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The remainder theorem
 
 Dividing a polynomial \(p(x)\) by \(x - c\) leaves a remainder, and the remainder theorem says that remainder is exactly \(p(c)\). The division is exact when \(p(c) = 0\), which is the factor theorem: \(x - c\) is a factor precisely when \(c\) is a zero.
@@ -41,3 +43,11 @@ Substituting $x = c$ kills the first term, leaving $p(c) = 0\cdot q(c) + r = r$.
 ### Common mistake
 
 Reading the last entry of the synthetic row as $q(c)$ rather than the remainder, or dividing by $x+2$ and substituting $x=2$. Dividing by $x-c$ always means substituting the root $c$, and dividing by $x+2$ means $c=-2$.
+
+## Definition
+
+Dividing a polynomial \(p(x)\) by \(x - c\) leaves a remainder, and the remainder theorem says that remainder is exactly \(p(c)\).
+
+## Related concepts
+
+This lesson builds on Special products: difference of squares and perfect squares and provides the foundation for The rational-root theorem, The multiplicity of a zero and The conjugate-root theorem.

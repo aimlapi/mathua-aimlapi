@@ -2,6 +2,8 @@
 
 **Multiplication rule:** For events with $P(A)$ positive, $P(A \cap B) = P(A) \cdot P(B \mid A)$.
 
+This lesson develops The multiplication rule in probability theory. It brings together Conditioning step by step, Worked: drawing without replacement and The chain rule and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conditioning step by step
 
 The conditional probability $P(B \mid A)$ rescales the probability of $B$ by restricting attention to the outcomes in $A$. Multiplying back by $P(A)$ restores the correct scale and returns the joint probability. This is the definition of conditional probability read in reverse, and it is the first step of every chain-rule calculation on a tree of events.
@@ -41,3 +43,7 @@ An urn holds 3 red and 2 blue balls. Draw three without replacement; find the pr
 ### Common mistake
 
 using $2/5$ for the third draw. The denominator shrinks after each draw, and keeping it fixed describes sampling with replacement.
+
+## Related concepts
+
+This lesson builds on Conditional probability of an event and applies them to The multiplication rule.

@@ -1,3 +1,5 @@
+This lesson develops Sample space: list all possible outcomes in statistics. It brings together Sample spaces and events, Worked example and Derivation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sample spaces and events
 
 A sample space is the set of every outcome an experiment can produce, listed once and in a form that makes the outcomes comparable. An event is a subset of that space, and its probability comes from the outcomes it contains. The listing decides the answer: if two outcomes are merged into one entry, the entries are no longer equally likely, and dividing by their total is wrong. For an experiment with stages, the sample space is the set of ordered tuples, one coordinate per stage, and its size is the product of the stage sizes. That product describes the shape of the space; it does not by itself claim that the stages are independent.
@@ -28,3 +30,15 @@ The product rule for sizes is the multiplication principle again. Independence o
 2. A bag holds one red and two blue counters. Two are drawn without replacement. List the ordered outcomes.
 
 Answers: (1) $\{HH, HT, TH, TT\}$, so $2/4 = 1/2$. (2) $RB$, $BR$ and $BB$ in each order that the colours allow, with $RR$ impossible.
+
+## Definition
+
+A sample space is the set of every outcome an experiment can produce, listed once and in a form that makes the outcomes comparable.
+
+### Common mistake
+
+A common mistake when working with Sample space: list all possible outcomes is to skip the step "List every outcome exactly once" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Find the range of a data set and provides the foundation for Probability axioms.

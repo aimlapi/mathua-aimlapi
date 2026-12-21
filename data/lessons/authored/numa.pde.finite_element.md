@@ -2,6 +2,8 @@
 
 The finite element method approximates the solution by piecewise polynomials on a mesh. It enforces the weak form element by element, which suits irregular geometry.
 
+This lesson develops Finite elements in numerical analysis. It brings together Weak form, Basis functions and Assembly and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Weak form
 
 Multiplying by a test function and integrating by parts lowers the derivative order. Boundary conditions enter the integral rather than the approximation space.
@@ -43,3 +45,11 @@ Multiply the equation by a test function, integrate by parts, and substitute the
 ### Common mistake
 
 lumping the mass matrix and then using the consistent one for the load; the two must match or the scheme loses its accuracy.
+
+## Definition
+
+Element matrices are added into the global matrix at shared nodes.
+
+## Related concepts
+
+This lesson builds on Gaussian quadrature and provides the foundation for The stiffness matrix and Mesh refinement.

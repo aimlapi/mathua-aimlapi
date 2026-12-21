@@ -2,6 +2,8 @@
 
 **Pythagorean variants:** the three identities that relate each trigonometric function to its cofunction pair, obtained by dividing the basic identity by a square.
 
+This lesson develops Variants of the Pythagorean identity in trigonometry. It brings together The three forms, Choosing a form and Domain caveats and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The three forms
 
 Dividing the basic identity that the sine square plus the cosine square is one by the cosine square gives the tangent square plus one equals the secant square. Dividing by the sine square gives one plus the cotangent square equals the cosecant square. Subtracting the tangent square from both sides of the first gives the secant square minus the tangent square equals one, which is the same identity rearranged for use in the other direction.
@@ -39,3 +41,11 @@ Given $\sec\theta = 5/3$ with $\theta$ in quadrant I, find $\tan\theta$.
 ### Counterexample
 
 The tangent variant does not hold where the cosine vanishes, and applying it at $\pi/2$ produces an undefined secant. There $\tan$ and $\sec$ both fail to exist, so the equation is meaningless rather than true or false. Domain restrictions travel with an identity, and ignoring them turns a true statement into an error at the excluded points.
+
+### Common mistake
+
+A common mistake when working with Variants of the Pythagorean identity is to skip the step "Divide the basic identity by a square" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean identity sin²θ + cos²θ = 1 and Secant function: reciprocal properties and calculus and applies them to Variants of the Pythagorean identity.

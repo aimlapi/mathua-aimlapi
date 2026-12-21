@@ -51,3 +51,7 @@ Solve $y=1+\int_0^xy(s)ds$.
 ### Common mistake
 
 Differentiating without the boundary term $K(x,x)y(x)$, which happens exactly when the kernel depends on $x$ and changes the equation's order.
+
+## Related concepts
+
+This lesson builds on Green's functions and provides the foundation for Fredholm integral equations.

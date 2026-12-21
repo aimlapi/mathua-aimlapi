@@ -41,3 +41,11 @@ The matrix $A$ is $h^{-2}$ times the discrete Laplacian, whose eigenvalues are $
 ### Common mistake
 
 handing the semi-discrete system to an explicit solver and concluding the model is wrong; the stiffness comes from the spatial discretisation, not the physics.
+
+## Definition
+
+Diffusion discretisation produces eigenvalues spread over a wide range, so the system is stiff.
+
+## Related concepts
+
+This lesson builds on Finite differences for numerical derivatives and applies them to The method of lines.

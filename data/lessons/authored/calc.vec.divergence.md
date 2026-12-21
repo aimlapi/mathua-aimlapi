@@ -1,5 +1,7 @@
 # Divergence
 
+This lesson develops Divergence in calc3. It brings together The diagonal partials, Sources and sinks and Divergence versus curl and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The diagonal partials
 
 The divergence of a field \((P, Q)\) is
@@ -80,3 +82,11 @@ Let $F(x,y,z)=(x^2,\;xy,\;z)$ and $p=(2,1,3)$.
 ### Common mistake
 
 Reading divergence as a vector. It is a scalar; the gradient is the vector.
+
+## Definition
+
+The divergence of a field \((P, Q)\) is.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and provides the foundation for The divergence theorem, Helmholtz decomposition and The Laplacian.

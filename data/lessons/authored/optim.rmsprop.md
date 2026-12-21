@@ -2,6 +2,8 @@
 
 RMSProp divides the gradient by a decaying root-mean-square of recent gradients. It fixes Adagrad's shrinking step on long runs.
 
+This lesson develops RMSProp in optimization. It brings together The denominator, The decay and Comparison with Adagrad and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The denominator
 
 A decayed average of squared gradients is updated at every step. Its square root, plus a small constant, divides the gradient, so coordinates with consistently large gradients receive smaller moves.
@@ -41,3 +43,11 @@ The denominator is an exponentially weighted root-mean-square of past gradients.
 ### Common mistake
 
 Leaving the decay at a very small value. The denominator then jumps with each gradient and the steps oscillate instead of settling.
+
+## Definition
+
+A decayed average of squared gradients is updated at every step.
+
+## Related concepts
+
+This lesson builds on The Adadelta method and applies them to RMSProp.

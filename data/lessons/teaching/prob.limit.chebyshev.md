@@ -2,6 +2,8 @@
 
 **Chebyshev's inequality:** For a variable with mean $\mu$ and standard deviation $\sigma$, $P(|X - \mu| \ge k\sigma) \le 1/k^2$ for every positive $k$.
 
+This lesson develops Chebyshev's inequality in probability theory. It brings together A bound from the variance, Worked: two standard deviations and Toward the law of large numbers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A bound from the variance
 
 Apply Markov's inequality to the nonnegative variable $(X - \mu)^2$. Its mean is the variance $\sigma^2$, so the probability that it reaches $k^2\sigma^2$ is at most $\sigma^2/(k^2\sigma^2) = 1/k^2$. That event is exactly the event $|X - \mu| \ge k\sigma$, which gives the stated bound. Adding the second moment to the toolkit sharpens what the mean alone could say.
@@ -37,3 +39,7 @@ The second form follows by setting \(\varepsilon=k\sigma\), so \(k^2=\varepsilon
 ### Common mistake
 
 Chebyshev's bound is valid but usually loose. For \(k=1\) it only says that a probability is at most one, and for a normal variable the true value is about 0.317. It is used because it needs only the variance, not because it is sharp. Reporting the bound as though it were the probability overstates the tail.
+
+## Related concepts
+
+This lesson builds on Variance by the second moment and provides the foundation for The central limit theorem and The weak law of large numbers.

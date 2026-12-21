@@ -2,6 +2,8 @@
 
 Egorov's theorem turns almost everywhere convergence into uniform convergence after a small set is discarded. It requires a finite measure space.
 
+This lesson develops Egorov's theorem in real analysis. It brings together Almost uniform convergence, The exceptional set and Finite measure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Almost uniform convergence
 
 On a finite measure space, if \(f_n \to f\) almost everywhere then for every \(\varepsilon > 0\) there is a measurable set \(A\) with \(\mu(A) < \varepsilon\) such that \(f_n \to f\) uniformly on the complement. The convergence is called almost uniform.
@@ -41,3 +43,15 @@ Apply Egorov to $f_n = x^n$ on $[0,1]$.
 ### Counterexample
 
 Finiteness of the measure is essential. On $\mathbb{R}$ take $f_n = \mathbf{1}_{[n, n+1]}$, which converges to 0 pointwise, but the set where $f_n \ne 0$ has measure 1 for every $n$, so no set of finite measure can remove all of them. The proof fails at the first step, where the decreasing sequence $E_{k,j}$ has infinite measure and continuity from above no longer applies.
+
+## Definition
+
+Egorov's theorem turns almost everywhere convergence into uniform convergence after a small set is discarded.
+
+### Common mistake
+
+A common mistake when working with Egorov's theorem is to skip the step "Remove a small exceptional set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergence in measure and applies them to Egorov's theorem.

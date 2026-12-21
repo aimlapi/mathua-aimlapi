@@ -35,3 +35,7 @@ Elimination with row exchanges performs the operations $E_k$, each unit lower tr
 ### Common mistake
 
 storing $L$ with the multipliers negated, which computes the inverse factorisation and gives a wrong solve.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and provides the foundation for Cholesky factorization, The Thomas algorithm and Fill-in.

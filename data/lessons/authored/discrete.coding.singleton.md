@@ -39,3 +39,11 @@ Let $n=6$, $k=2$ over $\mathbb F_7$, so $q=7$ with $M=49$. The bound gives $d\le
 ### Common mistake
 
 The bound is an upper limit on $d$, so a code with $d$ far below $n-k+1$ does not violate anything; it is merely not optimal. Reading the inequality backwards, as a guarantee that $d=n-k+1$, is the error.
+
+## Definition
+
+Codes meeting it are called MDS.
+
+## Related concepts
+
+This lesson builds on Hamming codes and applies them to The Singleton bound.

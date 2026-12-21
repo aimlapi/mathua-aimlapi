@@ -27,3 +27,11 @@ Practice should be answered without a calculator first. Write the relation, subs
 ### Common mistake
 
 Splitting the wrong addend, so the pair never reaches ten and the learner counts from the start anyway.
+
+## Definition
+
+Making ten is a mental addition strategy.
+
+## Related concepts
+
+This lesson builds on Single-digit addition and applies them to Making ten.

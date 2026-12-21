@@ -37,3 +37,11 @@ Find \(\frac{2}{3}\) of \(\frac{4}{5}\).
 ### Common mistake
 
 A fraction of a fraction does not add the denominators. Half of three quarters is three eighths, not three sixths. Each quarter is split in half, so the number of parts multiplies and the denominators multiply with it.
+
+## Definition
+
+The word of between two fractions means multiplication.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to A fraction of a fraction.

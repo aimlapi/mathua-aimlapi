@@ -45,3 +45,11 @@ Choosing \(\psi\) to match the geometry of the constraint set — negative entro
 ### Common mistake
 
 Taking a Euclidean gradient step and then clipping negative coordinates. Clipping is not a projection onto the simplex, it is not the mirror step, and it distorts the direction of movement rather than reweighting it.
+
+## Definition
+
+Mirror descent measures it with a divergence chosen for the feasible set, so a probability simplex or a positive cone is handled in its own geometry.
+
+## Related concepts
+
+This lesson builds on Projected gradient descent and provides the foundation for Dual averaging.

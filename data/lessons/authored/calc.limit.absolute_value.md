@@ -2,6 +2,8 @@
 
 An absolute value changes formula at its zero. A limit there must be checked from both sides.
 
+This lesson develops Limits with absolute values in calc1. It brings together Left and right formulas, When the two-sided limit fails and Sign and direction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Left and right formulas
 
 For \(x<a\), \(|x-a|=-(x-a)\). For \(x>a\), \(|x-a|=x-a\). The quotient therefore has different constant values on the two sides.
@@ -49,3 +51,11 @@ Investigate \(\lim_{x\to 0}|x|/x\). For \(x>0\) the quotient is 1, and for \(x<0
 ### Common mistake
 
 A limit for \(|f|\) does not imply a limit for \(f\). A common error is to compute the limit of \(|f|\) and then drop the bars. The correct conclusion is only \(|f(x)|\to|L|\); the sign of \(f\) may still oscillate or jump.
+
+## Definition
+
+Each one-sided limit is easy once the absolute value is removed.
+
+## Related concepts
+
+This lesson builds on One-sided limits and provides the foundation for Derivatives of absolute value functions.

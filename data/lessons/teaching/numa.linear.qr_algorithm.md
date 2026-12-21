@@ -1,5 +1,7 @@
 # The QR Algorithm
 
+This lesson develops The QR algorithm in numerical analysis. It brings together The Basic Iteration, Shifts and Reading Eigenvalues and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Basic Iteration
 
 The QR algorithm repeatedly factors a matrix into an orthogonal factor and an upper triangular factor. It then multiplies the factors in the reverse order.
@@ -45,3 +47,11 @@ Since $A_k=Q_kR_k$, we have $A_{k+1}=R_kQ_k=Q_k^{\mathsf T}A_kQ_k$, a similarity
 ### Common mistake
 
 running the algorithm without deflation on a large matrix; the lower-right block is already converged and continuing wastes work.
+
+## Definition
+
+Each step preserves eigenvalues because the new matrix is orthogonally similar to the old one.
+
+## Related concepts
+
+This lesson builds on QR decomposition and Compute eigenvalues of a 2x2 matrix and provides the foundation for The Arnoldi iteration.

@@ -31,3 +31,19 @@ Each thin slice perpendicular to the axis is a disc of radius y and thickness dx
 ## Worked example
 
 The region under y = x from 0 to 3 is rotated about the x-axis. Find the volume. **Step 1.** V = π∫₀³ x² dx. **Step 2.** That is π·9. **Step 3.** Volume 9π. **Answer.** 9π cubic units. **Check.** The solid is a cone of radius 3 and height 3, whose volume is ⅓π·9·3 = 9π.
+
+## Definition
+
+Its volume is pi r(x) squared dx, and the solid volume is the integral.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Volumes of revolution is to skip the step "Take a thin slice" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cylinders and applies them to Volumes of revolution.

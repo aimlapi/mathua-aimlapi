@@ -2,6 +2,8 @@
 
 A hyperbolic group has a Cayley graph in which every geodesic triangle is thin. Trees are the extreme case, with thinness constant zero.
 
+This lesson develops Hyperbolic groups in topology. It brings together Trees, Hyperbolic space and Growth and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Trees
 
 Every geodesic triangle in a tree is a tripod. Each side lies in the union of the other two, so the thinness constant \(\delta\) is zero.
@@ -49,3 +51,15 @@ Show that $\mathbb{Z}$ is hyperbolic and compute the thinness of a triangle in i
 ### Counterexample
 
 $\mathbb{Z}^2$ is not hyperbolic. In the grid, take the triangle with vertices $(0,0)$, $(n,0)$ and $(0,n)$, and the geodesic from $(n,0)$ to $(0,n)$ that goes $(n,0) \to (n,1) \to \dots \to (n,n) \to (n-1,n) \to \dots \to (0,n)$, the "far corner" path. The point $(n,n)$ lies on that geodesic and has distance $n$ from both axes. Every geodesic from $(n,0)$ to $(0,n)$ stays at distance at least $n/2$ from the point $(0,0)$, and the two axis sides are the sets $\{(k,0)\}$ and $\{(0,k)\}$, whose closest points to $(n,n)$ are at distance $n$. So no constant $\delta$ bounds the thinness of these triangles as $n$ grows, and $\mathbb{Z}^2$ is not hyperbolic for any $\delta$. This matches the classification: a finitely generated group is hyperbolic exactly when it has linear Dehn function, and $\mathbb{Z}^2$ has a quadratic one.
+
+## Definition
+
+A hyperbolic group has a Cayley graph in which every geodesic triangle is thin.
+
+### Common mistake
+
+A common mistake when working with Hyperbolic groups is to skip the step "Read the thinness constant" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Growth rates of groups and provides the foundation for Group boundaries.

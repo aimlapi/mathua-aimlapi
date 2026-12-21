@@ -2,6 +2,8 @@
 
 **Epsilon-delta derivative:** the precise statement that a difference quotient tends to the derivative, which controls the difference quotient rather than the function values.
 
+This lesson develops Epsilon-delta definition of the derivative in calc1. It brings together The precise statement, What differentiability gives and One-sided and two-sided limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The precise statement
 
 The derivative of a function at a point is defined as the limit of the difference quotient, and writing that limit in epsilon-delta form controls the quotient. For every positive tolerance there must be a positive distance such that any input within that distance of the point, but not equal to it, makes the difference quotient within the tolerance of the derivative. The exclusion of the point itself is essential, because the quotient is undefined there. This is the same quantifier structure as the limit of a function, applied to the quotient rather than to the function.
@@ -49,3 +51,7 @@ Given \(\varepsilon=0.01\), the choice \(\delta=0.001\) gives \(h^2\le 0.001|h|<
 ### Common mistake
 
 The epsilon-delta condition for the derivative is strictly stronger than continuity: continuity controls \(|f(a+h)-f(a)|\), while differentiability controls the deviation from a line. The function \(|x|\) is continuous at 0 and fails the derivative condition there. Another error is to let \(\delta\) depend on \(h\); it may depend on \(\varepsilon\) and \(a\) only.
+
+## Related concepts
+
+This lesson builds on Difference quotient and applies them to Epsilon-delta definition of the derivative.

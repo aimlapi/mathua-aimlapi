@@ -1,3 +1,5 @@
+This lesson develops Trinomial equations in algebra. It brings together What are trinomial equations, Example and Practice the method and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are trinomial equations
 
 Trinomial equations are a specific type of [polynomial equation](<../polynomial-equations/>) that consist of three terms involving constants and [powers](<../powers>) of a variable.
@@ -108,3 +110,11 @@ Solve $x^4-5x^2+4=0$.
 ### Common mistake
 
 Stopping after finding $u$, which reports the values of $x^2$ rather than of $x$.
+
+## Definition
+
+Trinomial equations are a specific type of [polynomial equation](<../polynomial-equations/>) that consist of three terms involving constants and [powers](<../powers>) of a variable.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and applies them to Trinomial equations.

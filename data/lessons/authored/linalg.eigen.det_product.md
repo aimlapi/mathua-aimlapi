@@ -1,5 +1,7 @@
 # The determinant as a product of eigenvalues
 
+This lesson develops The determinant as a product of eigenvalues in linear algebra. It brings together The determinant, Why it is the product and Both invariants together and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The determinant
 
 The determinant measures the factor by which a matrix scales signed area, and it is computed from the entries by the cofactor expansion or the row-reduction rules.
@@ -43,3 +45,11 @@ For the upper triangular matrix $A=\begin{pmatrix}1&2&3\\0&2&4\\0&0&3\end{pmatri
 ### Common mistake
 
 Multiplying only the distinct eigenvalues, or expecting the determinant of a sum to be the sum of determinants.
+
+## Definition
+
+The determinant measures the factor by which a matrix scales signed area, and it is computed from the entries by the cofactor expansion or the row-reduction rules.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and Determinant of a 2x2 matrix and applies them to The determinant as a product of eigenvalues.

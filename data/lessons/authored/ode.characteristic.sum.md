@@ -1,5 +1,7 @@
 # The roots of the characteristic equation
 
+This lesson develops The roots of the characteristic equation in differential equations. It brings together From the equation to the polynomial, The coefficients as sums and products and Why the sum matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From the equation to the polynomial
 
 Replacing each derivative in a constant-coefficient equation by a power of an unknown turns the equation into a polynomial. That polynomial is the characteristic equation, and its roots decide the solutions.
@@ -43,3 +45,11 @@ Take $y''-3y'+2y=0$.
 ### Common mistake
 
 Using $a_{n-1}$ with the wrong sign. The sum of roots is $-a_{n-1}$, so a repeated root or a sign error shows up immediately in a check against the coefficient.
+
+## Definition
+
+That polynomial is the characteristic equation, and its roots decide the solutions.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and applies them to The roots of the characteristic equation.

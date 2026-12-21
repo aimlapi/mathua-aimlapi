@@ -1,5 +1,7 @@
 # The triangle inequality
 
+This lesson develops The triangle inequality in geometry. It brings together The inequality, The smallest and largest sides and Why it holds and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inequality
 
 Any two sides of a triangle together are longer than the third:
@@ -43,3 +45,19 @@ Can sides 4, 7 and 12 form a triangle?
 **Answer.** No.
 
 **Check.** Trying to build it, the circles of radii 4 and 7 about the ends of a 12-segment do not meet, since 11 < 12.
+
+## Definition
+
+Any two sides of a triangle together are longer than the third:.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The triangle inequality is to skip the step "State the triangle inequality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of triangles and applies them to The triangle inequality.

@@ -66,3 +66,11 @@ chosen \(x\). The supremum over \(x\) is what the constant controls, so a small 
 does not say that the approximation is equally accurate at the tails, where it is
 usually worse. It also requires a finite third moment, which the plain central
 limit theorem does not.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on The central limit theorem and applies them to The Berry-Esseen theorem.

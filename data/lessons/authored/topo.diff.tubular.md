@@ -43,3 +43,15 @@ Let $S = S^1 \subset \mathbb{R}^2$ be the unit circle.
 ### Counterexample
 
 The Fox–Artin wild arc in $\mathbb{R}^3$ is a homeomorphic image of $[0,1]$ whose complement is not simply connected, and it has no tubular neighbourhood: no neighbourhood of the arc is homeomorphic to a product of the arc with a disc. The theorem is stated for embedded smooth submanifolds, and a wild embedding is not one. Smoothness of the embedding, not merely injectivity of the map, is what supplies the normal bundle and the exponential map.
+
+## Definition
+
+It is the smooth analogue of a regular neighbourhood in topology.
+
+### Common mistake
+
+A common mistake when working with Tubular neighbourhoods is to skip the step "Subtract the dimensions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent bundles and applies them to Tubular neighbourhoods.

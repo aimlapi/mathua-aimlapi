@@ -35,3 +35,7 @@ Every $s$-$v$ path ends with a unique last edge $u\to v$, and deleting it gives 
 ### Common mistake
 
 summing over outgoing edges instead of incoming, which counts paths starting at $v$ rather than ending there.
+
+## Related concepts
+
+This lesson builds on Topological sort and applies them to Counting paths in a DAG.

@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 Unequal pieces do not supply a denominator. If a circle is cut into four pieces of different sizes, shading two of them does not produce $2/4$, because the pieces are not equal. The definition of a fraction requires equal parts, so a picture with unequal pieces must be redrawn or measured before it can be read as a fraction.
+
+## Definition
+
+A fraction describes parts of a whole only when the whole is divided into equal parts.
+
+## Related concepts
+
+This lesson builds on What is a fraction and provides the foundation for Fractions on the number line, Find equivalent fractions, Convert fraction to decimal and Add fractions with same denominator.

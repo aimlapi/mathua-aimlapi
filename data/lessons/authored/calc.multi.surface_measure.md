@@ -44,3 +44,11 @@ Find the area of the cone $z=\sqrt{x^2+y^2}$ above the disc $x^2+y^2\le1$.
 ### Common mistake
 
 Using $\iint_D 1\,dA=\pi$, the area of the shadow. A tilted surface has more area than its projection; the factor $\sqrt{1+g_x^2+g_y^2}$ is exactly the tilt correction.
+
+## Definition
+
+Surface measure is the area element on a parametrised surface.
+
+## Related concepts
+
+This lesson builds on The Jacobian of a linear change of variables and Parametric surface area and provides the foundation for The Hodge star operator and Christoffel symbols.

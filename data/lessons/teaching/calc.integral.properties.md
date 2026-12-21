@@ -2,6 +2,8 @@
 
 This lesson develops properties of definite integrals through three connected ideas. Work through the sections in order and check each example before moving on.
 
+This lesson develops Properties of definite integrals in calc1. It brings together Linearity of the integral, Splitting an interval and Symmetry shortcuts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Linearity of the integral
 
 The definite integral is linear in the integrand and in constant multipliers. If the integral of f is known, then the integral of c f is c times that value. If two integrals over the same interval are known, their sum is the integral of the sum.
@@ -57,3 +59,11 @@ The antiderivative \(x^3-x^2+x\) gives the same value 1 at \(x=1\).
 ### Common mistake
 
 The integral of a product is not the product of the integrals: \(\int_0^1 x\cdot x\,dx=1/3\), while \(\left(\int_0^1 x\,dx\right)^2=1/4\). Reversing the limits changes the sign, so \(\int_1^0 f=-\int_0^1 f\) rather than the same value.
+
+## Definition
+
+The definite integral is linear in the integrand and in constant multipliers.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Power rule for integration and provides the foundation for Symmetry and definite integrals, Integrals of periodic functions and Holder's inequality for integrals.

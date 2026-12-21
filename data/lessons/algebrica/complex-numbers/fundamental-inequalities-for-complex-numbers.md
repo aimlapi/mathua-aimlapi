@@ -1,5 +1,6 @@
 # Fundamental Inequalities for Complex Numbers
 
+This lesson develops Fundamental inequalities for complex numbers in complex numbers. It brings together Introduction, Inequalities involving real and imaginary parts and Triangle inequality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -236,3 +237,11 @@ Bound $\oint_{|z|=2}\frac{e^z}{z}\,dz$.
 ### Common mistake
 
 The bound needs the maximum of $|f|$ on the contour, not at a convenient point or at the centre. Using $|e^z|\le1$ because $|e^{iy}|=1$ ignores the real part and gives $M=1/2$, hence $2\pi$, which is smaller than the true value $2\pi$ — an impossible bound that reveals the error.
+
+## Definition
+
+A defining feature of the field \( \mathbb{C} \) is the absence of a total order compatible with its arithmetic operations.
+
+## Related concepts
+
+This lesson builds on Imaginary unit i and complex numbers and applies them to Fundamental inequalities for complex numbers.

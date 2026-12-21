@@ -43,3 +43,7 @@ A 100 L tank starts with 10 kg of salt; brine with 0.2 kg/L enters at 5 L/min an
 ### Common mistake
 
 Writing $Q'=r(c_{in}-Q)$ and dropping the division by $V$. The outflow removes a fraction $r/V$ of the mass per unit time, not $r$.
+
+## Related concepts
+
+This lesson builds on First-order linear ODEs and applies them to Mixing problems.

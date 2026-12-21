@@ -2,6 +2,8 @@
 
 Ore's theorem relaxes Dirac's condition from every vertex to every nonadjacent pair. A degree sum of n is enough.
 
+This lesson develops Ore's theorem in graph theory. It brings together The degree-sum condition, Ore closure and Comparing the hypotheses and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The degree-sum condition
 
 If every pair of nonadjacent vertices \(u,v\) satisfies \(d(u)+d(v)\ge n\), the graph is Hamiltonian. Adjacent pairs are exempt because the edge already joins them.
@@ -41,3 +43,11 @@ Take a longest path $v_1,\dots,v_k$ and suppose $k<n$. Then $v_1$ and $v_k$ are 
 ### Common mistake
 
 reading Ore as an equivalence; Dirac and Ore give sufficient conditions only.
+
+## Definition
+
+A degree sum of n is enough.
+
+## Related concepts
+
+This lesson builds on Hamiltonian cycles and applies them to Ore's theorem.

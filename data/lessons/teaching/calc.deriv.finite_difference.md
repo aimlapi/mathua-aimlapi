@@ -39,3 +39,7 @@ Both statements are Taylor's theorem with remainder. Expanding \(f(x+h)\) about 
 ### Common mistake
 
 First-order accuracy means halving \(h\) roughly halves the error; second-order accuracy means halving \(h\) quarters it, until rounding error from subtracting nearly equal values takes over at very small \(h\).
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and Equation of the tangent line and applies them to Finite differences.

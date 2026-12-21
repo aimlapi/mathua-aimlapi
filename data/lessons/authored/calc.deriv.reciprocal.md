@@ -54,3 +54,11 @@ A small increase of 0.01 in \(x\) lowers \(f\) by about 0.00111.
 ### Common mistake
 
 The derivative of \(1/x\) is not \(\ln x\) and not \(-1/x\). The logarithm is an antiderivative of \(1/x\), not its derivative, and the missing square is a common slip from differentiating \(x^{-1}\) as \(-x^{0}\).
+
+## Definition
+
+It is the quotient rule with a constant numerator, and it is the fastest route for negative powers.
+
+## Related concepts
+
+This lesson builds on Quotient rule and applies them to The reciprocal rule.

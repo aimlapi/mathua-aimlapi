@@ -2,6 +2,8 @@
 
 Semicontinuity relaxes continuity to one side. An upper semicontinuous function can jump down but not up.
 
+This lesson develops Semicontinuity in real analysis. It brings together Upper and lower, Extreme values and Level sets and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Upper and lower
 
 A function is upper semicontinuous at \(x\) when \(\limsup_{y \to x} f(y) \le f(x)\). The indicator of \(\{0\}\) is upper semicontinuous, since it equals 1 at the origin and 0 elsewhere. Lower semicontinuity reverses the inequality. The indicator of an open set is lower semicontinuous, because its set of ones is open.
@@ -41,3 +43,15 @@ Check that the indicator of a closed set is upper semicontinuous.
 ### Counterexample
 
 Upper semicontinuity is not continuity. The indicator of $[0,1]$ is upper semicontinuous and discontinuous at both endpoints, since values jump down as one leaves the set. The one-sided inequality permits downward jumps, and only a matching lower semicontinuity would rule them out.
+
+## Definition
+
+A function is upper semicontinuous at \(x\) when \(\limsup_{y \to x} f(y) \le f(x)\).
+
+### Common mistake
+
+A common mistake when working with Semicontinuity is to skip the step "Define lower semicontinuity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and its algebra and applies them to Semicontinuity.

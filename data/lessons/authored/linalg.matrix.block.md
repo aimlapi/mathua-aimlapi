@@ -2,6 +2,8 @@
 
 A block matrix treats smaller matrices as entries. Block multiplication and block determinants follow the usual rules when the block sizes match.
 
+This lesson develops Block matrices in linear algebra. It brings together Block-diagonal determinant, Trace and Block multiplication and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Block-diagonal determinant
 
 A block-diagonal matrix has square blocks on the diagonal and zeros elsewhere. Its determinant is the product of the block determinants. This rule turns a large determinant into smaller ones.
@@ -43,3 +45,11 @@ Multiply $A=\operatorname{diag}(A_1,A_2)$ with $A_1=\begin{pmatrix}1&2\\3&4\end{
 ### Common mistake
 
 Splitting $A$ and $B$ at incompatible indices, which makes the block sum meaningless even though the full product exists.
+
+## Definition
+
+Its determinant is the product of the block determinants.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and provides the foundation for Schur complements.

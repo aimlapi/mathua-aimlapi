@@ -1,5 +1,7 @@
 # The phase shift of a sinusoid
 
+This lesson develops Phase shift in trigonometry. It brings together What the constant moves, Dividing by the coefficient and The sign of the shift and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Moving a wave sideways
 
 The coefficient on \(x\) sets how fast a wave repeats and the constant inside sets where it starts:
@@ -54,3 +56,15 @@ Find the phase shift of $y = \sin(3x - \pi/4)$.
 ### Counterexample
 
 The phase shift is not the constant term, and using $\pi/4$ instead of $\pi/12$ displaces the graph by three times too much. The constant is in the argument's scale, so it must be divided by $B$. This error is common when the coefficient is not 1, and it changes every feature's position.
+
+## Definition
+
+That slide is the phase shift, and it is measured in the same units as \(x\) rather than as a length along the graph.
+
+### Common mistake
+
+A common mistake when working with Phase shift is to skip the step "Separate the coefficient's job from the constant's" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Amplitude, period, and phase shift and provides the foundation for Phasors and phase angle.

@@ -1,5 +1,7 @@
 # Rotated Conic Sections
 
+This lesson develops Rotated conic sections in precalculus. It brings together When axes are tilted, The discriminant and Finding the angle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## When axes are tilted
 
 A rotated conic contains an xy term.
@@ -49,3 +51,11 @@ Rotate $xy=1$.
 ### Common mistake
 
 Rotating by $2\theta$ instead of $\theta$: the formula names the double angle, so $\tan2\theta=1$ means $\theta=\pi/8$ only when $A-C\neq0$ and $B=1$; here $2\theta=\pi/2$.
+
+## Definition
+
+The shape is the same as an unrotated conic.
+
+## Related concepts
+
+This lesson builds on Classifying a general conic and The double-angle formula and applies them to Rotated conic sections.

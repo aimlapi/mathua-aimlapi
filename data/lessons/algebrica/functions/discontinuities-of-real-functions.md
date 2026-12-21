@@ -1,5 +1,7 @@
 # Discontinuities of Real Functions
 
+This lesson develops Types of discontinuities in calc1. It brings together Introduction, Recall of continuity and Removable discontinuity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Continuity is a property of a [function](<../functions/>) in which small variations in the input result in correspondingly small variations in the output within the neighbourhood of a given point. If this local stability does not hold, the function is considered discontinuous. Discontinuities are typically classified into three distinct types:
@@ -162,3 +164,11 @@ The classification is a case split on the pair \((L^-,L^+)\). When both exist an
 ### Common mistake
 
 A point outside the domain is not automatically a discontinuity. The function \(f(x)=\sqrt{x}\) is continuous at every point of \([0,\infty)\), and the absence of values for \(x<0\) is a domain restriction, not a discontinuity at 0. Conversely, a hole in a graph is removable only when the two-sided limit exists; calling every hole "removable" ignores jumps and oscillations.
+
+## Definition
+
+Continuity is a property of a [function](<../functions/>) in which small variations in the input result in correspondingly small variations in the output within the neighbourhood of a given point.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and provides the foundation for Oscillation of a function, Removable discontinuities and continuous extensions and Classification of discontinuities.

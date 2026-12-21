@@ -1,5 +1,7 @@
 # The slope of a polar curve
 
+This lesson develops The slope of a polar curve in calc3. It brings together The derivative in polar form, Where it simplifies and Checking against the geometry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The derivative in polar form
 
 A polar curve has \(x = r\cos\theta\) and \(y = r\sin\theta\) with \(r\) a function of the angle, so it is a parametrised curve in disguise. Differentiating both and dividing gives
@@ -55,3 +57,11 @@ Find the slope of the cardioid $r=1+\cos\theta$ at $\theta=\pi/2$.
 ### Common mistake
 
 Differentiating $y=r\sin\theta$ while treating $r$ as constant. Because $r$ depends on $\theta$, both terms of the product rule appear; dropping $r'\sin\theta$ gives the slope of a circle of the same instantaneous radius, not of the curve.
+
+## Definition
+
+A polar curve has \(x = r\cos\theta\) and \(y = r\sin\theta\) with \(r\) a function of the angle, so it is a parametrised curve in disguise.
+
+## Related concepts
+
+This lesson builds on The derivative of a parametrised curve and Polar coordinates: conversion between polar and rectangular and provides the foundation for Arc length in polar coordinates.

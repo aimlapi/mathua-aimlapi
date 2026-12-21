@@ -54,3 +54,11 @@ Show every group of order 15 is cyclic.
 ### Counterexample
 
 The congruence alone is not enough without the divisibility, and both conditions are needed. For $|G| = 12$ we have $n_2 \equiv 1 \pmod 2$, which merely says $n_2$ is odd, and $n_2 \mid 3$, so $n_2 \in \{1, 3\}$; both occur, since $A_4$ has three Sylow 2-subgroups and $C_{12}$ has one. Sylow's theorem constrains the count without determining it.
+
+### Common mistake
+
+A common mistake when working with Sylow theorems is to skip the step "Read the Sylow order as 4" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group actions and orbit-stabilizer and Lagrange's theorem and provides the foundation for Galois correspondence, Nilpotent and solvable groups, p-groups and Hall subgroups.

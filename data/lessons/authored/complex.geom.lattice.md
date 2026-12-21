@@ -2,6 +2,8 @@
 
 The Gaussian integers form the square lattice, so counting lattice points is counting Gaussian integers in a region.
 
+This lesson develops The Gaussian lattice in complex numbers. It brings together Lattice points, Distances and Areas and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Lattice points
 
 An \(n\times n\) square of unit cells with corners on the lattice contains \(n^{2}\) cells and \((n+1)^{2}\) lattice points.
@@ -45,3 +47,11 @@ Count the lattice points with $N(z)\le 2$.
 ### Common mistake
 
 Counting the four diagonal points with norm 2 as norm 1. The norm of $1+i$ is 2, not $\sqrt2$, because the norm is $a^{2}+b^{2}$ and not $\lvert a+b\rvert$.
+
+## Definition
+
+The Gaussian integers form the square lattice, so counting lattice points is counting Gaussian integers in a region.
+
+## Related concepts
+
+This lesson builds on Imaginary unit i and complex numbers and applies them to The Gaussian lattice.

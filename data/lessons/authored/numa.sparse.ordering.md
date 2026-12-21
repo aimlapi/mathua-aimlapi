@@ -2,6 +2,8 @@
 
 A fill-reducing ordering permutes rows and columns before factorisation so elimination creates fewer new nonzeros. The permutation changes the cost and never the solution.
 
+This lesson develops Fill-reducing orderings in numerical analysis. It brings together Local heuristics, Nested dissection and Trade-offs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Local heuristics
 
 Minimum degree eliminates the vertex of smallest degree first. Reverse Cuthill-McKee instead reduces bandwidth, which helps banded solvers.
@@ -41,3 +43,11 @@ The graph model makes both statements precise. Fill equals the number of edges a
 ### Common mistake
 
 using RCM when a general sparse factorisation will follow; the bandwidth is not the quantity that controls fill there.
+
+## Definition
+
+Finding the optimal order is NP-hard, so every practical method is a heuristic.
+
+## Related concepts
+
+This lesson builds on Fill-in and applies them to Fill-reducing orderings.

@@ -60,19 +60,19 @@ Add Two Negative Numbers
 If you needed to add $-18$ and $-7$, note that both are negative. Maybe you have this expression in front of you:
 
 $$
- -18+-7 
+ -18+-7
 $$
 
 That "plus minus" is awkward, and in this book you are more likely to see this expression:
 
 $$
- -18+(-7) 
+ -18+(-7)
 $$
 
 with extra parentheses. Since *both* terms are *negative*, we can add 18 and 7 to get 25 but realize that our final result should be negative. So our result is $-25$:
 
 $$
- -18+(-7)=-25 
+ -18+(-7)=-25
 $$
 
 This approach works because adding numbers is like having two people tugging on a rope, with strength indicated by each number. In  the example  we have two people pulling to the left, one with strength 18 and the other with strength 7. Their forces combine to pull *left* with strength 25, giving us our total of $-25$, as illustrated in  the figure .
@@ -243,13 +243,13 @@ Any number multiplied by 0 is 0.
 Negative numbers can arise as the *base* of a power. An exponent is shorthand for how many times to multiply the base together. For example, $(-2)^5$ means
 
 $$
- \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instances}} 
+ \overbrace{(-2)\cdot(-2)\cdot(-2)\cdot(-2)\cdot(-2)}^{5\text{ instances}}
 $$
 
 Will the result here be positive or negative? Since we can view $(-2)^5$ as repeated multiplication, and since multiplying two negatives gives a positive result, this expression can be thought of this way:
 
 $$
- \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positive}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positive}}}_{\text{positive}}\cdot(-2) 
+ \underbrace{\underbrace{(-2)\cdot(-2)}_{\text{positive}}\cdot\underbrace{(-2)\cdot(-2)}_{\text{positive}}}_{\text{positive}}\cdot(-2)
 $$
 
 and that last unmatched negative number will be responsible for making the final product negative.
@@ -259,7 +259,7 @@ More generally, if the base of a power is negative, then whether or not the resu
 Once you understand whether the result is positive or negative, for a moment you may forget about signs. Returning to the example, you could calculate that $2^5=32$, and then since we separately know that $(-2)^5$ should be negative, you can conclude:
 
 $$
- (-2)^5=-32 
+ (-2)^5=-32
 $$
 
 **Warning**
@@ -306,3 +306,11 @@ Be careful: here we are raising *positive*5 to the second power to get 25 and *t
 ### Common mistake: treating a product of two negatives as negative
 
 Minus three times minus four is positive twelve, because multiplying by a negative reverses direction twice. Only an odd number of negative factors leaves the result negative. Count the negative signs before deciding the sign of the answer.
+
+## Definition
+
+Multiplication and division with signed numbers follow one rule about pairs of signs, and the rule is a consequence of repeated addition rather than a convention.
+
+## Related concepts
+
+This lesson builds on Add and subtract negative numbers and Multiply two-digit numbers and provides the foundation for Powers with negative bases, Arithmetic with negative fractions, Modular arithmetic and Order of operations with negatives.

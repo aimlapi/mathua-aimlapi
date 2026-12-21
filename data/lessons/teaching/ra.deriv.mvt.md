@@ -39,3 +39,11 @@ Find the point guaranteed by the theorem for $f(x) = x^3$ on $[0,2]$.
 ### Counterexample
 
 Continuity at the endpoints is required, not just differentiability inside. Let $f(x) = x$ on $[0,1)$ and $f(1) = 0$. Then $f$ is differentiable on $(0,1)$ with $f' = 1$, while the secant slope is $-1$, so no interior point satisfies the conclusion. The function jumps at the endpoint, and the mean value theorem needs the closed-interval continuity to pin the values.
+
+### Common mistake
+
+A common mistake when working with The mean value theorem is to skip the step "Require continuity on the closed interval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Mean value theorem (Lagrange) and provides the foundation for Darboux's theorem, Functions of bounded variation, Rolle's theorem in one variable and Convex functions.

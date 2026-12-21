@@ -1,5 +1,7 @@
 # Solvability by radicals
 
+This lesson develops Solvability by radicals in abstract algebra. It brings together Radical Expressions, The Quintic and Degree Is Not the Whole Story and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Radical Expressions
 
 A polynomial is solvable by radicals when its roots can be built from the coefficients using field operations and root extraction.
@@ -51,3 +53,15 @@ Show that a general quartic is solvable by radicals.
 ### Counterexample
 
 The quintic is not solvable by radicals, and the obstruction is simplicity of $A_5$. A general quintic has Galois group $S_5$, whose composition factor $A_5$ is simple nonabelian, so no tower of abelian extensions can reach the splitting field. Specific quintics such as $x^5 - x - 1$ exhibit this, and their roots cannot be expressed using radicals alone.
+
+## Definition
+
+A polynomial is solvable by radicals when its roots can be built from the coefficients using field operations and root extraction.
+
+### Common mistake
+
+A common mistake when working with Solvability by radicals is to skip the step "A polynomial is solvable by radicals when its roots can be built from the coefficients using field operations and root extraction" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Solvable groups and composition series and Galois groups of polynomials and applies them to Solvability by radicals.

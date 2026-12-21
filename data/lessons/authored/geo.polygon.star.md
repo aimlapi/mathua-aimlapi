@@ -2,6 +2,8 @@
 
 A star polygon connects every \(k\)-th vertex of a regular \(n\)-gon. When \(k\) and \(n\) share a factor, the figure splits into several cycles.
 
+This lesson develops Star polygons in geometry. It brings together The step, The cycles and The turning angle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The step
 
 The notation \(\{n/k\}\) records \(n\) vertices joined in steps of \(k\). The step is taken modulo \(n\).
@@ -31,3 +33,15 @@ Stepping by k around n vertices returns to the start after n/gcd(n,k) steps. The
 ## Worked example
 
 Does {6/2} form a star polygon? **Step 1.** gcd(6,2) = 2. **Step 2.** The step returns to the start after 3 vertices. **Step 3.** It traces two triangles. **Answer.** No, it is a compound of two triangles. **Check.** {5/2} closes, since gcd(5,2) = 1, and gives the pentagram.
+
+## Definition
+
+The step is taken modulo \(n\).
+
+### Common mistake
+
+A common mistake when working with Star polygons is to skip the step "Read the notation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The interior-angle sum of a polygon and applies them to Star polygons.

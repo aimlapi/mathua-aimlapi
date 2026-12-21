@@ -1,5 +1,7 @@
 # Even and Odd Trigonometric Identities
 
+This lesson develops Even and odd trigonometric identities in trigonometry. It brings together Even Functions, Odd Functions and Using the Identities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Even Functions
 
 Cosine and secant are even: cos(-x) = cos(x) and sec(-x) = sec(x). Their graphs are symmetric about the vertical axis.
@@ -49,3 +51,15 @@ Evaluate $\sin(-5\pi/6)$, $\cos(-5\pi/6)$ and $\tan(-5\pi/6)$.
 ### Counterexample
 
 Parity is not shared by all functions, and applying an even rule to sine gives wrong signs. $\sin(-x) = \sin x$ would make sine even, yet at $x = \pi/2$ the values are $-1$ and 1. Only cosine and secant are even, and the mixed list is a frequent source of sign errors in symmetric integrals.
+
+## Definition
+
+Cosine and secant are even: cos(-x) = cos(x) and sec(-x) = sec(x).
+
+### Common mistake
+
+A common mistake when working with Even and odd trigonometric identities is to skip the step "Cosine and secant are even: cos(-x) = cos(x) and sec(-x) = sec(x)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean identity sin²θ + cos²θ = 1 and Graph of cosine function and provides the foundation for The fast Fourier transform.

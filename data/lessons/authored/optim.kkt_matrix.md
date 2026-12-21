@@ -42,3 +42,11 @@ A regular KKT point has an invertible KKT matrix exactly when the Hessian is pos
 ### Common mistake
 
 Testing the full KKT matrix for positive definiteness. It is always indefinite when the constraint block is present, because it holds zeros on the diagonal; only its inertia matters.
+
+## Definition
+
+Its structure determines whether the step is unique.
+
+## Related concepts
+
+This lesson builds on Karush-Kuhn-Tucker conditions and The Hessian matrix and provides the foundation for Active-set methods, Primal-dual interior-point methods, The interior-point Newton system and KKT linear solvers.

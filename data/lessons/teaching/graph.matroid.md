@@ -1,5 +1,7 @@
 # Matroids
 
+This lesson develops Matroids in graph theory. It brings together Independence and Rank, Bases and Circuits and The Graphic Matroid and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Independence and Rank
 
 A matroid is a set with a notion of independence that satisfies the hereditary and exchange axioms. The rank of a subset is the size of the largest independent subset it contains. Graphic matroids take the edges of a graph as the ground set and forests as the independent sets.
@@ -39,3 +41,11 @@ The exchange axiom holds: if $A,B$ are forests with $|A|<|B|$, some edge of $B$ 
 ### Common mistake
 
 applying greedy to a structure that is not a matroid, such as shortest paths, where the exchange axiom fails.
+
+## Definition
+
+A matroid is a set with a notion of independence that satisfies the hereditary and exchange axioms.
+
+## Related concepts
+
+This lesson builds on Matchings and Treewidth and applies them to Matroids.

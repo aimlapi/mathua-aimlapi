@@ -44,3 +44,11 @@ Write an expression for "eight less than twice a number".
 ### Common mistake
 
 "Less than" and "subtracted from" reverse the order. "Eight less than twice a number" is 2n − 8, not 8 − 2n; at n = 5 the wrong form gives −2. Translate the phrase by placing the compared quantity first, then subtracting.
+
+## Definition
+
+Translating words into an expression requires identifying the operations and their order, with subtraction and division being ordered in a way that addition and multiplication are not.
+
+## Related concepts
+
+This lesson builds on What is a variable and Evaluate expression at given value of x and provides the foundation for Write and solve inequality word problems.

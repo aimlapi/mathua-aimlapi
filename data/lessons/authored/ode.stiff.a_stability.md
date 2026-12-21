@@ -43,3 +43,11 @@ Compare on $y'=-100y$, $h=0.1$ ($z=-10$).
 ### Common mistake
 
 Reading A-stability as "the method will look right". Boundedness is all it promises; a stiff transient can still be reproduced with the wrong sign and the wrong decay rate.
+
+## Definition
+
+That is exactly the requirement for a method to step through a stiff decaying mode without being forced to shrink the step.
+
+## Related concepts
+
+This lesson builds on The stiffness ratio and provides the foundation for L-stability, The trapezoidal rule, Backward differentiation formulas and Stability regions.

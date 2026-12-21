@@ -46,3 +46,15 @@ Order −3/4, −0.6 and −0.65 from least to greatest.
 ### Common mistake
 
 Negation reverses the order, so the most negative number is the least. Sorting −0.75, −0.65 and −0.6 as if they were positive puts −0.6 first, which is backwards. Compare magnitudes and then flip.
+
+## Definition
+
+Rational numbers are ordered by comparing them on a common scale, usually by converting to decimals or to fractions with a common denominator.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Real numbers and the number line and Compare decimal values and applies them to Ordering rational numbers.

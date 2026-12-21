@@ -1,5 +1,7 @@
 # Planar Dual Graphs
 
+This lesson develops Planar dual graphs in graph theory. It brings together Faces and Euler's Formula, Constructing the Dual and Dual Edge Counts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Faces and Euler's Formula
 
 A planar drawing divides the plane into faces, including the unbounded outside face. Euler's formula for a connected planar graph says V - E + F = 2. Rearranging gives F = E - V + 2, which is the quickest way to count faces once the drawing is fixed.
@@ -39,3 +41,11 @@ Each face of $G$ becomes a vertex of $G^*$ and each edge of $G$ separates two fa
 ### Common mistake
 
 dualising a non-planar graph, or forgetting that the dual depends on the embedding when the graph is only planar.
+
+## Definition
+
+Rearranging gives F = E - V + 2, which is the quickest way to count faces once the drawing is fixed.
+
+## Related concepts
+
+This lesson builds on Planar graphs and Euler's formula and Kuratowski's theorem and provides the foundation for Rotation systems and Book embeddings.

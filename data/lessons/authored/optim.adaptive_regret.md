@@ -39,3 +39,7 @@ For convex losses and a box of diameter \(D\), AdaGrad with rate \(\eta\) has re
 ### Common mistake
 
 Reading the bound as a prediction of the observed regret. It is a worst-case guarantee over sequences, and a run on friendly data can be far below it.
+
+## Related concepts
+
+This lesson builds on Adaptive step sizes and applies them to Regret bounds for adaptive methods.

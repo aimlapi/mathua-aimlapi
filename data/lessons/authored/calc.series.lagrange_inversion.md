@@ -57,3 +57,15 @@ The residue at \(w=0\) is the coefficient of \(w^{-1}\). The first part contribu
 =\frac1n[w^{n-2}](\phi(w)^n)'=\frac{n-1}{n}[w^{n-1}]\phi(w)^n.
 \]
 Subtracting, the residue is \((1-(n-1)/n)[w^{n-1}]\phi(w)^n=(1/n)[w^{n-1}]\phi(w)^n\), which is the stated formula. The contour is small enough to enclose only the origin and to stay on the branch where \(w(0)=0\).
+
+## Definition
+
+It is the standard tool for counting problems stated by an implicit equation.
+
+### Common mistake
+
+A common mistake when working with Lagrange inversion is to skip the step "Identify the function phi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and applies them to Lagrange inversion.

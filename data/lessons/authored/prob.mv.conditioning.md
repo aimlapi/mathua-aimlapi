@@ -2,6 +2,8 @@
 
 Conditioning a multivariate normal on some coordinates leaves the others normal, with a mean that is linear in the observed values.
 
+This lesson develops Gaussian conditioning in probability theory. It brings together Formula, Variance and Use and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Formula
 
 The conditional mean is the unconditional mean plus the cross-covariance times the inverse covariance of the observed block times the centred observation.
@@ -84,3 +86,11 @@ Conditioning a normal does not leave the variance unchanged. Observing
 reduction is exactly \(\Sigma_{12}\Sigma_{22}^{-1}\Sigma_{21}\). The conditional
 variance is smaller than \(\Sigma_{11}\) and does not depend on the observed value
 \(x_2\); only the mean moves.
+
+## Definition
+
+Conditioning a multivariate normal on some coordinates leaves the others normal, with a mean that is linear in the observed values.
+
+## Related concepts
+
+This lesson builds on The multivariate normal and applies them to Gaussian conditioning.

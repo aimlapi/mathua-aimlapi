@@ -2,6 +2,8 @@
 
 **Adaptive quadrature:** refine the mesh only where the estimated error is large, spending effort where the integrand is hard and none where it is easy.
 
+This lesson develops Adaptive quadrature in numerical analysis. It brings together Spending effort where it is needed, Worked: a local error estimate and Why it pays off and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Spending effort where it is needed
 
 A uniform mesh overestimates the work needed on smooth stretches and underestimates it near sharp features. An adaptive routine estimates the local error on each subinterval and splits only the ones that exceed their share of the tolerance. The result is accuracy near the difficult features without wasting samples on the flat parts.
@@ -35,3 +37,7 @@ Give each panel the budget $\tau(b_i-a_i)/(b-a)$ so the budgets sum to $\tau$. O
 ### Common mistake
 
 using a global tolerance on every panel instead of scaling by panel length, which over-refines the ends and under-refines the middle.
+
+## Related concepts
+
+This lesson builds on Error bounds for quadrature and applies them to Adaptive quadrature.

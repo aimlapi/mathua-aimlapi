@@ -2,6 +2,8 @@
 
 The transfer is a homomorphism from a group to the abelianization of a subgroup. It turns index and Sylow data into constraints on simple groups.
 
+This lesson develops The transfer homomorphism in abstract algebra. It brings together Construction, Kernel and Sylow data and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 Choose coset representatives and multiply the representatives that appear when a group element acts on the cosets.
@@ -45,3 +47,15 @@ Apply the criterion to a group of order 15.
 ### Counterexample
 
 The commutator condition cannot be dropped. In $A_5$ a Sylow 5-subgroup $P$ of order 5 has normaliser of order 10, strictly larger than its centraliser, which is $P$ itself. $A_5$ is simple, so it has no normal 5-complement, and the hypothesis $N_G(P) = C_G(P)$ fails. The transfer argument needs the normaliser to be no bigger than the centraliser, and any extra fusion destroys the conclusion.
+
+## Definition
+
+The transfer is a homomorphism from a group to the abelianization of a subgroup.
+
+### Common mistake
+
+A common mistake when working with The transfer homomorphism is to skip the step "Choose representatives" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Classification of finite abelian groups and applies them to The transfer homomorphism.

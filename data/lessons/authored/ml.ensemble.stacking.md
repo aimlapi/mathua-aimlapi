@@ -1,5 +1,7 @@
 # Stacking ensembles
 
+This lesson develops Stacking ensembles in machine learning. It brings together Base models, Meta-features and Comparing models and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Base models
 
 A stacking ensemble trains several base models and combines their predictions with a meta-model. The base models should make different kinds of errors so the combination adds information.
@@ -41,3 +43,15 @@ For each fold, the base models are fitted on the other folds and predict the hel
 ### Common mistake
 
 training the meta-learner on the same folds used to fit the base models; the stacking then inherits their overfitting.
+
+## Definition
+
+The meta-model is trained on out-of-fold predictions.
+
+## Notation
+
+Vectors are written \(x\) and matrices \(W\), with products such as \(Wx\) and gradients such as \(\nabla L\). Indices label components and parameters.
+
+## Related concepts
+
+This lesson builds on Bagging and random forests and applies them to Stacking ensembles.

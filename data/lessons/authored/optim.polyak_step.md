@@ -2,6 +2,8 @@
 
 The Polyak step uses an estimate of the optimal value to set the step. It removes the tuning that a plain diminishing schedule needs.
 
+This lesson develops The Polyak step size in optimization. It brings together Polyak step, Best value and Gap estimate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The unknown optimum
 
 The step formula divides the gap to the estimated optimum by the squared norm of the subgradient. The estimate can be the best value seen so far.
@@ -51,3 +53,11 @@ for \(\|g_i\| \le G\). The step is the largest one that cannot overshoot: a long
 ### Common mistake
 
 Using the Polyak step with a guessed \(f^\star\) far below the true optimum. The step is then too large, the distance recursion stops contracting, and the iterates can cycle or diverge.
+
+## Definition
+
+The step is exactly the distance that would reach the target along the chosen direction.
+
+## Related concepts
+
+This lesson builds on The subgradient method and applies them to The Polyak step size.

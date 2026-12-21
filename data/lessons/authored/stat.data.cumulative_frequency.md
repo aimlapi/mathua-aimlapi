@@ -39,3 +39,11 @@ so \(F_k-F_{k-1}=f_k\) recovers each class count and \(F_K=n\) for the last clas
 ### Common mistake
 
 Cumulative frequencies never decrease, so a table that goes down contains an arithmetic slip. Confusing the cumulative entry with the class frequency double counts every earlier class.
+
+## Definition
+
+A cumulative frequency is a running total, not a separate count.
+
+## Related concepts
+
+This lesson builds on Histograms and applies them to Cumulative frequency tables.

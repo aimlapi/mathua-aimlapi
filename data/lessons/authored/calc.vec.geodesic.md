@@ -2,6 +2,8 @@
 
 A geodesic is a curve that locally minimises length. In the plane the geodesics are straight lines, and on a sphere they are great circles.
 
+This lesson develops Geodesics in calc3. It brings together Shortest path in the plane, A scaled metric and The geodesic equation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Shortest path in the plane
 
 The straight-line distance between two points is the square root of the sum of the squared coordinate differences. A Pythagorean displacement gives an integer length. Any other path is longer.
@@ -45,3 +47,11 @@ On the unit sphere, take $u=\theta$, $v=\varphi$ with $E=1$, $F=0$, $G=\sin^2\th
 ### Common mistake
 
 Using the length functional and then forgetting that the parametrisation is free: a geodesic admits any constant-speed parametrisation, but a non-constant-speed reparametrisation of a geodesic no longer satisfies the energy equation. Both describe the same point set; only the parametrised equations distinguish them.
+
+## Definition
+
+A geodesic is a curve that locally minimises length.
+
+## Related concepts
+
+This lesson builds on The first variation and applies them to Geodesics.

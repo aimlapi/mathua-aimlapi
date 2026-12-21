@@ -2,6 +2,8 @@
 
 A surface with boundary has a boundary consisting of circles. The Euler characteristic, the genus and the number of boundary circles satisfy one linear relation.
 
+This lesson develops Surfaces with boundary in topology. It brings together The relation, Recovering the boundary and Small examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The relation
 
 For a connected orientable surface of genus \(g\) with \(b\) boundary circles, \(\chi = 2 - 2g - b\). The closed surface is the case \(b = 0\).
@@ -52,3 +54,15 @@ The pair of pants: a sphere with three open discs removed.
 ### Counterexample
 
 A surface with boundary is not determined by $\chi$ and $b$ alone when orientability is dropped: $\chi = -1$ with $b = 1$ arises both from the twice-punctured torus ($g = 1$) and from the Klein bottle with one disc removed ($k = 2$). The formulas give the same number for different surfaces, so classification still needs orientability.
+
+## Definition
+
+The closed surface is the case \(b = 0\).
+
+### Common mistake
+
+A common mistake when working with Surfaces with boundary is to skip the step "Subtract twice the genus" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Manifolds with boundary and provides the foundation for Boundary connected sums.

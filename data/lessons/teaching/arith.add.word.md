@@ -784,3 +784,11 @@ Find the perimeter of each figure. All lengths are in inches.
 ### Common mistake: adding every number in the problem
 
 Words like total, more and altogether suggest addition, but a problem can mention a number that is not an addend, such as a price already paid or a count that is being compared. Decide what is being asked before choosing the operation, and read the whole sentence rather than the key word.
+
+## Definition
+
+The quantities being combined are the addends, 14 and 18:.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and provides the foundation for Multi-step whole-number word problems.

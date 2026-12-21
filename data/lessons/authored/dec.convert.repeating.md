@@ -37,3 +37,11 @@ Write 0.454545... as a fraction.
 ### Common mistake
 
 The multiplier in the subtraction is 10 to the power of the block length, not 10 flat. For a two-digit block the multiplier is 100, for three digits 1000; using 10 gives the wrong equation and a fraction that does not reproduce the decimal. Count the repeating digits first.
+
+## Definition
+
+The repeating block is written with a bar, and the fraction can be recovered exactly rather than approximated.
+
+## Related concepts
+
+This lesson builds on Convert terminating decimal to fraction and applies them to Repeating decimals as fractions.

@@ -2,6 +2,8 @@
 
 Real projective space has two-torsion in every positive degree below its dimension. Its integral homology is therefore not free, unlike that of a sphere.
 
+This lesson develops Homology of projective spaces in topology. It brings together Euler characteristic, The first homology and Modulo two coefficients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euler characteristic
 
 The Euler characteristic of \(\mathbb{RP}^n\) is one for even \(n\) and zero for odd \(n\). The alternating sum of the cell counts cancels in pairs.
@@ -61,3 +63,15 @@ integral answer is simply wrong, and any argument using "dimension over `Z/2`" t
 conclude something about `Z` homology must be checked against the boundary maps.
 The same trap appears for `RP^3`: over `Z` the top group is `Z`, over `Z/2` it is
 `Z/2`, and only the integral statement detects orientability.
+
+## Definition
+
+Its integral homology is therefore not free, unlike that of a sphere.
+
+### Common mistake
+
+A common mistake when working with Homology of projective spaces is to skip the step "Check the parity of the dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Singular homology and applies them to Homology of projective spaces.

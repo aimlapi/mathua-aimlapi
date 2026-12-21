@@ -44,3 +44,11 @@ Length on the unit sphere between two points separated by $\theta_0$.
 ### Common mistake
 
 Concluding minimality from the Legendre condition alone. Positive $L_{y'y'}$ without the Jacobi test only shows the second variation is positive for short intervals.
+
+## Definition
+
+The second variation decides whether a stationary curve is a minimum, a maximum or a saddle.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and Sturm-Liouville theory and applies them to The second variation.

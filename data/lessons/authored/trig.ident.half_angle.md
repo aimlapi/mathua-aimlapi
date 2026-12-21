@@ -1,5 +1,7 @@
 # The half-angle formulas
 
+This lesson develops Half-angle formulas in trigonometry. It brings together Reading the double-angle formula backwards, The root and its sign and A triple makes the root exact and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Halving an angle
 
 The double-angle formulas describe \(2\theta\) from \(\theta\), and they can be read backwards.
@@ -57,3 +59,15 @@ Find $\sin 15^\circ$ using the half-angle formula with $\theta = 30^\circ$.
 ### Counterexample
 
 Dropping the quadrant when taking the root gives a wrong sign. For $\theta = 240^\circ$ the half angle is $120^\circ$, where the sine is positive, but the formula for $\sin^2$ alone cannot tell the sign; a solver returning $-\sqrt{3}/2$ has chosen the branch of $60^\circ$ instead. The square root sign is information, not a formality.
+
+## Definition
+
+Solving for the ratios at half an angle turns \(\cos(2\theta) = \cos^{2}\theta - \sin^{2}\theta\) into a statement about \(\theta/2\), which is what the half-angle formulas are.
+
+### Common mistake
+
+A common mistake when working with Half-angle formulas is to skip the step "See the half-angle formulas as the double-angle formula solved" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The double-angle formula and provides the foundation for Tangent half-angle substitution.

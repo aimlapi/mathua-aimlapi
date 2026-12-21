@@ -63,3 +63,11 @@ because $\sum_i (x_i - \bar{x})^2 = S_{xx}$. Replacing $\sigma^2$ by the unbiase
 ### Common mistake
 
 The divisor in $s^2$ is $n - 2$, not $n - 1$, because two parameters were estimated. Using $n - 1$ understates the residual variance and makes the reported standard error and p-value too small.
+
+## Definition
+
+The fitted slope is an estimate from one sample.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line, The one-sample t statistic and Correlation coefficient and applies them to Inference for the regression slope.

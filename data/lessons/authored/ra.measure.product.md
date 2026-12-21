@@ -2,6 +2,8 @@
 
 A product measure assigns to a rectangle the product of the measures of its sides. It extends to the product sigma-algebra.
 
+This lesson develops Product measures in real analysis. It brings together Rectangle measure, Product sigma-algebra and Area of a product set and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rectangle measure
 
 The measure of a rectangle is the product of its side lengths. This is the defining property of the product measure. The order of the factors does not matter.
@@ -43,3 +45,15 @@ Take $X = Y = [0,1]$ and $E = \{(x,y) : x < y\}$.
 ### Counterexample
 
 Measurable sections do not imply product measurability. The set of $(x,y)$ with $x = y$ is fine, being a countable union of rectangles in the rational approximation, but a nonmeasurable graph over a null section can fail: take a nonmeasurable $V \subseteq [0,1]$ and $E = V \times \{0\}$. Every section is either $\{0\}$ or empty, hence measurable, while $E$ is not in the product sigma-algebra, and its measure is zero anyway because it sits in a null line. Measurability of sections is necessary, not sufficient.
+
+## Definition
+
+The measure of a rectangle is the product of its side lengths.
+
+### Common mistake
+
+A common mistake when working with Product measures is to skip the step "Write the governing relation for product measures" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lebesgue measure and provides the foundation for The Fubini-Tonelli theorem.

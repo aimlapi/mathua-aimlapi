@@ -2,6 +2,8 @@
 
 A group whose order has at most two prime divisors is solvable. Burnside proved this with character theory.
 
+This lesson develops Burnside's p^q theorem in abstract algebra. It brings together Statement, Character input and Consequence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 If \(|G|=p^a q^b\) for primes p and q, then G is solvable.
@@ -45,3 +47,15 @@ Apply the theorem to groups of order $12 = 2^2\cdot3$.
 ### Counterexample
 
 The exponent count cannot be increased, and $A_5$ is the obstruction. Its order is $60 = 2^2\cdot3\cdot5$, a product of three primes, and $A_5$ is simple nonabelian, hence not solvable. Any generalisation to three primes fails at the smallest possible example, which is why the theorem is stated for two.
+
+## Definition
+
+A group whose order has at most two prime divisors is solvable.
+
+### Common mistake
+
+A common mistake when working with Burnside's p^q theorem is to skip the step "Factor the order" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Solvable groups and composition series and applies them to Burnside's p^q theorem.

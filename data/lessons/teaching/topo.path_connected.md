@@ -61,3 +61,11 @@ Let $X = \mathbb{R}^2 \setminus \{(0,0)\}$.
 ### Counterexample
 
 The converse fails. The topologist's sine curve $S$ is connected, as the closure of a connected set, but it is not path-connected: a path starting in the curve part has a first point of accumulation on the segment $\{0\} \times [-1,1]$, and continuity forces the whole segment to be reached, after which the path cannot leave it without leaving $S$. So connectedness does not imply path-connectedness.
+
+### Common mistake
+
+A common mistake when working with Path-connected spaces is to skip the step "Write the straight-line segment" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Connected spaces and provides the foundation for Homotopy and fundamental group, Locally path-connected spaces and Covering spaces.

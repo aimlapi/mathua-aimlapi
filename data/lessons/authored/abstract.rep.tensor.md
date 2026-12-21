@@ -2,6 +2,8 @@
 
 The tensor product of two representations is again a representation. Its character is the pointwise product of the characters.
 
+This lesson develops Tensor products of representations in abstract algebra. It brings together Definition, Characters and Symmetric and exterior and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The group acts diagonally on the tensor product, and dimensions multiply.
@@ -45,3 +47,11 @@ Decompose the tensor square of the standard representation of $S_3$.
 ### Counterexample
 
 The tensor product of two irreducibles need not be irreducible, and assuming it is gives wrong dimension counts. For $S_3$ the tensor square above splits into three pieces, and the product character has norm $(16 + 0 + 4)/6 = 10/3$, not an integer — a signal that the character is not a genuine character of a representation, which it is not, because the tensor square of a real character still needs the correct inner product. The norm computation must use the actual values, and misreading it as 1 would be an error.
+
+### Common mistake
+
+A common mistake when working with Tensor products of representations is to skip the step "Act diagonally" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and applies them to Tensor products of representations.

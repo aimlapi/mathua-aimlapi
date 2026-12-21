@@ -41,3 +41,15 @@ Decompose the permutation representation of $C_3$ on $\mathbb{C}^3$ by cyclic co
 ### Counterexample
 
 The divisibility condition is essential. Over $\mathbb{F}_p$ the regular representation of $C_p$ has the trivial submodule spanned by $\sum_g g$, but its complement does not exist: any invariant complement would have to contain a vector with nonzero sum of coordinates, and the only invariant line is the trivial one, which coincides with the given submodule. The averaging argument divides by $p = 0$, and complete reducibility fails.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Maschke's theorem is to skip the step "State the relation behind maschke's theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and Characteristic of a field and applies them to Maschke's theorem.

@@ -97,3 +97,15 @@ A closed subset of a complete space is complete, and an open subset usually is n
 :::
 
 The Cauchy condition is valuable because it can be checked without knowing the limit in advance. Completeness is what turns that check into an existence statement, and it is the hypothesis behind the contraction mapping theorem, the convergence of absolutely convergent series and most of analysis.
+
+## Definition
+
+A convergent sequence is one whose terms approach a named limit.
+
+### Common mistake
+
+A common mistake when working with Cauchy sequences is to skip the step "Write the epsilon-N condition and read it as the terms soon staying within epsilon of each other" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Cauchy sequences.

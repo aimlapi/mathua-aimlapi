@@ -51,3 +51,11 @@ Solve $y''+4y=\cos t$.
 ### Common mistake
 
 Reading the amplitude as $F_0/\omega_0^2$ for every frequency. The response depends on the detuning $\omega_0^2-\omega^2$ and its sign flips the phase above resonance.
+
+## Definition
+
+Forced oscillations is part of the differential equations curriculum.
+
+## Related concepts
+
+This lesson builds on The spring-mass system and Non-homogeneous second-order ODEs and provides the foundation for The method of multiple scales.

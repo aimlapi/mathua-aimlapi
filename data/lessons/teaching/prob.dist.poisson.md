@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops The Poisson distribution in probability theory. It brings together Counting rare events, The Poisson formula and Working with the formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting rare events
 
 A Poisson random variable counts how many events occur in a fixed interval when the events arrive independently and at a constant average rate. The rate is written $\lambda$, and it is the expected count in one interval.
@@ -51,3 +53,11 @@ A call centre receives 3 calls per minute on average. Find $P(X=0)$ and $P(X\ge3
 ### Common mistake
 
 using the Poisson for a fixed number of trials where the binomial applies. The Poisson limit needs $n$ large with $np$ fixed, and at $n=4$, $p=0.75$ the two laws differ noticeably.
+
+## Definition
+
+The rate is written $\lambda$, and it is the expected count in one interval.
+
+## Related concepts
+
+This lesson builds on The probability mass function and Poisson distribution and applies them to The Poisson distribution.

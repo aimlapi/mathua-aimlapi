@@ -2,6 +2,8 @@
 
 A delay differential equation uses a past value of the solution. The history on the delay interval must be prescribed.
 
+This lesson develops Delay differential equations in differential equations. It brings together Evaluate the history function, Advance one delay step and Find the characteristic roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate the history function
 
 Before the initial time the solution is given by a history function. The delay equation reads that past value. The history is part of the data, not an initial condition at one point.
@@ -41,3 +43,11 @@ Solve $x'(t)=-x(t-1)$ with $x(t)=1$ on $[-1,0]$.
 ### Common mistake
 
 Solving on the whole line at once, or forgetting that the solution needs a full history interval, not just an initial value.
+
+## Definition
+
+Before the initial time the solution is given by a history function.
+
+## Related concepts
+
+This lesson builds on Existence and uniqueness of solutions and applies them to Delay differential equations.

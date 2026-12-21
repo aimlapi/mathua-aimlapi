@@ -61,3 +61,11 @@ The factorisation follows by ordering the variables topologically and applying t
 ### Common mistake
 
 conditioning on a collider and believing it removes confounding; conditioning on a common effect of $X$ and $Y$ creates dependence where there was none.
+
+## Definition
+
+It is a bookkeeping device for assumptions, not a claim that the data can prove the arrows.
+
+## Related concepts
+
+This lesson builds on Conditional probability of an event and provides the foundation for Confounding.

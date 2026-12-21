@@ -39,3 +39,11 @@ A pivot replaces one basic variable by a nonbasic one and leaves the objective u
 ### Common mistake
 
 Pivoting on a negative entry in the entering column. That produces a negative basic value and leaves the feasible region, so the ratio test must consider only positive entries.
+
+## Definition
+
+The exchange is a pivot, and the rules for choosing the entering and leaving variable guarantee that the objective does not increase.
+
+## Related concepts
+
+This lesson builds on Basic feasible solutions and provides the foundation for Active-set methods, The transportation problem and Gomory cuts.

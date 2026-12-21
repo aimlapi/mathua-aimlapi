@@ -2,6 +2,8 @@
 
 A Riemann surface is a surface on which a multivalued function becomes single-valued. Its sheets are glued along branch cuts.
 
+This lesson develops Riemann surfaces in complex numbers. It brings together Identify the sheets, Locate a branch point and Compute the local model and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the sheets
 
 The function z to the 1 over n has n sheets. Each sheet carries one branch of the root. The sheets are permuted when the argument winds around the origin.
@@ -46,3 +48,11 @@ $$S = \{(z,w) \in \mathbb{C}^2 : z = w^2\}.$$
 ### Common mistake
 
 Treating the surface as two disconnected copies of the cut plane. The point of the construction is the gluing along the cut: the two sheets are joined at the branch point, which is what makes the cover connected.
+
+## Definition
+
+A Riemann surface is a surface on which a multivalued function becomes single-valued.
+
+## Related concepts
+
+This lesson builds on Analytic continuation and Riemann sphere and stereographic projection and applies them to Riemann surfaces.

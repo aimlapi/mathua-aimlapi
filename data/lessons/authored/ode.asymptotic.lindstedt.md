@@ -43,3 +43,11 @@ Take $a=1$, $\varepsilon=0.1$.
 ### Common mistake
 
 Expanding without straining time; the secular term $t\sin t$ then grows without bound and the "correction" is meaningless after a few periods.
+
+## Definition
+
+Time is rescaled by a frequency that is itself expanded in the parameter.
+
+## Related concepts
+
+This lesson builds on The method of multiple scales and applies them to The Poincare-Lindstedt method.

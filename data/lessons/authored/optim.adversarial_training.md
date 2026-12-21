@@ -41,3 +41,11 @@ Adversarial training solves \(\min_w \mathbb{E}\left[\max_{\|\delta\| \le \epsil
 ### Common mistake
 
 Generating the perturbation once and reusing it for many epochs. The worst-case direction changes as the weights change, and a stale perturbation trains against a threat that no longer matches the model.
+
+## Definition
+
+The inner problem is an attack and the outer problem is training, so the method is a minimax problem in the input space.
+
+## Related concepts
+
+This lesson builds on Robust minimax design and Sharpness-aware minimization and applies them to Adversarial training.

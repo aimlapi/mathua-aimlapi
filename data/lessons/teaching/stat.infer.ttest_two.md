@@ -53,3 +53,15 @@ is a weighted average of the two unbiased sample variances, so it is unbiased fo
 $$t = \frac{(\bar{X}_1 - \bar{X}_2) - (\mu_1 - \mu_2)}{s_p\sqrt{1/n_1 + 1/n_2}} \sim t_{n_1 + n_2 - 2}.$$
 
 The equal-variance form is exact only when the two population variances are equal. When they are not, the Welch statistic keeps the same numerator but uses $s_1^2/n_1 + s_2^2/n_2$ in the denominator, with degrees of freedom from the Welch-Satterthwaite approximation. The Welch form is the safer default in practice.
+
+## Definition
+
+The two-sample t test compares the means of two independent groups.
+
+### Common mistake
+
+A common mistake when working with The two-sample t test is to skip the step "Identify the two groups" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The one-sample t statistic and Null and alternative hypotheses and provides the foundation for The Mann-Whitney U test.

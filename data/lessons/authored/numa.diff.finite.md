@@ -2,6 +2,8 @@
 
 Finite differences approximate derivatives from function values at nearby points. The choice of points controls the accuracy and the error order.
 
+This lesson develops Finite differences for numerical derivatives in numerical analysis. It brings together Forward difference, Central difference and Second differences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Forward difference
 
 The forward difference is \((f(x+h)-f(x))/h\). For \(f(x)=x^2\), it equals \(2x+h\), so it carries an error of order \(h\).
@@ -47,3 +49,11 @@ Taylor expansion gives $f(x+h)-f(x)=hf'+\frac{h^2}{2}f''+\cdots$, so dividing by
 ### Common mistake
 
 shrinking $h$ indefinitely; below about $10^{-5}$ in double precision the rounding term $\varepsilon/h$ dominates and the estimate gets worse.
+
+## Definition
+
+The forward difference is \((f(x+h)-f(x))/h\).
+
+## Related concepts
+
+This lesson builds on Taylor truncation error and provides the foundation for The CFL condition and The method of lines.

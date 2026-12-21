@@ -66,3 +66,15 @@ The bracket itself is not an invariant. The unknot with no crossings has $\langl
 while the unknot with one positive kink has $\langle D\rangle = -A^3$; the same knot, two different
 bracket values. Only after multiplying by $(-A^3)^{-w}$ do the values agree, which is exactly why
 the writhe must be tracked.
+
+## Definition
+
+The Kauffman bracket is computed by smoothing every crossing in two ways.
+
+### Common mistake
+
+A common mistake when working with The Kauffman bracket is to skip the step "Raise two to the crossings" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Jones polynomial and applies them to The Kauffman bracket.

@@ -1,5 +1,7 @@
 # Principal ideal domains
 
+This lesson develops Principal ideal domains in abstract algebra. It brings together Principal Ideals, Gcd and Lcm and The Domain Chain and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Principal Ideals
 
 An ideal in a ring is principal when one element generates it. A principal ideal domain is an integral domain in which every ideal has this form.
@@ -51,3 +53,15 @@ Show the ideal $(6, 4)$ in $\mathbb{Z}$ is principal and identify its generator.
 ### Counterexample
 
 A UFD need not be a PID, so the implication is one-directional. In $k[x,y]$ the ideal $(x,y)$ is not principal: if it were $(f)$, then $f$ would divide both $x$ and $y$, so $f$ is a unit, and $(f) = R$, but the quotient $k[x,y]/(x,y) \cong k$ is not zero, so $(x,y) \ne R$. The ring is a UFD by Gauss's lemma but not a PID.
+
+## Definition
+
+An ideal in a ring is principal when one element generates it.
+
+### Common mistake
+
+A common mistake when working with Principal ideal domains is to skip the step "An ideal in a ring is principal when one element generates it" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euclidean domains and Ideals in rings and applies them to Principal ideal domains.

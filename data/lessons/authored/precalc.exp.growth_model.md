@@ -1,5 +1,7 @@
 # Exponential growth and decay models
 
+This lesson develops Exponential growth and decay models in precalculus. It brings together Repeated multiplication, What the base means and Doubling time and half-life and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Repeated multiplication
 
 When a quantity multiplies by the same factor in every period, its size after \(t\) periods is
@@ -45,3 +47,11 @@ A culture grows from 200 cells to 500 cells in 3 hours. Find $k$ and the doublin
 ### Common mistake
 
 Fitting $N=N_0+kt$, a straight line. The data double in equal time increments only under an exponential; a linear model would predict 1100 cells at 3 hours from $k=100$ rather than 500.
+
+## Definition
+
+When a quantity multiplies by the same factor in every period, its size after \(t\) periods is.
+
+## Related concepts
+
+This lesson builds on Solving exponential equations and provides the foundation for Compound interest, Newton's law of cooling, Logistic growth models and Doubling time.

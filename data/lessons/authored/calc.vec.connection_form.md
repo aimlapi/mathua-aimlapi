@@ -2,6 +2,8 @@
 
 Connection forms are the components of a connection in a moving frame whose derivatives are the curvature forms.
 
+This lesson develops Connection forms and curvature in calc3. It brings together The connection one-form, The curvature two-form and Cartan's structure equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The connection one-form
 
 In an orthonormal frame the connection is a matrix of one-forms. Metric compatibility makes it antisymmetric, so in two dimensions one form carries everything.
@@ -66,3 +68,7 @@ and area $4\pi$.
 
 Dropping the antisymmetry $\omega_{ij}=-\omega_{ji}$. Without it the coframe equations have many
 spurious solutions and the curvature is wrong.
+
+## Definition
+
+Connection forms are the components of a connection in a moving frame whose derivatives are the curvature forms.

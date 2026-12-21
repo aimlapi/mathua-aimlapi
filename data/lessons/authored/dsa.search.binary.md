@@ -33,3 +33,7 @@ The same count is a lower bound for any comparison-based search on a sorted arra
 ### Common mistake
 
 Writing the midpoint as \((lo + hi)/2\) in a fixed-width integer overflows when both bounds are large. The safe form is \(lo + (hi - lo)/2\). The other common slip is a loop condition that never shrinks the interval, for example keeping \(lo\) when the midpoint already equals it.
+
+## Related concepts
+
+This lesson builds on Arrays, loops and loop invariants, Binary search and Cost models and asymptotic notation and provides the foundation for Binary search trees.

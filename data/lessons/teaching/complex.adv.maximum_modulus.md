@@ -1,5 +1,7 @@
 # The Maximum Modulus Principle
 
+This lesson develops The maximum modulus principle in complex numbers. It brings together The maximum principle, The minimum principle and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The maximum principle
 
 The maximum modulus principle says that a nonconstant analytic function on a domain cannot attain a maximum modulus at an interior point. If the modulus has a local maximum inside the domain, the function must be constant on that domain. The maximum can occur on the boundary, and for a bounded domain it often does.
@@ -54,3 +56,11 @@ $$|f(e^{i\theta})| = |e^{i\theta}|\,|e^{i\theta} - 2| = \sqrt{5 - 4\cos\theta}.$
 ### Common mistake
 
 Reporting the maximum of $|f|$ at the critical point of $f$ itself. The maximum of the modulus is a boundary phenomenon; $f'(z) = 2z-2$ vanishes at $z=1$, where $|f| = 1$ is the boundary minimum.
+
+## Definition
+
+For a continuous function on a closed bounded domain that is analytic inside, the maximum modulus is attained somewhere on the boundary.
+
+## Related concepts
+
+This lesson builds on Cauchy integral formula and Harmonic functions and mean value and provides the foundation for The open mapping theorem, Picard's theorem and Jensen's formula.

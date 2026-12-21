@@ -37,3 +37,11 @@ A symmetric matrix is positive definite exactly when every eigenvalue is positiv
 ### Common mistake
 
 Using the diagonal entries alone. \(H=\begin{pmatrix}1&3\\3&1\end{pmatrix}\) has positive diagonal and eigenvalues 4 and \(-2\), so it is indefinite and the point is a saddle.
+
+## Definition
+
+Almost every second-order claim about a multivariate objective is a statement about this matrix rather than about its entries one at a time.
+
+## Related concepts
+
+This lesson builds on Second-order optimality and saddle points and Evaluating a higher-order derivative and provides the foundation for Newton's method for minimization, The BFGS update, Conjugate directions and The trust-region ratio.

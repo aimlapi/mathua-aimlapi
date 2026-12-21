@@ -45,3 +45,7 @@ The target uses the maximum over actions at the next state, which is a sample of
 ### Common mistake
 
 using the maximum over actions in an on-policy setting without correcting for the behaviour policy; the target is then biased unless the data are exploratory enough.
+
+## Related concepts
+
+This lesson builds on Transformers and attention and provides the foundation for Policy gradients and The Bellman equation.

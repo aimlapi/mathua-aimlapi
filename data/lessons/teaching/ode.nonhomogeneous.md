@@ -72,3 +72,7 @@ Solve $y''-3y'+2y=e^{3x}$.
 ### Common mistake
 
 Guessing $Ae^{3x}$ when 3 is a root. Then the coefficients cancel and no $A$ solves it; the ansatz must be multiplied by $x$.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and Variables on both sides of an equation and provides the foundation for Laplace transforms, Variation of parameters, The spring-mass system and Forced oscillations.

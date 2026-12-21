@@ -35,3 +35,7 @@ If a cycle exists no linear order can point every edge forward, since going arou
 ### Common mistake
 
 assuming the order is unique; incomparable vertices admit several orders.
+
+## Related concepts
+
+This lesson builds on Strong connectivity and provides the foundation for Counting paths in a DAG.

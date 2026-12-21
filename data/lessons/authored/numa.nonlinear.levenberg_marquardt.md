@@ -2,6 +2,8 @@
 
 Levenberg-Marquardt interpolates between Gauss-Newton and gradient descent by adding a damping term to the normal equations. It is a standard solver for nonlinear least squares.
 
+This lesson develops Levenberg-Marquardt in numerical analysis. It brings together The system, Damping update and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The system
 
 Solve \((J^{T}J+\lambda I)s=-J^{T}r\). As \(\lambda\to 0\) the step approaches Gauss-Newton; as \(\lambda\to\infty\) it approaches a short gradient step.
@@ -43,3 +45,11 @@ The normal equations of the linearised problem are $J^{\mathsf T}Jp=-J^{\mathsf 
 ### Common mistake
 
 decreasing $\lambda$ after a rejected step; the standard rule is to increase damping when the residual fails to decrease.
+
+## Definition
+
+It is a standard solver for nonlinear least squares.
+
+## Related concepts
+
+This lesson builds on The Gauss-Newton method and applies them to Levenberg-Marquardt.

@@ -41,3 +41,11 @@ Write $\log p(x)=\log\int p(x,z)dz$ and multiply inside the logarithm by $q(z)/q
 ### Common mistake
 
 maximising the ELBO and reporting it as the log likelihood; the bound is not tight and the gap is unknown.
+
+## Definition
+
+Closeness is measured by the Kullback-Leibler divergence, and the evidence lower bound turns minimisation into maximisation.
+
+## Related concepts
+
+This lesson builds on Expectation-maximization and applies them to Variational inference.

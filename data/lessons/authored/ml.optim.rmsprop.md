@@ -1,5 +1,7 @@
 # RMSProp optimization
 
+This lesson develops RMSProp optimization in machine learning. It brings together The decayed average, The update and Comparing with AdaGrad and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The decayed average
 
 RMSProp keeps a decayed average of squared gradients. The average gives more weight to recent gradients and less to old ones. The decay rate controls how quickly the memory fades.
@@ -41,3 +43,11 @@ The recursion is an exponential moving average with mean lag $1/(1-\rho)$, so $v
 ### Common mistake
 
 omitting $\varepsilon$; a coordinate whose gradient has been exactly zero gives $v=0$ and a division by zero.
+
+## Definition
+
+The update is the learning rate times the gradient divided by the square root of the decayed average.
+
+## Related concepts
+
+This lesson builds on AdaGrad optimization and applies them to RMSProp optimization.

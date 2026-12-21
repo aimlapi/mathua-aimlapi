@@ -2,6 +2,8 @@
 
 Kummer's test compares a series against a chosen positive sequence. It contains the ratio test and Raabe's test as special cases and makes the comparison explicit.
 
+This lesson develops Kummer's test in calc2. It brings together Kummer's comparison, Linear comparison sequences and Rational-term comparison and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Kummer's comparison
 
 Choose a positive sequence \(b_n\) whose reciprocal series diverges. For a series of positive terms \(a_n\) define
@@ -60,3 +62,15 @@ Summing from \(n=1\) to \(N\) telescopes the left side:
 b_1a_1-b_{N+1}a_{N+1}\ge c\sum_{n=1}^{N}a_{n+1}.
 \]
 The partial sums of \(\sum a_{n+1}\) are bounded by \(b_1a_1/c\), so the series converges. If \(L<0\), the same inequality with the sign reversed gives \(b_{n+1}a_{n+1}\ge b_na_n\) for large \(n\), so \(b_na_n\) is eventually nondecreasing and bounded below by a positive number \(d\). Then \(a_n\ge d/b_n\), and \(\sum a_n\) diverges by comparison with \(\sum 1/b_n\). The ratio test is the choice \(b_n=1\), and Raabe's test is the choice \(b_n=n\), which is why Kummer contains both.
+
+## Definition
+
+The comparison sequence is a tool, not part of the answer, so a well-chosen \(b_n\) turns a hard limit into a short expansion.
+
+### Common mistake
+
+A common mistake when working with Kummer's test is to skip the step "Choose a comparison sequence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and applies them to Kummer's test.

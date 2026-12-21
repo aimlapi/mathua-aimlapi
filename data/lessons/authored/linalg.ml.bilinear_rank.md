@@ -45,3 +45,11 @@ Take $B(x,y)=x_1y_1+x_1y_2+x_2y_1+x_2y_2$ on $\mathbb R^2\times\mathbb R^2$.
 ### Common mistake
 
 Reading the rank off the number of nonzero coefficients instead of the matrix rank; coefficients depend on the basis, rank does not.
+
+## Definition
+
+A bilinear form has a rank, the rank of any matrix that represents it.
+
+## Related concepts
+
+This lesson builds on Rank of a matrix and applies them to Rank of a bilinear form.

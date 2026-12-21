@@ -37,3 +37,11 @@ Convert 3 m² to cm².
 ### Common mistake
 
 The linear factor is squared for area and cubed for volume. Converting 3 m² using 100 gives 300 cm², which is a hundred times too small. Square the factor for area and cube it for volume.
+
+## Definition
+
+Area units are squared, so a linear conversion factor is applied twice.
+
+## Related concepts
+
+This lesson builds on Convert metric units and Evaluate simple exponents and applies them to Converting square units.

@@ -46,3 +46,11 @@ Solve $3x+2y=7$, $x-y=1$ by Cramer's rule.
 ### Common mistake
 
 Replacing a column of $A$ in the numerator but keeping the same denominator sign, which flips the answer when the determinant is negative.
+
+## Definition
+
+For two equations in two unknowns, each unknown is a ratio of two determinants: the denominator is the determinant of the coefficient matrix, and each numerator replaces one column with the constants.
+
+## Related concepts
+
+This lesson builds on Systems of equations: elimination method and applies them to Cramer's rule for two equations.

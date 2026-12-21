@@ -25,3 +25,11 @@ Three packs of 6 cost the same as four packs of 4? The totals are \(3 \times 6 =
 ### Common mistake
 
 Comparing the number of packs and concluding the larger pack count gives more items.
+
+## Definition
+
+A comparison question asks which total is larger, so both totals must be built before either is judged.
+
+## Related concepts
+
+This lesson builds on Subtraction word problems and applies them to Comparison word problems.

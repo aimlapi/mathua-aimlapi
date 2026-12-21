@@ -44,3 +44,11 @@ $$f_x=\frac{2x}{x^2+y^2-1}.$$
 ### Common mistake
 
 Differentiating $\ln(x^2+y^2-1)$ as $1/(x^2+y^2-1)$ forgets the inner derivative $2x$; the chain rule is not optional.
+
+## Definition
+
+Its domain, range and graph are richer than in one variable.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and Concept of a limit and provides the foundation for Level curves and contour diagrams, Quadric surfaces and Continuity of functions of several variables.

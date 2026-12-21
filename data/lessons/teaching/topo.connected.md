@@ -65,3 +65,11 @@ Continuity is essential. Let $g : [0,1] \to \{0,1\}$ be
 $$g(x) = \begin{cases} 0 & x < 1/2, \\ 1 & x \ge 1/2. \end{cases}$$
 
 The domain $[0,1]$ is connected, but the image $\{0,1\}$ is not. Here $g^{-1}(\{0\}) = [0, 1/2)$ is not open in $[0,1]$, so $g$ is discontinuous at $1/2$ and the theorem does not apply.
+
+### Common mistake
+
+A common mistake when working with Connected spaces is to skip the step "State the disjoint open sets criterion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and provides the foundation for Domains in the complex plane, Path-connected spaces, Homeomorphisms and Euler characteristic.

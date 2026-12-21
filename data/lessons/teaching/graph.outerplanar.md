@@ -35,3 +35,7 @@ Add a new vertex joined to all $n$ old ones; the result is planar with $n+1$ ver
 ### Common mistake
 
 Confusing planar with outerplanar, or applying $3n-6$ instead of $2n-3$.
+
+## Related concepts
+
+This lesson builds on Planar graphs and Euler's formula and provides the foundation for Book embeddings.

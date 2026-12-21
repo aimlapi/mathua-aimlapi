@@ -52,3 +52,7 @@ Represent a solution by a row of $n$ stars and $k-1$ bars, where $x_i$ is the nu
 ### Common mistake
 
 Using $\binom{n+k}{k}$, which counts solutions in *positive* integers for a different $n$.
+
+## Related concepts
+
+This lesson builds on Pigeonhole principle and provides the foundation for Compositions of an integer.

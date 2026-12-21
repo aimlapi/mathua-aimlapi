@@ -43,3 +43,11 @@ The Fourier amplification factor is $g=1/(1+4r\sin^2(\theta/2))$, whose modulus 
 ### Common mistake
 
 using backward Euler with a huge step and trusting the answer; unconditional stability allows large $k$ but the $O(k)$ error then dominates.
+
+## Definition
+
+It is unconditionally stable, at the price of solving a linear system at every step.
+
+## Related concepts
+
+This lesson builds on The explicit heat scheme and provides the foundation for The Crank-Nicolson scheme.

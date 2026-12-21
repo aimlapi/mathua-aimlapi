@@ -1,5 +1,7 @@
 # The Cauchy Integral Formula
 
+This lesson develops Cauchy integral formula in complex numbers. It brings together The formula, A circle integral and Derivatives from the formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 The Cauchy integral formula recovers the value of an analytic function inside a simple closed contour from its values on the contour. If f is analytic on and inside a positively oriented circle C centred at a, then f(a) is the contour integral of f(z) divided by z minus a, scaled by one over two pi i. The denominator is the only singular factor, and the contour surrounds its pole exactly once.
@@ -54,3 +56,11 @@ Compute $\displaystyle\oint_{|z|=2} \frac{e^z}{z-1}\,dz$.
 ### Common mistake
 
 Using the formula when $a$ is outside. If $a$ lies outside $\gamma$, the integrand is analytic inside and the integral is 0, not $2\pi i f(a)$.
+
+## Definition
+
+If f is analytic on and inside a positively oriented circle C centred at a, then f(a) is the contour integral of f(z) divided by z minus a, scaled by one over two pi i.
+
+## Related concepts
+
+This lesson builds on Cauchy-Goursat theorem and Analytic functions and provides the foundation for Liouville's theorem, The maximum modulus principle, The Poisson kernel and The complex gamma function.

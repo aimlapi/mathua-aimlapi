@@ -2,6 +2,8 @@
 
 A nondeterministic finite automaton may have several transitions for one symbol and may change state without reading input. Determinisation turns it into an equivalent DFA.
 
+This lesson develops Nondeterministic finite automata in discrete math. It brings together States and transitions, Subset construction and Membership and epsilon closures and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## States and transitions
 
 An NFA has a finite state set, an alphabet, a transition relation and a set of accepting states. A transition relation may offer zero, one or several next states. Epsilon edges allow a state change without consuming a letter.
@@ -43,3 +45,11 @@ Let $N$ accept binary words ending in $ab$, over the alphabet $\{a,b\}$, with st
 ### Common mistake
 
 Forgetting the $\varepsilon$-closure before and after each transition produces a DFA that rejects words the NFA accepts. The closure must be applied to the set of states reached, not just checked once at the start.
+
+## Definition
+
+A string is accepted when some run ends in an accepting state.
+
+## Related concepts
+
+This lesson builds on Finite state machines and provides the foundation for The pumping lemma for regular languages and Context-free grammars.

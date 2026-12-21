@@ -2,6 +2,8 @@
 
 The winding number counts signed turns of a closed curve about a point.
 
+This lesson develops Winding numbers in complex numbers. It brings together Definition, Multiple turns and Orientation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The winding number is the net change in argument along the curve divided by \(2\pi\).
@@ -47,3 +49,7 @@ Let $\gamma(t) = 2e^{2\pi i t}$, $t \in [0,1]$, the circle of radius 2 traversed
 ### Common mistake
 
 Forgetting orientation. The same circle traversed clockwise has winding number $-1$, and the formula returns $-2\pi i$, not $2\pi i$.
+
+## Related concepts
+
+This lesson builds on The winding number and applies them to Winding numbers.

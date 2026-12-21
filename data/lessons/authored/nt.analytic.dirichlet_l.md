@@ -2,6 +2,8 @@
 
 A Dirichlet L-function twists the zeta series by a character modulo q. The twist isolates primes in a chosen residue class.
 
+This lesson develops Dirichlet L-functions in number theory. It brings together Characters, The principal character and Nonvanishing at one and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Characters
 
 A Dirichlet character modulo q is a completely multiplicative function that is periodic and vanishes on non-units. The number of characters equals the totient of q.
@@ -45,3 +47,11 @@ Believing $L(1,\chi)$ could vanish for a real character: that vanishing is exact
 **Answer.** $L(1,\chi_4)=0.7854=\pi/4$, and the partial sums bracket it.
 
 **Check.** Averaging the last pair gives 0.7794, within 0.006 of $\pi/4$; the bracket narrows by roughly a factor of the next odd denominator each step.
+
+## Definition
+
+A Dirichlet character modulo q is a completely multiplicative function that is periodic and vanishes on non-units.
+
+## Related concepts
+
+This lesson builds on Dirichlet's theorem on arithmetic progressions and The explicit formula and provides the foundation for Chebyshev's bias.

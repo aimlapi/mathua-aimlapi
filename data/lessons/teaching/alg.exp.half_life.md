@@ -1,5 +1,7 @@
 # Half-Life and Exponential Decay
 
+This lesson develops Half-life and exponential decay in algebra. It brings together The Half-Life Model, Computing Remaining Amount and Solving for Time and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Half-Life Model
 
 Half-life is the time a decaying quantity needs to fall to half its initial size. If the half-life is h and the initial amount is A0, then after time t the amount is A0 times (1/2)^(t/h). The exponent counts how many half-lives have passed, which is why the model is exponential. After one half-life half remains, after two half-lives a quarter remains, and after three an eighth remains.
@@ -33,3 +35,11 @@ After each interval of length $h$ the amount halves, so after $m$ intervals it i
 ### Common mistake
 
 using $k=h\ln2$ or forgetting the logarithm base in the exponent.
+
+## Definition
+
+Half-life is the time a decaying quantity needs to fall to half its initial size.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and Exponential equations and applies them to Half-life and exponential decay.

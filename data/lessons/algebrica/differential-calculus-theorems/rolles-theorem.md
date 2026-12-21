@@ -1,3 +1,5 @@
+This lesson develops Rolle's theorem in calc1. It brings together Statement, A geometric view of Rolle’s theorem and Proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 Given a function \(f(x)\) defined on a closed and bounded interval \([a, b]\), such that the following conditions are satisfied:
@@ -157,3 +159,15 @@ To apply Rolle’s Theorem, the function must be differentiable on the open inte
   * **University of Washington J. Burke**. [Weierstrass Extreme Value Theorem](https://sites.math.washington.edu/~burke/crs/408/lectures/L3-Multivariable-Calc-Review.pdf)
 
   * **University of Chicago J. Murphy**. [Topological Proofs of the Extreme and
+
+## Definition
+
+Given a function \(f(x)\) defined on a closed and bounded interval \([a, b]\), such that the following conditions are satisfied:.
+
+### Common mistake
+
+A common mistake when working with Rolle's theorem is to skip the step "Check continuity, differentiability, f(a) = f(b)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and Derivative as slope of tangent line and provides the foundation for Mean value theorem (Lagrange).

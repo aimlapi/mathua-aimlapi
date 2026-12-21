@@ -25,3 +25,11 @@ Count the divisors of 36. Its prime form is \(2^2 \times 3^2\), so the count is 
 ### Common mistake
 
 Counting the exponents instead of adding one to each before multiplying.
+
+## Definition
+
+Counting divisors is easier from the prime factorisation than by testing every number in turn.
+
+## Related concepts
+
+This lesson builds on Find factors of a number and applies them to Number of positive divisors.

@@ -51,3 +51,11 @@ Compute the convergents of $\sqrt2 = [1; 2, 2, 2, \dots]$.
 ### Common mistake
 
 Reusing $a_n$ for the numerator update but the previous partial quotient for the denominator, or starting the index at 1. Both recurrences use the same $a_n$; a mismatch produces convergents that do not alternate around the value.
+
+## Definition
+
+Truncating the expansion gives convergents, which are the best rational approximations with small denominators.
+
+## Related concepts
+
+This lesson builds on Solving linear recurrences and applies them to Continued fraction expansions.

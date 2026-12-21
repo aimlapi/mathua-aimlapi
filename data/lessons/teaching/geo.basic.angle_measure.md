@@ -52,3 +52,11 @@ Angles are measured in degrees, with a full turn equal to 360°, or in radians, 
 ## Derivation
 
 One degree is defined as 1/360 of a full rotation, so a right angle is 90° and a straight angle 180°. Radian measure is arc length over radius on the unit circle, and the circumference 2π gives the conversion factor. Both scales are proportional, so conversion is a single multiplication.
+
+### Common mistake
+
+A common mistake when working with Measuring angles in degrees is to skip the step "Center the protractor on the vertex B" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of angles: acute, right, obtuse and provides the foundation for Complementary and supplementary angles, Triangle angle sum is 180 degrees and Radians and degrees conversion.

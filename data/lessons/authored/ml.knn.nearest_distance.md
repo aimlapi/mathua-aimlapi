@@ -1,5 +1,7 @@
 # Nearest-neighbour distance
 
+This lesson develops Nearest-neighbour distance in machine learning. It brings together Measuring to the neighbours, Squared distances and Choosing k and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Measuring to the neighbours
 
 A nearest-neighbour classifier stores the training points and, for a new query, finds the ones closest to it. The label is then decided by those neighbours, so the distance computation is the whole of the method.
@@ -39,3 +41,11 @@ The first statement is the standard consistency theorem: the $k$ nearest neighbo
 ### Common mistake
 
 using $k$ even for a two-class problem; ties then need a rule and the vote is unstable.
+
+## Definition
+
+The label is then decided by those neighbours, so the distance computation is the whole of the method.
+
+## Related concepts
+
+This lesson builds on Forward pass and provides the foundation for k-means clustering and Synthetic minority oversampling.

@@ -44,3 +44,11 @@ Counting the trivial zeros at the negative even integers: $N(T)$ counts only zer
 **Answer.** $N(30)=3$ matches the formula's main term 2.69 to within the stated error.
 
 **Check.** At $T=50$ the zeros add 30.4249, 32.9351, 37.5862, 40.9187, 43.3271, 48.0052, 49.7738, so $N(50)=10$; the main term is $7.9577\cdot\log(50/17.0793)=7.9577\cdot1.0740=8.546$, and the $O(\log T)$ correction of about 1.5 closes the gap.
+
+## Definition
+
+This density is what makes the zeros a statistical object.
+
+## Related concepts
+
+This lesson builds on The zeta functional equation and provides the foundation for The explicit formula.

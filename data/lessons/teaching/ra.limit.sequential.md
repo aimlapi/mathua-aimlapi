@@ -39,3 +39,11 @@ Show $[0,1]$ is sequentially compact directly.
 ### Counterexample
 
 The equivalence is false outside metric spaces. In $\{0,1\}^{[0,1]}$ with the product topology, the space is compact by Tychonoff, but the sequence of coordinate functions $x \mapsto x(n)$ has no convergent subsequence, because any two distinct coordinates differ somewhere. Compactness and sequential compactness separate in the absence of a metric.
+
+### Common mistake
+
+A common mistake when working with The sequential criterion is to skip the step "Take a sequence approaching the point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The limit of a function and Convergence of sequences and applies them to The sequential criterion.

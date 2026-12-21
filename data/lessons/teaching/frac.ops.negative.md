@@ -43,3 +43,11 @@ Use the common denominator 12:
 ### Common mistake
 
 A minus sign is not attached to both parts. \(-\frac{3}{4}\) is not \(\frac{-3}{-4} = \frac{3}{4}\). The fraction is negative as a whole, and the three forms \(-\frac{3}{4}\), \(\frac{-3}{4}\) and \(\frac{3}{-4}\) all equal \(-0.75\).
+
+## Definition
+
+The value is the same in all three forms.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and Multiply and divide with negatives and provides the foundation for Subtractions that give a negative result, Negative mixed numbers as improper fractions and Equations with fractional coefficients.

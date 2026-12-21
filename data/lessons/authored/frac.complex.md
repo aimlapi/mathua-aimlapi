@@ -37,3 +37,11 @@ Simplify \(\dfrac{\frac{3}{4}}{\frac{9}{8}}\).
 Invert only the denominator. Inverting both fractions turns
 \(\frac{3}{4}\div\frac{9}{8}\) into \(\frac{4}{3}\cdot\frac{8}{9}\), which is \(\frac{32}{27}\), not
 \(\frac{2}{3}\). The main fraction bar decides which fraction is the divisor.
+
+## Definition
+
+A complex fraction is a quotient in which the numerator, the denominator or both are themselves fractions.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and provides the foundation for Simplifying a complex fraction.

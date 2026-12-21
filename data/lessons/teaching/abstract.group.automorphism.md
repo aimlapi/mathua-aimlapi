@@ -45,3 +45,11 @@ Compute $\operatorname{Aut}(C_n)$.
 ### Counterexample
 
 Not every automorphism is inner. For $C_3 \times C_3$ the map $(a,b) \mapsto (a, ab)$ is an automorphism, but every inner automorphism is trivial because the group is abelian, so $\operatorname{Inn}$ is trivial while $\operatorname{Aut} \cong GL_2(\mathbb{F}_3)$ has order 48. Inner automorphisms measure nonabelianness, not the full symmetry of the group.
+
+### Common mistake
+
+A common mistake when working with Group automorphisms is to skip the step "Check bijectivity and the product rule" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group homomorphisms and Symmetric groups S_n and provides the foundation for Semidirect products.

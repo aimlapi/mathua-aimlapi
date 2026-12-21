@@ -30,3 +30,7 @@ The first term converges to $g'(\mu)$ times the normal limit, and the second is 
 ### Common mistake
 
 using the delta method when $g'(\mu)=0$. Then the first-order term vanishes and the limit is governed by the second derivative, which produces a scaled chi-square law rather than a normal one; the normal approximation with zero variance is meaningless.
+
+## Related concepts
+
+This lesson builds on The central limit theorem and applies them to The delta method.

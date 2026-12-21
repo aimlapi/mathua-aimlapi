@@ -41,3 +41,11 @@ Run the Euclidean algorithm in $\mathbb{Z}[i]$ with the norm $N(a+bi) = a^2 + b^
 ### Counterexample
 
 Not every PID admits a Euclidean function, so the converse fails. The ring $\mathbb{Z}[(1+\sqrt{-19})/2]$ is a PID but has no Euclidean function; the obstruction is arithmetic, since a Euclidean domain must have units mapping onto a set that separates all classes. The implication Euclidean $\Rightarrow$ PID is sharp, and using it backwards produces false claims.
+
+### Common mistake
+
+A common mistake when working with Euclidean domains is to skip the step "Write a = qb + r" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rings and fields, Ideals in rings and Polynomial rings and field extensions and provides the foundation for Principal ideal domains.

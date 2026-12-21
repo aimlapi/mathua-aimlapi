@@ -41,3 +41,11 @@ For a pure integer program in tableau form, a row reads \(x_B + \sum_j \bar a_j 
 ### Common mistake
 
 Forgetting the slack columns in the cut. The row is an identity across all columns, and omitting a slack variable produces an inequality that can cut off integer feasible points.
+
+## Definition
+
+A Gomory cut is derived from a row of the optimal simplex tableau.
+
+## Related concepts
+
+This lesson builds on Branch and cut and The simplex pivot and applies them to Gomory cuts.

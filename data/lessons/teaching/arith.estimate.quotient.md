@@ -27,3 +27,11 @@ An estimate rounded from the dividend and the divisor is not the quotient, and w
 ## Worked example
 
 \(623 \div 8\). Replace 623 with 640, a multiple of 8: \(640 \div 8 = 80\). The exact quotient is 77.875, so 80 is within about 3 percent.
+
+## Definition
+
+Estimation gives a quotient that is close enough to check a written answer or to plan without a calculator.
+
+## Related concepts
+
+This lesson builds on Round to nearest 10 and Divide by a two-digit divisor and provides the foundation for Estimating quotients with compatible numbers.

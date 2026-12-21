@@ -2,6 +2,8 @@
 
 ![Graph of a linear equation](/diagrams/algebrica/linear-equation-graph.svg)
 
+This lesson develops Slope-intercept form y = mx + b in algebra. It brings together Definition, One-variable linear equations and Two-variable linear equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A linear equation in the unknowns \(x_1, x_2, \ldots, x_n\) is an algebraic equation of degree one, in which each variable appears with exponent equal to 1 and never multiplied by another variable. Its standard form is:
@@ -284,3 +286,7 @@ Graph $y=\tfrac23x-1$ and read off two points.
 ### Common mistake
 
 Reading the slope as $\tfrac32$ and stepping up 3 for 2 across, which tilts the line too steeply.
+
+## Related concepts
+
+This lesson builds on Slope of a line from two points and provides the foundation for Graph a linear equation, Standard form of a linear equation Ax + By = C, Parallel and perpendicular lines and Systems of equations: substitution method.

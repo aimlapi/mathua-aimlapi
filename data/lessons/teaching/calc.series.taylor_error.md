@@ -43,3 +43,15 @@ This follows by induction on \(n\): the case \(n=0\) is the fundamental theorem 
 |R_n(x)|\le\frac{M}{n!}\int_0^x(x-t)^n\,dt=\frac{M}{(n+1)!}x^{n+1}.
 \]
 This is the Lagrange remainder bound. If the derivatives are bounded by \(M\) for all \(n\) on the interval, the bound tends to zero and the Taylor series converges to the function there. The bound is an upper estimate, not the actual error; for alternating series the next-term bound is usually smaller. The remainder formula also shows why the next term of the series is not the error in general: the error depends on the size of the derivative between the centre and the point, not on the derivative at the centre alone.
+
+## Definition
+
+Write \(f(x)=P_n(x)+R_n(x)\), where \(P_n\) is the Taylor polynomial of degree \(n\) at \(a\).
+
+### Common mistake
+
+A common mistake when working with Taylor remainder and error bounds is to skip the step "Define the Taylor remainder" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and Alternating series remainder estimate and provides the foundation for Estimating the sum of a series.

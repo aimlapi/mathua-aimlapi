@@ -35,3 +35,7 @@ The surface of genus $g$ is a sphere with $g$ handles, and each handle lowers th
 ### Common mistake
 
 Using the sphere bound $3n-6$ on a surface of positive genus, which wrongly declares toroidal graphs nonembeddable.
+
+## Related concepts
+
+This lesson builds on Planar graphs and Euler's formula and provides the foundation for Crossing number, The nonorientable genus and Toroidal graphs.

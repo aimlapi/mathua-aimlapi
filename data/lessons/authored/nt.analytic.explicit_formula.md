@@ -46,3 +46,11 @@ $$\psi(10)=3\log 2+2\log 3+\log 5+\log 7.$$
 **Answer.** $\psi(10)=7.8319$, and the main terms overshoot it by $8.1671-7.8319=0.3352$, which the zero sum subtracts.
 
 **Check.** $\psi(10)-\psi(5)=\log 2+\log 3+\log 7=\log 42=3.7377$, and the direct sums give $7.8319-4.0943=3.7376$, so the two computations agree to four decimals.
+
+## Definition
+
+It is the exact bridge between primes and the zeta function.
+
+## Related concepts
+
+This lesson builds on Counting zeta zeros and Chebyshev functions and provides the foundation for Dirichlet L-functions.

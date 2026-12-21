@@ -2,6 +2,8 @@
 
 A signed angle records direction as well as size, with counterclockwise rotation positive and clockwise rotation negative.
 
+This lesson develops Signed angles and clockwise rotation in trigonometry. It brings together Positive and negative rotation, Coterminal angles and Reducing a large negative angle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Positive and negative rotation
 
 The sign attaches to the direction of the turn, so the same terminal side can be reached two ways.
@@ -50,3 +52,15 @@ Compute $\sin(-30^\circ)$, $\cos(-30^\circ)$ and $\tan(-30^\circ)$.
 ### Counterexample
 
 Orientation matters in the rotation formulas, and ignoring a sign reverses a rotation. Rotating a point by $-\pi/2$ and by $+\pi/2$ send $(1,0)$ to $(0,-1)$ and $(0,1)$ respectively; treating the two as equal would place every image on the wrong side. The sign of an angle is a real degree of freedom, not a convention to be discarded.
+
+## Definition
+
+An angle of -60 degrees is a clockwise turn of 60 degrees; its terminal side is the same as that of 300 degrees.
+
+### Common mistake
+
+A common mistake when working with Signed angles and clockwise rotation is to skip the step "Give counterclockwise rotation a positive sign" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Coterminal angles and Reference angles and quadrants and applies them to Signed angles and clockwise rotation.

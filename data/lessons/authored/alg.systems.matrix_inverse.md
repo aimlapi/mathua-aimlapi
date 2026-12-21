@@ -53,3 +53,11 @@ Solve $\begin{cases}4x+3y=10\\2x+5y=12\end{cases}$ by inversion.
 ### Common mistake
 
 Multiplying on the right, $\mathbf bA^{-1}$, which is not even conformable for a column vector.
+
+## Definition
+
+When the coefficient matrix \(A\) is invertible, multiplying both sides by \(A^{-1}\) gives \(\mathbf{x} = A^{-1}\mathbf{b}\).
+
+## Related concepts
+
+This lesson builds on Solving systems with matrices and applies them to Solving systems with inverse matrices.

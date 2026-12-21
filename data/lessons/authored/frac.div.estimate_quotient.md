@@ -22,3 +22,11 @@ Division by a fraction below 1 enlarges the dividend, so the estimate can exceed
 Estimating \(\frac{7}{8} \div \frac{1}{4}\) as less than 1 because "division makes smaller"
 is wrong; the answer is 3.5. Only a divisor above 1 makes a quotient smaller than the
 dividend.
+
+## Definition
+
+Because division by a fraction below 1 enlarges the dividend, the estimate is often larger than the dividend itself.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Estimating a quotient of fractions.

@@ -2,6 +2,8 @@
 
 A graph is \(k\)-critical when its chromatic number is \(k\) but every proper subgraph is \((k-1)\)-colorable. Critical graphs are the minimal obstructions to colouring.
 
+This lesson develops Color-critical graphs in graph theory. It brings together The minimum degree, The edge lower bound and Critical examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The minimum degree
 
 A \(k\)-critical graph has minimum degree at least \(k-1\). A vertex of smaller degree could be removed, the rest coloured with \(k-1\) colours, and the vertex recoloured with a spare colour.
@@ -43,3 +45,11 @@ Check the two basic examples.
 ### Common mistake
 
 Calling every graph with $\chi=k$ critical; criticality requires every single-vertex deletion to drop the chromatic number.
+
+## Definition
+
+A graph is \(k\)-critical when its chromatic number is \(k\) but every proper subgraph is \((k-1)\)-colorable.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and applies them to Color-critical graphs.

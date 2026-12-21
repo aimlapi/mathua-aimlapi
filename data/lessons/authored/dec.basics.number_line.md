@@ -37,3 +37,15 @@ Place 0.35 and 0.4 on a number line marked in tenths.
 ### Common mistake
 
 A number line is not a ruler with even spacing by digit count. The gap from 0.1 to 0.2 is the same size as from 0.9 to 1.0, so a point "one mark along" is not one unit; it is one tenth. Reading position by counting marks instead of by place value misplaces every point.
+
+## Definition
+
+Between any two decimals there are more decimals, which is why the line is dense rather than made of separate steps.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Compare decimal values and applies them to Decimals on a number line.

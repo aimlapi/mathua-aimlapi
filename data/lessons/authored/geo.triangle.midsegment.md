@@ -1,5 +1,7 @@
 # Midsegments
 
+This lesson develops Midsegments in geometry. It brings together Half of the third side, Why it is half and Three midsegments and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Half of the third side
 
 A midsegment joins the midpoints of two sides of a triangle. It is parallel to the third side and half its length, so a third side of 14 gives a midsegment of 7.
@@ -38,3 +40,19 @@ The segment joining the midpoints of two sides of a triangle is parallel to the 
 ## Derivation
 
 With the vertex at the origin and the two sides given by vectors u and v, the midpoints are u/2 and v/2, so the midsegment vector is (v − u)/2, parallel to the third side v − u and half its length. The small triangle cut off is therefore similar to the original with ratio 1/2.
+
+## Definition
+
+It is parallel to the third side and half its length, so a third side of 14 gives a midsegment of 7.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Midsegments is to skip the step "State both properties" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Similar figures and scale factors and applies them to Midsegments.

@@ -2,6 +2,8 @@
 
 A uniform limit of continuous functions is continuous. Pointwise limits need not be, so uniformity is exactly the strength this theorem needs.
 
+This lesson develops Uniform limits of continuous functions in real analysis. It brings together The uniform metric, Continuity is preserved and Interchanging limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The uniform metric
 
 The distance between bounded functions is \(d(f,g) = \sup_x |f(x) - g(x)|\). The sequence \(f_n(t) = \sqrt{t^2 + 1/n}\) converges to \(|t|\) with \(d(f_n, |\cdot|) \le 1/\sqrt{n}\), which is 0.1 at \(n = 100\). Convergence in this metric is uniform convergence.
@@ -41,3 +43,15 @@ Show $\sum_{n\ge1} \frac{\sin(nx)}{n^2}$ defines a continuous function.
 ### Counterexample
 
 Pointwise limits need not be continuous, and the standard family shows it. Let $f_n(x) = x^n$ on $[0,1]$. Each $f_n$ is continuous, and the pointwise limit is 0 on $[0,1)$ and 1 at $x = 1$, which is discontinuous. The convergence is not uniform: near $x = 1$ the graph drops from 1 to 0 over a shrinking interval, so the sup distance from the limit stays at 1.
+
+## Definition
+
+A uniform limit of continuous functions is continuous.
+
+### Common mistake
+
+A common mistake when working with Uniform limits of continuous functions is to skip the step "Define the sup distance" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform continuity and applies them to Uniform limits of continuous functions.

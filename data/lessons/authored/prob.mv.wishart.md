@@ -2,6 +2,8 @@
 
 The Wishart distribution is the law of a sum of outer products of independent Gaussian vectors. It generalises the chi-squared distribution to matrices.
 
+This lesson develops The Wishart distribution in probability theory. It brings together Definition, Mean and Special case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For \(n\) independent centred Gaussian vectors with covariance \(\Sigma\), the sum of their outer products is Wishart with \(n\) degrees of freedom.
@@ -78,3 +80,7 @@ For the cross term, \(\sigma_{11}\sigma_{12}+\sigma_{11}\sigma_{12}=2\sigma_{11}
 ### Common mistake
 
 The entries of \(W\) are not independent scaled chi-square variables. That description holds only when \(\Sigma\) is diagonal, where the off-diagonal entries are centred but still correlated with the diagonal. Here \(\operatorname{Cov}(w_{11},w_{12})=20\neq0\).
+
+## Related concepts
+
+This lesson builds on Covariance matrices and applies them to The Wishart distribution.

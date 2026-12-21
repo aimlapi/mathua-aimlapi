@@ -43,3 +43,15 @@ A positive integer $n$ is a sum of two squares if and only if every prime $q \eq
 ## Derivation
 
 If $n = a^2 + b^2$ then $n = N(a + bi)$, and factoring $a + bi$ in $\mathbb{Z}[i]$ shows each inert prime $q \equiv 3 \pmod 4$ appears in $N(a+bi)$ with even total exponent, because inert primes occur only in conjugate-equal pairs inside a single factor. Conversely, given the parity condition, write $n = 2^e \prod p_i^{a_i} \prod q_j^{2b_j}$ with $p_i \equiv 1 \pmod 4$; split each $p_i = \pi_i \bar\pi_i$, use $2 = -i(1+i)^2$, and take $a + bi = (1+i)^e \prod \pi_i^{a_i} \prod q_j^{b_j}$, whose norm is $n$. The representation is not unique when $n$ has several split primes, because different distributions of the $\pi_i$ and $\bar\pi_i$ give different points of the same norm.
+
+## Definition
+
+An integer is a sum of two squares exactly when every prime congruent to 3 mod 4 appears to an even power.
+
+### Common mistake
+
+A common mistake when working with The two-squares theorem is to skip the step "Factor the integer" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Gaussian primes and provides the foundation for Theta series of the square lattice.

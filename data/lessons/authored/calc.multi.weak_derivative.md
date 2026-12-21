@@ -2,6 +2,8 @@
 
 A weak derivative moves the derivative onto a test function.
 
+This lesson develops Weak derivatives in calc3. It brings together The integration by parts definition, An example with a corner and Sobolev regularity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The integration by parts definition
 
 A function \(v\) is the weak derivative of \(u\) when the integral of \(u\) against a test derivative equals minus the integral of \(v\) against the test function.
@@ -63,3 +65,7 @@ weak derivative is the piecewise derivative.
 
 Believing the weak derivative must be continuous, or that a corner rules it out. Corners are fine;
 a jump in $u$ itself is not (then a delta term appears).
+
+## Related concepts
+
+This lesson builds on The Dirac delta in several variables and Green functions for the Laplacian and provides the foundation for Sobolev spaces.

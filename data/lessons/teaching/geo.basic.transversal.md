@@ -37,3 +37,19 @@ Translate one intersection along the transversal to the other; a translation map
 ## Worked example
 
 Two parallel lines are cut by a transversal and one alternate interior angle is 68°. Find the corresponding angle and the same-side interior angle. **Step 1.** Corresponding equals 68° by the translation. **Step 2.** Same-side interior is supplementary: 112°. **Step 3.** Alternate interior on the other side is 68°. **Answer.** 68° and 112°. **Check.** 68 + 112 = 180, as a linear pair requires.
+
+## Definition
+
+Transversal Lines is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Transversals and angle pairs is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Vertical angles and parallel lines and Types of angles: acute, right, obtuse and applies them to Transversals and angle pairs.

@@ -1,5 +1,7 @@
 # Arc length of parametric curves
 
+This lesson develops Arc length of parametric curves in calc2. It brings together The speed of a parametrisation, The length integral and A straight segment and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The speed of a parametrisation
 
 A parametrisation \(x(t), y(t)\) moves along a curve with speed \(\sqrt{x'(t)^2 + y'(t)^2}\). For \(x = t^2\) and \(y = t^3\) the derivatives at \(t = 1\) are 2 and 3, so the speed there is \(\sqrt{13} \approx 3.606\). Speed is a rate per unit of the parameter.
@@ -35,3 +37,15 @@ Partition the parameter interval at $a=t_0<t_1<\dots<t_n=b$. On the $i$-th subin
 $$\sqrt{(\Delta x_i)^2+(\Delta y_i)^2}=\sqrt{x'(\xi_i)^2+y'(\eta_i)^2}\,\Delta t_i.$$
 
 As the mesh shrinks, both $\xi_i$ and $\eta_i$ approach the same point and the square root approaches the speed there, uniformly because the derivatives are continuous on a closed interval. The chord sums therefore converge to the integral of speed, and for a rectifiable curve the limit is independent of the partition. The same argument applies in three dimensions, where the speed is $\sqrt{x'^2+y'^2+z'^2}$.
+
+## Definition
+
+For \(x = t^2\) and \(y = t^3\) the derivatives at \(t = 1\) are 2 and 3, so the speed there is \(\sqrt{13} \approx 3.606\).
+
+### Common mistake
+
+A common mistake when working with Arc length of parametric curves is to skip the step "Differentiate both coordinate functions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arc length of a curve and applies them to Arc length of parametric curves.

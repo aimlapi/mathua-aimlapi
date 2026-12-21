@@ -37,3 +37,11 @@ Linearise the stationarity condition: \(0=f'(x_k)+f''(x_k)(x-x_k)\). Solving giv
 ### Common mistake
 
 Using Newton where the Hessian is negative or singular. On \(f(x)=-x^2\) the step reverses direction and runs away, and where \(f''=0\) the update is undefined.
+
+## Definition
+
+Each step multiplies the inverse Hessian by the gradient and subtracts, which is the same formula as a root-finding Newton step applied to the gradient.
+
+## Related concepts
+
+This lesson builds on The Hessian matrix and Newton's method for approximating roots and provides the foundation for The BFGS update and Regularised Newton systems.

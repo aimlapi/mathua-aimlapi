@@ -1,3 +1,5 @@
+This lesson develops Indeterminate forms of limits in calc1. It brings together What are indeterminate forms?, The form \\( \frac{0}{0} \\) and The form \\( \dfrac{\infty}{\infty} \\) and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are indeterminate forms?
 
 When working with limits, we will often come across expressions like these:
@@ -164,16 +166,16 @@ All seven indeterminate forms share a fundamental limitation: the symbolic expre
 
 ## Structural reduction of indeterminate forms
 
-|   
----|---  
-\[\dfrac{0}{0}\]| Factor and simplify, or apply [L’Hôpital’s Rule](<../hopital-rule/>)  
-\[\dfrac{\infty}{\infty}\]| Factor out the dominant term, or apply L’Hôpital’s Rule  
-\[0 \cdot \infty\]| Rewrite as \(\dfrac{0}{1/\infty}\) or \(\dfrac{\infty}{1/0}\) to obtain \(\dfrac{0}{0}\) or \(\dfrac{\infty}{\infty}\)  
-\[\infty - \infty\]| Multiply by the conjugate, or find a common denominator  
-\[1^{\infty}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
-\[0^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
-\[\infty^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)  
-  
+|
+---|---
+\[\dfrac{0}{0}\]| Factor and simplify, or apply [L’Hôpital’s Rule](<../hopital-rule/>)
+\[\dfrac{\infty}{\infty}\]| Factor out the dominant term, or apply L’Hôpital’s Rule
+\[0 \cdot \infty\]| Rewrite as \(\dfrac{0}{1/\infty}\) or \(\dfrac{\infty}{1/0}\) to obtain \(\dfrac{0}{0}\) or \(\dfrac{\infty}{\infty}\)
+\[\infty - \infty\]| Multiply by the conjugate, or find a common denominator
+\[1^{\infty}\]| Take the logarithm and reduce to \(0 \cdot \infty\)
+\[0^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)
+\[\infty^{0}\]| Take the logarithm and reduce to \(0 \cdot \infty\)
+
 ## Selected references
 
   * **MIT, D.J. Kleitman**. [Indeterminate Forms and L’Hôpital’s Rule](https://math.mit.edu/~djk/18_01/chapter26/contents.html)
@@ -201,3 +203,11 @@ The claim is that no single value is forced, and it is proved by exhibiting pair
 ### Common mistake
 
 The symbol \(0/0\) is not a number and must never be simplified to 0 or 1. A related error is to apply l'Hopital's rule to a form that is not indeterminate, such as \(1/0\) or \(2/3\), where the rule does not apply and can produce a wrong value. Finally, rewriting \(1^\infty\) as \(e^{0}\) loses the rate at which the exponent grows, which is precisely what determines the limit.
+
+## Definition
+
+These are called **indeterminate forms** because the value of the limit cannot be determined just by looking at them.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and provides the foundation for L'Hopital's rule.

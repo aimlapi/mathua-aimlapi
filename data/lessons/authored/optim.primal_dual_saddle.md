@@ -45,3 +45,11 @@ for all feasible \(x\) and all \(y \ge 0\). The left inequality forces \(g(x^\st
 ### Common mistake
 
 Maximising the dual without keeping \(y \ge 0\). Negative multipliers correspond to constraints that push the wrong way, and a dual optimum outside the orthant has no primal counterpart.
+
+## Definition
+
+The primal variable minimises and the multiplier maximises, and the saddle point is exactly the primal-dual optimal pair when strong duality holds.
+
+## Related concepts
+
+This lesson builds on Saddle points, Equality-constrained optimization and Strong duality and provides the foundation for The extragradient method.

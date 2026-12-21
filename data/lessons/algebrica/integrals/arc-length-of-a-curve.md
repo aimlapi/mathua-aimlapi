@@ -1,3 +1,5 @@
+This lesson develops Arc length of a curve in calc2. It brings together From straight segments to curved arcs, Polygonal approximation and the differential element and Arc length in Cartesian form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From straight segments to curved arcs
 
 The notion of length is immediate for a straight segment, since two points in the plane determine a single line and the Euclidean distance provides an unambiguous measurement. When the path between two points is not straight but follows the graph of a function, the same intuitive idea of measuring a physical thread laid along the curve must be turned into a precise analytical definition. The construction that achieves this goal is the same that underlies the [definite integral](<../definite-integrals/>): one approximates the curve by simpler objects whose length is already known, and then refines the approximation by a limiting procedure.
@@ -181,3 +183,11 @@ which is a Riemann sum for $\sqrt{1+f'^2}$. When $f'$ is continuous the sums con
 $$L=\int_a^b\sqrt{1+f'(x)^2}\,dx.$$
 
 The approximation is exact in the limit: the difference between the chord and the arc over one subinterval is $o(\Delta x)$ uniformly, because the tangent direction varies continuously. A curve given parametrically uses the same argument with the speed replacing the slope factor.
+
+### Common mistake
+
+A common mistake when working with Arc length of a curve is to skip the step "Approximate the curve by polygonal segments" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Surface area of solids of revolution, Arc length of parametric curves, Area under a parametric curve and Arc length of a parametrised curve.

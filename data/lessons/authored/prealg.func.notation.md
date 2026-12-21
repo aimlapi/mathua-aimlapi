@@ -37,3 +37,11 @@ For f(x) = 2x² − 1, find f(3) and f(−2).
 ### Common mistake
 
 f(3) does not mean f times 3. Multiplying the rule by 3 gives 3(2x² − 1), a different function with a variable still in it, while f(3) is a single number. The parentheses after the function name mean "evaluated at".
+
+## Definition
+
+Function notation names the rule and the input together: f(3) means the output of the function f when the input is 3.
+
+## Related concepts
+
+This lesson builds on Function tables and applies them to Function notation.

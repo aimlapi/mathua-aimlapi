@@ -1,5 +1,7 @@
 # Volumes by known cross sections
 
+This lesson develops Volumes by known cross sections in calc2. It brings together Slicing a solid, The volume integral and Square cross sections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Slicing a solid
 
 A solid is sliced by planes perpendicular to an axis. Each slice has a known area \(A(x)\). A block of length 3 with square sections of side 2 has area 4 at every slice, so its volume is 12. Summing thin slabs and taking the limit turns that count into an integral.
@@ -35,3 +37,15 @@ Slice the solid by planes perpendicular to the $x$-axis at $a=x_0<x_1<\dots<x_n=
 $$\sum m_i\Delta x_i\le V\le \sum M_i\Delta x_i.$$
 
 When the area function is continuous, both Riemann sums converge to $\int_a^b A(x)\,dx$ as the mesh shrinks. The volume is therefore the integral of the cross-sectional area, whatever the shape of the section, because only its area enters the bound.
+
+## Definition
+
+A solid is sliced by planes perpendicular to an axis.
+
+### Common mistake
+
+A common mistake when working with Volumes by known cross sections is to skip the step "Describe a slice perpendicular to an axis" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of solids of revolution and Disc method for volumes of revolution and applies them to Volumes by known cross sections.

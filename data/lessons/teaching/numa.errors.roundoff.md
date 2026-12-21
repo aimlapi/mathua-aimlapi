@@ -36,3 +36,7 @@ Add $10^{7}$ copies of $10^{-7}$ in double precision.
 ### Common mistake
 
 Blaming the hardware for a wrong sum when the algorithm added a huge number before a small one.
+
+## Related concepts
+
+This lesson builds on Absolute and relative error and provides the foundation for Catastrophic cancellation and Floating-point representation error.

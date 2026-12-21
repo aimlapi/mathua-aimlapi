@@ -2,6 +2,8 @@
 
 The survival function gives the probability that a lifetime exceeds a given time. It is one minus the distribution function.
 
+This lesson develops Survival functions in probability theory. It brings together Properties, Moments and Comparison and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Properties
 
 Survival is non-increasing, starts at one and tends to zero, with the limit equal to the probability of immortality.
@@ -59,3 +61,11 @@ E[T]=\frac12\int_0^{\infty}u^{-1/2}e^{-u}\,du
 ### Common mistake
 
 The mean is not the time at which the survival curve crosses one half. That crossing is the median, and here the median 0.8326 differs from the mean 0.8862. The identity \(E[T]=\int S\) computes the mean, while \(S(t)=1/2\) computes the median.
+
+## Definition
+
+It is one minus the distribution function.
+
+## Related concepts
+
+This lesson builds on The hazard rate and provides the foundation for The Weibull distribution and Reliability functions.

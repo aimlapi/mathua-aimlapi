@@ -65,3 +65,7 @@ Existence: for each $i$ set $M_i=M/m_i$ and let $y_i$ satisfy $M_iy_i\equiv 1\pm
 ### Common mistake
 
 Using moduli that are not pairwise coprime and expecting a solution: $x\equiv 1\pmod 4$, $x\equiv 2\pmod 6$ has none, since a solution would be odd and even at once.
+
+## Related concepts
+
+This lesson builds on Congruence relations and Bézout's identity and provides the foundation for Order modulo n and Shamir secret sharing.

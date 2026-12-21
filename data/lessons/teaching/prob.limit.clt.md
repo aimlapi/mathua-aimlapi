@@ -43,3 +43,7 @@ Hence \(\varphi_{Z_n}(t)\to e^{-t^2/2}\), which is the characteristic function o
 ### Common mistake
 
 The theorem gives convergence in distribution, not convergence of densities. A lattice variable such as a standardised binomial has a probability mass function that oscillates and does not converge pointwise; only the cumulative distribution converges. A local limit theorem needs extra conditions, such as a lattice span and a smoothness assumption.
+
+## Related concepts
+
+This lesson builds on Chebyshev's inequality and provides the foundation for The central limit theorem by characteristic functions, The delta method, Brownian motion and The Lindeberg condition.

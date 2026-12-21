@@ -59,3 +59,11 @@ Let $\gamma(t) = e^{2\pi i \cdot 3t}$ and compute $\deg[\gamma]$.
 ### Counterexample
 
 The degree computation does not survive dropping the base point. The loop $t \mapsto e^{2\pi i t + i\pi}$ based at $-1$ has the same winding as $\gamma_1$, but it is not an element of $\pi_1(S^1, 1)$ at all, and conjugating it by a path from 1 to $-1$ changes the generator by a sign only because $\mathbb{Z}$ is abelian. For a space with non-abelian $\pi_1$, such as $S^1 \vee S^1$, changing the base point conjugates the class, and $aba^{-1}$ is a genuinely different element from $b$.
+
+### Common mistake
+
+A common mistake when working with Fundamental group calculations is to skip the step "Split a torus loop into factor loops" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and provides the foundation for Knot theory basics, Cohomology, Van Kampen theorem and Cellular homology.

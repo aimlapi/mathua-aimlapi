@@ -2,6 +2,8 @@
 
 The regular representation lets a group act on its own group algebra. It contains every irreducible representation with multiplicity equal to its degree.
 
+This lesson develops The regular representation in abstract algebra. It brings together Definition, Decomposition and Trivial copy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The group acts on the group algebra by left multiplication, giving a representation of dimension equal to the group order.
@@ -45,3 +47,11 @@ Apply the formula to $S_3$.
 ### Counterexample
 
 The decomposition fails in positive characteristic, so the assumption $\operatorname{char} k \nmid |G|$ matters. Over $\mathbb{F}_2$ the group algebra of $C_2$ is indecomposable and not a sum of simple modules, and the dimension count $1^2 \ne 2$ shows the failure. In that case the regular module has a composition series with repeated trivial factor, not a direct sum.
+
+### Common mistake
+
+A common mistake when working with The regular representation is to skip the step "Take the group algebra" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and applies them to The regular representation.

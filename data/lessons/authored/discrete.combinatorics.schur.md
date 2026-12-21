@@ -43,3 +43,11 @@ Partitions of 7 into distinct parts.
 ### Common mistake
 
 Assuming the parts are arranged in non-increasing order is right, but assuming the bijection is "keep the large parts" is wrong: the proof is a generating-function identity, and there is no term-by-term correspondence between individual partitions.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Pigeonhole principle and applies them to Schur numbers.

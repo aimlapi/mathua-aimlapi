@@ -1,3 +1,5 @@
+This lesson develops Big O notation in calc1. It brings together What is Big O notation, Example and The meaning of \\( O(1) \\) and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is Big O notation
 
 The symbol \( O(x) \), commonly known as big O of \( x \), is part of the Landau symbol family. It represents the concept of [asymptotic](<../asymptotes/>) upper bounds, signifying that a [function](<../functions>) does not grow faster than another function as the input approaches a specified [limit](<../limits>). Formally, it indicates that the ratio of the two functions remains bounded as the input approaches the limit.
@@ -175,3 +177,11 @@ If \(f=o(g)\), then for \(\varepsilon=1\) there is \(\delta>0\) with \(|f(x)/g(x
 ### Common mistake
 
 The symbol \(O(g)\) denotes a class of functions, not a single function, so an expression such as \(O(x)=O(x^2)\) as \(x\to 0\) is false in the set sense even though the reverse inclusion holds. It is also wrong to read \(f=O(g)\) as "\(f\) is approximately \(g\)": \(1000x=O(x)\) and \(\sin x=O(x)\), but neither is close to \(x\) in general.
+
+## Definition
+
+The symbol \( O(x) \), commonly known as big O of \( x \), is part of the Landau symbol family.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and provides the foundation for Asymptotic equivalence.

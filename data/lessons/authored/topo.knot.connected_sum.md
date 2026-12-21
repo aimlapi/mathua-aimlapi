@@ -2,6 +2,8 @@
 
 The connected sum cuts a small arc from each knot and joins the four endpoints. Additive invariants turn the operation into arithmetic.
 
+This lesson develops Connected sums of knots in topology. It brings together Crossing numbers, Genera and Alexander polynomials and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Crossing numbers
 
 Crossing numbers add under connected sum. The sum of the trefoil and the figure-eight has crossing number seven.
@@ -65,3 +67,15 @@ can be done in two ways whose results differ: take two copies of the positively 
 link; a band that respects the orientations gives the $(2,4)$ torus link, while a band that reverses
 one component gives a non-orientable band sum and a different link. For knots the band is forced,
 which is why the theorem is stated for knots.
+
+## Definition
+
+Connected sum is the addition of the knot monoid.
+
+### Common mistake
+
+A common mistake when working with Connected sums of knots is to skip the step "Add the crossing numbers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and applies them to Connected sums of knots.

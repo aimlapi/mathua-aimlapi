@@ -1,0 +1,120 @@
+# Alternating series remainder estimate
+
+This lesson focuses on Alternating series remainder estimate in the calc2 domain. It develops Remainder bound; Leibniz criterion refresher; Worked remainder examples and connects the key ideas through worked steps and checks. By the end you should be able to Bound |R(n)| by a(n+1); Require decreasing null sequence confidently.
+
+## What is Leibniz’s criterion used for
+
+Leibniz’s criterion is used to study the convergence of alternating [series](<../series>), those composed of an infinite sequence of positive and negative terms that alternate in sign. Consider the alternating series \[\sum_{n=1}^{+\infty} (-1)^n a_n \]
+
+where \( a_n \geq 0 \forall n \in \mathbb{N} \). Leibniz’s criterion states that the series converges if the following conditions are satisfied:
+
+  * The [sequence](<../sequence>) \( {a_n} \) is infinitesimal, that is the [limit](<../limits>) exists and is finite: \[\lim_{n \to +\infty} a_n = 0 \]
+
+  * \( {a_n} \) is eventually non-increasing, that is there exists an index \( n_0 \) such that for every \( n \geq n_0 \), it holds that: \[a_{n+1} \leq a_n \]
+
+
+In practice, Leibniz’s criterion allows one to immediately establish the convergence of a series based solely on the verification of the above conditions. However, the test is not generalizable and applies only to alternating series.
+
+
+If the series
+
+\[\sum_{n=1}^{+\infty} (-1)^k a_k \]
+
+is convergent and \( S \) is its sum, then for every \( n \in \mathbb{N} \), the error made by truncating the series at the \( n \)-th term is at most equal to the next term \( a_{n+1} \):
+
+\[\left| S - \sum_{k=1}^{n} (-1)^k a_k \right| \leq a_{n+1}. \]
+
+This means that if you are summing the alternating [harmonic series](<../harmonic-series>):
+
+\[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n} \]
+
+and you stop at the term \( n = 10 \), then the maximum error you are making is:
+
+\[\left| S - \sum_{k=1}^{10} \frac{(-1)^k}{k} \right| \leq \frac{1}{11} \]
+
+Leibniz’s criterion only tells us whether an alternating series converges; it provides no information about the actual sum of the series. To compute the sum, one must use other tools such as Taylor or Maclaurin series expansions, when available.
+
+## Proof
+
+Let \( {a_n} \) be a sequence of [positive real numbers](<../series-with-positive-terms/>) such that \( a_n \geq a_{n+1} \forall \, n \), and \( \lim_{n \to \infty} a_n = 0 \). We consider the alternating series:
+
+\[\sum_{n=1}^{\infty} (-1)^{n+1} a_n \]
+
+and aim to prove that it converges.
+
+
+To do this, we examine the sequence of partial sums:
+
+\[S_n = \sum_{k=1}^{n} (-1)^{k+1} a_k \]
+
+We analyze this sequence by distinguishing between the even and odd partial sums. When \( n \) is even, say \( n = 2m \), the sum becomes:
+
+\[S_{2m} = a_1 - a_2 + a_3 - a_4 + \cdots + a_{2m-1} - a_{2m}. \]
+
+Grouping the terms in pairs gives:
+
+\[S_{2m} = (a_1 - a_2) + (a_3 - a_4) + \cdots + (a_{2m-1} - a_{2m}). \]
+
+Since the sequence \( {a_n} \) is decreasing, each difference \( a_{k} - a_{k+1} \) is non-negative. Therefore, each term in the grouped sum is positive, and the sequence \( \lbrace S_{2m} \rbrace \) is increasing. Additionally, since each \( a_n > 0 \), the total sum is bounded above by \( a_1 \). Thus the subsequence \( \lbrace S_{2m} \rbrace \) converges.
+
+
+Next, we observe that the odd partial sums can be written as
+
+\[S_{2m+1} = S_{2m} + a_{2m+1}. \]
+
+Since \( \lim_{n \to \infty} a_n = 0 \), the difference between \( S_{2m+1} \) and \( S_{2m} \) tends to zero as \( m \to \infty \). Therefore, both subsequences \( \lbrace S_{2m} \rbrace \) and \( \lbrace S_{2m+1} \rbrace \) converge to the same limit.
+
+It follows that the full sequence \( \lbrace S_n \rbrace \) of partial sums converges, and hence the alternating series is convergent.
+
+## Example
+
+Let us consider the following alternating series:
+
+\[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n!} \]
+
+We define \( a_n = \frac{1}{n!} \), in this way we focus on analyzing the behavior of the [absolute values](<../absolute-value>) of the terms, which is essential when applying Leibniz’s criterion.
+
+
+To apply Leibniz’s criterion, we need to verify three conditions. First, the terms \( a_n \) are all positive for every \( n \in \mathbb{N} \). Second, the sequence \( {a_n} \) is decreasing. In fact, since the [factorial](<../factorial>) function grows rapidly, we have:
+
+\[a_{n+1} = \frac{1}{(n+1)!} < \frac{1}{n!} = a_n \]
+
+This confirms that the sequence is strictly decreasing. Third, the limit of the general term is zero:
+
+\[\lim_{n \to +\infty} \frac{1}{n!} = 0 \]
+
+Since all three conditions are satisfied, Leibniz’s criterion ensures that the series
+
+\[\sum_{n=1}^{+\infty} \frac{(-1)^n}{n!} \]
+
+converges.
+
+## Derivation
+
+Let $a_n$ decrease to zero and consider $S_N=\sum_{n=1}^N(-1)^{n+1}a_n$. Pair the terms:
+
+$$S_{2n}=(a_1-a_2)+(a_3-a_4)+\dots+(a_{2n-1}-a_{2n}).$$
+
+Each bracket is nonnegative because $a_n$ decreases, so the even partial sums increase. In the other pairing,
+
+$$S_{2n+1}=a_1-(a_2-a_3)-\dots-(a_{2n}-a_{2n+1}),$$
+
+each bracket is nonnegative and $S_{2n+1}\le a_1$, so the odd partial sums decrease and are bounded below. Moreover
+
+$$S_{2n+1}-S_{2n}=a_{2n+1}\to0,$$
+
+so the two subsequences converge to the same limit $S$. The even sums increase to $S$ and the odd sums decrease to $S$, which proves convergence. The error after $N$ terms is bounded by the first omitted term, because the true sum lies between consecutive partial sums and their distance is $a_{N+1}$:
+
+$$|S-S_N|\le a_{N+1}.$$
+
+## Definition
+
+Leibniz’s criterion is used to study the convergence of alternating [series](<../series>), those composed of an infinite sequence of positive and negative terms that alternate in sign.
+
+### Common mistake
+
+A common mistake when working with Alternating series remainder estimate is to skip the step "Bound |R(n)| by a(n+1)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion and provides the foundation for Taylor remainder and error bounds and Estimating the sum of a series.

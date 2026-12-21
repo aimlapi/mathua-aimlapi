@@ -1,5 +1,7 @@
 # Direct products of groups
 
+This lesson develops Direct products of groups in abstract algebra. It brings together Ordered Pairs, Element Orders and When the Product Is Cyclic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Ordered Pairs
 
 The direct product consists of pairs with coordinatewise multiplication.
@@ -53,3 +55,15 @@ Identify the order and structure of $\mathbb{Z}_4 \times \mathbb{Z}_6$.
 ### Counterexample
 
 A group with normal subgroups $H, K$ intersecting trivially and generating $G$ need not be their direct product. In $S_3$ take $H = A_3$ and $K = \{e, (12)\}$; they intersect trivially and generate $S_3$, but $K$ is not normal and the group is not $A_3 \times K$, which would be cyclic of order 6. The isomorphism $G \cong H \times K$ needs both factors normal, and this example is the standard obstruction.
+
+## Definition
+
+The direct product consists of pairs with coordinatewise multiplication.
+
+### Common mistake
+
+A common mistake when working with Direct products of groups is to skip the step "The direct product consists of pairs with coordinatewise multiplication" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cyclic groups and Quotient groups and isomorphism theorems and provides the foundation for Classification of finite abelian groups and Semidirect products.

@@ -2,6 +2,8 @@
 
 Hahn-Banach extends a bounded functional from a subspace to the whole space without increasing its bound. It is the main existence tool for linear functionals.
 
+This lesson develops The Hahn-Banach theorem in real analysis. It brings together Extension of functionals, The dominated form and Separation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Extension of functionals
 
 Let \(f\) be linear on a subspace \(M\) of a real vector space and let \(p\) be a seminorm with \(f(x) \le p(x)\) on \(M\). Then \(f\) extends to \(F\) on the whole space with \(F \le p\) everywhere. On \(M = \{(x,0)\}\) in \(\mathbb{R}^2\) take \(f(x,0) = 3x\) and \(p(x,y) = 4\sqrt{x^2+y^2}\). The bound holds since \(3|x| \le 4|x|\), and \(F(x,y) = 3x\) extends it.
@@ -41,3 +43,15 @@ Extend the functional $f(x_1, x_2, 0) = x_1 + x_2$ from the plane $x_3 = 0$ to $
 ### Counterexample
 
 The extension is not unique, so any claim of a canonical one is false. On $\mathbb{R}^2$ take $Y$ the $x_1$-axis and $f(t,0) = t$. Both $\tilde f_1(x) = x_1$ and $\tilde f_2(x) = x_1 + x_2$ extend $f$, and both have norm $\sqrt2$ on $\mathbb{R}^2$ with the Euclidean norm. Hahn–Banach guarantees existence and the norm bound, never uniqueness.
+
+## Definition
+
+It is the main existence tool for linear functionals.
+
+### Common mistake
+
+A common mistake when working with The Hahn-Banach theorem is to skip the step "Start with a subspace functional" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Bounded linear operators and applies them to The Hahn-Banach theorem.

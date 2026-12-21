@@ -2,6 +2,8 @@
 
 The spherical law of sines relates the sines of sides and opposite angles.
 
+This lesson develops The spherical law of sines in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The spherical law of sines relates the sines of sides and opposite angles. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ A spherical triangle has $a = 40^\circ$, $A = 60^\circ$ and $B = 80^\circ$. Find
 ### Counterexample
 
 Unlike the planar case, the spherical law of sines can admit two solutions, and taking the principal arcsine silently selects one. For the data above the obtuse value also satisfies the sine equation and may be consistent with a different triangle. The ambiguity is genuine, and the planar intuition that the law determines the triangle uniquely does not carry over.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with The spherical law of sines is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and applies them to The spherical law of sines.

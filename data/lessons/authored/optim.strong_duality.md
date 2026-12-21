@@ -37,3 +37,11 @@ For a convex problem satisfying Slater's condition, the optimal dual value equal
 ### Common mistake
 
 Believing strong duality gives the primal solution for free. It gives a certificate and often the multipliers, but recovering the primal point still needs complementary slackness or a primal solve.
+
+## Definition
+
+A pair is optimal when both are feasible and the gap is zero.
+
+## Related concepts
+
+This lesson builds on Weak duality and Slater's condition and provides the foundation for Complementary slackness, The duality gap, The primal-dual saddle formulation and Bilevel programs.

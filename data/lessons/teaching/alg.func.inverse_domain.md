@@ -31,3 +31,7 @@ For a one-to-one $f$ with domain $D$ and range $R$, the inverse has domain $R$ a
 ### Common mistake
 
 Assuming the inverse of $x^2$ is a function on all of $\mathbb R$.
+
+## Related concepts
+
+This lesson builds on Inverse functions and applies them to Domain and range of an inverse function.

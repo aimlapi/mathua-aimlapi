@@ -45,3 +45,11 @@ Find the slope of the line through $(2,5)$ and $(6,13)$.
 ### Common mistake
 
 Writing run over rise. Slope is vertical change divided by horizontal change, so a line that climbs steeply has a large slope, not a small one.
+
+## Definition
+
+The inclination is the angle the line makes with the positive x-axis, and the two are related by the tangent.
+
+## Related concepts
+
+This lesson builds on The distance formula and provides the foundation for Line parallelism and perpendicularity, Forms of a line and Distance from a point to a line.

@@ -35,3 +35,7 @@ Since $\log_b$ is the inverse of $b^x$, its graph is the reflection of the expon
 ### Common mistake
 
 shifting the asymptote to $x=0$ after a horizontal shift.
+
+## Related concepts
+
+This lesson builds on Evaluate logarithms and applies them to Graphs of logarithmic functions.

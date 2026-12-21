@@ -2,6 +2,8 @@
 
 A continuous strictly monotone function has a continuous inverse on its range.
 
+This lesson develops Continuity of inverse functions in calc1. It brings together Inverse functions, Continuity and Monotonicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inverse functions
 
 An inverse reverses the input and output. Its graph is the reflection of the original graph across the line y equals x. A point on the original graph gives a point on the inverse graph.
@@ -37,3 +39,11 @@ The function \(f(x) = x^{2}\) is continuous and strictly increasing on \([0,2]\)
 ### Common mistake
 
 Continuity of \(f\) alone does not give a continuous inverse, because it does not give an inverse at all. The function \(x^{2}\) on \([-1,1]\) is continuous but not injective, and \(\sin x\) on \([0,\pi]\) is continuous and has an inverse only after restricting the domain to an interval of strict monotonicity.
+
+## Definition
+
+Its graph is the reflection of the original graph across the line y equals x.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and applies them to Continuity of inverse functions.

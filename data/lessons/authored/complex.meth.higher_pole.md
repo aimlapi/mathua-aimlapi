@@ -2,6 +2,8 @@
 
 A pole of order m needs the coefficient of (z-c)^{-1} in the Laurent expansion.
 
+This lesson develops Poles of higher order in complex numbers. It brings together Order, Coefficient index and Simple case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Order
 
 A pole has order \(m\) when the denominator vanishes to order \(m\) and the numerator does not.
@@ -48,3 +50,11 @@ Find $\operatorname{Res}\!\left(\dfrac{e^z}{(z-1)^3}, 1\right)$.
 ### Common mistake
 
 Using the simple-pole rule $\lim (z-a)f(z)$ for a higher pole. Here that limit is infinite, not $e/2$; the factor $1/(m-1)!$ and the derivatives are not optional.
+
+## Definition
+
+In the Laurent series the residue is the coefficient of \((z-c)^{-1}\), the term with exponent minus one.
+
+## Related concepts
+
+This lesson builds on Residues and the residue theorem and applies them to Poles of higher order.

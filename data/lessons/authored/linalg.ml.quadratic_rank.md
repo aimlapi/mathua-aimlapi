@@ -45,3 +45,11 @@ Take $q(x,y,z)=x^2-y^2$.
 ### Common mistake
 
 Confusing rank with the number of nonzero squares after an arbitrary substitution; only diagonalising changes of basis preserve the count.
+
+## Definition
+
+A quadratic form is a homogeneous polynomial of degree two.
+
+## Related concepts
+
+This lesson builds on Symmetric squares and provides the foundation for Sylvester's law of inertia and The polarization identity.

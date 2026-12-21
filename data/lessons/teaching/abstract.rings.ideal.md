@@ -49,3 +49,11 @@ Build $\mathbb{Z}[x]/(x^2 + 1)$.
 ### Counterexample
 
 One-sided ideals are not enough for a ring quotient. In the ring of $2\times2$ matrices over a field, the set of matrices with only the first column possibly nonzero is a left ideal: multiplying on the left keeps the second column zero. But it is not a right ideal, since multiplying by a matrix with a nonzero $(1,2)$ entry creates a nonzero second column. The quotient by a left ideal is not a ring, which is why two-sidedness is required.
+
+### Common mistake
+
+A common mistake when working with Ideals in rings is to skip the step "Compute 2+2 mod 6" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rings and fields and provides the foundation for Quotient rings, Polynomial rings and field extensions, Prime and maximal ideals and Euclidean domains.

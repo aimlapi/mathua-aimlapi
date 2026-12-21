@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Optional stopping in probability theory. It brings together Stopping times, The gambler's ruin calculation and When the identity fails and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Stopping times
 
 A stopping time is a random time whose value can be determined from the information available up to that time. The first moment a random walk reaches a level is a stopping time, because at each step you know whether the level has been reached. A time chosen by looking into the future is not.
@@ -72,3 +74,11 @@ Optional stopping does not apply to every stopping time. The identity
 condition such as bounded increments with \(\mathbb{E}[\tau]<\infty\). A doubling
 strategy produces a martingale and a stopping time with \(\mathbb{E}[M_\tau]\ne M_0\)
 precisely because the required integrability fails.
+
+## Definition
+
+A stopping time is a random time whose value can be determined from the information available up to that time.
+
+## Related concepts
+
+This lesson builds on Martingales and Conditional expectation and applies them to Optional stopping.

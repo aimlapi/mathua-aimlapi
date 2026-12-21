@@ -7,7 +7,7 @@ In  the section , we solved certain quadratic equations using the square root pr
 The standard form for a quadratic equation is
 
 $$
- ax^2+bx+c=0 
+ ax^2+bx+c=0
 $$
 
 where $a$ is some nonzero number.
@@ -21,7 +21,7 @@ The Quadratic Formula
 For any quadratic equation $ax^2+bx+c=0$ with $a\neq0$, the solutions are given by
 
 $$
- x=\frac{-b\pm\sqrt{b^2-4ac}}{2a} 
+ x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}
 $$
 
 As we have seen from solving quadratic equations in  the section , there can be two solutions to a quadratic equation. Both solutions are represented in the quadratic formula because of the $\pm$ symbol. We could write the two solutions separately:
@@ -39,7 +39,7 @@ Linh is in a physics class that launches a tennis ball from a rooftop that is 90
 The ground has height 0 feet, so we should substitute 0 in for $h$. This gives us the quadratic equation:
 
 $$
- 0=-16t^2+14.4t+90.2 
+ 0=-16t^2+14.4t+90.2
 $$
 
 We cannot solve this equation with the square root property, so we will use the quadratic formula. First we will identify $\highlight{a=-16}$, $\highlight{b=14.4}$, and $\highlight{c=90.2}$, and substitute these into the quadratic formula:
@@ -79,7 +79,7 @@ Solve for $x$ in $x^2=-10x-3$.
 First, we convert the equation into standard form by adding $10x$ and 3 to each side of the equation:
 
 $$
- x^2+10x+3=0 
+ x^2+10x+3=0
 $$
 
 Next, we check that we cannot use the square root property so we will use the quadratic formula. We identify $a=1$, $b=10$ and $c=3$. Substituting them into the quadratic formula:
@@ -249,3 +249,11 @@ The quadratic formula is $x=\tfrac{-b\pm\sqrt{\Delta}}{2a}$. The square root is 
 ### Common mistake
 
 treating $\Delta<0$ as no solutions at all, ignoring the complex pair.
+
+## Definition
+
+The standard form for a quadratic equation is.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and applies them to Discriminant: number of real solutions.

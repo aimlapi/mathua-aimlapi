@@ -21,3 +21,7 @@ Equal parts are what make a denominator a count of equal shares.
 Equal counts are not equal parts. A strip cut into four pieces of widths 1, 2, 4
 and 5 cm has four pieces, but none of them is a quarter of the strip. The denominator
 counts equal shares of the whole, so the pieces must match in size, not merely in number.
+
+## Related concepts
+
+This lesson builds on What is a fraction and applies them to Equal parts of a whole.

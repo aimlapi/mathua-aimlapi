@@ -58,3 +58,7 @@ Count primes in the two classes modulo 4 below 100.
 ### Common mistake
 
 Concluding from a finite count that one class has more primes. Equidistribution is asymptotic: the two counts differ by an unbounded error term, and their difference changes sign at 26861.
+
+## Related concepts
+
+This lesson builds on Primitive roots and Legendre symbol and provides the foundation for Elliptic curves and BSD and Dirichlet L-functions.

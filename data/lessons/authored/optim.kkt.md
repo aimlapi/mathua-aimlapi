@@ -39,3 +39,11 @@ For a convex problem with differentiable data satisfying a constraint qualificat
 ### Common mistake
 
 Dropping the sign condition on the multipliers. For "at least" constraints written as \(2-x-y\le0\) the multiplier is nonnegative; writing the constraint the other way flips the sign and the stationarity equations then fail.
+
+## Definition
+
+For a convex problem satisfying a qualification they are sufficient as well as necessary.
+
+## Related concepts
+
+This lesson builds on The Lagrange dual function and Equality-constrained optimization and provides the foundation for Active and inactive constraints, The trust-region subproblem, The KKT matrix and Conic programs.

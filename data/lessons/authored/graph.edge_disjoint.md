@@ -2,6 +2,8 @@
 
 Menger's theorem in its edge form equates the maximum number of edge-disjoint paths with the minimum size of an edge cut.
 
+This lesson develops Edge-disjoint paths in graph theory. It brings together The edge form, Global connectivity and Small values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The edge form
 
 The maximum number of pairwise edge-disjoint paths from \(s\) to \(t\) equals the minimum number of edges whose removal separates \(s\) from \(t\). The value is the edge connectivity between the two vertices.
@@ -43,3 +45,11 @@ Assign capacity 1 to every edge and apply integral max-flow min-cut. An integral
 ### Common mistake
 
 confusing edge-disjoint with vertex-disjoint: the two paths share no edge here but do share the endpoints.
+
+## Definition
+
+The value is the edge connectivity between the two vertices.
+
+## Related concepts
+
+This lesson builds on Menger's theorem and Max-flow min-cut and applies them to Edge-disjoint paths.

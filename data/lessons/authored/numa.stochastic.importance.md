@@ -2,6 +2,8 @@
 
 Importance sampling draws from a proposal distribution and reweights each sample. It concentrates work where the integrand matters, which helps when rare events dominate.
 
+This lesson develops Importance sampling for integrals in numerical analysis. It brings together The weight, Variance and Diagnostics and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The weight
 
 The estimator averages \(f(X)p(X)/q(X)\) with \(X\sim q\). The ratio \(p/q\) is the likelihood ratio or weight.
@@ -43,3 +45,11 @@ Taking expectations under $q$: $E_q[f p/q]=\int f(p/q)q=\int fp=I$, so the estim
 ### Common mistake
 
 using a proposal with heavier tails than the target but forgetting the weight; the estimator is then biased and can be arbitrarily wrong.
+
+## Definition
+
+The ratio \(p/q\) is the likelihood ratio or weight.
+
+## Related concepts
+
+This lesson builds on Monte Carlo integration and applies them to Importance sampling for integrals.

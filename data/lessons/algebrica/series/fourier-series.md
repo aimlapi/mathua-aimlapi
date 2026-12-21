@@ -1,3 +1,5 @@
+This lesson develops Fourier series in calc2. It brings together Definition, Fourier Coefficients and Convergence of Fourier series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A Fourier series represents a periodic function as an infinite sum of [sine](<../sine-function/>) and [cosine functions](<../cosine-function>). More precisely, it shows that periodic behavior can be decomposed into elementary harmonic oscillations. This result expresses a structural property of periodic [functions](<../functions>): oscillatory components form a natural coordinate system for describing repetition.
@@ -102,3 +104,11 @@ and every mixed integral vanishes. Multiply the series by $\cos(m\pi x/L)$ and i
 $$a_m=\frac1L\int_{-L}^L f(x)\cos\frac{m\pi x}{L}\,dx.$$
 
 The same computation with $\sin(m\pi x/L)$ gives $b_m$, and integrating without a factor gives $a_0=\frac1L\int_{-L}^L f$. Parseval's identity follows by multiplying the series by $f$ and integrating, which turns the mean square into the sum of squared coefficients.
+
+### Common mistake
+
+A common mistake when working with Fourier series is to skip the step "Write a_0/2 + sum a_n cos nx + b_n sin nx" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series of functions and provides the foundation for Fourier coefficients and Convergence of Fourier series.

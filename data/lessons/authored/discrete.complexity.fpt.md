@@ -47,3 +47,7 @@ Decide whether the 5-cycle $C_5$ has a vertex cover of size 2.
 ### Common mistake
 
 FPT is not the same as polynomial: the bound $O(2^k n)$ is exponential in the parameter, and only becomes practical for small $k$. Calling the problem "polynomial" because $n$ appears linearly misreads the parameterised statement.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to Fixed-parameter tractability.

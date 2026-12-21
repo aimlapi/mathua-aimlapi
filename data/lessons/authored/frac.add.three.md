@@ -34,3 +34,11 @@ Add \(\tfrac12+\tfrac13+\tfrac16\). The least common denominator of 2, 3 and 6 i
 ### Common mistake
 
 Do not stop after adding the first two fractions and forget the third. A learner may compute \(\tfrac12+\tfrac13=\tfrac56\) correctly and then treat \(\tfrac16\) as a denominator to be matched again, losing the term. Write all three rewrites before adding any numerators.
+
+## Definition
+
+An expression with three fractions is evaluated by combining all three over a common denominator, or left to right.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and provides the foundation for Adding three fractions in a different order.

@@ -66,3 +66,11 @@ K(\tfrac12,\tfrac34)=\tfrac12-\tfrac38=\tfrac18.
 ### Common mistake
 
 Symmetry and a positive diagonal do not make a function a covariance. \(K(1,1)=K(2,2)=1\) with \(K(1,2)=2\) gives the matrix \(\begin{pmatrix}1&2\\2&1\end{pmatrix}\), whose eigenvalues are 3 and \(-1\); it is not positive semidefinite and no Gaussian vector has it. Covariances obey \(|K(s,t)|\le\sqrt{K(s,s)K(t,t)}\).
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Transformations of random vectors and provides the foundation for The Kalman filter.

@@ -2,6 +2,8 @@
 
 Finite differences replace derivatives by differences on a grid. The boundary-value problem becomes a linear system.
 
+This lesson develops Finite-difference methods for boundary-value problems in differential equations. It brings together Build the grid equations, Insert the boundary values and Solve the linear system and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Build the grid equations
 
 Divide the interval into N subintervals of width h. At each interior point replace y double prime by the centred second difference. The result is one linear equation per interior point.
@@ -43,3 +45,11 @@ Solve $-y''=2$ on $(0,1)$, $y(0)=y(1)=0$, with $h=1/4$.
 ### Common mistake
 
 Using $h=1$ or forgetting the $h^2$ factor on $f$, which scales the answer by $h^2$ and turns an accurate solution into a wrong one.
+
+## Definition
+
+The result is one linear equation per interior point.
+
+## Related concepts
+
+This lesson builds on Boundary value problems and applies them to Finite-difference methods for boundary-value problems.

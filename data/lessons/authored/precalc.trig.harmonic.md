@@ -2,6 +2,8 @@
 
 Simple harmonic motion is a sinusoidal displacement with a fixed amplitude, period and phase. Springs, pendulums and alternating currents all follow the same model.
 
+This lesson develops Harmonic motion in precalculus. It brings together The model, Period and frequency and Reading parameters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The model
 
 Displacement equals amplitude times cosine of angular frequency times time plus phase, optionally shifted by an equilibrium offset.
@@ -45,3 +47,11 @@ Write $3\cos t+4\sin t$ as a single cosine and evaluate it at $t=0$.
 ### Common mistake
 
 Taking the amplitude as $A+B=7$. The amplitude is the length $\sqrt{A^2+B^2}$, which is 5 here; the value 7 is never attained, since the maximum of $3\cos t+4\sin t$ is 5.
+
+## Definition
+
+Simple harmonic motion is a sinusoidal displacement with a fixed amplitude, period and phase.
+
+## Related concepts
+
+This lesson builds on Graphs of sine and cosine and applies them to Harmonic motion.

@@ -39,3 +39,11 @@ The problem \(\min_x \max_i f_i(x)\) is convex when every \(f_i\) is convex, bec
 ### Common mistake
 
 Minimising the average of the components. That solves a different problem: an average can be small while one component is large, which is exactly the case minimax exists to prevent.
+
+## Definition
+
+A minimax problem asks for a choice that is good against the worst case.
+
+## Related concepts
+
+This lesson builds on Local and global minima and The Lagrange dual function and provides the foundation for Saddle points and Robust minimax design.

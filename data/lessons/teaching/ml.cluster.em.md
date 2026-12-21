@@ -1,5 +1,7 @@
 # Expectation-maximization
 
+This lesson develops Expectation-maximization in machine learning. It brings together Latent assignments, The maximization step and Counting parameters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Latent assignments
 
 Expectation-maximization fits models with unobserved variables, such as the component that generated each point in a mixture. The expectation step computes the posterior probability of each assignment given the current parameters.
@@ -39,3 +41,11 @@ For any $q$, $\log p(x\mid\theta)\ge E_q[\log p(x,z\mid\theta)]+H(q)$, with equa
 ### Common mistake
 
 running several M-steps without a fresh E-step; the bound is no longer tight and the likelihood can fall.
+
+## Definition
+
+For two equally weighted components with densities p and q, the responsibility of the first component is p divided by p plus q.
+
+## Related concepts
+
+This lesson builds on k-means clustering and Normal (Gaussian) distribution and provides the foundation for Variational inference and Latent variable models.

@@ -41,3 +41,7 @@ Solve $x^2y''-2xy'+2y=0$ for $x>0$.
 ### Common mistake
 
 Applying the constant-coefficient recipe with $r^2+ar+b$ instead of $r^2+(a-1)r+b$. The shift by one comes from $x^2y''$ contributing $\ddot y-\dot y$.
+
+## Related concepts
+
+This lesson builds on Homogeneous second-order ODEs and applies them to Cauchy-Euler equations.

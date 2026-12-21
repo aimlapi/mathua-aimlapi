@@ -37,3 +37,11 @@ A set is convex exactly when it is closed under every weighted average of its po
 ### Common mistake
 
 Testing one pair of points and concluding convexity. One inside segment proves nothing; only a single outside segment refutes, so a proof needs an argument that covers all pairs.
+
+## Definition
+
+A set is convex when the segment between any two of its points stays inside it.
+
+## Related concepts
+
+This lesson builds on Anatomy of an optimization problem and provides the foundation for Strict convexity and uniqueness, Subgradients, Epigraphs and sublevel sets and Slater's condition.

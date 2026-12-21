@@ -1,3 +1,5 @@
+This lesson develops L'Hopital's rule in calc1. It brings together Indeterminate forms, Statement and Proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Indeterminate forms
 
 L’Hôpital’s rule is a method for evaluating certain [limits](<../limits>) that result in [indeterminate forms](<../indeterminate-forms/>). The theorem establishes a criterion for resolving the indeterminate form of the limit of one or more functions by utilizing their [derivatives](<../derivatives>). By indeterminate forms, we refer to expressions of uncertainty such as: \[\frac{0}{0} \quad \text{and} \quad \frac{\infty}{\infty} \]
@@ -25,11 +27,11 @@ The rule similarly applies to the indeterminate form \( \infty/\infty \). Assume
 
 ## Proof
 
-To prove the theorem, let us consider an arbitrary point \( x \in I \) with \( x > x_0 \). We apply [Cauchy’s theorem](<../cauchy-theorem/>) to \( f(x) \) and \( g(x) \). The theorem states that under certain conditions, there exists a point \( c \in ]x_0, x[ \) such that:  
+To prove the theorem, let us consider an arbitrary point \( x \in I \) with \( x > x_0 \). We apply [Cauchy’s theorem](<../cauchy-theorem/>) to \( f(x) \) and \( g(x) \). The theorem states that under certain conditions, there exists a point \( c \in ]x_0, x[ \) such that:
 \[\frac{f'\left( c \right )}{g'\left( c \right)} = \frac{f(x) - f(x_0)}{g(x) - g(x_0)} \]
 
 
-By hypothesis, we have \( f(x_0) = g(x_0) = 0 \). Therefore, \((1)\) becomes:  
+By hypothesis, we have \( f(x_0) = g(x_0) = 0 \). Therefore, \((1)\) becomes:
 \[\frac{f'\left( c \right)}{g'\left( c \right)} = \frac{f(x)}{g(x)} \]
 
 
@@ -129,3 +131,15 @@ Let \(f\) and \(g\) be differentiable on a punctured neighbourhood of \(a\), wit
 \lim_{x\to a}\frac{f'(x)}{g'(x)}=L
 \]
 exists, finite or infinite, then \(\lim_{x\to a} f(x)/g(x)=L\) as well.
+
+## Definition
+
+L’Hôpital’s rule is a method for evaluating certain [limits](<../limits>) that result in [indeterminate forms](<../indeterminate-forms/>).
+
+### Common mistake
+
+A common mistake when working with L'Hopital's rule is to skip the step "Confirm 0/0 or inf/inf shape first" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Indeterminate forms of limits and Derivative as slope of tangent line and provides the foundation for L'Hopital's rule.

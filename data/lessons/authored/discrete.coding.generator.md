@@ -41,3 +41,11 @@ Take $G=\begin{pmatrix}1&0&1&1\\0&1&1&0\end{pmatrix}$, so $k=2$, $n=4$ and $A=\b
 ### Common mistake
 
 The parity-check block is $A^{\mathsf T}$, not $A$; for a non-symmetric $A$ using $A$ produces a matrix whose null space is a different code. A second mistake is forgetting that all arithmetic is mod 2, so a "sum" of two 1s is 0 rather than 2.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Linear codes and applies them to Generator and parity-check matrices.

@@ -21,3 +21,11 @@ Distance is a positive length and the sign of the subtraction disappears inside 
 Distance is the absolute difference, so order does not matter:
 \(\left|\frac{3}{4}-\frac{1}{8}\right|=\frac{5}{8}\). Subtracting the smaller from the larger is one
 way to get a positive distance, but it is not a requirement of the subtraction itself.
+
+## Definition
+
+The distance between two fractions is the absolute value of their difference.
+
+## Related concepts
+
+This lesson builds on Subtracting fractions on the number line and applies them to Distance between two fractions on the number line.

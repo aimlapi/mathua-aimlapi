@@ -1,5 +1,7 @@
 # Cofunction identities
 
+This lesson develops Cofunction identities in trigonometry. It brings together Complements in a triangle, Sine and cosine swap and The name co-sine and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Complements in a right triangle
 
 A right triangle has one angle of \(90^{\circ}\), so its other two angles must add to \(90^{\circ}\).
@@ -53,3 +55,15 @@ Use a cofunction identity to evaluate $\sin(60^\circ)$.
 ### Counterexample
 
 The cofunction identity uses the complement, not the supplement. Writing $\sin(\pi - \theta) = \cos\theta$ is false: at $\theta = \pi/6$ the sine of the supplement is $1/2$, while the cosine is $\sqrt3/2$. The supplement gives $\sin$, and the complement gives the cofunction; exchanging them swaps the sides of the triangle.
+
+## Definition
+
+Each is the complement of the other, and that pairing is the source of the cofunction identities.
+
+### Common mistake
+
+A common mistake when working with Cofunction identities is to skip the step "Subtract the acute angles from 90 degrees" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exact values for 30°, 45°, 60° and applies them to Cofunction identities.

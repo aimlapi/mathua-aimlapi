@@ -1,5 +1,7 @@
 # Increasing and Decreasing Functions
 
+This lesson develops Increasing and decreasing functions in algebra. It brings together Introduction, Derivatives and monotonicity and Verify with values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Understanding the behavior of [functions](<../functions>) is fundamental in mathematics. Depending on how their output values change with respect to the input, functions can be classified as:
@@ -75,12 +77,12 @@ Let us find the intervals where the derivative is greater than zero. We have:
 
 By multiplying the signs of the first and second factors, we obtain the intervals where the derivative is positive.
 
-| | \[-1 \]| \[0 \]| \[1 \]  
----|---|---|---|---  
-\( x > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\( x^2 - 1 > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\[f'(x)\]| \( \boldsymbol{-}\)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \(\boldsymbol{+} \)  
-  
+| | \[-1 \]| \[0 \]| \[1 \]
+---|---|---|---|---
+\( x > 0 \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\( x^2 - 1 > 0 \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\[f'(x)\]| \( \boldsymbol{-}\)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \(\boldsymbol{+} \)
+
 Therefore, the derivative \( x(x^2 - 1) \) is positive for:
 
 \[x \in (-1,0) \cup (1,+\infty)\]
@@ -111,3 +113,11 @@ $f$ is increasing on an interval when $\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}>0$ for ev
 ### Common mistake
 
 Judging from two sample points instead of all pairs, or missing the turning point at 2.
+
+## Definition
+
+Understanding the behavior of [functions](<../functions>) is fundamental in mathematics.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and provides the foundation for Analyzing graphs of functions.

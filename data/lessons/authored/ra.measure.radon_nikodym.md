@@ -2,6 +2,8 @@
 
 The Radon-Nikodym theorem gives a density for one measure with respect to another. It is the measure-theoretic form of a derivative.
 
+This lesson develops The Radon-Nikodym theorem in real analysis. It brings together Absolute continuity, The density and Conditional expectation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Absolute continuity
 
 A measure \(\nu\) is absolutely continuous with respect to \(\mu\) when \(\mu(A) = 0\) implies \(\nu(A) = 0\), written \(\nu \ll \mu\). If \(\nu\) is given by a density \(f\), then \(\nu(A) = \int_A f \, d\mu\), and the implication is immediate.
@@ -41,3 +43,15 @@ Find the density of $\nu(E) = \int_E 3x^2\,dx$ with respect to Lebesgue measure.
 ### Counterexample
 
 Absolute continuity cannot be dropped. Let $\nu = \delta_0$, the point mass at the origin, and $\mu$ Lebesgue measure. Then $\mu(\{0\}) = 0$ while $\nu(\{0\}) = 1$, so $\nu$ is not absolutely continuous and no density exists: a density $f$ would give $\int_{\{0\}}f = 0$, never 1. The Lebesgue decomposition separates such a measure into an absolutely continuous part and a singular part.
+
+## Definition
+
+It is the measure-theoretic form of a derivative.
+
+### Common mistake
+
+A common mistake when working with The Radon-Nikodym theorem is to skip the step "Define absolute continuity of measures" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The dominated convergence theorem and applies them to The Radon-Nikodym theorem.

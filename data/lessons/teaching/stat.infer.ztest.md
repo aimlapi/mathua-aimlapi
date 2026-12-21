@@ -29,3 +29,15 @@ A two-sided test rejects when $|Z| > z_{1-\alpha/2}$, and its p-value is
 $$p = 2\left(1 - \Phi(|z|)\right).$$
 
 For the one-sided alternative $\mu > \mu_0$ the rejection region is $Z > z_{1-\alpha}$ and $p = 1 - \Phi(z)$. The test is the same construction as the t test with $\sigma$ known; replacing $\sigma$ by $s$ and using the t reference distribution accounts for the extra uncertainty in the estimate.
+
+## Definition
+
+It is used when the population standard deviation $\sigma$ is known and the sampling distribution is approximately normal.
+
+### Common mistake
+
+A common mistake when working with The one-sample z statistic is to skip the step "Compute the standard error sigma/sqrt(n)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Null and alternative hypotheses and The standard error and provides the foundation for The one-sample t statistic, p-values and significance and The one-proportion z test.

@@ -45,3 +45,11 @@ Solve $\varepsilon^2y''+y=0$ with $y(0)=1$, $y'(0)=0$.
 ### Common mistake
 
 Using the formula across a turning point where $Q=0$; the amplitude $Q^{-1/4}$ blows up and the expansion fails, which is why Airy functions are needed there.
+
+## Definition
+
+The phase is the integral of the local wave number, and the amplitude follows from conservation of a flux.
+
+## Related concepts
+
+This lesson builds on Power-series solutions and Singular perturbation and applies them to The WKB approximation.

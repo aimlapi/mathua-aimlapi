@@ -2,6 +2,8 @@
 
 Counting starts from two rules that turn a description of choices into a number.
 
+This lesson develops The product and sum rules for counting in discrete math. It brings together The product rule, The sum rule and Using both rules and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The product rule
 
 If a task is done in two steps, and the first step has \(m\) outcomes while the second has \(n\) outcomes whatever the first was, then the task has \(m \times n\) outcomes. A deli with 3 kinds of bread and 4 kinds of filling makes \(3 \times 4 = 12\) sandwiches, because each bread pairs with each filling.
@@ -43,3 +45,11 @@ A cafe offers 4 mains, 3 sides and 5 drinks. How many distinct meals with one of
 ### Common mistake
 
 Multiplying when the choices are not independent, or adding when they are sequential. "Either soup or salad, then a main" is a sum followed by a product: $(2)(6)=12$, not $2+6$.
+
+## Definition
+
+If a task is done in two steps, and the first step has \(m\) outcomes while the second has \(n\) outcomes whatever the first was, then the task has \(m \times n\) outcomes.
+
+## Related concepts
+
+This lesson builds on Multiplication as repeated addition and Single-digit addition and provides the foundation for The comparison-sorting lower bound, Hash tables, load factor and amortized resizing, Factorials and Counting by complement.

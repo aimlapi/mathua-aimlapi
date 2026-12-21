@@ -33,3 +33,11 @@ Rounding both numbers in the same direction can push an estimate a little high o
 ### Common mistake
 
 Rounding every addend up, then treating the inflated total as the expected answer.
+
+## Definition
+
+An estimate is a quick answer that is close enough to judge size.
+
+## Related concepts
+
+This lesson builds on Round to nearest 100, Three-digit addition and Subtraction with borrowing and provides the foundation for Checking reasonableness of a sum and Estimating with fractions.

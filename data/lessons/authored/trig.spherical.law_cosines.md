@@ -2,6 +2,8 @@
 
 The spherical law of cosines extends the planar cosine rule to great-circle triangles.
 
+This lesson develops The spherical law of cosines in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The spherical law of cosines extends the planar cosine rule to great-circle triangles. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ A spherical triangle has $a = b = 60^\circ$ and $C = 90^\circ$. Find $c$.
 ### Counterexample
 
 The Euclidean law would give $c = \sqrt{a^2+b^2}$ in angular units, which fails on a sphere. For $a = b = 60^\circ$ and $C = 90^\circ$ the Euclidean analogue suggests $84.85^\circ$, while the true side is $75.52^\circ$. The curvature shortens the side, and using the planar formula overestimates every non-degenerate spherical triangle.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with The spherical law of cosines is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of cosines and provides the foundation for Spherical excess and area, The haversine formula and Right spherical triangles.

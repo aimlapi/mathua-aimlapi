@@ -2,6 +2,8 @@
 
 **Inclusion-exclusion:** For two events, $P(A \cup B) = P(A) + P(B) - P(A \cap B)$.
 
+This lesson develops Inclusion-exclusion in probability theory. It brings together Counting the overlap twice, Worked: two events and Three events and beyond and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting the overlap twice
 
 Adding $P(A)$ and $P(B)$ counts the outcomes in both events twice. Subtracting the probability of the intersection removes the extra copy and leaves exactly the probability of the union. This is the probability form of the counting identity $|A \cup B| = |A| + |B| - |A \cap B|$, and with equally likely outcomes the two are the same statement.
@@ -39,3 +41,7 @@ In a class of 40 students, 20 take maths, 15 take physics, 12 take chemistry, 8 
 ### Common mistake
 
 subtracting the pairwise intersections and forgetting to add the triple intersection, which undercounts and gives 28 instead of 31.
+
+## Related concepts
+
+This lesson builds on Compound events: and / or and applies them to Inclusion-exclusion.

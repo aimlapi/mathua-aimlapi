@@ -1,5 +1,7 @@
 # Counting divisors
 
+This lesson develops Counting divisors in number theory. It brings together From a factorisation, Choosing an exponent for each prime and Why the exponents multiply and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From a factorisation
 
 The number of positive divisors follows from the prime factorisation alone: each divisor is built by choosing, for every prime, how many of its copies to include. A divisor is therefore one choice per prime.
@@ -41,3 +43,11 @@ Every divisor of $n$ is $p_1^{b_1}\cdots p_r^{b_r}$ with $0\le b_i\le a_i$, by u
 ### Common mistake
 
 Adding the exponents, giving $3+2+1=6$, instead of multiplying the incremented exponents. For 360 the true count is 24, not 6 and not the number of primes.
+
+## Definition
+
+The number of positive divisors follows from the prime factorisation alone: each divisor is built by choosing, for every prime, how many of its copies to include.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for The sum of the divisors and Highly composite numbers.

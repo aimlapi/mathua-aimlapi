@@ -1,5 +1,7 @@
 # The beta-gamma relation
 
+This lesson develops The beta-gamma relation in calc2. It brings together The beta integral, The gamma relation and A worked value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The beta integral
 
 The beta integral is \(B(p,q) = \int_0^1 t^{p-1}(1-t)^{q-1} dt\), defined for positive \(p\) and \(q\). At \(p = 2\) and \(q = 3\) the integrand is \(t(1-t)^2 = t - 2t^2 + t^3\), whose integral is \(1/2 - 2/3 + 1/4 = 1/12\). The integral converges because both endpoints stay integrable.
@@ -30,3 +32,15 @@ Two consequences follow at once. Symmetry is visible because the right side is s
 $$B\left(\frac12,\frac12\right)=\frac{\Gamma(1/2)^2}{\Gamma(1)}=\pi,$$
 
 because the integral is $\int_0^1 t^{-1/2}(1-t)^{-1/2}dt=\pi$, evaluated with $t=\sin^2\theta$. Hence $\Gamma(1/2)=\sqrt\pi$, the value used throughout probability and statistics.
+
+## Definition
+
+The beta integral is \(B(p,q) = \int_0^1 t^{p-1}(1-t)^{q-1} dt\), defined for positive \(p\) and \(q\).
+
+### Common mistake
+
+A common mistake when working with The beta-gamma relation is to skip the step "Write the beta integral" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The beta function and The gamma function and provides the foundation for The gamma function and its integral.

@@ -27,3 +27,7 @@ Zero is even, because two divides it exactly with no remainder. The definition o
 ## Worked example
 
 \(4{,}718\) is even because the last digit, 8, is even. \(4{,}715\) is odd because the last digit, 5, is odd. Adding 1 flips the parity, and adding 2 leaves it unchanged.
+
+## Related concepts
+
+This lesson builds on Find factors of a number and Tens and units place value and applies them to Even and odd numbers.

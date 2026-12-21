@@ -43,3 +43,11 @@ The denominator vanishes at \(x = 2\) and \(x = -2\), so the domain is \((-\inft
 ### Common mistake
 
 A point outside the domain is not a discontinuity of the function. Writing that \(1/x\) is discontinuous at 0 confuses an undefined point with a failure of continuity. Also, on \([0,1]\) the square root \(\sqrt{x}\) is continuous, but only from the right at 0; demanding a two-sided limit there would wrongly exclude it.
+
+## Definition
+
+Most familiar functions are continuous wherever they are defined.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and applies them to Intervals of continuity.

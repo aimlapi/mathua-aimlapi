@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Dividing the known numbers instead of multiplying, which gives \(6 \div 7\) and no whole-number answer.
+
+## Definition
+
+A missing dividend is recovered from the divisor, quotient and remainder.
+
+## Related concepts
+
+This lesson builds on Division with remainders and applies them to Missing dividend from quotient and remainder.

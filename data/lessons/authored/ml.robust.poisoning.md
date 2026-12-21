@@ -41,3 +41,11 @@ The influence of a single training point on the parameters is $H^{-1}\nabla\ell_
 ### Common mistake
 
 assuming a model is safe because its validation accuracy is high; backdoors are designed to preserve exactly that number.
+
+## Definition
+
+If an attacker controls \(k\) of \(n\) training points, the fraction is \(k/n\).
+
+## Related concepts
+
+This lesson builds on Data leakage and applies them to Data poisoning.

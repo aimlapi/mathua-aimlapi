@@ -2,6 +2,8 @@
 
 **Dirichlet's test:** a series whose factors are bounded partial sums and a monotone sequence tending to zero converges, extending the alternating-series test to non-alternating cancellation.
 
+This lesson develops Dirichlet's test in calc2. It brings together The two hypotheses, The sine example and Abel's test and the family and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two hypotheses
 
 Dirichlet's test applies to a series whose term is the product of two factors. The first factor must have bounded partial sums, which supplies cancellation; the second must decrease monotonically to zero, which supplies the shrinking size. Together they force convergence even when the first factor has no limit at all, as the sine of the index shows. The alternating-series test is the special case where the first factor alternates between one and minus one, whose partial sums are bounded by one.
@@ -25,3 +27,11 @@ If $|A_j|\le K$ and $b_j$ decreases to zero, the first two terms are bounded by 
 $$\left|\sum_{j=m}^na_jb_j\right|\le3Kb_m,$$
 
 which tends to zero as $m\to\infty$. The Cauchy criterion for series then gives convergence. The same estimate proves Dirichlet's test for improper integrals, with the second mean value theorem replacing summation by parts.
+
+### Common mistake
+
+A common mistake when working with Dirichlet's test is to skip the step "Bound the partial sums of one factor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion and applies them to Dirichlet's test.

@@ -1,5 +1,6 @@
 # Hyperbolic Sine and Cosine
 
+This lesson develops Hyperbolic sine and cosine functions in trigonometry. It brings together Introduction to hyperbolic sine and cosine, Fundamental hyperbolic identity and Hyperbolic identities and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction to hyperbolic sine and cosine
 
@@ -138,7 +139,7 @@ Y^{2}
 
 Taking the square root requires paying attention to the sign of \(Y\).
 
-+ If \(x > 0\), the point lies in the first quadrant and \(Y\) is positive.  
++ If \(x > 0\), the point lies in the first quadrant and \(Y\) is positive.
 + If \(x < 0\), it lies in the fourth quadrant and \(Y\) is negative.
 
 In both cases, the correct choice is:
@@ -208,17 +209,17 @@ This value is therefore taken as the analytical definition of the hyperbolic cos
 
 The hyperbolic sine function \(f(x) = \sinh(x)\) associates each real number \(x\) with a value derived from the exponential function. Unlike the circular sine, it does not oscillate: its graph grows exponentially for large positive or negative values of \(x\), crossing the origin with slope 1. The function \(f(x) = \sinh(x)\) is defined for all real numbers, and its range also spans the entire real line.
 
-+ Domain: \(x \in \mathbb{R}\)  
-+ Range: \(y \in \mathbb{R}\)  
-+ Periodicity: not periodic; grows exponentially as \(|x|\) increases  
++ Domain: \(x \in \mathbb{R}\)
++ Range: \(y \in \mathbb{R}\)
++ Periodicity: not periodic; grows exponentially as \(|x|\) increases
 + Parity: odd, \(\sinh(-x) = -\sinh(x)\)
 
 
 The hyperbolic cosine function \(f(x) = \cosh(x)\) assigns to each real number \(x\) a value obtained from the symmetric part of the exponential function. Unlike the circular cosine, it is not periodic: its graph has a minimum at \(x = 0\), where \(\cosh(0) = 1\), and increases exponentially as the absolute value of \(x\) becomes larger. The function \(f(x) = \cosh(x)\) is defined for all real numbers, and its range is given by \(\cosh(x) \geq 1\).
 
-+ Domain: \( x \in \mathbb{R} \)  
-+ Range: \( y \in \mathbb{R} : y \geq 1 \)  
-+ Periodicity: not periodic; grows exponentially as \(|x|\) increases  
++ Domain: \( x \in \mathbb{R} \)
++ Range: \( y \in \mathbb{R} : y \geq 1 \)
++ Periodicity: not periodic; grows exponentially as \(|x|\) increases
 + Parity: even, \(\cosh(-x) = \cosh(x)\)
 
 ## Relation to the circular sine and cosine
@@ -268,3 +269,11 @@ Evaluate $\sinh 1$ and $\cosh 1$ and check the identity.
 ### Counterexample
 
 The hyperbolic identity has a minus sign where the circular one has a plus, and copying the circular form gives a false equation. Writing $\cosh^2 x + \sinh^2 x = 1$ fails at $x = 1$, where the sum is 3.762. The sign is the entire difference between the hyperbola and the circle.
+
+### Common mistake
+
+A common mistake when working with Hyperbolic sine and cosine functions is to skip the step "Cut a hyperbolic sector of area x/2 on X^2 - Y^2 = 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and provides the foundation for Hyperbolic tangent and cotangent functions, Hyperbolic identities, Inverse hyperbolic functions and Derivatives of hyperbolic functions.

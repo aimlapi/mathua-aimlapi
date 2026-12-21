@@ -2,6 +2,8 @@
 
 **Random graph G(n,p):** The Erdős–Rényi model $G(n,p)$ has $n$ labelled vertices, and each of the $\binom{n}{2}$ possible edges is present independently with probability $p$.
 
+This lesson develops Random graph thresholds in graph theory. It brings together The model G(n,p), Worked: the giant component and Connectivity and isolated vertices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The model G(n,p)
 
 In $G(n,p)$ the edge count is a binomial random variable with $\binom{n}{2}$ trials and success probability $p$, so on average there are $p \binom{n}{2}$ edges. The degree of a vertex is binomial with $n-1$ trials. A property is called monotone when adding edges cannot destroy it, and a threshold is a value of $p$ around which the probability of the property jumps from near zero to near one for large $n$.
@@ -35,3 +37,7 @@ Let $X$ be the number of triangles. Then $\mathbb E X=\binom n3p^3\sim n^3p^3/6$
 ### Common mistake
 
 applying the threshold to a graph whose extremal subgraph has a larger average degree; a $K_4$ has threshold $n^{-2/3}$, not $n^{-1}$.
+
+## Related concepts
+
+This lesson builds on Vertex and edge connectivity and applies them to Random graph thresholds.

@@ -1,5 +1,7 @@
 # Probability from a density curve
 
+This lesson develops Probability from a density curve in calc2. It brings together Density curves, Probability as area and The normal density and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density curves
 
 
@@ -57,3 +59,15 @@ A density is a nonnegative integrable function with total integral one. For an i
 $$P(a<X\le b)=\int_a^b f(x)\,dx,$$
 
 because probabilities are assigned to intervals and must be additive over disjoint intervals; the integral is the unique additive assignment with density $f$. The distribution function is $F(x)=\int_{-\infty}^x f(t)\,dt$, and the fundamental theorem of calculus gives $F'(x)=f(x)$ at every point where $f$ is continuous. Tail probabilities are limits of proper integrals, so they are improper integrals. For the normal density, the normalising constant follows from $\int_{-\infty}^\infty e^{-x^2/2}dx=\sqrt{2\pi}$, which is evaluated by squaring the integral and using polar coordinates.
+
+## Definition
+
+A density curve is nonnegative and encloses total area one.
+
+### Common mistake
+
+A common mistake when working with Probability from a density curve is to skip the step "A density curve is nonnegative and encloses total area one" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and Area between two curves and applies them to Probability from a density curve.

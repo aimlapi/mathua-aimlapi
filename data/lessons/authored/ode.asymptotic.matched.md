@@ -43,3 +43,11 @@ Take $\varepsilon=0.1$, evaluate at $x=0.1$.
 ### Common mistake
 
 Forgetting that the layer satisfies the full equation including the small parameter in the boundary condition, and matching on values instead of on matched limits.
+
+## Definition
+
+The outer expansion uses the original variable and is valid away from the layer.
+
+## Related concepts
+
+This lesson builds on Boundary layers and applies them to Matched asymptotic expansions.

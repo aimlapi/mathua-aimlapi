@@ -51,3 +51,11 @@ Fit $y=a+b\ln x$ to $(1,3)$ and $(e,5)$.
 ### Common mistake
 
 Treating the model as exponential, $y=ab^x$; the logarithm is of the input here, not applied to the output.
+
+## Definition
+
+The output is linear in the logarithm of the input, so a plot against \(\ln x\) is a straight line.
+
+## Related concepts
+
+This lesson builds on Least-squares regression line and applies them to Logarithmic regression.

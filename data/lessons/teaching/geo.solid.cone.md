@@ -37,3 +37,19 @@ A cone is one third of the cylinder with the same base and height, a fact proved
 ## Worked example
 
 Find the volume of a cone with radius 6 and height 8. **Step 1.** Base area 36π. **Step 2.** V = ⅓·36π·8 = 96π. **Step 3.** Numerically 301.6. **Answer.** 96π cubic units. **Check.** The cylinder with the same base and height has 288π, three times the cone, as the factor requires.
+
+## Definition
+
+Parts of a Cone is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Cones is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The volume of a pyramid and Area of a circle and provides the foundation for Frustums.

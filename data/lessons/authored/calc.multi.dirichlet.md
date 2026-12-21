@@ -2,6 +2,8 @@
 
 The Dirichlet problem asks for a harmonic function with prescribed boundary values. On a disk it has a unique solution for continuous boundary data.
 
+This lesson develops The Dirichlet problem in calc3. It brings together Boundary data, An interior point and Uniqueness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Boundary data
 
 The boundary values are given on the circle. The solution is harmonic inside and continuous up to the boundary. Constant boundary data produces the same constant inside.
@@ -45,3 +47,11 @@ Solve $\Delta u = 0$ in the unit disc with $u(1,\theta) = 3 + 2\cos\theta$.
 ### Common mistake
 
 Data that is only piecewise continuous still has a solution in the disc, but the boundary is approached only at continuity points. Demand continuity only where the data has it, and do not claim interior values equal the data at a jump.
+
+## Definition
+
+The boundary values are given on the circle.
+
+## Related concepts
+
+This lesson builds on The Poisson equation and provides the foundation for Separation of variables and Weak solutions of elliptic problems.

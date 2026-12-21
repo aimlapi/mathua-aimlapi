@@ -2,6 +2,8 @@
 
 The derived series iterates the commutator subgroup. A group is solvable exactly when the series reaches the trivial subgroup in finitely many steps.
 
+This lesson develops The derived series in abstract algebra. It brings together Construction, Solvability and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 Set \(G^{(0)}=G\) and \(G^{(k+1)}=[G^{(k)},G^{(k)}]\). Each term is normal in the previous one.
@@ -45,3 +47,15 @@ Compute the derived series of $D_4$.
 ### Counterexample
 
 The derived series can be strictly shorter than the lower central series, so solvability does not bound nilpotency class. For $S_3$ the derived series is $S_3 \trianglerighteq A_3 \trianglerighteq \{e\}$, of length 2, while the lower central series is $S_3 \trianglerighteq S_3 \trianglerighteq \cdots$ never reaching $\{e\}$, since $[S_3,S_3] = A_3$ and $[S_3,A_3] = A_3$. The two series measure different things.
+
+## Definition
+
+A group is solvable exactly when the series reaches the trivial subgroup in finitely many steps.
+
+### Common mistake
+
+A common mistake when working with The derived series is to skip the step "Iterate commutators" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Commutator subgroup and abelianization and applies them to The derived series.

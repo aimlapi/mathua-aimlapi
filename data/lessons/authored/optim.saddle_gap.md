@@ -45,3 +45,7 @@ bounds the distance to optimality in value: if \((x^\star,y^\star)\) is a saddle
 ### Common mistake
 
 Reporting the gap of the averaged iterates as if it were the gap of the current ones. Averaging improves the gap bound, but the pair actually returned may have a much larger gap; the certificate must be computed for the point the user will use.
+
+## Related concepts
+
+This lesson builds on Saddle points and The duality gap and applies them to The saddle-point gap.

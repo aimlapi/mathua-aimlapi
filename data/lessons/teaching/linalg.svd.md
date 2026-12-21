@@ -49,3 +49,7 @@ Take $A=\begin{pmatrix}3&0\\0&2\\0&0\end{pmatrix}$.
 ### Common mistake
 
 Calling the singular values eigenvalues; only for symmetric positive semidefinite matrices do the two coincide.
+
+## Related concepts
+
+This lesson builds on QR decomposition and Matrix diagonalization and provides the foundation for Jordan normal form, The condition number, Moore-Penrose pseudoinverse and Rank-revealing factorisations.

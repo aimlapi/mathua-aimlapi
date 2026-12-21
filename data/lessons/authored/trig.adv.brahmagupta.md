@@ -2,6 +2,8 @@
 
 Brahmagupta's formula gives the area of a cyclic quadrilateral from its four sides.
 
+This lesson develops Brahmagupta's formula in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Brahmagupta's formula gives the area of a cyclic quadrilateral from its four sides. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Find the area of a cyclic quadrilateral with sides $3, 4, 5, 6$.
 ### Counterexample
 
 The formula fails for a quadrilateral that is not cyclic, so the hypothesis is essential. A rectangle is cyclic, but a rhombus with sides 1 and acute angle $30^\circ$ is not, and its area is $\sin 30^\circ = 0.5$, whereas the formula would give 1 for sides all equal to 1, which is the area only of the square. The cyclic condition is what makes the maximum case exact.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Brahmagupta's formula is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area from three sides and Ptolemy's theorem and applies them to Brahmagupta's formula.

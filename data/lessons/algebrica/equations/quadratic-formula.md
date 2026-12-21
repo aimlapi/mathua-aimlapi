@@ -1,5 +1,6 @@
 # Quadratic Formula
 
+This lesson develops Quadratic formula in algebra. It brings together Definition, Discriminant and Vieta's formulas and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -37,9 +38,9 @@ The discriminant \(\Delta = b^2 - 4ac\) also determines how the graph of the qua
 
 In general we have:
 
-+ If \(\Delta \gt 0\), the graph of the parabola intersects the x-axis at two distinct points.  
++ If \(\Delta \gt 0\), the graph of the parabola intersects the x-axis at two distinct points.
 
-+ if \(\Delta = 0\), the graph of the parabola is tangent to the x-axis at a single point (the vertex).  
++ if \(\Delta = 0\), the graph of the parabola is tangent to the x-axis at a single point (the vertex).
 
 + if \(\Delta \lt 0\), the graph of the parabola does not intersect the \(x\)-axis at all.
 ## Vieta's formulas
@@ -69,3 +70,11 @@ Since \( \Delta = 8 > 0 \), the equation has two distinct real solutions. Simpli
 The solutions are therefore:
 \[ x_1 = 2 - \sqrt{2}\]
 \[ x_2 = 2 + \sqrt{2} \]
+
+### Common mistake
+
+A common mistake when working with Quadratic formula is to skip the step "State the quadratic formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Completing the square and Simplify square roots and provides the foundation for Discriminant: number of real solutions, Quadratic functions and parabolas, Polynomial equations (higher degree) and Trinomial equations.

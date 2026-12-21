@@ -39,3 +39,15 @@ Add 1 h 45 min and 2 h 30 min.
 ### Common mistake
 
 Minutes carry at 60, not 100. Writing 1 h 45 min + 2 h 30 min as 3 h 75 min leaves an invalid time and, if treated as 3.75 hours, misstates the total by about half an hour. Carry whenever minutes reach 60.
+
+## Definition
+
+Time units are not decimal, so conversions use 60 seconds to a minute, 60 minutes to an hour and 24 hours to a day.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Convert customary units and applies them to Converting units of time.

@@ -2,6 +2,8 @@
 
 Many integers are sums of two or more consecutive positive integers. The obstruction is exactly a power of two.
 
+This lesson develops Sums of consecutive integers in number theory. It brings together Odd divisors, The shortest block and Powers of two and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Odd divisors
 
 The number of ways to write n as a sum of consecutive positive integers equals the number of odd divisors of n. Excluding the one-term sum leaves the odd divisors greater than 1. This is the counting principle behind the family.
@@ -41,3 +43,11 @@ Express 15 as such a sum.
 ### Common mistake
 
 Allowing zero or negative starting terms. $15=0+1+2+3+4+5$ and $15=7+8$ are legitimate integer sums but the second uses a positive start and the first does not; the theorem is about positive terms, and dropping that condition makes every number a sum of consecutive integers.
+
+## Definition
+
+Many integers are sums of two or more consecutive positive integers.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and applies them to Sums of consecutive integers.

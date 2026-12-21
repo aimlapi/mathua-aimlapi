@@ -2,6 +2,8 @@
 
 Stochastic gradient descent replaces the full gradient with an unbiased estimate from one sample or a small batch. The step is noisy but cheap.
 
+This lesson develops Stochastic gradient steps in optimization. It brings together The update, Step sizes and What is guaranteed and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The update
 
 The new point is the old point minus the step times the sampled gradient. The sampled gradient has the true gradient as its expectation, so the noise averages out along the trajectory.
@@ -41,3 +43,11 @@ Stochastic gradients are unbiased when the samples are uniform. With step \(\eta
 ### Common mistake
 
 Using a constant step and expecting the iterate to converge to a point. A constant step leaves a noise floor of size proportional to the step and the variance, and only an averaged or decaying step removes it.
+
+## Definition
+
+The step is noisy but cheap.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and provides the foundation for Mini-batch gradients, Variance reduction, Momentum and Adaptive step sizes.

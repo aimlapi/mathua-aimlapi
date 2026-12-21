@@ -2,6 +2,8 @@
 
 A complex fraction has fractions inside a fraction. Combining them into a single quotient usually reveals a cancelling factor.
 
+This lesson develops Limits of complex fractions in calc1. It brings together Combining the fractions, Cancelling the zero and The limiting value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Combining the fractions
 
 Write the numerator as one fraction with a common denominator. Then divide by the outer factor by multiplying by its reciprocal.
@@ -57,3 +59,11 @@ for \(x \neq 2\). The reduced expression is continuous at 2, so the limit is \(1
 ### Common mistake
 
 Do not cancel terms of a sum. In \((x + 2 - 4)/((x-2)(x+2))\) the \(x-2\) in the numerator cancels the factor \(x-2\) in the denominator only after the numerator is fully factored. Cancelling the 2 with the \(x+2\) is invalid.
+
+## Definition
+
+The common denominator is the product of the small denominators.
+
+## Related concepts
+
+This lesson builds on Algebra of limits and applies them to Limits of complex fractions.

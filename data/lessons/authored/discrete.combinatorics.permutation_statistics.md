@@ -41,3 +41,11 @@ Eight runners compete. In how many ways can the three medals be awarded?
 ### Common mistake
 
 Using $n^k$ for ordered selection without replacement, or forgetting to divide by $k!$ when the order genuinely does not matter.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Permutations and applies them to Inversions and major index.

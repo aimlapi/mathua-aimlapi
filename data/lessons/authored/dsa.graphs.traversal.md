@@ -33,3 +33,7 @@ The cost is \(O(V + E)\) on an adjacency list. Each vertex enters the queue once
 ### Common mistake
 
 Marking a vertex seen when it is dequeued rather than when it is enqueued lets the same vertex enter the queue several times from different neighbours. The visited check belongs at insertion, and the difference is visible on a dense graph where many neighbours share one target.
+
+## Related concepts
+
+This lesson builds on Cost models and asymptotic notation, Arrays, loops and loop invariants, Breadth-first search and Depth-first search and provides the foundation for Dijkstra's algorithm and shortest paths and Kruskal's and Prim's minimum spanning trees.

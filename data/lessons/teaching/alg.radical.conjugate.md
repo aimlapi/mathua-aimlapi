@@ -39,3 +39,7 @@ Simplify $(\sqrt5+2)(\sqrt5-2)$ and $(\sqrt3+\sqrt2)^2$.
 ### Common mistake
 
 Squaring a binomial as $(\sqrt3+\sqrt2)^2=3+2$, dropping the cross term $2\sqrt6$.
+
+## Related concepts
+
+This lesson builds on Rationalizing a denominator and applies them to Rationalizing with conjugates.

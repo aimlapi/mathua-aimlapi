@@ -39,3 +39,7 @@ Distances are well defined on each component by breadth-first search from any ve
 ### Common mistake
 
 assuming radius equals diameter; they differ by up to a factor of two, as the path shows.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and provides the foundation for Moore bound, Tournaments, Hamiltonian cycles and Girth of a graph.

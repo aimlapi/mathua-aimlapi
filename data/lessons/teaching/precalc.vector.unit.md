@@ -1,5 +1,7 @@
 # Unit Vectors
 
+This lesson develops Unit vectors in precalculus. It brings together Length of a vector, Dividing by the length and Direction angles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Length of a vector
 
 The length of (a, b) is the square root of a^2 + b^2.
@@ -47,3 +49,11 @@ Normalise $\mathbf v=(3,4)$.
 ### Common mistake
 
 Dividing only one component leaves a vector that still points in a different direction; the scale factor is one number applied to all components.
+
+## Definition
+
+The length of (a, b) is the square root of a^2 + b^2.
+
+## Related concepts
+
+This lesson builds on Vectors: magnitude and direction and Vector operations: addition, subtraction, scalar multiplication and provides the foundation for Decomposing a vector into orthogonal components.

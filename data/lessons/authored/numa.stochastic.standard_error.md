@@ -41,3 +41,11 @@ The sample mean is a sum of independent terms divided by $N$, so its variance is
 ### Common mistake
 
 quoting the standard deviation instead of the standard error; the former describes the spread of one observation, the latter the precision of the mean.
+
+## Definition
+
+The rate does not degrade with dimension, which is the method's advantage.
+
+## Related concepts
+
+This lesson builds on Monte Carlo integration and provides the foundation for Antithetic variates, Control variate estimators, Stratified Monte Carlo and Metropolis-Hastings.

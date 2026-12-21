@@ -37,3 +37,7 @@ The invariant also explains why the initial value matters. Starting from the fir
 ### Common mistake
 
 A trace that checks the invariant only at the end proves nothing. The preservation step is the whole argument, and an update that forgets to compare the new entry with the current maximum passes an end-of-loop check on some inputs and fails on others.
+
+## Related concepts
+
+This lesson builds on Cost models and asymptotic notation and Loop invariants and provides the foundation for Merge sort: merging, stability and recurrence, Heaps, heapsort and priority queues, Binary search and ordered-search invariants and Hash tables, load factor and amortized resizing.

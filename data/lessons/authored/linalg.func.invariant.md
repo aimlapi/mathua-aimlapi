@@ -2,6 +2,8 @@
 
 A subspace is invariant under a linear map when the map sends it into itself. Invariant subspaces are the pieces from which a map is assembled.
 
+This lesson develops Invariant subspaces in linear algebra. It brings together Restriction, Eigenlines and Irreducibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Restriction
 
 An invariant subspace lets the map be restricted to it. The restriction is again linear, and its matrix is a diagonal block of the full matrix.
@@ -45,3 +47,11 @@ Take $A=\begin{pmatrix}2&1\\0&3\end{pmatrix}$ and $U=\mathrm{span}(1,0)$.
 ### Common mistake
 
 Testing invariance with a single vector when the subspace needs several: one image inside $U$ does not imply all are.
+
+## Definition
+
+A subspace is invariant under a linear map when the map sends it into itself.
+
+## Related concepts
+
+This lesson builds on Kernel and image of a linear map and provides the foundation for Cyclic subspaces.

@@ -2,6 +2,8 @@
 
 The law of tangents relates the difference of two sides to the tangent of half the difference of the opposite angles.
 
+This lesson develops The law of tangents in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The law of tangents relates the difference of two sides to the tangent of half the difference of the opposite angles. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Check the law for $A = 60^\circ$, $B = 30^\circ$ in a triangle with $C = 90^\cir
 ### Counterexample
 
 The law of tangents is a numerical tool, not a replacement for the law of sines, and using it with the wrong difference changes the sign. If $b > a$ the left side is negative, while the right side must use $B - A$ rather than $A - B$; a fixed formula applied without tracking which side is larger returns the wrong sign. Orientation matters even when the magnitudes are right.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with The law of tangents is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and Law of cosines and applies them to The law of tangents.

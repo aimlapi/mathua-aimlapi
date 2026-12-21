@@ -37,3 +37,11 @@ For a convex function, \(x^*\) minimises \(f\) exactly when \(0\in\partial f(x^*
 ### Common mistake
 
 Reporting a single subgradient as the derivative. At a kink the derivative does not exist, and picking one slope from the interval is a choice, not the answer.
+
+## Definition
+
+At a differentiable point the subgradient is the gradient, and at a corner it is any slope of a line that stays below the graph.
+
+## Related concepts
+
+This lesson builds on Convex sets and Convexity and concavity of functions and provides the foundation for Slater's condition, Proximal operators, Nonsmooth optimality and The subgradient method.

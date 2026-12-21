@@ -64,13 +64,13 @@ Note the severe drop in 2020 is probably explained by under-diagnosing, when peo
 What was the *rate of change* in Oregon invasive cancer diagnoses between 2000 and 2010? The total (net) change in diagnoses over that timespan is
 
 $$
- 19887 - 17458 = 2429 
+ 19887 - 17458 = 2429
 $$
 
 meaning that there were 2429 more invasive cancer incidents in 2010 than in 2000. Since 10 years passed (which you can calculate as $2010-2000$), the rate of change is 2429 diagnoses per 10 years, or
 
 $$
- \frac{2429\,\text{diagnoses}}{10\,\text{year}}=242.9\,\frac{\text{diagnoses}}{\text{year}} 
+ \frac{2429\,\text{diagnoses}}{10\,\text{year}}=242.9\,\frac{\text{diagnoses}}{\text{year}}
 $$
 
 We read that last quantity as "242.9 diagnoses per year". This rate of change means that between the years 2000 and 2010, there were 242.9 more diagnoses *each* year, on average. This is just an average over those ten years---it does not mean that the diagnoses grew by exactly this much each year.
@@ -94,7 +94,7 @@ Rate of Change
 If $\left(x_1,y_1\right)$ and $\left(x_2,y_2\right)$ are two data points from a set of two-variable data, then the *rate of change* between them is
 
 $$
- \frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+ \frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}
 $$
 
 . The Greek letter delta, $\Delta$, is used to represent "change in" since it is the first letter of the Greek word for "difference".
@@ -127,7 +127,7 @@ However if we step back, there does seem to be an overall upward trend that is c
 The rate of change between those two points is
 
 $$
- \frac{(31-27.7)\,\text{pct. points}}{(2018-2005)\,\text{years}}=\frac{3.4\,\text{pct. points}}{13\,\text{years}}\approx0.2615\,\frac{\text{pct. points}}{\text{year}} 
+ \frac{(31-27.7)\,\text{pct. points}}{(2018-2005)\,\text{years}}=\frac{3.4\,\text{pct. points}}{13\,\text{years}}\approx0.2615\,\frac{\text{pct. points}}{\text{year}}
 $$
 
 So we might say that *on average*, the rate of change expressed by this data is 0.2615 percentage points per year.
@@ -175,3 +175,7 @@ whenever the three points are collinear. Rearranging gives the point-slope form 
 ### Common mistake
 
 Connecting points with straight segments does not prove the underlying relation is linear. Between two observations the true value may curve, and the segment is only an interpolation. Reading a slope from points that are far apart reduces the effect of rounding, while two nearby points can turn a small reading error into a large slope error.
+
+## Related concepts
+
+This lesson builds on Read and create bar graphs and provides the foundation for Stem-and-leaf plots.

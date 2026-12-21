@@ -37,3 +37,11 @@ Evaluate x² − 4x for x = −3.
 ### Common mistake
 
 A negative squared is positive only with brackets. (−3)² = 9 while −3² = −9, and the two differ by 18. Put the substituted value in parentheses before applying any power or product.
+
+## Definition
+
+Without them, the subtraction signs collapse and the expression is evaluated as though the value were positive.
+
+## Related concepts
+
+This lesson builds on Evaluate expression at given value of x and applies them to Evaluating expressions at negative values.

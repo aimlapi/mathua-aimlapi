@@ -2,6 +2,8 @@
 
 Characters of irreducible representations are orthonormal. The regular character decomposes with multiplicities equal to degrees.
 
+This lesson develops Orthogonality relations in abstract algebra. It brings together Inner product, Sum of squares and Class count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inner product
 
 The inner product of two irreducible characters is one when they agree and zero otherwise.
@@ -45,3 +47,15 @@ Check orthogonality for the character table of $S_3$.
 ### Counterexample
 
 Orthogonality fails over a field of positive characteristic dividing the group order, which is why the theorem is over $\mathbb{C}$. For $C_2$ over $\mathbb{F}_2$ the only simple module is the trivial one, since the group algebra is $\mathbb{F}_2[x]/(x^2-1) = \mathbb{F}_2[x]/(x+1)^2$, and the squared dimension 1 does not sum to $|G| = 2$. The group algebra is not semisimple, and character theory collapses.
+
+## Definition
+
+Characters of irreducible representations are orthonormal.
+
+### Common mistake
+
+A common mistake when working with Orthogonality relations is to skip the step "Average over the group" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Characters of group representations and applies them to Orthogonality relations.

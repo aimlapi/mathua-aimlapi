@@ -41,3 +41,7 @@ Take $m=1$, $c=2$, $k=5$, $x(0)=1$, $x'(0)=0$.
 ### Common mistake
 
 Calling any oscillation "resonance" or assuming critical damping gives the fastest decay of displacement rather than the fastest non-oscillating return.
+
+## Related concepts
+
+This lesson builds on Non-homogeneous second-order ODEs and provides the foundation for Forced oscillations.

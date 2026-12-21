@@ -39,3 +39,11 @@ The denominator is \(12 = 2^2 \times 3\). The factor 3 is neither 2 nor 5, so th
 ### Common mistake
 
 A denominator containing 2 and 5 does not terminate if it also contains another prime. \(12 = 4 \times 3\) repeats while \(20 = 4 \times 5\) terminates. Factor the denominator completely after simplifying, and look for any prime other than 2 or 5.
+
+## Definition
+
+A fraction in lowest terms gives a terminating decimal only when its denominator is built from twos and fives.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal and Reduce fraction to lowest terms and applies them to Repeating decimals from fractions.

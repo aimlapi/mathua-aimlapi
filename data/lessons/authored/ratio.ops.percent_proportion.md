@@ -51,3 +51,11 @@ What is 18% of 250?
 ### Common mistake
 
 The whole goes underneath the part, and the percent pairs with 100 on the same side. Writing 250/part = 18/100 inverts the proportion and gives 1388.9. Align the structure: part over whole equals percent over 100.
+
+## Definition
+
+A percent is a ratio out of 100.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and Find X percent of a number and applies them to Solve percent problems with a proportion.

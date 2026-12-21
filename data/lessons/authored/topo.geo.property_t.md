@@ -49,3 +49,15 @@ Show that $\mathbb{Z}^2$ does not have property (T).
 ### Counterexample
 
 Having a spectral gap is not the same as having no almost invariant vectors for a single representation; the quantifier over all representations matters. A finite group has (T) trivially, because averaging any vector over the group produces an invariant vector, and its trivial representation has a gap. In contrast, the free group $F_2$ has a spectral gap in its regular representation yet fails (T), since its action on the boundary tree gives almost invariant vectors without invariant ones; the regular representation is one representation, while (T) quantifies over every unitary representation. So "there is a gap for the representation I care about" is strictly weaker than property (T), and using the former to claim the latter is the standard error.
+
+## Definition
+
+Property (T) is a strong rigidity of unitary representations.
+
+### Common mistake
+
+A common mistake when working with Property (T) is to skip the step "Recognise the failure" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Amenable groups and applies them to Property (T).

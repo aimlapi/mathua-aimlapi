@@ -47,3 +47,11 @@ The inner minimisation clips the residual: for \(|r| \le \delta\) it takes \(s =
 ### Common mistake
 
 Treating Huber as a hard cap on the loss. The loss keeps growing linearly without bound; what is capped is the derivative, which is the quantity that actually controls how much one observation can move the parameters.
+
+## Definition
+
+The Huber loss is quadratic near zero and linear in the tails.
+
+## Related concepts
+
+This lesson builds on Nonsmooth optimality and applies them to The Huber loss.

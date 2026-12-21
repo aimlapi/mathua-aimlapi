@@ -2,6 +2,8 @@
 
 The condition number measures how strongly a linear system can amplify relative error. A large condition number means an ill-conditioned problem.
 
+This lesson develops The condition number of a matrix in numerical analysis. It brings together Singular values, The diagonal case and Digits of accuracy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Singular values
 
 For the 2-norm, the condition number is the largest singular value divided by the smallest. It is at least 1.
@@ -49,3 +51,11 @@ From $A\delta x=\delta b$ we get $\|\delta x\|\le\|A^{-1}\|\|\delta b\|$, while 
 ### Common mistake
 
 concluding that a large $\kappa$ makes an answer wrong; it bounds amplification, so exact data still gives an exact answer.
+
+## Definition
+
+A large condition number means an ill-conditioned problem.
+
+## Related concepts
+
+This lesson builds on The condition number of a problem and provides the foundation for Conditioning from singular values.

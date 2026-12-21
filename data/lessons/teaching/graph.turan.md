@@ -2,6 +2,8 @@
 
 **Turán's theorem:** Among all graphs on $n$ vertices that contain no $K_{r+1}$, the maximum number of edges is attained by the complete balanced $r$-partite graph $T_r(n)$.
 
+This lesson develops Turán's theorem in graph theory. It brings together The Turán graph, Worked: K_4-free on six vertices and The general bound and beyond and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Turán graph
 
 The Turán graph $T_r(n)$ has its $n$ vertices split into $r$ parts that are as equal as possible, with every pair in different parts joined. It contains no $K_{r+1}$, because a clique can use at most one vertex from each part. Its edge count is $\lfloor (1 - 1/r) n^2 / 2 \rfloor$. When $r = 2$ this is Mantel's theorem: the triangle-free extremal graph is the balanced complete bipartite graph.
@@ -35,3 +37,7 @@ Induction on $n$: a $K_{r+1}$-free graph has a vertex of degree at most $(1-1/r)
 ### Common mistake
 
 taking the union of cliques instead of complete multipartite graphs; cliques of size $r$ on $n$ vertices give fewer edges than the balanced partition.
+
+## Related concepts
+
+This lesson builds on Mantel's theorem and provides the foundation for The Erdos-Stone theorem and Goodman's formula.

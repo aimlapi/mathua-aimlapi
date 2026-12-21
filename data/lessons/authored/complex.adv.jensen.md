@@ -2,6 +2,8 @@
 
 Jensen's formula relates the mean of the logarithm of the modulus on a circle to the zeros inside.
 
+This lesson develops Jensen's formula in complex numbers. It brings together Evaluate the integral, Count zeros inside and Apply Jensen's formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate the integral
 
 The integral of log modulus of f on the circle is the log of f at the centre plus the zero count. The mean-value property of harmonic functions gives the centre value. The zeros add one log term each.
@@ -42,3 +44,11 @@ Apply the formula to $f(z)=z-\tfrac12$ on $|z|\le1$.
 ### Common mistake
 
 Zeros on the circle or a zero at the centre break the naive statement. If $f(0)=0$ the left side is $-\infty$ and the formula must be read in the extended sense; applying it as a finite equality, for instance to $f(z)=z$ where $a_1=0$ and the left side diverges, produces a meaningless subtraction of infinities.
+
+## Definition
+
+The integral of log modulus of f on the circle is the log of f at the centre plus the zero count.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and mean value and The maximum modulus principle and applies them to Jensen's formula.

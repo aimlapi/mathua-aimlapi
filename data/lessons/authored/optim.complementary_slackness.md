@@ -37,3 +37,11 @@ Primal and dual optimal solutions are complementary exactly when, for every cons
 ### Common mistake
 
 Reversing the pairing. A tight constraint allows a positive multiplier; it does not require one, and a zero multiplier on a tight constraint is common when the constraint is redundant.
+
+## Definition
+
+A constraint with positive slack has a zero price, and a positive price means the constraint is tight.
+
+## Related concepts
+
+This lesson builds on Strong duality and provides the foundation for Shadow prices and The duality gap.

@@ -45,3 +45,11 @@ Give the coordinates at $\theta=\frac{5\pi}{6}$ and verify the identity.
 ### Common mistake
 
 Dropping the sign in quadrant II and writing $\left(\frac{\sqrt3}{2},\frac12\right)$. That point is the angle $\frac{\pi}{6}$ and has positive $x$, so it cannot be $\frac{5\pi}{6}$.
+
+## Definition
+
+The unit circle is the circle of radius one centred at the origin.
+
+## Related concepts
+
+This lesson builds on Radian measure and provides the foundation for The law of sines, The law of cosines, Pythagorean identities and Inverse trigonometric functions.

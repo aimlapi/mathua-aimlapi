@@ -45,3 +45,11 @@ The equation is quadratic in \(P\), so it generally has several solutions; only 
 ### Common mistake
 
 Taking any solution of the Riccati equation. A non-stabilising solution gives a finite-looking cost but an unstable closed loop, and the true cost is infinite.
+
+## Definition
+
+The linear quadratic regulator is the optimal control problem with linear dynamics and a quadratic cost.
+
+## Related concepts
+
+This lesson builds on Optimal control problems and Quadratic programs and provides the foundation for The Riccati equation and Model predictive control.

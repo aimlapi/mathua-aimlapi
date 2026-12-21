@@ -2,6 +2,8 @@
 
 The initial and final value theorems read limiting values of a time function from its Laplace transform.
 
+This lesson develops Initial and final value theorems in differential equations. It brings together Read the initial value, Read the final value and Check the limit conditions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Read the initial value
 
 The initial value is the limit of s times the transform as s tends to infinity. The limit must exist for the theorem to apply. A transform with a polynomial numerator of lower degree gives zero.
@@ -43,3 +45,11 @@ For $F(s)=\frac{1}{s(s+2)}$ find $f(0^+)$ and $f(\infty)$.
 ### Common mistake
 
 Applying the final value theorem when a pole lies on the imaginary axis. For $F=\frac{s}{s^2+1}$ the formula would give 0, but $f=\cos t$ has no limit.
+
+## Definition
+
+The initial value is the limit of s times the transform as s tends to infinity.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and applies them to Initial and final value theorems.

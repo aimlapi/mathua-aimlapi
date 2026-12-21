@@ -2,6 +2,8 @@
 
 A harmonic function equals its average over every circle or sphere centered at the point. This property characterizes harmonic functions among continuous functions.
 
+This lesson develops The mean value property in calc3. It brings together Average on a circle, Value at the centre and Four cardinal points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Average on a circle
 
 For a harmonic function, the average of its values on a circle is the value at the center. For a linear function, the deviations from the center cancel in pairs. The radius does not change the average.
@@ -49,3 +51,11 @@ Let $u(x,y) = x^2 - y^2 + 3$ on the unit disc.
 ### Common mistake
 
 The property is one-directional in the hypotheses: a function can have this averaging property at a single point without being harmonic everywhere. It is the conjunction over all small circles that carries the information.
+
+## Definition
+
+For a harmonic function, the average of its values on a circle is the value at the center.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and applies them to The mean value property.

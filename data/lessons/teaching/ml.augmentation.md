@@ -45,3 +45,7 @@ The augmented training distribution is the pushforward of the data distribution 
 ### Common mistake
 
 augmenting before splitting the data; near-duplicate augmented copies of one image can appear in both train and validation, inflating the score.
+
+## Related concepts
+
+This lesson builds on Dropout regularization and applies them to Data augmentation.

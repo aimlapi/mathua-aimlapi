@@ -39,3 +39,11 @@ For a convex problem with a strictly feasible point, the central path is well de
 ### Common mistake
 
 Confusing the path with the iterates. A path-following method stays near the path and only approximately on it, and the neighbourhood is what makes the analysis work.
+
+## Definition
+
+The central path is the curve of points that minimise a barrier-penalised objective as the barrier parameter falls.
+
+## Related concepts
+
+This lesson builds on Logarithmic barrier method and provides the foundation for Path-following methods.

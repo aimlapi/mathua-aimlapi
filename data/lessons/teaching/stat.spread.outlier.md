@@ -53,3 +53,15 @@ The rule also has failure modes. Masking occurs when several extreme values infl
 $$M_i = \frac{0.6745\,(x_i - \text{median})}{\operatorname{MAD}},$$
 
 with $|M_i| > 3.5$ as a common screening cutoff. Neither rule replaces looking at the data.
+
+## Definition
+
+An outlier is a value that lies far from the rest of the data.
+
+### Common mistake
+
+A common mistake when working with Detecting outliers is to skip the step "Compare a value with the bulk" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Box plots and the five-number summary and The interquartile range and applies them to Detecting outliers.

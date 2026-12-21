@@ -1,5 +1,7 @@
 # Counting the same set two ways
 
+This lesson develops Counting the same set two ways in discrete math. It brings together The method, A worked count and When to reach for it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The method
 
 Double counting means counting one collection in two different ways and setting the results equal. The equation is the result, and it is often the only way to prove an identity about binomial coefficients.
@@ -39,3 +41,11 @@ Count the pairs $(v,e)$ where $v$ is an endpoint of $e$. Counting by edges gives
 ### Common mistake
 
 Concluding that the number of edges is the degree sum, which double counts every edge.
+
+## Definition
+
+Double counting means counting one collection in two different ways and setting the results equal.
+
+## Related concepts
+
+This lesson builds on Combinations and applies them to Counting the same set two ways.

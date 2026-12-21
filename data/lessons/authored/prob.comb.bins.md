@@ -2,6 +2,8 @@
 
 Balls into bins asks how full the fullest bin becomes when balls are thrown independently and uniformly.
 
+This lesson develops Balls into bins in probability theory. It brings together Maximum load, Two choices and Concentration and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Maximum load
 
 With \(n\) balls and \(n\) bins the maximum load is about \(\log n/\log\log n\) with high probability.
@@ -73,3 +75,11 @@ The maximum load is not close to the average load. There are \(n\) bins and each
 one is a separate candidate for a large deviation, so the largest of \(n\) binomial
 loads sits far above the mean. Reading the maximum as "about 1" confuses the
 typical bin with the worst bin.
+
+## Definition
+
+Balls into bins asks how full the fullest bin becomes when balls are thrown independently and uniformly.
+
+## Related concepts
+
+This lesson builds on Occupancy problems and applies them to Balls into bins.

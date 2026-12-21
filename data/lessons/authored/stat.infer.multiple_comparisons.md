@@ -44,3 +44,11 @@ with no assumption about dependence. Benjamini-Hochberg controls the false disco
 ### Common mistake
 
 A Bonferroni-adjusted p-value is not the probability that a particular rejection is false. It is a bound on the chance of any false rejection in the family, and it is conservative when the tests are correlated.
+
+## Definition
+
+Multiple testing raises the chance of a false positive when many hypotheses are tested at once.
+
+## Related concepts
+
+This lesson builds on p-values and significance and Null and alternative hypotheses and applies them to Multiple comparisons and false discovery rate.

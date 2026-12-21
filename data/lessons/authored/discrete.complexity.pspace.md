@@ -2,6 +2,8 @@
 
 PSPACE is the class of problems a Turing machine can solve using polynomially many tape cells. Quantified Boolean formulas are its standard complete problem.
 
+This lesson develops PSPACE in discrete math. It brings together Polynomial space, QBF completeness and Inclusions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Polynomial space
 
 The machine may run for exponential time but may not touch more than a polynomial number of cells. Reuse makes this generous.
@@ -45,3 +47,11 @@ Evaluate $\forall x\,\exists y\,[(x\vee y)\wedge(\neg x\vee\neg y)]$.
 ### Common mistake
 
 The order of quantifiers decides the answer: $\exists y\,\forall x$ asks for one $y$ working at every $x$, which here fails at both values. A second mistake is treating QBF as a puzzle about truth tables; the point is that the alternating quantifiers model a game, which is why the problem is PSPACE-complete rather than NP-complete.
+
+## Definition
+
+PSPACE is the class of problems a Turing machine can solve using polynomially many tape cells.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to PSPACE.

@@ -43,3 +43,11 @@ Design a PDA for $\{a^nb^n:n\ge1\}$ and run it on $aabb$.
 ### Common mistake
 
 A PDA recognises $\{ww\}$ but not $\{ww^R\}$'s complement by stack alone, and it cannot compare three counts at once; a stack has one end, so $\{a^nb^nc^n\}$ is out of reach. Assuming a PDA can count two independent quantities is the standard error.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Context-free grammars and provides the foundation for Turing machines.

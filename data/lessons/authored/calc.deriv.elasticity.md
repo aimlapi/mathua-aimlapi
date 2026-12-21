@@ -52,3 +52,11 @@ A one percent price increase lowers demand by about 0.67 percent.
 ### Common mistake
 
 Elasticity is not the slope \(q'(p)\). The slope of \(q=100-2p\) is \(-2\) at every price, while the elasticity changes with \(p\); at \(p=40\) it equals 4, which is elastic. A second error is dropping the minus sign and then misreading inelastic demand as elastic.
+
+## Definition
+
+It is a dimensionless ratio built from the derivative of the demand function.
+
+## Related concepts
+
+This lesson builds on Product rule and Marginal analysis and applies them to Elasticity of demand.

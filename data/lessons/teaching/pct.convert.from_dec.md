@@ -549,3 +549,7 @@ Convert 0.0625 to a percentage.
 ### Common mistake
 
 The point moves two places, not one. Converting 0.35 to 3.5% instead of 35% understates by a factor of ten, because one place right multiplies by ten rather than one hundred. Count two places and pad with zeros when the digits run out, as in 0.005 becoming 0.5%.
+
+## Related concepts
+
+This lesson builds on Convert percentage to decimal and applies them to Convert decimal to percentage.

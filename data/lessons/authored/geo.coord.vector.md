@@ -2,6 +2,8 @@
 
 A plane vector records a displacement as two components. Addition adds components, and length comes from the Pythagorean theorem.
 
+This lesson develops Vectors in the plane in geometry. It brings together Components, Addition and Scaling and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Components
 
 The vector from (x1,y1) to (x2,y2) is (x2-x1, y2-y1). Its squared length is the sum of the squared components.
@@ -31,3 +33,19 @@ Components are displacements along the axes, so successive displacements add by 
 ## Worked example
 
 Add (3,−1) and (−5,4). **Step 1.** Sum components: (3−5, −1+4). **Step 2.** That is (−2,3). **Step 3.** Magnitude √13. **Answer.** (−2,3). **Check.** The two vectors and their sum form a triangle, and (−2,3) closes it.
+
+## Definition
+
+The vector from (x1,y1) to (x2,y2) is (x2-x1, y2-y1).
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Vectors in the plane is to skip the step "Subtract the coordinates" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Slope from two points and provides the foundation for The plane dot product and Parametric equations of a line.

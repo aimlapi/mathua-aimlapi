@@ -41,3 +41,11 @@ Multiply $Ax=\lambda Bx$ by $B^{-1}$ to get $B^{-1}Ax=\lambda x$, so the general
 ### Common mistake
 
 inverting $B$ when it is only positive semidefinite; the pencil then has infinite eigenvalues and a direct inverse does not exist.
+
+## Definition
+
+It reduces to a standard problem once \(B\) is factored.
+
+## Related concepts
+
+This lesson builds on Cholesky factorization and applies them to The generalized eigenvalue problem.

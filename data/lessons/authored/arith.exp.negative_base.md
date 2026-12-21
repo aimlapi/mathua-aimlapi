@@ -37,3 +37,11 @@ Read the parentheses before calculating. Most errors in this topic come from tre
 ### Common mistake
 
 Reading \(-3^4\) as \((-3)^4\). Without brackets the exponent binds to 3 only.
+
+## Definition
+
+The brackets decide whether the minus sign is part of the base, and that changes the sign of the answer.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and Multiply and divide with negatives and applies them to Powers with negative bases.

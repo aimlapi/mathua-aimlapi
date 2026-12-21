@@ -43,3 +43,11 @@ Solve $\varepsilon y''+y'+y=0$, $y(0)=0$, $y(1)=1$, with $\varepsilon=0.01$.
 ### Common mistake
 
 Putting the layer at the wrong end. For $a<0$ the same equation has its layer at $x=1$, and a solution built at $x=0$ diverges.
+
+## Definition
+
+A boundary layer is the region where a rapidly varying term balances the highest derivative.
+
+## Related concepts
+
+This lesson builds on Singular perturbation and Boundary value problems and provides the foundation for Matched asymptotic expansions.

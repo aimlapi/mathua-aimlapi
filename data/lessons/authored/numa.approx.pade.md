@@ -2,6 +2,8 @@
 
 A Padé approximant matches a function and its derivatives at one point using a ratio of polynomials. It often approximates better than a truncated Taylor series.
 
+This lesson develops Padé approximants in numerical analysis. It brings together Matching the Taylor series, The 1/1 approximant of the exponential and Evaluating the approximant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Matching the Taylor series
 
 A \([m/n]\) Padé approximant matches the Taylor series through degree \(m+n\). The numerator has degree \(m\) and the denominator degree \(n\).
@@ -47,3 +49,11 @@ Write $f(x)Q_n(x)-P_m(x)=O(x^{m+n+1})$. Comparing the coefficients of $x^{m+1},\
 ### Common mistake
 
 choosing the denominator degree larger than the number of available series coefficients, which leaves the system underdetermined.
+
+## Definition
+
+For \(e^x\), the \([1/1]\) approximant is \((1+x/2)/(1-x/2)\).
+
+## Related concepts
+
+This lesson builds on Taylor truncation error and applies them to Padé approximants.

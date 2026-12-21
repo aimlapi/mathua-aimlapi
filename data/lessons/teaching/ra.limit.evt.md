@@ -39,3 +39,11 @@ Find the extrema of $f(x) = x^3 - 3x$ on $[-2,2]$.
 ### Counterexample
 
 Compactness of the domain is essential. On $(0,1)$ the continuous function $f(x) = x$ has no maximum and no minimum, and $f(x) = 1/x$ is unbounded above. The image of a non-compact set need not be closed, so the supremum can sit outside the image, and no point of the domain realises it.
+
+### Common mistake
+
+A common mistake when working with The extreme value theorem is to skip the step "Require closed and bounded" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and its algebra and provides the foundation for Compactness and Heine-Borel and The Weierstrass approximation theorem.

@@ -49,3 +49,11 @@ Derive the chain $\mathrm{L}\subseteq\mathrm{NL}\subseteq\mathrm{P}\subseteq\mat
 ### Common mistake
 
 A hierarchy theorem proves strictness between resource bounds of different growth rates. It says nothing about $\mathrm{P}$ versus $\mathrm{NP}$, because that would need a time bound separation at the same polynomial scale, which diagonalisation inside P cannot deliver.
+
+## Definition
+
+The time hierarchy theorem says more time buys strictly more problems: if \(f\) is time constructible and grows fast enough, then \(\mathrm{DTIME}(f(n))\) is a proper subset of \(\mathrm{DTIME}(f(n)\log f(n))\).
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to The time hierarchy theorem.

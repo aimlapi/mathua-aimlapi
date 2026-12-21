@@ -2,6 +2,8 @@
 
 Floyd-Warshall computes the shortest distance between every pair of vertices. It adds one intermediate vertex at a time.
 
+This lesson develops All-pairs shortest paths in graph theory. It brings together The distance matrix, Diameter and Finite pairs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The distance matrix
 
 Initialize the diagonal to 0 and every direct edge to its weight. For each intermediate vertex k, update every pair i and j through k. After all k, the matrix holds all-pairs shortest distances.
@@ -37,3 +39,11 @@ A shortest path using intermediates in $\{1,\dots,k\}$ either avoids $k$, giving
 ### Common mistake
 
 initialising the diagonal to infinity; it must be zero so that paths may use a vertex as their own intermediate.
+
+## Definition
+
+The diameter is the largest finite shortest-path distance between distinct vertices.
+
+## Related concepts
+
+This lesson builds on Shortest path algorithms and applies them to All-pairs shortest paths.

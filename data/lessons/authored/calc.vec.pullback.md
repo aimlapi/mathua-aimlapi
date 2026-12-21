@@ -41,3 +41,11 @@ Let $F(u,v) = (u, v, u+v)$ from $\mathbb{R}^2$ to $\mathbb{R}^3$ and $\omega = x
 ### Common mistake
 
 Pulling back $dz$ as $dz$ rather than as $d(u+v)$. The pullback acts on the coordinate functions through $F$; forgetting that turns the correct $-u\,du\wedge dv$ into the zero form because $dv \wedge dz$ would look constant.
+
+## Definition
+
+For a map phi, the pullback phi star of dx is the differential of the x-component of phi.
+
+## Related concepts
+
+This lesson builds on Differential forms and provides the foundation for Integrating differential forms.

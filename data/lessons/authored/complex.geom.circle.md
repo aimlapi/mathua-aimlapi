@@ -2,6 +2,8 @@
 
 The set |z-c|=r is a circle centred at c. Squaring the modulus avoids square roots.
 
+This lesson develops Circles in the complex plane in complex numbers. It brings together Equation, Centre and radius and Diameter form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equation
 
 The circle of radius \(r\) about \(c\) is \(|z-c|^{2}=r^{2}\), which expands to a real quadratic equation.
@@ -47,3 +49,11 @@ Find the circle through 0, 1 and $i$.
 ### Common mistake
 
 Taking $\lvert c\rvert$ as the radius when the circle does not pass through the origin. The radius is $\sqrt{\lvert c\rvert^{2}-k}$ where $k$ is the constant term.
+
+## Definition
+
+The set |z-c|=r is a circle centred at c.
+
+## Related concepts
+
+This lesson builds on Loci in the complex plane and applies them to Circles in the complex plane.

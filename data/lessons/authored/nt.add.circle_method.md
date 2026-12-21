@@ -47,3 +47,11 @@ Estimate $r(100)$.
 ### Common mistake
 
 Treating the asymptotic as exact for small $n$, or forgetting the singular series and predicting $n/(\log n)^2$ alone, which underestimates by the local density factor.
+
+## Definition
+
+Near rational points the sum is large, and elsewhere it cancels.
+
+## Related concepts
+
+This lesson builds on Vinogradov's theorem and applies them to The circle method.

@@ -43,3 +43,7 @@ Represent 65.
 ### Common mistake
 
 Requiring an odd exponent to be forbidden for all primes. Parity is required only for primes $3\bmod 4$: $45=3^{2}\cdot 5=3^{2}+6^{2}$ is fine because the exponent of 3 is even.
+
+## Related concepts
+
+This lesson builds on Quadratic residues and provides the foundation for Gaussian integers, Lagrange's four-square theorem and Binary quadratic forms.

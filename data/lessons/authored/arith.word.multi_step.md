@@ -37,3 +37,11 @@ Three books cost \$7 each and are paid for with \$25. The cost is \(3 \times 7 =
 ### Common mistake
 
 Computing the change before the total, or mixing dollars and books in one operation.
+
+## Definition
+
+A multi-step problem is solved in order, and each step keeps its own unit so the next step uses the right number.
+
+## Related concepts
+
+This lesson builds on Addition word problems, Subtraction word problems, Multiplication word problems and Division word problems and applies them to Multi-step whole-number word problems.

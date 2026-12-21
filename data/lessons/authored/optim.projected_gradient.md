@@ -39,3 +39,11 @@ At a projected-gradient fixed point \(x\), the point \(x-\eta\nabla f(x)\) proje
 ### Common mistake
 
 Projecting the gradient instead of the new point. The gradient is a direction, and only the candidate point may be moved back into the set.
+
+## Definition
+
+For a convex set the projection is unique and the method inherits the descent guarantee of the unconstrained step.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and Convex sets and provides the foundation for Active-set methods, Orthogonal projection, The extragradient method and Mirror descent.

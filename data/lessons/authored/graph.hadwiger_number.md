@@ -2,6 +2,8 @@
 
 The Hadwiger number is the order of the largest complete graph that appears as a minor.
 
+This lesson develops The Hadwiger number in graph theory. It brings together The definition, Relation to colouring and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The Hadwiger number \(h(G)\) is the largest \(t\) such that \(K_t\) is a minor of \(G\). Contracting edges and deleting vertices and edges produces the minor.
@@ -41,3 +43,7 @@ A proper $k$-colouring with $k=\\chi$ can be refined greedily, but the direct im
 ### Common mistake
 
 Reading the Hadwiger number as the clique number: $C_5$ has clique number 2 but Hadwiger number 3.
+
+## Related concepts
+
+This lesson builds on Graph minors and Clique number and applies them to The Hadwiger number.

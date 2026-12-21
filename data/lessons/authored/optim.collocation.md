@@ -41,3 +41,11 @@ Direct collocation discretises both the state and the control at \(N+1\) nodes a
 ### Common mistake
 
 Using an explicit integrator inside a nonlinear program without derivatives that match it. The optimiser differentiates the constraints, so an integrator whose derivatives are approximated inconsistently produces directions that are correct for the surrogate and wrong for the real problem.
+
+## Definition
+
+The horizon is split into intervals, and within each interval the state is approximated by a polynomial.
+
+## Related concepts
+
+This lesson builds on Single shooting and Karush-Kuhn-Tucker conditions and applies them to Direct collocation.

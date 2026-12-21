@@ -43,3 +43,11 @@ The LP relaxation drops the integrality of \(y\) and is usually fractional: a cl
 ### Common mistake
 
 Assuming the nearest facility to each client is optimal. Opening a facility serves every client assigned to it, and a facility that is nearest to one client may be far from several others; the choice is global, not per client.
+
+## Definition
+
+Opening costs are fixed, assignment costs are linear, and every customer must be served.
+
+## Related concepts
+
+This lesson builds on Set cover and Branch and cut and applies them to Facility location.

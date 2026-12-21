@@ -43,3 +43,15 @@ Solve −4x < 12.
 ### Common mistake
 
 Negating a number reverses the order, so the inequality sign must flip. Solving −2x > 6 as x > −3 gives the wrong half-line; the correct solution is x < −3. The reversal is not a convention but a consequence of the number line.
+
+## Definition
+
+This is the one operation where inequalities behave differently from equations.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve one-step inequalities and Multiply and divide with negatives and applies them to Solving inequalities with negative coefficients.

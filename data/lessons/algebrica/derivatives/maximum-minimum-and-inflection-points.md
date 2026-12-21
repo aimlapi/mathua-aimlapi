@@ -1,3 +1,5 @@
+This lesson develops Critical points and the first derivative test in calc1. It brings together Local maxima and minima, Finding critical points and Worked classification and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Global maximum and minimum points
 
 The maximum and minimum of a function \( f(x) \) represent, respectively, the highest and lowest values that the function can attain within its [domain](<../determining-the-domain-of-a-function/>). In other words, they indicate the extreme points of the function, showing where \( f(x) \) reaches its greatest possible value or its smallest possible value for all permissible values of \( x \) in the given domain.
@@ -27,11 +29,11 @@ In more formal terms, given a function \( y = f(x) \) that is defined and contin
 
 then, \( x_0 \) is a point of **local maximum** for the function \( f(x) \). We have:
 
-| | \[x_0 \]  
----|---|---  
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)  
-  
+| | \[x_0 \]
+---|---|---
+\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
+\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)
+
 
 Given a function \( y = f(x) \) defined on an interval \([a, b]\), the point \( x_0 \in [a, b] \) is a **local minimum** if there exists a neighborhood \( I \) of the point \( x_0 \) such that \( f(x_0) \leq f(x) \) for every \( x \) in the interval \( I \).
 
@@ -43,11 +45,11 @@ If the following conditions hold:
 
 then, \( x_0 \) is a point of **local minimum** for the function \( f(x) \). We have:
 
-| | \[x_0 \]  
----|---|---  
-\( f'(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( f(x) \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
-  
+| | \[x_0 \]
+---|---|---
+\( f'(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( f(x) \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)
+
 
 A function can have at most one global maximum value and at most one global minimum value, but it can have multiple local maxima and local minima within its domain. By [Fermat’s theorem](<../fermat-theorem/>), the relative maximum and minimum points of a differentiable function, located within the domain of the function, are **stationary points**. This implies that the tangent line at a point of a relative maximum or minimum is parallel to the x-axis. In this case, the [derivative](<../derivatives/>) of the function at \(x_0\) is zero, and we have \(f{\prime}(x_0) = 0\).
 
@@ -86,11 +88,11 @@ An inflection point is called horizontal if the tangent at the inflection point 
 
 \( x_0 \) is an **horizontal inflection point** for a function \( f(x) \) if \( f'(x) = 0 \) and the sign of \( f'(x) \) is the same\(^1\) for every \( x \neq x_0 \) in the neighborhood \( I \).
 
-| | \[x_0 \]  
----|---|---  
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)  
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\nearrow} \)  
-  
+| | \[x_0 \]
+---|---|---
+\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
+\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\nearrow} \)
+
 ###### The signs in the neighborhood of \(x_0\) can be both positive (as in the scheme above) or both negative.
 
 ## How to calculate the points of local maximum and minimum
@@ -130,11 +132,11 @@ Returning to the inequality, we obtain that \( f'(x) > 0 \) for \( x < 0 \) and 
 
 Let us now represent the sign chart and observe that the function is increasing for \( x < 0 \), decreasing for \( 0 < x < \dfrac{1}{3} \), and increasing again for \( x > \dfrac{1}{3} \).
 
-| | \[0 \]| \[+\dfrac{1}{3} \]  
----|---|---|---  
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)  
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)  
-  
+| | \[0 \]| \[+\dfrac{1}{3} \]
+---|---|---|---
+\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
+\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)
+
 
 For ( x = 0 ) the function takes the value \( f(0) = 0^3 - \dfrac{1}{2}0^2 = 0 \). The point \( (0,0) \) is therefore a local maximum.
 
@@ -172,11 +174,11 @@ Let us now study the sign by imposing:
 Let’s represent the sign chart, obtaining the intervals in which the function is concave upward or concave downward.
 
 | | \[\dfrac{1}{6} \]
----|---|---  
-\( f''(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)  
-\( f(x) \)| \( \boldsymbol{\bigcup} \)| \( \boldsymbol{\bigcap} \)  
-Concavity| Upward| Downward  
-  
+---|---|---
+\( f''(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
+\( f(x) \)| \( \boldsymbol{\bigcup} \)| \( \boldsymbol{\bigcap} \)
+Concavity| Upward| Downward
+
 In this way, we have obtained the intervals of concavity of the function.
 
 ## Identifying inflection points
@@ -241,3 +243,7 @@ has \(f'(0)=0\) and no extremum at 0. The second derivative does not repair
 this: \(f''(0)=0\) leaves the test silent, and both \(x^{4}\) (a minimum) and
 \(x^{3}\) (no extremum) satisfy it. Check a sign change of \(f'\), or inspect
 higher derivatives, before naming an extremum.
+
+## Related concepts
+
+This lesson builds on Fermat's theorem on stationary points and provides the foundation for Second derivative test for local extrema, Global maxima and minima on closed intervals and Reading derivatives from a graph.

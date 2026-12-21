@@ -35,3 +35,7 @@ The substitution maps $dx=\frac{1}{1-\alpha}t^{\alpha/(1-\alpha)}dt$ and $x^{-\a
 ### Common mistake
 
 evaluating the integrand at the singular endpoint and either crashing or silently dropping that node, which biases the answer.
+
+## Related concepts
+
+This lesson builds on Composite rules and applies them to Integrating to infinity.

@@ -51,3 +51,11 @@ Test $(3,3,2,2,1,1)$ and $(3,3,3,1)$.
 ### Common mistake
 
 An even sum is necessary but not sufficient: $(3,3,3,1)$ sums to 10 and fails. A second mistake is applying the reduction without re-sorting, which can subtract from the wrong vertices and produce a false negative.
+
+## Definition
+
+The **degree sequence** of a graph is the list of its vertex degrees, usually written in non-increasing order.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and applies them to Degree sequences.

@@ -41,3 +41,11 @@ Split the error into frequencies above and below the coarse grid's resolution. T
 ### Common mistake
 
 using multigrid as a solver for a problem with highly variable coefficients without adapting the interpolation; the coarse-grid correction then no longer represents the low-frequency error.
+
+## Definition
+
+The remaining error is smooth and can be represented on a coarser grid.
+
+## Related concepts
+
+This lesson builds on Successive over-relaxation and applies them to Multigrid.

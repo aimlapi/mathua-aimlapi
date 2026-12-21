@@ -41,3 +41,15 @@ Let $X = S^1$ with the loop $\gamma(t) = e^{2\pi i t}$.
 ### Counterexample
 
 $H_1$ does not detect non-simply-connected spaces. The binary icosahedral group $I^*$ is perfect, so $\pi_1^{\mathrm{ab}} = 0$, and the Poincaré homology sphere $\Sigma = S^3 / I^*$ has $H_1(\Sigma) = 0$ with $\pi_1(\Sigma) = I^*$ of order 120. The space is not simply connected although its first homology vanishes; Hurewicz supplies only the abelian shadow of the fundamental group.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Singular homology is to skip the step "State the relation behind singular homology" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Simplicial homology and provides the foundation for Homology of spheres and Homology of projective spaces.

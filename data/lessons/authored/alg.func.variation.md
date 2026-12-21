@@ -41,3 +41,11 @@ In direct variation the ratio $y/x=k$ is independent of the pair, which is exact
 ### Common mistake
 
 confusing the two types, or forgetting that $k$ must be found from data rather than assumed to be 1.
+
+## Definition
+
+Variation describes a relationship of the form \(y=kx\) or \(y=k/x\), where \(k\) is a fixed constant.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and Solve a proportion and applies them to Direct and inverse variation.

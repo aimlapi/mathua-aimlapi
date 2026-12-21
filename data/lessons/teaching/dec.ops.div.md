@@ -107,7 +107,7 @@ Subtract: $2.51 - 7.4.$
 
 #### Solution
 
-If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.  
+If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.
 
 |  |  |
 |----|----|
@@ -718,3 +718,11 @@ Divide 4.56 by 0.8.
 ### Common mistake
 
 Moving only one decimal point changes the answer by a power of ten. In 4.56 ÷ 0.8 shifting only the divisor gives 4.56 ÷ 8 = 0.57, exactly a tenth of the truth. Both numbers must be scaled by the same power, and the point in the quotient must be placed above the dividend's new position.
+
+## Definition
+
+Dividing decimals is done by moving both decimal points the same number of places until the divisor is a whole number.
+
+## Related concepts
+
+This lesson builds on Multiply decimals and Long division and provides the foundation for Money: unit price and Dividing by a decimal.

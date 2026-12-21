@@ -2,6 +2,8 @@
 
 The nth roots of unity are the complex solutions of z to the n equals 1. They divide the unit circle into n equal arcs.
 
+This lesson develops Roots of unity in complex numbers. It brings together List the roots, Sum the roots and Identify primitive roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## List the roots
 
 The roots are e to the 2 pi i k over n for k from 0 to n minus 1. They are equally spaced around the unit circle. The first root is 1 and the last approaches 1 from below.
@@ -48,3 +50,11 @@ $$1+2c+2(2c^2-1)=0\;\Longrightarrow\;4c^2+2c-1=0.$$
 ### Common mistake
 
 Concluding that the roots are real whenever $n$ is even. Only $n=2$ gives real roots $\pm1$; for $n=4$ the roots are $\pm1,\pm i$, and the zero-sum identity holds over $\mathbb{C}$ regardless of whether individual terms are real.
+
+## Definition
+
+The nth roots of unity are the complex solutions of z to the n equals 1.
+
+## Related concepts
+
+This lesson builds on Roots of complex numbers and provides the foundation for Sums of roots of unity and Polynomials for primitive roots.

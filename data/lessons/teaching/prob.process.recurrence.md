@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Recurrence and return times in probability theory. It brings together Returning to a state, Stationary probabilities and return times and Recurrence in practice and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Returning to a state
 
 A state is recurrent when a chain that starts there returns with probability one. It is transient when the return probability is less than one. Recurrence is a property of the whole chain, not of a single path, so it is computed from the transition structure.
@@ -79,3 +81,11 @@ the number of states, which is the general identity \(\sum_i\pi_iE_i[T_i^{+}]=|S
 ### Common mistake
 
 A large self-transition probability does not by itself imply a long return time. State 1 has probability 0.9 of staying put, yet it returns in 1.2 steps on average, because it is also the state the chain occupies most of the time. The return time is governed by the stationary mass \(1/\pi_i\), not by the diagonal entry alone.
+
+## Definition
+
+A state is recurrent when a chain that starts there returns with probability one.
+
+## Related concepts
+
+This lesson builds on Markov chains and Stationary distributions and applies them to Recurrence and return times.

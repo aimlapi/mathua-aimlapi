@@ -2,6 +2,8 @@
 
 A Vandermonde matrix has powers of distinct nodes in each row. Its determinant is the product of all pairwise differences.
 
+This lesson develops Vandermonde matrices in linear algebra. It brings together Determinant, Entries and Rank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Determinant
 
 For nodes x, y and z, the Vandermonde determinant is (y minus x)(z minus x)(z minus y). The order of the factors follows the row order. A repeated node makes one factor zero and the determinant zero.
@@ -45,3 +47,11 @@ Take $x_1=1$, $x_2=2$, $x_3=3$.
 ### Common mistake
 
 Forgetting the orientation: reversing the node order flips the sign, and a repeated node makes the determinant zero, which is the failure of uniqueness.
+
+## Definition
+
+Its determinant is the product of all pairwise differences.
+
+## Related concepts
+
+This lesson builds on Determinant of a 3x3 matrix and applies them to Vandermonde matrices.

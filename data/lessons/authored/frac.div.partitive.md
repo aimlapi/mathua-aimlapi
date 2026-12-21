@@ -22,3 +22,11 @@ Sharing among \(n\) people divides the amount; it does not multiply it. For \(\f
 shared among 3 the share is \(\frac{3}{4} \times \frac{1}{3} = \frac{1}{4}\), not
 \(\frac{3}{4} \times 3 = \frac{9}{4}\). Multiplying by the number of shares runs the problem
 backwards.
+
+## Definition
+
+Sharing division, also called partitive division, splits a known amount into a known number of equal shares.
+
+## Related concepts
+
+This lesson builds on Divide a whole number by a fraction and applies them to Sharing division with fractions.

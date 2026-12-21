@@ -2,6 +2,8 @@
 
 A Sturm-Liouville problem is an eigenvalue problem for a second-order equation in self-adjoint form.
 
+This lesson develops Sturm-Liouville problems in calc3. It brings together The Sturm-Liouville form, Eigenvalues and eigenfunctions and An example on an interval and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Sturm-Liouville form
 
 The equation is \(-(py')'+qy=\lambda wy\), with \(p\) and the weight \(w\) positive on the interval.
@@ -51,3 +53,11 @@ For $y''+\lambda y=0$ on $(0,1)$ with $y(0)=y(1)=0$, verify the first two eigenf
 ### Common mistake
 
 Dropping the weight. Orthogonality is with respect to $w$, so for Legendre's equation ($w=1$) and for Bessel's equation ($w=x$) the integrals differ; using the unweighted integral for a weighted problem destroys the orthogonality on which the expansion coefficients depend.
+
+## Definition
+
+A Sturm-Liouville problem is an eigenvalue problem for a second-order equation in self-adjoint form.
+
+## Related concepts
+
+This lesson builds on Separation of variables and Sequences of functions and provides the foundation for Legendre polynomials and their generating function and Bessel functions of the first kind.

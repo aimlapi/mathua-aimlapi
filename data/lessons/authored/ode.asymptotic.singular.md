@@ -43,3 +43,11 @@ Take $\varepsilon=0.01$, so $1/\sqrt\varepsilon=10$.
 ### Common mistake
 
 Applying the outer solution and ignoring the missing boundary value, or assuming the limit exists. Here the layers are infinitely many, spaced $\pi\sqrt\varepsilon$ apart.
+
+## Definition
+
+It is accurate away from the layer where the removed derivative matters.
+
+## Related concepts
+
+This lesson builds on Regular perturbation and Homogeneous second-order ODEs and provides the foundation for Boundary layers, The WKB approximation and Dominant balance.

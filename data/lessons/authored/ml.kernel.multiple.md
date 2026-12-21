@@ -2,6 +2,8 @@
 
 Multiple kernel learning combines several kernels into one. The combination weights are learned with the classifier instead of being fixed in advance.
 
+This lesson develops Multiple kernel learning in machine learning. It brings together The combination, The cost and The purpose and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The combination
 
 The combined kernel is a non-negative weighted sum of base kernels. The weights are usually constrained to sum to one.
@@ -41,3 +43,11 @@ For the sum, $c^{\mathsf T}(K_1+K_2)c=c^{\mathsf T}K_1c+c^{\mathsf T}K_2c\ge0$. 
 ### Common mistake
 
 subtracting a kernel to sharpen it without checking definiteness; the difference of two PSD kernels need not be PSD.
+
+## Definition
+
+The combination weights are learned with the classifier instead of being fixed in advance.
+
+## Related concepts
+
+This lesson builds on The kernel trick and applies them to Multiple kernel learning.

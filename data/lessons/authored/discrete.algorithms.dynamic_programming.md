@@ -75,3 +75,11 @@ Edit distance from "kitten" to "sitting" with unit costs for insert, delete and 
 ### Common mistake
 
 Recursion without memoisation recomputes the same states exponentially often; the table is what turns an exponential search into a polynomial one. Filling the table in an order that reads a state before it is computed (for instance reading the current row while writing it) silently produces wrong answers.
+
+## Definition
+
+It is correct only when the problem has optimal substructure and the subproblems overlap and can be ordered so that every dependency is already computed.
+
+## Related concepts
+
+This lesson builds on Recurrence relations and provides the foundation for Quicksort, Merge sort, Binary search and Backtracking.

@@ -2,6 +2,8 @@
 
 A unit is a Gaussian integer whose inverse is also a Gaussian integer. There are exactly four: 1, -1, i and -i.
 
+This lesson develops Units of the Gaussian integers in complex numbers. It brings together The four units, Multiplication by a unit and Associates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The four units
 
 A unit must have norm one, and the only integer solutions of \(a^{2}+b^{2}=1\) are \((\pm1,0)\) and \((0,\pm1)\).
@@ -41,3 +43,15 @@ The units of $\mathbb{Z}[i]$ are exactly $\{\pm 1, \pm i\}$, and $\mathbb{Z}[i]$
 ## Derivation
 
 Units are the elements of norm 1 by the argument above. For unique factorisation, $\mathbb{Z}[i]$ admits a Euclidean function $N$: given $z, w \ne 0$, write $z/w = \alpha + \beta i$ with $\alpha, \beta \in \mathbb{Q}$, choose integers $m, n$ with $|\alpha - m| \le 1/2$ and $|\beta - n| \le 1/2$, and set $q = m + ni$, $r = z - qw$. Then $N(r/w) = (\alpha - m)^2 + (\beta - n)^2 \le 1/2 < 1$, so $N(r) < N(w)$. A Euclidean domain is a principal ideal domain, and a principal ideal domain is a unique factorisation domain.
+
+## Definition
+
+A unit is a Gaussian integer whose inverse is also a Gaussian integer.
+
+### Common mistake
+
+A common mistake when working with Units of the Gaussian integers is to skip the step "Count the units" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Norm in the Gaussian integers and provides the foundation for Associates and factorisation.

@@ -2,6 +2,8 @@
 
 **Metric space:** a set with a distance function that is nonnegative, symmetric, vanishes exactly on equal points and obeys the triangle inequality.
 
+This lesson develops Metric spaces in real analysis. It brings together The axioms, The examples and Balls and the topology and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The axioms
 
 A metric on a set is a function that assigns to each ordered pair of points a nonnegative number, called their distance, subject to four conditions: the distance is zero exactly when the points are equal, it is symmetric, and it satisfies the triangle inequality that the distance from one point to a third never exceeds the sum of the distances through any intermediate point. The triangle inequality is the one that does the work, because it controls how errors accumulate. Every argument on the line that used the absolute value generalises once these four properties are assumed.
@@ -39,3 +41,11 @@ Describe convergence in the discrete metric on $\mathbb{R}$.
 ### Counterexample
 
 Not every symmetric positive function is a metric. On $\mathbb{R}$ take $d(x,y) = (x-y)^2$. Then $d(0,2) = 4$ while $d(0,1) + d(1,2) = 1 + 1 = 2$, so the triangle inequality fails, and it fails because squaring exaggerates large distances relative to the sum of small ones.
+
+### Common mistake
+
+A common mistake when working with Metric spaces is to skip the step "Require nonnegativity and symmetry" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cauchy sequences and provides the foundation for Open and closed sets and Convergence in metric spaces.

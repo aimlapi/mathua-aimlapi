@@ -39,3 +39,11 @@ An exponential average starting at zero equals \((1-\beta)\sum\beta^{k-1}g_k\), 
 ### Common mistake
 
 Applying the correction to a warm-started moment. The factor assumes a zero start, so a loaded state should not be re-corrected.
+
+## Definition
+
+Adaptive averages start at zero and are therefore biased towards zero early in training.
+
+## Related concepts
+
+This lesson builds on Adam and applies them to Bias correction in adaptive methods.

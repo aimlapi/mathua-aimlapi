@@ -2,6 +2,8 @@
 
 Differentiating sine or cosine repeatedly returns to the starting function after four steps, so every higher derivative is one of four functions.
 
+This lesson develops Higher derivatives of sine and cosine in trigonometry. It brings together The four-step cycle, Derivatives of a scaled angle and The pattern at zero and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The four-step cycle
 
 The cycle for \(f(x) = \sin x\) reads \(f' = \cos x\), \(f'' = -\sin x\), \(f''' = -\cos x\) and
@@ -51,3 +53,15 @@ Find the 102-nd derivative of $\sin x$.
 ### Counterexample
 
 The cycle belongs to the exact functions, and a shifted argument changes the answer. For $\sin(3x)$ the derivatives carry a factor $3^n$ by the chain rule, so the 102-nd derivative is $3^{102}(-\sin 3x)$, not $-\sin 3x$. Omitting the inner derivative is the standard error in repeated differentiation.
+
+## Definition
+
+Differentiating sine or cosine repeatedly returns to the starting function after four steps, so every higher derivative is one of four functions.
+
+### Common mistake
+
+A common mistake when working with Higher derivatives of sine and cosine is to skip the step "Differentiate four times to return to the start" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine function: properties, derivatives, and integrals and Cosine function: properties, derivatives, and integrals and applies them to Higher derivatives of sine and cosine.

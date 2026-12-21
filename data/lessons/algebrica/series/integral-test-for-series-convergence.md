@@ -1,3 +1,5 @@
+This lesson develops Integral test for series convergence in calc2. It brings together What is the integral test, Proof and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the integral test
 
 Determining the sum of an infinite [series](<../series>) and assessing its convergence or divergence is not always straightforward. Several methods are available to study convergence, one of which involves comparing the series to an [improper integral](<../improper-integrals>). This test applies to [series with positive terms](<../series-with-positive-terms/>) and relies on the principle that the convergence of the series can be determined by comparing it to the behavior of an associated improper integral.
@@ -126,3 +128,11 @@ The same inequalities give the remainder bound
 $$\int_{N+1}^\infty f(x)\,dx\le\sum_{k=N+1}^\infty a_k\le\int_N^\infty f(x)\,dx,$$
 
 which is how the integral test estimates a tail without summing it.
+
+### Common mistake
+
+A common mistake when working with Integral test for series convergence is to skip the step "Check positive decreasing f(n) = a_n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and provides the foundation for The p-series.

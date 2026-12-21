@@ -2,6 +2,8 @@
 
 Stratified sampling splits the domain into strata and samples each one separately. Removing between-stratum variation from the error is the source of the gain.
 
+This lesson develops Stratified Monte Carlo in numerical analysis. It brings together The estimator, Variance and Allocation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The estimator
 
 Each stratum mean is weighted by its probability, and the weights sum to one. The estimator is unbiased when the strata partition the domain.
@@ -41,3 +43,11 @@ The estimator is a weighted sum of independent stratum means, so its variance is
 ### Common mistake
 
 using equal allocation when the strata have very different sizes or variances; optimal allocation is proportional to $w_k\sigma_k$.
+
+## Definition
+
+Removing between-stratum variation from the error is the source of the gain.
+
+## Related concepts
+
+This lesson builds on Monte Carlo standard error and applies them to Stratified Monte Carlo.

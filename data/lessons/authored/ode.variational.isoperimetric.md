@@ -43,3 +43,11 @@ Fix $P=2\pi$.
 ### Common mistake
 
 Extremising $J$ and $K$ separately, or dropping $\lambda$ after forming $J-\lambda K$. The multiplier carries the constraint through the Euler–Lagrange equation.
+
+## Definition
+
+The constraint defines a subset of curves, and the extremum is sought inside that subset.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and applies them to The isoperimetric problem.

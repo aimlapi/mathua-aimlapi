@@ -49,3 +49,11 @@ Check the claim on $N=28$.
 ### Common mistake
 
 Reading the criterion backwards: $2^{p}-1$ prime is required, and $p$ prime is not enough. With $p=11$ the number $2^{10}\cdot 2047$ is not perfect because $2047=23\cdot 89$.
+
+## Definition
+
+Abundant and deficient numbers sit on either side, and the classification is a first exercise in divisor arithmetic.
+
+## Related concepts
+
+This lesson builds on Aliquot sums and applies them to Perfect, abundant and deficient numbers.

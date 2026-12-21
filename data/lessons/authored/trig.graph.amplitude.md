@@ -1,5 +1,7 @@
 # Amplitude
 
+This lesson develops Amplitude of a graph in trigonometry. It brings together The size of the swing, Amplitude is a distance and What amplitude is not and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## How far a wave swings
 
 A sine or cosine graph oscillates about a middle line, and the amplitude is how far it rises above
@@ -54,3 +56,15 @@ Describe $y = -3\sin(2x - \pi) + 1$.
 ### Counterexample
 
 Amplitude is not the coefficient when it is negative, and reading $-3$ as an amplitude of $-3$ misplaces the graph. The amplitude is $|-3| = 3$, while the negative sign reflects the wave across the midline. Treating the sign as part of the amplitude reverses the peaks and troughs relative to the model.
+
+## Definition
+
+A sine or cosine graph oscillates about a middle line, and the amplitude is how far it rises above that line or falls below it.
+
+### Common mistake
+
+A common mistake when working with Amplitude of a graph is to skip the step "Name the midline the wave oscillates about" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph of sine function and provides the foundation for Transformations of sinusoidal graphs, Damped sinusoidal graphs and The envelope of a modulated wave.

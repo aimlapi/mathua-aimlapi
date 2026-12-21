@@ -2,6 +2,8 @@
 
 **Inverse hyperbolic derivatives:** the derivatives of arsinh, arcosh and artanh, obtained by inverting the hyperbolic functions and using the identity that connects them.
 
+This lesson develops Derivatives of inverse hyperbolic functions in calc1. It brings together Inverting the hyperbolic functions, The three rules and Recognising them in integrals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inverting the hyperbolic functions
 
 The inverse hyperbolic functions undo sinh, cosh and tanh. Their derivatives follow from the inverse-function rule: if the input is the hyperbolic function of the output, then the derivative of the inverse is the reciprocal of the derivative of the original, evaluated at the output expressed in terms of the input. The hyperbolic identity that the square of cosh exceeds the square of sinh by one then converts that reciprocal into a form in the input alone. The results are all algebraic, with square roots and rational expressions, even though the original functions involve exponentials.
@@ -47,3 +49,7 @@ At \(x=0\) this equals 2; at \(x=1\) it equals \(2/\sqrt{5}\approx 0.8944\).
 ### Common mistake
 
 \(\operatorname{arsinh} x\) is not the reciprocal of \(\sinh x\). Writing \((\operatorname{arsinh} x)'=1/\cosh x\) confuses the inverse function with the reciprocal. The inverse rule uses the derivative of the original function evaluated at the inverse point, so the answer contains \(x\) through \(\cosh(\operatorname{arsinh} x)=\sqrt{1+x^2}\). A second error is to forget the domain restriction on \(\operatorname{artanh}\).
+
+## Related concepts
+
+This lesson builds on Derivatives of inverse trigonometric functions and applies them to Derivatives of inverse hyperbolic functions.

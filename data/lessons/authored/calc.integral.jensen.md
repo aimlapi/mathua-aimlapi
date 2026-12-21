@@ -1,5 +1,7 @@
 # Jensen's inequality for integrals
 
+This lesson develops Jensen's inequality for integrals in calc2. It brings together Convexity and averages, The integral form and The gap for a square and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Convexity and averages
 
 Convexity says the graph lies below its chords, so the midpoint value is at most the average of the endpoint values: \(f((a+b)/2) \le (f(a)+f(b))/2\). For \(f(x) = x^2\) with endpoints 0 and 2 the left side is 1 and the right side is 2.
@@ -39,3 +41,15 @@ By the definition of $\mu$ the last integral is zero, so
 $$\frac{1}{b-a}\int_a^b f(g(t))\,dt\ge f(\mu)=f\left(\frac{1}{b-a}\int_a^b g(t)\,dt\right).$$
 
 When $f$ is strictly convex, equality holds only if $g$ is constant almost everywhere, since the supporting line touches the graph only at $\mu$. The proof also shows why the gap is second order: near $\mu$ the difference is approximately $\frac12 f''(\mu)$ times the variance of $g$.
+
+## Definition
+
+Convexity says the graph lies below its chords, so the midpoint value is at most the average of the endpoint values: \(f((a+b)/2) \le (f(a)+f(b))/2\).
+
+### Common mistake
+
+A common mistake when working with Jensen's inequality for integrals is to skip the step "State convexity through a chord" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Mean value theorem for integrals and The average value of a function and applies them to Jensen's inequality for integrals.

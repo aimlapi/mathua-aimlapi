@@ -111,3 +111,11 @@ For a convex problem with a strictly feasible point, the barrier minimiser exist
 ### Common mistake
 
 Starting the barrier method outside the feasible set. The logarithm is undefined there, so every iterate has to be strictly feasible from the first step.
+
+## Definition
+
+Each unconstrained problem is finite only strictly inside the feasible region, so the iterates never touch the boundary, and the sequence of minimisers approaches the constrained optimum as the barrier weakens.
+
+## Related concepts
+
+This lesson builds on Active and inactive constraints and Weak duality and provides the foundation for Active-set methods and The central path.

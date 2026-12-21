@@ -2,6 +2,8 @@
 
 A permutation counts arrangements of a chosen number of objects in which the order of those objects is part of the arrangement.
 
+This lesson develops Counting ordered arrangements in statistics. It brings together Order matters, The falling product and A worked count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Order matters
 
 Two selections are different permutations when they contain the same objects in a different order. Choosing a president and a vice president from 6 candidates gives 30 ordered pairs, while choosing two delegates gives 15 unordered pairs. The factor of 2 between them is the two orders of one pair.
@@ -29,3 +31,15 @@ If repetition is allowed, each of the $k$ positions has all $n$ choices independ
 $$\frac{n!}{n_1!\,n_2!\cdots}.$$
 
 For arrangements around a circle, fixing one object removes the rotational overcount, leaving $(n-1)!$ orders. These are all the same multiplication principle with the overcount divided out, which is the same move that turns permutations into combinations.
+
+## Definition
+
+A permutation counts arrangements of a chosen number of objects in which the order of those objects is part of the arrangement.
+
+### Common mistake
+
+A common mistake when working with Counting ordered arrangements is to skip the step "Distinguish ordered pairs from pairs" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental counting principle and applies them to Counting ordered arrangements.

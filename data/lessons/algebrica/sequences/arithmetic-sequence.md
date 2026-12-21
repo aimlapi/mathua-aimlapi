@@ -1,3 +1,5 @@
+This lesson develops Arithmetic sequences in algebra. It brings together What is an arithmetic sequence, Example and Sum of n terms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is an arithmetic sequence
 
 A [sequence](<../sequences>) \( a_n \) is called an **arithmetic sequence** (or arithmetic progression) if it consists of numbers arranged in such a way that the difference between any term and the one before it is constant. It is characterized by terms of the form:
@@ -50,7 +52,7 @@ Now calculate the first few terms:
   * \( a_5 = 2 + 4 \cdot 3 = 14 \)
 
 
-The resulting sequence is:  
+The resulting sequence is:
 \[2,\ 5,\ 8,\ 11,\ 14,\ \dots \]
 
 ## Sum of \(n\) terms of an arithmetic progression
@@ -59,10 +61,10 @@ The sum \( S_n \) of the first \( n \) terms \( a_1, a_2, \dots, a_n \) of an ar
 
 \[S_n = n \cdot \frac{a_1 + a_n}{2} \]
 
-This formula allows you to quickly compute the total sum of a finite number of terms in an arithmetic progression. For example, consider the arithmetic progression of non-negative even numbers:  
+This formula allows you to quickly compute the total sum of a finite number of terms in an arithmetic progression. For example, consider the arithmetic progression of non-negative even numbers:
 \[2,\ 4,\ 6,\ 8,\ 10 \]
 
-We want to calculate the sum of the first 5 terms \( (n = 5).\) Using the formula, we have:  
+We want to calculate the sum of the first 5 terms \( (n = 5).\) Using the formula, we have:
 \[S_5 = 5 \cdot \frac{2 + 10}{2} = 5 \cdot 6 = 30 \]
 
 ##### This illustrates the same reasoning behind Gauss’s trick: by pairing the first and last terms, you can quickly compute the total sum of an arithmetic progression.
@@ -96,3 +98,11 @@ Adding column by column, each of the $n$ columns contains the pair $a_1 + a_n$, 
 ### Common mistake
 
 Counting the terms as $\frac{a_n - a_1}{d} = 24$ instead of $24 + 1 = 25$. For $3,7,11,\dots,99$ the difference quotient measures the number of *steps*, and a list of 25 terms has 24 steps. Using 24 in the formula gives 1224, not 1275.
+
+## Definition
+
+A [sequence](<../sequences>) \( a_n \) is called an **arithmetic sequence** (or arithmetic progression) if it consists of numbers arranged in such a way that the difference between any term and the one before it is constant.
+
+## Related concepts
+
+This lesson builds on Linear functions and their graphs and provides the foundation for Geometric sequences, Sum of arithmetic series, Recursively defined sequences and Arithmetic means between terms.

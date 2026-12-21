@@ -45,3 +45,11 @@ For a Wasserstein ball the inner problem has a dual representation, \(\sup_Q \ma
 ### Common mistake
 
 Choosing \(\rho\) large enough to make every distribution admissible. The robust objective then becomes the worst loss over the whole support, which is dominated by outliers and carries no information about the data.
+
+## Definition
+
+The set is defined by a divergence, a moment condition or a Wasserstein ball around the empirical measure.
+
+## Related concepts
+
+This lesson builds on Robust minimax design and The dual linear program and applies them to Distributionally robust optimisation.

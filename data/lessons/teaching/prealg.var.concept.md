@@ -41,7 +41,7 @@ The number we are discussing doesn't have any physical context, so we choose to 
 Any combination of variables and numbers using arithmetic operations (like addition,  multiplication, etc.) is an *algebraic expression*. The following are examples of  algebraic expressions:
 
 $$
- x+1\qquad 2\ell+2w\qquad\frac{\sqrt{x}}{y+1}\qquad nRT 
+ x+1\qquad 2\ell+2w\qquad\frac{\sqrt{x}}{y+1}\qquad nRT
 $$
 
 Note that this definition of "algebraic expression" does *not* include anything with an equal sign ($=$) in it. The idea of an *equation* (which has an equals sign) is discussed in  the section .
@@ -51,7 +51,7 @@ Note that this definition of "algebraic expression" does *not* include anything 
 The expression:
 
 $$
- \frac{5}{9}(F - 32) 
+ \frac{5}{9}(F - 32)
 $$
 
 converts a temperature in degrees Fahrenheit to degrees Celsius. To do this, we need a Fahrenheit temperature, $F$. Then we can *evaluate* the expression. This  means replacing its variable(s) with specific numbers and finding the result as a single,  simplified number.
@@ -251,3 +251,11 @@ What should you watch out for when substituting in a negative number for a varia
 ### Common mistake
 
 A variable stands for a number, so it obeys arithmetic like one. Writing 3x + 2x as 5x² comes from treating the letters as if they were added as exponents; the correct sum is 5x. Combine coefficients, leave the variable part unchanged.
+
+## Definition
+
+Variables and expressions are the basic building blocks for writing algebra.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and provides the foundation for Propositional logic: statements and truth values, Evaluate expression at given value of x, Properties of real numbers and Translate words into algebraic expressions.

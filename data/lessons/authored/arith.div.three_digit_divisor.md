@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Trying a quotient of 40 because the divisor has three digits, which multiplies the divisor by ten too much.
+
+## Definition
+
+A three-digit divisor makes estimation the hard part, so the quotient is built one place at a time and checked by multiplication.
+
+## Related concepts
+
+This lesson builds on Divide by a two-digit divisor and applies them to Dividing by a three-digit divisor.

@@ -2,6 +2,8 @@
 
 Goodman's formula counts the monochromatic triangles in a two-colouring of the edges from the degree sequence alone.
 
+This lesson develops Goodman's formula in graph theory. It brings together The formula, The two-colour split and The lower bound and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 For a graph with degrees \(d_i\), the number of monochromatic triangles in the two-colouring where one colour is the graph and the other its complement is \(\binom{n}{3}-\frac12\sum_i d_i(n-1-d_i)\).
@@ -39,3 +41,11 @@ Count pairs of edges sharing a vertex and having the same colour: at a vertex of
 ### Common mistake
 
 assuming a random colouring minimises monochromatic triangles; the extremal colouring is structured, not random.
+
+## Definition
+
+For a graph with degrees \(d_i\), the number of monochromatic triangles in the two-colouring where one colour is the graph and the other its complement is \(\binom{n}{3}-\frac12\sum_i d_i(n-1-d_i)\).
+
+## Related concepts
+
+This lesson builds on Turán's theorem and applies them to Goodman's formula.

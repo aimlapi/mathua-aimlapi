@@ -41,3 +41,15 @@ Evaluate the Cantor function at $1/4$ and $1/3$.
 ### Counterexample
 
 The Cantor function refutes the naive form of the fundamental theorem of calculus. It is continuous and differentiable almost everywhere with $F' = 0$ there, so $\int_0^1 F' = 0$, yet $F(1) - F(0) = 1$. The function is not absolutely continuous, and its growth is concentrated on a set of measure zero.
+
+## Definition
+
+The Cantor function is a continuous nondecreasing map of \([0,1]\) onto itself that is constant on each interval removed from the Cantor set.
+
+### Common mistake
+
+A common mistake when working with The Cantor function is to skip the step "Define the function on the middle thirds" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Cantor set and applies them to The Cantor function.

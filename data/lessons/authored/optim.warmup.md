@@ -39,3 +39,11 @@ The adaptive denominator is a noisy estimate early on, so its relative error is 
 ### Common mistake
 
 Warming up for a large fraction of training. The ramp then costs real progress, and a few hundred to a few thousand steps is the usual range.
+
+## Definition
+
+Warmup starts with a small rate and increases it so those statistics settle before full steps are taken.
+
+## Related concepts
+
+This lesson builds on Step-size schedules and applies them to Learning-rate warmup.

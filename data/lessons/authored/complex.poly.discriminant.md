@@ -2,6 +2,8 @@
 
 The discriminant b^2-4ac decides whether a quadratic has distinct roots, a double root or a conjugate pair.
 
+This lesson develops The discriminant in complex numbers. It brings together Formula, Sign and Double roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Formula
 
 For \(az^{2}+bz+c\) the discriminant is \(\Delta=b^{2}-4ac\).
@@ -45,3 +47,11 @@ For which $k$ does $z^2 + (k-1)z + k + 1$ have a repeated root?
 ### Common mistake
 
 Confusing the condition for real roots with the condition for a repeated root. $\Delta > 0$ means distinct real roots, $\Delta = 0$ a repeated real root, $\Delta < 0$ a conjugate pair; only $\Delta = 0$ gives repetition.
+
+## Definition
+
+For \(az^{2}+bz+c\) the discriminant is \(\Delta=b^{2}-4ac\).
+
+## Related concepts
+
+This lesson builds on Sums of roots and applies them to The discriminant.

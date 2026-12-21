@@ -1,5 +1,7 @@
 # Hensel's Lemma
 
+This lesson develops Hensel's lemma in number theory. It brings together Lifting a Root, The Correction Step and When Lifting Fails and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Lifting a Root
 
 Hensel's lemma lifts a solution of a polynomial congruence modulo a prime to a solution modulo higher powers of that prime. The derivative at the known root controls the lifting. When the derivative is nonzero modulo the prime, the lift is unique at each stage and the root survives to every power.
@@ -39,3 +41,11 @@ Lift a root of $x^2-2$ from mod 7.
 ### Common mistake
 
 Lifting when $p\mid f'(x_k)$: for $f=x^2$ at $p=2$ and $x_1=0$ the derivative vanishes and roots do not lift uniquely.
+
+## Definition
+
+When the derivative is nonzero modulo the prime, the lift is unique at each stage and the root survives to every power.
+
+## Related concepts
+
+This lesson builds on Square roots modulo a prime and Linear congruences and applies them to Hensel's lemma.

@@ -212,13 +212,13 @@ Solve the [second-degree](<../quadratic-equations/>) equation associated with th
 
 For the second inequality we have \(x \geq 0\). The intersection of the intervals found gives the admissible set of solutions. We can use the graphical method to determine it visually:
 
-| \[-\sqrt{2}\]| \[0\]| \[+\sqrt{2}\]|   
----|---|---|---|---  
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-  
+| \[-\sqrt{2}\]| \[0\]| \[+\sqrt{2}\]|
+---|---|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+
 The system admits solutions in the interval \([\sqrt{2}, +\infty)\).
 
 
@@ -303,3 +303,7 @@ Solve $\sqrt{x+3}=x-3$.
 ### Common mistake
 
 Dropping the sign restriction on the isolated side before squaring.
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and provides the foundation for Extraneous solutions and loss of roots.

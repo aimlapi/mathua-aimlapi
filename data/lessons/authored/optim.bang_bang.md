@@ -41,3 +41,11 @@ When the Hamiltonian is affine in the control, the minimisation over a bounded c
 ### Common mistake
 
 Assuming the control must switch at least once. On this problem the switching function keeps one sign throughout, so the optimal control is at a single bound for the whole horizon.
+
+## Definition
+
+When the Hamiltonian is linear in the control, the pointwise minimum sits at a bound unless the coefficient vanishes.
+
+## Related concepts
+
+This lesson builds on The control Hamiltonian and Active and inactive constraints and applies them to Bang-bang control.

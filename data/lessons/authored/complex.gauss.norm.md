@@ -41,3 +41,11 @@ For $z, w \in \mathbb{Z}[i]$, $N(zw) = N(z)N(w)$, where $N(a + bi) = a^2 + b^2$.
 ## Derivation
 
 $N(z) = z\bar z$, and conjugation is a ring homomorphism, so $N(zw) = zw\overline{zw} = z\bar z\, w\bar w = N(z)N(w)$. In coordinates this is the two-squares identity $(a^2 + b^2)(c^2 + d^2) = (ac - bd)^2 + (ad + bc)^2$, which is also the multiplicativity of the squared modulus. Since $N$ maps into the nonnegative integers and is multiplicative, it behaves like an absolute value, and it is what makes $\mathbb{Z}[i]$ a Euclidean domain.
+
+### Common mistake
+
+A common mistake when working with Norm in the Gaussian integers is to skip the step "Compute the norm from the parts" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Complex conjugate and provides the foundation for Units of the Gaussian integers, Division in the Gaussian integers, Pythagorean triples from squares and Eisenstein integers.

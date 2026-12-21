@@ -21,7 +21,7 @@ Starting from \(d\ell\), walk the graph in reverse. At each node, multiply the
 incoming gradient by the node's local Jacobian and pass the result to its
 predecessors. A weight matrix \(W\) with input \(h\) and output \(o = Wh\)
 receives gradient \(dW = (do) h^T\) and passes \(W^T (do)\) backward. One sweep
-yields every \(dW\) at cost proportional to a single forward evaluation, 
+yields every \(dW\) at cost proportional to a single forward evaluation,
 versus one full evaluation per weight for naive finite differences.
 
 ## Gradient Descent Update
@@ -54,3 +54,11 @@ The chain rule gives $\partial\ell/\partial z^l_j=\sum_k\partial\ell/\partial z^
 ### Common mistake
 
 updating the weights during the backward pass; all gradients must be computed before any weight changes, or the earlier layers use already-modified later weights.
+
+## Definition
+
+Training a neural network means choosing weights that minimize a loss, and the gradient of the loss with respect to every weight is needed for each update.
+
+## Related concepts
+
+This lesson builds on Chain rule, Matrix multiplication, Gradient descent and Forward pass and provides the foundation for Momentum and Adam optimization, Vanishing and exploding gradients and Autoencoders.

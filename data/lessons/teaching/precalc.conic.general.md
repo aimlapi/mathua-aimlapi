@@ -41,3 +41,7 @@ Classify $4x^2+9y^2-16x+18y-11=0$.
 ### Common mistake
 
 Ignoring the linear terms and reading the centre as the origin. The classification survives translation; the centre does not.
+
+## Related concepts
+
+This lesson builds on Parabolas as conic sections: focus and directrix and provides the foundation for Rotated conic sections, Parametric equations of conics and Polar equations of conics.

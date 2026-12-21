@@ -1,5 +1,6 @@
 # Pythagorean Identity
 
+This lesson develops Pythagorean identity sin²θ + cos²θ = 1 in trigonometry. It brings together Definition, Domain restrictions and Validity for arbitrary angles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -242,3 +243,7 @@ Given $\cos\theta = 3/5$ with $\theta$ in quadrant IV, find $\sin\theta$.
 ### Counterexample
 
 The identity does not say $\sin\theta + \cos\theta = 1$, and that false version fails immediately. At $\theta = \pi/4$ the sum is $\sqrt2 \approx 1.414$, not 1. The squares add to 1 while the values themselves can be as large as $\sqrt2$ in sum, and conflating the two produces wrong bounds.
+
+### Common mistake
+
+A common mistake when working with Pythagorean identity sin²θ + cos²θ = 1 is to skip the step "Embed legs sin(theta), cos(theta) under hypotenuse 1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.

@@ -1,5 +1,7 @@
 # The curl of a planar field
 
+This lesson develops The curl of a planar field in calc3. It brings together The cross-partial difference, What non-zero curl means and Curl and circulation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cross-partial difference
 
 For a planar field with components \(P\) and \(Q\), the scalar curl is
@@ -47,3 +49,11 @@ Take $F(x,y,z)=(-y,z,x)$ and $p=(1,0,2)$.
 ### Common mistake
 
 Using $R_x-Q_z$ for the first component. The rule is *later index minus earlier index*: $R_y-Q_z$, $P_z-R_x$, $Q_x-P_y$.
+
+## Definition
+
+For a planar field with components \(P\) and \(Q\), the scalar curl is.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and provides the foundation for Testing a field for a potential and The curl in three dimensions.

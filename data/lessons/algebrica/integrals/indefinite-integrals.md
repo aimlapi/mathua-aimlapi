@@ -1,6 +1,7 @@
 
 # Indefinite integrals
 
+This lesson develops Indefinite integrals and antiderivatives in calc1. It brings together Primitives, What is the indefinite integral and Linearity properties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Primitives
 
@@ -173,3 +174,11 @@ Hence \(H(x)=H(a)\) for every \(x \in I\), so \(H\) is constant. That constant i
 ### Common mistake
 
 Dropping the \(+C\) is not a cosmetic omission: it turns a family of curves into one curve and makes initial-value problems unsolvable. A subtler error is to use one constant across a domain with a gap, such as \(1/x\) on \((-\infty,0)\cup(0,\infty)\), where the two branches may carry different constants.
+
+## Definition
+
+The inverse process asks whether, for a given function \(f(x)\), there exists a function \(F(x)\) whose derivative is exactly \(f(x)\).
+
+## Related concepts
+
+This lesson builds on Power rule for differentiation and provides the foundation for Power rule for integration, Initial value problems for antiderivatives, Integrals of trigonometric functions and Integral of exponential functions.

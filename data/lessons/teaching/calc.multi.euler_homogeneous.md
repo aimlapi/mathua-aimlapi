@@ -41,3 +41,7 @@ Let $f(x,y,z) = x^2 y + xyz$, which is homogeneous of degree 3.
 ### Common mistake
 
 Applying the identity to a function that is not homogeneous, such as $f = x^2 y + z$. The identity fails, and the failure is a reliable test: compute both sides and compare.
+
+## Related concepts
+
+This lesson builds on Partial derivatives and applies them to Euler's homogeneous function theorem.

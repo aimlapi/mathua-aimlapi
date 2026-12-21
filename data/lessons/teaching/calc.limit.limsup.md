@@ -41,3 +41,7 @@ The two differ, so the sequence does not converge.
 ### Common mistake
 
 \(\limsup\) is not the supremum of the set of values. For \(x_{n} = 1/n\) the supremum is 1, attained at \(n = 1\), while \(\limsup x_{n} = 0\). The limit superior describes the eventual behaviour of every tail, not the largest value ever taken.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and applies them to Limit superior and inferior.

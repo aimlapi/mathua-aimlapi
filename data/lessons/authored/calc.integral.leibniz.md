@@ -43,3 +43,11 @@ At \(x=1\) the rate is \(2\sin 1 \approx 1.683\).
 ### Common mistake
 
 Only the upper limit contributes when the integrand is independent of \(x\), but its derivative \(b'(x)\) must still multiply the integrand. A common error is to answer \(\sin(x^2)\) and drop the factor \(2x\), or to differentiate a variable lower limit with the wrong sign.
+
+## Definition
+
+The result is the derivative of the original integral when the integrand is sufficiently smooth.
+
+## Related concepts
+
+This lesson builds on Fundamental Theorem of Calculus and Differentiation of integrals with variable limits and applies them to Differentiation under the integral sign.

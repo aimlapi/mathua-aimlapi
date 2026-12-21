@@ -1,3 +1,5 @@
+This lesson develops Limits at infinity in calc1. It brings together 4.6 Limits at Infinity and Asymptotes, Limits at Infinity and Limits at Infinity and Horizontal Asymptotes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 4.6 Limits at Infinity and Asymptotes
 
 ### Learning Objectives
@@ -77,40 +79,40 @@ For each of the following functions $f,$ evaluate $\underset{x\rightarrow\infty}
 
 #### Solution
 
-1.  Using the algebraic limit laws, we have $\underset{x\rightarrow\infty}{\text{lim}}\left( {5 - \frac{2}{x^{2}}} \right) = \underset{x\rightarrow\infty}{\text{lim}}5 - 2\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right).\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right) = 5 - 2 \cdot 0 = 5.$  
-    Similarly, $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 5.$ Therefore, $f(x) = 5 - \frac{2}{x^{2}}$ has a horizontal asymptote of $y = 5$ and $f$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.  
+1.  Using the algebraic limit laws, we have $\underset{x\rightarrow\infty}{\text{lim}}\left( {5 - \frac{2}{x^{2}}} \right) = \underset{x\rightarrow\infty}{\text{lim}}5 - 2\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right).\left( {\underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x}} \right) = 5 - 2 \cdot 0 = 5.$
+    Similarly, $\underset{x\rightarrow - \infty}{\text{lim}}f(x) = 5.$ Therefore, $f(x) = 5 - \frac{2}{x^{2}}$ has a horizontal asymptote of $y = 5$ and $f$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.
 
     ![This function approaches a horizontal asymptote as x → ±∞.](/diagrams/calculus/4.43.png)
 
     *Figure 4.43 This function approaches a horizontal asymptote as $x\rightarrow\text{\pm}\infty.$*
 
-2.  Since $-1 \leq \text{sin} x \leq 1$ for all $x,$ we have  
+2.  Since $-1 \leq \text{sin} x \leq 1$ for all $x,$ we have
     ``` math
     \frac{-1}{x} \leq \frac{\text{sin} x}{x} \leq \frac{1}{x}
     ```
-      
-    for all $x \neq 0.$ Also, since  
+
+    for all $x \neq 0.$ Also, since
     ``` math
     \underset{x\rightarrow\infty}{\text{lim}}\frac{-1}{x} = 0 = \underset{x\rightarrow\infty}{\text{lim}}\frac{1}{x},
     ```
-      
-    we can apply the squeeze theorem to conclude that  
+
+    we can apply the squeeze theorem to conclude that
     ``` math
     \underset{x\rightarrow\infty}{\text{lim}}\frac{\text{sin} x}{x} = 0.
     ```
-      
-    Similarly,  
+
+    Similarly,
     ``` math
     \underset{x\rightarrow\text{−}\infty}{\text{lim}}\frac{\text{sin} x}{x} = 0.
     ```
-      
-    Thus, $f(x) = \frac{\text{sin} x}{x}$ has a horizontal asymptote of $y = 0$ and $f(x)$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.  
+
+    Thus, $f(x) = \frac{\text{sin} x}{x}$ has a horizontal asymptote of $y = 0$ and $f(x)$ approaches this horizontal asymptote as $x\rightarrow\text{\pm}\infty$ as shown in the following graph.
 
     ![This function crosses its horizontal asymptote multiple times.](/diagrams/calculus/4.44.png)
 
     *Figure 4.44 This function crosses its horizontal asymptote multiple times.*
 
-3.  To evaluate $\underset{x\rightarrow\infty}{\text{lim}}\text{tan}^{-1}(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\text{tan}^{-1}(x),$ we first consider the graph of $y = \text{tan}(x)$ over the interval $\left( {\text{-}\pi\text{/}2,\pi\text{/}2} \right)$ as shown in the following graph.  
+3.  To evaluate $\underset{x\rightarrow\infty}{\text{lim}}\text{tan}^{-1}(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}\text{tan}^{-1}(x),$ we first consider the graph of $y = \text{tan}(x)$ over the interval $\left( {\text{-}\pi\text{/}2,\pi\text{/}2} \right)$ as shown in the following graph.
 
     ![The graph of tan x has vertical asymptotes at x = ±π/2](/diagrams/calculus/tangent-asymptotes.svg)
 
@@ -419,7 +421,7 @@ For each of the following functions, determine the limits as $x\rightarrow\infty
 
 #### Solution
 
-1.  The highest power of $x$ in the denominator is $x.$ Therefore, dividing the numerator and denominator by $x$ and applying the algebraic limit laws, we see that  
+1.  The highest power of $x$ in the denominator is $x.$ Therefore, dividing the numerator and denominator by $x$ and applying the algebraic limit laws, we see that
     ``` math
     \begin{array}{cl}
     {\underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x - 1}{2x + 5}} & {= \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3 - 1\text{/}x}{2 + 5\text{/}x}} \\
@@ -428,30 +430,30 @@ For each of the following functions, determine the limits as $x\rightarrow\infty
      & {= \frac{3 - 0}{2 + 0} = \frac{3}{2}.}
     \end{array}
     ```
-      
-    Since $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x) = \frac{3}{2},$ we know that $y = \frac{3}{2}$ is a horizontal asymptote for this function as shown in the following graph.  
+
+    Since $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}f(x) = \frac{3}{2},$ we know that $y = \frac{3}{2}$ is a horizontal asymptote for this function as shown in the following graph.
 
     ![The graph of this rational function approaches a horizontal asymptote as x → ±∞.](/diagrams/calculus/linear-over-linear.svg)
 
     *Figure 4.53 The graph of this rational function approaches a horizontal asymptote as $x\rightarrow\text{\pm}\infty.$*
 
-2.  Since the largest power of $x$ appearing in the denominator is $x^{3},$ divide the numerator and denominator by $x^{3}.$ After doing so and applying algebraic limit laws, we obtain  
+2.  Since the largest power of $x$ appearing in the denominator is $x^{3},$ divide the numerator and denominator by $x^{3}.$ After doing so and applying algebraic limit laws, we obtain
     ``` math
     \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x^{2} + 2x}{4x^{3} - 5x + 7} = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3\text{/}x + 2\text{/}x^{2}}{4 - 5\text{/}x^{2} + 7\text{/}x^{3}} = \frac{3(0) + 2(0)}{4 - 5(0) + 7(0)} = 0.
     ```
-      
-    Therefore $f$ has a horizontal asymptote of $y = 0$ as shown in the following graph.  
+
+    Therefore $f$ has a horizontal asymptote of $y = 0$ as shown in the following graph.
 
     ![The graph of this rational function approaches the horizontal asymptote y = 0 as x → ±∞.](/diagrams/calculus/quadratic-over-cubic.svg)
 
     *Figure 4.54 The graph of this rational function approaches the horizontal asymptote $y = 0$ as $x\rightarrow\text{\pm}\infty.$*
 
-3.  Dividing the numerator and denominator by $x,$ we have  
+3.  Dividing the numerator and denominator by $x,$ we have
     ``` math
     \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x^{2} + 4x}{x + 2} = \underset{x\rightarrow\text{±}\infty}{\text{lim}}\frac{3x + 4}{1 + 2\text{/}x}.
     ```
-      
-    As $x\rightarrow\text{\pm}\infty,$ the denominator approaches 1. As $x\rightarrow\infty,$ the numerator approaches $+ \infty.$ As $x\rightarrow\text{-}\infty,$ the numerator approaches $\text{-}\infty.$ Therefore $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty,$ whereas $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty$ as shown in the following figure.  
+
+    As $x\rightarrow\text{\pm}\infty,$ the denominator approaches 1. As $x\rightarrow\infty,$ the numerator approaches $+ \infty.$ As $x\rightarrow\text{-}\infty,$ the numerator approaches $\text{-}\infty.$ Therefore $\underset{x\rightarrow\infty}{\text{lim}}f(x) = \infty,$ whereas $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x) = \text{-}\infty$ as shown in the following figure.
 
     ![As x → ∞, the values f(x) → ∞. As x → -∞, the values f(x) → -∞.](/diagrams/calculus/4.55.png)
 
@@ -489,12 +491,12 @@ where $a_{n} \neq 0\ \text{and}\ b_{m} \neq 0.$
 
 1.  If the degree of the numerator is the same as the degree of the denominator $\left( {n = m} \right),$ then $f$ has a horizontal asymptote of $y = a_{n}\text{/}b_{m}$ as $x\rightarrow\text{\pm}\infty.$
 2.  If the degree of the numerator is less than the degree of the denominator $\left( {n < m} \right),$ then $f$ has a horizontal asymptote of $y = 0$ as $x\rightarrow\text{\pm}\infty.$
-3.  If the degree of the numerator is greater than the degree of the denominator $\left( {n > m} \right),$ then $f$ does not have a horizontal asymptote. The limits at infinity are either positive or negative infinity, depending on the signs of the leading terms. In addition, using long division, the function can be rewritten as  
+3.  If the degree of the numerator is greater than the degree of the denominator $\left( {n > m} \right),$ then $f$ does not have a horizontal asymptote. The limits at infinity are either positive or negative infinity, depending on the signs of the leading terms. In addition, using long division, the function can be rewritten as
     ``` math
     f(x) = \frac{p(x)}{q(x)} = g(x) + \frac{r(x)}{q(x)},
     ```
-      
-    where the degree of $r(x)$ is less than the degree of $q(x).$ As a result, $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}r(x)\text{/}q(x) = 0.$ Therefore, the values of $\left\lbrack {f(x) - g(x)} \right\rbrack$ approach zero as $x\rightarrow\text{\pm}\infty.$ If the degree of $p(x)$ is exactly one more than the degree of $q(x)$ $\left( {n = m + 1} \right),$ the function $g(x)$ is a linear function. In this case, we call $g(x)$ an oblique asymptote.  
+
+    where the degree of $r(x)$ is less than the degree of $q(x).$ As a result, $\underset{x\rightarrow\text{\pm}\infty}{\text{lim}}r(x)\text{/}q(x) = 0.$ Therefore, the values of $\left\lbrack {f(x) - g(x)} \right\rbrack$ approach zero as $x\rightarrow\text{\pm}\infty.$ If the degree of $p(x)$ is exactly one more than the degree of $q(x)$ $\left( {n = m + 1} \right),$ the function $g(x)$ is a linear function. In this case, we call $g(x)$ an oblique asymptote.
     Now let’s consider the end behavior for functions involving a radical.
 
 ### Example 4.26
@@ -613,11 +615,11 @@ Given a function $f,$ use the following steps to sketch a graph of $f\text{:}$
 
 1.  Determine the domain of the function.
 2.  Locate the $x$- and $y$-intercepts.
-3.  Evaluate $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x)$ to determine the end behavior. If either of these limits is a finite number $L,$ then $y = L$ is a horizontal asymptote. If either of these limits is $\infty$ or $\text{-}\infty,$ determine whether $f$ has an oblique asymptote. If $f$ is a rational function such that $f(x) = \frac{p(x)}{q(x)},$ where the degree of the numerator is greater than the degree of the denominator, then $f$ can be written as  
+3.  Evaluate $\underset{x\rightarrow\infty}{\text{lim}}f(x)$ and $\underset{x\rightarrow\text{-}\infty}{\text{lim}}f(x)$ to determine the end behavior. If either of these limits is a finite number $L,$ then $y = L$ is a horizontal asymptote. If either of these limits is $\infty$ or $\text{-}\infty,$ determine whether $f$ has an oblique asymptote. If $f$ is a rational function such that $f(x) = \frac{p(x)}{q(x)},$ where the degree of the numerator is greater than the degree of the denominator, then $f$ can be written as
     ``` math
     f(x) = \frac{p(x)}{q(x)} = g(x) + \frac{r(x)}{q(x)},
     ```
-      
+
     where the degree of $r(x)$ is less than the degree of $q(x).$ The values of $f(x)$ approach the values of $g(x)$ as $x\rightarrow\text{\pm}\infty.$ If $g(x)$ is a linear function, it is known as an *oblique asymptote*.
 4.  Determine whether $f$ has any vertical asymptotes.
 5.  Calculate $f'.$ Find all critical points and determine the intervals where $f$ is increasing and where $f$ is decreasing. Determine whether $f$ has any local extrema.
@@ -895,3 +897,7 @@ The definition says that the graph eventually stays inside every horizontal stri
 ### Common mistake
 
 Infinity is not a real number, so expressions such as \(\infty-\infty\) or \(\infty/\infty\) cannot be evaluated by ordinary arithmetic. A second error is to conclude that a function has a limit at infinity because it is bounded: \(\sin x\) is bounded but has no limit as \(x\to\infty\). Boundedness controls size, not convergence.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and Exponential functions: growth and decay and provides the foundation for Asymptotes of functions.

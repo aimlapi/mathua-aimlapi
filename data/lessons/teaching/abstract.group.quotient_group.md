@@ -49,3 +49,11 @@ Build $\mathbb{Z}_6/\{0,3\}$.
 ### Counterexample
 
 The quotient by a non-normal subgroup is not a group. In $S_3$ take $H = \{e, (12)\}$ and the cosets $(13)H = \{(13), (132)\}$ and $(23)H = \{(23), (123)\}$. Their product set depends on the representatives chosen, so no well-defined operation exists; concretely $(13)(23) = (132)$ lands in $(13)H$ while $(132)(123) = e$ lands in $H$. Normality is exactly the condition that removes this ambiguity.
+
+### Common mistake
+
+A common mistake when working with Quotient groups and isomorphism theorems is to skip the step "Count 2 cosets" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal subgroups and conjugacy, Group homomorphisms and Quotient rings and provides the foundation for Group actions and orbit-stabilizer, Simple groups, Composition series and Direct products of groups.

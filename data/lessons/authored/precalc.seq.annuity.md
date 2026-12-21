@@ -2,6 +2,8 @@
 
 An annuity is a sequence of equal payments made at regular intervals. Its future value is a geometric series whose ratio is the periodic growth factor.
 
+This lesson develops Annuities in precalculus. It brings together Future value, The sum and Present value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Future value
 
 Each payment accumulates interest for a different number of periods, so the future value is the payment times a geometric sum.
@@ -48,3 +50,11 @@ Find the present value of \$500 paid monthly for 5 years at 6\% annual interest 
 ### Common mistake
 
 Using the annual rate in place of the monthly rate, or counting $n=5$ periods instead of 60. The rate and the count must share the same period.
+
+## Definition
+
+An annuity is a sequence of equal payments made at regular intervals.
+
+## Related concepts
+
+This lesson builds on Finite geometric series sum and Compound interest and provides the foundation for Amortisation.

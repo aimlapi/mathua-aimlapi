@@ -1,5 +1,7 @@
 # Inverse functions
 
+This lesson develops Inverse functions in precalculus. It brings together Undoing the function, Undoing in reverse order and Graphs and domains and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Undoing the function
 
 The inverse of \(f\), written \(f^{-1}\), undoes it: \(f^{-1}(f(x)) = x\) and \(f(f^{-1}(y)) = y\). Only one-to-one functions have inverses, because an inverse has to send each output back to a single input.
@@ -75,3 +77,11 @@ Let $f(x)=\dfrac{x-3}{2}$ and compute $f^{-1}(4)$.
 ### Common mistake
 
 Swapping $x$ and $y$ and then stopping. The swap gives $x=\dfrac{y-3}{2}$, which is still an equation to solve for $y$; only after solving does it describe $f^{-1}$.
+
+## Definition
+
+The one-to-one condition is the whole requirement, and a counterexample makes it concrete.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and provides the foundation for Composition of functions, Verifying inverse functions by composition, Reflecting graphs to invert them and Inverse trigonometric functions.

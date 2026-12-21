@@ -1,3 +1,5 @@
+This lesson develops Sampling distributions in statistics. It brings together From Populations to samples, Mean, mode, and median of a sampling distribution and Sample variance and sample standard deviation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From Populations to samples
 
 A **sampling distribution** represents the distribution of a statistic obtained from all possible samples of a given size drawn from a population. In statistics, some problems, due to the size or complexity of the observable data, do not allow for a direct analysis of every element in a population.
@@ -22,10 +24,10 @@ In formal terms, the sample mean is defined as
 
 For example, consider a sample \( X \) consisting of 5 observed values:
 
-\( i \)| 1| 2| 3| 4| 5  
----|---|---|---|---|---  
-\( X_i \)| 4| 6| 5| 7| 8  
-  
+\( i \)| 1| 2| 3| 4| 5
+---|---|---|---|---|---
+\( X_i \)| 4| 6| 5| 7| 8
+
 The sample mean is computed as
 
 \[\overline{X} = \frac{1}{n} \sum_{i=1}^{n} X_i = \frac{1}{5}(4 + 6 + 5 + 7 + 8) \]
@@ -48,16 +50,16 @@ The sample mode, on the other hand, is the value that occurs most frequently wit
 
 Consider a sample \( X \) consisting of 7 observed values:
 
-\( i \)| 1| 2| 3| 4| 5| 6| 7  
----|---|---|---|---|---|---|---  
-\( X_i \)| 4| 6| 5| 6| 8| 6| 7  
-  
+\( i \)| 1| 2| 3| 4| 5| 6| 7
+---|---|---|---|---|---|---|---
+\( X_i \)| 4| 6| 5| 6| 8| 6| 7
+
 The sample mode is the value that occurs most frequently within the sample. In this case, the value 6 appears three times, more than any other observation. Therefore, the sample mode is 6.
 
 It is important to note that the mode is sensitive to the frequency of individual observations and may not be unique, multiple modes can exist if two or more values occur with the same highest frequency. In such cases, the distribution is referred to as multimodal.
 
 
-The sample median, on the other hand, is defined as the middle value of the ordered sample.  
+The sample median, on the other hand, is defined as the middle value of the ordered sample.
 It divides the data set into two equal parts, with 50% of the observations below and 50% above this value. Formally, the sample median can be expressed as
 
 \[\tilde{x} = \begin{cases} x_{\frac{n+1}{2}}, & \text{if } n \text{ is odd} \\\\[6pt] \frac{1}{2}\left(x_{\frac{n}{2}} + x_{\frac{n}{2}+1}\right), & \text{if } n \text{ is even} \end{cases} \]
@@ -68,10 +70,10 @@ It divides the data set into two equal parts, with 50% of the observations below
 
 Consider a sample \( X \) consisting of 6 observed values:
 
-\( i \)| 1| 2| 3| 4| 5| 6  
----|---|---|---|---|---|---  
-\( X_i \)| 4| 5| 6| 8| 9| 10  
-  
+\( i \)| 1| 2| 3| 4| 5| 6
+---|---|---|---|---|---|---
+\( X_i \)| 4| 5| 6| 8| 9| 10
+
 To find the sample median, the observations must first be ordered from smallest to largest (which they already are in this case). When the sample size \( n \) is even, the median is calculated as the average of the two central values:
 
 \[\begin{align} \tilde{x} = \frac{1}{2}\left(x_{\frac{n}{2}} + x_{\frac{n}{2}+1}\right) \end{align} \]
@@ -86,7 +88,7 @@ Therefore, the sample median is \( \tilde{x} = 7 \).
 
 ## Sample variance and sample standard deviation
 
-The sample variance measures how the observations in a sample are distributed with respect to the sample mean. Larger values of variance indicate that the observations are spread out more widely around the mean, while smaller values indicate that they are more tightly clustered.  
+The sample variance measures how the observations in a sample are distributed with respect to the sample mean. Larger values of variance indicate that the observations are spread out more widely around the mean, while smaller values indicate that they are more tightly clustered.
 Formally, given \( X_1, X_2, \dots, X_n \) [random variables](<../discrete-random-variables/>), the sample variance is defined as
 
 \[\begin{align} S^2 = \frac{1}{n - 1} \sum_{i=1}^{n} (X_i - \overline{X})^2 \end{align} \]
@@ -106,7 +108,7 @@ The sample variance can also be written in an equivalent computational form that
 This formulation is particularly useful for manual calculations or when working with large data sets, as it reduces the need for repeated subtraction of the mean and minimizes rounding errors.
 
 
-The sample standard deviation is defined as the [square root](<../radicals/>) of the sample variance \( S^2 \). It provides a measure of dispersion expressed in the same units as the data, indicating how much, on average, the observations deviate from the sample mean.  
+The sample standard deviation is defined as the [square root](<../radicals/>) of the sample variance \( S^2 \). It provides a measure of dispersion expressed in the same units as the data, indicating how much, on average, the observations deviate from the sample mean.
 Formally, it is expressed as
 
 \[S = \sqrt{S^2} = \sqrt{\frac{1}{n - 1} \sum_{i=1}^{n} (X_i - \overline{X})^2} \]
@@ -131,7 +133,7 @@ which, for sufficiently large \( n \), follows approximately the [standard norma
 
 \[Z \sim \mathcal{N}(x; 0, 1) \]
 
-regardless of the shape of the population distribution. There is no exact value of \( n \) that guarantees normality, since the Central Limit Theorem describes an asymptotic behavior.  
+regardless of the shape of the population distribution. There is no exact value of \( n \) that guarantees normality, since the Central Limit Theorem describes an asymptotic behavior.
 However, in practice, the sample mean tends to be approximately normal when:
 
   * \( n \ge 30 \) for most population distributions with finite variance.
@@ -143,7 +145,7 @@ However, in practice, the sample mean tends to be approximately normal when:
 
 ## Example 1
 
-To show in practice how sampling distributions are connected to the normal distribution, consider a company that manufactures industrial machines whose operating lifespan follows a normal distribution with a mean of 5,000 hours and a standard deviation of 200 hours.  
+To show in practice how sampling distributions are connected to the normal distribution, consider a company that manufactures industrial machines whose operating lifespan follows a normal distribution with a mean of 5,000 hours and a standard deviation of 200 hours.
 We want to calculate the probability that a random sample of 25 machines has an average lifespan of less than 4,950 hours.
 
 
@@ -190,3 +192,7 @@ When the sample is drawn without replacement from a finite population of size $N
 $$\operatorname{Var}(\bar{X}) = \frac{\sigma^2}{n} \cdot \frac{N - n}{N - 1}.$$
 
 The correction is close to 1 when $N$ is much larger than $n$, which is why it is usually omitted for large populations. The central limit theorem adds the shape: for large $n$ the standardised mean $(\bar{X} - \mu)/(\sigma/\sqrt{n})$ is approximately standard normal, so the same standard error serves for normal-theory intervals even when the data are not normal.
+
+### Common mistake
+
+A common mistake when working with Sampling distributions is to skip the step "Draw a random subset from the population" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.

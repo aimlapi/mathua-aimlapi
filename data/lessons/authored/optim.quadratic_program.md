@@ -2,6 +2,8 @@
 
 A quadratic program minimises a quadratic objective over linear constraints. It is the simplest constrained problem with a curved objective.
 
+This lesson develops Quadratic programs in optimization. It brings together The form, The KKT system and Solving it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The form
 
 The objective is half x transposed H x plus c transposed x, and the constraints are linear. A positive semidefinite H makes the problem convex.
@@ -41,3 +43,11 @@ A convex quadratic program with linear constraints has an optimum whenever it is
 ### Common mistake
 
 Assuming every quadratic program is convex. With an indefinite Hessian the feasible set can contain saddle points, and the KKT conditions no longer certify a global optimum.
+
+## Definition
+
+It is the simplest constrained problem with a curved objective.
+
+## Related concepts
+
+This lesson builds on Karush-Kuhn-Tucker conditions and provides the foundation for Convex quadratics as cone programs, Semidefinite relaxations and The linear quadratic regulator.

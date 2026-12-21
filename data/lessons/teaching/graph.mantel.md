@@ -35,3 +35,7 @@ For each edge $uv$, the sets of neighbours of $u$ and $v$ are disjoint, since a 
 ### Common mistake
 
 forgetting the floor; for odd $n$ the bound is $\lfloor n^2/4\rfloor$ and the bipartition must be unbalanced.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and provides the foundation for Turán's theorem and The Zarankiewicz problem.

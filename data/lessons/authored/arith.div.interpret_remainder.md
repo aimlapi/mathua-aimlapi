@@ -33,3 +33,11 @@ Check the choice against the wording. "Full bags" keeps the quotient. "Bags need
 ### Common mistake
 
 Reporting the remainder as part of the quotient, for example 9.2 buses, when the question needs a whole number of groups.
+
+## Definition
+
+A division with a remainder answers two different questions: how many full groups fit, and how many items are left over.
+
+## Related concepts
+
+This lesson builds on Division with remainders and applies them to Interpret a remainder in context.

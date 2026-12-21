@@ -2,6 +2,8 @@
 
 The closest point on a line to a fixed point is found by minimizing the squared distance. The squared distance avoids the square root.
 
+This lesson develops Optimization: closest point in calc1. It brings together Distance to a line, The closest point and Squared distance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Distance to a line
 
 The distance from a point to a line is the perpendicular segment. The closest point is the foot of the perpendicular. Its coordinates can be found by projection or by calculus.
@@ -52,3 +54,11 @@ Then \(D'(x)=4x^3-2x=2x(2x^2-1)\), whose critical points are \(x=0\) and \(x=\pm
 ### Common mistake
 
 Minimising the distance and minimising the squared distance are equivalent, but dropping the square root inside the derivative is not the same as ignoring it. A second error is to stop at the first critical point: \(x=0\) is a local maximum of \(D\) here, and the two symmetric minima must both be compared with the endpoints.
+
+## Definition
+
+The closest point on a line to a fixed point is found by minimizing the squared distance.
+
+## Related concepts
+
+This lesson builds on Optimization problems and applies them to Optimization: closest point.

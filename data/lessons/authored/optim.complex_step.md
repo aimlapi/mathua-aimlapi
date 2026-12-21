@@ -41,3 +41,11 @@ For a real analytic \(f\), the expansion \(f(x + ih) = f(x) + ih f'(x) - \tfrac{
 ### Common mistake
 
 Applying the trick to a function with a branch cut or a non-analytic operation on the path. A complex step through an absolute value or a maximum returns the derivative of a different branch, and the answer is wrong rather than merely imprecise.
+
+## Definition
+
+The step can be as small as a fraction of machine precision, because cancellation is absent.
+
+## Related concepts
+
+This lesson builds on Finite-difference gradients and provides the foundation for Automatic differentiation.

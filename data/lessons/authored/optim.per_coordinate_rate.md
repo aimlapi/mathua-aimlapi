@@ -2,6 +2,8 @@
 
 A single global rate must accommodate the largest gradient in any coordinate. Per-coordinate rates let each coordinate move at its own scale.
 
+This lesson develops Per-coordinate step sizes in optimization. It brings together Diagonal scaling, Condition number and The cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The diagonal scaling
 
 Each coordinate divides its gradient by a coordinate-specific statistic, usually a root-mean-square. The resulting step is invariant to a rescaling of that coordinate's features.
@@ -39,3 +41,15 @@ The per-coordinate rate is equivalent to a diagonal preconditioner built from th
 ### Common mistake
 
 Assuming adaptivity fixes conditioning caused by coupling between coordinates. A diagonal method cannot see a rotated valley, and a full preconditioner is still needed there.
+
+## Definition
+
+The resulting step is invariant to a rescaling of that coordinate's features.
+
+## Notation
+
+A decision variable is written \(x\), an objective \(f(x)\) and a constraint \(g(x) \le 0\). The gradient is written \(\nabla f(x)\).
+
+## Related concepts
+
+This lesson builds on Adaptive step sizes and applies them to Per-coordinate step sizes.

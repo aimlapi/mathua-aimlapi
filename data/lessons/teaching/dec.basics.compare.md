@@ -449,7 +449,7 @@ Locate 0.4 on a number line.
 
 The decimal 0.4 is equivalent to $\frac{4}{10},$ so 0.4 is located between 0 and 1. On a number line, divide the interval between 0 and 1 into 10 equal parts and place marks to separate the parts.
 
-Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.  
+Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.
 
 ### Try It 5.9
 
@@ -465,7 +465,7 @@ Locate $-0.74$ on a number line.
 
 #### Solution
 
-The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.  
+The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.
 
 ### Try It 5.11
 
@@ -765,3 +765,11 @@ Order 0.6, 0.58 and 0.605 from least to greatest.
 ### Common mistake
 
 Longer is not larger. Many learners read 0.58 as bigger than 0.6 because "58 is more than 6", but 0.58 is 58 hundredths while 0.6 is 60 hundredths. Align the decimal points or pad with zeros before comparing, and the trap disappears.
+
+## Definition
+
+Comparing decimals means comparing the size of each number, not the length of its written form.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and provides the foundation for Round decimals to given place, Real numbers and the number line, Ordering rational numbers and Estimating with decimals.

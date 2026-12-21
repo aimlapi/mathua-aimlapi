@@ -39,3 +39,11 @@ Sum $\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}$ in a scrambled order and check 
 ### Counterexample
 
 Conditional convergence does not survive rearrangement. For the alternating harmonic series, Riemann's theorem says that given any real $L$ there is a rearrangement converging to $L$: take positive terms until the sum exceeds $L$, then negative terms until it falls below, and repeat. The two subseries of positive and negative terms each diverge while their terms tend to zero, so the sum can be steered anywhere.
+
+### Common mistake
+
+A common mistake when working with Rearrangement of series is to skip the step "Describe the reordering as a bijection" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Absolute and conditional convergence and applies them to Rearrangement of series.

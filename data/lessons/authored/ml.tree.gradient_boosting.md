@@ -2,6 +2,8 @@
 
 Gradient boosting builds an additive model by fitting each new tree to the residual of the current model.
 
+This lesson develops Gradient boosting in machine learning. It brings together Residuals, Learning rate and The additive model and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Residuals
 
 The residual is the target minus the current prediction. A new weak learner is fitted to that residual. The residual measures the part of the target the current model has not explained.
@@ -39,3 +41,11 @@ This is functional gradient descent: the negative gradient of the loss with resp
 ### Common mistake
 
 using deep trees with a large shrinkage; each stage then fits noise and the boosting collapses to a single overfitted model.
+
+## Definition
+
+The residual is the target minus the current prediction.
+
+## Related concepts
+
+This lesson builds on Bagging and random forests and applies them to Gradient boosting.

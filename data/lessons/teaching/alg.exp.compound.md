@@ -2,6 +2,8 @@
 
 **Compound interest:** interest calculated on the principal and on the interest already earned, so the balance is multiplied by the same factor once per period.
 
+This lesson develops Compound interest in algebra. It brings together The formula and its parts, Compounding more often and Working an example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula and its parts
 
 The balance after a number of periods is the principal multiplied by one plus the interest rate per period raised to the number of periods. The principal is the starting amount, the rate is the fraction earned each period, and the exponent counts the periods, so the formula is a single multiplication repeated as many times as interest is applied. Reading the rate as a fraction, not a percentage, is the step that most often trips up a first attempt.
@@ -35,3 +37,7 @@ Each compounding multiplies the balance by $1+\tfrac rn$, and there are $nt$ com
 ### Common mistake
 
 using $1+rt$ (simple interest) instead of the power, which understates the growth.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and applies them to Compound interest.

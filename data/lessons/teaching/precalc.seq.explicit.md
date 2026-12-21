@@ -1,5 +1,7 @@
 # Explicit Formulas for Sequences
 
+This lesson develops Explicit formulas for sequences in precalculus. It brings together Terms from a formula, Arithmetic and geometric cases and Comparing with recursion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Terms from a formula
 
 An explicit formula gives a term directly from its index.
@@ -51,3 +53,11 @@ which is the formula at $n+1$. By induction the formula holds for all $n \ge 1$.
 ### Common mistake
 
 Reading a pattern from four terms and assuming it survives. The terms $2, 4, 8, 16$ suggest $a_n = 2^n$, but the sequence $2, 4, 8, 16, 31$ obeys the same first four terms and a different rule. A pattern is a conjecture until it is proved by induction.
+
+## Definition
+
+No earlier term is needed.
+
+## Related concepts
+
+This lesson builds on Arithmetic sequences: common difference and nth term and Geometric sequences: common ratio and nth term and provides the foundation for Closed forms for first-order recurrences and Monotonicity of sequences.

@@ -48,3 +48,11 @@ Conditioning on both margins removes the nuisance parameters: given the row and 
 ### Common mistake
 
 The two-sided Fisher p-value is not always twice the one-sided value. The usual definition sums the probabilities of all tables whose probability is no greater than the observed one, which can include tables in the opposite direction.
+
+## Definition
+
+The test conditions on the row and column totals, so only one cell is free to vary.
+
+## Related concepts
+
+This lesson builds on The chi-square test of independence and applies them to Fisher's exact test.

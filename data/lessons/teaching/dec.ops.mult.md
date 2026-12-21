@@ -107,7 +107,7 @@ Subtract: $2.51 - 7.4.$
 
 #### Solution
 
-If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.  
+If we subtract 7.4 from 2.51, the answer will be negative since $7.4 > 2.51.$ To subtract easily, we can subtract 2.51 from 7.4. Then we will place the negative sign in the result.
 
 |  |  |
 |----|----|
@@ -718,3 +718,11 @@ Multiply 1.2 × 0.35.
 ### Common mistake
 
 The number of decimal places in the product is the sum of the factors' places, not the larger of the two. Multiplying 1.2 × 0.35 and writing 4.20 gives a value ten times too large. Count the places in both factors and add them.
+
+## Definition
+
+Multiplying decimals is very much like multiplying whole numbers, we just have to determine where to place the decimal point.
+
+## Related concepts
+
+This lesson builds on Add decimals and Multiply two-digit numbers and provides the foundation for Circumference of a circle, Divide decimals, Money: cost of several items and Scientific notation.

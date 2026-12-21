@@ -52,3 +52,11 @@ Show \((0,1)\) is not compact. Let \(U_n = (1/n, 1)\) for \(n \ge 2\). Each \(U_
 ### Counterexample
 
 Closed and bounded is not enough outside \(\mathbb{R}^n\), and even inside a metric space the ambient space matters. In the subspace \(\mathbb{Q} \subseteq \mathbb{R}\), the set \(K = [0,1] \cap \mathbb{Q}\) is closed in \(\mathbb{Q}\) (it is the intersection of a closed set with \(\mathbb{Q}\)) and bounded, yet it is not compact: pick a sequence \(q_n \in K\) with \(q_n \to \sqrt{2}/2\), which is irrational. Any subsequence also converges to \(\sqrt{2}/2\) in \(\mathbb{R}\), and a subsequence converging in \(\mathbb{Q}\) would have a rational limit, so no subsequence converges in \(K\). Heine-Borel is a theorem about \(\mathbb{R}^n\), not about closed bounded sets in general.
+
+### Common mistake
+
+A common mistake when working with Compact sets is to skip the step "State the open-cover definition" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and Continuity in topological spaces and provides the foundation for Local compactness, Cellular homology, Euler characteristic and Tychonoff's theorem.

@@ -114,9 +114,9 @@ Model the division: $24 \div 8.$
 
 To find the quotient $24 \div 8,$ we want to know how many groups of 8 are in 24.
 
-Model the dividend. Start with 24 counters.  
+Model the dividend. Start with 24 counters.
 
-The divisor tell us the number of counters we want in each group. Form groups of 8 counters.  
+The divisor tell us the number of counters we want in each group. Form groups of 8 counters.
 
 Count the number of groups. There are 3 groups.
 
@@ -479,7 +479,7 @@ It does, so our answer is correct.
 
 #### Divide whole numbers.
 
-1.  Step 1. Divide the first digit of the dividend by the divisor.  
+1.  Step 1. Divide the first digit of the dividend by the divisor.
     If the divisor is larger than the first digit of the dividend, divide the first two digits of the dividend by the divisor, and so on.
 2.  Step 2. Write the quotient above the dividend.
 3.  Step 3. Multiply the quotient by the divisor and write the product under the dividend.
@@ -956,3 +956,11 @@ Andrea is making bows for the girls in her dance class to wear at the recital. E
 ### Common mistake: forgetting to bring down the next digit
 
 The next digit of the dividend must be brought down after a subtraction, or the quotient loses a place and becomes ten times too small. Finish every cycle before starting the next, and compare the number of digits in the answer with a quick estimate.
+
+## Definition
+
+Long division is the written method for totals too large to divide from memory.
+
+## Related concepts
+
+This lesson builds on Division with remainders and Multiply two-digit numbers and provides the foundation for Divide by a two-digit divisor, Partial quotients, Divide decimals and Convert fraction to decimal by division.

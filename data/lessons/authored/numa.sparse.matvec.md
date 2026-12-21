@@ -41,3 +41,11 @@ Each nonzero contributes one multiplication and one addition to the output, and 
 ### Common mistake
 
 using a sparse format for a dense matrix; the index arrays then cost more than the values and the product is slower than BLAS.
+
+## Definition
+
+Its cost is proportional to the number of nonzeros rather than to the square of the order.
+
+## Related concepts
+
+This lesson builds on Compressed sparse row storage and applies them to Sparse matrix-vector products.

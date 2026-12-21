@@ -43,3 +43,11 @@ Factor $n=91$ with $f(x)=x^2+1$ and $x_0=2$.
 ### Common mistake
 
 Taking $\gcd(x_k-x_{2k},n)$ when it equals $n$ and declaring failure. That only means every prime factor collided at once; restart with a different $c$ or seed.
+
+## Definition
+
+The constant c is chosen to avoid degenerate behaviour.
+
+## Related concepts
+
+This lesson builds on Trial division and Euclidean algorithm for GCD and provides the foundation for The quadratic sieve.

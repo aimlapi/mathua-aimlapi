@@ -37,3 +37,15 @@ Estimate 0.49 × 21.3.
 ### Common mistake
 
 Rounding both factors changes the product's scale, and the estimate is not the answer. Reporting 10 for 0.49 × 21.3 is off by four percent here, which is fine as a check and wrong as a result. Estimation checks magnitude; the exact computation supplies digits.
+
+## Definition
+
+Estimating a decimal computation means rounding to convenient values and computing with those, giving a check on the exact answer's size.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Compare decimal values and applies them to Estimating with decimals.

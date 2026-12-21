@@ -45,3 +45,7 @@ A full binary tree is one where every internal node has exactly two children. Sh
 ### Common mistake
 
 Inducting on numerical size for an inductively defined structure. The induction has to follow the constructors, because that is where the recursive definition lives.
+
+## Related concepts
+
+This lesson builds on Strong induction and well-ordering and Trees and spanning trees and applies them to Structural induction.

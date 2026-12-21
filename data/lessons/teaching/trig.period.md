@@ -1,3 +1,5 @@
+This lesson develops Amplitude, period, and phase shift in trigonometry. It brings together Determining the Period of Sinusoidal Functions, Determining Amplitude and Identifying the Phase Shift of a Function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 6.1 Graphs of the Sine and Cosine Functions
 
 ### Learning Objectives
@@ -609,3 +611,15 @@ Find the period of $y = \cos(4x)$ and sketch one cycle.
 ### Counterexample
 
 A larger coefficient shortens the period, and reversing that intuition compresses time incorrectly. The function $\sin(2x)$ has period $\pi$, half of the standard $2\pi$, not $4\pi$. Reading the coefficient as a stretch factor rather than a compression is the most common graph error in this family.
+
+## Definition
+
+White light, such as the light from the sun, is not actually white at all.
+
+### Common mistake
+
+A common mistake when working with Amplitude, period, and phase shift is to skip the step "Read the coefficient B in y = A sin(Bx)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Graph of cosine function and provides the foundation for Phase shift, Periodicity of trigonometric functions, General solutions of trigonometric equations and Graph of the tangent function.

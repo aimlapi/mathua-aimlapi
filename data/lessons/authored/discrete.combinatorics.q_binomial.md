@@ -45,3 +45,11 @@ Count the 2-dimensional subspaces of $\mathbb F_2^4$, that is $\binom42_2$.
 ### Common mistake
 
 Substituting $q=1$ into the formula gives $0/0$; the correct limit is the ordinary binomial $\binom nk$, obtained by taking limits term by term. Evaluating the product with the factor order reversed is harmless, but dropping the $q^{n-k+i}$ shift is not: it produces the wrong polynomial.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Integer partitions and Combinations and applies them to Gaussian binomial coefficients.

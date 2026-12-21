@@ -45,3 +45,11 @@ Count the Sylow 3-subgroups of $S_3$ via the normaliser.
 ### Counterexample
 
 The normaliser can be strictly larger than the centraliser, and conflating them gives wrong counts. For $H = \{e, (12)\}$ in $S_3$ the centraliser is $H$ itself of order 2, while the normaliser is also $H$, since conjugating by $(13)$ gives $\{e,(13)\} \ne H$. Taking $G = S_4$ with $H = \langle(12)\rangle$ shows the gap: the normaliser has order 4 (permuting the pair and swapping within it), but the centraliser has order 2, so the two subgroups differ.
+
+### Common mistake
+
+A common mistake when working with Normalizers and centralizers is to skip the step "Write the normalizer" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subgroups and cosets and applies them to Normalizers and centralizers.

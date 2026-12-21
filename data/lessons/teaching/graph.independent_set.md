@@ -38,3 +38,7 @@ For the bound, order the vertices arbitrarily and greedily select a vertex, dele
 ### Common mistake
 
 assuming greedy always finds the maximum; the bound is an expectation over random orderings, not a guarantee for one ordering.
+
+## Related concepts
+
+This lesson builds on Vertex covers and provides the foundation for Clique number.

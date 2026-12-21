@@ -57,3 +57,15 @@ Build the torus from the sphere with one handle.
 ### Counterexample
 
 A handle attached with a twist is not a handle. If the tube is glued so that the two attaching circles are matched with opposite orientation, the result is a Möbius band, a crosscap, which lowers $\chi$ by one and destroys orientability instead of adding a handle. The distinction is visible in the boundary orientation: a handle preserves it around the tube, a crosscap reverses it.
+
+## Definition
+
+The counts of handles are read directly from the genus and the number of boundary circles.
+
+### Common mistake
+
+A common mistake when working with Handle decompositions is to skip the step "Count the 1-handles" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Manifolds with boundary and applies them to Handle decompositions.

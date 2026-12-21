@@ -47,3 +47,11 @@ Evaluate $1+\tfrac12+\tfrac14+\cdots$.
 ### Common mistake
 
 Applying the formula with $|r|>1$, which returns a negative number for a series whose terms grow.
+
+## Definition
+
+It can have a finite sum when each term is smaller than the one before.
+
+## Related concepts
+
+This lesson builds on Sum of geometric series and applies them to Infinite geometric series.

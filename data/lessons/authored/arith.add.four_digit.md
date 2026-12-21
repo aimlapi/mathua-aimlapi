@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Forgetting the carry from the tens when the hundreds column is added. The carry belongs to the next column, not the current one.
+
+## Definition
+
+Four-digit column addition is the same rule as two-digit addition, repeated once more, and the carry is the only thing that moves between columns.
+
+## Related concepts
+
+This lesson builds on Three-digit addition and applies them to Four-digit addition.

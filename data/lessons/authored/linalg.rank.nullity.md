@@ -1,5 +1,7 @@
 # The rank-nullity theorem
 
+This lesson develops The rank-nullity theorem in linear algebra. It brings together Rank and nullity, The theorem and What it says about solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rank and nullity
 
 The rank of a matrix is the dimension of its column space, which is the number of independent columns. The nullity is the dimension of its null space, which is the set of vectors the matrix sends to zero.
@@ -47,3 +49,11 @@ Take $A=\begin{pmatrix}1&2&3\\2&4&6\end{pmatrix}$.
 ### Common mistake
 
 Computing nullity as the number of zero rows. Zero rows reduce the rank; the nullity is the count of free variables, which equals the number of non-pivot columns.
+
+## Definition
+
+The rank of a matrix is the dimension of its column space, which is the number of independent columns.
+
+## Related concepts
+
+This lesson builds on Rank of a matrix and provides the foundation for Kernel and image of a linear map, Eigenspaces and algebraic multiplicity and Homogeneous linear systems.

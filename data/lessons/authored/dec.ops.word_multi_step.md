@@ -37,3 +37,11 @@ A rope 7.5 m long is cut into 1.25 m pieces. Three pieces are then joined end to
 ### Common mistake
 
 The number of joins is one fewer than the number of pieces, not equal to it. Three pieces have two joins, so subtracting three overlaps double-counts and gives 3.60 instead of 3.65. Count the joins explicitly before multiplying.
+
+## Definition
+
+The total 9.65 means nine dollars and sixty-five cents, so the cents part is never allowed to exceed 99 in the answer.
+
+## Related concepts
+
+This lesson builds on Money: total cost and Money: cost of several items and applies them to Multi-step decimal word problems.

@@ -78,3 +78,7 @@ Using \(B(u+1,v)=B(u,v)\,u/(u+v)\) gives the ratio \((a+s)/(a+s+b+f)=(a+s)/(a+b+
 ### Common mistake
 
 The predictive probability is not \(f(x_{n+1}\mid\hat\theta)\) with \(\hat\theta\) the posterior mean. That plug-in rule ignores posterior uncertainty. For the Beta\((2,2)\) prior with one success out of one trial, the posterior mean is \(3/5\), but the predictive probability of the next success is also \(3/5\) only because the numbers coincide here. With a Beta\((1,1)\) prior and zero successes in two trials the posterior mean is \(1/3\), while the predictive probability of success is \(1/5\).
+
+## Related concepts
+
+This lesson builds on Conjugate priors and applies them to Posterior predictive distributions.

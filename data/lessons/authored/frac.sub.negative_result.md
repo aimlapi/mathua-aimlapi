@@ -21,3 +21,11 @@ The sign belongs to the fraction as a whole, not to the numerator alone.
 A difference can be negative. For \(\frac{1}{4}-\frac{3}{4}=-\frac{1}{2}\) the sign
 belongs to the result, not to one term, and no borrowing across zero is needed. Rewriting the
 answer as \(\frac{1}{2}\) silently reverses the order of subtraction.
+
+## Definition
+
+A fraction subtraction is not restricted to nonnegative answers.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and Arithmetic with negative fractions and applies them to Subtractions that give a negative result.

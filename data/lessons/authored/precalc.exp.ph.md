@@ -49,3 +49,7 @@ Using natural logarithms, which would report $\ln(2.5\times10^{-4})=-8.294$ and 
 ## Theorem (pH and pOH sum to the ion-product constant's p-value)
 
 At 25 degrees Celsius $[\mathrm{H}^+][\mathrm{OH}^-]=10^{-14}$, so $\mathrm{pH}+\mathrm{pOH}=14$.
+
+## Related concepts
+
+This lesson builds on Logarithmic scales and applies them to The pH scale.

@@ -56,3 +56,7 @@ Sieve $2\le m\le 30$.
 ### Common mistake
 
 Sifting up to $n$ instead of $\sqrt n$ (wasteful but harmless), or starting the marking at $2p$ rather than $p^{2}$ and thereby "striking" the prime $p$ itself; also forgetting that 1 is not prime.
+
+## Related concepts
+
+This lesson builds on Prime number theorem and provides the foundation for The prime-counting function, Factorisation algorithms and The quadratic sieve.

@@ -1,3 +1,5 @@
+This lesson develops Convergence tests for improper integrals in calc2. It brings together The Cauchy criterion, Dirichlet's test and Integrals involving the sine function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 In this entry we examine convergence tests for improper integrals, a class of integrals in which one or both limits of integration are $\pm \infty$ or the integrand is unbounded near a finite endpoint. Recall that these integrals cannot be evaluated simply by subtracting the values of their antiderivatives at the endpoints, because this would involve an infinite quantity. For this reason, we study the corresponding limit, typically in the following form:
@@ -14,7 +16,7 @@ $$F(t):=\int_a^t f(x) \ dx$$
 
 By the definition of convergence, the improper integral can converge only if $F$ has a finite limit as $t\to+\infty.$ Consider the integral in $(1)$:
 
-$$\int_a^{+\infty}f(x) \ dx$$ 
+$$\int_a^{+\infty}f(x) \ dx$$
 
 This integral converges if and only if for every $\varepsilon\gt0$ there exists $c\geq a$ such that:
 
@@ -43,7 +45,7 @@ It follows that if $|f|$ satisfies the Cauchy condition, then so does $f.$
 
 A second test for the convergence of an improper integral with an oscillatory integrand is Dirichlet's test, which considers two functions $f$ and $g$ defined on an interval $[a,+\infty),$ with $f$ Riemann integrable on every interval $[a,t]$ and $g$ monotone. Consider the accumulation function:
 
-$$F(t)=\int_a^t f(x) \ dx \tag{4}$$ 
+$$F(t)=\int_a^t f(x) \ dx \tag{4}$$
 The test requires two hypotheses:
 
 + The first is that $F$ is bounded, which means that $|F(t)|\leq K$ for every $t\geq a.$
@@ -55,7 +57,7 @@ $$\int_a^{+\infty}f(x)g(x) \ dx \tag{5}$$
 
 If these assumptions are satisfied, the integral converges.
 
-- - - 
+- - -
 
 To prove this, suppose $K\gt0$ and fix $v\gt u\geq a.$ The second mean value theorem for integrals provides a point $\xi\in[u,v]$ for which the following identity holds:
 
@@ -89,7 +91,7 @@ $$\int_a^{+\infty}f(x)g(x) \ dx$$
 
 The proof is not particularly difficult and reduces the statement to Dirichlet's test. A bounded monotone function has a finite limit $L$ as $x\to+\infty,$ so the function $h=g-L$ is monotone and tends to zero. The accumulation function $F$ is continuous and has a finite limit as $t\to+\infty,$ and is therefore bounded on $[a,+\infty).$ Dirichlet's test applied to the pair $f$ and $h$ guarantees the convergence of:
 
-$$\int_a^{+\infty}f(x)h(x) \ dx$$ 
+$$\int_a^{+\infty}f(x)h(x) \ dx$$
 The decomposition gives:
 
 $$f(x)g(x)=f(x)h(x)+Lf(x)$$
@@ -122,7 +124,7 @@ The first integral on the right tends to $+\infty$ because $p\leq1,$ while the s
 
 For $p\leq0$ the Cauchy criterion fails. Let $k$ be a positive integer and define the following interval:
 
-$$I_k=[2k\pi+\pi/6,\ 2k\pi+5\pi/6]$$ 
+$$I_k=[2k\pi+\pi/6,\ 2k\pi+5\pi/6]$$
 
 On this interval $\sin x\geq1/2,$ and $p\leq0$ implies $x^{-p}\geq1$ for $x\geq1,$ so:
 
@@ -209,3 +211,15 @@ That is the Cauchy criterion stated in the lesson. Absolute convergence implies 
 $$\left|\int_u^v f(x)\,dx\right|\le \int_u^v |f(x)|\,dx,$$
 
 and the right side is small for large $u$ once $|f|$ has a convergent integral. The converse fails, as the worked example shows: cancellation between positive and negative lobes can produce convergence without the absolute integral being finite.
+
+## Definition
+
+In this entry we examine convergence tests for improper integrals, a class of integrals in which one or both limits of integration are $\pm \infty$ or the integrand is unbounded near a finite endpoint.
+
+### Common mistake
+
+A common mistake when working with Convergence tests for improper integrals is to skip the step "Test tail integrals over [u,v] against epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and applies them to Convergence tests for improper integrals.

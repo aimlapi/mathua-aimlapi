@@ -2,6 +2,8 @@
 
 ![Inverse trig function graphs](/diagrams/algebrica/inverse-trig-graphs.svg)
 
+This lesson develops Arctangent and arccotangent functions in trigonometry. It brings together Arctangent definition, Reference values of arctangent and Arctangent function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Arctangent definition
 
 In the unit circle, the tangent of an angle \( \theta \) can be visualized as the length of the segment tangent to the circle at the point where the terminal side meets it, measured along the vertical tangent line at \( (1, 0) \). The arctangent performs the reverse process: given a real number \( x \), it returns the unique angle \( \theta \) in the interval \( \left(-\pi/2, \pi/2\right) \) whose tangent equals \( x \). This geometric relationship illustrates how the tangent and arctangent are interconnected as a function and its inverse, each reversing the role of angle and ratio.
@@ -218,3 +220,11 @@ Compute $\arctan 1 + \arctan 2$.
 ### Counterexample
 
 Using the formula without the correction gives a negative answer for a positive sum. For $x = y = 2$ the uncorrected value is $\arctan(-4/3) \approx -0.927$ while both arctangents are positive and their sum is 2.214. The branch correction is not an edge case, and $xy > 1$ happens readily.
+
+### Common mistake
+
+A common mistake when working with Arctangent and arccotangent functions is to skip the step "Invert tan x back to the angle in (-pi/2, pi/2)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inverse trig functions and provides the foundation for Arctangent function: asymptotes and calculus, The arctangent addition formula, The Gudermannian function and The Gudermannian angle.

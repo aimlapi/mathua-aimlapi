@@ -1,5 +1,7 @@
 # Proof by Cases
 
+This lesson develops Proof by cases in discrete math. It brings together Splitting into Cases, Choosing the Cases and Writing the Proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting into Cases
 
 A proof by cases divides the situation into possibilities that cover every outcome, proves the claim in each case and concludes that the claim always holds.
@@ -49,3 +51,11 @@ Prove that $n^2+n$ is even for every integer $n$.
 ### Common mistake
 
 Leaving a case uncovered. Splitting only into positive and non-positive integers and then assuming $n>0$ in the algebra silently drops $n=0$, so the proof covers less than the claim.
+
+## Definition
+
+State the cases explicitly before proving them so a reader can check that the list is exhaustive.
+
+## Related concepts
+
+This lesson builds on Proof by contradiction and Disproof by counterexample and provides the foundation for Greedy algorithms and exchange arguments, Loop invariants, Cantor's diagonal argument and Infinite descent.

@@ -2,6 +2,8 @@
 
 The multivariable Fourier transform decomposes a function of several variables into frequencies. On a finite grid it becomes a finite sum with alternating signs.
 
+This lesson develops Multivariable Fourier transform in calc3. It brings together Zero frequency, An alternating coefficient and The inverse transform and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Zero frequency
 
 The zero-frequency coefficient is the sum of all values on the grid. It measures the total mass of the signal. For a 2 by 2 array it is the sum of the four entries.
@@ -47,3 +49,11 @@ Expand the square wave $f=1$ on $(0,\pi)$ and $f=-1$ on $(-\pi,0)$.
 ### Common mistake
 
 Expecting uniform convergence of a series whose coefficients are only $O(1/n)$. Near a jump the partial sums overshoot by about $9\%$ of the jump (the Gibbs phenomenon); the overshoot does not shrink with more terms, only narrows.
+
+## Definition
+
+The zero-frequency coefficient is the sum of all values on the grid.
+
+## Related concepts
+
+This lesson builds on Sequences of functions and provides the foundation for Multivariable convolution, The heat kernel on the real line and The wave equation in one dimension.

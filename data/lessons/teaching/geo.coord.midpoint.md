@@ -93,3 +93,11 @@ Averaging the coordinates puts the point halfway along each axis projection, and
 ## Worked example
 
 Find the midpoint of (−2,5) and (6,1). **Step 1.** Average x: 2. **Step 2.** Average y: 3. **Step 3.** The distances to both endpoints are equal. **Answer.** (2,3). **Check.** Each coordinate is halfway, and the distance to each endpoint is √20.
+
+### Common mistake
+
+A common mistake when working with Midpoint of a line segment is to skip the step "Average the two x-values for the middle x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Plot points on the coordinate plane and Add decimals and provides the foundation for Medians and the centroid, Perpendicular bisectors and The section formula.

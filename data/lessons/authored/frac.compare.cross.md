@@ -39,3 +39,11 @@ Cross-multiplication compares two fractions; it does not produce equivalent frac
 The numbers 27 and 28 are the numerators over the common denominator 63, so the comparison is
 between \(\frac{27}{63}\) and \(\frac{28}{63}\), not between 27 and 28 as fractions. The method also
 assumes both denominators are positive; with a negative denominator the inequality direction flips.
+
+## Definition
+
+The method is fast, but it reports an order rather than a value, and it needs positive denominators to keep the sign.
+
+## Related concepts
+
+This lesson builds on Compare fractions: which is larger and applies them to Comparing fractions by cross-multiplication.

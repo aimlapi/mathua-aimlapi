@@ -43,3 +43,11 @@ For $f,g$ with domains $D_f,D_g$, the domain of $f+g$, $f-g$ and $fg$ is $D_f\\c
 ### Common mistake
 
 Taking the union of the domains, which admits points where one function is undefined.
+
+## Definition
+
+At every input where both functions are defined, their values can be added, subtracted or multiplied, and the result is a new function.
+
+## Related concepts
+
+This lesson builds on Function notation f(x) and applies them to Combining functions.

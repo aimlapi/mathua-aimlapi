@@ -41,3 +41,11 @@ Multiplying the Dirichlet density by the categorical likelihood $\prod_k\theta_k
 ### Common mistake
 
 using a uniform prior with $\alpha=0$; the density is then improper and the posterior can be improper for some data.
+
+## Definition
+
+A Dirichlet distribution is a prior over probability vectors.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem with priors and applies them to Dirichlet priors.

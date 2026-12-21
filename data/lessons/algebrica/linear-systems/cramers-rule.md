@@ -1,3 +1,5 @@
+This lesson develops Cramer's rule in linear algebra. It brings together What is Cramer’s rule?, Applying Cramer’s Rule and Cramer's rule — practice 3 and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is Cramer’s rule?
 
 Cramer’s Rule provides a method for solving [systems](<../systems-of-linear-equations>) of \( n \) [linear equations](<../linear-equations>) in \( n \) unknowns, by using the determinant of the system’s coefficient [matrix](<../matrices>). This rule applies only when the coefficient matrix is square and its determinant is non-zero, ensuring that the system has a unique solution.
@@ -128,3 +130,11 @@ Solve $2x+y=5$, $x+3y=10$.
 ### Common mistake
 
 Replacing a row instead of a column, or using the rule with $\det A=0$; then the formula divides by zero and the system is either inconsistent or underdetermined.
+
+## Definition
+
+Cramer’s Rule provides a method for solving [systems](<../systems-of-linear-equations>) of \( n \) [linear equations](<../linear-equations>) in \( n \) unknowns, by using the determinant of the system’s coefficient [matrix](<../matrices>).
+
+## Related concepts
+
+This lesson builds on Determinant of a 2x2 matrix and Systems of equations: substitution method and applies them to Cramer's rule.

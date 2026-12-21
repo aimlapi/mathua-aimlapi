@@ -47,3 +47,11 @@ $\overline{z_1}z_2=0$, $\overline{z_2}z_3=(3-i)(1+2i)=5+5i$, and $\overline{z_3}
 ### Common mistake
 
 Forgetting the conjugate. The sum $\sum z_k z_{k+1}$ is not real and its imaginary part is not the area. On this triangle $\sum z_k z_{k+1}=0+(3+i)(1+2i)+0=1+7i$, whose imaginary part 7 is not $2\cdot\tfrac52$.
+
+## Definition
+
+The signed area of a triangle is half the imaginary part of (b-a) times the conjugate of (c-a).
+
+## Related concepts
+
+This lesson builds on Distance in the complex plane and applies them to Area from complex coordinates.

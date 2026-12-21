@@ -41,3 +41,11 @@ Take $s(n)=\log n$ and $n=1024$, so $s=10$ bits.
 ### Common mistake
 
 Savitch's theorem squares the space, it does not remove nondeterminism for free: NPSPACE = PSPACE, but NP versus P remains open because time is not squared by this argument.
+
+## Definition
+
+A machine's space is the number of tape cells it visits, excluding the read-only input.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to Space complexity.

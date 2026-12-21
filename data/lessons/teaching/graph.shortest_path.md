@@ -1,5 +1,7 @@
 # Shortest Path Algorithms
 
+This lesson develops Shortest path algorithms in graph theory. It brings together Weighted Paths, Dijkstra's Algorithm and Counting Shortest Routes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Weighted Paths
 
 A weighted graph assigns a cost to each edge, and the length of a path is the sum of its edge weights. A shortest path minimizes that sum among all paths between two vertices. When all weights are one, the shortest path is simply the path with the fewest edges.
@@ -39,3 +41,11 @@ Let $u$ be the vertex removed with tentative distance $d(u)$ and suppose a short
 ### Common mistake
 
 using Dijkstra with negative weights; the settling argument needs nonnegativity and fails on a single negative edge.
+
+## Definition
+
+A weighted graph assigns a cost to each edge, and the length of a path is the sum of its edge weights.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and Distance and diameter and provides the foundation for Dijkstra's algorithm and shortest paths, Minimum spanning trees, Bellman-Ford shortest paths and All-pairs shortest paths.

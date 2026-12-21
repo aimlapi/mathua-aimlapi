@@ -1,5 +1,7 @@
 # Compound interest
 
+This lesson develops Compound interest in precalculus. It brings together The yearly factor, Repeated multiplication and Why it beats simple interest and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The yearly factor
 
 Interest compounded once a year multiplies a balance by \(1 + r\) each year, where \(r\) is the rate as a decimal. A rate of 25% is a factor of 1.25, and a rate of 50% is 1.5.
@@ -43,3 +45,11 @@ Invest 1000 at 5% for 10 years, monthly and then continuously.
 ### Common mistake
 
 Multiplying the rate by the number of years and compounding once, $P(1+rt)=1000(1.5)=1500$. That is simple interest, which omits interest on interest.
+
+## Definition
+
+Interest compounded once a year multiplies a balance by \(1 + r\) each year, where \(r\) is the rate as a decimal.
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and provides the foundation for Continuous compounding, Effective annual rate and Annuities.

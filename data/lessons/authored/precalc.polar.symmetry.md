@@ -2,6 +2,8 @@
 
 Polar graphs can have symmetry about the polar axis, the vertical axis or the pole. Substitution tests detect each kind.
 
+This lesson develops Symmetry tests for polar graphs in precalculus. It brings together Three symmetry tests, Substitution and Graphing consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Three symmetry tests
 
 Replace theta by minus theta for polar-axis symmetry. Replace r by minus r for symmetry about the pole. Replace theta by pi minus theta for symmetry about the vertical axis.
@@ -42,3 +44,11 @@ Test $r=2\cos\theta$.
 ### Common mistake
 
 Concluding asymmetry because a test fails. The cardioid $r=1+\cos\theta$ fails the $f(-\theta)$ test only because the test is sufficient, not necessary; $f$ is even in $\theta$, so it is symmetric.
+
+## Definition
+
+If the equation is unchanged, the graph has that symmetry.
+
+## Related concepts
+
+This lesson builds on Graphing polar equations and applies them to Symmetry tests for polar graphs.

@@ -2,6 +2,8 @@
 
 A rank factorization writes a rank-one matrix as an outer product of two vectors. It exposes the row space and the column space at once.
 
+This lesson develops Rank factorization in linear algebra. It brings together Rank-one factorisation, Trace and Sum of entries and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rank-one factorisation
 
 A matrix of the form u times v transpose has rank 1 when both vectors are nonzero. Every entry is the product of a component of u and a component of v. The row space is spanned by v transpose and the column space by u.
@@ -41,3 +43,11 @@ Factor $A=\begin{pmatrix}1&2&3\\2&4&6\\1&1&1\end{pmatrix}$.
 ### Common mistake
 
 Choosing $C$ as the first $r$ columns rather than the pivot columns, which need not span the column space.
+
+## Definition
+
+A matrix of the form u times v transpose has rank 1 when both vectors are nonzero.
+
+## Related concepts
+
+This lesson builds on Rank of a matrix and applies them to Rank factorization.

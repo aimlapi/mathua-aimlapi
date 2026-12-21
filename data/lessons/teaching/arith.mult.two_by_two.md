@@ -27,3 +27,11 @@ The second partial product starts one place to the left, which is why a zero is 
 ## Worked example
 
 \(43 \times 27\). Multiply by 7: \(43 \times 7 = 301\). Multiply by 20: \(43 \times 20 = 860\). Add the partial products: \(301 + 860 = 1{,}161\). Estimate: \(40 \times 30 = 1{,}200\), so the answer is reasonable.
+
+## Definition
+
+Multiplying two two-digit numbers produces two partial products, one for each digit of the second factor, and their positions are what make the method work.
+
+## Related concepts
+
+This lesson builds on Multiply two-digit numbers and Addition with carrying and provides the foundation for Divide by a two-digit divisor, Partial products, Lattice multiplication and Multiplying a three-digit number by a two-digit number.

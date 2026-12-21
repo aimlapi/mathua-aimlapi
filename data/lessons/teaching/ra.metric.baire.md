@@ -39,3 +39,11 @@ Use Baire to show $\mathbb{R}$ is uncountable.
 ### Counterexample
 
 Completeness is essential, and the rationals show it. $\mathbb{Q}$ is a countable union of singletons $\{q_n\}$, each closed in $\mathbb{Q}$ with empty interior, so $\mathbb{Q}$ is meagre in itself. The same cover exists in $\mathbb{R}$ but does not cover it, which is the whole content of the theorem.
+
+### Common mistake
+
+A common mistake when working with Baire's category theorem is to skip the step "Define nowhere dense and meagre" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Completeness and applies them to Baire's category theorem.

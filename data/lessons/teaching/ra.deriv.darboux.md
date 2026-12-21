@@ -2,6 +2,8 @@
 
 **Darboux's theorem:** a derivative has the intermediate value property even though it need not be continuous, so it cannot jump from one value to another.
 
+This lesson develops Darboux's theorem in real analysis. It brings together Derivatives cannot jump, Proof idea and The oscillation example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Derivatives cannot jump
 
 Darboux's theorem says that if a function is differentiable then its derivative takes every value between any two of its values. The derivative need not be continuous, but the intermediate value property survives: unlike a general function, a derivative cannot have a jump discontinuity. The property continuity implies, taking intermediate values, is therefore strictly weaker than continuity, and the derivative is the standard example that separates them. Darboux's theorem is why the derivative is never discontinuous in the stepwise sense.
@@ -39,3 +41,11 @@ Verify Darboux for $f(x) = x^3$ on $[-1,1]$.
 ### Counterexample
 
 Having the intermediate value property does not make a function a derivative. Let $f(x) = |x|$ on $[-1,1]$; it has the intermediate value property by continuity, but it is not a derivative, because a derivative has the Darboux property and also, by a theorem of Baire, is a pointwise limit of continuous functions; more decisively, if $|x|$ were $g'$ then $g$ would be differentiable with $g'(x) = 1$ for $x > 0$ and $-1$ for $x < 0$, forcing $g$ to have a corner at 0, contradicting differentiability. That is the correct direction: derivatives satisfy Darboux, but Darboux functions need not be derivatives.
+
+### Common mistake
+
+A common mistake when working with Darboux's theorem is to skip the step "State the intermediate value property" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The mean value theorem and applies them to Darboux's theorem.

@@ -45,3 +45,11 @@ The inner maximisation is approximated by one ascent step from \(\theta\), and t
 ### Common mistake
 
 Applying the perturbation to the parameters permanently. The ascent step is a probe: the update is computed at the perturbed point but applied to the original parameters.
+
+## Definition
+
+The objective is a maximum over a perturbation, so the method is a minimax problem with an inner ascent step.
+
+## Related concepts
+
+This lesson builds on Robust minimax design and A gradient descent step and provides the foundation for Adversarial training and Gradient penalties.

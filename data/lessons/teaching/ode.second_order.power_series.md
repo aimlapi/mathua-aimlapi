@@ -41,3 +41,7 @@ Solve $y''-xy=0$ near 0 with $y(0)=1$, $y'(0)=0$ (Airy-type).
 ### Common mistake
 
 Forgetting to shift the index so that both sides are powers of $x^n$. Comparing $x^n$ with $x^{n+1}$ directly loses one relation and the recurrence comes out wrong.
+
+## Related concepts
+
+This lesson builds on Power series and Homogeneous second-order ODEs and provides the foundation for The Frobenius method, Bessel functions, Legendre polynomials and Regular perturbation.

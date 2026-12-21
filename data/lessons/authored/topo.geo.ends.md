@@ -49,3 +49,15 @@ Compute the ends of three groups.
 ### Counterexample
 
 The classification fails without finite generation. Let $G$ be the infinite direct sum $\bigoplus_{\mathbb{N}} \mathbb{Z}$ with the generating set of all standard basis vectors. Its Cayley graph is the free product of countably many copies of $\mathbb{Z}$ at a point, a "star of lines", and removing the origin leaves countably many unbounded components, so the group has infinitely many ends; but removing a larger compact set that swallows the first $N$ coordinate lines leaves the remaining infinitely many, and no finite compact set ever leaves exactly 3 components, consistent with the theorem. The point of the example is the opposite one: the statement "$e \in \{0,1,2,\infty\}$" is a theorem about *finitely* generated groups, and the proof above uses cocompactness of the action in an essential way. For a general connected locally finite graph the number of ends can be any cardinal, including 3: take three rays joined at a common vertex and add a fourth ray whose vertices are all glued to each other at distance two, breaking local finiteness.
+
+## Definition
+
+The Cayley graph of \(\mathbb{Z}\) is a line.
+
+### Common mistake
+
+A common mistake when working with Ends of groups is to skip the step "Count the rays" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Quasi-isometries and applies them to Ends of groups.

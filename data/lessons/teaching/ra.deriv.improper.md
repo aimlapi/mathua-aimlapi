@@ -39,3 +39,11 @@ Decide $\int_1^{\infty}\frac{1}{x^{1.5}}\,dx$.
 ### Counterexample
 
 Convergence is not the same as absolute convergence. The integral $\int_1^\infty \frac{\sin x}{x}\,dx$ converges by Dirichlet's test applied to the integrated form, since $\int_1^R \sin x\,dx$ is bounded and $1/x$ decreases to 0. Yet $\int_1^\infty \left|\frac{\sin x}{x}\right|dx$ diverges, because $|\sin x| \ge 1/2$ on intervals of fixed proportion, producing harmonic-type divergence. Improper integrals therefore need their own conditional convergence theory.
+
+### Common mistake
+
+A common mistake when working with Improper integrals is to skip the step "Replace the unbounded end by a parameter" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Improper integrals and applies them to Improper integrals.

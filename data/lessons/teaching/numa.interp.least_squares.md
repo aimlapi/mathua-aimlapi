@@ -35,3 +35,7 @@ The objective is $\|Ac-y\|^2=c^{\mathsf T}A^{\mathsf T}Ac-2c^{\mathsf T}A^{\math
 ### Common mistake
 
 fitting a straight line through the origin without the intercept column, which forces a worse residual sum and is not what the normal equations describe.
+
+## Related concepts
+
+This lesson builds on Lagrange interpolation and provides the foundation for The normal equations and Orthogonal polynomials.

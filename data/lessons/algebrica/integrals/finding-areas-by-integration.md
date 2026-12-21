@@ -1,6 +1,7 @@
 
 # Finding Areas by Integration
 
+This lesson develops Area between two curves in calc2. It brings together Area between two curves using definite integrals, Areas between intersecting curves and Flowchart and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Area between two curves using definite integrals
 
@@ -28,7 +29,7 @@ By the linearity of the integral, this becomes equation (1).
 
 So far we assumed that \( f(x) \geq g(x) \) throughout the entire interval \( [a, b] \). In many cases, however, the interval itself is not given: the two curves determine it, and the first step is to find where they meet. To locate the intersection points, set \( f(x) = g(x) \) and solve for \( x \). The solutions are the limits of integration.
 
-Once the interval is known, the two curves can cross inside it, meaning that \( f(x) \) and \( g(x) \) swap their relative position at some interior point \( c \). When this happens, the integrand \( f(x) - g(x) \) changes sign, and a single integral over \( [a, b] \) would cause areas above and below the x-axis to cancel out, producing an incorrect result. 
+Once the interval is known, the two curves can cross inside it, meaning that \( f(x) \) and \( g(x) \) swap their relative position at some interior point \( c \). When this happens, the integrand \( f(x) - g(x) \) changes sign, and a single integral over \( [a, b] \) would cause areas above and below the x-axis to cancel out, producing an incorrect result.
 
 
 The correct approach is to split the interval at each crossing point and integrate separately over each subinterval, always subtracting the lower curve from the upper one:
@@ -186,3 +187,15 @@ approximates the area from below in the sense of a Riemann sum. Refining the par
 $$A=\int_a^b\big(f(x)-g(x)\big)\,dx.$$
 
 The formula is the difference of the two signed areas, which is why the order matters: reversing the curves gives the negative value. If the curves cross inside the interval, the integral of $f-g$ counts regions where $g>f$ negatively, so the geometric area is obtained by splitting at the crossing points and integrating $|f-g|$ on each piece. The same argument works for $x$ as a function of $y$, with the roles of the axes exchanged.
+
+## Definition
+
+The area of this region is given by:.
+
+### Common mistake
+
+A common mistake when working with Area between two curves is to skip the step "Subtract lower curve from upper: integral of (f-g)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Compound inequalities and provides the foundation for Volume of solids of revolution, Consumer surplus, Probability from a density curve and Area under a parametric curve.

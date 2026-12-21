@@ -2,6 +2,8 @@
 
 The argument principle counts zeros minus poles as the change in argument divided by 2π.
 
+This lesson develops Counting zeros in complex numbers. It brings together Principle, Polynomials and Entire functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Principle
 
 For a meromorphic function, the winding of its image equals the number of zeros minus the number of poles inside the contour.
@@ -48,3 +50,11 @@ Count the zeros of $f(z) = z^4 - 1$ in $|z| < \tfrac32$.
 ### Common mistake
 
 Counting distinct zeros instead of multiplicities. For $f(z) = (z-1)^2(z+2)$ inside a large circle the answer is 3: the double zero at 1 contributes twice, which is exactly what the residue $m_k = 2$ records.
+
+## Definition
+
+A polynomial has no poles, so the count reduces to its zeros, and outside the roots the count is zero.
+
+## Related concepts
+
+This lesson builds on The argument principle and applies them to Counting zeros.

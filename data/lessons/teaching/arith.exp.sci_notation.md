@@ -264,3 +264,11 @@ Convert to decimal form: $7.5\  \times \ 10^{-2}.$
 ### Common mistake: counting digits instead of places moved
 
 The exponent is the number of places the decimal point moves, not the count of digits in the number. In scientific notation the value before the power of ten must be at least one and less than ten, which is the check that catches a misplaced exponent.
+
+## Definition
+
+Our number system is based on powers of 10.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and Multiply decimals and provides the foundation for Operations with scientific notation.

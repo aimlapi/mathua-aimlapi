@@ -1,5 +1,7 @@
 # The Argument Principle
 
+This lesson develops The argument principle in complex numbers. It brings together Zeros and poles, The winding contribution and Rouche as a consequence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Zeros and poles
 
 The argument principle relates the change in the argument of an analytic function along a closed contour to the zeros and poles inside. For a function meromorphic inside a simple closed contour with no zeros or poles on the contour, the change in argument divided by two pi equals the number of zeros minus the number of poles, counted with multiplicity.
@@ -51,3 +53,11 @@ Take $f(z)=z^3(z-1)$ and $\gamma$ the circle $|z|=2$ traversed once.
 ### Common mistake
 
 Zeros and poles outside the contour do not count, and a zero on the contour makes the integral improper. For $f(z)=z-1$ integrated over $|z|=1$ the formula needs no zeros inside and predicts 0; applying it as if $z=1$ counted would give 1, which is wrong because $z=1$ lies on the contour where $f$ vanishes.
+
+## Definition
+
+The statement is a bookkeeping device for the winding number.
+
+## Related concepts
+
+This lesson builds on Residues and the residue theorem and Complex logarithm and branches and provides the foundation for Rouché's theorem, Counting poles, Counting zeros and Orders of zeros and poles.

@@ -2,6 +2,8 @@
 
 For a particle with position \(s(t)\), velocity is the derivative and displacement is the integral of velocity.
 
+This lesson develops Motion problems with integrals in calc1. It brings together Velocity and position, Displacement and Average velocity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Velocity and position
 
 Velocity is \(s'(t)\). Position is an antiderivative of velocity, determined up to a constant.
@@ -51,3 +53,11 @@ The velocity vanishes at \(t=2\). On \([0,2]\), \(|v|=4-t^2\), with integral \(8
 ### Common mistake
 
 Distance travelled is not the same as displacement. A common error is to integrate \(v\) and take the absolute value at the end, which discards the cancellation between the two directions.
+
+## Definition
+
+For a particle with position \(s(t)\), velocity is the derivative and displacement is the integral of velocity.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Motion problems with integrals.

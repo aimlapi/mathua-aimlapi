@@ -38,3 +38,7 @@ The indicator of any Borel set is approximated from above and below by finite un
 ### Common mistake
 
 A joint density can be larger than one. The uniform density on the unit square equals one everywhere, and the density of a pair concentrated on a small square of side 0.1 is 100 there. Probability is the integral over an area, not the height of the density.
+
+## Related concepts
+
+This lesson builds on The probability density function and provides the foundation for Conditional densities and Transformations of random vectors.

@@ -1,3 +1,5 @@
+This lesson develops Derivative as slope of tangent line in calc1. It brings together Introduction to derivatives, Right-hand and left-hand derivatives and Fundamental derivatives and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to derivatives
 
 Consider a function \( y = f(x) \) defined on an interval \( [a,b] \). The derivative of \( f \) at a point \( c \in (a,b) \), denoted by \( f'(c) \), is defined, if the limit exists and is finite, as the limit of the [difference quotient](<../difference-quotient/>) as \( h \to 0 \):
@@ -299,3 +301,7 @@ The chain rule is not \((f\circ g)'=f'g'\). For \(f(u)=\sin u\) and
 \(f'(x)g'(x)\) would give \(2x\cos x\), which misses the inner factor.
 Differentiate from the outside in, and multiply by the derivative of what is
 inside.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and Slope of a line from two points and provides the foundation for Power rule for differentiation, Fundamental Theorem of Calculus, L'Hopital's rule and Differential of a function.

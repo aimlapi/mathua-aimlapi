@@ -42,3 +42,7 @@ bounds every partial sum by $1+1/(\sigma-1)$, so the series converges absolutely
 ### Common mistake
 
 Treating $\zeta(1)$ as a finite number because the terms $1/n$ look small: the harmonic series diverges, only logarithmically.
+
+## Related concepts
+
+This lesson builds on Prime number theorem and provides the foundation for Chebyshev functions and Continuing the zeta function.

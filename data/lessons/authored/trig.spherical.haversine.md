@@ -2,6 +2,8 @@
 
 The haversine is half the versine and appears in great-circle distance formulas.
 
+This lesson develops The haversine formula in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The haversine is half the versine and appears in great-circle distance formulas. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Find the distance between $(\phi_1, \lambda_1) = (0^\circ, 0^\circ)$ and $(0^\ci
 ### Counterexample
 
 The planar distance formula does not approximate well over long distances, and using it for large separations fails. Between the equator and the pole, the planar difference of latitudes suggests 111.19 km per degree as usual, but the true great-circle quarter circumference is $\pi R/2 \approx 10007$ km for $90^\circ$. The formula is only a local approximation, and the haversine remains exact.
+
+## Definition
+
+The haversine is half the versine and appears in great-circle distance formulas.
+
+### Common mistake
+
+A common mistake when working with The haversine formula is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The spherical law of cosines and Radians and degrees conversion and applies them to The haversine formula.

@@ -2,6 +2,8 @@
 
 Quadrilateral areas follow from slicing the figure into triangles. A diagonal always produces two triangles whose areas add to the whole.
 
+This lesson develops Areas of quadrilaterals in geometry. It brings together The rectangle, The trapezoid and The diagonal and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The rectangle
 
 A rectangle of sides \(a\) and \(b\) has area \(ab\), the simplest quadrilateral formula.
@@ -31,3 +33,15 @@ Drawing both diagonals splits the quadrilateral into four triangles whose height
 ## Worked example
 
 Find the area of a kite with diagonals 8 and 10. **Step 1.** The diagonals are perpendicular. **Step 2.** Area ½·8·10 = 40. **Step 3.** Each diagonal bisects two triangles. **Answer.** 40 square units. **Check.** Summing the four right triangles gives the same total.
+
+## Definition
+
+Any quadrilateral splits along a diagonal into two triangles, so its area is the sum of two triangle areas.
+
+### Common mistake
+
+A common mistake when working with Areas of quadrilaterals is to skip the step "Multiply the sides" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of rectangles and parallelograms and applies them to Areas of quadrilaterals.

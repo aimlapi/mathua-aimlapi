@@ -2,6 +2,8 @@
 
 The wave equation describes a vibrating string whose solutions travel without changing shape.
 
+This lesson develops The wave equation in one dimension in calc3. It brings together The travelling wave form, D'Alembert's formula and A worked initial profile and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The travelling wave form
 
 With unit speed the equation is \(u_{tt}=u_{xx}\), whose general solution is \(f(x-t)+g(x+t)\).
@@ -55,3 +57,11 @@ Solve $u_{tt}=u_{xx}$ with $u(x,0)=\sin x$ and $u_t(x,0)=0$.
 ### Common mistake
 
 Reading the formula as "the initial shape translates". Two copies travel in opposite directions and their sum is what you see; a pulse that starts at one place splits into two halves moving apart, neither being the original pulse.
+
+## Definition
+
+The wave equation describes a vibrating string whose solutions travel without changing shape.
+
+## Related concepts
+
+This lesson builds on Higher-order partial derivatives and Multivariable Fourier transform and provides the foundation for Separation of variables.

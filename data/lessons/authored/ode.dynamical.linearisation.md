@@ -43,3 +43,11 @@ Linearise $x'=x-y-x^3$, $y'=x+y-y^3$ at the origin.
 ### Common mistake
 
 Concluding from the linearisation when eigenvalues are purely imaginary. For $x'=-y+x(x^2+y^2)$, $y'=x+y(x^2+y^2)$ the linearisation is a centre but the true orbits spiral outward.
+
+## Definition
+
+Near a fixed point the dynamics is approximated by the Jacobian matrix.
+
+## Related concepts
+
+This lesson builds on Stability of equilibria and Linear systems and phase portraits and provides the foundation for The Hartman-Grobman theorem, Lyapunov exponents and Invariant manifolds.

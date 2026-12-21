@@ -45,3 +45,11 @@ $(a,b)$ on the graph of $f$ means $f(a)=b$. Applying $f^{-1}$ to both sides give
 ### Common mistake
 
 Reflecting across the $x$-axis. That produces $-f(x)$, not the inverse; the inverse interchange swaps the roles of input and output, which is a reflection in $y=x$.
+
+## Definition
+
+The graph of an inverse function is the reflection of the original graph across the line y = x.
+
+## Related concepts
+
+This lesson builds on Inverse functions and One-to-one functions and applies them to Reflecting graphs to invert them.

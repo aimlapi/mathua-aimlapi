@@ -1,5 +1,7 @@
 # Quadrants
 
+This lesson develops Quadrant of an angle in trigonometry. It brings together The four quadrants, Locating an angle and Angles past one turn and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Four quarter-turns
 
 The coordinate axes cut the plane into four regions, and an angle's terminal side always lands in
@@ -51,3 +53,15 @@ Determine the signs of $\sin$, $\cos$ and $\tan$ at $200^\circ$.
 ### Counterexample
 
 Angles on an axis are not in any quadrant, and assigning a quadrant to them produces false signs. At $90^\circ$ the point is $(0,1)$: the sine is 1, the cosine is 0, and the tangent is undefined rather than "positive". A rule that placed $90^\circ$ in quadrant II and concluded $\tan > 0$ would contradict the division by zero.
+
+## Definition
+
+The quadrant is decided by how many boundaries of \(90^{\circ}\) the angle has passed.
+
+### Common mistake
+
+A common mistake when working with Quadrant of an angle is to skip the step "Count the quadrants counterclockwise from the x-axis" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reference angles and quadrants and applies them to Quadrant of an angle.

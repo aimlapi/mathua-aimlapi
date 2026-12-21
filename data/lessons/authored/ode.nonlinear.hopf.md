@@ -43,3 +43,11 @@ $x'=\mu x-y-x(x^2+y^2)$, $y'=x+\mu y-y(x^2+y^2)$.
 ### Common mistake
 
 Assuming every eigenvalue crossing produces a cycle. If the Lyapunov coefficient is positive the origin repels and the only nearby invariant set is an unstable cycle, so the observed behaviour does not settle into oscillation.
+
+## Definition
+
+Below that value the steady state is stable and above it the cycle appears.
+
+## Related concepts
+
+This lesson builds on Bifurcations in nonlinear ODEs and applies them to The Hopf bifurcation.

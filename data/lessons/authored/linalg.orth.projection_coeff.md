@@ -1,5 +1,7 @@
 # Projection onto a vector
 
+This lesson develops Projection onto a vector in linear algebra. It brings together Projecting a vector, The formula and What the coefficient means and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Projecting a vector
 
 The projection of a vector onto a direction is the part of it that lies along that direction, and the rest is perpendicular to it. Splitting a vector into those two parts is one of the most used operations in the subject.
@@ -47,3 +49,11 @@ Express $v=(3,4)$ in the standard orthonormal basis of $\mathbb R^2$.
 ### Common mistake
 
 Using non-orthonormal vectors in the coefficient formula. For a merely orthogonal basis the coefficient is $\langle v,q_i\rangle/\langle q_i,q_i\rangle$, and for a general basis a linear system is unavoidable.
+
+## Definition
+
+The projection of a vector onto a direction is the part of it that lies along that direction, and the rest is perpendicular to it.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and provides the foundation for Projection onto a subspace and The Gram-Schmidt process.

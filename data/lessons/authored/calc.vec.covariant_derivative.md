@@ -2,6 +2,8 @@
 
 A covariant derivative differentiates a vector field along a direction while respecting the geometry.
 
+This lesson develops Covariant derivatives in calc3. It brings together Differentiating along a curve, The covariant derivative in coordinates and Parallel transport and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Differentiating along a curve
 
 Along a curve the covariant derivative adds a correction to each component, built from the Christoffel symbol, the velocity and the field.
@@ -62,3 +64,11 @@ $\nabla_{\partial_\theta}\partial_\theta=0$, consistent with meridians being geo
 Using partial derivatives and concluding that constant components mean a parallel field. On a
 curved manifold the components can be constant while the vector turns; the connection term is what
 detects it.
+
+## Definition
+
+In polar coordinates the field \(\partial_\phi\) differentiated along itself gives \(-r\,\partial_r\), so at \(r=3\) the correction is -3.
+
+## Related concepts
+
+This lesson builds on Christoffel symbols and provides the foundation for The Riemann curvature tensor and Connection forms and curvature.

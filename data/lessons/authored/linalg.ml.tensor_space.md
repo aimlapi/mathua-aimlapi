@@ -45,3 +45,11 @@ Let $V=W=\mathbb R^2$ with bases $e_1,e_2$ and $f_1,f_2$.
 ### Common mistake
 
 Confusing $V\otimes W$ with the space of pairs $V\times W$; an elementary tensor is not a pair, and only decomposable tensors correspond to rank-one pairs.
+
+## Definition
+
+The tensor product of two vector spaces is the universal target for bilinear maps.
+
+## Related concepts
+
+This lesson builds on Basis and dimension and provides the foundation for Symmetric squares and Exterior squares.

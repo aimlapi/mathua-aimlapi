@@ -58,3 +58,11 @@ has a \(t\) distribution with \(n-1\) degrees of freedom under the null. The tes
 ### Common mistake
 
 Pairing must be preserved in the analysis. Splitting paired data into two independent samples discards the covariance and inflates the standard error, so a real effect can be missed.
+
+## Definition
+
+Each pair produces one difference, and the test asks whether the mean difference is zero.
+
+## Related concepts
+
+This lesson builds on The one-sample t statistic and Study design and provides the foundation for The Wilcoxon signed-rank test and McNemar's test.

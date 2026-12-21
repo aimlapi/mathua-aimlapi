@@ -2,6 +2,8 @@
 
 For a roughly normal distribution, the empirical rule gives the share of observations within one, two and three standard deviations of the mean.
 
+This lesson develops The empirical rule in statistics. It brings together The 68-95-99.7 rule, Intervals from the mean and Applying the rule and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The 68-95-99.7 rule
 
 About 68 percent of observations lie within one standard deviation of the mean. About 95 percent lie within two standard deviations. About 99.7 percent lie within three.
@@ -48,3 +50,11 @@ For a general normal variable, standardise with \(Z=(X-\mu)/\sigma\); the event 
 ### Common mistake
 
 The rule is not a universal law of data. For a skewed distribution the proportion within one standard deviation can be far from 68 percent, and Chebyshev's inequality gives a much weaker bound that holds without any shape assumption.
+
+## Definition
+
+The rule is a shorthand for the normal curve.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and Standard deviation and applies them to The empirical rule.

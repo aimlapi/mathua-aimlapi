@@ -2,6 +2,8 @@
 
 Choosability asks for the smallest list size that guarantees a choice of distinct colours from arbitrary lists.
 
+This lesson develops Choosability in graph theory. It brings together The definition, Relation to chromatic number and Basic values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A graph is \(k\)-choosable when every assignment of lists of size \(k\) admits a proper colouring that picks one colour from each list. The choosability \(\mathrm{ch}(G)\) is the least such \(k\).
@@ -47,3 +49,7 @@ Test the path $P_4$ with lists $L_1=\{1,2\}$, $L_2=\{1,3\}$, $L_3=\{2,3\}$, $L_4
 ### Common mistake
 
 Assuming $\chi_\ell=\chi$ for every graph and therefore testing choosability by the chromatic number alone.
+
+## Related concepts
+
+This lesson builds on List coloring and applies them to Choosability.

@@ -21,3 +21,11 @@ The whole parts settle most cases and the difference states the gap in the same 
 Numbers can only be compared in the same unit. The lengths \(2\frac{1}{2}\) feet and 30
 inches are equal, although 2.5 is smaller than 30 as a bare number. Convert one
 quantity to the other unit before comparing, or the digits answer a different question.
+
+## Definition
+
+A comparison word problem asks which of two measured quantities is larger.
+
+## Related concepts
+
+This lesson builds on Comparing mixed numbers by whole part and applies them to Mixed number comparison word problems.

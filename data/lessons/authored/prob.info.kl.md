@@ -64,3 +64,11 @@ Relative entropy is not a distance. It is asymmetric and does not satisfy the
 triangle inequality, so \(D(p\Vert q)=0.2075\) bits does not imply that
 \(D(q\Vert p)\) has the same value. Here
 \(D(q\Vert p)=0.25\log_2(1/2)+0.75\log_2(3/2)=0.0613\) bits, which is different.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Entropy of a random variable and applies them to Relative entropy and mutual information.

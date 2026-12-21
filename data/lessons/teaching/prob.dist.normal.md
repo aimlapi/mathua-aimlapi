@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops The normal distribution in probability theory. It brings together The bell curve, Standardising and The empirical rule and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The bell curve
 
 A normal random variable with mean $\mu$ and variance $\sigma^2$ has density
@@ -53,3 +55,11 @@ Scores are $N(70,100)$. Find $P(X\le85)$ and the value exceeded by 10% of scores
 ### Common mistake
 
 using the variance in place of the standard deviation when standardising, which would divide by 100 instead of 10 and give $z=0.15$.
+
+## Definition
+
+The curve is symmetric about $\mu$.
+
+## Related concepts
+
+This lesson builds on The probability density function and Normal (Gaussian) distribution and provides the foundation for The multivariate normal.

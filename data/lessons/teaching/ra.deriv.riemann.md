@@ -39,3 +39,11 @@ Check integrability of $f(x) = 1$ on the rationals and 0 elsewhere on $[0,1]$.
 ### Counterexample
 
 Integrability can survive infinitely many discontinuities. Thomae's function, equal to $1/q$ at $p/q$ in lowest terms and 0 irrational, is discontinuous exactly at the rationals, a countable set of measure zero, so it is Riemann integrable with integral 0. Countably many jumps are harmless; a set of positive measure of discontinuities is not.
+
+### Common mistake
+
+A common mistake when working with The Riemann integral is to skip the step "Cut the interval into subintervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Riemann integrability criteria and provides the foundation for Functions of bounded variation and The Riemann-Stieltjes integral.

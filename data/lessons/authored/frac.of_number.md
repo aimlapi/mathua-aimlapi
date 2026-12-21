@@ -39,3 +39,11 @@ Split 56 into 7 equal groups: \(56 \div 7 = 8\). Take 3 of them:
 ### Common mistake
 
 The numerator is not the number of groups the whole is split into. In \(\frac{3}{7}\) of 56 the split is seven groups of eight and three are taken, giving 24. Taking three groups from the whole 56 would give 168, far too large.
+
+## Definition
+
+A fraction of a whole number is that fraction multiplied by the number.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and provides the foundation for Scaling a recipe, Multi-step fraction word problems, A fraction of a set and A percentage of a fraction.

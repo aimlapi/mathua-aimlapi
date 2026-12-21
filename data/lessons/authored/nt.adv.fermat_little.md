@@ -2,6 +2,8 @@
 
 Fermat's little theorem is the workhorse identity of modular arithmetic.
 
+This lesson develops Fermat's little theorem in number theory. It brings together Statement, Proof sketch and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 **Theorem.** Let \(p\) be prime and let \(a\) be an integer not divisible by \(p\). Then
@@ -23,3 +25,15 @@ The standard proof multiplies the nonzero residue classes \(1, 2, \dots, p-1\) b
 ## Applications
 
 The theorem lets huge exponents collapse: to find \(3^{100} \bmod 7\), write \(100 = 6\cdot 16 + 4\); then \(3^6 \equiv 1\) gives \(3^{100} \equiv 3^4 = 81 \equiv 4 \pmod 7\). It also underlies primality testing and, through Euler's generalization, the RSA cryptosystem.
+
+## Definition
+
+Fermat's little theorem is the workhorse identity of modular arithmetic.
+
+### Common mistake
+
+A common mistake when working with Fermat's little theorem is to skip the step "State a-p-minus-1 for prime p and a coprime to p" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Congruence relations and Evaluate simple exponents and provides the foundation for Euler's totient function, Wilson's theorem and The Miller-Rabin test.

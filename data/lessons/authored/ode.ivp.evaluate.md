@@ -1,5 +1,7 @@
 # Solving an initial value problem
 
+This lesson develops Solving an initial value problem in differential equations. It brings together One constant per integration, Using the initial condition and Evaluating at a point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One constant per integration
 
 Integrating a first-order equation introduces one constant, and the general solution carries it. The initial condition is what fixes it: substituting the given point into the general solution leaves one equation in one unknown.
@@ -43,3 +45,11 @@ Evaluate the solution of $y'=y$, $y(0)=2$ at $t=1$.
 ### Common mistake
 
 Reporting a numeric value without stating the interval of validity. Here the solution is global, but $y'=y^2$, $y(0)=2$, lives only on $t<1/2$.
+
+## Definition
+
+The initial condition is what fixes it: substituting the given point into the general solution leaves one equation in one unknown.
+
+## Related concepts
+
+This lesson builds on Separable differential equations and applies them to Solving an initial value problem.

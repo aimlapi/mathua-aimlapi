@@ -37,3 +37,7 @@ The derivative of $|r|$ is $\mathrm{sign}(r)$ for $r\neq0$, and any value in $[-
 ### Common mistake
 
 using MAE and reporting the result as if it were on the squared scale; the units differ and the two losses are not comparable numerically.
+
+## Related concepts
+
+This lesson builds on Mean squared error loss and Calculate the mean and provides the foundation for Huber loss.

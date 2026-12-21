@@ -41,3 +41,7 @@ Take $p=13$, $g=2$, and solve $2^{x}\equiv 3\pmod{13}$.
 ### Common mistake
 
 Reporting a single value of $x$ as if it were unique over the integers. The logarithm is determined only modulo $p-1$, so $x=4$ and $x=16$ are the same solution class.
+
+## Related concepts
+
+This lesson builds on Primitive roots and provides the foundation for Diffie-Hellman key exchange and Baby-step giant-step.

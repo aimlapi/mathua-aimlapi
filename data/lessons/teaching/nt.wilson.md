@@ -73,3 +73,7 @@ Take $n=13$.
 ### Common mistake
 
 Using the theorem as a primality test in practice without noticing that $(n-1)!$ is enormous; and mispairing, for example pairing $a$ with $-a$ instead of with $a^{-1}$.
+
+## Related concepts
+
+This lesson builds on Fermat's little theorem and provides the foundation for Legendre symbol.

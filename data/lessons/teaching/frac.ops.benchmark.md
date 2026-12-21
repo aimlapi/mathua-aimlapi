@@ -53,7 +53,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -61,7 +61,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -656,3 +656,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 A benchmark comparison is not an equality. \(\frac{7}{12}\) lies above \(\frac{1}{2}\)
 because \(7>6\), and that is all the benchmark establishes. It does not make the fraction equal to
 \(\frac{5}{8}\) or to any other particular value on that side of the mark.
+
+## Definition
+
+A benchmark is a familiar fraction, usually one half, one quarter or one whole, used to locate an unfamiliar fraction without exact arithmetic.
+
+## Related concepts
+
+This lesson builds on Compare fractions: which is larger and provides the foundation for Fraction comparison word problems, Comparing to one half, Estimating with fractions and Choosing a benchmark to compare fractions.

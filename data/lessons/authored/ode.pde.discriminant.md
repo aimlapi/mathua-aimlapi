@@ -1,5 +1,7 @@
 # Classifying a second-order PDE
 
+This lesson develops Classifying a second-order PDE in differential equations. It brings together The discriminant of a second-order equation, The three types and Comparing with the classical equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The discriminant of a second-order equation
 
 A second-order linear equation in two variables has coefficients on its three second derivatives, and the combination of the middle coefficient squared minus four times the product of the outer two is its discriminant. That number has the same form as the one from the quadratic formula, and it plays the same role.
@@ -43,3 +45,11 @@ Classify $u_{xx}+2u_{xy}+u_{yy}=0$ and solve it.
 ### Common mistake
 
 Reading the mixed coefficient as $B$ when the equation is written with $2B$. Using $B=2$ here would wrongly give $\Delta=4-1=3$, i.e. hyperbolic.
+
+## Definition
+
+A second-order linear equation in two variables has coefficients on its three second derivatives, and the combination of the middle coefficient squared minus four times the product of the outer two is its discriminant.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and applies them to Classifying a second-order PDE.

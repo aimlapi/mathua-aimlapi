@@ -2,6 +2,8 @@
 
 A triangular distribution is bounded on an interval with a single peak inside it, described by a minimum, a maximum and a mode.
 
+This lesson develops The triangular distribution in statistics. It brings together Three parameters, The mean and A worked triangle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Three parameters
 
 A triangular distribution is a continuous probability distribution supported on the closed interval \([a, b]\) with a single peak at the mode \(c\), where \(a \le c \le b\). Write \(a\) for the minimum, \(b\) for the maximum and \(c\) for the mode. Its probability density function \(f(x)\) is zero outside \([a, b]\), rises linearly from 0 at \(a\) to its peak \(2/(b-a)\) at \(c\), and falls linearly back to 0 at \(b\):
@@ -66,3 +68,11 @@ The distribution function on the left is the area of a similar triangle, \((x-a)
 ### Common mistake
 
 The mode is not the mean unless \(c=(a+b)/2\). A triangular distribution with a mode near one end is asymmetric, and its mean is pulled toward the mode.
+
+## Definition
+
+A triangular distribution is bounded on an interval with a single peak inside it, described by a minimum, a maximum and a mode.
+
+## Related concepts
+
+This lesson builds on Uniform distribution and applies them to The triangular distribution.

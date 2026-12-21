@@ -90,7 +90,7 @@ Write $\frac{43}{22}$ as a decimal.
 
 #### Solution
 
-Divide 43 by 22.  
+Divide 43 by 22.
 
 Notice that the differences of 120 and 100 repeat, so there is a repeat in the digits of the quotient; 54 will repeat endlessly. The first decimal place in the quotient, 9, is not part of the pattern. So,
 
@@ -300,7 +300,7 @@ If we want the exact circumference or area of a circle, we leave the symbol $\pi
 
 ### Properties of Circles
 
-  
+
 $$
 \begin{array}{l}
 {r\ \text{is the length of the radius.}} \\
@@ -434,3 +434,11 @@ A circle has radius $\frac{10}{33}$ inches. Approximate its (a) circumference an
 ### Common mistake
 
 \(\frac{3}{8} = 0.375\) exactly, and \(\frac{1}{3} = 0.\overline{3}\) never terminates. Rounding to 0.38 and calling it exact, or writing a few digits and stopping, misrepresents a decimal that the division leaves open.
+
+## Definition
+
+This means that we can convert a fraction to a decimal by treating it as a division problem.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and Basic division without remainder and provides the foundation for Repeating decimals from fractions, Comparing fractions decimals and percents, Mixed numbers as decimals and Fractions and percentages.

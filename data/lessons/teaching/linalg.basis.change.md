@@ -43,3 +43,7 @@ In $\mathbb R^2$ take $B=\{(1,0),(0,1)\}$ and $B'=\{(1,1),(1,-1)\}$, $v=(3,1)$.
 ### Common mistake
 
 Using $P$ in place of $P^{-1}$. Which matrix applies depends on which coordinates the columns are written in.
+
+## Related concepts
+
+This lesson builds on Basis and dimension and Linear independence and provides the foundation for The matrix of a linear transformation and Similar matrices.

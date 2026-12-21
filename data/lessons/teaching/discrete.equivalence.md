@@ -52,3 +52,7 @@ Two propositions are equivalent when they have the same truth value on every ass
 ### Common mistake
 
 Writing "not open and not saved", which is false when the file is open but unsaved.
+
+## Related concepts
+
+This lesson builds on Truth tables and Quantifiers: universal and existential and provides the foundation for Proof by contradiction, Valid argument forms and fallacies, Nested quantifiers and their negations and Tautologies, contradictions and contingencies.

@@ -45,3 +45,7 @@ A drink cools from $90^\circ$C to $60^\circ$C in 20 minutes in a $20^\circ$C roo
 ### Common mistake
 
 Fitting $T$ itself as an exponential, $T=Ae^{-kt}$, instead of the difference $T-T_s$. That forces $T\to0$ rather than $T\to T_s$, contradicting the room temperature.
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and applies them to Newton's law of cooling.

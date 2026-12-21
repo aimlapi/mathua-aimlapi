@@ -1,5 +1,6 @@
 # Pythagorean Theorem
 
+This lesson develops Pythagorean theorem in geometry. It brings together Statement, Applications and Pythagorean triples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Statement
 
@@ -129,3 +130,11 @@ A right triangle has legs 9 and 12. Find the hypotenuse.
 **Answer.** The hypotenuse is 15.
 
 **Check.** 9-12-15 is a 3-4-5 triangle scaled by 3, and 3² + 4² = 5² confirms the pattern.
+
+### Common mistake
+
+A common mistake when working with Pythagorean theorem is to skip the step "Square the hypotenuse c^2 = a^2 + b^2" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of a triangle, Square roots of perfect squares and Evaluate simple exponents and provides the foundation for Pythagorean word problems, Distance between two points, Chords and the perpendicular from the centre and The 30-60-90 triangle.

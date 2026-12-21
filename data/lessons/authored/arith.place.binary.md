@@ -44,3 +44,7 @@ Practice should be answered without a calculator first. Write the relation, subs
 ### Common mistake
 
 Reading 101 as one hundred and one. In binary its places are \(4 + 0 + 1\), so it is five.
+
+## Related concepts
+
+This lesson builds on Tens and units place value and applies them to Binary place value.

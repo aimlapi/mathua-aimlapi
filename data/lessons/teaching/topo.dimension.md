@@ -59,3 +59,11 @@ Take $n = 1$ and the cover of $[0,1]$ by $U_1 = [0, 0.6)$ and $U_2 = (0.4, 1]$.
 ### Counterexample
 
 Dimension zero does not mean discrete or countable. The Cantor set $C \subseteq [0,1]$ has covering dimension 0: for every $\varepsilon > 0$ it is covered by finitely many clopen pieces of diameter below $\varepsilon$, obtained from the stages of its construction, so every cover refines to one of order 1. Yet $C$ is uncountable and has no isolated points, so it is neither discrete nor a countable set of points.
+
+### Common mistake
+
+A common mistake when working with Lebesgue covering dimension is to skip the step "Refine to pairwise-overlapping intervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Stone-Čech compactification and applies them to Lebesgue covering dimension.

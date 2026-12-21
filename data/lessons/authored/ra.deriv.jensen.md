@@ -2,6 +2,8 @@
 
 Jensen's inequality says a convex function of an average is at most the average of the values. It is the most used consequence of convexity.
 
+This lesson develops Jensen's inequality in real analysis. It brings together The finite form, Weights and expectations and Equality cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The finite form
 
 For weights \(\lambda_i \ge 0\) summing to 1 and a convex \(f\), \(\sum \lambda_i f(x_i) \ge f\left(\sum \lambda_i x_i\right)\). Take \(f(t) = t^2\) with weights \(1/4\) on 1 and \(3/4\) on 3. The left side is 7 and the right side is 6.25.
@@ -41,3 +43,15 @@ Apply Jensen to $\varphi(x) = x^2$ with $x_1 = 1$, $x_2 = 3$, weights $1/2$ each
 ### Counterexample
 
 Convexity cannot be replaced by concavity. With $\varphi(x) = \log x$ and the same data, $\log 2 \approx 0.693$ while the average of $\log 1 = 0$ and $\log 3 \approx 1.0986$ is 0.5493, so $\varphi(\text{mean}) >$ average of $\varphi$. For a concave function the inequality reverses, and applying Jensen in the convex direction gives a false bound.
+
+## Definition
+
+Jensen's inequality says a convex function of an average is at most the average of the values.
+
+### Common mistake
+
+A common mistake when working with Jensen's inequality is to skip the step "Write the weighted sum" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convex functions and applies them to Jensen's inequality.

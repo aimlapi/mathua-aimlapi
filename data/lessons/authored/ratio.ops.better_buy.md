@@ -51,3 +51,11 @@ Which is better value: 12 items for 9.60 or 18 items for 13.50?
 ### Common mistake
 
 Larger packages are not always cheaper per unit. Comparing totals only, or assuming bulk is discounted, can pick the worse option. Divide each price by its quantity and compare the unit prices.
+
+## Definition
+
+Comparing value means computing a unit price, dividing cost by quantity, so the comparison is on a common basis.
+
+## Related concepts
+
+This lesson builds on Unit rates and Money: unit price and applies them to Compare unit prices to find the better buy.

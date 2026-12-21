@@ -39,3 +39,11 @@ Decide $\sum_{n=1}^{\infty} \frac{1}{n^2 + 1}$.
 ### Counterexample
 
 The inequality must point the right way. We have $\frac{1}{n} \ge \frac{1}{n^2}$ and $\sum 1/n^2$ converges, yet $\sum 1/n$ diverges. A series dominated by a convergent one converges; a series that dominates a convergent one is unconstrained, and this pair shows comparison cannot be used in that direction.
+
+### Common mistake
+
+A common mistake when working with Comparison and ratio tests is to skip the step "Bound the terms from above" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ratio test for series convergence and Direct comparison test for series and provides the foundation for The root test and The integral test.

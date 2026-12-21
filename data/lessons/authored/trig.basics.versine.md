@@ -41,3 +41,11 @@ Evaluate the versine at $\theta = \pi/2$ and $\pi$.
 ### Counterexample
 
 The versine is not the same as the coversine, and the two measure complementary offsets. The coversine is $1 - \sin\theta$, which vanishes at $\pi/2$ rather than at 0. In the haversine formula for great-circle distance, $1 - \cos\theta$ appears halved, and substituting $1 - \sin\theta$ would measure the wrong angle entirely.
+
+### Common mistake
+
+A common mistake when working with Versine and coversine is to skip the step "State the relation for versine and coversine" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and applies them to Versine and coversine.

@@ -334,3 +334,11 @@ Simplify: $\frac{5}{9} + \left( {- \frac{4}{9}} \right) - \frac{7}{9}.$
 ### Common mistake
 
 \(\frac{5}{8} - \frac{2}{8} = \frac{3}{8}\), not \(\frac{3}{0}\) and not \(\frac{3}{16}\): the denominator names the part and is not operated on. Adding the denominators is the same error in the other direction.
+
+## Definition
+
+How many quarters are pictured?
+
+## Related concepts
+
+This lesson builds on Add fractions with same denominator and provides the foundation for Subtract fractions with different denominators and Fraction subtraction word problems.

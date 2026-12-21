@@ -1,5 +1,6 @@
 # Right Triangle Trigonometry
 
+This lesson develops Right triangle trigonometry in trigonometry. It brings together Understanding the sides of a right triangle, SOH-CAH-TOA method and The Pythagorean identity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Understanding the sides of a right triangle
 
@@ -126,3 +127,15 @@ A right triangle has hypotenuse 13 and one leg 5. Find the angles.
 ### Counterexample
 
 The ratios require a right angle, and applying them to an oblique triangle is a category error. In a triangle with sides $3, 4, 5$ but with the angle 3-4 obtuse, the ratio $3/5$ is not the sine of the opposite angle, because the altitude falls outside the triangle; the law of cosines is needed instead. The right-triangle definitions presuppose the right angle that the unit circle generalises.
+
+## Definition
+
+Trigonometry studies the relationships between angles and sides of triangles, and the right triangle is where the basic trigonometric functions are usually introduced: sine, cosine, and tangent.
+
+### Common mistake
+
+A common mistake when working with Right triangle trigonometry is to skip the step "Name hypotenuse h, opposite y, adjacent x for theta" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and provides the foundation for Magnitude of a vector, Bearings and navigation, Angles of elevation and depression and Vector components from magnitude and direction.

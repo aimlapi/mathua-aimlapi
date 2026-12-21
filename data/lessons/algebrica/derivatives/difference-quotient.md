@@ -1,3 +1,5 @@
+This lesson develops Difference quotient in calc1. It brings together What is the difference quotient, Alternative forms and Selected references and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the difference quotient
 
 Consider a function \(y = f(x)\) defined on the interval \([a, b]\), and two real numbers \(c\) and \(c + h\) with \(h \neq 0\), both lying within the interval \([a, b]\). The difference quotient of \(f\) at the point \(c\) is defined as the ratio:
@@ -56,7 +58,7 @@ Determine \(f(c+h) = f(1+h)\):
 \[\begin{align*} f(1+h) &= 3(1+h)^2-(1+h) \\\\[0.4em] &= 3(1 + h^2 + 2h)-1-h \\\\[0.4em] &= 3 + 3h^2 + 6h-1-h \\\\[0.4em] &= 3h^2 + 5h + 2 \end{align*} \]
 
 
-Determine \(f \left(c \right) = f(1)\):  
+Determine \(f \left(c \right) = f(1)\):
 \[f(1) = 3(1)^2 - 1 = 3 - 1 = 2 \]
 
 
@@ -119,3 +121,7 @@ so the quotient differs from \(f'(x)\) by \(O(h^{2})\).
 ### Common mistake
 
 For the symmetric quotient the leading error cancels, which is why numerical differentiation often uses it. The forward quotient \((f(x+h)-f(x))/h\) keeps the \(h f''(x)/2\) term and is only first-order accurate.
+
+## Related concepts
+
+This lesson builds on Concept of a limit and provides the foundation for Epsilon-delta definition of the derivative and The derivative as a limit.

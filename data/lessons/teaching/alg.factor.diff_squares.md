@@ -13,7 +13,7 @@ $$
 . The $-bx$ and the $+bx$ cancel each other out. So this is telling us that
 
 $$
- x^2-b^2=(x-b)(x+b) 
+ x^2-b^2=(x-b)(x+b)
 $$
 
 . And so if we ever encounter a polynomial of the form $x^2-b^2$ (a "difference of squares") then we have a quick formula for factoring it. Just identify what "$b$" is, and use that in $(x-b)(x+b)$.
@@ -43,7 +43,7 @@ The Difference of Squares Formula
 If $A$ and $B$ are any algebraic expressions, then:
 
 $$
- A^2 - B^2 = (A-B)(A+B) 
+ A^2 - B^2 = (A-B)(A+B)
 $$
 
 .
@@ -97,7 +97,7 @@ $$
 . The $BA$ and the $AB$ equal each other and double up when added together. So this is telling us that
 
 $$
- A^2+2AB+B^2=(A+B)^2 
+ A^2+2AB+B^2=(A+B)^2
 $$
 
 . And so if we ever encounter a polynomial of the form $A^2+2AB+B^2$ (a "perfect square trinomial") then we have a quick formula for factoring it.
@@ -166,7 +166,7 @@ Factor $12z^3-27z$.
 The two terms of this polynomial have greatest common factor $3z$, so the first step in factoring should be to factor this out:
 
 $$
- 3z\left(4z^2-9\right) 
+ 3z\left(4z^2-9\right)
 $$
 
 . Now we have two factors. There is nothing for us to do with $3z$, but we should ask if $\left(4z^2-9\right)$ can factor further. And in fact, that is a difference of squares. So we can apply   . The full process would be:
@@ -194,7 +194,7 @@ Factor $32x^6y^2-48x^5y+18x^4$.
 The first step of factoring any polynomial is to factor out the common factor if possible. For this trinomial, the common factor is $2x^4$, so we write
 
 $$
- 32x^6y^2-48x^5y+18x^4=2x^4(16x^2y^2-24xy+9) 
+ 32x^6y^2-48x^5y+18x^4=2x^4(16x^2y^2-24xy+9)
 $$
 
 .
@@ -236,3 +236,11 @@ Factor $4x^2-25$.
 ### Common mistake
 
 Treating a sum of squares as factorable over the reals, which it is not.
+
+## Definition
+
+And when they have these patterns, there are formulas you can use to factor them, much more quickly than using the techniques from  Section  and  Section .
+
+## Related concepts
+
+This lesson builds on Factor trinomials of the form x² + bx + c and Special products: difference of squares and perfect squares and provides the foundation for Rings and fields, Sum and difference of cubes and Simplifying rational expressions.

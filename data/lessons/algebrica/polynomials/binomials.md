@@ -1,5 +1,6 @@
 # Binomials
 
+This lesson develops Multiply two binomials using FOIL in algebra. It brings together Definition, FOIL method and Notable products and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -33,49 +34,49 @@ The FOIL method applies exclusively to the multiplication of two binomials. For 
 To see a practical example of multiplying two binomials, let’s consider the expression:
 \[(x + 3)(x + 5)\]
 
-We can apply the FOIL method, which helps recall the correct order of steps when multiplying the terms of each binomial.  
+We can apply the FOIL method, which helps recall the correct order of steps when multiplying the terms of each binomial.
 
-+ First, multiply the first terms: \(x \cdot x = x^2\).  
-+ Then, multiply the outer terms: \(x \cdot 5 = 5x\).  
-+ Next, multiply the inner terms: \(3 \cdot x = 3x\).  
-+ Finally, multiply the last terms: \(3 \cdot 5 = 15\).  
++ First, multiply the first terms: \(x \cdot x = x^2\).
++ Then, multiply the outer terms: \(x \cdot 5 = 5x\).
++ Next, multiply the inner terms: \(3 \cdot x = 3x\).
++ Finally, multiply the last terms: \(3 \cdot 5 = 15\).
 
-Combining all the results, we get:  
+Combining all the results, we get:
 \[
 x^2 + 5x + 3x + 15 = x^2 + 8x + 15
 \]
 
-The final result shows that:  
+The final result shows that:
 \[
 (x + 3)(x + 5) = x^2 + 8x + 15
 \]
 
 ## Example 2
 
-Let’s now look at another example that involves the product of two binomials containing complex numbers. Consider the following expression:  
+Let’s now look at another example that involves the product of two binomials containing complex numbers. Consider the following expression:
 
 \[
 (2x - i)(x + 4i)
-\]  
+\]
 
-We can apply the FOIL method, following the same order of multiplication.  
+We can apply the FOIL method, following the same order of multiplication.
 
-+ First, multiply the first terms: \(2x \cdot x = 2x^2\).  
-+ Then, multiply the outer terms: \(2x \cdot 4i = 8xi\).  
-+ Next, multiply the inner terms: \(-i \cdot x = -xi\).  
-+ Finally, multiply the last terms: \(-i \cdot 4i = -4i^2\).  
++ First, multiply the first terms: \(2x \cdot x = 2x^2\).
++ Then, multiply the outer terms: \(2x \cdot 4i = 8xi\).
++ Next, multiply the inner terms: \(-i \cdot x = -xi\).
++ Finally, multiply the last terms: \(-i \cdot 4i = -4i^2\).
 
-Combining all results, we get:  
+Combining all results, we get:
 \[
 2x^2 + 8xi - xi - 4i^2
-\]  
+\]
 
-Now simplify by combining like terms and recalling that \(i^2 = -1\):  
+Now simplify by combining like terms and recalling that \(i^2 = -1\):
 \[
 2x^2 + 7xi - 4(-1) = 2x^2 + 7xi + 4
 \]
 
-The final result shows that:  
+The final result shows that:
 \[
 (2x - i)(x + 4i) = 2x^2 + 7xi + 4
 \]
@@ -141,7 +142,7 @@ For any natural number \( n \), the expansion of a binomial \( (a + b)^n \) is g
 (a + b)^n = \sum_{k=0}^{n} \binom{n}{k} a^{n - k}b^k
 \]
 
-Where \( \dbinom{n}{k} \) represents the binomial coefficient calculated as:  
+Where \( \dbinom{n}{k} \) represents the binomial coefficient calculated as:
   \[
   \binom{n}{k} = \frac{n!}{k!(n - k)!}
   \]
@@ -151,32 +152,32 @@ Where \( \dbinom{n}{k} \) represents the binomial coefficient calculated as:
 The sum indicates that all terms are summed for \( k \) ranging from 0 to \( n \) and \( a^{n - k}b^k \) represents the partial terms of the expansion.
 
 
-To better understand how the expansion of a binomial works through the binomial theorem, let’s expand the following expression using the formula:  
+To better understand how the expansion of a binomial works through the binomial theorem, let’s expand the following expression using the formula:
 
 \[
 (a + b)^5
-\]  
+\]
 
-According to the binomial theorem, we can write:  
+According to the binomial theorem, we can write:
 
 \[
 (a + b)^5 = \sum_{k=0}^{5} \binom{5}{k} a^{5-k} b^k
-\]  
+\]
 
-Expanding each term step by step:  
+Expanding each term step by step:
 
 \[
 \begin{aligned}
 (a + b)^5 &= \binom{5}{0}a^5b^0 + \binom{5}{1}a^4b^1 + \binom{5}{2}a^3b^2 + \binom{5}{3}a^2b^3 + \binom{5}{4}a^1b^4 + \binom{5}{5}a^0b^5 \\\\[6pt]
 &= 1 \cdot a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + 1 \cdot b^5
 \end{aligned}
-\]  
+\]
 
-Combining all the terms, we get the expanded form:  
+Combining all the terms, we get the expanded form:
 
 \[
 (a + b)^5 = a^5 + 5a^4b + 10a^3b^2 + 10a^2b^3 + 5ab^4 + b^5
-\]  
+\]
 
 This example shows how the binomial theorem provides a systematic way to expand powers of a binomial expression, where each coefficient corresponds to a term in the fifth row of Pascal’s triangle.
 
@@ -201,3 +202,7 @@ Distributivity gives $ax(cx+d)+b(cx+d)=acx^2+adx+bcx+bd$; collecting the $x$ ter
 ### Common mistake
 
 forgetting one of the two cross products, which loses the middle term.
+
+## Related concepts
+
+This lesson builds on Multiply monomial by polynomial and provides the foundation for Special products: difference of squares and perfect squares, Factor trinomials of the form x² + bx + c, Factoring four-term polynomials by grouping and Multiply complex numbers.

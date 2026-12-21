@@ -37,3 +37,11 @@ $$F = \frac{MSB}{MSW}$$
 is therefore near 1 under the null and larger when the group means differ. Under normality and the null hypothesis the ratio has an F distribution with $k-1$ and $N-k$ degrees of freedom, because it is a ratio of two independent chi-square variables each divided by its degrees of freedom.
 
 A significant F rejects the hypothesis that all means are equal. It does not say which pairs differ, so it is followed by planned contrasts or a multiple-comparison procedure. The test assumes independent observations, normal errors and equal variances; the Welch correction relaxes the last one, and the Kruskal-Wallis test replaces the normality assumption with ranks.
+
+### Common mistake
+
+A common mistake when working with One-way ANOVA is to skip the step "Avoid many pairwise t tests" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Variance and Null and alternative hypotheses and applies them to One-way ANOVA.

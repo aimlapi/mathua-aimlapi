@@ -1,5 +1,7 @@
 # Farey Sequences
 
+This lesson develops Farey sequences in number theory. It brings together Farey Fractions, The Length Formula and Mediants and Neighbours and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Farey Fractions
 
 The Farey sequence of order n lists, in increasing order, every fraction between zero and one whose denominator is at most n, written in lowest terms. The sequence begins with zero over one and ends with one over one. Consecutive fractions satisfy a determinant relation that makes the sequence useful for rational approximation.
@@ -43,3 +45,11 @@ Work in $F_5$, whose terms between $\frac13$ and $\frac23$ are $\frac13,\frac25,
 ### Common mistake
 
 Assuming consecutive terms differ by $1/(bd)$ in general rather than exactly when the determinant is 1, or inserting the mediant without checking that its denominator is at most $n$.
+
+## Definition
+
+The Farey sequence of order n lists, in increasing order, every fraction between zero and one whose denominator is at most n, written in lowest terms.
+
+## Related concepts
+
+This lesson builds on Euler's totient function and Continued fractions and applies them to Farey sequences.

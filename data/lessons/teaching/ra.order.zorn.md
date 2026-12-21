@@ -1,5 +1,7 @@
 # Zorn's Lemma
 
+This lesson develops Zorn's lemma in real analysis. It brings together Partial orders, Maximal elements and An application and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partial orders
 
 A partial order is a relation that is reflexive, antisymmetric and transitive. A chain is a subset in which every two elements are comparable, and an upper bound of a subset is an element of the ambient set that lies above every member of the subset. These three ideas are enough to state the lemma precisely.
@@ -43,3 +45,15 @@ Use Zorn to show every vector space has a basis.
 ### Counterexample
 
 The hypothesis cannot be dropped. In $P = (0,1)$ with the usual order, the chain $(0,1)$ itself has no upper bound inside $P$, and $P$ has no maximal element. In $P = \mathbb{N}$ with the usual order every chain is bounded above, but there is no maximal element either, because the chain $\mathbb{N}$ has no upper bound in $\mathbb{N}$; in both cases the failure is the missing upper bound, not the conclusion.
+
+## Definition
+
+A partial order is a relation that is reflexive, antisymmetric and transitive.
+
+### Common mistake
+
+A common mistake when working with Zorn's lemma is to skip the step "Explain the main idea of partial orders" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The completeness axiom and The extended real line and provides the foundation for The well-ordering theorem.

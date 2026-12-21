@@ -449,7 +449,7 @@ Locate 0.4 on a number line.
 
 The decimal 0.4 is equivalent to $\frac{4}{10},$ so 0.4 is located between 0 and 1. On a number line, divide the interval between 0 and 1 into 10 equal parts and place marks to separate the parts.
 
-Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.  
+Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.
 
 ### Try It 5.9
 
@@ -465,7 +465,7 @@ Locate $-0.74$ on a number line.
 
 #### Solution
 
-The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.  
+The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.
 
 ### Try It 5.11
 
@@ -751,3 +751,11 @@ Round 15.2175 to the nearest (a) thousandth (b) hundredth (c) tenth.
 ### Common mistake: comparing decimals by counting digits
 
 More digits does not mean a larger number. Zero point five is greater than zero point four nine, although the second has two decimal places and the first has one. Compare from the tenths place rightwards, and write a trailing zero if that helps align the columns.
+
+## Definition
+
+Decimals write fractions whose denominators are powers of ten, so the digits to the right of the point count tenths, hundredths and thousandths.
+
+## Related concepts
+
+This lesson builds on Hundreds place value and Basic division without remainder and provides the foundation for Making change, Comparing decimals, Adding decimals and Calculating a discount.

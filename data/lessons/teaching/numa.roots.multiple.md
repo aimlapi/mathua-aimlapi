@@ -2,6 +2,8 @@
 
 **Multiple root:** a root at which the function and some of its derivatives vanish, at which ordinary Newton iteration slows to linear convergence.
 
+This lesson develops Multiple roots and modified Newton in numerical analysis. It brings together Counting the multiplicity, Why Newton slows down and The modified iteration and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting the multiplicity
 
 A root has multiplicity m when the function and its first m minus one derivatives all vanish there while the m-th derivative does not. A simple root has multiplicity one, a double root two. Near a multiple root the graph is tangent to the axis, and the flatness changes how every method behaves.
@@ -36,3 +38,7 @@ Solve $(x-1)^2=0$ by Newton from $x_0=2$.
 ### Common mistake
 
 Expecting quadratic convergence and stopping when the step size looks small; near a multiple root the step is small while the error is still large.
+
+## Related concepts
+
+This lesson builds on Newton's method and applies them to Multiple roots and modified Newton.

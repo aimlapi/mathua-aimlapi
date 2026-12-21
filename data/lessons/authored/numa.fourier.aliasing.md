@@ -2,6 +2,8 @@
 
 Aliasing occurs when a signal is sampled too slowly. High frequencies then appear as lower frequencies in the sampled data.
 
+This lesson develops Aliasing in numerical analysis. It brings together The Nyquist limit, Folding frequencies and Preventing aliasing and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Nyquist limit
 
 The Nyquist frequency is half the sampling rate. Frequencies above it cannot be represented unambiguously.
@@ -47,3 +49,11 @@ Sampling multiplies the spectrum by a comb of period $f_s$, so the spectrum is r
 ### Common mistake
 
 raising the sample rate after the data are taken; aliasing is irreversible once the samples exist.
+
+## Definition
+
+Aliasing occurs when a signal is sampled too slowly.
+
+## Related concepts
+
+This lesson builds on The fast Fourier transform and applies them to Aliasing.

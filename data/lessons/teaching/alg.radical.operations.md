@@ -2,6 +2,8 @@
 
 **Like radicals:** radical terms with the same number under the root; their whole-number coefficients combine exactly as like terms combine in a polynomial.
 
+This lesson develops Operations with radicals in algebra. It brings together Adding and subtracting like radicals, Simplifying before combining and Multiplying and dividing and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Adding and subtracting like radicals
 
 Radical terms behave like algebraic terms with the radical playing the part of the variable. Two terms with the same radical are like terms, so their coefficients add or subtract and the radical is carried along unchanged. Terms with different radicals cannot be combined, just as unlike variables cannot, and the sum is left as written. Recognizing the like radical, often after simplifying each term, is the whole task.
@@ -39,3 +41,7 @@ Simplify $3\sqrt2+5\sqrt2-\sqrt8$.
 ### Common mistake
 
 Writing $\sqrt2+\sqrt3=\sqrt5$. Radicals add only when the radicands match; $1.4142+1.7321=3.1463$, not 2.2361.
+
+## Related concepts
+
+This lesson builds on Rational exponents and applies them to Operations with radicals.

@@ -37,3 +37,15 @@ For $z = \frac{2 + i}{1 - i}$, find $\operatorname{Re} z$ and $\operatorname{Im}
 ## Derivation
 
 The formulas $\operatorname{Re} z = \frac{z + \bar z}{2}$ and $\operatorname{Im} z = \frac{z - \bar z}{2i}$ express the parts through the conjugation automorphism, and they are the projections onto the eigenspaces of $\sigma$ for eigenvalues $+1$ and $-1$. In coordinates, if $z = a + bi$ then $\bar z = a - bi$, so adding isolates $2a$ and subtracting isolates $2bi$; the imaginary part is the real coefficient $b$, not the term $bi$.
+
+## Definition
+
+Every complex number is written \(z = a + bi\) with real \(a\) and \(b\), and the two coordinates are read off separately: \(a\) is the **real part** and \(b\) the **imaginary part**.
+
+### Common mistake
+
+A common mistake when working with Real and imaginary parts is to skip the step "Read the real and imaginary parts separately" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Imaginary unit i and complex numbers and applies them to Real and imaginary parts.

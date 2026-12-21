@@ -43,3 +43,11 @@ Because the constraint only needs to bind where the critic is steepest, sampling
 ### Common mistake
 
 Applying the penalty at the real and generated samples only. The interpolates are where the critic transitions between them, and a critic that satisfies the constraint at the endpoints can still have a large gradient between them.
+
+## Definition
+
+In constrained optimisation the penalty is a soft way to enforce a Lipschitz condition on a learned map.
+
+## Related concepts
+
+This lesson builds on Sharpness-aware minimization and Augmented Lagrangian and applies them to Gradient penalties.

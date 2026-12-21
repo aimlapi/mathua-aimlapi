@@ -2,6 +2,8 @@
 
 The theta function is a sum of q^{n^2}, so its coefficients count representations by squares.
 
+This lesson develops The theta function in complex numbers. It brings together Series, Coefficients and Modularity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Series
 
 \(\theta_{3}(q)=\sum_{n\in\mathbb{Z}}q^{n^{2}}=1+2q+2q^{4}+2q^{9}+\cdots\).
@@ -47,3 +49,11 @@ Evaluate $\vartheta_3(i)$ from the series and verify the fixed-point consequence
 ### Common mistake
 
 Treating $q = e^{2\pi i\tau}$. The theta nome is $q = e^{\pi i\tau}$, and the missing factor of 2 changes every coefficient and destroys the modular weight.
+
+## Definition
+
+The theta function is a sum of q^{n^2}, so its coefficients count representations by squares.
+
+## Related concepts
+
+This lesson builds on Zeta at even integers and applies them to The theta function.

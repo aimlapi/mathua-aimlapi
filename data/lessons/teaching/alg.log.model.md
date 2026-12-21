@@ -35,3 +35,7 @@ The difference $y(2x)-y(x)=b\ln2$ is independent of $x$, which is the signature 
 ### Common mistake
 
 applying a linear model to untransformed $x$ and reporting a straight line for curved data.
+
+## Related concepts
+
+This lesson builds on Properties of logarithms and applies them to Solving logarithmic models.

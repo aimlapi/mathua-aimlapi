@@ -2,6 +2,8 @@
 
 Logarithms turn products into sums, quotients into differences and powers into factors. These three rules are the reason logarithms simplify exponential equations.
 
+This lesson develops The laws of logarithms in precalculus. It brings together Product and quotient, Power rule and Validity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Product and quotient
 
 The log of a product is the sum of the logs and the log of a quotient is the difference, both in the same base.
@@ -47,3 +49,11 @@ Simplify $\log_2 48-\log_2 3$ and expand $\ln\dfrac{e^3x^2}{y}$.
 ### Common mistake
 
 Writing $\log_b(x+y)=\log_b x+\log_b y$. Taking $b=10$, $x=y=1$ gives $\log 2\approx0.301$ on the left and $0+0=0$ on the right. The product rule applies to products only.
+
+## Definition
+
+These three rules are the reason logarithms simplify exponential equations.
+
+## Related concepts
+
+This lesson builds on Evaluating logarithms and applies them to The laws of logarithms.

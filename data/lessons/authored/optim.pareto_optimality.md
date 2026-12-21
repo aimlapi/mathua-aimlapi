@@ -2,6 +2,8 @@
 
 A Pareto optimality test asks whether any feasible direction improves every objective at once. If none does, the point is locally optimal.
 
+This lesson develops Pareto optimality tests in optimization. It brings together Sufficient conditions, Convex fronts and Testing a candidate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sufficient conditions
 
 For convex objectives over a convex set, a point supported by a weighted sum is globally Pareto optimal. Convexity is what upgrades a local condition to a global one.
@@ -39,3 +41,11 @@ A feasible point is Pareto optimal exactly when no feasible direction has a stri
 ### Common mistake
 
 Testing only coordinate directions. A point can be best along each axis and still be improved along a diagonal, so the test needs all feasible directions.
+
+## Definition
+
+If none does, the point is locally optimal.
+
+## Related concepts
+
+This lesson builds on The Pareto front and applies them to Pareto optimality tests.

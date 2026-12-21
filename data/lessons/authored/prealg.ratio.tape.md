@@ -37,3 +37,15 @@ Two lengths are in the ratio 3 : 4 and the longer is 28 cm. Use a tape diagram.
 ### Common mistake
 
 The blocks must all be the same length, and the ratio numbers count blocks, not centimetres. Drawing 3 cm and 4 cm blocks represents the ratio only when the unit happens to be 1 cm. Scale from the known total or known part to find one block, then multiply.
+
+## Definition
+
+A tape diagram represents a ratio with equal-length blocks, one block per part, so the visual shares match the ratio numbers.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on What is a ratio and applies them to Tape diagrams for ratios.

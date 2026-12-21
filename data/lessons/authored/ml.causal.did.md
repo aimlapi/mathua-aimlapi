@@ -2,6 +2,8 @@
 
 Difference in differences compares the change in a treated group with the change in an untreated group. The common trend assumption supplies the counterfactual change.
 
+This lesson develops Difference in differences in machine learning. It brings together The estimator, The table and The assumption and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The estimator
 
 The estimate is the treated change minus the control change. Each change is a post-period mean minus a pre-period mean.
@@ -43,3 +45,11 @@ The first difference removes any time-invariant group effect, since it is subtra
 ### Common mistake
 
 comparing post-period means only; the groups may differ for reasons unrelated to treatment, which is exactly what the differencing removes.
+
+## Definition
+
+The estimate is the treated change minus the control change.
+
+## Related concepts
+
+This lesson builds on Confounding and applies them to Difference in differences.

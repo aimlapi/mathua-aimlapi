@@ -58,3 +58,15 @@ The ratio of circumference to diameter is the same for every circle, and that co
 ## Worked example
 
 Find the circumference of a circle of radius 7 cm. **Step 1.** C = 2π(7). **Step 2.** That is 14π. **Step 3.** Numerically 43.98 cm. **Answer.** 14π ≈ 43.98 cm. **Check.** The diameter is 14, and π × 14 = 43.98, matching.
+
+## Definition
+
+The **circumference** is the perimeter of a circle, the distance around it.
+
+### Common mistake
+
+A common mistake when working with Circumference of a circle is to skip the step "Divide any circumference by its diameter to get pi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Parts of a circle: radius, diameter, chord and Multiply decimals and provides the foundation for Area of a circle, Curved surface areas and Arc measure and arc length.

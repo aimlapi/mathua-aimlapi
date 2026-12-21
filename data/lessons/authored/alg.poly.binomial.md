@@ -41,3 +41,11 @@ Expanding the product and collecting equal powers gives the coefficients $\binom
 ### Common mistake
 
 writing $(x+a)^2=x^2+a^2$ and dropping the cross term.
+
+## Definition
+
+There are \(n+1\) terms, and the coefficients are symmetric because \(\binom{n}{k}=\binom{n}{n-k}\).
+
+## Related concepts
+
+This lesson builds on Special products: difference of squares and perfect squares and applies them to The binomial theorem.

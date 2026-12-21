@@ -42,3 +42,11 @@ Find the gap at 1 and at 1000.
 ### Common mistake
 
 Assuming the absolute spacing is uniform across the real line; it doubles at every power of two.
+
+## Definition
+
+Understanding that error is the first step in trusting a numerical result.
+
+## Related concepts
+
+This lesson builds on Floating-point roundoff and machine epsilon and applies them to Floating-point representation error.

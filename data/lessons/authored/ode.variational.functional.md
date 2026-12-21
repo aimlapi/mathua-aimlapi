@@ -45,3 +45,11 @@ Compare $y=x$ with the stationary function for $J[y]=\int_0^1(y^2+y'^2)dx$, $y(0
 ### Common mistake
 
 Assuming the straight line is always the minimiser. It is optimal only when $L$ does not depend on $y$; here the $y^2$ term pulls the graph upward.
+
+## Definition
+
+A functional assigns a number to a whole curve, and a variation is a one-parameter family of curves through a candidate.
+
+## Related concepts
+
+This lesson builds on Boundary value problems and Green's functions and provides the foundation for The variational Euler-Lagrange equation.

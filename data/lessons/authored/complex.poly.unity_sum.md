@@ -2,6 +2,8 @@
 
 The n-th roots of unity sum to zero, and so does any power sum whose exponent is not a multiple of n.
 
+This lesson develops Sums of roots of unity in complex numbers. It brings together The roots, Power sums and Geometric proof and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The roots
 
 The roots are \(\zeta^{k}\) for \(\zeta=e^{2\pi i/n}\) and \(k=0,\ldots,n-1\), and they form a regular polygon.
@@ -47,3 +49,11 @@ Show that $1 + \zeta + \zeta^2 + \zeta^3 + \zeta^4 = 0$ for $\zeta = e^{2\pi i/5
 ### Common mistake
 
 Assuming the sum vanishes for $n = 1$. There the single root is 1 and the sum is 1; the geometric-series proof divides by $\zeta - 1$, which is zero exactly in that case.
+
+## Definition
+
+The n-th roots of unity sum to zero, and so does any power sum whose exponent is not a multiple of n.
+
+## Related concepts
+
+This lesson builds on Roots of unity and applies them to Sums of roots of unity.

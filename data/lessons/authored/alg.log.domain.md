@@ -47,3 +47,11 @@ The logarithm is defined only on $(0,\infty)$ because $b^x$ has range $(0,\infty
 ### Common mistake
 
 including the endpoint where the argument is zero, which makes the logarithm tend to $-\infty$.
+
+## Definition
+
+A logarithm is defined only for positive arguments.
+
+## Related concepts
+
+This lesson builds on What is a logarithm and Determining the domain of a function and applies them to Domain of logarithmic functions.

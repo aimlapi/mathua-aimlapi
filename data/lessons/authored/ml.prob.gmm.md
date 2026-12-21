@@ -41,3 +41,11 @@ The E-step computes the posterior over the latent component labels, which is a l
 ### Common mistake
 
 using hard assignments and calling it EM; the soft responsibilities are what make the likelihood increase monotonically.
+
+## Definition
+
+The responsibility of a component is its posterior probability given a point.
+
+## Related concepts
+
+This lesson builds on k-means clustering and applies them to Gaussian mixture models.

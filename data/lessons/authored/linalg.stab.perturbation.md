@@ -2,6 +2,8 @@
 
 Perturbation theory describes how eigenvalues and eigenvectors move when a matrix is perturbed. Eigenvalues are stable for normal matrices and can be far more sensitive otherwise.
 
+This lesson develops Perturbation theory in linear algebra. It brings together Eigenvalues, Eigenvectors and Pseudospectra and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Eigenvalues
 
 A perturbation of norm delta moves each eigenvalue by at most delta when the matrix is normal. For non-normal matrices the bound involves the condition of the eigenvector basis.
@@ -43,3 +45,11 @@ $A=\begin{pmatrix}1&0\\0&2\end{pmatrix}$ and $\delta A=\begin{pmatrix}0&\varepsi
 ### Common mistake
 
 Applying the $\kappa(V)$ bound to a defective matrix where $V$ is ill-conditioned and the true shift is like $\varepsilon^{1/m}$ for a Jordan block of size $m$.
+
+## Definition
+
+Perturbation theory describes how eigenvalues and eigenvectors move when a matrix is perturbed.
+
+## Related concepts
+
+This lesson builds on Conditioning of errors and applies them to Perturbation theory.

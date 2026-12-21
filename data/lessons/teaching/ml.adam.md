@@ -45,3 +45,7 @@ Both recursions start at zero, so after $k$ steps $m_k=(1-\beta_1^k)$ times the 
 ### Common mistake
 
 using Adam with a large $\eta$ and no warm-up; the first steps are still larger than the asymptote when the gradient varies, and the bias correction only fixes the constant case exactly.
+
+## Related concepts
+
+This lesson builds on Momentum and Adam optimization and provides the foundation for AdamW optimization and Bayesian neural networks.

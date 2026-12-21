@@ -37,3 +37,11 @@ Solve 3(x + 4) = 27.
 ### Common mistake
 
 The factor multiplies every term, not only the first. Writing 3(x + 4) = 3x + 4 leaves the 4 unmultiplied and gives x = 23/3 instead of 5. Count the terms inside and multiply each one.
+
+## Definition
+
+Equations with parentheses are solved by distributing the factor across every term inside, then combining like terms.
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and Distributive property and applies them to Equations that need distributing first.

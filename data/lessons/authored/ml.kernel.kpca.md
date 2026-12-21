@@ -2,6 +2,8 @@
 
 Kernel principal components perform principal component analysis in a feature space without computing its coordinates. The eigenvectors of the centred Gram matrix supply the projections.
 
+This lesson develops Kernel principal components in machine learning. It brings together Centring, The eigenproblem and Projection and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Centring
 
 The Gram matrix is centred by subtracting row means, column means and the grand mean. Without centring the components do not have zero mean in feature space.
@@ -41,3 +43,11 @@ In feature space PCA requires the eigenvectors of the covariance $\frac1n\sum_i\
 ### Common mistake
 
 forgetting to centre the Gram matrix; the first component then captures the mean of the features rather than the leading variance.
+
+## Definition
+
+The Gram matrix is centred by subtracting row means, column means and the grand mean.
+
+## Related concepts
+
+This lesson builds on Variance explained by a component and applies them to Kernel principal components.

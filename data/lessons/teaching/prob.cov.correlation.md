@@ -2,6 +2,8 @@
 
 **Correlation:** the covariance rescaled by the two standard deviations, $\rho = Cov(X, Y)/(\sigma_X \sigma_Y)$, which lies between minus one and one.
 
+This lesson develops Correlation in probability theory. It brings together Standardising the covariance, Worked: from covariance and scales and Interpreting the sign and size and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Standardising the covariance
 
 Covariance carries the units of the two variables, so its size depends on the scales and is hard to interpret. Dividing by the product of the standard deviations removes the units and confines the result to the interval from minus one to one. Correlation is the scale-free version of the same linear association.
@@ -39,3 +41,7 @@ For the first die $X$ and the two-dice sum $Y=X+Z$, compute $\rho$.
 ### Common mistake
 
 reading a high correlation as a causal relation, or as a statement about the size of $Y$ rather than its linear association with $X$.
+
+## Related concepts
+
+This lesson builds on Covariance and applies them to Correlation.

@@ -45,3 +45,11 @@ Test $F = (p\vee q)\wedge(\neg p\vee r)\wedge(\neg q\vee\neg r)$.
 ### Common mistake
 
 Confusing satisfiable with valid. The tautology $p\vee\neg p$ is valid and satisfiable, while $p\wedge\neg p$ is neither; a formula with no satisfying assignment is unsatisfiable, which is a stronger failure than merely being false somewhere.
+
+## Definition
+
+The classes are exhaustive and exclusive: a formula cannot be both satisfied by every row and by none, so classifying it is a matter of counting the satisfied rows.
+
+## Related concepts
+
+This lesson builds on Truth tables and Logical equivalence, De Morgan and normal forms and applies them to Tautologies, contradictions and contingencies.

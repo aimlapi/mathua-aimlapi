@@ -2,6 +2,8 @@
 
 Skewness describes an asymmetry in a distribution. A right-skewed distribution has a longer right tail, while a left-skewed distribution has a longer left tail.
 
+This lesson develops Skewness and distribution shape in statistics. It brings together Symmetry and tails, Mean and median under skew and Reading shape from a graph and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Symmetry and tails
 
 A symmetric distribution has tails of similar length. A right-skewed distribution has a few unusually large values that stretch the right tail. Income and house prices are often right-skewed.
@@ -45,3 +47,11 @@ Dividing by \(\sigma^3\) makes it unitless and invariant under changes of scale 
 ### Common mistake
 
 Skewness is not the same as the presence of outliers. A few extreme values can produce a large skewness in a small sample, and trimming or transforming the data changes the statistic. Report the measure used and the sample size, because the sample skewness is itself a noisy estimate.
+
+## Definition
+
+Skewness describes an asymmetry in a distribution.
+
+## Related concepts
+
+This lesson builds on Calculate the mean, Find the median and Standard deviation and applies them to Skewness and distribution shape.

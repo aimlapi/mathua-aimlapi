@@ -1,5 +1,7 @@
 # Hemispheres
 
+This lesson develops Hemispheres in geometry. It brings together Volume, Curved surface and Total surface and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Volume
 
 A hemisphere is half a sphere. Its volume is half of four thirds pi r cubed, which simplifies to two thirds pi r cubed.
@@ -33,3 +35,19 @@ Half the sphere's volume and half its curved surface give the first two quantiti
 ## Worked example
 
 Find the total surface area of a hemisphere of radius 5. **Step 1.** Curved 2π·25 = 50π. **Step 2.** Base 25π. **Step 3.** Total 75π. **Answer.** 75π square units. **Check.** Half the sphere's surface is 50π, and adding the disc gives 75π.
+
+## Definition
+
+A hemisphere is half a sphere.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Hemispheres is to skip the step "Identify the given information for volume" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Spheres and applies them to Hemispheres.

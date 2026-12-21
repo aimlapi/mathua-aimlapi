@@ -41,3 +41,15 @@ Take $M = T^2$, $n = 2$.
 ### Counterexample
 
 Take $M = \mathbb{R}^n$, which is an orientable $n$-manifold but not closed. Then $H_0(\mathbb{R}^n) = \mathbb{Z}$ while $H^n(\mathbb{R}^n) = 0$ for $n \ge 1$, so duality fails. Compactness is essential: the fundamental class exists only when the manifold is compact, and for non-compact manifolds the correct statement uses compactly supported cohomology, $H_k \cong H^{n-k}_c$.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Poincare duality is to skip the step "State the relation behind poincare duality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cohomology and Orientability of manifolds and applies them to Poincare duality.

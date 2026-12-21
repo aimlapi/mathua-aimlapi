@@ -1,5 +1,7 @@
 # The volume of a prism
 
+This lesson develops The volume of a prism in geometry. It brings together Base area times height, Any base shape and Composite solids and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Base area times height
 
 A prism has two congruent parallel bases and every cross-section parallel to them is the same region, so its volume is the base area times the height:
@@ -33,3 +35,19 @@ A prism is a stack of congruent cross-sections, so its volume is the base area m
 ## Worked example
 
 Find the volume of a triangular prism with base area 12 and height 9. **Step 1.** V = 12·9. **Step 2.** That is 108. **Step 3.** Units are cubic. **Answer.** 108 cubic units. **Check.** Nine layers of 12 unit cubes each give 108.
+
+## Definition
+
+A prism has two congruent parallel bases and every cross-section parallel to them is the same region, so its volume is the base area times the height:.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The volume of a prism is to skip the step "State the formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of rectangles and parallelograms and provides the foundation for Volumes of similar solids, Cylinders, Cross sections of solids and Euler formula for polyhedra.

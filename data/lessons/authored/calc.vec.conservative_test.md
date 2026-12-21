@@ -1,5 +1,7 @@
 # Testing a field for a potential
 
+This lesson develops Testing a field for a potential in calc3. It brings together The cross-partial test, Finding the potential and When the test is not enough and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cross-partial test
 
 A field is conservative exactly when it is the gradient of a function, and on a simply connected region that happens exactly when
@@ -45,3 +47,11 @@ Let $F=(2xy,\;x^2,\;0)$ on $\mathbb{R}^3$.
 ### Common mistake
 
 Applying the test on a domain that is not simply connected. On $\mathbb{R}^2\setminus\{0\}$ the field $F=(-y,x)/(x^2+y^2)$ has zero curl but $\oint_{|z|=1}F\cdot dr=2\pi$, so no global potential exists.
+
+## Definition
+
+A field is conservative exactly when it is the gradient of a function, and on a simply connected region that happens exactly when.
+
+## Related concepts
+
+This lesson builds on The curl of a planar field and Line integrals and provides the foundation for Evaluating a potential and Vector potentials.

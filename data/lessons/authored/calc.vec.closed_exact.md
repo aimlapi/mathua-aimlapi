@@ -45,3 +45,11 @@ On $\mathbb{R}^2 \setminus \{0\}$ take $\omega = \dfrac{x\, dy - y\, dx}{x^2 + y
 ### Common mistake
 
 Concluding "closed hence exact" without checking the domain. The punctured plane is not simply connected, and that failure is exactly what the $2\pi$ detects.
+
+## Definition
+
+A form is closed when its exterior derivative is zero.
+
+## Related concepts
+
+This lesson builds on The exterior derivative and provides the foundation for The de Rham cohomology.

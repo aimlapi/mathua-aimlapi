@@ -37,3 +37,11 @@ For fixed centroids the optimal assignment is independently per point, so choosi
 ### Common mistake
 
 reporting the k-means objective without restarts; a single run can land in a bad local minimum, which is why k-means++ and multiple restarts are used.
+
+## Definition
+
+**k-means:** Choose $k$ centres, assign each point to the nearest centre, move each centre to the mean of its points, and repeat until the assignments stop changing.
+
+## Related concepts
+
+This lesson builds on Nearest-neighbour distance and Calculate the mean and provides the foundation for Expectation-maximization, DBSCAN, Hierarchical clustering and Spectral clustering.

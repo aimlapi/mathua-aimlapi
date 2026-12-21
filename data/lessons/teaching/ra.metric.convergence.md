@@ -39,3 +39,11 @@ Show $x_n = (1/n, 1/n^2)$ converges in $\mathbb{R}^2$ with the Euclidean metric.
 ### Counterexample
 
 Uniqueness uses the positive-definiteness axiom. With a pseudometric, where $d(x,y) = 0$ is allowed for distinct points, limits stop being unique: on $\mathbb{R}$ define $d(x,y) = 0$ always. Then every sequence converges to every point, since all distances are zero, and the proof above collapses at $r = 0$.
+
+### Common mistake
+
+A common mistake when working with Convergence in metric spaces is to skip the step "Compare distances to the candidate limit" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and applies them to Convergence in metric spaces.

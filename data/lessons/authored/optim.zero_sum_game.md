@@ -50,3 +50,11 @@ The row player's problem is \(\max v\) subject to \(v \le \sum_i p_i A_{ij}\) fo
 ### Common mistake
 
 Looking for a pure-strategy equilibrium. Many zero-sum games, including this one, have none: row 1 beats column 1, column 2 beats row 1, row 2 beats column 2, column 1 beats row 2. Randomising is what produces a stable value.
+
+## Definition
+
+In a zero-sum game one player's gain is the other's loss.
+
+## Related concepts
+
+This lesson builds on Saddle points and The dual linear program and applies them to Zero-sum games.

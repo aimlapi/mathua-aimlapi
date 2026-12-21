@@ -2,6 +2,8 @@
 
 A matrix power multiplies a matrix by itself repeatedly. Powers reveal nilpotence, idempotence and the long-run behaviour of a linear process.
 
+This lesson develops Matrix powers in linear algebra. It brings together Multiplying a matrix by itself, The trace of a power and Higher powers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Multiplying a matrix by itself
 
 The square of a matrix is the product of the matrix with itself. The entry in row i and column j is the dot product of row i with column j. Matrix multiplication is not commutative, so the order of the factors matters.
@@ -41,3 +43,11 @@ Find $A^n$ for $A=\begin{pmatrix}2&1\\0&3\end{pmatrix}$.
 ### Common mistake
 
 Raising entries to powers instead of the matrix: $\begin{pmatrix}2^n&1\\0&3^n\end{pmatrix}$ is wrong, because the coupling term feeds from 2 into 3.
+
+## Definition
+
+The square of a matrix is the product of the matrix with itself.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and provides the foundation for Nilpotent matrices and Idempotent matrices.

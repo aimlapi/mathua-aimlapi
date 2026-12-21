@@ -46,3 +46,11 @@ Factor out $x^n$: $p(x)=x^n(a_n+a_{n-1}/x+\cdots+a_0/x^n)$, and the bracket tend
 ### Common mistake
 
 deciding end behaviour from the constant term or from a factor rather than the leading term.
+
+## Definition
+
+The other terms change the shape near the origin, but they cannot compete with the highest power once \(x\) is large in either direction.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree and provides the foundation for Turning points of a polynomial and Sketching polynomial graphs.

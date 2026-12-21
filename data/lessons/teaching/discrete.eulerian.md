@@ -53,3 +53,7 @@ Decide whether the Königsberg multigraph and $K_5$ are Eulerian.
 ### Common mistake
 
 Confusing an Eulerian circuit with a Hamiltonian cycle: $K_5$ has both, but the Petersen graph has neither, and a graph with all even degrees may have no Hamiltonian cycle at all. A second mistake is forgetting connectivity: two disjoint cycles have all degrees even but no single circuit covering both.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and Trees and spanning trees and provides the foundation for Graph coloring and chromatic number and Hamiltonian cycles.

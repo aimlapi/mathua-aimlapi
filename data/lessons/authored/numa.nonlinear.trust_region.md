@@ -41,3 +41,11 @@ When $\rho$ is close to 1 the model predicts the true decrease accurately, so th
 ### Common mistake
 
 shrinking the radius whenever the step fails to reduce $f$; a failed step with a good model indicates a bad radius, but the decision needs the ratio, not the sign of the change.
+
+## Definition
+
+The agreement ratio is the actual reduction divided by the predicted reduction.
+
+## Related concepts
+
+This lesson builds on Line search and applies them to Trust-region methods.

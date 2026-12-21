@@ -2,6 +2,8 @@
 
 A discrete valuation ring is a local principal ideal domain with a valuation taking integer values. It has exactly one nonzero prime ideal.
 
+This lesson develops Discrete valuation rings in abstract algebra. It brings together Valuation, Ideals and Residue field and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Valuation
 
 The valuation sends a uniformiser to one and measures the order of vanishing.
@@ -45,3 +47,15 @@ Describe the DVR $\mathbb{Z}_{(p)}$.
 ### Counterexample
 
 A principal maximal ideal alone does not make a DVR without the domain condition. In $k[x,y]/(x^2, xy)$ the maximal ideal $(x,y)$ is not principal, so the example does not apply; a sharper counterexample is $k[x]/(x^2)$, which is local with principal maximal ideal $(x)$ but has nilpotents, so it is not a domain and has no fraction field. The DVR description needs both Noetherian and domain.
+
+## Definition
+
+A discrete valuation ring is a local principal ideal domain with a valuation taking integer values.
+
+### Common mistake
+
+A common mistake when working with Discrete valuation rings is to skip the step "Pick a uniformiser" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Valuation rings and applies them to Discrete valuation rings.

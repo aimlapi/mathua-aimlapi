@@ -2,6 +2,8 @@
 
 The Dirichlet distribution lives on the simplex of positive weights summing to one. It is the conjugate prior for categorical probabilities.
 
+This lesson develops The Dirichlet distribution in probability theory. It brings together Density, Moments and Aggregation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density
 
 With parameters \(\alpha_i>0\), the density is proportional to the product of the coordinates raised to \(\alpha_i-1\).
@@ -74,3 +76,11 @@ to the variance of the whole. They are constrained to sum to 1, which forces a
 negative covariance between any two coordinates:
 \(\operatorname{Cov}(X_i,X_j)=-\alpha_i\alpha_j/(\alpha_0^2(\alpha_0+1))\).
 Treating the components as separate Beta variables ignores that constraint.
+
+## Definition
+
+It is the conjugate prior for categorical probabilities.
+
+## Related concepts
+
+This lesson builds on The multivariate normal and applies them to The Dirichlet distribution.

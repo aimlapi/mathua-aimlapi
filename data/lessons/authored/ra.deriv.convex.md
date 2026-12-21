@@ -2,6 +2,8 @@
 
 A convex function lies below every chord joining two of its points. The condition is local in form yet global in consequence.
 
+This lesson develops Convex functions in real analysis. It brings together The chord condition, Derivatives and monotonicity and Jensen's inequality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The chord condition
 
 For \(x < y\) and \(0 < \lambda < 1\), convexity says \(f(\lambda x + (1-\lambda)y) \le \lambda f(x) + (1-\lambda) f(y)\). For \(f(t) = t^2\) with \(x = 0\) and \(y = 2\) at the midpoint, the left side is 1 and the right side is 2. The parabola sits under its chord.
@@ -41,3 +43,15 @@ Check convexity of $f(x) = x^2 - 2x$ and locate its minimum.
 ### Counterexample
 
 Positive slope is not convexity. The function $f(x) = x^3$ is increasing on $\mathbb{R}$ yet $f''(x) = 6x$ is negative for $x < 0$, and it fails the convexity inequality there: with $x = -1$ and $y = 1$ the midpoint value $f(0) = 0$ is above the chord midpoint 0, so that case is inconclusive, but with $x = -1$ and $y = 0$ the midpoint $f(-1/2) = -1/8$ against the chord value $-1/2$ shows the failure, since $-1/8 > -1/2$.
+
+## Definition
+
+The condition is local in form yet global in consequence.
+
+### Common mistake
+
+A common mistake when working with Convex functions is to skip the step "Write the chord between two points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The mean value theorem and provides the foundation for Jensen's inequality.

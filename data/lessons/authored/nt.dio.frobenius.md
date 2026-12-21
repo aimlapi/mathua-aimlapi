@@ -37,3 +37,11 @@ With $a=3$, $b=5$: the bound is $15-3-5=7$, and indeed 7 is not a sum of 3s and 
 ### Common mistake
 
 Using $ab-1$ or $ab$ as the bound. The correct largest gap is $ab-a-b$, which is smaller; for $(3,5)$ it is 7, not 14.
+
+## Definition
+
+For two coprime coins there is a closed formula.
+
+## Related concepts
+
+This lesson builds on Bézout's identity and applies them to The Frobenius coin problem.

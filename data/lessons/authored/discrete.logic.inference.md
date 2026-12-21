@@ -45,3 +45,11 @@ Given "if it rained, the pitch is wet" and "it rained", derive the pitch is wet.
 ### Common mistake
 
 Affirming the consequent. From $p\to q$ and $q$ one may not infer $p$: the pitch being wet is also consistent with a sprinkler, so $p$ is not entailed.
+
+## Definition
+
+An argument is a list of premises and a conclusion, and it is **valid** when every assignment that makes the premises true also makes the conclusion true.
+
+## Related concepts
+
+This lesson builds on Logical equivalence, De Morgan and normal forms and provides the foundation for Resolution.

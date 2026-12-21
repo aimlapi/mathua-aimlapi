@@ -1,3 +1,5 @@
+This lesson develops Uniform distribution in statistics. It brings together Definition of the uniform distribution, Key features and Mean of the uniform distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition of the uniform distribution
 
 The uniform distribution is one of the simplest continuous distributions to describe. It models a random variable that can take any value within a specified [interval](<../intervals/>), assigning the same probability to all subintervals of equal length. In other words, the possible outcomes are spread evenly across the interval, with no region being more likely than another.
@@ -196,3 +198,7 @@ The uniform distribution is the \(\mathrm{Beta}(1,1)\) case, and it is the maxim
 ### Common mistake
 
 The density is not a probability. For a uniform variable on \([0,10]\) the density is 0.1, which is not the probability of any value; only an interval has a probability, equal to its length times the density.
+
+## Related concepts
+
+This lesson builds on Continuous random variables and provides the foundation for The triangular distribution.

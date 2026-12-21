@@ -41,3 +41,7 @@ The master theorem is a shortcut for exactly this comparison. The critical expon
 ### Common mistake
 
 Adding the level costs and forgetting the leaves gives \(n(2^k - 1)\), which is \(\Theta(n^2)\) here but \(\Theta(n)\) when the leaf term is smaller. The leaves are not a rounding error; in the leaf-dominated case they are the answer.
+
+## Related concepts
+
+This lesson builds on Cost models and asymptotic notation, The master theorem and Recurrence relations and provides the foundation for The comparison-sorting lower bound, Merge sort: merging, stability and recurrence and Balanced search trees.

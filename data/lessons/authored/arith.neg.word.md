@@ -33,3 +33,11 @@ A freezer is at \(-8\) degrees and warms by 11 degrees. The new temperature is \
 ### Common mistake
 
 Dropping the sign when the number is written in words, so a fall of 6 becomes a rise of 6.
+
+## Definition
+
+A rise, an increase or a gain is positive.
+
+## Related concepts
+
+This lesson builds on Add and subtract negative numbers and applies them to Integer word problems.

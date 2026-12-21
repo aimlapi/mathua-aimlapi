@@ -782,3 +782,11 @@ Find the perimeter of each figure. All lengths are in inches.
 ### Try It 1.50
 
 Find the perimeter of each figure. All lengths are in inches.
+
+## Definition
+
+Carrying is what keeps place value honest when a column adds to ten or more.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and provides the foundation for Three-digit addition, Multiply two two-digit numbers, Three-addend column addition and Addition with regrouping in two columns.

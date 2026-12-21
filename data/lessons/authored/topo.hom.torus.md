@@ -2,6 +2,8 @@
 
 The \(n\)-torus is a product of circles, so its Betti numbers are binomial coefficients. Its homology is free in every degree.
 
+This lesson develops Homology of tori in topology. It brings together Betti numbers, Total Betti number and The first Betti number and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Betti numbers
 
 The \(k\)-th Betti number of the \(n\)-torus is \(\binom{n}{k}\). For \(n = 3\) the numbers are one, three, three and one.
@@ -59,3 +61,15 @@ product of three circles.
 orientable surface of genus `g`, `H_1` has rank `2g`, and the torus is the case
 `g = 1`; concluding "rank 2, therefore torus" ignores both torsion and the top
 homology group, and fails for the Klein bottle and for punctured surfaces alike.
+
+## Definition
+
+The \(n\)-torus is a product of circles, so its Betti numbers are binomial coefficients.
+
+### Common mistake
+
+A common mistake when working with Homology of tori is to skip the step "Read the binomial coefficient" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Kunneth formula and applies them to Homology of tori.

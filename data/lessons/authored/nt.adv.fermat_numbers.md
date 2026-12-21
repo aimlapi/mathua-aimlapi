@@ -45,3 +45,11 @@ Produce a factor of $F_5=4294967297$.
 ### Common mistake
 
 Expecting the pairwise coprimality to be obvious from the size of the numbers. It follows from the product identity, not from size, and it is what gives Euclid's proof of infinitely many primes: each $F_n$ contributes a new prime.
+
+## Definition
+
+Fermat conjectured that all of them are prime, and the fifth one is the first counterexample.
+
+## Related concepts
+
+This lesson builds on Modular exponentiation and applies them to Fermat numbers.

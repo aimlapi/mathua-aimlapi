@@ -1,3 +1,5 @@
+This lesson develops Tangent function: asymptotes, derivative, and integral in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the tangent function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 > The geometric construction of the tangent from the unit circle is developed in tangent and cotangent. Here, the tangent is treated as a real function of a real variable.
@@ -86,3 +88,15 @@ Solve $\tan x = -2$ for $x \in (-\pi/2,\pi/2)$.
 ### Counterexample
 
 Tangent is not defined at odd multiples of $\pi/2$, so "solving" there is meaningless. A computation evaluating $\tan(\pi/2)$ from $\sin/\cos$ divides by zero; the graph has a vertical asymptote, and the two one-sided limits diverge with opposite signs. Treating the asymptote as a large finite value distorts any continuity argument.
+
+## Definition
+
+Its graph is a periodic curve with period $\pi$ and has vertical asymptotes where the cosine of $x$ vanishes, at $x = \pi/2 + k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is all of $\mathbb{R}.$.
+
+### Common mistake
+
+A common mistake when working with Tangent function: asymptotes, derivative, and integral is to skip the step "Write tan(x) as sin(x)/cos(x) and read off period pi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent definition and ratio identity and Sine function: properties, derivatives, and integrals and provides the foundation for Cotangent function: asymptotes, derivative, and integral, Arctangent function: asymptotes and calculus and Graph of the tangent function.

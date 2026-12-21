@@ -37,3 +37,11 @@ For a quadratic with largest curvature \(L\), gradient descent with fixed step c
 ### Common mistake
 
 Reading divergence as a bug in the formula. With \(\eta>2/L\) the method is doing exactly what it says and the step is simply too large for the curvature.
+
+## Definition
+
+Too small and progress is slow, too large and the iterates oscillate or diverge.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and provides the foundation for The Armijo condition.

@@ -39,3 +39,7 @@ Composing homomorphisms is a homomorphism because adjacency is preserved at each
 ### Common mistake
 
 reading $G	o H$ as a subgraph inclusion; a homomorphism may identify vertices and need not be injective.
+
+## Related concepts
+
+This lesson builds on Graph isomorphism and applies them to Graph homomorphisms.

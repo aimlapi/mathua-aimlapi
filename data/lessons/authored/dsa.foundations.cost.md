@@ -35,3 +35,7 @@ The same calculation justifies dropping the base of a logarithm only when it is 
 ### Common mistake
 
 Quoting the class without the model hides a real decision. A comparison sort and a radix sort are both "linear" under different cost models, one counting comparisons and the other counting digit passes, so a claim that one is faster must name the model that produced it.
+
+## Related concepts
+
+This lesson builds on Comparing growth rates and Loop invariants and provides the foundation for Recurrences and divide-and-conquer analysis, Arrays, loops and loop invariants, Quicksort: partitioning and expected time and Heaps, heapsort and priority queues.

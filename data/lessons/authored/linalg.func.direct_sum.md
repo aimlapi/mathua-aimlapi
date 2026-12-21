@@ -2,6 +2,8 @@
 
 A direct sum decomposes a space into subspaces that intersect only at zero. Every vector then has a unique decomposition into components.
 
+This lesson develops Direct sums in linear algebra. It brings together Dimension, Projections and Decomposition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dimension
 
 The dimension of a direct sum is the sum of the dimensions. For two subspaces this holds exactly when their intersection is zero.
@@ -45,3 +47,11 @@ In $\mathbb R^2$ let $U=\mathrm{span}(1,1)$ and $W=\mathrm{span}(1,-1)$.
 ### Common mistake
 
 Concluding $V=U\oplus W$ from dimension counting alone when the intersection is not trivial: two planes in $\mathbb R^3$ with a common line have dimensions adding to 4 but their sum is still only three-dimensional.
+
+## Definition
+
+The dimension of a direct sum is the sum of the dimensions.
+
+## Related concepts
+
+This lesson builds on Quotient spaces and applies them to Direct sums.

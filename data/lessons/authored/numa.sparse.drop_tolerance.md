@@ -2,6 +2,8 @@
 
 An incomplete factorisation keeps only entries that pass a drop tolerance, trading exactness for sparsity. The result is applied as a preconditioner rather than solved exactly.
 
+This lesson develops Drop tolerances in numerical analysis. It brings together Incomplete LU, Effect on convergence and Stability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Incomplete LU
 
 ILU with no fill keeps exactly the pattern of the original matrix. ILU with a drop tolerance keeps entries larger than a threshold and discards the rest.
@@ -41,3 +43,11 @@ The dropped entries are exactly the fill that the preconditioner chooses not to 
 ### Common mistake
 
 dropping entries by position alone on a matrix with wildly varying scales; the drop test must be relative to the row norm, not absolute.
+
+## Definition
+
+The result is applied as a preconditioner rather than solved exactly.
+
+## Related concepts
+
+This lesson builds on Fill-in and applies them to Drop tolerances.

@@ -48,3 +48,7 @@ $$r' \times r'' = \begin{vmatrix} i & j & k \\ -\sin t & \cos t & 1 \\ -\cos t &
 ### Common mistake
 
 Reporting the torsion of a planar curve as nonzero after a sign slip in the triple product, or forgetting to divide by $|r' \times r''|^2$ (not by $|r'|$). Both errors survive a sanity check on a circle, because a circle's torsion is zero either way — test on a helix instead.
+
+## Related concepts
+
+This lesson builds on Curvature and The cross product and provides the foundation for The Frenet frame.

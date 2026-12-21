@@ -37,3 +37,7 @@ The $k$ indicators sum to one at every row, which is exactly the intercept colum
 ### Common mistake
 
 one-hot encoding a high-cardinality identifier; the resulting sparse design has more columns than rows and overfits immediately.
+
+## Related concepts
+
+This lesson builds on Perceptron and Read data from tables and charts and applies them to One-hot encoding.

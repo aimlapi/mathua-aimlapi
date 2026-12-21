@@ -59,3 +59,11 @@ Show that a Reidemeister I move does not change the knot type.
 ### Counterexample
 
 Not every embedding $S^1 \to \mathbb{R}^3$ is a knot in the tame sense. The Fox-Artin arc is a wild embedding whose complement is not simply connected at infinity, and it has no diagram with finitely many crossings: any projection has infinitely many double points accumulating somewhere. So the move theorem, and every polynomial invariant defined through diagrams, fails for wild knots, and tameness is a genuine hypothesis.
+
+### Common mistake
+
+A common mistake when working with Knot theory basics is to skip the step "Count crossings in the diagram" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and provides the foundation for The Jones polynomial, Seifert surfaces, Crossing numbers and The Alexander polynomial.

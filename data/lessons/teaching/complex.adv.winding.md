@@ -1,5 +1,7 @@
 # The Winding Number
 
+This lesson develops The winding number in complex numbers. It brings together Winding around a point, Computing the winding number and Winding and argument change and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Winding around a point
 
 The winding number of a closed curve around a point counts how many times the curve travels counterclockwise around that point. It is an integer, positive for counterclockwise motion, negative for clockwise motion and zero when the point lies outside the curve. The winding number is constant on each connected component of the complement of the curve.
@@ -55,3 +57,11 @@ Compute the winding number of $\gamma(t)=2e^{it}+e^{2it}$, $0\le t\le2\pi$, abou
 ### Common mistake
 
 Reading the winding number off a picture of crossings. A curve that crosses a ray twice may still wind once, and a tangency contributes nothing; only the integral over $dz/(z-a)$, equivalently the total change in argument divided by $2\pi$, is invariant.
+
+## Definition
+
+It is an integer, positive for counterclockwise motion, negative for clockwise motion and zero when the point lies outside the curve.
+
+## Related concepts
+
+This lesson builds on Contour integration and Argument of a complex number and provides the foundation for Monodromy and Winding numbers.

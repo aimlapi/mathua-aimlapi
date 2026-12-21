@@ -31,3 +31,7 @@ A piecewise function applies the branch whose condition holds; it is continuous 
 ### Common mistake
 
 Assuming a piecewise definition must be discontinuous, or using one branch outside its condition.
+
+## Related concepts
+
+This lesson builds on Evaluate a function at a given value and applies them to Evaluating a piecewise function.

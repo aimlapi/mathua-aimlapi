@@ -44,3 +44,7 @@ $$\int_0^2 e^{-r^2}r\,dr=\frac12(1-e^{-4}).$$
 ### Common mistake
 
 Omitting the factor $r$. Writing $\int e^{-r^2}dr\,d\theta$ computes an integral over a rectangle in the $(r,\theta)$ plane, not over the disc, and gives a value too large by the average of $r$ over the disc, namely $\tfrac23$.
+
+## Related concepts
+
+This lesson builds on Double integrals over a rectangle and applies them to Double integrals in polar coordinates.

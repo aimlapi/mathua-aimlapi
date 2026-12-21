@@ -39,3 +39,11 @@ Show $f(x) = x^2$ attains a maximum and minimum on $[-1,2]$.
 ### Counterexample
 
 Compactness is needed, and dropping it kills the conclusion. On $(0,1)$ the continuous function $x$ has no maximum and no minimum: its image is $(0,1)$, which is bounded but not closed and not compact. The same function on $[0,1]$ attains both, and the single missing endpoint is the entire difference.
+
+### Common mistake
+
+A common mistake when working with Compactness is to skip the step "Take an arbitrary open cover" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compactness and Heine-Borel and provides the foundation for Total boundedness and The Arzela-Ascoli theorem.

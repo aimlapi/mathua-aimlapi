@@ -1,5 +1,7 @@
 # Flux through a surface
 
+This lesson develops Flux through a surface in calc3. It brings together Flux as a flow rate, A uniform field and Orientation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Flux as a flow rate
 
 Flux measures how much of a field crosses a surface. It is largest when the field is perpendicular to the surface and zero when the field is parallel to it, because a field flowing along a surface never crosses it.
@@ -45,3 +47,11 @@ Let $F=(0,0,1)$ and $S$ the disc of radius 2 in the plane $z=3$, oriented upward
 ### Common mistake
 
 Multiplying by the area of a *tilted* surface without the cosine factor. A field parallel to a plane contributes zero flux through it however large the area.
+
+## Definition
+
+It is largest when the field is perpendicular to the surface and zero when the field is parallel to it, because a field flowing along a surface never crosses it.
+
+## Related concepts
+
+This lesson builds on Double integrals over a general region and provides the foundation for General flux integrals.

@@ -43,3 +43,11 @@ Sketch $y'=x-y$.
 ### Common mistake
 
 Treating isoclines as solution curves. They are loci of equal slope; only the special isocline $f=0$ coincides with a solution when it is also an equilibrium level.
+
+## Definition
+
+At every point where the right-hand side is defined, the equation gives the slope of the solution curve that passes through that point.
+
+## Related concepts
+
+This lesson builds on What is a differential equation, Derivative as slope of tangent line and Plot points on the coordinate plane and applies them to Slope fields and solution curves.

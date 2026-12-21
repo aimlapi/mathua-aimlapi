@@ -43,3 +43,11 @@ Claiming the series $\sum n^{-s}$ converges at $s=0$: the continuation is a diff
 **Answer.** $\zeta(0)=\tfrac12/(-1)=-\tfrac12$.
 
 **Check.** The functional equation at $s=1$ reads $\zeta(1)=\infty$ on both sides, and at $s=-1$ the same device with $\eta(-1)=1-2+3-4+\cdots=\tfrac14$ gives $\zeta(-1)=\tfrac14/(1-4)=-\tfrac1{12}$, matching the known value.
+
+## Definition
+
+The zeta function is defined by a series only to the right of one.
+
+## Related concepts
+
+This lesson builds on Riemann zeta function and provides the foundation for The zeta functional equation.

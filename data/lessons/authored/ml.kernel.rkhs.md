@@ -41,3 +41,11 @@ The reproducing property is the definition: the map $f\mapsto f(x)$ is continuou
 ### Common mistake
 
 assuming every function belongs to the RKHS of a given kernel; the RBF RKHS contains only smooth functions, so a step function is outside it.
+
+## Definition
+
+A reproducing kernel Hilbert space is a Hilbert space in which evaluation at a point is a bounded linear functional.
+
+## Related concepts
+
+This lesson builds on Mercer's theorem and provides the foundation for Maximum mean discrepancy.

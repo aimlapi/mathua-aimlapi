@@ -54,24 +54,24 @@ Factor the polynomial $3x^3+3x^2-9$.
 1. We identify the greatest common factor as 3, because 3 is the only common factor between $3x^3$, $3x^2$ and 9.
 2. We write:
    $$
-    3x^3+3x^2-9=3(\phantom{x^2}+\phantom{x^2}-\phantom{3}) 
+    3x^3+3x^2-9=3(\phantom{x^2}+\phantom{x^2}-\phantom{3})
    $$
    .
 3. We ask the question "3 times what gives $3x^3$?" The answer is $x^3$. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+\phantom{x^2}-\phantom{3}) 
+    3x^3+3x^2-9=3(x^3+\phantom{x^2}-\phantom{3})
    $$
    .
 
    We ask the question "3 times what gives $3x^2$?" The answer is $x^2$. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+x^2-\phantom{3}) 
+    3x^3+3x^2-9=3(x^3+x^2-\phantom{3})
    $$
    .
 
    We ask the question "3 times what gives 9?" The answer is 3. Now we have:
    $$
-    3x^3+3x^2-9=3(x^3+x^2-3) 
+    3x^3+3x^2-9=3(x^3+x^2-3)
    $$
    .
 
@@ -117,7 +117,7 @@ Factor $14-7n^2+28n^4-21n$.
 Notice that the terms are not in a standard order, with powers of $n$ decreasing as you read left to right. It is usually a best practice to rearrange the terms into the standard order first.
 
 $$
- 14-7n^2+28n^4-21n=28n^4-7n^2-21n+14 
+ 14-7n^2+28n^4-21n=28n^4-7n^2-21n+14
 $$
 
 .
@@ -185,3 +185,11 @@ Factor $6x^3+9x^2$.
 ### Common mistake
 
 Factoring $x^3$ or a coefficient that does not divide every term.
+
+## Definition
+
+This chapter, starting with this section, is about the *opposite* process---factoring.
+
+## Related concepts
+
+This lesson builds on Multiply monomial by polynomial and Greatest common factor and provides the foundation for Factor trinomials of the form x² + bx + c and Factoring four-term polynomials by grouping.

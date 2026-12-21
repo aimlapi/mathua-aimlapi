@@ -71,3 +71,11 @@ Entropy is not the number of values the variable can take. A variable on four
 values can have entropy anywhere from 0 (certain) to 2 bits (uniform). Counting
 outcomes ignores the probabilities, and a distribution concentrated on one value
 has almost no entropy despite having a large support.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and provides the foundation for Relative entropy and mutual information.

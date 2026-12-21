@@ -53,3 +53,11 @@ $$A = \{\text{first coin heads}\}, \quad B = \{\text{second coin heads}\}, \quad
 Each event has probability $1/2$, and each pair has intersection probability $1/4$, so all three pairs are independent. But $A \cap B$ forces both coins to show heads, which makes them match, so $P(A \cap B \cap C) = 1/4$. The product of the three probabilities is $1/8$, so the triple is not mutually independent.
 
 The practical rule: independence is an assumption about the mechanism, not something a single probability table can confer. When a model says repeated trials are independent, it claims that the conditional probability of each outcome given the past equals its unconditional probability.
+
+## Definition
+
+Two events are independent when knowing that one occurred does not change the probability of the other.
+
+## Related concepts
+
+This lesson builds on Conditional probability and applies them to Independent events.

@@ -59,3 +59,11 @@ Compactify \(\mathbb{R}\). Here compact sets are the closed bounded ones. A typi
 ### Counterexample
 
 The one-point compactification of \(\mathbb{Q}\) is compact but not Hausdorff: the neighbourhoods of \(\infty\) are complements of compact subsets of \(\mathbb{Q}\), and compact subsets of \(\mathbb{Q}\) have empty interior (their complements therefore are dense), so no open set can separate \(\infty\) from a rational point. Local compactness of \(X\) is essential, not decorative; without it the added point cannot be separated from the old ones.
+
+### Common mistake
+
+A common mistake when working with One-point compactification is to skip the step "Identify the compact sets of R" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Local compactness and provides the foundation for Stone-Čech compactification.

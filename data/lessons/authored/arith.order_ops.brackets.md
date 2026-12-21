@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Multiplying into the brackets and then adding the whole sum as well, which double-counts the 5.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Nested parentheses in order of operations and applies them to Order of operations with brackets.

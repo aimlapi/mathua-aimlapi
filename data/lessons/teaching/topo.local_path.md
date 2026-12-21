@@ -2,6 +2,8 @@
 
 **Locally path-connected:** $X$ is locally path-connected if every point has a neighbourhood base of path-connected sets. Locally path-connected plus connected implies path-connected.
 
+This lesson develops Locally path-connected spaces in topology. It brings together Worked: Euclidean balls do the job, Worked: the bridge theorem and When local paths fail and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: Euclidean balls do the job
 
 Check $\mathbb{R}^n$ at a point $x$:
@@ -63,3 +65,11 @@ Local path-connectedness cannot be dropped. The topologist's sine curve
 $$S = \{(x, \sin(1/x)) : 0 < x \le 1\} \cup (\{0\} \times [-1,1])$$
 
 is connected but not path-connected: the curve part is a continuous image of $(0,1]$ but no path reaches the vertical segment. It also fails to be locally path-connected at points of $\{0\} \times [-1,1]$, which is exactly where the theorem's hypothesis breaks.
+
+### Common mistake
+
+A common mistake when working with Locally path-connected spaces is to skip the step "Take balls as the neighbourhood base" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Path-connected spaces and applies them to Locally path-connected spaces.

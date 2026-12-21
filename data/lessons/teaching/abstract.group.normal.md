@@ -49,3 +49,11 @@ Show $A_3$ is normal in $S_3$.
 ### Counterexample
 
 Normality is not inherited by subgroups. In $S_4$ the subgroup $V = \{e, (12)(34), (13)(24), (14)(23)\}$ is normal, and the subgroup $H = \{e, (12)(34)\} \le V$ is not normal in $S_4$: conjugating $(12)(34)$ by $(123)$ gives $(13)(24) \notin H$. Subgroups of normal subgroups need not be normal, which is why the relation is not transitive.
+
+### Common mistake
+
+A common mistake when working with Normal subgroups and conjugacy is to skip the step "Conjugate a 3-cycle and track cycle type" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subgroups and cosets and provides the foundation for Quotient groups and isomorphism theorems and Simple groups.

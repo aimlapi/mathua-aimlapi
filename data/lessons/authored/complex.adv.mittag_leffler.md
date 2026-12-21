@@ -2,6 +2,8 @@
 
 The Mittag-Leffler theorem builds a meromorphic function from its prescribed principal parts at its poles.
 
+This lesson develops The Mittag-Leffler theorem in complex numbers. It brings together List the poles, Find the principal parts and Build the series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## List the poles
 
 The poles are isolated and have prescribed orders. Each pole has a principal part, a finite sum of negative powers. The theorem constructs a function with exactly those poles.
@@ -49,3 +51,11 @@ $$f\left(\tfrac12\right) = 8\cdot\frac{\pi^2}{8} = \pi^2 .$$
 ### Common mistake
 
 Writing the principal part at a double pole as $a/(z-z_n)$ instead of $a/(z-z_n)^2 + b/(z-z_n)$. The order of the pole is part of the prescription, and dropping the leading order changes the function.
+
+## Definition
+
+The poles are isolated and have prescribed orders.
+
+## Related concepts
+
+This lesson builds on Residues and the residue theorem and Laurent series and applies them to The Mittag-Leffler theorem.

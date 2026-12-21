@@ -2,6 +2,8 @@
 
 The order of a zero or pole is the exponent of the first nonzero Laurent term.
 
+This lesson develops Orders of zeros and poles in complex numbers. It brings together Zeros, Products and Quotients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Zeros
 
 A zero of order \(k\) contributes a factor \((z-c)^{k}\), so the first nonzero term has exponent \(k\).
@@ -50,3 +52,11 @@ Classify the singularity of $f(z) = \dfrac{\sin z}{z^3}$ at 0 and find its resid
 ### Common mistake
 
 Counting the number of displayed terms instead of locating the first nonzero coefficient. In $\dfrac{(z-1)^2}{(z-1)^2}$ the singularity is removable: order 0, not 2.
+
+## Definition
+
+The order of a zero or pole is the exponent of the first nonzero Laurent term.
+
+## Related concepts
+
+This lesson builds on The argument principle and applies them to Orders of zeros and poles.

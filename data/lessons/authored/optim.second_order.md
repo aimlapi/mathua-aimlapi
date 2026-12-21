@@ -39,3 +39,11 @@ For twice differentiable \(f\), a local minimum forces \(f''(x^*)\ge 0\) and a l
 ### Common mistake
 
 Concluding "saddle" whenever the second derivative vanishes. A vanishing second derivative is missing information, not evidence against a minimum.
+
+## Definition
+
+The second derivative decides what a stationary point is.
+
+## Related concepts
+
+This lesson builds on First-order optimality and Evaluating a higher-order derivative and provides the foundation for The Hessian matrix, The trust-region ratio and Equality-constrained optimization.

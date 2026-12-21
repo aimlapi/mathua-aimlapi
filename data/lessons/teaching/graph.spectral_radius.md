@@ -35,3 +35,7 @@ Perron-Frobenius applied to the nonnegative irreducible matrix $A$ gives simplic
 ### Common mistake
 
 using $n-1$ as the spectral radius of every graph on $n$ vertices; that value is attained only by the complete graph.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and Eigenvalues and eigenvectors concept and provides the foundation for Eigenvalue interlacing, Closed walks and eigenvalues and Graph energy.

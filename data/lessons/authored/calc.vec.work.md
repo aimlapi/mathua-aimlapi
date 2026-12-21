@@ -1,5 +1,7 @@
 # Work as a line integral
 
+This lesson develops Work as a line integral in calc3. It brings together Force along a path, A constant force and Conservative forces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Force along a path
 
 The work a field does on an object moving along a path is the line integral of the field along it:
@@ -47,3 +49,11 @@ Let $F=(y,x)$ and $\gamma$ the straight segment from $(0,0)$ to $(1,1)$.
 ### Common mistake
 
 Integrating $|F|$ along the path instead of the tangential component $F\cdot\gamma'$. Against a perpendicular displacement the work is zero even though $|F|$ is positive.
+
+## Definition
+
+The work a field does on an object moving along a path is the line integral of the field along it:.
+
+## Related concepts
+
+This lesson builds on Line integrals and applies them to Work as a line integral.

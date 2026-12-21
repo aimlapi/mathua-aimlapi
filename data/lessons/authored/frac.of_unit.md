@@ -39,3 +39,11 @@ One hour is 60 minutes, so the fraction is
 ### Common mistake
 
 The denominator is the number of parts in one unit, not a power of ten chosen by habit. Forty-five minutes of an hour is \(\frac{45}{60}\), not \(\frac{45}{100}\). Convert both quantities to the same unit before writing the fraction.
+
+## Definition
+
+A unit of measure divides into a fixed number of equal parts, and a count of those parts is a fraction of the unit.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and applies them to Fractions of a unit of measure.

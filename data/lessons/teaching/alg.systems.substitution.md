@@ -54,3 +54,11 @@ Solve $y=2x-1$ and $3x+2y=12$.
 ### Common mistake
 
 Substituting into the same equation that supplied the expression, which produces an identity and no information.
+
+## Definition
+
+A pair solves the system only if it satisfies *every* equation, checking one is not enough.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Systems of equations: elimination method, Nonlinear systems, Cramer's rule and Nonlinear systems of equations.

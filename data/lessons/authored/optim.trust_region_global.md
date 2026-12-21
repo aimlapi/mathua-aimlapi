@@ -2,6 +2,8 @@
 
 A trust-region method is globally convergent because every accepted step lowers the objective or leaves the radius shrinking.
 
+This lesson develops Global convergence of trust region in optimization. It brings together The ratio test, The radius and Global convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The ratio test
 
 The ratio compares the actual decrease with the decrease predicted by the model. A ratio near one accepts the step and a ratio near zero rejects it.
@@ -41,3 +43,11 @@ When a step is accepted, the actual decrease is at least a fixed fraction of the
 ### Common mistake
 
 Believing global convergence means convergence to the global optimum. It means convergence to a stationary point from any start, which is a different claim.
+
+## Definition
+
+A trust-region method is globally convergent because every accepted step lowers the objective or leaves the radius shrinking.
+
+## Related concepts
+
+This lesson builds on The trust-region ratio and applies them to Global convergence of trust region.

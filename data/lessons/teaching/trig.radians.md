@@ -1,3 +1,5 @@
+This lesson develops Radians and degrees conversion in trigonometry. It brings together 5.1 Angles, Drawing Angles in Standard Position and Quadrantal Angles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 5.1 Angles
 
 ### Learning Objectives
@@ -752,3 +754,15 @@ Convert $135^\circ$ to radians and $5\pi/4$ to degrees.
 ### Counterexample
 
 Treating a radian value as degrees changes every trigonometric output. The expression $\sin(2)$ in radians is about 0.909, whereas $\sin(2^\circ)$ is about 0.0349. A calculator left in the wrong mode returns the second value, and any derivative or integral computed in degrees carries the spurious factor $\pi/180$.
+
+## Definition
+
+A ray consists of one point on a line and all points extending in one direction from that point.
+
+### Common mistake
+
+A common mistake when working with Radians and degrees conversion is to skip the step "Spin the terminal side from the fixed initial ray" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measuring angles in degrees and What is a fraction and provides the foundation for Polar coordinates: conversion between polar and rectangular, Unit circle: sine and cosine of standard angles, Coterminal angles and Arc length.

@@ -39,3 +39,11 @@ Differentiate $f(x) = \sinh(x^2)$.
 ### Counterexample
 
 The circular derivatives have alternating signs, and copying that pattern for hyperbolic functions produces errors. The second derivative of $\cosh$ is $+\cosh$, not $-\cosh$; at $x = 0$ this is 1, while the circular analogue would be $-1$. The missing sign change is exactly the difference between oscillation and exponential growth.
+
+### Common mistake
+
+A common mistake when working with Derivatives of hyperbolic functions is to skip the step "Differentiate the exponential definition" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic sine and cosine functions and Hyperbolic tangent and cotangent functions and provides the foundation for Integrals of hyperbolic functions.

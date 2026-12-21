@@ -25,3 +25,11 @@ Compare 0.4 and 0.38. Pad the first to 0.40. Tenths are equal at 4. Hundredths a
 ### Common mistake
 
 Reading 0.38 as thirty-eight and 0.4 as four, so the shorter decimal looks larger.
+
+## Definition
+
+Comparing decimals works place by place from the left, and a shorter number is padded with zeros rather than treated as smaller.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and applies them to Comparing decimals.

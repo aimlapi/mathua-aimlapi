@@ -1,3 +1,5 @@
+This lesson develops Rational equations in algebra. It brings together What are rational equations, Rational vs irrational and Solve rational equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What are rational equations
 
 Rational equations feature at least one fraction in which the numerator and denominator are [polynomials](<../polynomials>). Such equations are categorized as rational because they can be expressed as the ratio of two [polynomials](<../polynomials>). Specifically, rational [equations](<../equations>) have the following form:
@@ -129,3 +131,11 @@ Solve $\frac{1}{x-1}+\frac{1}{x+1}=1$.
 ### Common mistake
 
 Clearing denominators and keeping every root, including ones that zero a denominator.
+
+## Definition
+
+Rational equations feature at least one fraction in which the numerator and denominator are [polynomials](<../polynomials>).
+
+## Related concepts
+
+This lesson builds on Solve multi-step equations and provides the foundation for Extraneous solutions and loss of roots and Rational equation word problems.

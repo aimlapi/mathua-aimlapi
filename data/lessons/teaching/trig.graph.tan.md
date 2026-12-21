@@ -39,3 +39,11 @@ Locate the asymptotes and zeros of $y = \tan(2x)$ on $[0, \pi]$.
 ### Counterexample
 
 The tangent's period is $\pi$, not $2\pi$, and using the sine's period doubles the spacing of the branches. The zeros of $\tan x$ occur every $\pi$, whereas those of $\sin x$ occur every $\pi$ as well but its extrema repeat every $2\pi$. Confusing the two periods misaligns every feature of the graph.
+
+### Common mistake
+
+A common mistake when working with Graph of the tangent function is to skip the step "Divide sine by cosine" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent function: asymptotes, derivative, and integral and Amplitude, period, and phase shift and applies them to Graph of the tangent function.

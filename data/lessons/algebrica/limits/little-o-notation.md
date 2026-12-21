@@ -1,3 +1,5 @@
+This lesson develops Little-o notation in calc1. It brings together What is little-o notation, The meaning of \\( o(1) \\) and Properties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is little-o notation
 
 The symbol \( o(x) \), referred to as little-o of \(x\), belongs to the Landau symbol family, which is used to characterise asymptotic relationships between functions. This notation indicates that one function is negligible compared to another as the input approaches a given limit. Thus, \( o(x) \) formalises [asymptotic](<../asymptotes/>) control by signifying that the growth rate of one function is insignificant relative to the other in the [limit](<../limits/>).
@@ -179,14 +181,14 @@ The remainder \( o((x - x_0)^n) \) conveys precise asymptotic information. Speci
 
 The following table presents the Taylor expansions of commonly encountered functions near \( x = 0 \), each expressed with an explicit little-o remainder:
 
-|   
----|---  
-\[e^x \]| \[1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + o(x^3) \]  
-\[\sin x \]| \[x - \dfrac{x^3}{6} + o(x^3) \]  
-\[\cos x \]| \[1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} + o(x^4) \]  
-\[\ln(1+x) \]| \[x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + o(x^3) \]  
-\[(1+x)^\alpha \]| \[1 + \alpha x + \dfrac{\alpha(\alpha-1)}{2}x^2 + o(x^2) \]  
-  
+|
+---|---
+\[e^x \]| \[1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + o(x^3) \]
+\[\sin x \]| \[x - \dfrac{x^3}{6} + o(x^3) \]
+\[\cos x \]| \[1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} + o(x^4) \]
+\[\ln(1+x) \]| \[x - \dfrac{x^2}{2} + \dfrac{x^3}{3} + o(x^3) \]
+\[(1+x)^\alpha \]| \[1 + \alpha x + \dfrac{\alpha(\alpha-1)}{2}x^2 + o(x^2) \]
+
 These expansions are particularly effective for evaluating limits involving indeterminate forms. Replacing the original function with its Taylor expansion transforms the problem into an algebraic manipulation, where the little-o remainder vanishes in the limit. The following example demonstrates this approach:
 
 \[\lim_{x \to 0} \frac{e^x - 1 - x}{x^2} = \lim_{x \to 0} \frac{\dfrac{x^2}{2} + o(x^2)}{x^2} = \frac{1}{2} \]
@@ -238,3 +240,7 @@ Each identity is a statement about a limit of a quotient, so it is proved by the
 ### Common mistake
 
 The notation \(f=o(g)\) is a one-way relation, not an equality of functions: it is false to "divide by \(o(g)\)" or to treat \(o(g)\) as a particular function. The same symbol can denote different functions in one expression, as in \(o(x)+o(x)=o(x)\), where the two terms need not be equal. A common error is to keep only the leading term in a sum where the small terms do not combine, for instance writing \(x^2+o(x^2)=o(x)\) instead of \(x^2+o(x^2)=O(x^2)\).
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and provides the foundation for Asymptotic equivalence.

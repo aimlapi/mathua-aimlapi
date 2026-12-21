@@ -2,6 +2,8 @@
 
 Spherical harmonics are the eigenfunctions of the angular part of the Laplacian on the sphere.
 
+This lesson develops Spherical harmonics in three dimensions in calc3. It brings together Separating the sphere, The spherical harmonics and The first few harmonics and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Separating the sphere
 
 Writing \(u=R(r)Y(\theta,\phi)\) splits the Laplacian into a radial part and an angular part.
@@ -61,3 +63,11 @@ Directly, $\frac{1}{\sin\theta}\frac{d}{d\theta}\big(\sin\theta\frac{d}{d\theta}
 
 Treating $l$ as a continuous separation constant. Only $l=0,1,2,\dots$ give functions smooth at
 the poles, and that is why the spectrum is discrete.
+
+## Definition
+
+Spherical harmonics are the eigenfunctions of the angular part of the Laplacian on the sphere.
+
+## Related concepts
+
+This lesson builds on Legendre polynomials and their generating function and Volume elements in cylindrical and spherical coordinates and applies them to Spherical harmonics in three dimensions.

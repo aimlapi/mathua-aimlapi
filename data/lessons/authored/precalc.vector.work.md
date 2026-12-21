@@ -2,6 +2,8 @@
 
 Work is the component of force along a displacement multiplied by the displacement length. The dot product computes it directly.
 
+This lesson develops Work from the dot product in precalculus. It brings together Work as a dot product, Projection and Sign of work and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Work as a dot product
 
 Work equals force dot displacement. Only the force component parallel to the displacement contributes. A perpendicular force does no work.
@@ -39,3 +41,11 @@ Let $\mathbf F=(3,4)$ newtons and $\mathbf d=(2,1)$ metres.
 ### Common mistake
 
 Multiplying the magnitudes $5\cdot2.236\approx11.18$ assumes the force points along the motion; the angle costs the difference.
+
+## Definition
+
+Work is the component of force along a displacement multiplied by the displacement length.
+
+## Related concepts
+
+This lesson builds on Dot product and angle between vectors and applies them to Work from the dot product.

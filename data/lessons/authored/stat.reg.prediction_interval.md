@@ -67,3 +67,11 @@ $$\operatorname{Var}(y_{\text{new}} - \hat{y}) = \sigma^2 + \sigma^2 x_0^\top(X^
 Estimating $\sigma^2$ by $s_e^2$ and taking the square root gives $s_{\text{pred}} = \sqrt{s_e^2 + s_{\text{mean}}^2}$. The ratio of the prediction error to $s_{\text{pred}}$ has a t distribution with $n - p$ degrees of freedom, which produces the interval $\hat{y} \pm t^* s_{\text{pred}}$.
 
 For simple regression the mean term is $\sigma^2\left(1/n + (x_0 - \bar{x})^2/S_{xx}\right)$, smallest at the mean of the predictors and growing toward the edges. A confidence interval for the mean drops the $\sigma^2$ term and uses only that expression, which is why it can shrink to zero as $n$ grows while the prediction interval cannot.
+
+## Definition
+
+The prediction interval is always wider, because a new observation carries its own random error on top of the uncertainty in the fitted mean.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line and applies them to Prediction intervals.

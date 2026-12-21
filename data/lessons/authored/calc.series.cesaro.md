@@ -33,3 +33,15 @@ Suppose \(s_n\to s\). For any fixed \(N\le n\),
 |\sigma_n-s|\le\frac{1}{n}\sum_{k=1}^{N}|s_k-s|+\frac{1}{n}\sum_{k=N+1}^{n}|s_k-s|.
 \]
 Given \(\varepsilon>0\), choose \(N\) so that \(|s_k-s|<\varepsilon/2\) for \(k>N\). The first sum is a fixed number \(C_N\), so for \(n\) large enough \(C_N/n<\varepsilon/2\). Then \(|\sigma_n-s|<\varepsilon\), which proves \(\sigma_n\to s\). Applying this to the partial sums of a series shows that ordinary convergence implies Cesaro convergence with the same sum. The implication is strict: the alternating series above is Cesaro summable but not convergent. Cesaro summability is therefore a generalised notion of sum, and it is linear: if \(\sum a_n\) and \(\sum b_n\) are Cesaro summable to \(A\) and \(B\), then \(\sum(\alpha a_n+\beta b_n)\) is Cesaro summable to \(\alpha A+\beta B\), because the means are linear in the partial sums.
+
+## Definition
+
+The nth Cesaro mean is the average of the first n partial sums.
+
+### Common mistake
+
+A common mistake when working with Cesaro summability is to skip the step "State the relation used in the cesaro mean" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and Operations on series and provides the foundation for Tauberian theorems.

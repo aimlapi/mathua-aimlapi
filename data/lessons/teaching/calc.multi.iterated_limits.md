@@ -41,3 +41,7 @@ Let $f(x,y)=\dfrac{xy}{x^2+y^2}$ for $(x,y)\neq(0,0)$.
 ### Common mistake
 
 Reporting the common value of the iterated limits as the double limit. Iterated limits probe two ordered paths only, while the double limit must hold along every path, and $xy/(x^2+y^2)$ is the standard witness.
+
+## Related concepts
+
+This lesson builds on Double integrals over a general region and applies them to Iterated limits.

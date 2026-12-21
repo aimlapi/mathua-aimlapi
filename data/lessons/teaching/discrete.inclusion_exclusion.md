@@ -2,6 +2,8 @@
 
 **Inclusion-exclusion:** $|\cup A_i|=\sum|A_i|-\sum|A_i\cap A_j|+\sum|A_i\cap A_j\cap A_k|-\cdots$, alternating over intersections. Adding the sets double-counts overlaps; subtracting pairwise intersections over-corrects triple overlaps, and so on.
 
+This lesson develops Inclusion-exclusion principle in discrete math. It brings together Worked: two sets, Worked: integers up to 10 coprime to 6 and Three sets and derangements and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: two sets
 
 Take $|A|=3$, $|B|=4$, $|A\cap B|=1$:
@@ -47,3 +49,7 @@ Count each element's contribution. An element in exactly one set contributes 1 o
 ### Common mistake
 
 Stopping after subtracting the pairwise intersections, which removes the triple intersection three times.
+
+## Related concepts
+
+This lesson builds on Relations, functions and partitions and provides the foundation for Derangements, Counting onto functions and Rook polynomials.

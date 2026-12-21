@@ -45,3 +45,11 @@ Let $L$ be the positive divisors of 12 ordered by divisibility, with meet $\gcd$
 ### Common mistake
 
 Assuming every finite poset is a lattice. Take $\{a,b,c\}$ with $a<b$ and $a<c$ and no relation between $b$ and $c$: the pair $\{b,c\}$ has the lower bound $a$ but also needs a greatest one, and there is no element above $a$ and below both $b$ and $c$, so the join does not exist.
+
+## Definition
+
+A lattice is a partially ordered set in which every pair of elements has a least upper bound and a greatest lower bound.
+
+## Related concepts
+
+This lesson builds on Closures of relations and applies them to Lattices.

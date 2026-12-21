@@ -43,3 +43,11 @@ Compute $\chi$ of the torus $T^2 = S^1 \times S^1$.
 ### Counterexample
 
 The Euler characteristic does not determine the homotopy type, and multiplicativity needs its hypotheses. The point and the real projective plane both have $\chi = 1$: the point trivially, and $\mathbb{RP}^2$ because $1 - 1 + 1 = 1$ over its cell decomposition. They are not homotopy equivalent, since $\pi_1(\mathbb{RP}^2) = \mathbb{Z}/2$ while a point is simply connected. For multiplicativity, the Klein bottle $K$ fibres over $S^1$ with fibre $S^1$, and here $\chi(K) = 0 = \chi(S^1)\chi(S^1)$ holds only because both factors vanish; the formula fails to give information when the fibre or the base has vanishing Euler characteristic, and it is not a tool for detecting twisting.
+
+### Common mistake
+
+A common mistake when working with Euler characteristic is to skip the step "Compute V - E + F" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Connected spaces and Compact sets and provides the foundation for Genus of a surface, Betti numbers, Surface Euler characteristic and Punctured surfaces.

@@ -39,3 +39,11 @@ Show $f(x) = x^2$ is continuous at 2 by the sequential criterion.
 ### Counterexample
 
 The criterion fails if the function is not continuous, and it identifies the obstruction. Let $f = 1$ on the rationals and 0 on the irrationals, and take rationals $q_n \to 0$. Then $f(q_n) = 1$ for all $n$ while $f(0) = 1$, so this alone does not expose the failure; take instead irrationals $x_n \to 0$, where $f(x_n) = 0 \to 0 \ne 1 = f(0)$. Two sequences with the same limit and different image limits prove discontinuity.
+
+### Common mistake
+
+A common mistake when working with Continuity and its algebra is to skip the step "Compare the limit with the value" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and provides the foundation for The intermediate value theorem, The extreme value theorem, Uniform continuity and Continuity in metric spaces.

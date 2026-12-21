@@ -27,3 +27,11 @@ The total force is the sum over strips, and because pressure and width are conti
 $$F=\rho g\int_0^H h\,w(h)\,dh.$$
 
 The depth is measured from the free surface, not from the bottom of the plate, and that choice fixes the coordinate in the integral. If the plate is described by $x$ running along its width and $y$ vertically, then $h$ is a linear function of $y$ and $w$ is the horizontal extent at that height. The same argument gives the hydrostatic moment about an axis by weighting each strip with its depth or its horizontal position, which is how the centre of pressure is computed.
+
+### Common mistake
+
+A common mistake when working with Hydrostatic force is to skip the step "Write pressure rho g y" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Work computed by integration and applies them to Hydrostatic force.

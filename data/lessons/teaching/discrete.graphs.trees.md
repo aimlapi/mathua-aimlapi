@@ -1,5 +1,7 @@
 # Trees
 
+This lesson develops Trees and spanning trees in discrete math. It brings together Section 4.2 Trees, Definition of a Tree. and Subsection  Properties of Trees and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 4.2 Trees
 
 ######  Investigate!
@@ -163,3 +165,11 @@ Find two different spanning trees of the graph,
 Although we will not consider this in detail, these algorithms are usually applied to _weighted_ graphs. Here every edge has some weight or cost assigned to it. The goal is to find a spanning tree that has the smallest possible combined weight. Such a tree is called a minimum spanning tree. Finding the minimum spanning tree uses basically the same algorithms as we described above, but when picking an edge to add, you always pick the smallest (or when removing an edge, you always remove the largest). 6
 
 If you add the smallest edge adjacent to edges you have already added, you are doing _Prim’s algorithm_. If you add the smallest edge in the entire graph, you are following _Kruskal’s algorithm_.
+
+### Common mistake
+
+A common mistake when working with Trees and spanning trees is to skip the step "Delete edges until no cycle remains" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Paths, cycles, and connectivity and provides the foundation for Heaps, heapsort and priority queues, Binary search trees, Eulerian trails, Hamiltonian and coloring and Structural induction.

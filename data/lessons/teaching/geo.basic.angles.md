@@ -52,3 +52,15 @@ An acute angle is between 0° and 90°, a right angle is exactly 90°, an obtuse
 ## Derivation
 
 The classification compares the opening to the quarter turn. A quarter turn is 90°, so angles below it close more than a corner and angles above it open wider. Names track the comparison, not any measurement of the drawn arms, whose length is irrelevant.
+
+## Definition
+
+An **angle** is formed by two rays that share a common endpoint, called the **vertex**.
+
+### Common mistake
+
+A common mistake when working with Types of angles: acute, right, obtuse is to skip the step "Compare an opening against the square-corner benchmark" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Points, lines, and planes and provides the foundation for Measuring angles in degrees, Types of triangles, Types of quadrilaterals and Inscribed and central angles.

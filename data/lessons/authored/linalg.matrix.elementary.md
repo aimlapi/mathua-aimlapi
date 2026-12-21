@@ -2,6 +2,8 @@
 
 Elementary matrices encode a single row operation. Multiplying by one performs that operation on another matrix.
 
+This lesson develops Elementary matrices in linear algebra. It brings together Row operations as matrices, Determinants and Inverses and entries and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Row operations as matrices
 
 An elementary matrix is the identity with one row operation applied. Adding a multiple of one row to another produces an entry below or above the diagonal. Swapping rows or scaling a row gives the other two types.
@@ -43,3 +45,11 @@ Let $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ and add 2 times row 1 to row 2.
 ### Common mistake
 
 Multiplying on the right, which performs a column operation, not the row operation measured by the determinant in this form.
+
+## Definition
+
+An elementary matrix is the identity with one row operation applied.
+
+## Related concepts
+
+This lesson builds on Row reduction and echelon forms and applies them to Elementary matrices.

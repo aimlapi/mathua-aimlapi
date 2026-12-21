@@ -49,3 +49,11 @@ Vertices $s,a,b,c,d$ with edges $s\to a\,(2)$, $s\to b\,(5)$, $a\to b\,(1)$, $a\
 ### Common mistake
 
 Running Dijkstra with a negative edge breaks the proof, because the inequality $\delta(y)\le\delta(u)$ fails when weights can be negative; use Bellman–Ford there. A second mistake is re-relaxing an already settled vertex, which is unnecessary in Dijkstra and hides the bookkeeping error that caused the extra work.
+
+## Definition
+
+Non-negative edge weights are what make the greedy choice safe.
+
+## Related concepts
+
+This lesson builds on Greedy algorithms and exchange arguments and applies them to Dijkstra's algorithm.

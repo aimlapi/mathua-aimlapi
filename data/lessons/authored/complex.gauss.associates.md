@@ -2,6 +2,8 @@
 
 Associates differ by multiplication by a unit, so every nonzero Gaussian integer has four associates, all with the same norm.
 
+This lesson develops Associates and factorisation in complex numbers. It brings together The associate class, Norm and associates and Choosing a representative and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The associate class
 
 The associates of \(z\) are \(z,-z,iz,-iz\). They occupy four points of the square lattice at the same distance from the origin.
@@ -37,3 +39,15 @@ List the associates of $2 + i$ and decide whether $2 + i$ and $2 - i$ are associ
 ## Derivation
 
 Two elements are associates when one is a unit multiple of the other, which is exactly the equivalence relation "generate the same principal ideal". Since the units are $\{\pm1, \pm i\}$ and multiplication by $i$ is a quarter turn, each nonzero element has exactly four associates forming a square in the plane. In a unique factorisation domain, a factorisation is unique only up to ordering and up to replacing factors by associates, which is why the statement of unique factorisation must be phrased modulo units.
+
+## Definition
+
+The associates of \(z\) are \(z,-z,iz,-iz\).
+
+### Common mistake
+
+A common mistake when working with Associates and factorisation is to skip the step "List the four associates" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Units of the Gaussian integers and applies them to Associates and factorisation.

@@ -1,5 +1,7 @@
 # Work by pumping a liquid
 
+This lesson develops Work by pumping a liquid in calc2. It brings together Lifting a slice, The work integral and A cylindrical tank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Lifting a slice
 
 Pumping a liquid means lifting each thin slice to the rim, so every slice has its own distance. A cubic metre of water weighs \(1000 \times 9.8 = 9800\) newtons. Lifting it 3 metres takes \(9800 \times 3 = 29400\) joules. Slices at different depths therefore do different amounts of work.
@@ -41,3 +43,15 @@ The total work is the sum over slices. Because the distance and the area are con
 $$W=\rho g\int_0^h A(y)(h-y)\,dy.$$
 
 The formula is the same whether the tank is emptied from the top or the liquid is lifted to a fixed outlet above the rim; only the distance factor changes.
+
+## Definition
+
+Pumping a liquid means lifting each thin slice to the rim, so every slice has its own distance.
+
+### Common mistake
+
+A common mistake when working with Work by pumping a liquid is to skip the step "Compute the weight of a slice" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Work computed by integration and applies them to Work by pumping a liquid.

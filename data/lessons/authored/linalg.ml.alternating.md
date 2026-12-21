@@ -2,6 +2,8 @@
 
 An alternating multilinear form changes sign when two arguments are swapped. Such forms are the dual objects to multivectors.
 
+This lesson develops Alternating multilinear forms in linear algebra. It brings together Dimension, Sign and Top form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dimension
 
 The space of alternating k-forms on an n-dimensional space has dimension C(n,k). A basis is dual to the k-element subsets used for multivectors.
@@ -45,3 +47,11 @@ In $\mathbb R^3$ take $\omega=dx\wedge dy$ and evaluate on $(e_1,e_2)$, $(e_2,e_
 ### Common mistake
 
 Allowing a nonzero value on repeated arguments, which contradicts alternation and would make determinants fail.
+
+## Definition
+
+An alternating multilinear form changes sign when two arguments are swapped.
+
+## Related concepts
+
+This lesson builds on Wedge products of vectors and provides the foundation for The Pfaffian.

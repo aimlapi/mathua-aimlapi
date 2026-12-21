@@ -2,6 +2,8 @@
 
 The Lebesgue integral extends the simple-function integral to a much larger class of functions. It agrees with the Riemann integral when both exist.
 
+This lesson develops The Lebesgue integral in real analysis. It brings together Step functions, Comparison with Riemann and Counting measure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Step functions
 
 A step function is constant on finitely many measurable sets. Its integral is the sum of each constant times the measure of its set. The definition is the same as for simple functions.
@@ -43,3 +45,15 @@ Compute the Lebesgue integral of the Dirichlet function on $[0,1]$.
 ### Counterexample
 
 The integral is not defined by a limit of Riemann sums, and where Riemann theory fails this one succeeds. On the other hand, the Lebesgue integral does not integrate everything: a nonmeasurable function such as $\mathbf{1}_V$ for a Vitali set has no Lebesgue integral at all, because the upper and lower approximations range over simple functions and the supremum is not attained in a consistent way. Measurability is the hypothesis that makes the definition work.
+
+## Definition
+
+A step function is constant on finitely many measurable sets.
+
+### Common mistake
+
+A common mistake when working with The Lebesgue integral is to skip the step "Write the governing relation for the lebesgue integral" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The integral of a simple function and provides the foundation for The monotone convergence theorem, The dominated convergence theorem, Lp spaces and Absolutely continuous functions.

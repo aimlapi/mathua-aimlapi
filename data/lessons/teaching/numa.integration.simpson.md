@@ -2,6 +2,8 @@
 
 **Simpson's rule:** fit a parabola through the two endpoints and the midpoint, integrate it exactly, and weight the endpoints once and the midpoint four times.
 
+This lesson develops Simpson's rule in numerical analysis. It brings together Fitting a parabola, Worked: the square over an interval and Why it is the default and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Fitting a parabola
 
 A straight line cannot capture curvature, so Simpson's rule fits a parabola through three values and integrates it exactly. The resulting weights are one for each endpoint and four for the midpoint, all over six, times the width. The rule is exact for any polynomial up to degree three, even though the parabola is only degree two, because the cubic error term cancels by symmetry.
@@ -36,3 +38,7 @@ Fit the quadratic through the three points and integrate it exactly. The quadrat
 ### Common mistake
 
 applying the rule to an odd number of subintervals; Simpson needs an even count, otherwise the last interval has no partner.
+
+## Related concepts
+
+This lesson builds on The trapezoid rule and provides the foundation for Composite rules, Error bounds for quadrature, Gaussian quadrature and Boole's rule.

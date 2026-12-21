@@ -55,3 +55,11 @@ A taxi charges 3 plus 2 per kilometre and the fare must stay under 25. How far c
 ### Common mistake
 
 "At most 25" means ≤ 25 and "under 25" means < 25, and swapping them changes the endpoint. Including 11 km when the fare must be under 25 charges exactly 25. Match the phrase to the boundary convention before solving.
+
+## Definition
+
+Translating those phrases to ≤ or ≥ correctly is the decisive step.
+
+## Related concepts
+
+This lesson builds on Solve two-step inequalities and Translate words into algebraic expressions and applies them to Write and solve inequality word problems.

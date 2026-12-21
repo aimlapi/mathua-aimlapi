@@ -45,3 +45,7 @@ The gradient of $\lambda\|w\|^2$ is $2\lambda w$, so the normal equations gain t
 ### Common mistake
 
 penalising the intercept; the intercept encodes the mean of the target and shrinking it biases every prediction.
+
+## Related concepts
+
+This lesson builds on Cross-entropy loss and Gradient descent and provides the foundation for Overfitting and generalization, Dropout regularization and The ridge penalty.

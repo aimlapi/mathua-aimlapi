@@ -111,10 +111,10 @@ The count of unreachable concepts by domain:
 Two structural facts sit behind that table. First, a course is a *sampled* path, not a domain
 cover: `calc1` targets 57 of the 84 in its domain, `calc2` targets 54 of the 71 in its domain and
 `calc3` targets 64 of the 71 in its domain, so the three courses are stages rather than a partition.
-Second, one whole
-domain still has no course of its own: `trigonometry` is reached only by the closures of `a2` and
-`pc`, which bring in 54 and 29 of its 68 concepts, so a learner meets trigonometry as algebra and
-precalculus material rather than as a trigonometry syllabus.
+Second, the
+`trigonometry` domain had no course of its own when this table was measured, because it was reached
+only by the closures of `a2` and `pc`. The dedicated `trig` course added on 2026-12-21 now targets
+all 120 trigonometry concepts, so a learner can study trigonometry as its own syllabus.
 
 ### 4.2 Recognition load is now zero across the corpus
 
@@ -358,8 +358,8 @@ unreachable were added, subject by subject, to the courses that teach them, so t
 reached all 1250 and the table in section 4.1 reads zero on every row. That is the curriculum work
 the paragraph above says the fix has to be, done deliberately rather than by a closure rule, and it
 does not make the courses domain covers: `calc1` reaches all 84 concepts in its own domain and
-shares the rest of the calculus corpus with `calc2` and `calc3`, and trigonometry still has no
-course of its own.
+shares the rest of the calculus corpus with `calc2` and `calc3`, and the `trig` course added on
+2026-12-21 now covers all 120 trigonometry concepts.
 
 ### 5.2 Producing an answer in a multiple-choice domain
 
@@ -754,10 +754,10 @@ the period from the coefficient, the angular velocity, the bearing from the quad
 triple-angle sine, the power-reduction value, the linear-equation root, the inverse-hyperbolic
 cosine, the polar abscissa and the scalar projection. Trigonometry is a school domain, so the nine
 computed concepts carry authored solution schemas and the eleven fixed-question concepts are named
-in the exemption list, which the gate checks in both directions. There is no trigonometry course;
-the domain is reached through the algebra and precalculus courses, so fifteen concepts join `a2`
-and five join `pc`, and the corpus then reached 1101 of its 1250 target, leaving 149 outside the named course
-paths. Every concept has an authored lesson, three knowledge-point sections and a lesson
+in the exemption list, which the gate checks in both directions. At the time of that batch there was no trigonometry course;
+the domain was reached through the algebra and precalculus courses, so fifteen concepts joined `a2`
+and five joined `pc`, and the corpus then reached 1101 of its 1250 target, leaving 149 outside the named course
+paths. The dedicated `trig` course added on 2026-12-21 now covers all 120 trigonometry concepts. Every concept has an authored lesson, three knowledge-point sections and a lesson
 registration. Counts, the mastery partition and the web graph are regenerated; the target table is
 re-sorted and this paragraph records the change.
 

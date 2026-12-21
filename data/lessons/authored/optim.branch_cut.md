@@ -39,3 +39,11 @@ Branch and cut combines two ways of strengthening a relaxation. Branching splits
 ### Common mistake
 
 Adding a cut that is valid only at the current node. A cut must hold for every integer point of the original feasible set; a node-specific inequality can cut off the true optimum in a sibling branch.
+
+## Definition
+
+Cuts tighten the relaxation at each node, and branching splits the remaining region when the relaxation is still fractional.
+
+## Related concepts
+
+This lesson builds on Branch and bound and Cutting planes and provides the foundation for Gomory cuts, Facility location and Travelling salesman relaxations.

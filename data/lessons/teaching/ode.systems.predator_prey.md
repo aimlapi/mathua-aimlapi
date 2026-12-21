@@ -43,3 +43,7 @@ Take $a=1$, $b=0.1$, $c=1$, $d=0.05$.
 ### Common mistake
 
 Calling the interior equilibrium asymptotically stable. The orbits are closed, so $x(t)$ and $y(t)$ oscillate: the equilibrium is a centre, not a sink.
+
+## Related concepts
+
+This lesson builds on Systems of differential equations and provides the foundation for Limit cycles.

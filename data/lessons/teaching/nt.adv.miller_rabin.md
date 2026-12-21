@@ -43,3 +43,7 @@ Test $n=561$, a Carmichael number, with base $a=2$.
 ### Common mistake
 
 Concluding "prime" from $a^{n-1}\equiv 1$ alone. Carmichael numbers pass that test for every coprime base; the strong condition with the squaring chain is what exposes them.
+
+## Related concepts
+
+This lesson builds on Fermat's little theorem and provides the foundation for Primality certificates and The AKS primality test.

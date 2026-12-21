@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Applying the minus to the whole expression, so \(-(4 + 10) = -14\) instead of 6.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on BODMAS with exponents and Add and subtract negative numbers and applies them to Order of operations with negatives and brackets.

@@ -1,5 +1,7 @@
 # The Conjugate Gradient Method
 
+This lesson develops The conjugate gradient method in numerical analysis. It brings together Quadratic Forms, Conjugate Directions and The Algorithm and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quadratic Forms
 
 A symmetric positive definite system is equivalent to minimizing a quadratic function. The gradient of that function is the residual of the linear system.
@@ -46,3 +48,11 @@ The search directions are chosen $A$-orthogonal, which makes the minimisation se
 ### Common mistake
 
 using CG on an indefinite matrix; the $A$-norm is not a norm there and the minimisation is meaningless.
+
+## Definition
+
+A symmetric positive definite system is equivalent to minimizing a quadratic function.
+
+## Related concepts
+
+This lesson builds on Inner products and orthogonality and Least squares by QR and provides the foundation for The Lanczos iteration and Preconditioners.

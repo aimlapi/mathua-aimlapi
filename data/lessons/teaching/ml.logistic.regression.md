@@ -39,3 +39,7 @@ The log-odds are $\log\frac{p}{1-p}=w^{\mathsf T}x+b$, so the model is linear in
 ### Common mistake
 
 fitting by least squares on the labels and calling it logistic regression; that gives a linear probability model whose outputs leave $[0,1]$.
+
+## Related concepts
+
+This lesson builds on Sigmoid activation and Cross-entropy loss and provides the foundation for Support vector machines and margins, Naive Bayes classifiers and Multiclass classification.

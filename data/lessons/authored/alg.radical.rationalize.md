@@ -49,3 +49,11 @@ Rationalise $\dfrac{1}{2+\sqrt3}$.
 ### Common mistake
 
 Multiplying by $\sqrt3$ instead of the conjugate; that clears the radical only when the denominator is a single term.
+
+## Definition
+
+A denominator containing a square root is not wrong, but it is inconvenient to compare and to add.
+
+## Related concepts
+
+This lesson builds on Simplify square roots and provides the foundation for Rationalizing with conjugates.

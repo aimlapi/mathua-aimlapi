@@ -2,6 +2,8 @@
 
 The Kronecker product builds a larger matrix from every pair of entries. It is the tensor product written in coordinates.
 
+This lesson develops Kronecker products in linear algebra. It brings together Dimensions, Entries and Trace and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dimensions
 
 If A is m by n and B is p by q, then A tensor B is m p by n q. A 2x2 tensor a 2x2 is therefore 4x4. The dimensions multiply independently in each direction.
@@ -43,3 +45,11 @@ Take $A=I_2$ and $B=\begin{pmatrix}1&2\\3&4\end{pmatrix}$.
 ### Common mistake
 
 Using $\det(A\otimes B)=\det A\det B$; the correct power is $(\det A)^n(\det B)^m$ for $A$ of size $m$ and $B$ of size $n$.
+
+## Definition
+
+It is the tensor product written in coordinates.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and applies them to Kronecker products.

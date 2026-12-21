@@ -47,3 +47,19 @@ In a triangle AB = 8, AC = 12, and the bisector from A meets BC at D with BC = 1
 **Answer.** BD = 4, DC = 6.
 
 **Check.** 4/6 = 2/3 = 8/12, and 4 + 6 = 10, satisfying both conditions.
+
+## Definition
+
+Bisecting an Angle is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The angle bisector theorem is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Triangle angle sum is 180 degrees and Isosceles triangles and provides the foundation for The incenter.

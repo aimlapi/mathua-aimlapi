@@ -2,6 +2,8 @@
 
 The apothem of a regular polygon is the perpendicular distance from its centre to a side. It turns the polygon into congruent isosceles triangles.
 
+This lesson develops Apothem and area in geometry. It brings together The apothem, The perimeter and Worked count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The apothem
 
 A regular polygon with \(n\) sides and side length \(s\) has apothem \(a\). The radius, the apothem and half a side form a right triangle.
@@ -31,3 +33,15 @@ Join the centre to two adjacent vertices, forming an isosceles triangle with bas
 ## Worked example
 
 A regular hexagon has side 6. Find its apothem and area. **Step 1.** a = 3/tan(π/6) = 3/(1/√3) = 3√3. **Step 2.** Perimeter 36. **Step 3.** Area ½·3√3·36 = 54√3 ≈ 93.5. **Answer.** a = 3√3, A = 54√3. **Check.** A regular hexagon is six equilateral triangles of side 6, each area 9√3, total 54√3.
+
+## Definition
+
+The apothem of a regular polygon is the perpendicular distance from its centre to a side.
+
+### Common mistake
+
+A common mistake when working with Apothem and area is to skip the step "Name the apothem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Areas of regular polygons and applies them to Apothem and area.

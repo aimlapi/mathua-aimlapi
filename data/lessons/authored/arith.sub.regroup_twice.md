@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Borrowing across the zero without changing it to nine, which leaves an extra ten in the answer.
+
+## Definition
+
+Borrowing twice means one column passes a ten to the next and that column passes another on.
+
+## Related concepts
+
+This lesson builds on Subtraction with borrowing and applies them to Subtraction with regrouping in two columns.

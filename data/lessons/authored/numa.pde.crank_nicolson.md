@@ -43,3 +43,11 @@ Expanding about $t_{n+1/2}$ makes the two half-step evaluations combine into the
 ### Common mistake
 
 using Crank-Nicolson on a stiff problem with a rough initial condition; the $g	o-1$ behaviour produces oscillations that do not decay.
+
+## Definition
+
+It is second order in time and unconditionally stable, which makes it a default for diffusion.
+
+## Related concepts
+
+This lesson builds on The implicit heat scheme and applies them to The Crank-Nicolson scheme.

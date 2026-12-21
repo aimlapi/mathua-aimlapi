@@ -21,3 +21,11 @@ The unknown subtrahend is the part of the minuend that the difference does not a
 ### Common mistake
 
 If \(\frac{7}{8} - x = \frac{1}{4}\), then \(x = \frac{7}{8} - \frac{2}{8} = \frac{5}{8}\), not \(\frac{9}{8}\) from adding. The subtrahend is what was removed, so it cannot exceed the minuend when the difference is positive.
+
+## Definition
+
+The subtrahend is the number taken away in a subtraction.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and applies them to Finding a missing subtrahend.

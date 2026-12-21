@@ -47,3 +47,11 @@ Take $m=1$, $k=1$, so frequencies 1 and $\sqrt3$.
 ### Common mistake
 
 Keeping the coupling in both equations but ignoring it in the frequencies, which predicts a single resonance and misses the antisymmetric mode entirely.
+
+## Definition
+
+Each mode oscillates at its own frequency, and the general solution is a sum of modes.
+
+## Related concepts
+
+This lesson builds on The matrix exponential and applies them to Coupled oscillators.

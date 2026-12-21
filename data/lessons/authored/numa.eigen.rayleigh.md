@@ -2,6 +2,8 @@
 
 The Rayleigh quotient is a weighted average of the eigenvalues with weights from the vector components. It is stationary exactly at the eigenvectors.
 
+This lesson develops The Rayleigh quotient in numerical analysis. It brings together Definition, Stationarity and Convergence rate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 For a symmetric matrix, \(R(x)=x^{T}Ax/x^{T}x\) lies between the smallest and largest eigenvalue. Scaling \(x\) leaves the quotient unchanged.
@@ -41,3 +43,7 @@ Expand $x=\sum c_iu_i$ in the orthonormal eigenbasis: $\rho(x)=\sum\lambda_ic_i^
 ### Common mistake
 
 using the Rayleigh quotient as an eigenvalue estimate without normalising $x$, which changes the value.
+
+## Related concepts
+
+This lesson builds on The power method and applies them to The Rayleigh quotient.

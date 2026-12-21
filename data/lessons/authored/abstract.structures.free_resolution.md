@@ -2,6 +2,8 @@
 
 A free resolution presents a module as the homology of a complex of free modules. Its length measures homological dimension.
 
+This lesson develops Free resolutions in abstract algebra. It brings together Construction, Betti numbers and Length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Construction
 
 Choose a free module surjecting onto the module, then repeat with the kernel until the kernel is free or zero.
@@ -45,3 +47,15 @@ Build a free resolution of $\mathbb{Z}/2$ over $\mathbb{Z}$.
 ### Counterexample
 
 Resolutions need not be finite even for finitely generated modules over non-regular rings, which is why homological dimension is informative. Over $R = k[x]/(x^2)$ the module $k$ has resolution $\cdots \to R \xrightarrow{x} R \xrightarrow{x} R \to k \to 0$, continuing indefinitely, so $k$ has infinite projective dimension. The ring is not regular, and finite resolutions exist exactly for modules of finite projective dimension.
+
+## Definition
+
+Choose a free module surjecting onto the module, then repeat with the kernel until the kernel is free or zero.
+
+### Common mistake
+
+A common mistake when working with Free resolutions is to skip the step "Cover the module" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Finitely generated modules and applies them to Free resolutions.

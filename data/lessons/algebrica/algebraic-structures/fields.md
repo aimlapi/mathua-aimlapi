@@ -1,5 +1,6 @@
 # Fields
 
+This lesson develops Fields: definition, examples, and properties in abstract algebra. It brings together Definition, Properties and Algebraic hierarchy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -124,3 +125,11 @@ Determine the simple modules over a field $k$.
 ### Counterexample
 
 A ring with exactly two ideals can still fail to be a field if it is not commutative or lacks an identity, so the commutative-with-identity setting is doing work. The ring of $2\times 2$ matrices over a field has exactly two two-sided ideals, $(0)$ and the whole ring, since it is simple as a ring, yet it is not a division ring: a nonzero matrix can be singular. Left ideals abound, and simplicity as a ring is not the same as being a field.
+
+### Common mistake
+
+A common mistake when working with Fields: definition, examples, and properties is to skip the step "Add and subtract inside (F,+)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rings and fields and provides the foundation for Modules: definition, examples, and properties, Polynomial rings and field extensions and Characteristic of a field.

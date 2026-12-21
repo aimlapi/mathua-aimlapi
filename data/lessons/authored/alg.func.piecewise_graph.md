@@ -41,3 +41,11 @@ Each branch is an ordinary function restricted to a subset of the domain, so its
 ### Common mistake
 
 drawing both branches through the join, which hides the jump or invents a value.
+
+## Definition
+
+A piecewise function is several rules sharing one domain.
+
+## Related concepts
+
+This lesson builds on Function notation f(x) and applies them to Piecewise function graphs.

@@ -44,3 +44,15 @@ The inner sum runs over the divisors of \(k\). All rearrangements are valid insi
 \sum_{n,m\ge 1}|a_n||x|^{nm}\le\sum_{n\ge 1}|a_n|\frac{|x|^n}{1-|x|^n}<\infty
 \]
 when \(a_n\) grows at most polynomially and \(|x|<1\). With \(a_n=1\) the coefficient is \(d(k)\), and with \(a_n=n\) it is \(\sigma(k)\). The identity is the bridge between Lambert series and divisor sums, and it is the reason divisor problems are often stated as coefficient problems for a Lambert series.
+
+## Definition
+
+The transformation is exact inside the radius.
+
+### Common mistake
+
+A common mistake when working with Lambert series is to skip the step "State the Lambert-series form" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and Geometric series and its sum and applies them to Lambert series.

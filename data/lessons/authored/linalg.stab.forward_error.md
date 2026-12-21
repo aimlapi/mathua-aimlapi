@@ -45,3 +45,11 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, $\kappa=10^{3}$, relative pertur
 ### Common mistake
 
 Believing a small residual implies a small forward error, or using $\kappa$ computed in a different norm from the perturbation.
+
+## Definition
+
+It is the quantity a user cares about, but it is usually the hardest to bound.
+
+## Related concepts
+
+This lesson builds on The condition number and provides the foundation for Backward error.

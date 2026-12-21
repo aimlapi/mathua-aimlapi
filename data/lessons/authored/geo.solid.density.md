@@ -1,5 +1,7 @@
 # Density and volume
 
+This lesson develops Density and volume in geometry. It brings together Density from mass and volume, Mass from density and Volume from density and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density from mass and volume
 
 Density is mass divided by volume. The units are mass units per volume unit, such as grams per cubic centimetre. Divide after converting both quantities to compatible units.
@@ -31,3 +33,19 @@ Density is a material property measured as the ratio, and rearranging gives the 
 ## Worked example
 
 A block of volume 250 cm³ has mass 675 g. Find its density and the mass of a 400 cm³ block of the same material. **Step 1.** ρ = 675/250 = 2.7 g/cm³. **Step 2.** m = 2.7·400. **Step 3.** That is 1080 g. **Answer.** 2.7 g/cm³ and 1080 g. **Check.** 1080/400 = 2.7, recovering the density.
+
+## Definition
+
+Density is mass divided by volume.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Density and volume is to skip the step "Identify the given information for density from mass and volume" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of rectangular prism and applies them to Density and volume.

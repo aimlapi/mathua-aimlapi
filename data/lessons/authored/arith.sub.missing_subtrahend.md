@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Adding 20 and 13 instead of subtracting, which gives 33 and cannot satisfy the equation.
+
+## Definition
+
+A missing subtrahend is the number that must be subtracted to reach a known result.
+
+## Related concepts
+
+This lesson builds on Subtraction with borrowing and applies them to Missing subtrahend.

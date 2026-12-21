@@ -2,6 +2,8 @@
 
 A direct limit glues a directed system of modules into one module. It is the colimit of the diagram.
 
+This lesson develops Direct limits in abstract algebra. It brings together Definition, Universal property and Stages and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Elements of the limit are equivalence classes of elements in the system, with two elements identified once they agree later.
@@ -45,3 +47,11 @@ Compute the direct limit of $\mathbb{Z} \xrightarrow{2}\mathbb{Z} \xrightarrow{2
 ### Counterexample
 
 Inverse limits are not exact in the same way, which is why the two constructions differ. The inverse system $\mathbb{Z} \xleftarrow{2}\mathbb{Z} \xleftarrow{2}\cdots$ has inverse limit 0, since an element must be divisible by all powers of 2, while each term is $\mathbb{Z}$; the derived functor $\varprojlim^1$ detects the loss. Exactness of inverse limits requires a Mittag-Leffler condition.
+
+### Common mistake
+
+A common mistake when working with Direct limits is to skip the step "Take the disjoint union" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modules: definition, examples, and properties and applies them to Direct limits.

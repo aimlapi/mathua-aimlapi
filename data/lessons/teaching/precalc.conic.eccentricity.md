@@ -1,5 +1,7 @@
 # Eccentricity of a Conic
 
+This lesson develops Eccentricity of a conic in precalculus. It brings together A measure of shape, Ellipses and hyperbolas and The parabola case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A measure of shape
 
 Eccentricity describes how far a conic departs from a circle.
@@ -49,3 +51,11 @@ Take $\frac{x^2}{25}+\frac{y^2}{16}=1$.
 ### Common mistake
 
 Using $e=b/a$. For the ellipse above $b/a=4/5=0.8$, which is not the eccentricity and does not classify the curve.
+
+## Definition
+
+Eccentricity describes how far a conic departs from a circle.
+
+## Related concepts
+
+This lesson builds on Ellipses: standard form, vertices, and foci and Hyperbolas: standard form and foci and applies them to Eccentricity of a conic.

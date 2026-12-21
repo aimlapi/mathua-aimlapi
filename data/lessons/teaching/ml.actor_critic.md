@@ -45,3 +45,7 @@ The advantage is the difference between the action's value and the state's value
 ### Common mistake
 
 training the actor on the critic output before the critic has learned anything; the early advantages are noise and the policy degrades.
+
+## Related concepts
+
+This lesson builds on Policy gradients and applies them to Actor-critic methods.

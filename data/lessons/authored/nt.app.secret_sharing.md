@@ -2,6 +2,8 @@
 
 Secret sharing splits a secret into shares so that any threshold of them reconstructs it. Shamir's scheme uses polynomial interpolation modulo a prime.
 
+This lesson develops Shamir secret sharing in number theory. It brings together The polynomial, Interpolation and The prime and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The polynomial
 
 A random polynomial of degree one less than the threshold hides the secret in its constant term. Fewer than threshold shares leave every constant term possible.
@@ -47,3 +49,11 @@ Share the secret $s=7$ in a 2-of-3 scheme over $\mathbb F_{23}$ with $f(x)=7+5x$
 ### Common mistake
 
 Using integer arithmetic instead of arithmetic in a field. Sharing over $\mathbb Z$ fails because a single share can often be rounded toward a bound on $s$; the scheme needs $p$ prime and all operations mod $p$. The second error is handing out shares with $x_i=0$, which publishes the secret directly.
+
+## Definition
+
+Inverses exist because every nonzero residue is a unit.
+
+## Related concepts
+
+This lesson builds on Modular inverses and Chinese remainder theorem and applies them to Shamir secret sharing.

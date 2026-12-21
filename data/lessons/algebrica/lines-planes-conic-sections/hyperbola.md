@@ -1,3 +1,5 @@
+This lesson develops Hyperbola: equation and graph in algebra. It brings together Conic sections intro, What is a hyperbola and Difference of distances and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to conic sections
 
 When introducing the [parabola](<../parabola>), we saw that when a plane intersects a cone, the resulting shape, when projected onto the plane, can be a [circumference](<../circumference>), a [parabola](<../parabola>), an [ellipse](<../ellipse>), or a hyperbola. These curves are collectively referred to as conics. More formally, a conic is a second-degree algebraic curve in the plane. It is defined as the set of points \( (x, y) \in \mathbb{R}^2 \) that satisfy a general quadratic equation in the variables \( x \) and \( y \):
@@ -94,3 +96,7 @@ $\frac{x^2}{9}-\frac{y^2}{16}=1$ gives $a=3$, $b=4$, $c=5$.
 ### Common mistake
 
 Swapping the asymptote slope to $a/b$. The branches open along $x$, rise $b$ for every $a$ of run, so the slope is $b/a$.
+
+## Related concepts
+
+This lesson builds on Equation and graph of a circle and provides the foundation for Classifying a conic from its equation.

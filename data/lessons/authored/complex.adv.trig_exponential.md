@@ -50,3 +50,11 @@ Evaluate $\sin(1+i)$.
 ### Common mistake
 
 Assuming $|\sin z|\le1$ persists in the complex plane. The bound comes from the real identity $|\sin x|\le1$; the complex formula $|\sin z|^2=\sin^2x+\sinh^2y$ grows like $e^{2|y|}/4$, so $\sin(1+i)$ already exceeds 1 in modulus, and by Liouville no nonconstant entire function is bounded.
+
+## Definition
+
+That is the identity to know: cosine is the even part of the exponential, its average under \(\theta \mapsto -\theta\).
+
+## Related concepts
+
+This lesson builds on Exponential form of complex numbers (Euler's formula) and Trigonometric identities and provides the foundation for Zeros of complex trigonometric functions and Chebyshev polynomials.

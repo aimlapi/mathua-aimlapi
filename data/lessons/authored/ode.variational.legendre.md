@@ -41,3 +41,7 @@ Take the second variation with a bump $h$ supported in a small interval around $
 ### Common mistake
 
 Reading $L_{y'y'}>0$ as sufficient. It is necessary; sufficiency also needs the Jacobi condition that no conjugate point lies in the interval.
+
+## Related concepts
+
+This lesson builds on The variational Euler-Lagrange equation and provides the foundation for Hamilton's equations.

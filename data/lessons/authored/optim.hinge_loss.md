@@ -47,3 +47,11 @@ produces a maximum-margin classifier: only points with margin below one contribu
 ### Common mistake
 
 Reading a zero hinge loss as "correctly classified with confidence". Zero only means the margin exceeds one; the model's score is still uncalibrated and says nothing about a probability.
+
+## Definition
+
+The hinge loss penalises a margin that is too small and is zero once the margin is wide enough.
+
+## Related concepts
+
+This lesson builds on Nonsmooth optimality and applies them to The hinge loss.

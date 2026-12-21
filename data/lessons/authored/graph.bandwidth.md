@@ -2,6 +2,8 @@
 
 Bandwidth is the smallest stretch of any edge under a linear layout of the vertices.
 
+This lesson develops Graph bandwidth in graph theory. It brings together The definition, Values and Relation to pathwidth and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Bandwidth is the minimum over vertex orderings of the largest difference between the positions of an edge's endpoints. Equivalently, every window of \(b+1\) consecutive positions is a vertex separator of the graph.
@@ -41,3 +43,7 @@ In any labeling the neighbours of a maximum-degree vertex occupy distinct labels
 ### Common mistake
 
 using the vertex count as an upper bound without constructing a labeling; the alternating construction is what attains 2.
+
+## Related concepts
+
+This lesson builds on Treewidth and applies them to Graph bandwidth.

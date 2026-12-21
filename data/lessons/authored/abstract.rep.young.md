@@ -2,6 +2,8 @@
 
 Young diagrams index the irreducible representations of symmetric groups. Standard tableaux of a shape form a basis of the representation.
 
+This lesson develops Young tableaux in abstract algebra. It brings together Diagrams, Standard tableaux and Hook length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Diagrams
 
 A partition of n draws as rows of boxes, with row lengths weakly decreasing.
@@ -45,3 +47,15 @@ Decompose the permutation representation of $S_4$ on two-element subsets.
 ### Counterexample
 
 The indexing by partitions does not extend to arbitrary groups, and treating Young diagrams as a general tool is a common overreach. For $A_4$ of order 12 there are four conjugacy classes but the partition description of $S_4$ does not restrict cleanly: the two 2-dimensional irreducibles of $S_4$ become conjugate under $A_4$ and merge into one, giving three irreducibles rather than four. The theory is specific to symmetric groups, with a modified rule for alternating groups.
+
+## Definition
+
+Write the first step of every instance down before you compute the final value, because the grader checks the number but the method is what the next concept assumes.
+
+### Common mistake
+
+A common mistake when working with Young tableaux is to skip the step "Draw the rows" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and applies them to Young tableaux.

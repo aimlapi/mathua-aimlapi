@@ -39,3 +39,11 @@ Show $\sum_{n=1}^{\infty} \frac{(-1)^n}{n^2}$ converges absolutely.
 ### Counterexample
 
 Convergence does not imply absolute convergence. The alternating harmonic series $\sum (-1)^{n+1}/n$ converges to $\ln 2$ by the alternating series test, while $\sum 1/n$ diverges. Such a series is called conditionally convergent, and its terms can be rearranged to produce any sum at all, which is why absolute convergence is the hypothesis that stability under rearrangement needs.
+
+### Common mistake
+
+A common mistake when working with Absolute and conditional convergence is to skip the step "Form the series of absolute values" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Absolute and conditional convergence and provides the foundation for Rearrangement of series and Dirichlet's test for series.

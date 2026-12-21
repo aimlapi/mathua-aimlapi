@@ -39,3 +39,11 @@ Show $\mathbb{Q}$ is countable.
 ### Counterexample
 
 Countability does not survive taking power sets or function spaces. The set $\mathbb{N}^{\mathbb{N}}$ of all sequences of naturals is uncountable: if $s^{(1)}, s^{(2)}, \ldots$ enumerated it, the sequence $d(n) = s^{(n)}(n) + 1$ would differ from $s^{(n)}$ at position $n$, so it is missing from the list. The set of finite subsets of $\mathbb{N}$ is countable, and this contrast shows the line is drawn at finite support.
+
+### Common mistake
+
+A common mistake when working with Countable sets is to skip the step "Exhibit a listing of the set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Density of the rationals and provides the foundation for The uncountability of the reals and The Schroder-Bernstein theorem.

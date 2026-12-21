@@ -2,6 +2,8 @@
 
 **Sum-to-product:** identities that rewrite a sum or difference of two sines or cosines as a product, the inverse direction of the product-to-sum formulas.
 
+This lesson develops Sum-to-product formulas in trigonometry. It brings together The four sums, Deriving them and Uses and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The four sums
 
 A sum of two sines is twice the sine of the average angle times the cosine of the half difference. A difference of two sines is twice the cosine of the average times the sine of the half difference. A sum of two cosines is twice the cosine of the average times the cosine of the half difference, and a difference of two cosines is minus twice the sine of the average times the sine of the half difference. Every one of them uses the average and the half difference of the two angles.
@@ -39,3 +41,11 @@ Factor $\sin 70^\circ + \sin 10^\circ$.
 ### Counterexample
 
 Sum-to-product requires the two terms to have the same frequency, and applying it across different frequencies is invalid. $\sin x + \sin 2x$ does not factor by the formula with $A = x$, $B = 2x$ into a single product of the same kind, because the derivation assumes equal amplitudes of the same frequency. The identity is a factorisation tool for a specific shape, not a general algebraic rule.
+
+### Common mistake
+
+A common mistake when working with Sum-to-product formulas is to skip the step "Average the two angles" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sum and difference formulas and Trigonometric identities and provides the foundation for Chebyshev polynomials of the second kind.

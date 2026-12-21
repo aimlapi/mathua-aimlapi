@@ -2,6 +2,8 @@
 
 Cographs are built from single vertices by disjoint union and join. They are exactly the graphs with no induced path on four vertices.
 
+This lesson develops Cographs in graph theory. It brings together Cotrees, Complement and joins and P4-free graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cotrees
 
 A cotree records how a cograph is built. Leaves are vertices, and internal nodes are labelled union or join. A binary cotree with n leaves has n minus one internal nodes.
@@ -37,3 +39,11 @@ If $G$ has no induced $P_4$, then either $G$ or its complement is disconnected: 
 ### Common mistake
 
 calling $P_4$ a cograph; it is the minimal forbidden induced subgraph.
+
+## Definition
+
+Cographs are built from single vertices by disjoint union and join.
+
+## Related concepts
+
+This lesson builds on The complement of a graph and applies them to Cographs.

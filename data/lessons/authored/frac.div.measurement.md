@@ -22,3 +22,11 @@ Measurement division counts groups, so the quotient need not be a whole number.
 Asking how many groups of \(\frac{3}{4}\) fit into 2 gives \(2 \div \frac{3}{4} = \frac{8}{3}\),
 which means two full groups and two thirds of another. Truncating to 2 discards a real part
 of the answer.
+
+## Definition
+
+A remainder smaller than one group may appear when the total is not an exact multiple.
+
+## Related concepts
+
+This lesson builds on Fraction division word problems and applies them to Measurement division with fractions.

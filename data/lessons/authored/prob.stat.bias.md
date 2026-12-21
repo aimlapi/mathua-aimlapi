@@ -2,6 +2,8 @@
 
 The bias of an estimator is the difference between its expected value and the true parameter. An unbiased estimator is correct on average.
 
+This lesson develops Bias of an estimator in probability theory. It brings together Definition, Sample variance and Trade-off and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Bias is \(E[\hat\theta]-\theta\). It can be positive, negative or zero.
@@ -68,3 +70,7 @@ The unbiased estimator has \(E[S^{2}]=4\).
 ### Common mistake
 
 The plug-in variance is not unbiased even though each \(X_i\) is unbiased for \(\mu\). The deviations are taken from \(\bar X\), which is fitted to the same data, so the sum of squares loses one degree of freedom. Dividing by \(n-1\) restores the expectation.
+
+## Related concepts
+
+This lesson builds on Estimators and provides the foundation for Consistency.

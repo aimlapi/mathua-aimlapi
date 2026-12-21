@@ -45,3 +45,11 @@ Evaluate $\cosh(1+i)$ and verify the identity numerically.
 ### Common mistake
 
 Hyperbolic functions are unbounded on the imaginary axis and bounded only in the real direction, the opposite of sine and cosine. So $\cosh(iy)=\cos y$ stays in $[-1,1]$, while $\cosh(x)$ grows like $e^x/2$; writing $|\cosh z|\le1$ for complex $z$ is false, since $\cosh(1+i)$ has modulus about 1.29.
+
+## Definition
+
+The hyperbolic functions are defined by \(\cosh x = \frac{e^x + e^{-x}}{2}\) and \(\sinh x = \frac{e^x - e^{-x}}{2}\).
+
+## Related concepts
+
+This lesson builds on Exponential form of complex numbers (Euler's formula) and provides the foundation for Bessel functions of complex order.

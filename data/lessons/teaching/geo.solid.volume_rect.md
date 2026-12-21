@@ -64,3 +64,15 @@ The volume counts unit cubes along each edge, giving l·w·h. The surface has th
 ## Worked example
 
 Find volume and surface area of a 3 by 4 by 5 box. **Step 1.** V = 60. **Step 2.** Faces 12, 15, 20. **Step 3.** Surface 2(47) = 94. **Answer.** 60 cubic units, 94 square units. **Check.** The box holds 60 unit cubes, and six faces with the listed areas sum to 94.
+
+## Definition
+
+A rectangular prism is a box shape: six rectangles meeting at right angles.
+
+### Common mistake
+
+A common mistake when working with Volume of rectangular prism is to skip the step "Tile the bottom layer as 5 times 4 cubes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of rectangles and parallelograms and Multiply three-digit by one-digit and provides the foundation for Surface area of rectangular prism, The volume of a pyramid, Spheres and Cross sections of solids.

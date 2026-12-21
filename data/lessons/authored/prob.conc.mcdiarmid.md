@@ -66,3 +66,11 @@ McDiarmid's inequality says nothing about the variance, and a small variance doe
 not make the \(c_i\) small. The bound is driven by how much one coordinate can move
 the function, which is why it applies to the number of occupied bins without any
 computation of that number's variance.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Hoeffding's inequality and applies them to McDiarmid's inequality.

@@ -67,3 +67,15 @@ Ties reduce the variance of the ranks, so the uncorrected $H$ is slightly too la
 $$1 - \frac{\sum_t (t^3 - t)}{N^3 - N},$$
 
 where $t$ runs over the sizes of tied groups, restores the correct scale. The test compares distributions in the sense of stochastic ordering; a significant result does not identify which group differs.
+
+## Definition
+
+The Kruskal-Wallis test compares three or more independent groups without assuming that the data are normal.
+
+### Common mistake
+
+A common mistake when working with Kruskal-Wallis test is to skip the step "Pool and sort the observations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Nonparametric tests and applies them to Kruskal-Wallis test.

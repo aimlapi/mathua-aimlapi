@@ -26,3 +26,11 @@ Cross-checking is a test of equality, not a way to generate an equivalent fracti
 \(\frac{3}{4}\) and \(\frac{9}{12}\) pass because \(3\cdot 12=4\cdot 9=36\); \(\frac{3}{4}\) and
 \(\frac{6}{8}\) also pass. Multiplying across, \(3\cdot 6\) against \(4\cdot 8\), mixes the fractions
 and tests nothing.
+
+## Definition
+
+Two fractions are equal exactly when their cross products agree.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and applies them to Checking equivalence by cross multiplication.

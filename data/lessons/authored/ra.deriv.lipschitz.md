@@ -2,6 +2,8 @@
 
 A Lipschitz function changes no faster than a fixed multiple of the distance. The multiple is a quantitative measure of regularity.
 
+This lesson develops Lipschitz continuity in real analysis. It brings together The Lipschitz constant, Contraction and absolute continuity and Functions that fail and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Lipschitz constant
 
 The least \(L\) with \(|f(x)-f(y)| \le L|x-y|\) is the Lipschitz constant. For \(f(t) = 3t + 1\) it is 3, and for \(\sin t\) it is 1. A differentiable function with bounded derivative is Lipschitz with \(L\) equal to the supremum of \(|f'|\).
@@ -41,3 +43,15 @@ Show $f(x) = \sqrt{x}$ is uniformly continuous on $[1,4]$ with a Lipschitz const
 ### Counterexample
 
 Uniform continuity is strictly weaker. On $[0,1]$ the function $\sqrt x$ is uniformly continuous, being continuous on a compact set, but it is not Lipschitz: at $x = 0$ and $y = h$ the ratio $\frac{\sqrt h}{h} = h^{-1/2}$ is unbounded as $h \to 0$. No constant $L$ can control the vertical slope at the origin, and the derivative blow-up is exactly what Lipschitz rules out.
+
+## Definition
+
+The multiple is a quantitative measure of regularity.
+
+### Common mistake
+
+A common mistake when working with Lipschitz continuity is to skip the step "Divide the change in values by the change in inputs" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform continuity and applies them to Lipschitz continuity.

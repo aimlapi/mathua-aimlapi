@@ -1,5 +1,7 @@
 # Slope from two points
 
+This lesson develops Slope from two points in geometry. It brings together Rise over run, From two points and What the slope tells you and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rise over run
 
 The slope of a line is its rise divided by its run: how much the height changes for each unit of horizontal movement. Between two points the rise is the difference in the y-coordinates and the run is the difference in the x-coordinates.
@@ -29,3 +31,15 @@ Slope measures vertical change per unit horizontal change, so it is the ratio of
 ## Worked example
 
 Find the slope through (2,1) and (5,7). **Step 1.** Rise 6, run 3. **Step 2.** m = 6/3 = 2. **Step 3.** The line rises two units per unit right. **Answer.** 2. **Check.** Moving from (5,7) by (1,2) gives (6,9), which lies on the same line.
+
+## Definition
+
+The slope of a line is its rise divided by its run: how much the height changes for each unit of horizontal movement.
+
+### Common mistake
+
+A common mistake when working with Slope from two points is to skip the step "Define slope as rise over run" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lines in the coordinate plane and provides the foundation for Vectors in the plane.

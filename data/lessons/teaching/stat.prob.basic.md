@@ -1,3 +1,5 @@
+This lesson develops Basic probability: P(event) = favourable / total in statistics. It brings together What a probability is, The axioms and what follows from them and Derivation of equally likely outcomes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What a probability is
 
 A probability model describes a random experiment before it happens. The experiment has a set of possible outcomes, called the sample space, and an event is any subset of that space. A probability is a number from 0 to 1 assigned to each event that measures how much of the long-run behaviour of the experiment the event accounts for. Repeating the experiment many times produces a relative frequency for the event, and that frequency settles near the probability; it does not have to equal it in any short run. A fair coin tossed twice can show two heads, even though the probability of heads on each toss is one half.
@@ -34,3 +36,15 @@ So counting outcomes is a way of computing probability, but only under the equal
 2. A fair die is rolled once. Find the probability of rolling a number greater than four.
 
 Answers: (1) $4/10 = 2/5$ for red and $6/10 = 3/5$ for not red; the two sum to 1. (2) The outcomes are five and six, so $2/6 = 1/3$.
+
+## Definition
+
+A probability model describes a random experiment before it happens.
+
+### Common mistake
+
+A common mistake when working with Basic probability: P(event) = favourable / total is to skip the step "Name the sample space of an experiment" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on What is a fraction and Calculate the mean and provides the foundation for Gini impurity, Complement of an event, Discrete random variables and Continuous random variables.

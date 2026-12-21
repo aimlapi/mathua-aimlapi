@@ -1,5 +1,7 @@
 # The Riemann zeta function as a series
 
+This lesson develops The Riemann zeta function as a series in calc2. It brings together The defining series, Convergence for s greater than one and Special values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The defining series
 
 The zeta function is the series \(\zeta(s) = \sum_{n=1}^{\infty} n^{-s}\). At \(s = 2\) the first four terms are 1, 0.25, 0.1111 and 0.0625, whose sum is 1.4236 against the true value 1.6449. The gap is the tail. It shrinks as more terms are added.
@@ -35,3 +37,15 @@ because expanding the product chooses one power of each prime and every positive
 \eta(s)=\sum_{n\ge1}\frac{(-1)^{n-1}}{n^s}=(1-2^{1-s})\zeta(s)
 \]
 continues \(\zeta\) to \(\operatorname{Re}s>0\) with a simple pole at \(s=1\) of residue one, since \(\eta(1)=\ln2\) and \(1-2^{1-s}\sim(s-1)\ln2\). Further continuation uses the functional equation, which relates \(\zeta(s)\) to \(\zeta(1-s)\).
+
+## Definition
+
+The zeta function is the series \(\zeta(s) = \sum_{n=1}^{\infty} n^{-s}\).
+
+### Common mistake
+
+A common mistake when working with The Riemann zeta function as a series is to skip the step "Write the zeta series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The p-series and Improper integrals and provides the foundation for The Dirichlet eta function.

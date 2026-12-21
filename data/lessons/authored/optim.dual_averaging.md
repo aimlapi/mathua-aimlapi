@@ -43,3 +43,11 @@ and choosing \(\eta_k \propto 1/\sqrt{k}\) gives \(O(\sqrt{K})\) regret. Because
 ### Common mistake
 
 Keeping the last gradient instead of the running sum. Without averaging the method degenerates to a subgradient step with a fixed direction, and alternating gradients produce persistent oscillation.
+
+## Definition
+
+It is the lazy counterpart of mirror descent, which applies each gradient immediately.
+
+## Related concepts
+
+This lesson builds on Mirror descent and Online gradient descent and applies them to Dual averaging.

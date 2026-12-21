@@ -2,6 +2,8 @@
 
 Piecewise functions are combined branch by branch. The sum or product is defined only where both functions are defined.
 
+This lesson develops Operating on piecewise functions in precalculus. It brings together Combining branches, Common domain and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Combining branches
 
 Evaluate each function on the branch that contains the input. Add or multiply the two values. The result is the value of the combined function at that input.
@@ -43,3 +45,11 @@ Each intersection $I_j\cap J_k$ is an interval on which both $f$ and $g$ have a 
 ### Common mistake
 
 Adding the branches that look most natural at the test point instead of splitting at every breakpoint. A missing breakpoint silently uses one formula on both sides of it.
+
+## Definition
+
+Piecewise functions are combined branch by branch.
+
+## Related concepts
+
+This lesson builds on Piecewise-defined functions and Arithmetic combinations of functions and applies them to Operating on piecewise functions.

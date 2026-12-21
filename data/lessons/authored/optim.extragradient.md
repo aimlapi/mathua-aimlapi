@@ -45,3 +45,11 @@ The predictor moves to where the operator is evaluated, so the correction uses a
 ### Common mistake
 
 Applying a single gradient step and calling it extragradient. Without the predictor the update is exactly the divergent method above; the second evaluation is what supplies the stability.
+
+## Definition
+
+The trial point is never kept.
+
+## Related concepts
+
+This lesson builds on The primal-dual saddle formulation and Projected gradient descent and provides the foundation for Optimistic gradient.

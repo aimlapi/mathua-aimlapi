@@ -43,3 +43,11 @@ Membership in \(Q^n\) is decided by one comparison, \(t \ge \|u\|_2\), costing \
 ### Common mistake
 
 Testing only the diagonal entries and concluding membership. \(\begin{pmatrix}1&2\\2&1\end{pmatrix}\) has positive diagonal and is indefinite; the off-diagonal entry breaks it.
+
+## Definition
+
+Membership is a square-root comparison, so it is cheap to evaluate.
+
+## Related concepts
+
+This lesson builds on Second-order cone programs and applies them to Testing cone membership.

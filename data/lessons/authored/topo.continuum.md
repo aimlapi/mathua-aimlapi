@@ -2,6 +2,8 @@
 
 Continua studies a continuum is a compact connected metric space. The lesson separates the setup, the computation and the interpretation so practice can test each move.
 
+This lesson develops Continua in topology. It brings together Connected unions, The continuum test and Cut points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Connected unions
 
 Connected unions starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
@@ -43,3 +45,15 @@ Let $X = [0,1]$ and $f : X \to \mathbb{R}^2$, $f(t) = (\cos 2\pi t, \sin 2\pi t)
 ### Counterexample
 
 "Continuum" does not mean "arc". The closed topologist's sine curve, the closure of $\{(x, \sin(1/x)) : 0 < x \le 1\}$ together with $\{0\} \times [-1,1]$, is compact, connected and metrizable, so it is a continuum. It is not path-connected, so it is not an arc, and no homeomorphism carries it onto $[0,1]$.
+
+## Definition
+
+Continua studies a continuum is a compact connected metric space.
+
+### Common mistake
+
+A common mistake when working with Continua is to skip the step "State the relation behind continua" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Connected spaces and applies them to Continua.

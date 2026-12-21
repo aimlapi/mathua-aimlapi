@@ -2,6 +2,8 @@
 
 **Triple-angle:** identities for the sine, cosine and tangent of three times an angle, obtained by applying the double-angle formulas to the angle plus twice the angle.
 
+This lesson develops Triple-angle formulas in trigonometry. It brings together Sine of three times an angle, Cosine and tangent and Why the polynomials matter and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sine of three times an angle
 
 The sine of three times an angle expands to three times the sine minus four times the cube of the sine. The derivation writes the triple angle as the angle plus twice the angle, applies the sum formula, and then replaces the double-angle terms with their expressions in the single angle. Only the sine appears in the result, which is what makes the formula useful: the sine of the triple is a polynomial in the sine of the single angle.
@@ -39,3 +41,11 @@ Compute $\sin 3\theta$ for $\sin\theta = 1/2$.
 ### Counterexample
 
 The triple-angle formula is not three times the single-angle value, and the cubic term matters. For $\sin\theta = 1$, the formula gives $3 - 4 = -1$, while $3\sin\theta = 3$; indeed $\sin(3\pi/2) = -1$. The sign flip at this point is exactly the extra cubic term, and ignoring it inverts the answer.
+
+### Common mistake
+
+A common mistake when working with Triple-angle formulas is to skip the step "Split three times the angle into one plus two" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The double-angle formula and Pythagorean identity sin²θ + cos²θ = 1 and provides the foundation for Chebyshev polynomials of the first kind and The tangent triple-angle formula.

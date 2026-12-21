@@ -45,3 +45,11 @@ Classify $f(x)=x^4-3x^2$, $g(x)=x^3+x$ and $h(x)=x^2+x$.
 ### Common mistake
 
 Deciding on one test value. Checking $f(1)=f(-1)$ proves nothing about $x=2$; the identity must hold for every $x$ in the domain, which is why the algebraic substitution is the argument.
+
+## Definition
+
+The first graph is symmetric about the y-axis and the second about the origin.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and applies them to Parity of functions.

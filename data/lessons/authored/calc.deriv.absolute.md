@@ -55,3 +55,11 @@ On the open pieces the chain rule gives \(F'(x)=2x\) for \(|x|>1\) and \(F'(x)=-
 ### Common mistake
 
 Writing \(\frac{d}{dx}|x|=1\) is wrong for negative \(x\): the graph falls with slope \(-1\). A second error is to assume \(|g|\) inherits every derivative of \(g\); the corner at a zero of \(g\) survives unless \(g'\) also vanishes there, and even then the second derivative usually fails.
+
+## Definition
+
+Its one-sided derivatives are minus one and one, so the derivative does not exist there.
+
+## Related concepts
+
+This lesson builds on The derivative as a limit and Limits with absolute values and applies them to Derivatives of absolute value functions.

@@ -1,5 +1,7 @@
 # Least-Squares Solutions
 
+This lesson develops Least-squares solutions in linear algebra. It brings together When a system has no solution, The normal equations and Residuals and fit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## When a system has no solution
 
 An overdetermined system usually has no exact solution, because the right-hand side does not lie in the column space of the coefficient matrix. Least squares replaces the impossible exact solution with the vector in the column space that is closest to the data.
@@ -55,3 +57,11 @@ Fit $y=a+bx$ to $(0,1)$, $(1,2)$, $(2,4)$.
 ### Common mistake
 
 Solving $Ax=b$ when it is inconsistent, or minimising the vertical instead of the orthogonal distance. The normal equations are the geometric statement that the residual is perpendicular to the fit.
+
+## Definition
+
+Least squares replaces the impossible exact solution with the vector in the column space that is closest to the data.
+
+## Related concepts
+
+This lesson builds on Projection onto a subspace and Row reduction and echelon forms and applies them to Least-squares solutions.

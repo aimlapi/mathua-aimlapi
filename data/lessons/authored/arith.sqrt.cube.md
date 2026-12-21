@@ -35,3 +35,11 @@ Check a cube root by cubing the answer. If the cube returns the radicand, the ro
 ### Common mistake
 
 Cubing the number when the question asks for its cube root. \(3^3 = 27\), so \(\sqrt[3]{27} = 3\), not 9.
+
+## Definition
+
+The cube root of a number is the value whose cube gives that number.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and applies them to Cube roots of perfect cubes.

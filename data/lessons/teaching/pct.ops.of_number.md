@@ -378,3 +378,11 @@ Find 15% of 80.
 ### Common mistake
 
 "Of" means multiply, not divide. Dividing 80 by 15 gives 5.33, which is the number whose 15% would be 80, not 15% of 80. The base times the rate gives the part, and reversing the operation answers a different question.
+
+## Definition
+
+The result is a part of the whole, so its size relative to the base is exactly the percentage.
+
+## Related concepts
+
+This lesson builds on Convert percentage to decimal and Multiply two-digit numbers and provides the foundation for A percentage of a fraction, What percentage is A of B, Percentage increase and decrease and Commission.

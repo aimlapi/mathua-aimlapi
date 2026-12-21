@@ -122,3 +122,15 @@ The bound is worth reading: the gap is at most the mesh times the total variatio
 The criterion explains both examples: the Dirichlet function is discontinuous everywhere, and \([a,b]\) does not have measure zero; Thomae's function is discontinuous on the countable set of rationals, which does have measure zero. The proof of the general criterion needs the language of measure theory, in particular the structure of open covers and the oscillation sets \(\{x : \omega_f(x) \ge 1/n\}\). The epsilon criterion proved above is the part that can be used without that language, and it is enough to prove integrability for continuous, monotone and finitely discontinuous functions.
 
 The next concept, the fundamental theorem of calculus, shows that for a continuous integrand the integral can be differentiated back to the integrand. That theorem is a statement about the integral as a function of its upper limit; the criteria here decide when the integral exists at all.
+
+## Definition
+
+The Riemann integral is built from two approximations: rectangles that sit above the graph and rectangles that sit below it.
+
+### Common mistake
+
+A common mistake when working with Riemann integrability criteria is to skip the step "Write the Darboux sums from the supremum and infimum of the function on each subinterval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for The Riemann integral.

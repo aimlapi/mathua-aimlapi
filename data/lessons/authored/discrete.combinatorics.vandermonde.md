@@ -1,5 +1,7 @@
 # Vandermonde's identity
 
+This lesson develops Vandermonde's identity in discrete math. It brings together A sum of products, Evaluating the sum and Where it appears and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A sum of products
 
 Choosing \(r\) items from two groups of sizes \(a\) and \(b\) can be done by splitting the choice according to how many come from the first group:
@@ -50,3 +52,11 @@ Verify the identity for $m=2$, $n=3$, $r=2$.
 ### Common mistake
 
 Summing over all $i$ up to $m+n$ instead of $r$, which adds terms such as $i=3$ where $\binom{2}{3}=0$ and can tempt a hand computation into a negative or undefined binomial coefficient.
+
+## Definition
+
+Each term picks \(i\) from the first group and the remaining \(r-i\) from the second, and the terms are disjoint because they differ in \(i\), so they add.
+
+## Related concepts
+
+This lesson builds on Combinations and applies them to Vandermonde's identity.

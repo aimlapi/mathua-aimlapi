@@ -2,6 +2,8 @@
 
 The Švarc–Milnor lemma says a group acting properly and cocompactly by isometries on a geodesic space is finitely generated and quasi-isometric to that space.
 
+This lesson develops The Svarc-Milnor lemma in topology. It brings together The orbit map, The orbit count and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The orbit map
 
 Choose a basepoint in the space. The map sending a group element to its translate of that point is a quasi-isometry when the action is proper and cocompact.
@@ -51,3 +53,15 @@ Take $G = \mathbb{Z}$ acting on $X = \mathbb{R}$ by translation.
 ### Counterexample
 
 Cocompactness cannot be dropped. Let $\mathbb{Z}$ act on $X = \mathbb{R}^2$ by translation along the first coordinate, $n \cdot (x,y) = (x+n, y)$. The action is by isometries and is proper, but it is not cocompact: the orbits are the horizontal lines, and the quotient is the interval $[0,1]$ crossed with $\mathbb{R}$, which is not compact because the second coordinate is unbounded. The conclusion fails: $\mathbb{Z}$ is not quasi-isometric to $\mathbb{R}^2$, since their growth is linear versus quadratic and their ends are 2 versus 1. So properness alone does not give a quasi-isometry; the compact fundamental domain is what pins the group to the whole space.
+
+## Definition
+
+The Švarc–Milnor lemma says a group acting properly and cocompactly by isometries on a geodesic space is finitely generated and quasi-isometric to that space.
+
+### Common mistake
+
+A common mistake when working with The Svarc-Milnor lemma is to skip the step "Choose a basepoint" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Quasi-isometries and applies them to The Svarc-Milnor lemma.

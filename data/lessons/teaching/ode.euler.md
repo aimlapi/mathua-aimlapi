@@ -49,3 +49,7 @@ Solve $y'=-2y$, $y(0)=1$, with $h=0.1$ for two steps.
 ### Common mistake
 
 Calling forward Euler unconditionally stable. With $\lambda=-50$ and $h=0.1$ the factor is $1-5=-4$, so the numerical solution oscillates and diverges although the true solution decays.
+
+## Related concepts
+
+This lesson builds on Separable differential equations and provides the foundation for Runge-Kutta 4th order method, Stepping through an interval, Heun's method and Multistep methods.

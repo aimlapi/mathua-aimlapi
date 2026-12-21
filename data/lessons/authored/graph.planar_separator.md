@@ -2,6 +2,8 @@
 
 Every planar graph has a small set of vertices whose removal splits it into two parts of comparable size.
 
+This lesson develops Planar separators in graph theory. It brings together The separator theorem, Consequences and Grids and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The separator theorem
 
 A planar graph on \(n\) vertices has a separator of at most \(2\sqrt{2n}\) vertices whose removal leaves components of at most \(2n/3\) vertices each. The bound is the Lipton-Tarjan theorem.
@@ -41,3 +43,11 @@ Take a breadth-first layering from an arbitrary root and find a layer of size at
 ### Common mistake
 
 expecting the separator to be a single vertex or a small constant; the bound grows like $\sqrt n$.
+
+## Definition
+
+The bound is the Lipton-Tarjan theorem.
+
+## Related concepts
+
+This lesson builds on Kuratowski's theorem and Treewidth and applies them to Planar separators.

@@ -27,3 +27,11 @@ A number is divisible by three only when the sum of its digits is divisible by t
 ## Worked example
 
 Test 3,912 for divisibility by 3 and by 9. The digit sum is \(3+9+1+2=15\). 15 is divisible by 3, so 3,912 is. 15 is not divisible by 9, so 3,912 is not.
+
+## Definition
+
+A number is divisible by 2 when its last digit is even, by 5 when it ends in 0 or 5, and by 10 when it ends in 0.
+
+## Related concepts
+
+This lesson builds on Find factors of a number and Tens and units place value and applies them to Divisibility rules for whole numbers.

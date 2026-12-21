@@ -1,5 +1,7 @@
 # Linear independence
 
+This lesson develops Linear independence in linear algebra. It brings together Independent or dependent, Counting the independent ones and Why the count is the dimension and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Independent or dependent
 
 A set of vectors is linearly independent when no one of them can be written as a combination of the others. Two vectors in the plane are independent exactly when they do not lie along the same line, and three vectors in space are independent exactly when they do not lie in the same plane.
@@ -43,3 +45,11 @@ Test $(1,2)$ and $(2,4)$ in $\mathbb R^2$.
 ### Common mistake
 
 Judging independence by counting vectors alone. $n$ vectors in $\mathbb R^n$ can still be dependent, as the worked pair shows.
+
+## Definition
+
+A set of vectors is linearly independent when no one of them can be written as a combination of the others.
+
+## Related concepts
+
+This lesson builds on Span and linear independence and provides the foundation for Coordinates and change of basis.

@@ -2,6 +2,8 @@
 
 **Continuity theorem:** a sequence of distributions converges weakly if and only if its characteristic functions converge pointwise to a function that is continuous at zero.
 
+This lesson develops The continuity theorem in probability theory. It brings together Transforms identify laws, The role of continuity at zero and The central limit theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Transforms identify laws
 
 The theorem says that weak convergence of distributions is equivalent to pointwise convergence of their transforms, provided the limit is continuous at the origin. Because a characteristic function determines its distribution uniquely, recognising the limit transform identifies the limit law. This is the bridge between the analytic computation and the probabilistic conclusion.
@@ -39,3 +41,7 @@ Binomial variables $X_n$ with $n$ trials and success probability $2/n$ converge 
 ### Common mistake
 
 checking pointwise convergence of transforms without the continuity-at-zero condition. A sequence of normal variables with means $n$ has transforms $e^{int-t^2/2}$ that converge pointwise to zero for $t\neq0$ but to one at $t=0$; the limit is discontinuous at zero and no limiting distribution exists.
+
+## Related concepts
+
+This lesson builds on Characteristic functions and provides the foundation for The central limit theorem by characteristic functions.

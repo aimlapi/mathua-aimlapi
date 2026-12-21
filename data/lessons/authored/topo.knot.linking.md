@@ -64,3 +64,15 @@ $\operatorname{lk}(R_1,R_2) = \operatorname{lk}(R_2,R_3) = \operatorname{lk}(R_3
 three-component link is not split: cutting any one component frees the other two, but no component
 can be separated from the rest. Pairwise linking numbers therefore do not detect entanglement with
 more than two components.
+
+## Definition
+
+It is half the signed sum of the crossings between the two components.
+
+### Common mistake
+
+A common mistake when working with Linking numbers is to skip the step "Sum the mixed crossings" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Writhe of a diagram and applies them to Linking numbers.

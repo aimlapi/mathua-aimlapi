@@ -41,3 +41,15 @@ Check the conclusion for $T : \mathbb{R}^2 \to \mathbb{R}$, $T(x_1,x_2) = x_1$.
 ### Counterexample
 
 Completeness is required, and so is surjectivity. Let $X$ be the space of finitely supported sequences with the sup norm and $T$ the inclusion into $c_0$; $T$ is bounded and injective but not surjective, and its image of the unit ball contains no ball: for small $\varepsilon$ the sequence $(\varepsilon/2, \varepsilon/2, \ldots)$ with infinitely many nonzero terms lies in $c_0$ but not in the image. Nothing in the argument survives the missing completeness.
+
+## Definition
+
+It is the source of bounded inverses.
+
+### Common mistake
+
+A common mistake when working with The open mapping theorem for Banach spaces is to skip the step "Take an open set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Banach spaces and applies them to The open mapping theorem for Banach spaces.

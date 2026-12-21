@@ -2,6 +2,8 @@
 
 **Markov's inequality:** If $X$ is nonnegative, then $P(X \ge a) \le E[X]/a$ for every positive $a$.
 
+This lesson develops Markov's inequality in probability theory. It brings together A bound from the mean, Worked: an application and Why it is loose and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A bound from the mean
 
 On the event that $X$ is at least $a$, the variable itself is at least $a$, so its contribution to the expectation is at least $a$ times the probability of that event. Since the rest of the expectation is nonnegative, the whole expectation is at least that contribution. Dividing by $a$ gives the bound. Only nonnegativity and a finite mean are needed.
@@ -37,3 +39,7 @@ Dividing by \(a>0\) gives the result.
 ### Common mistake
 
 Markov's inequality is not valid for a variable that can be negative. For \(X\) uniform on \([-1,1]\), the mean is zero, and the bound would say \(P(X\ge0)\le0\), while the true value is \(1/2\). Apply the inequality to \(|X|\) or to \(X^2\) instead, which is how Chebyshev's inequality is derived.
+
+## Related concepts
+
+This lesson builds on Expectation of a function of a random variable and applies them to Markov's inequality.

@@ -1,3 +1,5 @@
+This lesson develops Find the median in statistics. It brings together The central position in a data distribution, A distance-based definition of the median and Median and quantiles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The central position in a data distribution
 
 The median is a key measure of central tendency used to describe the typical value within a dataset. While the [mean](<../introduction-to-the-mean>) expresses the numerical balance of all values, the median focuses instead on position, it identifies the value that divides the ordered data into two equally sized groups. Half of the observations fall below the median, and half lie above it. Because it depends only on the relative ordering of the data, the median remains stable in the presence of extreme values. This makes it especially useful when the distribution is skewed or when outliers would otherwise distort the [arithmetic mean](<../arithmetic-mean>).
@@ -21,16 +23,16 @@ If \( n \) is even, it is defined as the average of the two middle values:
 
 To illustrate how the median is calculated when the number of observations is odd, let’s look at a simple example showing the monthly salaries of seven employees working in the same company:
 
-Employee \(x_i\)| Salary ($)  
----|---  
-\(x_1\)| 1,200  
-\(x_2\)| 1,300  
-\(x_3\)| 1,400  
-\(x_4\)| 1,500  
-\(x_5\)| 3,000  
-\(x_6\)| 3,200  
-\(x_7\)| 4,000  
-  
+Employee \(x_i\)| Salary ($)
+---|---
+\(x_1\)| 1,200
+\(x_2\)| 1,300
+\(x_3\)| 1,400
+\(x_4\)| 1,500
+\(x_5\)| 3,000
+\(x_6\)| 3,200
+\(x_7\)| 4,000
+
 Since there are \( n = 7 \) observations, the median is the value that occupies the central position:
 
 \[\tilde{M} = x_{\left(\frac{n+1}{2}\right)} = x_{4} \]
@@ -60,31 +62,31 @@ For \(m= 1300\) we have \(\sum_{i=1}^{n} |x_i - m|\): \[\begin{aligned} &= |1200
 
 Iterating the same procedure for each value of \(m\) gives the following total results.
 
-\(m\)| \(S(m) = \sum |x_i - m|\)  
----|---  
-1200| 7,100  
-1300| 6,700  
-1400| 6,400  
-1500| 6,300  
-3000| 7,800  
-3200| 8,400  
-4000| 12,400  
-  
+\(m\)| \(S(m) = \sum |x_i - m|\)
+---|---
+1200| 7,100
+1300| 6,700
+1400| 6,400
+1500| 6,300
+3000| 7,800
+3200| 8,400
+4000| 12,400
+
 The median is therefore 1500, as this value minimizes the total sum of absolute deviations, with \(S(m) = 6300\) being the smallest among all those computed.
 
 ## Example 2
 
 Let’s now consider another example, this time with an even number of observations. The dataset shows the selling prices of six houses recently sold in the same neighborhood:
 
-House \(x_i\)| Price $  
----|---  
-\(x_1\)| 180,000  
-\(x_2\)| 190,000  
-\(x_3\)| 200,000  
-\(x_4\)| 220,000  
-\(x_5\)| 300,000  
-\(x_6\)| 450,000  
-  
+House \(x_i\)| Price $
+---|---
+\(x_1\)| 180,000
+\(x_2\)| 190,000
+\(x_3\)| 200,000
+\(x_4\)| 220,000
+\(x_5\)| 300,000
+\(x_6\)| 450,000
+
 Since there are \( n = 6 \) observations, the median is given by the average of the two central values:
 
 \[\tilde{M} = \frac{x_{\left(\frac{n}{2}\right)} + x_{\left(\frac{n}{2}+1\right)}}{2} = \frac{x_{3} + x_{4}}{2} \]
@@ -101,13 +103,13 @@ The median house price is $ 210,000.
 
 Let’s now consider a slightly more complex case, where data are organized into frequency classes. When data are grouped into classes, the median is obtained by interpolation within the median class, providing an estimated measure of the central tendency of the distribution. The following table shows the monthly household electricity consumption (in kWh) for a group of families, grouped into four classes:
 
-Class interval (kWh)| Frequency (\(f_i\))  
----|---  
-(100, 200]| 5  
-(200, 300]| 8  
-(300, 400]| 12  
-(400, 500]| 5  
-  
+Class interval (kWh)| Frequency (\(f_i\))
+---|---
+(100, 200]| 5
+(200, 300]| 8
+(300, 400]| 12
+(400, 500]| 5
+
 The total number of observations is:
 
 \[n = \sum f_i = 5 + 8 + 12 + 5 = 30 \]
@@ -118,13 +120,13 @@ To find the median, we first determine the class that contains the middle observ
 
 We now determine the cumulative frequencies, which represent the progressive total of observations up to each class. In this example, the cumulative frequency allows us to locate the class that contains the middle observation (that is, the median class) from which the value of the median will be computed.
 
-Class interval (kWh)| Frequency (\(f_i\))| Cumulative frequency  
----|---|---  
-(100, 200]| 5| 5  
-(200, 300]| 8| 13  
-(300, 400]| 12| 25  
-(400, 500]| 5| 30  
-  
+Class interval (kWh)| Frequency (\(f_i\))| Cumulative frequency
+---|---|---
+(100, 200]| 5| 5
+(200, 300]| 8| 13
+(300, 400]| 12| 25
+(400, 500]| 5| 30
+
 The 15th observation falls into the class (300, 400], which is therefore the median class. The median for grouped data is given by:
 
 \[\tilde{M} = L + \left( \frac{\frac{n}{2} - F}{f_m} \right) \times c \]
@@ -178,29 +180,29 @@ This interval contains the central 50% of the observations and is particularly u
 
 Let’s consider a small dataset representing the monthly salaries of ten employees in a company:
 
-\(i\)| \(x_i\) (Salary in $)  
----|---  
-1| 2,200  
-2| 2,400  
-3| 2,600  
-4| 2,700  
-5| 2,800  
-6| 2,900  
-7| 3,100  
-8| 3,300  
-9| 3,400  
-10| 3,700  
-  
+\(i\)| \(x_i\) (Salary in $)
+---|---
+1| 2,200
+2| 2,400
+3| 2,600
+4| 2,700
+5| 2,800
+6| 2,900
+7| 3,100
+8| 3,300
+9| 3,400
+10| 3,700
+
 Since there are \(n = 10\) observations, we can compute the positions of the first and third quartiles as:
 
 \[Q_1 = x_{0.25} = x_{(n+1)\times0.25} = x_{2.75} \] \[Q_3 = x_{0.75} = x_{(n+1)\times0.75} = x_{8.25} \]
 
 These positions correspond to fractional ranks, so we interpolate between the nearest observations.
 
-\(x_{2.75}\) lies between the 2nd and 3rd values:  
+\(x_{2.75}\) lies between the 2nd and 3rd values:
 \[x_{0.25} = 2400 + 0.75 \times (2600 - 2400) = 2400 + 150 = 2550 \]
 
-\(x_{8.25}\) lies between the 8th and 9th values:  
+\(x_{8.25}\) lies between the 8th and 9th values:
 \[x_{0.75} = 3300 + 0.25 \times (3400 - 3300) = 3300 + 25 = 3325 \]
 
 We now calculate the interquantile range between the third and the first quantile. We obtain:
@@ -232,3 +234,7 @@ Away from the data points its slope is the number of observations below \(c\) mi
 ### Common mistake
 
 The median is a value from the data, or a midpoint of two, not a position count. Reporting "the median is the 13th value" confuses the rank with the observation. For an even sample any value between the two central observations is a median in the minimisation sense, so a report should state that the midpoint convention was used.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and provides the foundation for The interquartile range, Quartiles and Skewness and distribution shape.

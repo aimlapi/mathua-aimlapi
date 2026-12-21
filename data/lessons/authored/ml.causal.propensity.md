@@ -2,6 +2,8 @@
 
 The propensity score is the probability of treatment given covariates. Conditioning on it balances the covariates between treated and control groups.
 
+This lesson develops Propensity scores in machine learning. It brings together The score, Inverse weighting and Matching and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The score
 
 A logistic model is the usual estimate. The score is a one-dimensional summary of many covariates.
@@ -41,3 +43,11 @@ The balancing property follows because $X\perp Z\mid e(Z)$: within a stratum of 
 ### Common mistake
 
 using the propensity score for matching without checking overlap; units with $e$ near 0 or 1 get enormous weights and dominate the estimate.
+
+## Definition
+
+The propensity score is the probability of treatment given covariates.
+
+## Related concepts
+
+This lesson builds on Confounding and applies them to Propensity scores.

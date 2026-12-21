@@ -1,5 +1,7 @@
 # Hamming Codes
 
+This lesson develops Hamming codes in discrete math. It brings together Parity and Redundancy, Choosing the Number of Parity Bits and Codewords and Correction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parity and Redundancy
 
 A Hamming code protects m data bits by adding r parity bits. The parity bits are placed at positions that are powers of two and each covers a different pattern of positions.
@@ -53,3 +55,11 @@ Encode the data 1011 in positions 3,5,6,7 with parity bits in positions 1,2,4.
 ### Common mistake
 
 The code cannot correct two errors: two flips produce a syndrome that is the sum of two columns, which is the label of a third position, so "correcting" it adds a third error. Hamming codes are single-error-correcting by design.
+
+## Definition
+
+The parity bits are placed at positions that are powers of two and each covers a different pattern of positions.
+
+## Related concepts
+
+This lesson builds on Power sets and counting subsets and Boolean functions and provides the foundation for Linear codes, Shannon entropy and The Singleton bound.

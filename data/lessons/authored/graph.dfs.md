@@ -2,6 +2,8 @@
 
 Depth-first search follows one path as far as possible before backtracking. Its discovery and finish times describe the structure of the search tree.
 
+This lesson develops Depth-first search in graph theory. It brings together Discovery and finish times, The DFS tree and Why order matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Discovery and finish times
 
 A clock increments when a vertex is first reached and again when the search leaves it. The discovery time is the first increment and the finish time is the second. The interval between them contains the intervals of all descendants.
@@ -37,3 +39,11 @@ The recursion maintains the invariant that the stack holds exactly the vertices 
 ### Common mistake
 
 classifying edges by vertex order rather than by timestamps; a cross edge can point to a lower-numbered vertex.
+
+## Definition
+
+A clock increments when a vertex is first reached and again when the search leaves it.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and provides the foundation for Breadth-first and depth-first traversal.

@@ -37,3 +37,15 @@ Interpret the map $f(z) = (1 + i)z + (2 - i)$ geometrically and find the image o
 ## Derivation
 
 Every map $z \mapsto az + b$ with $a \ne 0$ is a similarity: multiplication by $a = re^{i\theta}$ is the composition of the dilation $z \mapsto rz$ and the rotation $z \mapsto e^{i\theta}z$, both of which preserve angles and multiply all lengths by a constant, and translation preserves distances exactly. Consequently circles map to circles, lines to lines, and the ratio of any two lengths is preserved. The map is orientation preserving when $\theta$ is measured positively, and it is the general form of a direct similarity of the plane.
+
+## Definition
+
+The modulus \(|z - w|\) is the distance between two complex numbers, because subtracting represents the displacement from \(w\) to \(z\), and the modulus measures its length.
+
+### Common mistake
+
+A common mistake when working with Distance in the complex plane is to skip the step "Subtract the parts" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modulus of a complex number and provides the foundation for Area from complex coordinates and Ptolemy's inequality.

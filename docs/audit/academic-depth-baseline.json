@@ -6,7 +6,7 @@
       "generator": "abstract",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 473,
+      "median_words": 567,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -19,7 +19,7 @@
       "generator": "algebra",
       "kps": 513,
       "kps_aligned": 171,
-      "median_words": 660,
+      "median_words": 755,
       "proof_gap": 0,
       "verdicts": {
         "strong": 171
@@ -32,7 +32,7 @@
       "generator": "arithmetic",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 351,
+      "median_words": 390,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -45,7 +45,7 @@
       "generator": "calculus",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 656,
+      "median_words": 640,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -58,7 +58,7 @@
       "generator": "calculus",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 441,
+      "median_words": 543,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -71,7 +71,7 @@
       "generator": "calculus",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 467,
+      "median_words": 537,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -84,7 +84,7 @@
       "generator": "complex",
       "kps": 363,
       "kps_aligned": 121,
-      "median_words": 447,
+      "median_words": 524,
       "proof_gap": 0,
       "verdicts": {
         "strong": 121
@@ -97,7 +97,7 @@
       "generator": "dsa",
       "kps": 45,
       "kps_aligned": 15,
-      "median_words": 705,
+      "median_words": 734,
       "proof_gap": 0,
       "verdicts": {
         "strong": 15
@@ -110,7 +110,7 @@
       "generator": "odes",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 379,
+      "median_words": 425,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -123,7 +123,7 @@
       "generator": "discrete",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 516,
+      "median_words": 565,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -136,7 +136,7 @@
       "generator": "fractions",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 310,
+      "median_words": 353,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -149,7 +149,7 @@
       "generator": "geometry",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 359,
+      "median_words": 494,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -162,7 +162,7 @@
       "generator": "graphtheory",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 435,
+      "median_words": 486,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -175,7 +175,7 @@
       "generator": "linalg",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 391,
+      "median_words": 451,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -188,7 +188,7 @@
       "generator": "machinelearning",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 392,
+      "median_words": 450,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -201,7 +201,7 @@
       "generator": "numtheory",
       "kps": 363,
       "kps_aligned": 121,
-      "median_words": 423,
+      "median_words": 479,
       "proof_gap": 0,
       "verdicts": {
         "strong": 121
@@ -214,7 +214,7 @@
       "generator": "numerical",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 397,
+      "median_words": 444,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -227,7 +227,7 @@
       "generator": "optimization",
       "kps": 600,
       "kps_aligned": 200,
-      "median_words": 425,
+      "median_words": 476,
       "proof_gap": 0,
       "verdicts": {
         "strong": 200
@@ -240,7 +240,7 @@
       "generator": "prealgebra",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 393,
+      "median_words": 451,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -253,7 +253,7 @@
       "generator": "precalculus",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 413,
+      "median_words": 475,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -266,7 +266,7 @@
       "generator": "probability",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 426,
+      "median_words": 483,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -279,7 +279,7 @@
       "generator": "realanalysis",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 532,
+      "median_words": 616,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -292,7 +292,7 @@
       "generator": "statistics",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 520,
+      "median_words": 617,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -305,7 +305,7 @@
       "generator": "topology",
       "kps": 366,
       "kps_aligned": 122,
-      "median_words": 597,
+      "median_words": 685,
       "proof_gap": 0,
       "verdicts": {
         "strong": 122
@@ -318,7 +318,7 @@
       "generator": "trigonometry",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 495,
+      "median_words": 607,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
@@ -335,33 +335,27 @@
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 27,
-      "thin": 3003
+      "adequate": 3030
     },
     "counterexamples": {
       "adequate": 362,
       "not_applicable": 2668
     },
     "definition": {
-      "adequate": 378,
-      "missing": 2652
+      "adequate": 3030
     },
     "derivations": {
-      "adequate": 528,
-      "missing": 2142,
-      "thin": 360
+      "adequate": 2308,
+      "not_applicable": 722
     },
     "intuition": {
-      "adequate": 1535,
-      "missing": 1495
+      "adequate": 3030
     },
     "misconceptions": {
-      "adequate": 2179,
-      "thin": 851
+      "adequate": 3030
     },
     "notation": {
-      "adequate": 2909,
-      "missing": 121
+      "adequate": 3030
     },
     "practice": {
       "adequate": 3030

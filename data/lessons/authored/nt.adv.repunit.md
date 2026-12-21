@@ -2,6 +2,8 @@
 
 A repunit is a number written with repeated ones. Its value is a geometric sum, and its residues explain many divisibility patterns.
 
+This lesson develops Repunits in number theory. It brings together Repunits as geometric sums, Residues and Digit sums and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Repunits as geometric sums
 
 The repunit R sub n is 1 plus 10 plus 10 squared up to 10 to the n minus 1. The geometric-series formula gives 10 to the n minus 1 divided by 9. The decimal form is n ones.
@@ -43,3 +45,11 @@ Check the pair $R_3$ and $R_6$.
 ### Common mistake
 
 Assuming $R_m\mid R_n$ whenever $R_m<R_n$. Divisibility tracks the indices, not the sizes: $R_4=1111$ is smaller than $R_6$ but is not a divisor of it.
+
+## Definition
+
+A repunit is a number written with repeated ones.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and applies them to Repunits.

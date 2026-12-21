@@ -2,6 +2,8 @@
 
 The bootstrap estimates sampling variability by resampling the observed data. It replaces an analytic standard error with the spread of many resampled statistics.
 
+This lesson develops The bootstrap in numerical analysis. It brings together The procedure, Standard error and Limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The procedure
 
 Draw B samples of size n with replacement from the data, compute the statistic on each and use the spread of the replicates. The original sample stands in for the population.
@@ -41,3 +43,11 @@ The empirical distribution puts mass $1/n$ on each observation and is a consiste
 ### Common mistake
 
 bootstrapping a statistic that is not smooth in the data, such as the maximum; the resampling distribution of an extreme value is then inconsistent.
+
+## Definition
+
+The bootstrap standard error is the standard deviation of the replicates.
+
+## Related concepts
+
+This lesson builds on Monte Carlo standard error and applies them to The bootstrap.

@@ -41,3 +41,15 @@ Compute $\int_0^2 s$ for $s = 1$ on $[0,1)$ and $s = 3$ on $[1,2]$.
 ### Counterexample
 
 Additivity needs disjointness or the canonical form, and careless writing breaks it. If one writes $s = \mathbf{1}_{[0,2]} + \mathbf{1}_{[0,1]}$ and multiplies measures blindly, the result is $2 + 1 = 3$, but the true values are 2 on $[0,1]$ and 1 on $(1,2]$, whose integral is $2\cdot1 + 1\cdot1 = 3$. Here the answer agrees by luck; change the second interval to $[0,1.5]$ and the naive sum $2 + 1.5$ disagrees with the true $2\cdot1 + 1\cdot1 + 0\cdot0.5 = 3$. The canonical form is what makes the formula a theorem.
+
+## Definition
+
+Its integral is the sum of each value times the measure of the set where it is attained.
+
+### Common mistake
+
+A common mistake when working with The integral of a simple function is to skip the step "Write the governing relation for the integral of a simple function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lebesgue measure and provides the foundation for The Lebesgue integral.

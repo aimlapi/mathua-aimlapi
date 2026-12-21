@@ -39,3 +39,7 @@ Write and solve $\begin{cases}3x+2y=7\\ x-y=1\end{cases}$ in matrix form.
 ### Common mistake
 
 Placing the constant column inside the coefficient matrix, which turns the system into a different one.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination for solving linear systems and provides the foundation for Solving systems with inverse matrices.

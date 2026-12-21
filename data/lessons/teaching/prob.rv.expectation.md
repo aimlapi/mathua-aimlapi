@@ -39,3 +39,7 @@ A fair die is rolled and $X$ is its face. Find $E[X]$ and $E[X^2]$.
 ### Common mistake
 
 computing $E[g(X)]$ as $g(E[X])$. Here $g(x)=x^2$ gives $E[X^2]=15.1667$ whereas $(E[X])^2=12.25$, and the gap is exactly the variance.
+
+## Related concepts
+
+This lesson builds on Expected value of a random variable and provides the foundation for Monte Carlo integration, Markov's inequality, Moment generating functions and Skewness and kurtosis.

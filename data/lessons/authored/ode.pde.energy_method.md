@@ -43,3 +43,11 @@ Take $c=1$, $L=1$ and $u=\sin(\pi x)\cos(\pi t)$.
 ### Common mistake
 
 Omitting the boundary term when integrating by parts. Without $u_t(0)=u_t(L)=0$ the energy can change, and the uniqueness argument fails.
+
+## Definition
+
+The estimate is the standard proof that the heat equation smooths data and forgets its initial condition.
+
+## Related concepts
+
+This lesson builds on Heat equation and separation of variables and Green's functions and applies them to Energy methods for parabolic equations.

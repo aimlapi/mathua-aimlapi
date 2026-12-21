@@ -2,6 +2,8 @@
 
 The logistic equation models a population that grows quickly at first and then slows as it approaches a limit set by its environment.
 
+This lesson develops The logistic equation in differential equations. It brings together The logistic model, Carrying capacity and equilibria and Maximum growth and long-run behavior and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The logistic model
 
 The equation is
@@ -45,3 +47,11 @@ Take $r=1$, $K=10$, $y_0=1$.
 ### Common mistake
 
 Using exponential growth $y_0e^{rt}$, which ignores the carrying capacity, or treating $K$ as a rate rather than the limiting population.
+
+## Definition
+
+where $P$ is the population, $r > 0$ is the intrinsic growth rate and $K > 0$ is the carrying capacity.
+
+## Related concepts
+
+This lesson builds on Separable differential equations and Derivatives of e^x and ln(x) and applies them to The logistic equation.

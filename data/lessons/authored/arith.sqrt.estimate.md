@@ -33,3 +33,11 @@ The estimate also gives a size check. \(\sqrt{50}\) is close to 7 because 50 is 
 ### Common mistake
 
 Averaging 7 and 8 to get 7.5, which squares to 56.25 and overshoots.
+
+## Definition
+
+Most square roots are not whole numbers.
+
+## Related concepts
+
+This lesson builds on Square roots of perfect squares and applies them to Estimate square roots between integers.

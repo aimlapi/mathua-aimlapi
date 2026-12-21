@@ -2,6 +2,8 @@
 
 An Lp space consists of measurable functions whose p-th power is integrable. The Lp norm measures their size.
 
+This lesson develops Lp spaces in real analysis. It brings together The Lp norm, The p equals 2 case and Finite sequence spaces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Lp norm
 
 On a finite sequence, the Lp norm is the p-th root of the sum of the p-th powers. The l1 norm is the sum of absolute values. The l-infinity norm is the maximum absolute value.
@@ -43,3 +45,15 @@ Check that $x_n = n^{-3}$ lies in $\ell^1$ and hence in every $\ell^q$.
 ### Counterexample
 
 The reverse inclusion fails, and the boundary sequence shows why. Take $p = 1$ and $q = 2$ with $x_n = 1/n$. Then $\sum 1/n^2 = \pi^2/6$ converges while $\sum 1/n$ diverges, so $x \in \ell^2 \setminus \ell^1$. No amount of decay at rate $1/n$ suffices for summability, which is the sharp threshold described by the integral test.
+
+## Definition
+
+An Lp space consists of measurable functions whose p-th power is integrable.
+
+### Common mistake
+
+A common mistake when working with Lp spaces is to skip the step "Write the governing relation for lp spaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Lebesgue integral and Completeness and provides the foundation for Holder's inequality, Minkowski's inequality and Banach spaces.

@@ -2,6 +2,8 @@
 
 Every square-integrable martingale adapted to a Brownian filtration is a stochastic integral against that Brownian motion.
 
+This lesson develops Martingale representation in probability theory. It brings together Statement, Consequence and Uniqueness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 For such a martingale \(M_t\), there is an adapted \(H\) with \(M_t=M_0+\int_0^t H_s dB_s\).
@@ -55,3 +57,11 @@ which is \(\mathrm{Var}(B_T^2)=3T^2-T^2=2T^2\), as it must be.
 ### Common mistake
 
 The integrand is not \(H_s=B_s\). Ito gives \(2B_s\), because differentiating \(x^2\) produces the factor two. Using \(B_s\) halves the variance and fails the check above.
+
+## Definition
+
+Every square-integrable martingale adapted to a Brownian filtration is a stochastic integral against that Brownian motion.
+
+## Related concepts
+
+This lesson builds on The Ito isometry and provides the foundation for Levy's characterisation.

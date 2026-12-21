@@ -2,6 +2,8 @@
 
 The normalized Laplacian divides the Laplacian by the degrees, which makes its spectrum comparable across graphs of different size.
 
+This lesson develops The normalized Laplacian in graph theory. It brings together The definition, The spectrum and Comparison and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The normalized Laplacian is \(\mathcal{L}=I-D^{-1/2}AD^{-1/2}\) for a graph with no isolated vertices. Its entries are one on the diagonal, \(-1/\sqrt{d_i d_j}\) across an edge and zero elsewhere.
@@ -41,3 +43,7 @@ Writing $\mathcal L=D^{-1/2}LD^{-1/2}$ exhibits it as a congruence of the Laplac
 ### Common mistake
 
 assuming an isolated vertex can be normalised; division by a zero degree is undefined and the definition needs the graph to have no isolated vertices.
+
+## Related concepts
+
+This lesson builds on Laplacian matrix and applies them to The normalized Laplacian.

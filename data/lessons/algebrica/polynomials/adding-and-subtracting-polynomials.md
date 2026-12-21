@@ -1,5 +1,6 @@
 # Adding and Subtracting Polynomials
 
+This lesson develops Add and subtract polynomials in algebra. It brings together Definition and properties, Term by term and Several indeterminates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition and basic properties
 
@@ -297,3 +298,7 @@ Grouping terms by exponent gives a single term $\left(a_i\pm b_i\right)x^i$ for 
 ### Common mistake
 
 dropping the sign on the constant when subtracting, or subtracting only the first term of $q$.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree and provides the foundation for Multiply monomial by polynomial.

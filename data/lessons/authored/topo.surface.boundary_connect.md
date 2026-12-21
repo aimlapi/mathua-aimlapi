@@ -53,3 +53,15 @@ Glue two pairs of pants along a boundary disc.
 ### Counterexample
 
 Boundary connected sum is not the same as connected sum. Gluing two pairs of pants in the interior after removing discs would give $\chi = -1 - 1 - 2 = -4$ and $b = 6$, a surface with two more boundary circles. Confusing the two operations misstates both the genus and the number of boundary components.
+
+## Definition
+
+The gluing disc lies on the boundary, so no interior handle is lost.
+
+### Common mistake
+
+A common mistake when working with Boundary connected sums is to skip the step "Add the genera" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Surfaces with boundary and applies them to Boundary connected sums.

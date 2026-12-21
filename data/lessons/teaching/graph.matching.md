@@ -38,3 +38,7 @@ If an augmenting path exists, flipping matched and unmatched edges along it keep
 ### Common mistake
 
 augmenting along a path whose endpoints are both matched, which does not change the size and usually breaks the matching.
+
+## Related concepts
+
+This lesson builds on Bipartite graphs and matchings and provides the foundation for Perfect matchings, Matroids, The assignment problem and Stable matching.

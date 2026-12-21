@@ -27,3 +27,11 @@ A part of \(\frac{3}{8}\) used leaves \(1 - \frac{3}{8} = \frac{8}{8} - \frac{3}
 ## Worked example
 
 A tank is \(\frac{3}{8}\) full, so the empty part is \(1 - \frac{3}{8} = \frac{8}{8} - \frac{3}{8} = \frac{5}{8}\). Check the two parts: \(\frac{3}{8} + \frac{5}{8} = 1\), so the full and empty fractions account for the whole tank.
+
+## Definition
+
+The remaining part of a whole is what one has not used, and it is found by subtracting the used part from one.
+
+## Related concepts
+
+This lesson builds on Subtracting a fraction from a whole number and provides the foundation for Two-step fraction remaining problems.

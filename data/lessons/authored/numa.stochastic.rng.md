@@ -2,6 +2,8 @@
 
 A pseudorandom generator is a deterministic recurrence whose output passes statistical tests for randomness. Its period and correlation structure decide whether a simulation is trustworthy.
 
+This lesson develops Pseudorandom generators in numerical analysis. It brings together Linear congruential, Modern generators and Seeding and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Linear congruential
 
 \(x_{n+1}=(ax_n+c)\bmod m\) has period at most m, and much less for poor multipliers. Its low-dimensional structure is visible in lattice tests.
@@ -41,3 +43,11 @@ The map is affine on $\mathbb Z_m$, so its iterates are $x_n=a^nx_0+c(a^n-1)/(a-
 ### Common mistake
 
 choosing $c=0$ (a multiplicative generator) and expecting a full period; a pure multiplier cannot reach zero and its period is at most $m-1$.
+
+## Definition
+
+A pseudorandom generator is a deterministic recurrence whose output passes statistical tests for randomness.
+
+## Related concepts
+
+This lesson builds on Quasi-Monte Carlo and applies them to Pseudorandom generators.

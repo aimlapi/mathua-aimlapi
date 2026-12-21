@@ -39,3 +39,15 @@ The validation estimate is unbiased only if the fitted model is independent of t
 ### Common mistake
 
 splitting randomly when observations are repeated measures of the same subject; the identity of the subject then leaks across folds.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Notation
+
+Vectors are written \(x\) and matrices \(W\), with products such as \(Wx\) and gradients such as \(\nabla L\). Indices label components and parameters.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and Feature scaling and provides the foundation for Data poisoning.

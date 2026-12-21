@@ -2,6 +2,8 @@
 
 Breadth-first search visits vertices in layers by distance. It finds shortest paths in an unweighted graph.
 
+This lesson develops Breadth-first search in graph theory. It brings together Layers, The queue order and Counting a layer and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Layers
 
 The source is at distance 0. Its neighbours are at distance 1. Every vertex is reached by a shortest path, so its distance is the number of layers between it and the source.
@@ -39,3 +41,11 @@ The queue invariant is that distances are assigned in nondecreasing order: when 
 ### Common mistake
 
 relabelling a vertex when a second path reaches it; BFS sets each label once and a later edge cannot improve it.
+
+## Definition
+
+The source is at distance 0.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and provides the foundation for Breadth-first and depth-first traversal.

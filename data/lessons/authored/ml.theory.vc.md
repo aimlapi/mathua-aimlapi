@@ -2,6 +2,8 @@
 
 The VC dimension is the largest set a hypothesis class can shatter. It measures capacity without reference to a data distribution.
 
+This lesson develops VC dimension in machine learning. It brings together Intervals on a line, Half-spaces and Rectangles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Intervals on a line
 
 Intervals shatter two points but not three. Their VC dimension is two.
@@ -41,3 +43,11 @@ Sauer's lemma is proved by induction on $n$ and $d$: splitting the set of dichot
 ### Common mistake
 
 confusing VC dimension with the number of parameters; the class of sine functions has one parameter and infinite VC dimension.
+
+## Definition
+
+The VC dimension is the largest set a hypothesis class can shatter.
+
+## Related concepts
+
+This lesson builds on Overfitting and generalization and provides the foundation for Shattering and PAC learning.

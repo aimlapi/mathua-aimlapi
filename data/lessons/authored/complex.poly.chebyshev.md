@@ -2,6 +2,8 @@
 
 Chebyshev polynomials satisfy T_n(cos θ)=cos(nθ), which pins their values at 1, -1 and 0.
 
+This lesson develops Chebyshev polynomials in complex numbers. It brings together Definition, Values at 1 and -1 and Values at zero and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The recurrence \(T_{0}=1\), \(T_{1}=z\), \(T_{n+1}=2zT_{n}-T_{n-1}\) produces a polynomial of degree \(n\).
@@ -45,3 +47,7 @@ Compute $T_3$ and evaluate it at $x = 1/2$.
 ### Common mistake
 
 Using $T_n(x) = \cos(nx)$. That identity holds only for $x = \cos\theta \in [-1,1]$; outside the interval $T_n$ grows like $2^{n-1}x^n$, and $T_3(2) = 32 - 6 = 26$, not $\cos 6$.
+
+## Related concepts
+
+This lesson builds on Trigonometric functions from exponentials and applies them to Chebyshev polynomials.

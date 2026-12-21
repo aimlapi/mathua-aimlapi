@@ -78,7 +78,7 @@ Simplify each expression by combining like terms (if possible).
 
 1) This expression has two like terms, $\frac{5}{7}x$ and $-\frac{2}{7}x$, which we can combine. We have to subtract $\frac{5}{7}-\frac{2}{7}$, which is straightforward since they have the same denominator.
    $$
-    \highlight{\frac{5}{7}x-\frac{2}{7}x}+\frac{3}{7}y =\highlight{\frac{3}{7}x}+\frac{3}{7}y 
+    \highlight{\frac{5}{7}x-\frac{2}{7}x}+\frac{3}{7}y =\highlight{\frac{3}{7}x}+\frac{3}{7}y
    $$
    We don't combine $\frac{3}{7}x$ and $\frac{3}{7}y$ because $x$ and $y$ are different variables.
 2) This expression cannot be simplified because the variable parts are not the same. We cannot add $x$-terms with $x^2$-terms just like we cannot add feet (a measure of length) with square feet (a measure of area).
@@ -162,3 +162,7 @@ What might help when you are combining like terms, and one of the terms is a lon
 ### Common mistake
 
 Like terms share the same variable part, including its exponent. 3x and 5x² are not like terms, and combining them as 8x² is wrong; only 3x + 5x = 8x is valid. Compare the variable and its exponent before adding coefficients.
+
+## Related concepts
+
+This lesson builds on Evaluate expression at given value of x and provides the foundation for What is a polynomial: terms and degree, What is a monomial, Distributive property and Simplifying algebraic expressions.

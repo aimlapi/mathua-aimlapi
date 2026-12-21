@@ -2,6 +2,8 @@
 
 A proximal operator returns the point that balances a small step on a function against closeness to a given point.
 
+This lesson develops Proximal operators in optimization. It brings together The definition, A quadratic example and Why it helps and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The operator minimises the function plus one over twice a step times the squared distance to the input. It exists even when the function is not differentiable.
@@ -41,3 +43,7 @@ The proximal operator of a closed proper convex function is single-valued, firml
 ### Common mistake
 
 Applying the proximal operator without the step scale. For \(f\) scaled by \(t\) the shrinkage is \(t\lambda\), and forgetting the factor silently changes the regularisation strength.
+
+## Related concepts
+
+This lesson builds on Subgradients and provides the foundation for Proximal gradient, Soft thresholding, The proximal point step and The Moreau envelope.

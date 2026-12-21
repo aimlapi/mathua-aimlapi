@@ -61,3 +61,15 @@ The boundary term vanishes at both ends for $n\ge2$. Replacing $\cos^2x$ by $1-\
 $$W_n=(n-1)(W_{n-2}-W_n),$$
 
 hence $nW_n=(n-1)W_{n-2}$ and $W_n=\frac{n-1}{n}W_{n-2}$. Unrolling the recurrence from $W_0$ or $W_1$ produces the two closed forms. Since $0\le\sin x\le1$ on the interval, $W_n$ decreases, and the recurrence then forces $W_{2m}/W_{2m+1}\to1$, which is the Wallis product.
+
+## Definition
+
+The Wallis integrals are the moments of powers of sine on the quarter period.
+
+### Common mistake
+
+A common mistake when working with Wallis integrals is to skip the step "Write the odd product" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integrals of trigonometric functions and applies them to Wallis integrals.

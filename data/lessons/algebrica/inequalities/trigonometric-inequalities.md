@@ -1,3 +1,5 @@
+This lesson develops Trigonometric inequalities in trigonometry. It brings together Sketch, then cut, Shade, then transfer and Close the answer and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 1.A trigonometric inequality is an [inequality](<../inequalities/>) in which the unknown appears as the argument of one or more trigonometric functions. Unlike algebraic inequalities, the solution set is typically an infinite union of intervals, a consequence of the periodic nature of the functions involved. This page covers the three fundamental cases, involving [sine and cosine](<../sine-and-cosine/>) and [tangent](<../tangent-and-cotangent/>), and then examines how more complex expressions can be reduced to these standard forms.
@@ -53,7 +55,7 @@ $$n \in \mathbb{Z}$$
 ![sin x > k holds wherever the unit circle arc lies above the horizontal line y = k](/diagrams/algebrica/trigonometric-inequalities-1.svg)
 
 > 13.
-> 
+>
 > A practical remark: solving trigonometric inequalities in closed form requires familiarity with the principal values of sine and cosine at the standard angles $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$. Without this, the step from $\arcsin(\sqrt{3}/2)$ to $\pi/3$ is not immediate.
 
 ## Inequalities involving cosine
@@ -91,7 +93,7 @@ $$n \in \mathbb{Z}$$
 ![cos x < k holds wherever the unit circle arc lies to the left of the vertical line x = k](/diagrams/algebrica/trigonometric-inequalities-2.svg)
 
 > 21.
-> 
+>
 > As with the sine case discussed above, solving cosine inequalities in closed form requires familiarity with the principal values of cosine at the standard angles $\pi/6$, $\pi/4$, $\pi/3$, and $\pi/2$. Without this, the step from $\arccos(-1/2)$ to $2\pi/3$ is not immediate.
 
 ## Inequalities involving tangent
@@ -306,3 +308,15 @@ Solve $\sin\theta \ge 1/2$ for $\theta \in [0, 2\pi]$.
 ### Counterexample
 
 The inequality is not solved by taking the inverse sine and stopping. $\arcsin(1/2) = \pi/6$ marks one boundary, but the solution is an interval, not a point; reporting $\theta = \pi/6$ as the answer confuses an equation with an inequality. The level crossings delimit a region, and the interior test decides which side.
+
+## Definition
+
+1.A trigonometric inequality is an [inequality](<../inequalities/>) in which the unknown appears as the argument of one or more trigonometric functions.
+
+### Common mistake
+
+A common mistake when working with Trigonometric inequalities is to skip the step "Sketch sin/cos over one 2pi period" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and provides the foundation for Trigonometric inequalities on an interval and Equations with absolute values of trigonometric functions.

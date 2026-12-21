@@ -256,9 +256,9 @@ Determine whether each of the given numbers is a multiple of $3\text{:}$
 | Find the sum of the digits.                   | $1 + 0 + 5 + 1 + 9 = 16$ |
 | Is 16 a multiple of 3?                        | No.                        |
 | So 10,519 is not a multiple of 3 either..     | $645 \div 3$             |
-| We can check this by dividing by 10,519 by 3. | \$\begin{matrix}           
-                                                 {3,506\text{R}1} \\         
-                                                 {310,519\quad}              
+| We can check this by dividing by 10,519 by 3. | \$\begin{matrix}
+                                                 {3,506\text{R}1} \\
+                                                 {310,519\quad}
                                                  \end{matrix}\$              |
 
 When we divide 10,519 by 3, we do not get a counting number, so 10,519 is not the product of a counting number and 3. It is not a multiple of 3.
@@ -493,7 +493,7 @@ Find all the factors of 72.
 
 #### Solution
 
-Divide 72 by each of the counting numbers starting with 1. If the quotient is a whole number, the divisor and quotient are a pair of factors.  
+Divide 72 by each of the counting numbers starting with 1. If the quotient is a whole number, the divisor and quotient are a pair of factors.
 
 The next line would have a divisor of 9 and a quotient of 8. The quotient would be smaller than the divisor, so we stop. If we continued, we would end up only listing the same factors again in reverse order. Listing all the factors from smallest to greatest, we have
 
@@ -590,3 +590,11 @@ The Links to Literacy activities *One Hundred Hungry Ants*, *Spunky Monkeys on P
 ### Common mistake: counting one as prime
 
 One has only one factor, itself, so it fails the definition of exactly two. Calling it prime breaks the uniqueness of prime factorisation, which is why every statement of the theorem excludes it. Two is the only even prime, and it is prime because its only factors are one and two.
+
+## Definition
+
+A prime number has exactly two factors, one and itself, which makes it the building block every other whole number is multiplied from.
+
+## Related concepts
+
+This lesson builds on Find factors of a number and provides the foundation for Prime factorization and Identify composite numbers.

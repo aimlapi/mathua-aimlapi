@@ -1,5 +1,6 @@
 # Integral of the Exponential Function
 
+This lesson develops Integral of exponential functions in calc2. It brings together Definition, Canonical forms of exponential integrals and Exponential with a linear argument and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -425,3 +426,11 @@ The logarithmic derivative of the answer returns $b^x$. For a linear exponent, s
 $$\int x e^{ax}\,dx=\frac{x e^{ax}}{a}-\frac{e^{ax}}{a^2}+C.$$
 
 Repeating the parts reduces the degree of the polynomial one step at a time, which is the standard reduction for $\int x^n e^{ax}dx$.
+
+### Common mistake
+
+A common mistake when working with Integral of exponential functions is to skip the step "Integrate e^x to e^x + C" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Indefinite integrals and antiderivatives and applies them to Integral of exponential functions.

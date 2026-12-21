@@ -2,6 +2,8 @@
 
 An asymptotic series approximates a function as a parameter becomes small or large. The error is smaller than the last retained term in the limit.
 
+This lesson develops Asymptotic series in calc2. It brings together Asymptotic expansion, Leading term and Error order and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Asymptotic expansion
 
 The series is ordered by decreasing size as the parameter tends to a limit. Each term is smaller than the previous one in that limit. The series need not converge.
@@ -45,3 +47,15 @@ The remainder is bounded in size by \(n!e^{-x}/x^{n+1}\), the next term of the s
 \lim_{x\to\infty}x^n\left(E_1(x)-\frac{e^{-x}}{x}\sum_{k=0}^{n-1}\frac{(-1)^k k!}{x^k}\right)=0,
 \]
 which is exactly the statement that the error is smaller than the last retained term. Truncating before the smallest term gives the best approximation.
+
+## Definition
+
+The error is smaller than the last retained term in the limit.
+
+### Common mistake
+
+A common mistake when working with Asymptotic series is to skip the step "State the relation used in asymptotic expansion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and Asymptotic equivalence and provides the foundation for Stirling's approximation.

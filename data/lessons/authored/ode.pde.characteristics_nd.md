@@ -43,3 +43,11 @@ Solve $u_t+u_x+u_y=0$ with $u(0,x,y)=xy$.
 ### Common mistake
 
 Shifting only one coordinate, or reversing the sign of the shift. The whole profile is transported by the full vector $at$.
+
+## Definition
+
+In more than one space dimension the curves are characteristics, and their geometry decides whether a solution exists near a surface.
+
+## Related concepts
+
+This lesson builds on First-order PDEs and characteristics and Wave equation and d'Alembert solution and applies them to Characteristics in higher dimensions.

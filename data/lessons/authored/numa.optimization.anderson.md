@@ -39,3 +39,11 @@ Writing $g_i=G(x_i)$ and $f_i=g_i-x_i$, the constraint $\sum\alpha_i=1$ makes th
 ### Common mistake
 
 using too large a depth on a noisy residual; the least-squares problem becomes ill-conditioned and the weights oscillate.
+
+## Definition
+
+Choosing the weights to minimise the residual norm therefore minimises the fixed-point residual over the affine span of recent iterates, which is a least-squares problem of size $m+1$.
+
+## Related concepts
+
+This lesson builds on Line search and applies them to Anderson acceleration.

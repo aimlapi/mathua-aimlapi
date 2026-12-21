@@ -705,3 +705,11 @@ Divide, and write the answer in simplified form: $\frac{5}{14} \div \frac{15}{28
 ### Common mistake
 
 A whole number multiplies the numerator, not the denominator: $\frac{3}{4} \times 8 = \frac{24}{4} = 6$, not $\frac{3}{32}$. Write the whole over 1 first so the numerator and denominator roles stay visible.
+
+## Definition
+
+In working with equivalent fractions, you saw that there are many ways to write fractions that have the same value, or represent the same part of the whole.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and provides the foundation for Fraction multiplication word problems and Multiplying a whole number by a fraction.

@@ -47,3 +47,11 @@ Evaluate $\log_5 17$ using natural logarithms and check the answer by exponentia
 ### Common mistake
 
 Dividing by $\log_b x$ instead of $\log_b a$, giving $\ln5/\ln17=0.568$ for $\log_5 17$. The base you are converting from belongs in the denominator.
+
+## Definition
+
+Base ten suits hand calculation and base e suits calculus, so the choice is a convenience rather than a mathematical difference.
+
+## Related concepts
+
+This lesson builds on Evaluating logarithms and applies them to Changing the logarithm base.

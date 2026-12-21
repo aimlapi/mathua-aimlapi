@@ -1,5 +1,7 @@
 # Boolean Functions
 
+This lesson develops Boolean functions in discrete math. It brings together From Truth Tables to Functions, Minterms and Normal Forms and Counting and Evaluating and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From Truth Tables to Functions
 
 A Boolean function takes n input bits and returns one output bit. Its behaviour is completely described by a truth table with 2 to the power n rows, one for each assignment of the inputs.
@@ -49,3 +51,11 @@ Express exclusive or on two variables in disjunctive normal form.
 ### Common mistake
 
 Counting Boolean functions as $2^n$. There are $2^n$ possible inputs but each row of the truth table is chosen independently, so the count is $2^{2^n}$.
+
+## Definition
+
+Its behaviour is completely described by a truth table with 2 to the power n rows, one for each assignment of the inputs.
+
+## Related concepts
+
+This lesson builds on Truth tables and Logical connectives: AND, OR, NOT, IMPLIES and provides the foundation for Hamming codes and Boolean satisfiability.

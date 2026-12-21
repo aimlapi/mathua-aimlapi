@@ -2,6 +2,8 @@
 
 An asymptotic expansion approximates a function by a series that need not converge, judged by its remainder.
 
+This lesson develops Asymptotic expansions in calc3. It brings together The meaning of an asymptotic series, Integrating by parts repeatedly and A worked expansion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The meaning of an asymptotic series
 
 A series is asymptotic to a function when the remainder after finitely many terms is smaller than the last term kept.
@@ -71,3 +73,11 @@ $e^x+x$ are asymptotic, their difference $x$ is *not* small compared with
 $e^x$ only if one forgets the ratio; more importantly, writing
 $e^x-(e^x+x)=0$ loses the term $x$, which is the whole content of the
 asymptotic comparison. Always subtract ratios, or keep the next term.
+
+## Definition
+
+A series is asymptotic to a function when the remainder after finitely many terms is smaller than the last term kept.
+
+## Related concepts
+
+This lesson builds on Stirling's approximation and The gamma function and its integral and applies them to Asymptotic expansions.

@@ -2,6 +2,8 @@
 
 Burnside's lemma counts orbits as the average number of fixed points over the group.
 
+This lesson develops Burnside's orbit formula in abstract algebra. It brings together Formula, Identity and Rotations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Formula
 
 The number of orbits is \(\frac{1}{|G|}\sum_{g\in G}|X^g|\).
@@ -45,3 +47,15 @@ Count the necklaces with four beads, each black or white, up to rotation.
 ### Counterexample
 
 The lemma counts orbits, not fixed points, so replacing the average by a sum gives nonsense. For $C_4$ acting on four beads the sum $\sum_g|X^g| = 24$ is not the number of orbits 6; dividing by the group order is essential. Similarly, applying the formula to a non-group action, such as a set of maps closed only under a semigroup, breaks the orbit–stabiliser step.
+
+## Definition
+
+The number of orbits is \(\frac{1}{|G|}\sum_{g\in G}|X^g|\).
+
+### Common mistake
+
+A common mistake when working with Burnside's orbit formula is to skip the step "Sum fixed points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group actions and orbit-stabilizer and applies them to Burnside's orbit formula.

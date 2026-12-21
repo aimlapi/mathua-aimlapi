@@ -449,7 +449,7 @@ Locate 0.4 on a number line.
 
 The decimal 0.4 is equivalent to $\frac{4}{10},$ so 0.4 is located between 0 and 1. On a number line, divide the interval between 0 and 1 into 10 equal parts and place marks to separate the parts.
 
-Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.  
+Label the marks 0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0. We write 0 as 0.0 and 1 as 1.0, so that the numbers are consistently in tenths. Finally, mark 0.4 on the number line.
 
 ### Try It 5.9
 
@@ -465,7 +465,7 @@ Locate $-0.74$ on a number line.
 
 #### Solution
 
-The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.  
+The decimal $-0.74$ is equivalent to $- \frac{74}{100},$ so it is located between 0 and $-1.$ On a number line, mark off and label the multiples of $-0.10$ in the interval between 0 and $-1$ ($-0.10$, $-0.20$, etc.) and mark $-0.74$ between $-0.70$ and $-0.80,$ a little closer to $-0.70$.
 
 ### Try It 5.11
 
@@ -765,3 +765,11 @@ Round 5.6472 to two decimal places.
 ### Common mistake
 
 Only the first dropped digit decides, not the whole tail, and rounding happens once. Rounding 4.4496 to one decimal place gives 4.4, not 4.5, because the first dropped digit is 4; rounding the tail first to 4.45 and then to 4.5 applies the rule twice. Look at one digit only.
+
+## Definition
+
+If that digit is five or more the last kept digit increases by one; otherwise it stays, and the result is an approximation with a stated precision.
+
+## Related concepts
+
+This lesson builds on Compare decimal values and applies them to Round decimals to given place.

@@ -47,3 +47,7 @@ $A=\begin{pmatrix}0&1\\-2&-2\end{pmatrix}$.
 ### Common mistake
 
 Reading off stability from a single entry's sign. Only $\tau$ and $\Delta$ matter, and a positive diagonal entry can coexist with a stable focus.
+
+## Related concepts
+
+This lesson builds on Systems of differential equations and provides the foundation for Stability of equilibria, Vector fields and flows, Nullclines and Linearisation at a fixed point.

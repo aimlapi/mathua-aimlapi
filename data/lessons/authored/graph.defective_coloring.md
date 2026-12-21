@@ -2,6 +2,8 @@
 
 Defective colouring allows a bounded number of same-colour neighbours instead of forbidding them.
 
+This lesson develops Defective coloring in graph theory. It brings together The definition, The degree bound and Edge counts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A \((k,d)\)-colouring uses \(k\) colours and gives every vertex at most \(d\) neighbours of its own colour. Ordinary colouring is the case \(d=0\).
@@ -45,3 +47,7 @@ Colour $C_5$ defectively with $k=2$ and $d=1$.
 ### Common mistake
 
 Applying the ordinary chromatic number; allowing a bounded number of monochromatic edges is exactly what makes fewer classes possible.
+
+## Related concepts
+
+This lesson builds on Brooks' theorem and applies them to Defective coloring.

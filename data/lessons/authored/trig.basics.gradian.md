@@ -2,6 +2,8 @@
 
 A gradian is an angle unit that divides a right angle into 100 equal parts, so a full turn is 400 gradians.
 
+This lesson develops Gradians and angle units in trigonometry. It brings together The gradian scale, Converting degrees and gradians and A right angle in gradians and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The gradian scale
 
 The scale is decimal by design. Since 400 gradians and 360 degrees describe the same turn, one
@@ -50,3 +52,15 @@ Convert 50 gradians to degrees and radians.
 ### Counterexample
 
 A gradian is not $1/360$ of a turn, and mixing the scales doubles the error in surveying calculations. If a bearing of 100 gradians were read as 100 degrees, the direction would be off by 10 degrees, an error large enough to miss a target entirely at distance. Unit labels are part of the measurement, not decoration.
+
+## Definition
+
+A gradian is an angle unit that divides a right angle into 100 equal parts, so a full turn is 400 gradians.
+
+### Common mistake
+
+A common mistake when working with Gradians and angle units is to skip the step "Count 400 gradians in a turn" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion and applies them to Gradians and angle units.

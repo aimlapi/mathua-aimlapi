@@ -2,6 +2,8 @@
 
 Distribution shift is a change between the training distribution and the deployment distribution. A model that fits the training law can fail when that law moves.
 
+This lesson develops Distribution shift in machine learning. It brings together Covariate shift, Label shift and The measurement and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Covariate shift
 
 The conditional distribution of the label given the input stays fixed while the input distribution changes. Reweighting by the density ratio corrects for it.
@@ -41,3 +43,11 @@ The identity is a change of measure: integrating the loss against $q(x)p(y\mid x
 ### Common mistake
 
 reweighting when the label distribution also shifts; the conditional $p(y\mid x)$ then changes and the ratio of inputs alone does not correct the risk.
+
+## Definition
+
+Distribution shift is a change between the training distribution and the deployment distribution.
+
+## Related concepts
+
+This lesson builds on Feature scaling and provides the foundation for Domain adaptation.

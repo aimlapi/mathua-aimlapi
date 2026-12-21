@@ -47,3 +47,11 @@ in which case the minimum is \(b^\top y\). The dual is therefore \(\max\{b^\top 
 ### Common mistake
 
 Using \(s = c - A^\top y \ge 0\) as the dual conic condition for every cone. That is the orthant's membership test; for \(Q^n\) the test is \(s_0 \ge \|s_{1:}\|\), and applying the orthant test gives a different, generally wrong, dual.
+
+## Definition
+
+The dual cone holds every vector whose inner product with every member of the original cone is nonnegative.
+
+## Related concepts
+
+This lesson builds on Conic programs and Weak duality and applies them to Duality over cones.

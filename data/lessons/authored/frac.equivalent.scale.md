@@ -41,3 +41,11 @@ Both fractions equal 0.6, so the value is unchanged.
 ### Common mistake
 
 Scaling is not adding. Adding 2 to the numerator and denominator of \(3/5\) gives \(5/7 \approx 0.714\), not 0.6. Only multiplication by the same nonzero factor preserves the value.
+
+## Definition
+
+Scaling both parts of a fraction by the same number is a multiplication by one in disguise.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and applies them to Equivalent fractions by scaling.

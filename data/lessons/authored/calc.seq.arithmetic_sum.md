@@ -1,5 +1,7 @@
 # The sum of an arithmetic sequence
 
+This lesson develops The sum of an arithmetic sequence in calc3. It brings together Pairing the ends, The average of the pair and Why the number of terms matters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pairing the ends
 
 An arithmetic sequence grows by a fixed difference each step, so its first and last terms average to the same value as its second and second-to-last, and so on. Pairing the terms from the ends gives a set of pairs all with the same sum.
@@ -53,3 +55,11 @@ value.
 Counting the terms as $(a_n-a_1)/d$, which gives 24 here and loses the last
 term. The count is $(a_n-a_1)/d+1$. A second slip is inserting $n$ where
 $n-1$ belongs in $a_n=a_1+(n-1)d$.
+
+## Definition
+
+That pairing is Gauss's method, and it reduces a sum of many terms to a multiplication.
+
+## Related concepts
+
+This lesson builds on Sequences: definition and notation and applies them to The sum of an arithmetic sequence.

@@ -44,3 +44,15 @@ The first term tends to \(Ab\) because \(b_n\) is monotone and bounded, hence co
 \sum_{n=1}^{N-1}|b_n-b_{n+1}|=b_1-b_N\le b_1-b.
 \]
 Therefore \(\sum_{n=1}^{\infty}A_n(b_n-b_{n+1})\) converges absolutely, bounded by \(M(b_1-b)\). Both terms have limits, so \(\sum a_nb_n\) converges. The factor \(b_n\) may tend to a nonzero limit; only boundedness and monotonicity are used.
+
+## Definition
+
+The factor \(b_n\) may have a nonzero limit, so the test is not limited to factors that tend to zero.
+
+### Common mistake
+
+A common mistake when working with Abel's test is to skip the step "State the two hypotheses" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion and provides the foundation for Abel's theorem for power series and Abel summation by parts.

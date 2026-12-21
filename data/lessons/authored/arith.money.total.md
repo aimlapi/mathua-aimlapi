@@ -27,3 +27,11 @@ Four items cost \$4.25, \$2.80, \$3.10 and \$1.95. Add the cents: \(25+80+10+95 
 ### Common mistake
 
 Adding the cents and writing a three-digit cent value such as 210 cents as part of the answer.
+
+## Definition
+
+Adding money is decimal addition with two places, where a hundred cents becomes one dollar.
+
+## Related concepts
+
+This lesson builds on Two-digit addition and applies them to Adding money amounts.

@@ -43,3 +43,7 @@ At a fixed point of the velocity recursion $v=\beta v+g$ gives $v=g/(1-\beta)$, 
 ### Common mistake
 
 using momentum with a large step size and then observing divergence; the effective rate is $\eta/(1-\beta)$, so $\eta$ must be reduced by that factor.
+
+## Related concepts
+
+This lesson builds on Gradient descent and Backpropagation in neural networks and provides the foundation for Batch normalization and Adam optimizer details.

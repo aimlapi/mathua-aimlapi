@@ -1,5 +1,7 @@
 # The Schroder-Bernstein Theorem
 
+This lesson develops The Schroder-Bernstein theorem in real analysis. It brings together Injections and surjections, The Cantor-Bernstein argument and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Injections and surjections
 
 Two sets have the same cardinality when a bijection exists between them. Schroder-Bernstein reduces that requirement to two one-way maps: an injection from A into B and an injection from B into A are enough to produce a bijection. The theorem is useful because one-way embeddings are often easy to write down.
@@ -43,3 +45,11 @@ Let $A = [0,1]$ and $B = [0,2]$ with $f(x) = x/2$ and $g(y) = y/2$.
 ### Counterexample
 
 The naive construction fails. With $A = B = [0,1]$, $f(x) = x/2$ and $g(y) = y/2$, the map "identity where possible, otherwise $f$" gives $h(0) = 0$ and $h(1) = 1/2 = f(1)$, so $h$ misses every point of $(1/2, 1)$ and is not surjective. The chain decomposition exists precisely to decide, point by point, which side of the argument each element belongs to.
+
+## Definition
+
+Schroder-Bernstein reduces that requirement to two one-way maps: an injection from A into B and an injection from B into A are enough to produce a bijection.
+
+## Related concepts
+
+This lesson builds on Countable sets and The uncountability of the reals and applies them to The Schroder-Bernstein theorem.

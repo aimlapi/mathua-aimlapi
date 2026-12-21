@@ -1,3 +1,5 @@
+This lesson develops Root mean square in statistics. It brings together What is the quadratic mean?, Example 1 — temperature variation magnitude and Example 1 — quadratic vs arithmetic mean and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the quadratic mean?
 
 The **quadratic mean** , also called the root mean square, belongs to the general family of [power means](<../introduction-to-the-mean>). It is obtained by taking the square root of the [arithmetic mean](<../arithmetic-mean>) of the squared values in a dataset. This measure is particularly useful when the direction of the data is irrelevant, but the magnitude of each value matters.
@@ -22,14 +24,14 @@ where \(x_1, x_2, \ldots, x_n\) are the observed values and \(n\) is the total n
 
 Let’s consider the average temperature variation in a small mountain town during five consecutive autumn days. Because temperatures can fluctuate above and below zero, we will use the quadratic mean to capture the overall magnitude of the variation, regardless of sign.
 
-Day| Temperature (°C)  
----|---  
-Monday| –3.5  
-Tuesday| 0.0  
-Wednesday| 2.8  
-Thursday| –1.6  
-Friday| 3.2  
-  
+Day| Temperature (°C)
+---|---
+Monday| –3.5
+Tuesday| 0.0
+Wednesday| 2.8
+Thursday| –1.6
+Friday| 3.2
+
 Substituting the observed values to the quadratic mean formula, we get:
 
 \[\begin{align} M_2 &= \sqrt{\frac{(-3.5)^2 + 0.0^2 + (2.8)^2 + (-1.6)^2 + (3.2)^2}{5}} \\\\[3pt] &= \sqrt{\frac{12.25 + 0.00 + 7.84 + 2.56 + 10.24}{5}} \\\\[3pt] & = \sqrt{\frac{32.89}{5}} \approx 2.56 \end{align} \]
@@ -84,3 +86,11 @@ The root mean square therefore combines two sources of size, the spread around t
 ### Common mistake
 
 Squaring removes the sign, so positive and negative values cannot cancel. Reporting the arithmetic mean of signed deviations as an average magnitude understates the size whenever the values straddle zero, as the example shows: the mean is 0.5 while the typical magnitude is 3.5.
+
+## Definition
+
+The **quadratic mean** , also called the root mean square, belongs to the general family of [power means](<../introduction-to-the-mean>).
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to Root mean square.

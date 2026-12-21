@@ -39,3 +39,7 @@ On $\Omega=\{1,2,3\}$ find the smallest $\sigma$-algebra containing $\{1\}$.
 ### Common mistake
 
 taking the power set as the only possible $\sigma$-algebra. Here a four-element class suffices, and using all eight subsets would make events measurable that the information does not distinguish.
+
+## Related concepts
+
+This lesson builds on Probability axioms and applies them to Sigma-algebras and events.

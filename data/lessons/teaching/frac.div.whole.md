@@ -709,3 +709,11 @@ Divide, and write the answer in simplified form: $\frac{5}{14} \div \frac{15}{28
 Dividing by a fraction below 1 enlarges the result. $3\div\frac{1}{4}=12$ because twelve
 quarters fill 3 wholes, not $\frac{3}{4}$. The whole number becomes the numerator over 1 before the
 reciprocal is taken: $3\div\frac{1}{4}=\frac{3}{1}\cdot\frac{4}{1}$.
+
+## Definition
+
+When the divisor is below 1, the answer is larger than the dividend, because each copy is smaller than one.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and provides the foundation for Fraction division word problems and Sharing division with fractions.

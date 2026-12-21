@@ -1,5 +1,7 @@
 # Moments and Centers of Mass in Three Dimensions
 
+This lesson develops Moments and centers of mass in three dimensions in calc3. It brings together Density and Mass, First Moments and Moments of Inertia and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density and Mass
 
 A solid with density \(\rho(x,y,z)\) has mass equal to the triple integral of density over its volume. When the density is constant, the mass is density times volume. A box with side lengths \(a\), \(b\) and \(c\) therefore has mass \(\rho abc\), which is the simplest case and a useful check on a more complicated integral.
@@ -46,3 +48,11 @@ $$I_z=\int_0^{2\pi}\!\!\int_0^1\!\!\int_0^{2} r^2\cdot r\,dz\,dr\,d\theta=2\pi\c
 ### Common mistake
 
 Using $r$ instead of $r^2$ for the moment. Distance squared is required; integrating $r\cdot r\,dr$ instead of $r^2\cdot r\,dr$ silently changes the power and gives a wrong result that still looks plausible.
+
+## Definition
+
+When the density is constant, the mass is density times volume.
+
+## Related concepts
+
+This lesson builds on Triple integrals over general regions and The mass of a lamina and applies them to Moments and centers of mass in three dimensions.

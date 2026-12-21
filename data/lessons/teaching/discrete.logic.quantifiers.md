@@ -1,5 +1,7 @@
 # Predicates and Quantifiers
 
+This lesson develops Quantifiers: universal and existential in discrete math. It brings together Section 0.2 Mathematical Statements, Subsection  Atomic and Molecular Statements and Logical Connectives. and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 0.2 Mathematical Statements
 
 ######  Investigate!
@@ -343,3 +345,11 @@ If $y_0$ witnesses the first statement, then for every $x$ the same $y_0$ witnes
 ### Common mistake
 
 Swapping the quantifiers while reading a definition, which turns "for each $\epsilon$ there is a $\delta$" into a single $\delta$ that would have to work for all $\epsilon$.
+
+## Definition
+
+Each is either a _knight_ , who always tells the truth, or a _knave_ , who always lies.
+
+## Related concepts
+
+This lesson builds on Truth tables and provides the foundation for Definition of a group, Mathematical induction, Logical equivalence, De Morgan and normal forms and Relations, functions and partitions.

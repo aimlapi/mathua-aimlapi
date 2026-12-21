@@ -37,3 +37,11 @@ $1^3+12^3=1+1728=1729$ and $9^3+10^3=729+1000=1729$. Neighbouring candidates fai
 ### Common mistake
 
 Confusing the taxicab condition with distinct ordered pairs versus unordered. $1^3+12^3$ and $12^3+1^3$ are the same representation, and a count that treats them as different would wrongly make 1728 or even $2=1^3+1^3$ a taxicab number.
+
+## Definition
+
+A taxicab number is the smallest integer expressible as a sum of two positive cubes in a given number of ways.
+
+## Related concepts
+
+This lesson builds on Waring's problem and applies them to Taxicab numbers.

@@ -2,6 +2,8 @@
 
 A Riccati equation is first-order and quadratic in the unknown. One particular solution converts it into a linear equation.
 
+This lesson develops Riccati equations in differential equations. It brings together Identify a particular solution, Apply the Riccati substitution and Solve the resulting linear equation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify a particular solution
 
 Substitute a simple trial such as a constant into the Riccati equation. A constant works when the coefficient functions cancel at that value. The particular solution does not need to satisfy the initial condition.
@@ -44,3 +46,11 @@ Solve $y'=y^2-\frac{2}{x^2}$ knowing that $y_1=1/x$ is a solution.
 ### Common mistake
 
 Substituting $y=y_1+v$ instead of $y=y_1+1/v$. Only the reciprocal substitution cancels the quadratic term and leaves a linear equation.
+
+## Definition
+
+A Riccati equation is first-order and quadratic in the unknown.
+
+## Related concepts
+
+This lesson builds on Bernoulli equations and applies them to Riccati equations.

@@ -43,3 +43,11 @@ Iterative refinement computes \(r = b - K\hat x\) in higher precision than the f
 ### Common mistake
 
 Computing the residual with the same precision as the factorisation. The residual is a difference of nearly equal quantities, so it is dominated by rounding; refinement then has nothing to work with and can even amplify the error.
+
+## Definition
+
+The residual of the computed solution is evaluated, then the same factorisation solves for a correction.
+
+## Related concepts
+
+This lesson builds on KKT linear solvers and Least-squares objectives and applies them to Iterative refinement.

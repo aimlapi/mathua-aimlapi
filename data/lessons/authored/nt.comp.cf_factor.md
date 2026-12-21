@@ -2,6 +2,8 @@
 
 The continued fraction of the square root of n produces convergents whose squares are small modulo n. Smooth convergents combine into a factor.
 
+This lesson develops Continued fraction factorisation in number theory. It brings together The expansion, The congruence and Combining relations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The expansion
 
 The continued fraction of the square root of n is periodic. Its convergents give rational approximations whose error is small.
@@ -45,3 +47,11 @@ Factor $n=1271$.
 ### Common mistake
 
 Stopping at the first convergent whose difference is small but not square. The condition is a perfect square, not merely a small value.
+
+## Definition
+
+The continued fraction of the square root of n produces convergents whose squares are small modulo n.
+
+## Related concepts
+
+This lesson builds on Continued fractions and Trial division and applies them to Continued fraction factorisation.

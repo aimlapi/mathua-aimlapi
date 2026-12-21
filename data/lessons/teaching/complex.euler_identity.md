@@ -2,6 +2,8 @@
 
 **Euler's identity:** The special case of Euler's formula $e^{i\theta}=\cos\theta+i\sin\theta$ at $\theta=\pi$ is $e^{i\pi}+1=0$, linking 0, 1, $i$, $\pi$, and $e$ in one equation.
 
+This lesson develops Euler's identity in complex numbers. It brings together Worked: e to the i pi is negative one, Worked: e to the i pi over two is i and Worked: e to the two i pi is one and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: e to the i pi is negative one
 
 Evaluate $e^{i\pi}$ from the formula:
@@ -57,3 +59,7 @@ Evaluate $e^{i\pi}$.
 ### Common mistake
 
 Euler's formula is about a real exponent multiplied by $i$; writing $e^{i\theta}=\cos\theta+i\sin\theta$ with $\theta$ complex is a different statement and needs the complex definitions of sine and cosine. A frequent error is to treat $e^{i\theta}$ as a real number: it is a point on the unit circle, so $e^{i\pi/2}=i$ has no real value at all.
+
+## Related concepts
+
+This lesson builds on Exponential form of complex numbers (Euler's formula) and provides the foundation for The fast Fourier transform.

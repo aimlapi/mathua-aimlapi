@@ -1,5 +1,7 @@
 # Writing a number in another base
 
+This lesson develops Writing a number in another base in number theory. It brings together Place value in any base, Expanding the digits and Bases that are not decimal and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Place value in any base
 
 A numeral's value is the sum of its digits each multiplied by a power of the base, counted from the right starting at zero. Base ten is the familiar case, and nothing about the rule depends on the base being ten.
@@ -41,3 +43,11 @@ Existence by repeated division: write $n=qb+r$ with $0\le r<b$; then $r=d_0$ and
 ### Common mistake
 
 Reading the digits in the order the divisions produced them, which reverses the number ($6262_7 = 2\cdot 2401$ would exceed 1000 and is not even the same digit string).
+
+## Definition
+
+A numeral's value is the sum of its digits each multiplied by a power of the base, counted from the right starting at zero.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and applies them to Writing a number in another base.

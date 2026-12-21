@@ -1,3 +1,5 @@
+This lesson develops Power rule for integration in calc1. It brings together 5.4 Integration Formulas and the Net Change Theorem, Basic Integration Formulas and Integrating a Function Using the Power Rule and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 5.4 Integration Formulas and the Net Change Theorem
 
 ### Learning Objectives
@@ -332,3 +334,15 @@ $$
 ### Checkpoint 5.24
 
 Integrate the function ${\int_{-2}^{2}{x^{4}dx}}.$
+
+## Definition
+
+It is important to note that these formulas are presented in terms of *indefinite* integrals.
+
+### Common mistake
+
+A common mistake when working with Power rule for integration is to skip the step "Integrate x^n to x^(n+1)/(n+1) + C" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Indefinite integrals and antiderivatives and provides the foundation for Riemann sums, Properties of definite integrals, U-substitution and Integrals yielding inverse trigonometric functions.

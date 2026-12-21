@@ -2,6 +2,8 @@
 
 A 1-planar graph can be drawn with at most one crossing on every edge, which buys a larger edge budget than planarity.
 
+This lesson develops 1-planar graphs in graph theory. It brings together The definition, The edge bound and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A graph is 1-planar when it has a drawing in which every edge is crossed at most once. Planar graphs are the 1-planar graphs with no crossings.
@@ -41,3 +43,7 @@ In a 1-planar drawing delete one edge from each crossing pair; the remaining gra
 ### Common mistake
 
 Assuming every nonplanar graph is 1-planar, or forgetting that a 1-planar drawing forbids an edge from being crossed twice.
+
+## Related concepts
+
+This lesson builds on Crossing number and applies them to 1-planar graphs.

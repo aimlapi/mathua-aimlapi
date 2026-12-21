@@ -1,3 +1,5 @@
+This lesson develops Cauchy's mean value theorem in calc1. It brings together Introduction, Statement and Proof of Cauchy’s theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 **Cauchy’s Theorem** establishes a relationship between the changes of two functions over a given interval. Specifically, if \( f(x) \) and \( g(x) \) are [continuous](<../continuous-functions/>) on a closed interval \([a, b]\) and differentiable in its interior, with \( g'(x) \neq 0 \), then there exists at least one point \( c \) in \( (a, b) \) where the ratio of their [derivatives](<../derivatives>) matches the ratio of their overall change across the interval:
@@ -88,3 +90,15 @@ Consider the particular case in which \(g(b) = g(a)\). In this situation, the de
   * **University of Maryland**. [The Cauchy Mean Value Theorem and Consequences](https://math.umd.edu/~immortal/MATH410/lecturenotes/ch4-4.pdf)
 
   * **UC Berkeley A. Vizeff**. [Mean Value Theorem and L’Hôpital’s Rule](https://math.berkeley.edu/~avizeff/calculus-I-F23/lecture-16.pdf)
+
+## Definition
+
+Specifically, if \( f(x) \) and \( g(x) \) are [continuous](<../continuous-functions/>) on a closed interval \([a, b]\) and differentiable in its interior, with \( g'(x) \neq 0 \), then there exists at least one point \( c \) in \( (a, b) \) where the ratio of their [derivatives](<../derivatives>) matches the ratio of their overall change across the interval:.
+
+### Common mistake
+
+A common mistake when working with Cauchy's mean value theorem is to skip the step "Contrast Cauchy form with single-function Lagrange" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Mean value theorem (Lagrange) and applies them to Cauchy's mean value theorem.

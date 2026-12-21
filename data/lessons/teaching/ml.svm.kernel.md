@@ -1,5 +1,7 @@
 # The kernel trick
 
+This lesson develops The kernel trick in machine learning. It brings together From inner products to kernels, Common kernels and Kernel matrices and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From inner products to kernels
 
 The dual form of the support vector machine depends on the training data only through inner products between pairs of points. A kernel replaces that inner product with a similarity function computed without explicitly building the transformed feature vector.
@@ -39,3 +41,11 @@ The dual depends on the data only through the Gram matrix of inner products, whi
 ### Common mistake
 
 using a kernel that grows without bound, such as a high-degree polynomial without normalisation; the dual becomes badly scaled and the solver struggles.
+
+## Definition
+
+The kernel matrix must be symmetric and positive semidefinite, which is the condition checked by Mercer's theorem.
+
+## Related concepts
+
+This lesson builds on Support vector machines and margins and Inner products and orthogonality and provides the foundation for Gram matrices, Radial basis function kernels, Polynomial kernels and Multiple kernel learning.

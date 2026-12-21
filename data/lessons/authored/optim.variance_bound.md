@@ -39,3 +39,11 @@ For \(\mu\)-strongly convex, \(L\)-smooth objectives with gradient variance \(\s
 ### Common mistake
 
 Using the bound as a guarantee for every run. It is an expectation, and a single trajectory can sit well above it.
+
+## Definition
+
+A variance bound is the number that decides the step size and the convergence rate of a stochastic method.
+
+## Related concepts
+
+This lesson builds on Variance reduction and applies them to Bounds on gradient variance.

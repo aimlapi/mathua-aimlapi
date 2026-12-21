@@ -1,5 +1,7 @@
 # Factorial
 
+This lesson develops Permutations in discrete math. It brings together Definition, Simplifying factorial ratios and Factorial in combinatorics and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The factorial of a non-negative integer \(n\), written \(n!\), is the product of all positive integers from 1 to \(n\):
@@ -147,3 +149,11 @@ n! \approx \sqrt{2\pi n} \left(\frac{n}{e}\right)^n \left(1 + \frac{1}{12n}\righ
 \]
 
 > Stirling's approximation is used in the asymptotic analysis of binomial coefficients. For any base \(a > 1\), the factorial \(n!\) always dominates the exponential \(a^n\), that is, \(\lim_{n \to \infty} a^n/n! = 0\).
+
+### Common mistake
+
+A common mistake when working with Permutations is to skip the step "Multiply n.(n-1)...1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental counting principle and Prime factorization and provides the foundation for Combinations, Recurrence relations, Arrangements of a multiset and Burnside's lemma.

@@ -51,3 +51,11 @@ Fit $y=ax^b$ to $(1,2)$, $(2,8)$, $(4,32)$.
 ### Common mistake
 
 Fitting a straight line to $(x,y)$ instead of $(\log x,\log y)$, which reports an exponential rather than a power law.
+
+## Definition
+
+The two parameters are the leading coefficient and the exponent, and a logarithmic transformation turns the fit into a straight line.
+
+## Related concepts
+
+This lesson builds on Least-squares regression line and applies them to Power regression.

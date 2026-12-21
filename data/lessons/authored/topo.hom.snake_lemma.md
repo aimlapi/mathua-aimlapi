@@ -2,6 +2,8 @@
 
 The snake lemma produces a connecting homomorphism from a commutative diagram with exact rows. The connecting map measures the obstruction to completing the diagram.
 
+This lesson develops The snake lemma in topology. It brings together The connecting map, The exact sequence and The alternating count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The connecting map
 
 The snake lemma yields one connecting homomorphism for a diagram of three columns. It maps the kernel of the right vertical map to the cokernel of the left one.
@@ -81,3 +83,19 @@ The lemma needs an abelian category. For groups, take the exact sequence
 is not normal in general, which is only a pointed set, and the connecting map has
 no homomorphism property. The chase above uses subtraction at every step, so it is
 not available outside an additive category.
+
+## Definition
+
+In the finite-rank case the alternating sum of the six ranks is zero.
+
+## Notation
+
+Sets are written \(U\) and \(V\), a topology is \(\mathcal{T}\), and continuity is tested with \(f^{-1}(U)\). Open and closed sets use standard set notation.
+
+### Common mistake
+
+A common mistake when working with The snake lemma is to skip the step "Count the connecting maps" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Long exact sequences and applies them to The snake lemma.

@@ -1,3 +1,5 @@
+This lesson develops Arctangent function: asymptotes and calculus in trigonometry. It brings together Introduction, Limits and horizontal asymptotes and Derivative and integrals of the arctangent function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The entry arctangent and arccotangent defines the arctangent on the unit circle and lists its reference values. Here the arctangent is a real function of a real variable, with emphasis on its analytic properties and its links with inverse functions.
@@ -164,3 +166,15 @@ Differentiate $\arctan(3x)$ at $x = 1$.
 ### Counterexample
 
 Arctangent is not periodic, and the general solution of $\tan x = c$ needs the period added back. The equation $\tan x = 1$ has $x = \pi/4$ as the principal solution, but also $\pi/4 + k\pi$; reporting only the arctangent value misses every other solution. The inverse function returns one representative, and periodicity supplied separately gives the rest.
+
+## Definition
+
+Here the arctangent is a real function of a real variable, with emphasis on its analytic properties and its links with inverse functions.
+
+### Common mistake
+
+A common mistake when working with Arctangent function: asymptotes and calculus is to skip the step "Restrict tangent to (-pi/2, pi/2) to get a bijection onto R" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Arctangent and arccotangent functions and Tangent function: asymptotes, derivative, and integral and provides the foundation for Arccotangent function: asymptotes and calculus.

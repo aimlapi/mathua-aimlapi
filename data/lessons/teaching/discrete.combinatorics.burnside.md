@@ -1,5 +1,7 @@
 # Burnside's Lemma
 
+This lesson develops Burnside's lemma in discrete math. It brings together Symmetry and Orbits, Fixed Configurations and Counting the Orbits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Symmetry and Orbits
 
 When configurations are considered the same up to rotation or reflection, the objects of interest are orbits of a group action. Burnside's lemma counts orbits by averaging the number of configurations fixed by each group element.
@@ -53,3 +55,11 @@ Count the necklaces of length 4 over two colours, up to rotation. There are $2^4
 ### Common mistake
 
 Dividing $|X|$ by $|G|$ assumes every orbit has size $|G|$, which fails exactly when an object has symmetry. The constant strings have orbit size 1 and that is why the average of fixed-point counts is needed.
+
+## Definition
+
+When configurations are considered the same up to rotation or reflection, the objects of interest are orbits of a group action.
+
+## Related concepts
+
+This lesson builds on Permutations and Relations, functions and partitions and applies them to Burnside's lemma.

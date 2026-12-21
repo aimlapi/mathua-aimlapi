@@ -35,3 +35,7 @@ Minimising $\|Ac-y\|=\|QRc-y\|$ and multiplying by the orthogonal $Q^{\mathsf T}
 ### Common mistake
 
 forming $Q$ by classical Gram-Schmidt on nearly dependent columns; the modified version or a Householder reflector is needed for stability.
+
+## Related concepts
+
+This lesson builds on The normal equations and QR decomposition and provides the foundation for The conjugate gradient method and The singular value decomposition.

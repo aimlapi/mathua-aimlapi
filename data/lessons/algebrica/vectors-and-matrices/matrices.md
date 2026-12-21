@@ -1,5 +1,6 @@
 # Matrices
 
+This lesson develops Matrix addition and scalar multiplication in linear algebra. It brings together Introduction, Vectors and the zero matrix and Square matrices and special types and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -312,3 +313,7 @@ Matrix multiplication is associative, $(AB)C=A(BC)$, and distributive, but it is
 ## Theorem (matrix addition is componentwise)
 
 For $A,B$ of the same shape, $(A+B)_{ij}=a_{ij}+b_{ij}$, and this operation makes the set of $m\times n$ matrices a vector space of dimension $mn$.
+
+## Related concepts
+
+This lesson builds on Matrices: rows, columns, and entries and provides the foundation for Matrix multiplication and Hadamard products.

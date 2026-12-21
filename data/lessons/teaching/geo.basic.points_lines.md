@@ -44,3 +44,15 @@ Through any two distinct points there is exactly one line; two distinct lines me
 ## Derivation
 
 The first statement defines a line as determined by two points. If two distinct lines met in two points, they would both be the line through those points, contradicting distinctness. Between any two points on a line lies a third, and extension beyond either end gives infinitely many.
+
+## Definition
+
+Every other geometric object is described in terms of these.
+
+### Common mistake
+
+A common mistake when working with Points, lines, and planes is to skip the step "Draw a point as a sizeless dot labeled A" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson prepares the ground for Types of angles: acute, right, obtuse and Parts of a circle: radius, diameter, chord.

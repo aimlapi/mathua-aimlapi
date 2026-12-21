@@ -37,3 +37,11 @@ The penalised objective is \(f+\mu P\) with \(P\ge0\) and \(P=0\) on the feasibl
 ### Common mistake
 
 Expecting exactness at a large finite \(\mu\). The violation shrinks like \(1/\mu\), which means an ever-worse conditioning of the Hessian and an ever-larger numerical cost.
+
+## Definition
+
+The method is simple and robust, and it trades exact feasibility for a sequence of easier problems.
+
+## Related concepts
+
+This lesson builds on Equality-constrained optimization and provides the foundation for Augmented Lagrangian.

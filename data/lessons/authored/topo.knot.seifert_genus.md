@@ -70,3 +70,15 @@ The surface the algorithm produces need not have minimal genus. Draw the unknot 
 then $c = 1$ and $s = 1$, so the formula gives $g = (1 - 1 + 1)/2 = 1$, but the unknot bounds a
 disc and $g(\text{unknot}) = 0$. The formula is an upper bound produced by one diagram, not a
 computation of the genus of the knot.
+
+## Definition
+
+The Seifert genus is the smallest genus of an orientable surface whose boundary is the knot.
+
+### Common mistake
+
+A common mistake when working with The Seifert genus is to skip the step "Multiply the shifted parameters" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Seifert surfaces and applies them to The Seifert genus.

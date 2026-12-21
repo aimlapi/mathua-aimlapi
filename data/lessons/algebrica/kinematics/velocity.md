@@ -1,3 +1,5 @@
+This lesson develops Applications: velocity and acceleration in calc1. It brings together Introduction, Velocity and Example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Kinematics is the study of the motion of objects, describing their position, velocity, and [acceleration](<../acceleration>) over time. Before diving into a detailed explanation of these phenomena, it is essential to introduce some key concepts.
@@ -110,3 +112,7 @@ direction at speed 3. Also, the average velocity over an interval is not
 usually the instantaneous velocity at an endpoint; it equals the instantaneous
 velocity at some interior point only under the hypotheses of the mean value
 theorem.
+
+## Related concepts
+
+This lesson builds on Power rule for differentiation and Write and solve equations from word problems and provides the foundation for Optimization problems and Marginal analysis.

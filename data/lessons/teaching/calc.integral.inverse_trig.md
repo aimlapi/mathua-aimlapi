@@ -1,5 +1,7 @@
 # Integrals yielding inverse trigonometric functions
 
+This lesson develops Integrals yielding inverse trigonometric functions in calc2. It brings together The arctangent form, Completing the square and Choosing the substitution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The arctangent form
 
 
@@ -57,3 +59,15 @@ so
 $$\int\frac{du}{u^2+a^2}=\int\frac{a\sec^2\theta}{a^2\sec^2\theta}\,d\theta=\frac{\theta}{a}+C=\frac1a\arctan\frac{u}{a}+C.$$
 
 For the arcsine pattern, substitute $u=a\sin\theta$. Then $du=a\cos\theta\,d\theta$ and $\sqrt{a^2-u^2}=a\cos\theta$, so the integrand becomes $d\theta$ and the integral is $\arcsin(u/a)+C$. Completing the square reduces every quadratic denominator or quadratic under a root to one of these two forms, which is why the two patterns cover the elementary cases.
+
+## Definition
+
+The coefficient is one over a.
+
+### Common mistake
+
+A common mistake when working with Integrals yielding inverse trigonometric functions is to skip the step "An integrand of the form one over a squared plus x squared produces an arctangent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trigonometric substitution for integrals and Power rule for integration and applies them to Integrals yielding inverse trigonometric functions.

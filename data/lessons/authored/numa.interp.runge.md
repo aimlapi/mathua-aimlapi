@@ -2,6 +2,8 @@
 
 The Runge phenomenon shows that high-degree interpolation on equally spaced nodes can oscillate violently near the endpoints.
 
+This lesson develops The Runge phenomenon in numerical analysis. It brings together Equally spaced nodes, Endpoint oscillations and Choosing better nodes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equally spaced nodes
 
 With \(n+1\) equally spaced nodes there are \(n\) subintervals. The nodes cluster near the center when measured against the endpoints.
@@ -47,3 +49,11 @@ The error is bounded by the $(n+1)$-st derivative times the node polynomial over
 ### Common mistake
 
 blaming the interpolant for the function and concluding interpolation never works; the cure is Chebyshev nodes, not a finer equidistant grid.
+
+## Definition
+
+With \(n+1\) equally spaced nodes there are \(n\) subintervals.
+
+## Related concepts
+
+This lesson builds on Chebyshev nodes and applies them to The Runge phenomenon.

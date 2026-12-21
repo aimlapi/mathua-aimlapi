@@ -23,3 +23,11 @@ Practice should be answered without a calculator first. Write the relation, subs
 ### Common mistake
 
 Leaving every partial product in the ones column. \(23 \times 14\) needs \(23 \times 4 = 92\) and \(23 \times 10 = 230\), not 92 twice.
+
+## Definition
+
+For example, 34 is 30 plus 4.
+
+## Related concepts
+
+This lesson builds on Multiply two two-digit numbers and applies them to Partial products.

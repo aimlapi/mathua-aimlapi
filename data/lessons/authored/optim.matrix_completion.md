@@ -2,6 +2,8 @@
 
 Matrix completion fills the missing entries of a low-rank matrix from a few observations. The nuclear norm is the convex stand-in for rank.
 
+This lesson develops Matrix completion in optimization. It brings together Observation count, Nuclear norm of a diagonal and Rank test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Observed entries
 
 Only some positions are known, and the model must reproduce each of them. The remaining positions are free apart from the structural penalty.
@@ -49,3 +51,11 @@ For a rank-one truth, exact recovery needs the observations to be spread out: wi
 ### Common mistake
 
 Filling the gaps by averaging the observed entries. That produces a low-rank-looking matrix but not the minimum-nuclear-norm one, and it can assign values outside the range justified by the observations.
+
+## Definition
+
+The nuclear norm is the convex stand-in for rank.
+
+## Related concepts
+
+This lesson builds on Semidefinite programs and provides the foundation for The quadratic assignment problem.

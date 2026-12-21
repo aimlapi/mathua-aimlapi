@@ -2,6 +2,8 @@
 
 Variance-reduced methods keep a snapshot gradient and correct it with a cheap per-sample gradient. The correction removes most of the noise.
 
+This lesson develops Variance reduction in optimization. It brings together The estimator, The cost and A simple form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The estimator
 
 The corrected gradient is the snapshot plus the difference between the current and snapshot per-sample gradients. Its expectation is the full gradient at the current point.
@@ -43,3 +45,11 @@ The SVRG estimator is unbiased for the full gradient at any \(w\) and its varian
 ### Common mistake
 
 Refreshing the snapshot every step. That turns the method into ordinary stochastic gradient descent and loses the variance reduction entirely.
+
+## Definition
+
+The corrected gradient is the snapshot plus the difference between the current and snapshot per-sample gradients.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and Mini-batch gradients and provides the foundation for Stochastic variance-reduced gradients and Bounds on gradient variance.

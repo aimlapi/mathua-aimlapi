@@ -2,6 +2,8 @@
 
 A copula separates the dependence structure of a random vector from its marginal distributions.
 
+This lesson develops Copulas in probability theory. It brings together Sklar's theorem, Gaussian copula and Invariance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sklar's theorem
 
 Every joint distribution can be written as a copula evaluated at the marginal distribution functions.
@@ -75,3 +77,11 @@ marginals are coupled, and the same copula can be paired with different marginal
 produce different joint laws. The copula is invariant under strictly increasing
 transformations of each coordinate, which is exactly why it isolates dependence
 from the margins.
+
+## Definition
+
+Copulas are invariant under strictly increasing transformations of each coordinate, so they capture rank dependence only.
+
+## Related concepts
+
+This lesson builds on The multivariate normal and applies them to Copulas.

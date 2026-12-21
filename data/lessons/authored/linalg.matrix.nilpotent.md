@@ -2,6 +2,8 @@
 
 A nilpotent matrix becomes the zero matrix after finitely many powers. Its only eigenvalue is zero and its trace and determinant both vanish.
 
+This lesson develops Nilpotent matrices in linear algebra. It brings together The square, Nilpotency index and Recognising nilpotence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The square
 
 A nilpotent matrix has a smallest positive power equal to zero. For a 2x2 matrix, a zero trace and a zero determinant are enough to make the square zero. The square is computed by the usual row-column product.
@@ -41,3 +43,11 @@ Let $N=\begin{pmatrix}0&1&0\\0&0&1\\0&0&0\end{pmatrix}$.
 ### Common mistake
 
 Concluding that a matrix with zero trace is nilpotent. $\operatorname{diag}(1,-1)$ has trace 0 and is not nilpotent.
+
+## Definition
+
+Its only eigenvalue is zero and its trace and determinant both vanish.
+
+## Related concepts
+
+This lesson builds on Matrix powers and applies them to Nilpotent matrices.

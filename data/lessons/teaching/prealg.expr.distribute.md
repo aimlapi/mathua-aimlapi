@@ -7,7 +7,7 @@ If we have two apples and *then* add three more, we have five apples. That resul
 We start with some definitions. The number 0 is called the *additive identity*. It has this name because  adding 0 to a number does not change that number's "identity".  If you were playing a "game" where you needed to add something to $x$, but you  didn't want to change the value, then you would add 0:
 
 $$
- x+0=x 
+ x+0=x
 $$
 
 Adding the additive identity to a number does not change that number.
@@ -15,13 +15,13 @@ Adding the additive identity to a number does not change that number.
 If the sum of two numbers is the additive identity (0) then those two numbers  are called *additive inverses* of each other.  Imagine playing a game where you have a number like 2, and you need to add something  to it to get 0. You would add $-2$:
 
 $$
- 2+(-2)=0 
+ 2+(-2)=0
 $$
 
 It works the other way too when starting with a negative number. Now imagine starting with $-3$ and you need to add something to that to get 0. You would add 3:
 
 $$
- -3+3=0 
+ -3+3=0
 $$
 
 The additive inverse of a number is that same number with the opposite sign. And what makes that pair of numbers special is that they add to 0.
@@ -29,19 +29,19 @@ The additive inverse of a number is that same number with the opposite sign. And
 We also have the special number 1, which is the *multiplicative identity*.  The special feature being highlighted is that when you multiply a number by 1,  it does not change that number's "identity". Once again, imagine you are playing a game  where your job is to multiply $x$ by something, but you actually do not want to change the number's value. Then you would multiply by 1:
 
 $$
- x\cdot1=x 
+ x\cdot1=x
 $$
 
 If the product of two numbers is the multiplicative identity (1) then those two numbers  are called *multiplicative inverses* of each other.  Strategically, what would you multiply 2 by to get 1?  You could use the fraction $\frac12$:
 
 $$
- 2\cdot\frac12=1 
+ 2\cdot\frac12=1
 $$
 
 Or what if you started with a more "complicated" number like $-\frac{2}{3}$? What could you multiply that by to get 1? We would use $-\frac{3}{2}$ so that the negative signs cancel, and the product would be $\frac{6}{6}$ which reduces to 1:
 
 $$
- -\frac{2}{3}\cdot\left(-\frac{3}{2}\right)=1 
+ -\frac{2}{3}\cdot\left(-\frac{3}{2}\right)=1
 $$
 
 Notice what happens with the numerator and denominator swapping places. The multiplicative inverse of a number is also called its *reciprocal*.
@@ -87,7 +87,7 @@ It helps to think of this as "distributing" the 3 to the $a$ and the $p$.
 The distributive property also works with multiplication on the other side, and with subtraction:
 
 $$
- (a+p)\cdot3 =a\cdot3+p\cdot3\qquad 3(a-p)=3a-3p\qquad (a-p)\cdot3 =a\cdot3-p\cdot3 
+ (a+p)\cdot3 =a\cdot3+p\cdot3\qquad 3(a-p)=3a-3p\qquad (a-p)\cdot3 =a\cdot3-p\cdot3
 $$
 
 although the apples and pears metaphor may be harder to make sense of.
@@ -95,7 +95,7 @@ although the apples and pears metaphor may be harder to make sense of.
 And the distributive property works with division too, when there is only one term in the denominator:
 
 $$
- \frac{a+p}{3}=\frac{a}{3}+\frac{p}{3} 
+ \frac{a+p}{3}=\frac{a}{3}+\frac{p}{3}
 $$
 
 ### Summary of Algebraic Properties
@@ -187,13 +187,13 @@ The expression $2x-3y+4z$ cannot be simplified as there are no like terms.
 Consider adding an expression like $4x+5$ to an expression like $3x+7$:
 
 $$
- (4x+5)+(3x+7) 
+ (4x+5)+(3x+7)
 $$
 
 Can we simplify this? It's great if you already see that the parentheses in this case can be removed and it would not change the outcome:
 
 $$
- 4x+5+3x+7 
+ 4x+5+3x+7
 $$
 
 And then using what you know about like terms, you could conclude that this is $7x+12$.
@@ -267,3 +267,11 @@ Whenever you combine like terms, which algebraic property of numbers are you usi
 ### Common mistake
 
 The factor outside multiplies each term inside, and missing one is the usual slip. 4(x + 3) becomes 4x + 12, not 4x + 3; with a negative factor the signs also change, as in −2(x − 5) = −2x + 10. Multiply every term and watch the signs.
+
+## Definition
+
+That result is the same as if we'd started with three apples and *then* added two more.
+
+## Related concepts
+
+This lesson builds on Identify and collect like terms and provides the foundation for Solve multi-step equations, Multiply monomial by polynomial, Evaluate a formula and Simplifying algebraic expressions.

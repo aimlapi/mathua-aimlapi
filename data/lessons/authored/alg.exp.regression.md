@@ -47,3 +47,11 @@ Taking logarithms turns the multiplicative model into an additive one, and least
 ### Common mistake
 
 fitting $y=C+ax$ linearly and calling the result exponential.
+
+## Definition
+
+The two parameters have direct meanings: \(a\) is the value at \(x = 0\), and \(b\) is the factor by which the value changes when \(x\) increases by one.
+
+## Related concepts
+
+This lesson builds on Least-squares regression line and Exponential functions from two points and applies them to Exponential regression.

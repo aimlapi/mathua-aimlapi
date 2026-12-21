@@ -39,3 +39,7 @@ A die is rolled until a 6 appears; you have already rolled three non-6s. Find $P
 ### Common mistake
 
 applying memorylessness to a distribution that lacks it, such as the uniform count of rolls capped at six, where knowing three failures does change the remaining distribution.
+
+## Related concepts
+
+This lesson builds on Geometric distribution and provides the foundation for The geometric distribution.

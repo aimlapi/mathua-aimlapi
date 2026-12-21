@@ -45,3 +45,7 @@ The attention weights depend only on the content of the queries and keys, so per
 ### Common mistake
 
 using learned positional embeddings and then extrapolating to longer sequences; the embeddings for unseen positions are untrained.
+
+## Related concepts
+
+This lesson builds on Transformers and attention and provides the foundation for BERT and pretraining.

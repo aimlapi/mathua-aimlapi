@@ -19,3 +19,11 @@ The whole number joins the fraction only after it wears the same denominator.
 ### Common mistake
 
 The whole number is not one more piece of the numerator. Writing $2 + \frac{3}{5}$ as $\frac{5}{5}$ treats the whole 2 as a single fifth and collapses the sum to 1. Each whole unit supplies five fifths, so 2 becomes $\frac{10}{5}$ and the sum is $\frac{13}{5}$. Convert the whole number over the fraction denominator before adding.
+
+## Definition
+
+A whole number and a fraction can be added once the whole number is written with the same denominator as the fraction.
+
+## Related concepts
+
+This lesson builds on Add fractions with same denominator and applies them to Adding a fraction to a whole number.

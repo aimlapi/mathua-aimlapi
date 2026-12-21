@@ -50,3 +50,15 @@ A spherical quadrilateral on the unit sphere has angles $90^\circ$, $100^\circ$,
 ### Counterexample
 
 The formula fails for a polygon whose edges are not great-circle arcs, so convexity on the sphere is part of the setting. A quadrilateral bounded by small circles, such as a latitude rectangle near the pole, has area governed by the curvature of the boundary, not by the angle excess. The Gauss–Bonnet theorem with a geodesic curvature term is needed there, and the excess formula assumes geodesic edges.
+
+## Definition
+
+For a polygon with \(n\) sides the plane angle sum is \((n-2)180\) degrees; the excess is the difference.
+
+### Common mistake
+
+A common mistake when working with Area of a spherical polygon is to skip the step "Subtract the plane angle sum" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Spherical excess and area and applies them to Area of a spherical polygon.

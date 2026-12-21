@@ -1,5 +1,7 @@
 # The Natural Base e
 
+This lesson develops The natural base e in algebra. It brings together Where e Comes From, The Exponential Function and Natural Logarithms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where e Comes From
 
 The number e is approximately 2.71828 and appears whenever growth is compounded continuously. It is the limit of (1 + 1/n)^n as n grows without bound, which is why it describes a quantity that grows at a rate proportional to its current size. Unlike a rounded base such as 2.7, e has the property that the function e^x has slope equal to its value at every point, and that is what makes it the natural base for calculus and for continuous models.
@@ -33,3 +35,11 @@ The limit exists because $(1+1/n)^n$ is increasing and bounded above (both prova
 ### Common mistake
 
 confusing $e^{kt}$ with $1+kt$, which are equal only to first order.
+
+## Definition
+
+The number e is approximately 2.71828 and appears whenever growth is compounded continuously.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and What is a logarithm and applies them to The natural base e.

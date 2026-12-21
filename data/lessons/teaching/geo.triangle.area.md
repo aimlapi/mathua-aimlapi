@@ -69,3 +69,15 @@ A triangle has base 14 cm and height 9 cm. Find its area.
 **Answer.** 63 cm².
 
 **Check.** Doubling the triangle gives a parallelogram of area 126 cm², matching base times height.
+
+## Definition
+
+The **area** of a triangle is the number of unit squares needed to cover it.
+
+### Common mistake
+
+A common mistake when working with Area of a triangle is to skip the step "Cut a base-by-height rectangle on its diagonal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of triangles and Multiply two-digit numbers and provides the foundation for Pythagorean theorem, Medians and the centroid, Areas of regular polygons and Areas of composite figures.

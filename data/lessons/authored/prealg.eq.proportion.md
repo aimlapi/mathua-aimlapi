@@ -37,3 +37,11 @@ Solve 3/4 = x/20.
 ### Common mistake
 
 Cross multiplication pairs each numerator with the opposite denominator, not the one beneath it. Multiplying 3 × 4 and x × 20 gives 12 = 20x and x = 0.6, which does not satisfy the proportion. Write the equation as products of diagonals.
+
+## Definition
+
+A proportion states that two ratios are equal, and it is solved by cross multiplication, which is multiplying each numerator by the opposite denominator.
+
+## Related concepts
+
+This lesson builds on Solve ax = c and Solve a proportion and applies them to Solving equations that are proportions.

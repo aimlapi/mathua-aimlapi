@@ -51,3 +51,15 @@ Take the 7-vertex triangulation of the torus.
 ### Counterexample
 
 The individual counts are not invariants: the sphere can be triangulated with the tetrahedron ($4 - 6 + 4$) or with an octahedron ($6 - 12 + 8$), and both give 2. The formula also fails for a decomposition containing a face that is not a disc: write the annulus as one vertex, one edge and one face, where the face is a cylinder; then $1 - 1 + 1 = 1$, but the annulus has $\chi = 0$. The Euler–Poincaré formula requires genuine cells.
+
+## Definition
+
+For orientable surfaces it is \(2 - 2g\), and for nonorientable surfaces it is \(2 - k\).
+
+### Common mistake
+
+A common mistake when working with Surface Euler characteristic is to skip the step "Apply two minus twice the genus" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler characteristic and applies them to Surface Euler characteristic.

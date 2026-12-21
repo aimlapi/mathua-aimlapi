@@ -1,5 +1,7 @@
 # Sets
 
+This lesson develops Set operations: union, intersection, complement in discrete math. It brings together Introduction, The universal set and Cardinality of finite sets and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 A set is a collection of objects called elements that are considered as a whole. They are represented by uppercase letters \(A\), \(B\), \(C\), and their elements by lowercase letters. The notation \(x \in A\) indicates that an object \(x\) belongs to the set \(A\) while \(x \notin A\) indicates that \(x\) is not an element of \(A\). For any given object, it is always possible to determine unambiguously if the object belongs to the collection or not.
@@ -413,3 +415,11 @@ Take $x\in U$. Then $x\in(A\cup B)^c$ iff $x\notin A\cup B$ iff $x\notin A$ and 
 ### Common mistake
 
 Writing $(A\cup B)^c=A^c\cup B^c$, which keeps 5 and 6 in the first example.
+
+## Definition
+
+A set is a collection of objects called elements that are considered as a whole.
+
+## Related concepts
+
+This lesson builds on Propositional logic: statements and truth values and provides the foundation for Venn diagrams, Graphs: vertices, edges, and degrees, Power sets and counting subsets and Counting by complement.

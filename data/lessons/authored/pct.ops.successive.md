@@ -37,3 +37,15 @@ A price rises 10% and then 10% again from 100. Find the final price and the net 
 ### Common mistake
 
 Adding successive percentages ignores that each rate applies to a new base. A 10% rise followed by a 10% fall nets −1%, not 0%, because 1.1 × 0.9 = 0.99. Multiply the multipliers and subtract one to get the true net change.
+
+## Definition
+
+Two changes of 10% give a factor 1.1 × 1.1 = 1.21, so the net change is 21%, not 20%.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Percent change from old and new values and applies them to Successive percentage changes.

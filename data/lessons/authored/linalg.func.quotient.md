@@ -2,6 +2,8 @@
 
 A quotient space collapses a subspace to a single point. Its elements are cosets, and its dimension is the codimension of the subspace.
 
+This lesson develops Quotient spaces in linear algebra. It brings together Cosets, Dimension and Isomorphism and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cosets
 
 Two vectors are equivalent when their difference lies in the subspace. Each coset is a translate of the subspace, and the quotient is the set of translates.
@@ -45,3 +47,11 @@ Take $V=\mathbb R^3$ and $U=\mathrm{span}(0,0,1)$.
 ### Common mistake
 
 Treating $V/U$ as a subspace of $V$; it is a space of cosets, and only a complement gives an isomorphic subspace.
+
+## Definition
+
+Its elements are cosets, and its dimension is the codimension of the subspace.
+
+## Related concepts
+
+This lesson builds on Subspaces and provides the foundation for Exact sequences of maps and Direct sums.

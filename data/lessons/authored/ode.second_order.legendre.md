@@ -2,6 +2,8 @@
 
 Legendre polynomials solve Legendre's equation on the interval from minus one to one. They are orthogonal with respect to the constant weight.
 
+This lesson develops Legendre polynomials in differential equations. It brings together Evaluate a Legendre polynomial, Use orthogonality and Apply the recurrence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate a Legendre polynomial
 
 Use the Rodrigues formula or the recurrence. The first polynomials are 1, x, (3x squared minus 1) over 2 and (5x cubed minus 3x) over 2. The value at plus or minus one is plus or minus one raised to n.
@@ -41,3 +43,11 @@ Compute $P_2$ and check orthogonality against $P_1$.
 ### Common mistake
 
 Using the interval $[0,1]$ or weight $x$. Legendre polynomials are orthogonal on $[-1,1]$ with weight 1; the weight $x$ belongs to Bessel, and the half-interval changes every norm.
+
+## Definition
+
+They are orthogonal with respect to the constant weight.
+
+## Related concepts
+
+This lesson builds on Power-series solutions and provides the foundation for Spherical harmonics.

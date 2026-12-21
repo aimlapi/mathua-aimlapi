@@ -59,3 +59,11 @@ Separate a point from a closed set in a metric space explicitly.
 ### Counterexample
 
 Completely regular does not imply normal. The Sorgenfrey plane is a product of two completely regular spaces, hence completely regular, but as shown in the normality lesson it is not normal. So the separation hierarchy is strict: normal $\Rightarrow$ completely regular $\Rightarrow$ regular, and none of the arrows reverses.
+
+### Common mistake
+
+A common mistake when working with Completely regular spaces is to skip the step "Form the distance ratio" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tietze extension theorem and provides the foundation for Stone-Čech compactification.

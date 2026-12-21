@@ -43,3 +43,11 @@ Reverse-mode automatic differentiation applies the chain rule to the computation
 ### Common mistake
 
 Assuming the derivative is of the mathematical function rather than of the program. Control flow, branches and in-place operations make the program piecewise smooth, and autodiff differentiates the branch actually taken, which may differ from the derivative of the formula on paper.
+
+## Definition
+
+It is neither symbolic nor numerical: it propagates derivative values through the same code that computes the function.
+
+## Related concepts
+
+This lesson builds on Complex-step differentiation and Matrix-free methods and applies them to Automatic differentiation.

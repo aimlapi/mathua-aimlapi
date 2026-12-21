@@ -2,6 +2,8 @@
 
 A parallel system works when at least one component works, so redundancy raises reliability.
 
+This lesson develops Parallel systems in probability theory. It brings together Reliability, Two components and Limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Reliability
 
 For independent components, the failure probability is the product of the component failure probabilities, so reliability is one minus that product.
@@ -70,3 +72,11 @@ per hour, below the component hazard 0.1.
 ### Common mistake
 
 Adding a parallel component does not add a fixed amount of reliability. With component reliability 0.9, two components give 0.99 and three give 0.999; the gain falls from 0.09 to 0.009. The returns diminish because the remaining failure probability is multiplied by \(1-R_i\) each time.
+
+## Definition
+
+For independent components, the failure probability is the product of the component failure probabilities, so reliability is one minus that product.
+
+## Related concepts
+
+This lesson builds on Series systems and applies them to Parallel systems.

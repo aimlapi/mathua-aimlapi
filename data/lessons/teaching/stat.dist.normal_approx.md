@@ -51,3 +51,11 @@ as \(n\to\infty\). For a finite \(n\) the approximation is good when both \(np\)
 ### Common mistake
 
 The approximation is weakest in the tails. A \(z\)-value of 3 or more corresponds to a probability that the normal curve may overstate or understate substantially when \(n\) is moderate, so an exact binomial sum is preferable there.
+
+## Definition
+
+A binomial count can be approximated by a normal distribution when the expected number of successes and failures are both large enough.
+
+## Related concepts
+
+This lesson builds on Binomial distribution and Normal (Gaussian) distribution and applies them to Normal approximation to the binomial.

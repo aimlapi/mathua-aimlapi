@@ -2,6 +2,8 @@
 
 **Simplified radical:** a square root split into a whole-number factor and a square root of the largest possible squarefree number.
 
+This lesson develops Simplifying radical expressions in algebra. It brings together Pulling out perfect squares, An example by hand and Radicals in algebra and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pulling out perfect squares
 
 A radical is simplified by factoring out the largest perfect square inside it, because the square root of a product is the product of the square roots. The whole-number part that comes out is the square root of that perfect square, and what remains under the radical is squarefree, so no further square can be removed. The result is unique once the whole-number factor is as large as possible.
@@ -39,3 +41,7 @@ Simplify $\sqrt{72}$.
 ### Common mistake
 
 Pulling out a factor that is not a perfect square, such as writing $\sqrt{72}=2\sqrt{18}$; that is true but not simplest, since 18 still contains 9.
+
+## Related concepts
+
+This lesson builds on Rational exponents and provides the foundation for nth roots and radical notation.

@@ -44,3 +44,7 @@ because \(\cosh^2 x - \sinh^2 x = 1\). That last expression is \(\operatorname{s
 ### Common mistake
 
 The hyperbolic functions do not carry the minus sign of their trigonometric cousins: \((\cosh x)' = +\sinh x\), whereas \((\cos x)' = -\sin x\). A second error is to differentiate \(\tanh x\) as if it were \(\tan x\), which gives \(\operatorname{sech}^2 x\) only by accident of a different identity; the correct route is the quotient rule above, and \(\tanh\) has no singularities on the real line.
+
+## Related concepts
+
+This lesson builds on Derivatives of e^x and ln(x) and Chain rule and applies them to Derivatives of hyperbolic functions.

@@ -1,5 +1,7 @@
 # Isosceles triangles
 
+This lesson develops Isosceles triangles in geometry. It brings together The equal sides and angles, The symmetry and Working backwards and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The equal sides and angles
 
 An isosceles triangle has two sides of equal length, and the angles opposite those sides are equal. The third angle, between the equal sides, is the vertex angle, and the two equal ones are the base angles.
@@ -39,3 +41,19 @@ An isosceles triangle has a vertex angle of 40°. Find its base angles.
 **Answer.** 70° each.
 
 **Check.** 40 + 70 + 70 = 180, and the equal angles sit opposite the equal sides.
+
+## Definition
+
+An isosceles triangle has two sides of equal length, and the angles opposite those sides are equal.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Isosceles triangles is to skip the step "Define the vertex angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Triangle angle sum is 180 degrees and provides the foundation for The angle bisector theorem and Perpendicular bisectors.

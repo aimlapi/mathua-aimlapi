@@ -46,3 +46,11 @@ Take $Q(x,y)=x^2+2xy+3y^2$.
 ### Common mistake
 
 Using the factor $\frac14$ with the sum $Q(u+v)-Q(u-v)$, which belongs to the alternating case and is not valid in characteristic two.
+
+## Definition
+
+The pairing of x and y is one quarter of the sum of four quadratic values with signs.
+
+## Related concepts
+
+This lesson builds on Rank of a quadratic form and applies them to The polarization identity.

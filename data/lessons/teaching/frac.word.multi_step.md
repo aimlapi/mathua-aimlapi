@@ -27,3 +27,11 @@ A painter uses \(\frac{1}{3}\) of 24 litres on Monday and \(\frac{1}{4}\) of the
 ### Common mistake
 
 A later fraction may refer to the original whole or to what remains, and the two differ: after using \(\frac{1}{3}\) of 24, taking \(\frac{1}{4}\) of the remainder removes 4 litres, not 6. Name the base of each fraction before multiplying.
+
+## Definition
+
+A multi-step problem describes more than one change.
+
+## Related concepts
+
+This lesson builds on Fraction addition word problems, Fraction subtraction word problems and A fraction of a whole number and provides the foundation for Two-step fraction remaining problems.

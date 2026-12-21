@@ -43,3 +43,15 @@ Let $M = T^2$ with the height function of a torus standing on a table.
 ### Counterexample
 
 Lay the same torus on its side so that a whole circle of points sits at the maximum height. That height function has infinitely many critical points forming a circle, and its Hessian has a zero eigenvalue along the circle. The Morse count is undefined and the inequalities do not apply. The theorem needs nondegenerate critical points; a degenerate family of critical points can be perturbed into several nondegenerate ones, which is how the Morse count is recovered.
+
+## Definition
+
+For each index \(k\), the count \(m_k\) is at least the Betti number \(b_k\).
+
+### Common mistake
+
+A common mistake when working with Morse inequalities is to skip the step "Compare counts with Betti numbers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Critical points of smooth functions and applies them to Morse inequalities.

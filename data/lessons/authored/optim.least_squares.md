@@ -2,6 +2,8 @@
 
 A least-squares problem minimises the squared distance between a model and data. Its normal equations are linear.
 
+This lesson develops Least-squares objectives in optimization. It brings together The objective, The normal equations and Residual at the solution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The objective
 
 The residual is the data minus the model, and the objective is the sum of squared residuals. Squaring makes the objective smooth and convex.
@@ -41,3 +43,11 @@ The normal equations \(A^\top A x=A^\top b\) follow by setting the gradient of \
 ### Common mistake
 
 Solving \(A^\top A x=A^\top b\) when \(A\) is badly conditioned. The condition number is squared by the normal equations, so a QR factorisation is preferred in that case.
+
+## Definition
+
+Its normal equations are linear.
+
+## Related concepts
+
+This lesson builds on First-order optimality and provides the foundation for Regularised least squares and Iterative refinement.

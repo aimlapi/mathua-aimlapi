@@ -1,5 +1,7 @@
 # The exponent of a prime in a factorial
 
+This lesson develops The exponent of a prime in a factorial in number theory. It brings together Powers of the prime in the factorial, Counting with floors and Why each power is counted once and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Powers of the prime in the factorial
 
 A factorial multiplies every number up to n, and each of them may contain several copies of a prime. The exponent of that prime in the whole product is the total number of copies across all the factors.
@@ -42,3 +44,11 @@ Count pairs $(m,j)$ with $1\le m\le n$ and $p^j\mid m$. For fixed $j$ there are 
 ### Common mistake
 
 Using $\lfloor n/p\rfloor$ alone (33) and ignoring the higher powers of $p$. The three extra rows add 15 more factors of 3.
+
+## Definition
+
+The exponent of that prime in the whole product is the total number of copies across all the factors.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for p-adic valuations.

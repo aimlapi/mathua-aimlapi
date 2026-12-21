@@ -74,3 +74,11 @@ Then
 ### Common mistake
 
 The Kalman gain is not a constant tuned by the designer. It is recomputed at every step from the current prior variance and the observation noise: a diffuse prior gives a gain near one and trusts the data, while a precise prior gives a gain near zero and trusts the model.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Hidden Markov models and Gaussian processes and applies them to The Kalman filter.

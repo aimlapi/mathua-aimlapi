@@ -39,3 +39,11 @@ Show $d(x,y) = |x - y|$ and $d'(x,y) = \min(|x-y|, 1)$ induce the same topology 
 ### Counterexample
 
 Topological equivalence is weaker than uniform equivalence, and the discrete metric shows the gap. On $\mathbb{R}$, the usual metric and the discrete metric induce different topologies, so they are not equivalent: the set $\{0\}$ is open for the discrete metric and not for the usual one. Equivalence of metrics preserves only the open sets and the convergent sequences, not distances uniformly.
+
+### Common mistake
+
+A common mistake when working with Equivalent metrics is to skip the step "Compare the two collections of open sets" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and applies them to Equivalent metrics.

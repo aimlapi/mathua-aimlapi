@@ -2,6 +2,8 @@
 
 The Kaplan-Meier estimator estimates a survival curve from censored data.
 
+This lesson develops The Kaplan-Meier estimator in statistics. It brings together Compute a survival step, Account for censoring and Find the median survival and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Compute a survival step
 
 At each event time multiply the current survival probability by one minus events over at-risk. Censored observations leave the curve unchanged at their time. The result is a step function.
@@ -50,3 +52,11 @@ where \(d_i\) is the number of events at \(t_i\) and \(n_i\) the number at risk 
 ### Common mistake
 
 A censored observation is not an event and must not be counted as a death or a failure. It also must not be dropped from the earlier risk sets, because the subject was observed and at risk up to the censoring time.
+
+## Definition
+
+The result is a step function.
+
+## Related concepts
+
+This lesson builds on Confidence intervals and Exponential distribution and applies them to The Kaplan-Meier estimator.

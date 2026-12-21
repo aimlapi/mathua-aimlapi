@@ -31,3 +31,19 @@ The defining relation makes the map an involution and preserves angles. A circle
 ## Worked example
 
 Invert the point (4,0) in the circle of radius 2 centred at the origin. **Step 1.** OP = 4 and OP·OP′ = 4. **Step 2.** OP′ = 1. **Step 3.** The image is (1,0). **Answer.** (1,0). **Check.** Inverting again: 1 × 4 = 4, recovering the original point.
+
+## Definition
+
+Distances are not preserved, which is why the product of the two radial distances is the useful invariant.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Circle inversion is to skip the step "Square the radius" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power of a point and applies them to Circle inversion.

@@ -2,6 +2,8 @@
 
 Federated learning trains a shared model across clients that keep their data local. Clients compute updates, and a server aggregates them.
 
+This lesson develops Federated learning in machine learning. It brings together The round, Averaging and The heterogeneity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The round
 
 Each round selects a subset of clients, sends the model and collects updates. The number of rounds sets the communication cost.
@@ -41,3 +43,11 @@ Averaging the post-update weights is linear, so with one local step the average 
 ### Common mistake
 
 averaging client updates with equal weights when the client data sizes differ; the global model then reflects the client count rather than the data.
+
+## Definition
+
+A weighted average reduces to the pooled gradient when clients are honest.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient descent and applies them to Federated learning.

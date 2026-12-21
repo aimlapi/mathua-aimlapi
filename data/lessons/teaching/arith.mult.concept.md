@@ -110,9 +110,9 @@ Model: $3\  \times \ 8.$
 
 #### Solution
 
-To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.  
+To model the product $3\  \times \ 8,$ we’ll start with a row of 8 counters.
 
-The other factor is 3, so we’ll make 3 rows of 8 counters.  
+The other factor is 3, so we’ll make 3 rows of 8 counters.
 
 Now we can count the result. There are 24 counters in all.
 
@@ -514,7 +514,7 @@ Multiply: $(354)(438).$
 
 #### Solution
 
-There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.  
+There are three digits in the factors so there will be 3 partial products. We do not have to write the 0 as a placeholder as long as we write each partial product in the correct place.
 
 ### Try It 1.95
 
@@ -530,7 +530,7 @@ Multiply: $(896)201.$
 
 #### Solution
 
-There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.  
+There should be 3 partial products. The second partial product will be the result of multiplying 896 by 0.
 
 Notice that the second partial product of all zeros doesn’t really affect the result. We can place a zero as a placeholder in the tens place and then proceed directly to multiplying by the 2 in the hundreds place, as shown.
 
@@ -752,3 +752,11 @@ Rene’s driveway is a rectangle 45 feet long by 20 feet wide. What is the area 
 ### Common mistake: confusing multiplication with addition
 
 Three times four is twelve, not seven. Reading the sign as "and" turns a product into a sum, and the error grows quickly: five times six is thirty, not eleven. Say the meaning as equal groups before computing.
+
+## Definition
+
+Multiplication is repeated addition of equal groups, and the array picture shows why the order does not change the product.
+
+## Related concepts
+
+This lesson builds on Three-digit addition and provides the foundation for Times tables 2, 5 and 10, Division as equal sharing, The area model of multiplication and The product and sum rules for counting.

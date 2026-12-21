@@ -54,3 +54,15 @@ Build the Klein bottle as a sphere with two crosscaps.
 ### Counterexample
 
 A crosscap cannot be realised as a subsurface of $\mathbb{R}^3$: the Möbius band embeds in $\mathbb{R}^3$, but adding the disc that closes it into $\mathbb{RP}^2$ forces a self-intersection. Whitney's embedding theorem puts every closed surface in $\mathbb{R}^4$, and Boy's surface is the standard immersion in $\mathbb{R}^3$ with a triple point, which is an immersion and not an embedding.
+
+## Definition
+
+The crosscap number is the number of projective planes in a connected sum decomposition of a nonorientable surface.
+
+### Common mistake
+
+A common mistake when working with The crosscap number is to skip the step "Subtract the crosscap number from two" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Classification of surfaces and applies them to The crosscap number.

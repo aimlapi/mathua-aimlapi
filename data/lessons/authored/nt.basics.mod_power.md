@@ -39,3 +39,11 @@ Write $n$ in binary. Reading the bits from the top, each step squares the runnin
 ### Common mistake
 
 Reducing the base modulo $m$ but forgetting that the exponent must be reduced modulo $\varphi(m)$ only when the base is coprime to $m$; for $\gcd(a,m)>1$ Euler's theorem does not apply.
+
+## Definition
+
+The method is repeated squaring, and it is the arithmetic behind every public-key cryptosystem in this domain.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and provides the foundation for Euler's theorem, Fermat numbers and Factorisation algorithms.

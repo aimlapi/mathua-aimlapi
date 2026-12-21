@@ -41,3 +41,11 @@ Linearising the loss, $\ell(x')\approx\ell(x)+\nabla_x\ell^{\mathsf T}(x'-x)$, w
 ### Common mistake
 
 evaluating robustness against random noise rather than worst-case perturbations; random noise is far weaker than an optimised attack.
+
+## Definition
+
+An adversarial example is an input perturbed so that a model changes its prediction.
+
+## Related concepts
+
+This lesson builds on Accuracy and provides the foundation for Certified robustness.

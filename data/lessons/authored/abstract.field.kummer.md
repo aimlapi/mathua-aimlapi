@@ -71,3 +71,15 @@ Describe the quadratic extensions of $\mathbb{Q}$ inside $\mathbb{Q}(\zeta_3)$.
 ### Counterexample
 
 The root of unity hypothesis cannot be dropped. Over $\mathbb{Q}$ the polynomial $x^3 - 2$ gives a non-Galois extension, because $\mathbb{Q}$ does not contain a primitive cube root of unity; the splitting field is $\mathbb{Q}(\sqrt[3]{2}, \zeta_3)$ of degree 6, not 3. Adjunction of a single radical is cyclic only when the ground field already holds the necessary roots of unity.
+
+## Definition
+
+Adjoining an \(n\)-th root is the simplest way to build an extension, and when the base field already contains the \(n\)-th roots of unity the construction is completely understood: the extension is Galois, its group is cyclic, and its degree is decided by the class of the radicand modulo \(n\)-th powers.
+
+### Common mistake
+
+A common mistake when working with Kummer extensions is to skip the step "Check that the characteristic does not divide n, so the n-th roots of unity are distinct" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cyclotomic polynomials and applies them to Kummer extensions.

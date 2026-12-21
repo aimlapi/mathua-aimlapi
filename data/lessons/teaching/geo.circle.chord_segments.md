@@ -37,3 +37,19 @@ Join the endpoints to form two triangles sharing the vertical angles at the inte
 ## Worked example
 
 Chords intersect with segments 3 and 8 on one, and 4 and x on the other. Find x. **Step 1.** 3·8 = 4·x. **Step 2.** 24 = 4x. **Step 3.** x = 6. **Answer.** x = 6. **Check.** Both products are 24.
+
+## Definition
+
+Intersecting Chords is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Segments in intersecting chords is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chords and the perpendicular from the centre and Inscribed and central angles and provides the foundation for Power of a point.

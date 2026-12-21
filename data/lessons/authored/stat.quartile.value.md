@@ -1,5 +1,7 @@
 # Quartiles
 
+This lesson develops Quartiles in statistics. It brings together Quartiles as medians of halves, Five-number summaries and Reading them from a sorted list and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Quartiles as medians of halves
 
 The quartiles cut a sorted data set into four groups of about equal size. The lower quartile is the median of the lower half and the upper quartile the median of the upper half, so finding them is finding two medians rather than dividing the range.
@@ -35,3 +37,15 @@ A quantile is defined by a proportion of the data at or below it. For $0 < q < 1
 For a sorted sample of size $n$, the median sits at position $(n+1)/2$ in the ordered list, interpolating between neighbours when that position is not an integer. The lower and upper quartiles are the medians of the two halves, with the median excluded from both halves when $n$ is odd so that the halves stay symmetric.
 
 Different software interpolates quantiles differently, so the exact value of a quartile can shift slightly between tools. The definition above is the one used here: split at the median, then take the median of each half. Any reported quartile should name the convention when the sample is small, because the differences are visible at that size and negligible in large samples.
+
+## Definition
+
+The lower quartile is the median of the lower half and the upper quartile the median of the upper half, so finding them is finding two medians rather than dividing the range.
+
+### Common mistake
+
+A common mistake when working with Quartiles is to skip the step "Define each quartile" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Find the median and provides the foundation for Box plots and the five-number summary and Percentiles.

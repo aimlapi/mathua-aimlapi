@@ -2,6 +2,8 @@
 
 A regular polygon is constructible with straightedge and compass exactly when its side count is a power of two times a product of distinct Fermat primes.
 
+This lesson develops Constructible polygons in geometry. It brings together The criterion, The Fermat primes and Small cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The criterion
 
 Gauss proved that \(n\) is constructible when \(n=2^{a}p_{1}\cdots p_{r}\) with distinct Fermat primes \(p_{i}\).
@@ -31,3 +33,15 @@ Constructibility corresponds to the degree of the cyclotomic extension being a p
 ## Worked example
 
 Is a regular heptagon constructible? **Step 1.** 7 is prime but not Fermat, since 7 = 2³ − 1 is not of the form 2^(2^k)+1. **Step 2.** φ(7) = 6, not a power of two. **Step 3.** No construction exists. **Answer.** No. **Check.** The 17-gon is constructible because 17 is a Fermat prime, matching the criterion.
+
+## Definition
+
+A regular polygon is constructible with straightedge and compass exactly when its side count is a power of two times a product of distinct Fermat primes.
+
+### Common mistake
+
+A common mistake when working with Constructible polygons is to skip the step "State the factorisation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The interior-angle sum of a polygon and applies them to Constructible polygons.

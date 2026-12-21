@@ -41,3 +41,11 @@ $x'=-x$, $y'=y+x^2$.
 ### Common mistake
 
 Assuming the invariant manifolds are the linear eigenspaces. They are only tangent to them, and in this example the stable manifold is curved.
+
+## Definition
+
+The stable set consists of points whose orbit tends to the fixed point as time goes forward.
+
+## Related concepts
+
+This lesson builds on Linearisation at a fixed point and applies them to Invariant manifolds.

@@ -41,3 +41,11 @@ Newton-Krylov methods solve the Newton system \(J s = -F\) iteratively, typicall
 ### Common mistake
 
 Using a fixed inner tolerance. A loose solve far away is efficient, but the same tolerance near the solution destroys the fast outer convergence; the tolerance must be tied to the current residual.
+
+## Definition
+
+The Jacobian-vector product is approximated by a directional difference of the residual.
+
+## Related concepts
+
+This lesson builds on KKT linear solvers and Matrix-free methods and applies them to Jacobian-free Newton-Krylov.

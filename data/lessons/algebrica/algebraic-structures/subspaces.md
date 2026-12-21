@@ -1,3 +1,5 @@
+This lesson develops Subspaces in linear algebra. It brings together Three checks suffice, Homogeneous systems give subspaces and Dimensions add minus overlap and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition of a subspace
 
 A vector space $V$ over a field $F$ has an addition and a scalar multiplication. For a subset $W \subseteq V,$ these operations restrict to $W$ only when their values belong to $W.$ The following three subsets fail this requirement in different ways.
@@ -185,3 +187,7 @@ Show $W=\{(x,y,z):x+y+z=0\}$ is a subspace of $\mathbb R^3$.
 ### Common mistake
 
 Testing the affine set $x+y+z=1$. It is nonempty and closed under no scalar multiple other than $c=1$, so it is not a subspace but a translate of one.
+
+## Related concepts
+
+This lesson builds on Vectors: magnitude and direction and Span and linear independence and provides the foundation for Quotient spaces.

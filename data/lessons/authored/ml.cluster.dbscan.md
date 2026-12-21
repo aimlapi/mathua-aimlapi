@@ -39,3 +39,11 @@ The definition partitions the points by local density, so a cluster can be any s
 ### Common mistake
 
 choosing $\varepsilon$ from the overall scale of the data; the neighbourhood radius must match the density of each cluster, which differs across a dataset.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on k-means clustering and applies them to DBSCAN.

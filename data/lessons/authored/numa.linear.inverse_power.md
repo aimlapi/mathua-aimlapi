@@ -2,6 +2,8 @@
 
 Inverse power iteration applies the power method to the inverse of a shifted matrix. It converges to the eigenvalue closest to the shift.
 
+This lesson develops Inverse power iteration in numerical analysis. It brings together The shift, Convergence and The power method connection and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The shift
 
 The method computes with \((A-\sigma I)^{-1}\). Its dominant eigenvalue corresponds to the eigenvalue of \(A\) closest to \(\sigma\).
@@ -47,3 +49,7 @@ The matrix $(A-\sigma I)^{-1}$ has eigenvalues $1/(\lambda_i-\sigma)$. The domin
 ### Common mistake
 
 using the shift exactly at an eigenvalue without a tolerance; $(A-\sigma I)$ is then singular and the solve fails.
+
+## Definition
+
+If the shift equals an eigenvalue exactly, the shifted matrix is singular and the iteration needs a modified step.

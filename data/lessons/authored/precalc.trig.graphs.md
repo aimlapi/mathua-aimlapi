@@ -43,3 +43,11 @@ Describe $y=3\sin\left(2x-\frac{\pi}{3}\right)$ and give its zeros.
 ### Common mistake
 
 Reading the phase shift as $\frac{\pi}{3}$ instead of dividing by $\omega$. Factoring as $2\left(x-\frac{\pi}{6}\right)$ shows the true shift, and using $\frac{\pi}{3}$ would put the first zero at the wrong place.
+
+## Definition
+
+The graphs of sine and cosine are waves with the same shape shifted by a quarter turn.
+
+## Related concepts
+
+This lesson builds on Periodic functions and The unit circle and provides the foundation for Harmonic motion.

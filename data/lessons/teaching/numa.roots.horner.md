@@ -2,6 +2,8 @@
 
 **Horner's method:** evaluate a polynomial by nested multiplication, from the highest coefficient down, using one multiplication and one addition per term.
 
+This lesson develops Horner's method and polynomial roots in numerical analysis. It brings together Nested multiplication, Worked: a small evaluation and From evaluation to roots and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Nested multiplication
 
 Writing the polynomial in the nested form factors out the powers of x, so each step multiplies the running total by x and adds the next coefficient. Starting from the leading coefficient and working down evaluates the polynomial with the fewest possible operations. The same scheme, read as synthetic division, also gives the value of the derivative.
@@ -36,3 +38,7 @@ Evaluate $p(x)=2x^3-3x^2+4x-5$ at $x=2$ and divide.
 ### Common mistake
 
 Starting the recurrence from the constant term, which evaluates the polynomial at the wrong end and reverses the quotient.
+
+## Related concepts
+
+This lesson builds on Newton's method and applies them to Horner's method and polynomial roots.

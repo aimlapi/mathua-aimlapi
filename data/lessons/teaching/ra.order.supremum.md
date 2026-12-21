@@ -39,3 +39,11 @@ Show $\sup\{1 - 1/n : n \ge 1\} = 1$.
 ### Counterexample
 
 A supremum need not be attained, so $\sup$ and $\max$ are different operations. For $S = (0,1)$ the supremum is 1, but no element of $S$ equals 1, so the maximum does not exist. Confusing the two produces the false claim that a bounded set always has a greatest element, which fails for every open interval.
+
+### Common mistake
+
+A common mistake when working with Supremum and infimum is to skip the step "State what it means to be an upper bound" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Supremum and infimum and provides the foundation for The completeness axiom and The extended real line.

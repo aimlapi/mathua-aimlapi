@@ -2,6 +2,8 @@
 
 The limit inferior is the smallest value that a subsequence can approach. It is the mirror image of the limit superior.
 
+This lesson develops The limit inferior of a sequence in real analysis. It brings together Subsequential limits, The smallest cluster point and Convergent sequences and shifts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Subsequential limits
 
 The limit inferior is the infimum of all subsequential limits. Every convergent subsequence contributes one candidate. The smallest candidate is the limit inferior. For a convergent sequence it agrees with the ordinary limit. Equivalently, it is the limit of the tail infima: \(\liminf a_n = \sup_{n\ge1}\inf_{k\ge n} a_k\). Each tail infimum can only increase, and its limit is the smallest value the sequence approaches infinitely often.
@@ -41,3 +43,15 @@ Decide convergence of $x_n = \frac{(-1)^n}{n} + \frac{1}{n^2}$.
 ### Counterexample
 
 Equality of liminf and limsup is not automatic for bounded sequences. For $x_n = (-1)^n$ the tail infima are $-1$ and the tail suprema are 1 for every $n$, so $\liminf = -1 < 1 = \limsup$ and the sequence diverges. The gap between them measures exactly the oscillation that convergence forbids.
+
+## Definition
+
+The limit inferior is the smallest value that a subsequence can approach.
+
+### Common mistake
+
+A common mistake when working with The limit inferior of a sequence is to skip the step "Write the governing relation for the limit inferior of a sequence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Subsequences and applies them to The limit inferior of a sequence.

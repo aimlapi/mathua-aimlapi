@@ -25,3 +25,11 @@ The three sections form one chain. The first names the object, the second perfor
 ### Common mistake
 
 Rounding the dividend to a number the divisor does not divide, such as 350, and then trusting the awkward result.
+
+## Definition
+
+Compatible numbers are close values that divide or multiply easily, used to get a quotient you can check an answer against.
+
+## Related concepts
+
+This lesson builds on Estimate quotients and applies them to Estimating quotients with compatible numbers.

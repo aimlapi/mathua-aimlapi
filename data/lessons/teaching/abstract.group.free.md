@@ -49,3 +49,11 @@ Describe $F(\{a\})$.
 ### Counterexample
 
 Not every presentation defines a finite or even a nontrivial group, and the naive word problem has no easy answer. The presentation $\langle a, b \mid a^{-1}ba = b^2,\ b^{-1}ab = a^2\rangle$ forces $a = b = e$, so the group is trivial although the relations look unassuming. Deciding whether a presentation collapses is undecidable in general, which is why free groups are described by a universal property rather than by manipulating relations freely.
+
+### Common mistake
+
+A common mistake when working with Free groups and presentations is to skip the step "Collapse every word to a^n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Solvable groups and composition series and provides the foundation for Commutator subgroup and abelianization and Free products.

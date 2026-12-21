@@ -35,3 +35,7 @@ The Chebyshev polynomial satisfies $T_m(\cos\theta)=\cos m\theta$, so $|T_m|\le1
 ### Common mistake
 
 using the Chebyshev extrema $\cos(k\pi/n)$ instead of the zeros, which doubles the node count and does not minimise the node polynomial.
+
+## Related concepts
+
+This lesson builds on The interpolation error and provides the foundation for The Runge phenomenon.

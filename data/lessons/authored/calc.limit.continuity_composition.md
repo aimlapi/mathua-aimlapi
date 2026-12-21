@@ -2,6 +2,8 @@
 
 A composition of continuous functions is continuous wherever the inner function lands in the domain of the outer function.
 
+This lesson develops Continuity of composite functions in calc1. It brings together Composition of continuous functions, The limit and Domain conditions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Composition of continuous functions
 
 If g is continuous at a and f is continuous at g of a, then f of g is continuous at a. The limit of the composition is the composition of the limits. The inner value must lie in the outer domain.
@@ -47,3 +49,11 @@ The inner function \(g(x) = \sin x / x\) is continuous at 0 once defined by \(g(
 ### Common mistake
 
 The rule needs continuity of the outer function at the inner limit. With \(f(y) = \lfloor y \rfloor\) and \(g(x) = x\), \(\lim g = 0\) but \(\lim \lfloor x \rfloor\) as \(x \to 0\) does not exist, and it is not \(\lfloor 0 \rfloor\) evaluated blindly from one side.
+
+## Definition
+
+A composition of continuous functions is continuous wherever the inner function lands in the domain of the outer function.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and applies them to Continuity of composite functions.

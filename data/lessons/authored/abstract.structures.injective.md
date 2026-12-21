@@ -2,6 +2,8 @@
 
 An injective module extends maps along injections. Over the integers, the rationals are injective and the integers are not.
 
+This lesson develops Injective modules in abstract algebra. It brings together Definition, Examples and Divisibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Every injection into an injective module extends a map out of it to any larger module.
@@ -45,3 +47,11 @@ Show that $\mathbb{Q}/\mathbb{Z}$ is injective over $\mathbb{Z}$.
 ### Counterexample
 
 Injective does not imply projective, and the two notions separate over $\mathbb{Z}$. The module $\mathbb{Q}/\mathbb{Z}$ is injective but not projective: it is torsion, and a projective module over a PID is free, hence torsion-free unless zero. No splitting exists, and the duality between the two concepts is genuinely asymmetric.
+
+### Common mistake
+
+A common mistake when working with Injective modules is to skip the step "Draw the extension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Modules: definition, examples, and properties and applies them to Injective modules.

@@ -2,6 +2,8 @@
 
 A matrix-free method never forms the matrix. It asks for products with vectors and builds the solution from those products.
 
+This lesson develops Matrix-free methods in optimization. It brings together Products only, Iterations and Memory and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Products only
 
 Conjugate gradients need one product per iteration and a few vector updates. The matrix can therefore be a function that computes the product on demand.
@@ -41,3 +43,11 @@ A Krylov method needs only products with vectors, so an operator supplied as a f
 ### Common mistake
 
 Assuming matrix-free means cheap. If the operator hides an expensive simulation, each product is expensive and the iteration count is unchanged.
+
+## Definition
+
+Only a handful of vectors are stored.
+
+## Related concepts
+
+This lesson builds on Conjugate directions and provides the foundation for Preconditioning, Automatic differentiation and Jacobian-free Newton-Krylov.

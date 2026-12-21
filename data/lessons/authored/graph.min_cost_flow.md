@@ -2,6 +2,8 @@
 
 A minimum-cost flow sends a required amount from source to sink at the least total cost, with capacities and per-unit edge prices.
 
+This lesson develops Minimum-cost flow in graph theory. It brings together The cost, Residual costs and Optimality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cost
 
 For a flow \(f\) and edge costs \(c_e\), the total cost is \(\sum_e c_e f_e\). The problem minimises this sum subject to capacity constraints and conservation at every vertex except the source and sink.
@@ -39,3 +41,11 @@ Each augmentation strictly decreases the cost among flows of the current value, 
 ### Common mistake
 
 using the shortest path on the original graph instead of the residual network, which misses rerouting opportunities through reverse edges.
+
+## Definition
+
+For a flow \(f\) and edge costs \(c_e\), the total cost is \(\sum_e c_e f_e\).
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to Minimum-cost flow.

@@ -2,6 +2,8 @@
 
 The heat kernel diffuses a function over the vertices, and its long-time limit is the degree distribution.
 
+This lesson develops The heat kernel on a graph in graph theory. It brings together The equation, Spectral form and The limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The equation
 
 The heat equation on a graph is \(\frac{d}{dt}f=-Lf\), with solution \(f(t)=e^{-Lt}f(0)\). The matrix exponential is defined through the Laplacian eigenvalues.
@@ -41,3 +43,11 @@ The spectral theorem diagonalises $L=U\Lambda U^{\mathsf T}$, so $e^{-tL}=Ue^{-t
 ### Common mistake
 
 using $e^{tL}$ instead of $e^{-tL}$, which amplifies the high-frequency modes instead of damping them.
+
+## Definition
+
+The heat kernel diffuses a function over the vertices, and its long-time limit is the degree distribution.
+
+## Related concepts
+
+This lesson builds on Laplacian matrix and applies them to The heat kernel on a graph.

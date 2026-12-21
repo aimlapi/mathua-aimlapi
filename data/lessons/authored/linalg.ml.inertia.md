@@ -45,3 +45,11 @@ Take $q=\mathrm{diag}(1,1,-1)$ on $\mathbb R^3$.
 ### Common mistake
 
 Believing the number of positive coefficients can be changed by an invertible substitution; Sylvester's law says the counts are invariant even though the coefficients are not.
+
+## Definition
+
+The first two counts are invariant.
+
+## Related concepts
+
+This lesson builds on Rank of a quadratic form and applies them to Sylvester's law of inertia.

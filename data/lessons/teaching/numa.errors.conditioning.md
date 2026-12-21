@@ -36,3 +36,7 @@ Evaluate $f(x)=\sqrt x$ at $x=4$ with $x$ known to relative accuracy $10^{-10}$.
 ### Common mistake
 
 Assuming condition number one: for $f(x)=\tan x$ near $\pi/2$ the condition number is huge and the evaluation is genuinely ill-conditioned.
+
+## Related concepts
+
+This lesson builds on Absolute and relative error and provides the foundation for Stability of an algorithm, The condition number of a matrix, Line search and Eigenvalue sensitivity.

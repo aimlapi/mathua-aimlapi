@@ -1,3 +1,5 @@
+This lesson develops Quadratic equations with complex solutions in algebra. It brings together Real and complex solutions, Complex conjugate roots and Verify the pair and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Real and complex solutions
 
 The nature of the solutions of a [quadratic equation](<../quadratic-equations/>) is determined entirely by the sign of the discriminant \(\Delta = b^2 - 4ac\), which appears under the radical in the [quadratic formula](<../quadratic-formula/>):
@@ -101,3 +103,7 @@ The formula gives $\sqrt{\Delta}=i\sqrt{|\Delta|}$ for negative $\Delta$, so the
 ### Common mistake
 
 writing the conjugate pair as $-1\pm 4i$, forgetting to divide the imaginary part by $2a$.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and Imaginary unit i and complex numbers and provides the foundation for The fundamental theorem of algebra and Complex eigenvalues.

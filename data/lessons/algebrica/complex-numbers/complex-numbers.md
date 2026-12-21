@@ -1,5 +1,6 @@
 # Complex Numbers
 
+This lesson develops Imaginary unit i and complex numbers in complex numbers. It brings together Introduction, Construction of the complex numbers and Definition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -104,7 +105,7 @@ Given the complex number \( z = a + bi \), the conjugate of \( z \) is defined a
 
 \( \overline{z} \) is represented in the complex plane by the point symmetric to \( z \) with respect to the \( x \)-axis.
 
-Given the complex number \( z = a + bi \), the modulus of \( z \) is defined as:  
+Given the complex number \( z = a + bi \), the modulus of \( z \) is defined as:
 
 \[
 |z| = \sqrt{a^2 + b^2}
@@ -194,9 +195,9 @@ The opposite of \( a + bi \) is the complex number:
 The reciprocal of a nonzero complex number \( z = a + bi \) is the complex number:
 \[\frac{1}{z} = \frac{a}{a^2 + b^2} - \frac{b}{a^2 + b^2} i \]
 Complex numbers of the form \( z = a + 0i \), where the imaginary part is zero, are precisely the real numbers.
-The set of complex numbers \( \mathbb{C} \) cannot be ordered in a way that is compatible with addition and multiplication. If there existed a total order \( \leq \) on \( \mathbb{C} \), we should be able to compare \( i \) with 0. There are two possible cases:  
-+ If \( i > 0 \), then multiplying both sides by \( i \) gives \( i^2 = -1 > 0 \), which is a contradiction.  
-+ If \( i < 0 \), multiplying both sides by \( i \) again leads to the same contradiction: \( -1 > 0 \).  
+The set of complex numbers \( \mathbb{C} \) cannot be ordered in a way that is compatible with addition and multiplication. If there existed a total order \( \leq \) on \( \mathbb{C} \), we should be able to compare \( i \) with 0. There are two possible cases:
++ If \( i > 0 \), then multiplying both sides by \( i \) gives \( i^2 = -1 > 0 \), which is a contradiction.
++ If \( i < 0 \), multiplying both sides by \( i \) again leads to the same contradiction: \( -1 > 0 \).
 Since neither case is valid, no total order on \( \mathbb{C} \) can be defined.
 
 ## Worked example
@@ -218,3 +219,11 @@ Multiply $z = 3 + 2i$ by $w = 1 - 4i$ and reduce to the form $a + bi$.
 Write $z = a + bi$ and $w = c + di$ with $a, b, c, d \in \mathbb{R}$. By distributivity and commutativity,
 $zw = ac + adi + bci + bdi^2 = (ac - bd) + (ad + bc)i$,
 where the single relation $i^2 = -1$ is the only extra rule beyond the field axioms for $\mathbb{R}$. Everything else is ordinary algebra applied to a formal symbol, which is why the complex numbers are simultaneously a two-dimensional real vector space and a field.
+
+### Common mistake
+
+A common mistake when working with Imaginary unit i and complex numbers is to skip the step "Square i to get -1" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Square roots of perfect squares and Negative numbers on number line and provides the foundation for Quadratic equations with complex solutions, Add and subtract complex numbers, Fundamental inequalities for complex numbers and Real and imaginary parts.

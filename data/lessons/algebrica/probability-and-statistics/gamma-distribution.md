@@ -1,3 +1,5 @@
+This lesson develops Gamma distribution in statistics. It brings together Introduction to the gamma distribution, Key features and Expected value of the gamma distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the gamma distribution
 
 The gamma distribution is a continuous probability distribution defined on the positive half-line. It is used to model waiting times, event durations, and phenomena where independent contributions accumulate over time. It originates from the gamma function, defined as
@@ -175,3 +177,7 @@ A second application gives \(E[X^2]=\beta^2\Gamma(\alpha+2)/\Gamma(\alpha)=\alph
 ### Common mistake
 
 The shape and scale parameters are not interchangeable. Doubling \(\alpha\) changes the shape of the density, while doubling \(\beta\) only stretches the horizontal axis. Always state which parameterisation is in use.
+
+## Related concepts
+
+This lesson builds on Exponential distribution and provides the foundation for Beta distribution.

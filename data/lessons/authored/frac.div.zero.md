@@ -21,3 +21,11 @@ The check fails for every candidate, which is why the quotient is undefined rath
 The rule \(a/a = 1\) requires \(a \ne 0\), so it does not make \(\frac{0}{0}\) equal to 1.
 Here every number \(q\) satisfies \(0 \times q = 0\), so the quotient has many candidates rather
 than one. A unique answer is part of what a quotient means, and this expression has none.
+
+## Definition
+
+Division by zero has no quotient, so a fraction with denominator zero is not a number.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Why division by zero is excluded.

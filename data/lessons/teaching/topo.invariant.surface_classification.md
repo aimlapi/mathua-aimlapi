@@ -1,5 +1,7 @@
 # Classification of surfaces
 
+This lesson develops Classification of surfaces in topology. It brings together Orientable Surfaces, Nonorientable Surfaces and The Classification Theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Orientable Surfaces
 
 A closed orientable surface is determined up to homeomorphism by its genus. The sphere has genus zero, the torus has genus one, and the connected sum of g tori has genus g. The Euler characteristic is 2 minus 2g.
@@ -53,3 +55,15 @@ Classify the connected sum $T^2 \# \mathbb{RP}^2$.
 ### Counterexample
 
 Compactness and connectedness are both needed for the clean list. The open Möbius band is a non-compact connected surface, and the long line is a connected 1-manifold that is not a graph of the usual kind; neither fits the finite list, and the long line shows that even in dimension one the classification of connected manifolds needs second countability, not just paracompactness, to avoid order-theoretic monsters.
+
+## Definition
+
+A closed orientable surface is determined up to homeomorphism by its genus.
+
+### Common mistake
+
+A common mistake when working with Classification of surfaces is to skip the step "Explain orientable surfaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Genus of a surface and Orientability of manifolds and provides the foundation for Connected sums of surfaces, The crosscap number and The genus formula.

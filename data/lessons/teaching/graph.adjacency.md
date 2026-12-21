@@ -37,3 +37,7 @@ Induction on $k$. For $k=1$ the entry is 1 exactly when there is an edge, which 
 ### Common mistake
 
 reading $A^2$ as counting paths rather than walks: $1-2-3$ and $1-2-3-2-3$ are different walks but a walk may repeat vertices.
+
+## Related concepts
+
+This lesson builds on Matrices: rows, columns, and entries and provides the foundation for Laplacian matrix, Spectral radius, Depth-first search and Breadth-first search.

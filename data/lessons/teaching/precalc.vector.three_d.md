@@ -1,5 +1,7 @@
 # Vectors in Three Dimensions
 
+This lesson develops Vectors in three dimensions in precalculus. It brings together Components and length, Operations and Geometry in space and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Components and length
 
 A three-dimensional vector has three components.
@@ -50,3 +52,11 @@ Take $P=(1,2,3)$ and $Q=(4,-2,5)$.
 ### Common mistake
 
 Using only two coordinates computes a shadow length, not the distance; the height must enter the sum of squares.
+
+## Definition
+
+A zero dot product means the vectors are perpendicular.
+
+## Related concepts
+
+This lesson builds on Vectors: magnitude and direction and Vector operations: addition, subtraction, scalar multiplication and provides the foundation for Direction cosines.

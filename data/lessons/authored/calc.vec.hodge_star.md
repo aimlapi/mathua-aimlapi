@@ -2,6 +2,8 @@
 
 The Hodge star pairs a \(k\)-form with an \((n-k)\)-form using the metric and the volume form.
 
+This lesson develops The Hodge star operator in calc3. It brings together The definition on a basis, The star in three dimensions and The codifferential and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition on a basis
 
 On an oriented space with a metric the star of a basis form is the complementary basis form, with a sign.
@@ -51,3 +53,7 @@ Let $f$ be smooth on $\mathbb{R}^3$ and compute $\Delta f = d\delta f + \delta d
 ### Common mistake
 
 Dropping the sign in the codifferential. With $\delta = +(-1)^{nk+n+1}\star d\star$ the Laplacian is $d\delta + \delta d$, a nonnegative operator on closed forms up to sign conventions; using the wrong sign makes the Laplacian positive definite when it should be negative definite, and every maximum principle statement flips with it.
+
+## Related concepts
+
+This lesson builds on The wedge product and Surface measure and applies them to The Hodge star operator.

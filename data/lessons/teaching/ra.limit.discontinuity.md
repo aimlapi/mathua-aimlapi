@@ -39,3 +39,11 @@ Classify the discontinuities of $f(x) = \frac{\sin x}{x}$ extended by $f(0) = 2$
 ### Counterexample
 
 A second-kind discontinuity cannot be repaired by changing one value. Let $f(x) = \sin(1/x)$ for $x \ne 0$ and $f(0) = 0$. As $x \to 0^+$ the values oscillate through $[-1,1]$ and no one-sided limit exists, so no choice of $f(0)$ makes $f$ continuous at 0.
+
+### Common mistake
+
+A common mistake when working with Classification of discontinuities is to skip the step "Check whether the two-sided limit exists" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of discontinuities and applies them to Classification of discontinuities.

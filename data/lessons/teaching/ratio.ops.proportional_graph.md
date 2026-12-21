@@ -43,3 +43,15 @@ A graph passes through (0,0) and (4,10). Find the constant and the equation.
 ### Common mistake
 
 A straight line is proportional only when it passes through the origin. The line y = 2x + 3 is straight with slope 2 but not proportional, since y/x changes with x. Check the intercept before calling a relationship proportional.
+
+## Definition
+
+The graph of a proportional relationship is a straight line through the origin, and its slope is the constant of proportionality.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and Real numbers and the number line and applies them to Graphs of proportional relationships.

@@ -37,3 +37,11 @@ Add 1.4 kg and 350 g, giving the total in kilograms.
 ### Common mistake
 
 Adding numbers with different units mixes scales. Writing 1.4 + 350 = 351.4 kg treats grams as kilograms and inflates the total by a factor of a thousand. Convert first, then add.
+
+## Definition
+
+Everyday labels mix the units, so conversions are needed before comparing or summing masses.
+
+## Related concepts
+
+This lesson builds on Convert metric units and applies them to Converting units of weight and mass.

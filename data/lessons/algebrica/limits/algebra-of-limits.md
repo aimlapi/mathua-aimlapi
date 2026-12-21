@@ -1,3 +1,5 @@
+This lesson develops Algebra of limits in calc1. It brings together Introduction, Limit of a sum and Limit of a difference and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The definition of a [limit](<../limits/>) offers a framework for describing how a function \(f(x)\) approaches a specific value near a given point \(x_0\). This definition by itself is not enough for practical calculations. In most cases, we deal with limits when [functions](<../functions>) are added, multiplied, composed, or divided.
@@ -130,16 +132,16 @@ Since \( \varphi(t) = \sqrt{t} \) is continuous at \( t = 1 \), the limit can be
 
 ## Summary
 
-|   
----|---  
-Sum| \[\lim_{x \to x_0} \big(f(x) + g(x)\big) = L + M \]  
-Difference| \[\lim_{x \to x_0} \big(f(x) - g(x)\big) = L - M \]  
-Constant multiple| \[\lim_{x \to x_0} c\,f(x) = cL \]  
-Product| \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]  
-Quotient| \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{L}{M} \quad M \neq 0 \]  
-Power| \[\lim_{x \to x_0} \big(f(x)\big)^n = L^n \]  
-Composition| \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \quad \varphi \text{ continuous at } L \]  
-  
+|
+---|---
+Sum| \[\lim_{x \to x_0} \big(f(x) + g(x)\big) = L + M \]
+Difference| \[\lim_{x \to x_0} \big(f(x) - g(x)\big) = L - M \]
+Constant multiple| \[\lim_{x \to x_0} c\,f(x) = cL \]
+Product| \[\lim_{x \to x_0} \big(f(x) \cdot g(x)\big) = L \cdot M \]
+Quotient| \[\lim_{x \to x_0} \frac{f(x)}{g(x)} = \frac{L}{M} \quad M \neq 0 \]
+Power| \[\lim_{x \to x_0} \big(f(x)\big)^n = L^n \]
+Composition| \[\lim_{x \to x_0} \varphi(f(x)) = \varphi(L) \quad \varphi \text{ continuous at } L \]
+
 ## Selected references
 
   * **University of Washington, M. Greenberg**. [Basic Theorems About Limits](https://sites.math.washington.edu//~greenber/MATH327-LimitTheorems.pdf)
@@ -176,3 +178,11 @@ and near \(a\) one has \(|g(x)| \ge |M|/2\) when \(M \neq 0\); the product rule 
 ### Common mistake
 
 The quotient law is not available when the denominator tends to zero, even if the numerator does too. Writing \(\lim f/g = (\lim f)/(\lim g) = 0/0\) is meaningless; the limit may be finite, infinite or absent, and it must be found by cancellation, a conjugate factor or another method. The product rule also needs both limits finite: \(\infty \cdot 0\) is an indeterminate form, not zero.
+
+## Definition
+
+This definition by itself is not enough for practical calculations.
+
+## Related concepts
+
+This lesson builds on Limit laws and properties and provides the foundation for Trigonometric limits, Limits by conjugates and Limits of complex fractions.

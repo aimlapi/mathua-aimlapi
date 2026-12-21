@@ -2,6 +2,8 @@
 
 The Ito isometry turns a second moment of a stochastic integral into an ordinary integral of a squared integrand.
 
+This lesson develops The Ito isometry in probability theory. It brings together Statement, Use and A check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 For adapted \(H\), the expectation of the square of \(\int H\,dB\) equals the expectation of \(\int H^2\,dt\).
@@ -52,3 +54,11 @@ With \(T=2\) the variance is \(8/3\approx2.6667\) and the standard deviation is 
 ### Common mistake
 
 The isometry is not \(\mathbb{E}\int f_s^2\,dB_s\). The right side is a stochastic integral and is random; the isometry equates the expectation of a squared integral to an ordinary time integral of a squared integrand.
+
+## Definition
+
+For constant \(H=c\) on \([0,t]\), the integral is \(cB_t\), whose variance is \(c^2t\).
+
+## Related concepts
+
+This lesson builds on The Ito formula and provides the foundation for Girsanov's theorem and Martingale representation.

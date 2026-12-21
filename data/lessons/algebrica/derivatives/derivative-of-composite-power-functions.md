@@ -1,3 +1,5 @@
+This lesson develops Derivatives of composite power functions f(x)^g(x) in calc1. It brings together Composite power functions, Worked composite powers and Self-test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Composite Power Functions and Derivatives
 
 We have previously introduced how to calculate the [derivative](<../derivatives>) of a function at a point using the definition of the [difference quotient](<../difference-quotient>). We also studied how to differentiate simple functions and [composite functions](<the-derivative-of-a-composite-function/>). Now, let’s see how to differentiate power functions of the form:
@@ -92,3 +94,11 @@ The inner derivative is the part most often dropped. For
 \(y=(3x+1)^{5}\), the answer is \(5(3x+1)^{4}\cdot 3=15(3x+1)^{4}\), not
 \(5(3x+1)^{4}\). The exponent applies to the whole base, so the base must be
 differentiated as well.
+
+## Definition
+
+To calculate the derivative of such a function, a combination of the [logarithmic](<../logarithms>) rule and the derivative of [exponential functions](<../exponential-function>) is used.
+
+## Related concepts
+
+This lesson builds on Chain rule and Logarithmic differentiation and applies them to Derivatives of composite power functions f(x)^g(x).

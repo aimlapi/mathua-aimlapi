@@ -1,5 +1,6 @@
 # Linear Combinations
 
+This lesson develops Linear transformations in linear algebra. It brings together Definition, Coordinate representation and Matrix–Vector interpretation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -374,3 +375,7 @@ Let $\mathbf u=(1,2)$ and $\mathbf w=(-3,5)$.
 ### Common mistake
 
 Combining the $x$ entry of one vector with the $y$ entry of the other is not addition. Only matching components combine.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and What is a function: domain and range and provides the foundation for Rotation-scaling matrices, Kernel and image of a linear map and The matrix of a linear transformation.

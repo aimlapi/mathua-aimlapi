@@ -43,3 +43,15 @@ Describe $C_2 * C_2$.
 ### Counterexample
 
 The free product is much larger than the direct product, and conflating them is a real error. For $C_2 * C_3$ the group is infinite, being the modular group $PSL_2(\mathbb{Z})$, whereas $C_2 \times C_3 \cong C_6$ has order 6. The free product imposes no commutation between the factors, and that absence of relations is exactly what produces the infinite order.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Free products is to skip the step "State the relation behind free products" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Free groups and presentations and applies them to Free products.

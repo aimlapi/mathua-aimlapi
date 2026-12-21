@@ -62,3 +62,7 @@ Take $f(z)=z^2$, so $u=x^2-y^2$ and $v=2xy$.
 ### Common mistake
 
 Analytic means differentiable on an open neighbourhood, not merely at a point, and satisfying Cauchy-Riemann at one point is not enough. The function $f(z)=|z|^2=x^2+y^2$ has $u_x=2x$, $v_y=0$, so Cauchy-Riemann forces $x=0$; it is differentiable only at the origin and is nowhere analytic, even though its partials are perfectly smooth.
+
+## Related concepts
+
+This lesson builds on Cauchy-Riemann equations and provides the foundation for Laurent series, Harmonic functions and mean value, Conformal mappings and Cauchy-Goursat theorem.

@@ -1,5 +1,7 @@
 # Support vector machines and margins
 
+This lesson develops Support vector machines and margins in machine learning. It brings together The maximum-margin idea, Computing the margin and Support vectors and slack and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The maximum-margin idea
 
 A support vector machine separates two classes with a hyperplane and chooses the hyperplane whose margin is as wide as possible. The margin is the gap between the two parallel supporting hyperplanes, one touching the closest point of each class.
@@ -39,3 +41,11 @@ The distance from $x_i$ to the plane is $|w^{\mathsf T}x_i+b|/\|w\|$. Rescaling 
 ### Common mistake
 
 maximising the margin without fixing the scale of $(w,b)$; the margin $2/\|w\|$ can then be made arbitrarily large by shrinking $w$.
+
+## Definition
+
+A support vector machine separates two classes with a hyperplane and chooses the hyperplane whose margin is as wide as possible.
+
+## Related concepts
+
+This lesson builds on Logistic regression and Dot product of two vectors and provides the foundation for The kernel trick, Soft-margin support vector machines and Hinge loss.

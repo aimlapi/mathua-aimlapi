@@ -2,6 +2,8 @@
 
 A multivalued function needs a cut joining its branch points before a single-valued branch can be chosen.
 
+This lesson develops Branch cuts in complex numbers. It brings together Branch points, Cuts and Principal branch and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Branch points
 
 A branch point is a point around which the function changes value after one loop, as zero and infinity do for the logarithm.
@@ -47,3 +49,11 @@ On $\mathbb{C}\setminus(-\infty,0]$ take the principal branch $\operatorname{Log
 ### Common mistake
 
 Treating $\arg$ as a continuous function on $\mathbb{C}\setminus\{0\}$. Going once around the origin the argument rises to $\pi$ and returns at $-\pi$: the jump of $2\pi$ is exactly why the cut is unavoidable, and why $\operatorname{Log}(zw) = \operatorname{Log}z + \operatorname{Log}w$ can fail by $2\pi i$.
+
+## Definition
+
+A branch point is a point around which the function changes value after one loop, as zero and infinity do for the logarithm.
+
+## Related concepts
+
+This lesson builds on Principal values and branch cuts and applies them to Branch cuts.

@@ -1,3 +1,5 @@
+This lesson develops Exponential equations in algebra. It brings together Introduction, When bases differ and Verify the solution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Exponential equations are [equations](<../equations>) in which the unknown appears in the exponent of a [power](<../powers>). They generally take the form:
@@ -108,3 +110,11 @@ Solve $3^{2x-1}=27$.
 ### Common mistake
 
 Taking logarithms of a sum, such as $\log(a^u+b)$, instead of a product.
+
+## Definition
+
+Exponential equations are [equations](<../equations>) in which the unknown appears in the exponent of a [power](<../powers>).
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and provides the foundation for Half-life and exponential decay and Equations with rational exponents.

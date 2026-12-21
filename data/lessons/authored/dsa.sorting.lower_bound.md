@@ -45,3 +45,7 @@ The model matters. Counting sort and radix sort run in linear time because they 
 ### Common mistake
 
 The bound is on comparisons, not on running time in every model. A radix sort that runs in \(O(n)\) under a digit model does not contradict the theorem, and the theorem does not say that sorting is impossible in linear time.
+
+## Related concepts
+
+This lesson builds on Recurrences and divide-and-conquer analysis and The product and sum rules for counting and applies them to The comparison-sorting lower bound.

@@ -1,5 +1,7 @@
 # Changing the order of integration
 
+This lesson develops Changing the order of integration in calc3. It brings together Two ways to describe a region, Writing the other limits and Why the value does not change and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Two ways to describe a region
 
 A region in the plane can be written as limits in two orders. A triangle below the line \(y = x\) is described from \(y = 0\) to \(y = x\) with \(x\) running over an interval, or from \(x = y\) to \(x\) up to the widest point with \(y\) running over its own interval.
@@ -48,3 +50,11 @@ $$\int_0^1 y e^{y^2}\,dy=\frac12\left[e^{u}\right]_0^1=\frac{e-1}{2}.$$
 ### Common mistake
 
 Reversing the limits without reversing the inequalities. Writing $\int_0^1\int_0^y$ while keeping $y$ as the inner variable produces a meaningless expression; after the swap the inner variable is $x$.
+
+## Definition
+
+A triangle below the line \(y = x\) is described from \(y = 0\) to \(y = x\) with \(x\) running over an interval, or from \(x = y\) to \(x\) up to the widest point with \(y\) running over its own interval.
+
+## Related concepts
+
+This lesson builds on Double integrals over a general region and applies them to Changing the order of integration.

@@ -45,3 +45,11 @@ Take $T(x,y)=(x+y,y)$ with the standard basis $B$.
 ### Common mistake
 
 Writing the basis vectors as rows, or forgetting to invert $P$. The relation is $[T]_{B'}=P^{-1}[T]_BP$, not $P[T]_BP^{-1}$.
+
+## Definition
+
+A linear transformation is determined by what it does to a basis.
+
+## Related concepts
+
+This lesson builds on Linear transformations, Coordinates and change of basis and Matrix multiplication and applies them to The matrix of a linear transformation.

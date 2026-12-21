@@ -83,3 +83,19 @@ exactly the hypothesis the five lemma supplies through `D` and `E`. If instead t
 middle vertical map is set to `times 3`, the left square fails to commute, and the
 lemma says nothing — which is why a "proof" that only inspects the rows is
 worthless.
+
+## Definition
+
+It is the standard shortcut for proving that an induced map is an isomorphism.
+
+## Notation
+
+Sets are written \(U\) and \(V\), a topology is \(\mathcal{T}\), and continuity is tested with \(f^{-1}(U)\). Open and closed sets use standard set notation.
+
+### Common mistake
+
+A common mistake when working with The five lemma is to skip the step "Count the columns" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Long exact sequences and applies them to The five lemma.

@@ -1,5 +1,7 @@
 # Equations of a Plane
 
+This lesson develops Equations of a plane in linear algebra. It brings together A normal vector, Point-normal form and Distance from a point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A normal vector
 
 A plane in three-dimensional space is determined by a point on it and a nonzero normal vector perpendicular to it. Every direction vector inside the plane has zero dot product with the normal, which is the geometric source of the plane equation.
@@ -55,3 +57,11 @@ Take the plane through $(1,1,1)$ with normal $(2,-1,3)$.
 ### Common mistake
 
 Forgetting to normalise $n$ in the distance formula, which reports $|n\cdot p-d|$ instead of a length.
+
+## Definition
+
+A plane in three-dimensional space is determined by a point on it and a nonzero normal vector perpendicular to it.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and Vector and parametric equations of a line and applies them to Equations of a plane.

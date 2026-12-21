@@ -45,3 +45,11 @@ The harmonic oscillator $L=\tfrac12\dot q^2-\tfrac12q^2$ has no explicit time de
 ### Common mistake
 
 Applying Noether to any symmetry of the equation rather than of the Lagrangian. The potential term breaks the shift symmetry even though the differential equation is linear.
+
+## Definition
+
+A symmetry is a one-parameter family of transformations of the dependent and independent variables that leaves the action unchanged.
+
+## Related concepts
+
+This lesson builds on Hamilton's equations and applies them to Noether's theorem.

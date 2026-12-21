@@ -1,3 +1,5 @@
+This lesson develops Taylor series in calc2. It brings together Introduction, Analytic functions and the motivating problem and Determination of the coefficients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The idea behind a Taylor series is to replace a function with an infinite [polynomial](<../polynomials/>) whose coefficients are entirely determined by the local behaviour of the function at a single point. This perspective reduces the study of a wide class of [functions](<../functions/>) to the algebraic manipulation of [power series](<../power-series/>) and at the same time it provides a constructive way to approximate values that would otherwise be inaccessible by elementary means.
@@ -213,3 +215,15 @@ Requires
 Enables
 
 The following concepts, [Derivatives](https://algebrica.org/derivatives/), [Limits](https://algebrica.org/limits/), [Power Series](https://algebrica.org/power-series/), are required as prerequisites for this entry.
+
+## Definition
+
+The idea behind a Taylor series is to replace a function with an infinite [polynomial](<../polynomials/>) whose coefficients are entirely determined by the local behaviour of the function at a single point.
+
+### Common mistake
+
+A common mistake when working with Taylor series is to skip the step "Write sum f^(n)(a)(x-a)^n/n!" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and provides the foundation for The binomial series, Taylor remainder and error bounds, Maclaurin series and Lagrange inversion.

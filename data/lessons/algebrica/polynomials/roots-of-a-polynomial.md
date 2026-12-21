@@ -2,6 +2,8 @@
 
 ![Graph showing polynomial roots on x-axis](/diagrams/algebrica/polynomial-roots-graph.svg)
 
+This lesson develops Roots of a polynomial in algebra. It brings together Definition, Multiplicity and Rational root theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Let \(p(x)\) be a polynomial with coefficients in a field \(\mathbb{F}\), typically \(\mathbb{R}\) or \(\mathbb{C}\). A root, or zero, of \(p\) is any element \(r \in \mathbb{F}\) such that:
@@ -164,3 +166,7 @@ A product vanishes exactly when a factor does, so the roots are the $r_i$; expan
 ### Common mistake
 
 forgetting the leading factor when reading roots off a factored form, or losing the sign of a negative root.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree and Quadratic formula and provides the foundation for Vieta's formulas, The factor theorem, The rational root theorem and Zeros and the graph of a polynomial.

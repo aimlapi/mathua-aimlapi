@@ -2,6 +2,8 @@
 
 Cheeger's inequality relates the edge expansion of a graph to the second eigenvalue of its normalized Laplacian.
 
+This lesson develops Cheeger's inequality in graph theory. It brings together Edge expansion, The inequality and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Edge expansion
 
 The Cheeger constant \(h(G)\) is the minimum of \(|\partial S|/|S|\) over sets \(S\) of at most half the vertices. It measures the cheapest way to cut off a small piece.
@@ -41,3 +43,11 @@ For the upper bound take the indicator $x$ of a set $S$ with $x^{\mathsf T}Lx=|\
 ### Common mistake
 
 claiming equality in Cheeger; the two sides differ by a quadratic factor in the worst case.
+
+## Definition
+
+The Cheeger constant \(h(G)\) is the minimum of \(|\partial S|/|S|\) over sets \(S\) of at most half the vertices.
+
+## Related concepts
+
+This lesson builds on Algebraic connectivity and applies them to Cheeger's inequality.

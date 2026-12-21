@@ -2,6 +2,8 @@
 
 Missing data can distort an analysis. The mechanism determines whether a correction is possible.
 
+This lesson develops Missing-data mechanisms and imputation in statistics. It brings together Identify the missingness mechanism, Impute a value and Measure the bias and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the missingness mechanism
 
 MCAR means missingness is independent of the data. MAR means it depends on observed variables. MNAR means it depends on the missing value itself.
@@ -44,3 +46,11 @@ is below one, so the variance is biased downward and any standard error built fr
 ### Common mistake
 
 Filling every gap with the mean preserves the sample size but not the spread, so a confidence interval computed from the completed data is too narrow. Deleting incomplete cases is not automatically safer: complete-case analysis is unbiased under MCAR but can be badly biased under MAR when the deletion is related to an observed variable.
+
+## Definition
+
+The mechanism determines whether a correction is possible.
+
+## Related concepts
+
+This lesson builds on Study design and Multiple regression and applies them to Missing-data mechanisms and imputation.

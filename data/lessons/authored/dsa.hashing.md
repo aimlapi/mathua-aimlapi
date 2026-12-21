@@ -33,3 +33,7 @@ A successful search examines, on average, about half of its chain plus the key i
 ### Common mistake
 
 The average-case bound is not a worst-case bound. If every key hashes to the same bucket, every operation walks a chain of length \(n\), and no amount of averaging over keys repairs an adversarial set. Universal hashing, which chooses the function at random from a family, is what makes the average argument apply to any fixed input.
+
+## Related concepts
+
+This lesson builds on Cost models and asymptotic notation, The product and sum rules for counting and Arrays, loops and loop invariants and applies them to Hash tables, load factor and amortized resizing.

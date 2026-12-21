@@ -37,3 +37,7 @@ Necessity: each odd component of $G-S$ must send a matched edge to $S$, and dist
 ### Common mistake
 
 using Hall only on one side for a non-bipartite graph; Tutte is the general criterion.
+
+## Related concepts
+
+This lesson builds on Matchings and provides the foundation for Tutte's theorem and Hall's marriage theorem.

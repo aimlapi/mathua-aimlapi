@@ -49,3 +49,11 @@ Factor $h$ into a constant times a product of powers of $(x-c_i)$ with integer e
 ### Common mistake
 
 Evaluating at a critical point and calling the result the sign of the interval. At $x=1$ the function is zero, which says nothing about either neighbouring interval; test an interior point instead.
+
+## Definition
+
+A sign chart records where a function is positive, negative or zero.
+
+## Related concepts
+
+This lesson builds on Polynomial and rational inequalities and applies them to Sign charts for functions.

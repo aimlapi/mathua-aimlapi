@@ -41,3 +41,15 @@ Show $\sum_{n=1}^{\infty} 1/n^2$ converges.
 ### Counterexample
 
 Monotonicity is essential. Take $f$ with tall narrow spikes at integers: $f(n) = 1$ but $f$ zero except on $[n - 2^{-n}, n]$. Then $\int f$ is finite while $\sum f(n) = \infty$. Without monotonicity the integral knows nothing about the values at the sample points.
+
+## Definition
+
+For \(f(x) = 1/x^2\) the integral is 1, so \(\sum 1/n^2\) converges.
+
+### Common mistake
+
+A common mistake when working with The integral test is to skip the step "Check the terms decrease" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Comparison and ratio tests and applies them to The integral test.

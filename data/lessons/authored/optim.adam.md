@@ -2,6 +2,8 @@
 
 Adam combines momentum with a per-coordinate second-moment estimate and bias correction.
 
+This lesson develops Adam in optimization. It brings together The two averages, Bias correction and The update and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The two averages
 
 The first moment averages gradients and the second averages their squares. Both use exponential weights, so recent values dominate.
@@ -41,3 +43,11 @@ The first moment estimates a smoothed gradient and the second estimates its squa
 ### Common mistake
 
 Omitting the bias correction on the second moment. The denominator then starts far too small and the first steps are enormous.
+
+## Definition
+
+The step is the base step times the corrected first moment divided by the square root of the corrected second moment.
+
+## Related concepts
+
+This lesson builds on Adaptive step sizes and Momentum and provides the foundation for AdamW and decoupled weight decay, AMSGrad and long-term memory and Bias correction in adaptive methods.

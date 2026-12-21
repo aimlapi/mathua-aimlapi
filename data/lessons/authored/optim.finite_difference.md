@@ -46,3 +46,11 @@ The truncation error falls with \(h\), but the subtraction loses about \(\log_{1
 ### Common mistake
 
 Using the smallest possible \(h\). Below the optimal scale the rounding error grows faster than the truncation error falls, and the approximate gradient becomes noise; the optimal step is a balance, not a limit.
+
+## Definition
+
+The best choice is near the square root of machine precision.
+
+## Related concepts
+
+This lesson builds on A gradient descent step and The interior-point Newton system and provides the foundation for Complex-step differentiation.

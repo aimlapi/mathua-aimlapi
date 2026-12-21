@@ -1,5 +1,7 @@
 # Double integrals over a rectangle
 
+This lesson develops Double integrals over a rectangle in calc3. It brings together Iterating the integral, Choosing the order and What the value means and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Iterating the integral
 
 An integral over a rectangle is computed as two ordinary integrals, one inside the other:
@@ -45,3 +47,11 @@ $$\int_0^1 (2x+4)\,dx=\Big[x^2+4x\Big]_0^1=5.$$
 ### Common mistake
 
 Treating $x$ as a constant *after* the inner integration. In Step 1 the variable $y$ is eliminated; if the outer integral still contains $y$, the order was applied inconsistently.
+
+## Definition
+
+An integral over a rectangle is computed as two ordinary integrals, one inside the other:.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Partial derivatives and provides the foundation for Triple integrals over a box, Green's theorem, Double integrals over a general region and The mass of a lamina.

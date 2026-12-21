@@ -2,12 +2,14 @@
 
 In this section, we will explore the most common way to write the equation of a line. It's known as "slope-intercept form".
 
+This lesson develops Graph a linear equation in algebra. It brings together Slope-intercept definition, Graphing slope-intercept and From two points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Slope-Intercept Definition
 
 Recall  the example , where Yara started with $$\$50$$ in her savings account, and from then on deposited $$\$20$$ each week. In that example, we used $x$ to represent how many weeks have passed. After $x$ weeks, Yara has added $20x$ dollars. Since she started with $$\$50$$, she now has
 
 $$
- y=20x+50 
+ y=20x+50
 $$
 
 . In this example, there is a constant rate of change of 20 dollars per week, so we call that the slope. We also saw in  the figure  that plotting Yara's balance over time makes a straight-line graph.
@@ -27,7 +29,7 @@ Use  the figure  to answer this question.
 One way to write the equation for Yara's savings was
 
 $$
- y=20x+50 
+ y=20x+50
 $$
 
 where $m=20$ and $b=50$ are immediately visible in the equation. Now we generalize this.
@@ -39,7 +41,7 @@ Slope-Intercept Form
 When $x$ and $y$ have a linear relationship where $m$ is the slope and $(0,b)$ is the $y$-intercept, one equation for this relationship is
 
 $$
- y=mx+b 
+ y=mx+b
 $$
 
 and this equation is called the *slope-intercept form* of the line. It is called this because the slope and $y$-intercept are immediately discernible from the numbers in the equation.
@@ -123,7 +125,7 @@ Uber is a ride-sharing company. Its pricing in Portland factors in how much time
 The rate of change (slope) is $$\$3.85$$ per mile, and the starting value is $$\$7.35$$. So the slope-intercept equation is
 
 $$
- y=3.85x+7.35 
+ y=3.85x+7.35
 $$
 
 . In this equation, $x$ stands for the number of miles in a trip, and $y$ stands for the amount of money to be charged.
@@ -185,3 +187,7 @@ Graph $y=-\tfrac34x+2$.
 ### Common mistake
 
 Stepping up when the slope is negative, which produces a line of the opposite tilt.
+
+## Related concepts
+
+This lesson builds on Slope-intercept form y = mx + b and provides the foundation for Graph linear inequalities in two variables and Linear functions and their graphs.

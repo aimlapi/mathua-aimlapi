@@ -2,6 +2,8 @@
 
 A book embedding places the vertices on a line and draws each edge in one page without crossings, so the pages are half-planes sharing the spine.
 
+This lesson develops Book embeddings in graph theory. It brings together The definition, Outerplanar graphs and Complete graphs and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 All vertices lie on a common line called the spine, and every edge lies in one of several half-planes called pages. Edges on the same page must not cross, and the book thickness is the least number of pages.
@@ -39,3 +41,7 @@ Edges in one page, together with the spine, form an outerplanar graph, which has
 ### Common mistake
 
 Ignoring the spine order: a set of edges is outerplanar only for some order, and a bad order creates crossings that a better order avoids.
+
+## Related concepts
+
+This lesson builds on Planar dual graphs and Outerplanar graphs and provides the foundation for The page number and The queue number.

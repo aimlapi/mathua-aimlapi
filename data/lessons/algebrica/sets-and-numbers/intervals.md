@@ -3,6 +3,8 @@
 
 ![Number line with interval notation](/diagrams/algebrica/number-line-intervals.svg)
 
+This lesson develops Interval notation in algebra. It brings together Definition, Bounded intervals and Unbounded intervals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 An interval is a subset of the real line with the property that, whenever two points belong to it, every point lying between them also belongs to it. More precisely, a subset \( I \subseteq \mathbb{R} \) is an interval if and only if, for every pair of points \( a, b \in I \) with \( a < b \), the entire set \( \{x \in \mathbb{R} : a \leq x \leq b\} \) is contained in \( I \). This property, known as convexity on the real line, distinguishes intervals from arbitrary subsets of \( \mathbb{R} \) such as finite sets or unions of disconnected pieces.
@@ -159,3 +161,7 @@ Write $\{x:-2<x\le5\}$ and $\{x:x\ge1\}$ in interval notation.
 ### Common mistake
 
 Writing $[1,\infty]$ or $(a,b]$ when the endpoint is excluded, which changes the set by a single point.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and provides the foundation for Piecewise-defined functions.

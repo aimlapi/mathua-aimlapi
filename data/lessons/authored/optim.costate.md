@@ -41,3 +41,11 @@ The costate is the Lagrange multiplier for the state equation, and it equals the
 ### Common mistake
 
 Interpreting the costate as a physical momentum in every problem. It is a sensitivity, and its sign and scale depend on how the cost and the constraint were written; the same trajectory can carry different costate values under a sign flip in the dynamics.
+
+## Definition
+
+The costate is the multiplier attached to the dynamics, and it measures the marginal cost of the state.
+
+## Related concepts
+
+This lesson builds on The control Hamiltonian and The Lagrange dual function and applies them to Costate equations.

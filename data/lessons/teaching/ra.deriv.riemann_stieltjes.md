@@ -1,5 +1,7 @@
 # The Riemann-Stieltjes Integral
 
+This lesson develops The Riemann-Stieltjes integral in real analysis. It brings together Riemann-Stieltjes sums, Integration by parts and When the integral exists and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Riemann-Stieltjes sums
 
 The Riemann-Stieltjes integral replaces the length increment of a subinterval by the increment of an integrator function g. A sum uses values of f at sample points multiplied by the corresponding changes in g. When g is the identity, the construction reduces to the ordinary Riemann integral.
@@ -43,3 +45,15 @@ Compute $\int_0^1 x\,d\alpha$ for $\alpha(x) = x^2$.
 ### Counterexample
 
 Continuity of $f$ and bounded variation of $\alpha$ are both needed. Take $f = \mathbf{1}_{[1/2,1]}$ and $\alpha = \mathbf{1}_{[1/2,1]}$ on $[0,1]$, both discontinuous at $1/2$. The upper and lower Stieltjes sums across a partition splitting at $1/2$ differ by the jump product $1\cdot 1 = 1$, so the integral does not exist even though each function is individually of bounded variation.
+
+## Definition
+
+When g is the identity, the construction reduces to the ordinary Riemann integral.
+
+### Common mistake
+
+A common mistake when working with The Riemann-Stieltjes integral is to skip the step "Explain the main idea of riemann-stieltjes sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Riemann integral and Functions of bounded variation and applies them to The Riemann-Stieltjes integral.

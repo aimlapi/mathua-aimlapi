@@ -45,3 +45,11 @@ Classify $T(z)=\dfrac{2z+1}{z+2}$.
 ### Common mistake
 
 Reading the trace of the matrix as the multiplier. The trace classifies a map only up to conjugation, and the actual multiplier depends on the fixed point: here the trace is 4 and $\operatorname{tr}^2/\det=16/3>4$, which says hyperbolic, but the two multipliers are 3 and $1/3$, not 4.
+
+## Definition
+
+A **Möbius transformation** is \(f(z) = \frac{az+b}{cz+d}\) with \(ad - bc \neq 0\), and a **fixed point** is a \(z\) with \(f(z) = z\).
+
+## Related concepts
+
+This lesson builds on Möbius transformations and Quadratic formula and applies them to Fixed points of Moebius transformations.

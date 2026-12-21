@@ -4,6 +4,8 @@ A first-order linear ODE has the standard form:
 
 $$\frac{dy}{dx} + P(x)y = Q(x)$$
 
+This lesson develops First-order linear ODEs in differential equations. It brings together Integrating Factor Method, Worked linear solve and Initial value version and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Integrating Factor Method
 
 1. Find the integrating factor: $\mu(x) = e^{\int P(x) dx}$
@@ -65,3 +67,7 @@ Solve $y'+2y=4$ with $y(0)=1$.
 ### Common mistake
 
 Dropping the constant of integration, or dividing by $\mu$ only on the left. Both lose solutions: the constant is exactly where the initial condition enters.
+
+## Related concepts
+
+This lesson builds on Separable differential equations and Derivatives of e^x and ln(x) and provides the foundation for Exact equations, Homogeneous second-order ODEs, Bernoulli equations and Mixing problems.

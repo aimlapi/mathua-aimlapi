@@ -51,3 +51,7 @@ Colour the 5-cycle $1-2-3-4-5-1$ and the wheel obtained by adding a centre joine
 ### Common mistake
 
 $\Delta+1$ is a bound, not the answer: $K_{3,3}$ has $\Delta=3$ and $\chi=2$. A second mistake is assuming the bound is tight only for odd cycles and complete graphs; it is tight there, but the theorem only promises "at most".
+
+## Related concepts
+
+This lesson builds on Eulerian trails, Hamiltonian and coloring and provides the foundation for Bipartite graphs and matchings, The chromatic polynomial, Brooks' theorem and Edge coloring.

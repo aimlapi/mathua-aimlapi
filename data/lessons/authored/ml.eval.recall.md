@@ -1,5 +1,7 @@
 # Recall
 
+This lesson develops Recall in machine learning. It brings together Of the positives that exist, The cost it measures and The two together and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Of the positives that exist
 
 Recall is the fraction of the actual positive cases that the model found:
@@ -43,3 +45,11 @@ The denominator is fixed by the data, so recall changes only through TP. Lowerin
 ### Common mistake
 
 quoting recall alone for a screening test; a test that flags everything has perfect recall and no value.
+
+## Definition
+
+Recall is the fraction of the actual positive cases that the model found:.
+
+## Related concepts
+
+This lesson builds on Accuracy and provides the foundation for The F1 score.

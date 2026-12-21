@@ -2,6 +2,8 @@
 
 A conditional identity is an equation in trigonometric ratios that holds only when its angles satisfy a stated relation.
 
+This lesson develops Conditional trigonometric identities in trigonometry. It brings together Identities that need a condition, Complementary angles and Angles of a triangle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identities that need a condition
 
 Without the condition the equation is simply false. The identity \(\sin^{2}A + \sin^{2}B = 1\)
@@ -50,3 +52,15 @@ Verify the identity for $A = 45^\circ$, $B = 60^\circ$, $C = 75^\circ$.
 ### Counterexample
 
 The identity fails without the constraint, and applying it to arbitrary angles is a common error. For $A = B = C = 30^\circ$ the sum of tangents is $\sqrt3 \approx 1.732$ while the product is $1/(3\sqrt3) \approx 0.192$. The condition $A + B + C = \pi$ is a hypothesis, not a decoration, and dropping it invalidates the conclusion.
+
+## Definition
+
+A conditional identity is an equation in trigonometric ratios that holds only when its angles satisfy a stated relation.
+
+### Common mistake
+
+A common mistake when working with Conditional trigonometric identities is to skip the step "State the condition with the identity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trigonometric identities and Solving equations with identities and applies them to Conditional trigonometric identities.

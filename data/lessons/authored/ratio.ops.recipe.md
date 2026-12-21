@@ -37,3 +37,11 @@ A recipe for 4 servings uses 300 g flour and 2 eggs. Scale it to 10 servings.
 ### Common mistake
 
 Every ingredient scales by the same factor; scaling only some changes the recipe. Adding the difference in servings, for instance 6 more servings, to each quantity is not scaling. Multiply each ingredient by the ratio of yields.
+
+## Definition
+
+Scaling a recipe keeps its ingredient ratios fixed while changing the total amount, so every ingredient is multiplied by the same factor.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and applies them to Scaling a recipe with ratios.

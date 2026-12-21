@@ -37,3 +37,11 @@ Estimate 24% of 150 using benchmarks.
 ### Common mistake
 
 A benchmark gives an estimate, and its error is the distance to the nearest round percentage times 1% of the base. For 24% of a small base such as 30 the 1% step is 0.3, so the estimate 7.5 differs from the true 7.2 by more than a rounding error. Quote the estimate as one, and compute exactly when precision matters.
+
+## Definition
+
+Percent benchmarks are the familiar fractions that convert to round percentages, and knowing them makes estimates fast.
+
+## Related concepts
+
+This lesson builds on Percentage as parts per hundred and applies them to Benchmark percentages.

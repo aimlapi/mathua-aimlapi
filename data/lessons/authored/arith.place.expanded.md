@@ -33,3 +33,11 @@ The same method works for any whole number. For 7026, the nonzero parts are 7000
 ### Common mistake
 
 Dropping the zero place, so 4,706 becomes \(4{,}000 + 70 + 6\).
+
+## Definition
+
+In 4305, the 4 is worth 4000, the 3 is worth 300, the 0 is worth 0, and the 5 is worth 5.
+
+## Related concepts
+
+This lesson builds on Thousands place value and provides the foundation for Place value to millions.

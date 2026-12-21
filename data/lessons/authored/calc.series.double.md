@@ -1,5 +1,7 @@
 # Convergence of double series
 
+This lesson develops Convergence of double series in calc2. It brings together Sums over a grid, Absolute convergence and Separating the factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sums over a grid
 
 A double series sums \(a_{mn}\) over the grid of positive integers. Taking \(a_{mn} = 2^{-m-n}\), the two-by-two block totals \(0.75 \times 0.75 = 0.5625\) while the full grid totals 1. Each larger square block adds the missing outer row and column, so the block totals increase toward the limit.
@@ -37,3 +39,15 @@ increase with \(M\) and \(N\), and that all iterated sums equal the common limit
 \sum_{m}\sum_{n}a_{mn}=\sum_{n}\sum_{m}a_{mn}=\sum_{m,n}a_{mn},
 \]
 with every exhaustion of the grid giving the same value. Absolute convergence is therefore the condition that makes the order of summation irrelevant. The example shows that without it the two iterated sums can differ by any amount. The product rule is a special case: if \(a_{mn}=b_mc_n\) and \(\sum|b_m|\) and \(\sum|c_n|\) are finite, Tonelli factors the double sum into \((\sum b_m)(\sum c_n)\).
+
+## Definition
+
+Absolute convergence means \(\sum |a_{mn}|\) is finite.
+
+### Common mistake
+
+A common mistake when working with Convergence of double series is to skip the step "Write a double sum over the grid" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and Geometric series and its sum and applies them to Convergence of double series.

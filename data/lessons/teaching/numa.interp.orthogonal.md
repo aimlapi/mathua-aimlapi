@@ -2,6 +2,8 @@
 
 **Orthogonal polynomials:** a sequence of polynomials whose inner products with one another vanish, which makes the least-squares system diagonal and the coefficients independent.
 
+This lesson develops Orthogonal polynomials in numerical analysis. It brings together Why orthogonality helps, Worked: a coefficient and The classical families and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why orthogonality helps
 
 If the basis functions are orthogonal, every off-diagonal inner product in the normal equations is zero, so the matrix is diagonal and each coefficient can be computed on its own. Building the fit then becomes a list of independent quotients rather than a coupled system. The inner product is an integral with a weight for continuous data and a sum for discrete data.
@@ -35,3 +37,7 @@ Expanding the residual in the orthogonal basis, $\|y-\sum c_j\phi_j\|^2=\|y\|^2-
 ### Common mistake
 
 assuming orthogonal polynomials are the monomials; the Gram-Schmidt step is what makes the system diagonal.
+
+## Related concepts
+
+This lesson builds on Least squares and applies them to Orthogonal polynomials.

@@ -65,3 +65,15 @@ Cut the disc into many thin sectors and rearrange them into a near-parallelogram
 ## Worked example
 
 Find the area of a circle of diameter 10. **Step 1.** Radius 5. **Step 2.** A = π·25. **Step 3.** 25π ≈ 78.54. **Answer.** 25π square units. **Check.** A circle of radius 5 sits inside a square of side 10 of area 100, and 78.54 is plausible.
+
+## Definition
+
+where $r$ is the radius and $\pi \approx 3.14159$.
+
+### Common mistake
+
+A common mistake when working with Area of a circle is to skip the step "Slice the circle into thin pie wedges" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Circumference of a circle and Evaluate simple exponents and provides the foundation for Volume of solids of revolution, Cylinders, Cones and Spheres.

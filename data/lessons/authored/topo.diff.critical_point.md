@@ -2,6 +2,8 @@
 
 A critical point is where the derivative vanishes. For a Morse function the Hessian is nondegenerate, and each critical point carries an index.
 
+This lesson develops Critical points of smooth functions in topology. It brings together The index, Height on the sphere and Morse data and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The index
 
 The index of a nondegenerate critical point is the number of negative Hessian eigenvalues. A local maximum in dimension \(n\) has index \(n\).
@@ -43,3 +45,15 @@ $f(x,y) = x^2 - y^2$ at the origin.
 ### Counterexample
 
 For $f(x,y) = x^2 y^2$ the gradient is $(2xy^2, 2x^2y)$, which vanishes on both coordinate axes, an entire cross of critical points. The Hessian at the origin is the zero matrix, so the critical point is degenerate and the theorem says nothing; degeneracy genuinely permits a non-isolated critical set. The function is nonnegative with a flat minimum along both axes.
+
+## Definition
+
+A critical point is where the derivative vanishes.
+
+### Common mistake
+
+A common mistake when working with Critical points of smooth functions is to skip the step "Count negative eigenvalues" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent bundles and provides the foundation for Morse inequalities and Sard's theorem.

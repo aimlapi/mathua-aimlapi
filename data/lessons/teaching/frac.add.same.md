@@ -334,3 +334,11 @@ Simplify: $\frac{5}{9} + \left( {- \frac{4}{9}} \right) - \frac{7}{9}.$
 ### Common mistake
 
 A common slip is to add the denominators as well as the numerators, writing \(\tfrac38+\tfrac28=\tfrac5{16}\). The denominator is the name of the part, not a number of parts. Since both fractions are measured in eighths, the total is five eighths.
+
+## Definition
+
+Two fractions with the same denominator are counts of the same unit fraction.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and provides the foundation for Add fractions with different denominators, Subtract fractions with same denominator, Adding a fraction to a whole number and Sums of unit fractions.

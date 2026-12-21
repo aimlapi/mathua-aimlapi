@@ -2,6 +2,8 @@
 
 **Modulus:** For $z=a+bi$, the modulus is $|z|=\sqrt{a^2+b^2}$, the distance from $z$ to the origin. It satisfies $|z|^2=z\bar{z}$.
 
+This lesson develops Modulus of a complex number in complex numbers. It brings together Worked: modulus of 3+4i, Worked: modulus squared via the conjugate and Worked: triangle inequality on two vectors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: modulus of 3+4i
 
 Find $|3+4i|$:
@@ -50,3 +52,11 @@ For all $z, w \in \mathbb{C}$, $|zw| = |z||w|$ and $|z + w| \le |z| + |w|$.
 ## Derivation
 
 $|zw|^2 = (zw)\overline{(zw)} = z\bar z w\bar w = |z|^2|w|^2$, and moduli are nonnegative, so taking square roots gives multiplicativity. For the triangle inequality, expand $|z+w|^2 = |z|^2 + |w|^2 + 2\operatorname{Re}(z\bar w)$ and bound $\operatorname{Re}(z\bar w) \le |z\bar w| = |z||w|$; then $|z+w|^2 \le (|z| + |w|)^2$.
+
+### Common mistake
+
+A common mistake when working with Modulus of a complex number is to skip the step "Square the real and imaginary parts" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Complex conjugate and provides the foundation for Argument of a complex number, Distance in the complex plane, Loci in the complex plane and Open and closed sets in the plane.

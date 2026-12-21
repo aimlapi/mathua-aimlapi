@@ -39,3 +39,7 @@ The exponential density with rate $\lambda$ is $f(t)=\lambda e^{-\lambda t}$ for
 ### Common mistake
 
 reading $f(x)$ as a probability. Here $f(0)=2>1$, which a probability cannot be; only integrals of $f$ are probabilities.
+
+## Related concepts
+
+This lesson builds on The distribution function and provides the foundation for Joint densities, Convolution of random variables, The normal distribution and The hazard rate.

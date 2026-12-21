@@ -49,3 +49,11 @@ Factor 60 and $x^2 - 1$ and check uniqueness.
 ### Counterexample
 
 Unique factorisation can fail, and $\mathbb{Z}[\sqrt{-5}]$ is the standard witness. There $6 = 2\cdot3 = (1 + \sqrt{-5})(1 - \sqrt{-5})$, and all four factors are irreducible: their norms are 4, 9, 6 and 6, and a nontrivial factor would need norm 2 or 3, which no element has since $a^2 + 5b^2$ represents neither. The two factorisations are genuinely different, so the ring is not a UFD.
+
+### Common mistake
+
+A common mistake when working with Unique factorization domains is to skip the step "Split 12 into 2, 2, 3" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polynomial rings and field extensions and provides the foundation for Field extensions and splitting fields and Localization of rings.

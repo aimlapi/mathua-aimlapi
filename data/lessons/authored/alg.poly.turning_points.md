@@ -47,3 +47,11 @@ At a local extremum the derivative vanishes, so the number of turning points is 
 ### Common mistake
 
 counting the endpoints of the graph or assuming $n$ turning points are needed.
+
+## Definition
+
+A turning point is a place where a polynomial changes from increasing to decreasing, or the other way around.
+
+## Related concepts
+
+This lesson builds on End behavior of a polynomial and applies them to Turning points of a polynomial.

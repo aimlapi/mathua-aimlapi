@@ -51,3 +51,11 @@ The answer to "how many whole pieces" is 3.
 Dividing by \(\frac{1}{4}\) multiplies by 4, so \(\frac{7}{8}\div\frac{1}{4}=\frac{7}{2}\),
 not \(\frac{7}{32}\). The quotient \(3\frac{1}{2}\) also answers a different question from "how many
 whole pieces"; the half is a length of ribbon, not a finished piece.
+
+## Definition
+
+Division word problems with fractions ask how many groups fit: "how many \(\frac{1}{4}\)-cup servings in \(\frac{3}{4}\) cup?" or "how many \(\frac{2}{3}\)-mile laps make 4 miles?" The arithmetic is always the same, flip the second fraction and multiply, so the real work is reading: identify the total and the size of one group.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and Divide a whole number by a fraction and provides the foundation for Measurement division with fractions.

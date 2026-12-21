@@ -2,6 +2,8 @@
 
 A variable's level of measurement says which comparisons and summaries are meaningful. The four levels are nominal, ordinal, interval and ratio.
 
+This lesson develops Levels of measurement in statistics. It brings together Nominal and ordinal variables, Interval and ratio variables and Choosing an appropriate summary and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Nominal and ordinal variables
 
 A nominal variable only names a category. Eye colour, country of birth and favourite sport are nominal. The values can be counted, but they cannot be ordered.
@@ -36,3 +38,11 @@ Each level is defined by the transformations that leave the structure intact. No
 ### Common mistake
 
 Coding categories as numbers, such as assigning 1 to "small", 2 to "medium" and 3 to "large", does not turn an ordinal variable into an interval one. The mean of such codes depends on the arbitrary spacing, while the median does not.
+
+## Definition
+
+A variable's level of measurement says which comparisons and summaries are meaningful.
+
+## Related concepts
+
+This lesson builds on Read data from tables and charts and applies them to Levels of measurement.

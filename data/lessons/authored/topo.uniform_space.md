@@ -41,3 +41,15 @@ Take $\mathbb{R}$ with $d(x,y) = |x - y|$ and the sequence $x_n = 1 + 1/n$.
 ### Counterexample
 
 On $C[0,1]$ the uniformity of pointwise convergence has entourages determined by finitely many points. The functions $f_n$ that are 0 on $[0, 1/2 - 1/n]$, rise linearly to 1 at $1/2$, and stay 1 afterwards are Cauchy pointwise but converge only to the discontinuous step function, which is not in $C[0,1]$. The sup-norm uniformity on the same set is complete. Completeness is a property of the uniformity, not of the underlying set.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Uniform spaces is to skip the step "State the relation behind uniform spaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and applies them to Uniform spaces.

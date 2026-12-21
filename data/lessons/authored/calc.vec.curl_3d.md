@@ -1,5 +1,7 @@
 # The curl in three dimensions
 
+This lesson develops The curl in three dimensions in calc3. It brings together Three cross-partial differences, Reading one component and What the curl measures and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Three cross-partial differences
 
 For a field \((P, Q, R)\) in space, the curl is the vector
@@ -45,3 +47,11 @@ Let $F=(yz,\;xz,\;xy)$ and test whether it is a gradient.
 ### Common mistake
 
 Concluding "curl zero therefore conservative" without checking the domain. On $\mathbb{R}^3\setminus\{z\text{-axis}\}$ the field $(-y,x,0)/(x^2+y^2)$ has zero curl but circulation $2\pi$ around the axis.
+
+## Definition
+
+For a field \((P, Q, R)\) in space, the curl is the vector.
+
+## Related concepts
+
+This lesson builds on The curl of a planar field and provides the foundation for Stokes' theorem and Vector identities.

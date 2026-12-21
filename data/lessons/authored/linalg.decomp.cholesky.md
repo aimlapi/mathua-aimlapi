@@ -41,3 +41,11 @@ Factor $A=\begin{pmatrix}4&2\\2&5\end{pmatrix}$.
 ### Common mistake
 
 Taking a negative square root, so $L$ has a negative diagonal. The convention is positive diagonal, which is what makes the factorisation unique.
+
+## Definition
+
+It is the matrix square root used in least squares and simulation.
+
+## Related concepts
+
+This lesson builds on Quadratic forms and definiteness and applies them to Cholesky decomposition.

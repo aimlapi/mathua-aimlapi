@@ -1,5 +1,7 @@
 # The mean absolute deviation
 
+This lesson develops The mean absolute deviation in statistics. It brings together Distance from the mean, Why absolute values and Comparing with the standard deviation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Distance from the mean
 
 The mean absolute deviation is the average distance between a data value and the mean, with the signs discarded. Each value's distance from the mean is taken, the distances are added, and the total is divided by the count.
@@ -43,3 +45,15 @@ which changes sign at the median. So the median, not the mean, minimises the sum
 The mean absolute deviation is bounded above by the standard deviation: by the Cauchy-Schwarz inequality or Jensen's inequality, $\frac{1}{n}\sum|x_i - \bar{x}| \le \sqrt{\frac{1}{n}\sum(x_i-\bar{x})^2}$. Equality holds only when all absolute deviations are equal.
 
 A median-centred MAD is robust, with a breakdown point of $50\%$. For normal data its expected value is $0.6745\sigma$, so multiplying by 1.4826 puts it on the standard deviation scale. That scaled version is the usual basis for a robust z-score.
+
+## Definition
+
+The mean absolute deviation is the average distance between a data value and the mean, with the signs discarded.
+
+### Common mistake
+
+A common mistake when working with The mean absolute deviation is to skip the step "Take each distance without a sign" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to The mean absolute deviation.

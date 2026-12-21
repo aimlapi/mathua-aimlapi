@@ -2,6 +2,8 @@
 
 A conic with a focus at the pole has a simple polar equation. The eccentricity and the directrix distance determine the shape.
 
+This lesson develops Polar equations of conics in precalculus. It brings together Polar form of a conic, Eccentricity and directrix and Reading the denominator and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Polar form of a conic
 
 The equation r equals e d divided by one plus e cosine theta describes a conic with focus at the pole. The numerator sets the scale and the denominator controls the shape. A different trigonometric function rotates the conic.
@@ -42,3 +44,11 @@ Take $e=\frac12$ and $p=4$, so $r=\frac{2}{1+\frac12\cos\theta}$.
 ### Common mistake
 
 Writing $r=\frac{p}{1+e\cos\theta}$: the numerator is $ep$, and dropping $e$ changes both the scale and the shape.
+
+## Definition
+
+The equation r equals e d divided by one plus e cosine theta describes a conic with focus at the pole.
+
+## Related concepts
+
+This lesson builds on Classifying a general conic and Polar coordinates: conversion between polar and rectangular and applies them to Polar equations of conics.

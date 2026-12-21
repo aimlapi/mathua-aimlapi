@@ -1,6 +1,7 @@
 
 # De Moivre’s Theorem
 
+This lesson develops De Moivre's theorem in complex numbers. It brings together Motivation for De Moivre’s Theorem, De Moivre's theorem and exponential notation for complex numbers and A proof by induction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Motivation for De Moivre’s Theorem
 
@@ -252,3 +253,15 @@ z_2 = e^{i \cdot \frac{4\pi}{3}} = \cos\left(\frac{4\pi}{3}\right) + i\sin\left(
 \]
 
 These are the three cube roots of 1, arranged in the complex plane like the vertices of an equilateral triangle. Together, they form what are known as the cube roots of unity.
+
+## Definition
+
+The most straightforward approach is to start from its algebraic form and expand the expression directly.
+
+### Common mistake
+
+A common mistake when working with De Moivre's theorem is to skip the step "Square (a+ib) by expanding directly" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polar form of complex numbers and provides the foundation for Roots of complex numbers.

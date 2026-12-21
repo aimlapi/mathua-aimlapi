@@ -39,3 +39,11 @@ Each $\xi_i$ measures how far example $i$ falls inside the margin, so the object
 ### Common mistake
 
 choosing $C$ on the test set; the regularisation strength is a hyperparameter and must be selected by cross-validation.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on Support vector machines and margins and applies them to Soft-margin support vector machines.

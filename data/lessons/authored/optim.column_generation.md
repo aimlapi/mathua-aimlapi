@@ -47,3 +47,11 @@ The full master has one variable per feasible pattern and there are exponentiall
 ### Common mistake
 
 Declaring optimality as soon as the restricted master stops changing. The stopping test is on the pricing problem: with a negative reduced cost still available anywhere in the pattern set, the reported value is an upper bound, not the optimum.
+
+## Definition
+
+Most of those variables are zero at the optimum, so only a few need to exist.
+
+## Related concepts
+
+This lesson builds on Decomposition and Sensitivity ranges and provides the foundation for Dantzig-Wolfe decomposition and The cutting stock problem.

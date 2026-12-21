@@ -41,3 +41,15 @@ Write $5\sin(2t) - 12\cos(2t)$ in amplitude-phase form.
 ### Counterexample
 
 Taking $\phi = \arctan(b/a)$ without the quadrant gives the wrong phase when $a < 0$. For $-\sin t - \cos t$ the ratio is 1, suggesting $\phi = \pi/4$, but the correct phase is $5\pi/4$, giving a negative amplitude if the principal value is used. The quadrant of $(a,b)$ is essential, not optional.
+
+## Definition
+
+A sine wave plus a cosine wave of the same frequency is another sine wave.
+
+### Common mistake
+
+A common mistake when working with Combining sine and cosine into one wave is to skip the step "State the relation for combining sine and cosine into one wave" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sum and difference formulas and Amplitude, period, and phase shift and provides the foundation for Phasors and phase angle and Beats in combined waveforms.

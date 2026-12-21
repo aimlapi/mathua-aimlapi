@@ -2,6 +2,8 @@
 
 Group cohomology computes derivations modulo inner derivations. It classifies extensions and fixed points across a resolution.
 
+This lesson develops Group cohomology in abstract algebra. It brings together Definition, Vanishing and Free groups and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(H^1(G,A)\) is the quotient of crossed homomorphisms by principal ones, and \(H^0(G,A)\) is the fixed subgroup.
@@ -45,3 +47,11 @@ Compute $H^1(G,M)$ for $G$ trivial.
 ### Counterexample
 
 Cohomology is not determined by the module's additive structure alone, and the action matters. With $M = \mathbb{Z}$ and $G = C_2$ acting by negation, $H^1$ is trivial; with the trivial action, $H^1 = \operatorname{Hom}(C_2,\mathbb{Z}) = 0$ as well, so this pair does not separate the actions. Take instead $M = \mathbb{Z}/2$ with trivial action: $H^1(C_2, \mathbb{Z}/2) = \operatorname{Hom}(C_2,\mathbb{Z}/2) \cong \mathbb{Z}/2$, while for a suitable nontrivial action the group can vanish, showing that the module alone is insufficient data.
+
+### Common mistake
+
+A common mistake when working with Group cohomology is to skip the step "Take crossed maps" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group extensions and applies them to Group cohomology.

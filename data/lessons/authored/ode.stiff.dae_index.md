@@ -43,3 +43,11 @@ Take $L=1$, $g=9.8$, and the bob at $x=1$, $y=0$ with velocity $(0,1)$.
 ### Common mistake
 
 Handing an index-3 DAE to an explicit ODE solver. The constraint is then enforced only at the initial point and drifts linearly, so the pendulum spirals off its circle.
+
+## Definition
+
+Index one means the constraint can be solved for the algebraic variable.
+
+## Related concepts
+
+This lesson builds on Backward differentiation formulas and applies them to Differential-algebraic equations.

@@ -2,6 +2,8 @@
 
 A periodic function repeats its values at a fixed spacing called the period. The smallest positive spacing with that property is the fundamental period.
 
+This lesson develops Periodic functions in precalculus. It brings together Definition, Fundamental period and Scaled periods and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A function is periodic with period p when f(x + p) = f(x) for every input x. Any multiple of a period is also a period.
@@ -45,3 +47,7 @@ Compute $g(x+P/|k|)=f(kx+kP/|k|)=f(kx\pm P)=f(kx)=g(x)$, so $P/|k|$ is a period.
 ### Common mistake
 
 Reading the coefficient as the period. A coefficient $k=2$ doubles the frequency, so the period halves; it does not become 2.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and provides the foundation for Radian measure and Graphs of sine and cosine.

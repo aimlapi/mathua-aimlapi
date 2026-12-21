@@ -39,3 +39,11 @@ Expand the expected squared distance: $E\|w_{k+1}-w^*\|^2=\|w_k-w^*\|^2-2\eta_k(
 ### Common mistake
 
 decaying the step too fast; if $\sum\eta_k$ converges the iterates stop before reaching the optimum.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on Gradient descent and provides the foundation for AdaGrad optimization and Federated learning.

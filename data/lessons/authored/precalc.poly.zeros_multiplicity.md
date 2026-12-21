@@ -1,5 +1,7 @@
 # The multiplicity of a zero
 
+This lesson develops The multiplicity of a zero in precalculus. It brings together What multiplicity means, Even and odd multiplicities and Finding the multiplicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What multiplicity means
 
 When a factor \(x - a\) appears \(k\) times in a polynomial, the zero at \(a\) has multiplicity \(k\). Factoring completely shows the multiplicities directly: \(p(x) = (x-2)^3(x+1)\) has a zero of multiplicity 3 at 2 and of multiplicity 1 at -1.
@@ -43,3 +45,11 @@ Write $p(x) = (x-c)^m q(x)$ with $q$ continuous and $q(c)\neq 0$. For $x$ close 
 ### Common mistake
 
 Assuming every zero is a crossing, or reading the multiplicity from the degree of the whole polynomial rather than the exponent on that particular factor.
+
+## Definition
+
+The total of the multiplicities is the degree, which is the fundamental theorem of algebra counted rather than stated.
+
+## Related concepts
+
+This lesson builds on The remainder and factor theorems and provides the foundation for Polynomial and rational inequalities and Sketching polynomial graphs.

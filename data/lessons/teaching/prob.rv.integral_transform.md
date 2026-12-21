@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops The probability integral transform in probability theory. It brings together Uniform from any continuous CDF, Simulating from a distribution and Checking a model and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Uniform from any continuous CDF
 
 If $X$ has a continuous distribution function $F$, then
@@ -55,3 +57,11 @@ Let $X$ be exponential with rate 2, so $F(x)=1-e^{-2x}$ for $x\ge0$. Find the dr
 ### Common mistake
 
 applying the transform to a discrete variable. If $X$ takes the values 0 and 1 with probability one half each, then $F(X)$ takes only the values 0.5 and 1, which is not uniform on the unit interval.
+
+## Definition
+
+This is the probability integral transform.
+
+## Related concepts
+
+This lesson builds on Transformations of random variables and The distribution function and applies them to The probability integral transform.

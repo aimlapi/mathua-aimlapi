@@ -45,3 +45,11 @@ Find the limit points of $A=\{1/n : n \ge 1\}\cup\{0\}$ in $\mathbb{R}$.
 ### Counterexample
 
 In a discrete metric space no set has a limit point, because $B(x,1/2)=\{x\}$ already meets $A$ only in $x$. Consequently "closed" and "contains all its limit points" are equivalent only because the latter is stated with respect to the topology: in a discrete space every set is closed and none has limit points, which is consistent, but any intuition that limit points are plentiful fails.
+
+### Common mistake
+
+A common mistake when working with Limit points is to skip the step "Test every neighbourhood of x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and applies them to Limit points.

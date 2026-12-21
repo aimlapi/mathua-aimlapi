@@ -2,6 +2,8 @@
 
 Soft thresholding shrinks a value toward zero and sets small values to zero. It is the proximal operator of the absolute value.
 
+This lesson develops Soft thresholding in optimization. It brings together The rule, The threshold and Two-sided and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The rule
 
 Subtract the threshold from the magnitude, keep the sign and clamp at zero. A value inside the threshold becomes exactly zero.
@@ -41,3 +43,11 @@ Soft thresholding is the proximal operator of the \(\ell_1\) norm, and applying 
 ### Common mistake
 
 Confusing the threshold's position with its size. The threshold bites on the magnitude, so a large negative value moves toward zero by the threshold, not past it.
+
+## Definition
+
+It is the proximal operator of the absolute value.
+
+## Related concepts
+
+This lesson builds on Proximal operators and applies them to Soft thresholding.

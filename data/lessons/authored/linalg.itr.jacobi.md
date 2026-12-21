@@ -2,6 +2,8 @@
 
 Jacobi splitting solves a linear system by updating every coordinate from the previous iterate. The diagonal part is inverted while the off-diagonal part is applied explicitly.
 
+This lesson develops Jacobi splitting in linear algebra. It brings together Splitting, Updates and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Splitting
 
 Write the matrix as a diagonal part plus a remainder. The iteration applies the inverse diagonal to the right-hand side minus the remainder times the current vector.
@@ -43,3 +45,11 @@ For $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $b=(1,2)$, start $x_0=0$.
 ### Common mistake
 
 Applying the method to a matrix that is not diagonally dominant and assuming convergence; $A=\begin{pmatrix}1&2\\2&1\end{pmatrix}$ has $\rho=2$ and diverges.
+
+## Definition
+
+The diagonal part is inverted while the off-diagonal part is applied explicitly.
+
+## Related concepts
+
+This lesson builds on Solving systems with matrices and provides the foundation for Gauss-Seidel splitting and Convergence rates.

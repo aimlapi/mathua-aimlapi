@@ -2,6 +2,8 @@
 
 A multiway cut separates a set of terminals from each other by deleting as few edges as possible.
 
+This lesson develops Multiway cuts in graph theory. It brings together The problem, The isolating cut bound and The star case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The problem
 
 Given terminals \(t_1,\dots,t_k\), a multiway cut removes edges so that no two terminals remain connected. For \(k=2\) it reduces to an ordinary minimum cut.
@@ -41,3 +43,11 @@ For the lower bound, take an optimal multiway cut and, for each terminal, the bo
 ### Common mistake
 
 assuming the two-terminal max-flow min-cut theorem gives an exact multiway answer; the multiway version has no such duality.
+
+## Definition
+
+The bound is tight on a star whose leaves are the terminals.
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to Multiway cuts.

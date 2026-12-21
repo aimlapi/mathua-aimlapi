@@ -109,3 +109,11 @@ with \(Y = B \sqcup_A X\). A homotopy on \(B\) and a map on \(Y\) restrict to a 
 The two counterexamples show what the HEP excludes: an inclusion whose subspace is not a deformation retract of any neighbourhood, or whose complement accumulates in a way that a homotopy cannot follow. CW pairs avoid both problems, which is why the homotopy theory of cell complexes can be built from cofibrations alone.
 
 The next concept, fibrations, is the dual notion: instead of extending homotopies out of a subspace, a fibration lifts homotopies through a map.
+
+### Common mistake
+
+A common mistake when working with Cofibrations is to skip the step "Write the HEP quantifiers for a map i: A -> X and say which homotopy is extended" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and applies them to Cofibrations.

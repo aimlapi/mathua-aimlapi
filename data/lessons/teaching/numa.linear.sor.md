@@ -1,5 +1,7 @@
 # Successive Over-Relaxation
 
+This lesson develops Successive over-relaxation in numerical analysis. It brings together Relaxation, Choosing Omega and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Relaxation
 
 Successive over-relaxation updates each component using a weighted combination of the old value and the Gauss-Seidel value. The weight is called the relaxation parameter and is usually written omega.
@@ -45,3 +47,11 @@ For SPD $A$ the eigenvalues satisfy $|\lambda|^2=1-\omega(2-\omega)\mu$ with $\m
 ### Common mistake
 
 choosing $\omega$ above 2 for speed; the iteration then diverges for every matrix.
+
+## Definition
+
+The weight is called the relaxation parameter and is usually written omega.
+
+## Related concepts
+
+This lesson builds on The Gauss-Seidel method and provides the foundation for Multigrid.

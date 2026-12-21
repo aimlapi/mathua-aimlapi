@@ -2,6 +2,8 @@
 
 Distance travelled is the integral of speed, not velocity. A sign change in velocity splits the motion into separate pieces.
 
+This lesson develops Total distance from velocity in calc1. It brings together Sign and direction, Splitting the integral and Computing the total and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sign and direction
 
 Velocity is positive when the particle moves forward and negative when it moves backward. Speed is \(|v(t)|\).
@@ -49,3 +51,11 @@ The velocity vanishes at 1 and 3. The displacements on \([0,1]\), \([1,3]\) and 
 ### Common mistake
 
 The odometer distance is not the net displacement. A common error is to report 4, which cancels the backward motion on \([1,3]\). Integrating \(|v|\) requires splitting at every zero of \(v\); taking the absolute value only at the end loses the sign changes.
+
+## Definition
+
+Distance travelled is the integral of speed, not velocity.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Total distance from velocity.

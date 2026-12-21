@@ -43,3 +43,15 @@ Describe the two extensions of $C_2$ by $C_2$.
 ### Counterexample
 
 An extension need not split, so the semidirect product is not the general case. The extension $0 \to C_2 \to C_4 \to C_2 \to 0$ has no subgroup mapping isomorphically onto the quotient: any such subgroup would give an element of order 2 outside the kernel, but $C_4$ has a unique element of order 2, which lies in the kernel. The factor set detects exactly this failure.
+
+## Definition
+
+Group extensions studies a group extension describes how a normal subgroup and its quotient fit together.
+
+### Common mistake
+
+A common mistake when working with Group extensions is to skip the step "State the relation behind group extensions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Quotient groups and isomorphism theorems and Semidirect products and provides the foundation for Group cohomology.

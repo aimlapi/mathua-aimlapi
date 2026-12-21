@@ -2,6 +2,8 @@
 
 At even integers the zeta function is a rational multiple of pi^{2n}, and the rational number is built from Bernoulli numbers.
 
+This lesson develops Zeta at even integers in complex numbers. It brings together Values, Denominators and Trivial zeros and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Values
 
 \(\zeta(2)=\pi^{2}/6\), \(\zeta(4)=\pi^{4}/90\) and in general \(\zeta(2n)\) is \(\pi^{2n}\) times a rational number.
@@ -47,3 +49,11 @@ Evaluate $\displaystyle\sum_{n\ge1}\frac{1}{n^2}$ and check the first two terms.
 ### Common mistake
 
 Assuming every $\zeta(2k)$ is a rational multiple of $\pi^{2k}$ with a positive rational, and every $\zeta(2k+1)$ similarly. The odd values are not known to be of this form; $\zeta(3)$ is irrational (Apéry) but not a rational multiple of $\pi^3$.
+
+## Definition
+
+At even integers the zeta function is a rational multiple of pi^{2n}, and the rational number is built from Bernoulli numbers.
+
+## Related concepts
+
+This lesson builds on Analytic continuation and provides the foundation for The theta function and Polylogarithms.

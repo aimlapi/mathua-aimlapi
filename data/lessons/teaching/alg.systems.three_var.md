@@ -39,3 +39,7 @@ Solve $x+y+z=6$, $2x-y+z=3$, $x+2y-z=3$.
 ### Common mistake
 
 Eliminating the same variable twice in a way that repeats one equation, leaving two equations in three unknowns and a one-parameter family.
+
+## Related concepts
+
+This lesson builds on Systems of equations: elimination method and applies them to Systems of three equations.

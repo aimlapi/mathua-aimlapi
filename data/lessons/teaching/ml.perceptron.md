@@ -45,3 +45,7 @@ Track $\|w\|^2$ and $w^{\mathsf T}w^*$. On each mistake $w^{\mathsf T}w^*$ incre
 ### Common mistake
 
 running the perceptron on overlapping classes and expecting convergence; the weights then cycle indefinitely.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and What is a function: domain and range and provides the foundation for Forward pass and One-hot encoding.

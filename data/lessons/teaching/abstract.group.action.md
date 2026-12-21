@@ -49,3 +49,11 @@ Count the rotations of a cube using the action on vertices.
 ### Counterexample
 
 The orbit-stabiliser formula counts the orbit, not the fixed points, and Burnside's lemma is where the distinction bites. For the action of $C_3$ on $\{1,2,3\}$ by cyclic rotation, the number of orbits is 1, but the sum of orbit sizes is 3. Using $[G:G_x]$ to count orbits would give 3, the size of the set, rather than 1, the number of orbits; the correct count averages the fixed-point numbers instead.
+
+### Common mistake
+
+A common mistake when working with Group actions and orbit-stabilizer is to skip the step "Send 1 to 2 and 3 by permutations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Quotient groups and isomorphism theorems and provides the foundation for Sylow theorems, Cayley's theorem, Conjugacy classes and Burnside's orbit formula.

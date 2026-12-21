@@ -38,3 +38,15 @@ The values \(2, 3, 3, 4, 4, 4, 5, 7\) are recorded. Find the mode, state whether
 ## Derivation
 
 The mode is the maximiser of the empirical frequency, or for a continuous variable the maximiser of the estimated density. It is the only measure of centre that is defined for nominal data, because it uses equality of labels rather than order or distance: any one-to-one relabelling of the categories carries the mode to the relabelled category, while the mean and the median are not even defined. For a unimodal symmetric distribution the mode, the mean and the median coincide. For a right-skewed unimodal distribution the order is typically mode \(<\) median \(<\) mean, and for a left-skewed one it reverses, because the mean is pulled by the tail while the mode sits at the peak. With a continuous variable the mode is defined through the density and need not be unique: a mixture of two well-separated groups has two modes, which is a feature of the data rather than a defect of the summary.
+
+## Definition
+
+The mode is the value that appears most often in a data set.
+
+### Common mistake
+
+A common mistake when working with Find the mode is to skip the step "Count how often each value appears" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to Find the mode.

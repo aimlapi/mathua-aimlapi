@@ -45,3 +45,11 @@ Find the position of $\frac{2}{1}$ in the diagonal enumeration.
 ### Common mistake
 
 Assuming that a dense order forces uncountability. Between any two rationals there is another rational, yet the set is countable; density is about order, countability about the existence of an enumeration.
+
+## Definition
+
+Two sets have the same **cardinality** when there is a bijection between them.
+
+## Related concepts
+
+This lesson builds on Relations, functions and partitions and Proof by contradiction and provides the foundation for Cardinality of finite sets and Cartesian products.

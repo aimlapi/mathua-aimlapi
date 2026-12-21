@@ -45,3 +45,11 @@ Compare $f(n) = n\log_2 n$ with $g(n) = n^2$ for $n \ge 2$.
 ### Common mistake
 
 Concluding $f = \Theta(g)$ from a few sample values. Both functions increase, but a bounded ratio is the requirement; here the ratio tends to zero, so the bound fails for large $n$.
+
+## Definition
+
+Comparing them as \(n \to \infty\) is what makes statements about algorithms meaningful, because the constant factors stop mattering and the shape of the growth decides.
+
+## Related concepts
+
+This lesson builds on Factorials and Recurrence relations and provides the foundation for Cost models and asymptotic notation and The master theorem.

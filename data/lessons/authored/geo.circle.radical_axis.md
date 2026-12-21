@@ -1,5 +1,7 @@
 # The radical axis
 
+This lesson develops The radical axis in geometry. It brings together Equal powers, The radical axis line and Intersections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equal powers
 
 The power of a point with respect to a circle measures how the point sits relative to the circle. Points with equal power with respect to two circles lie on a line called the radical axis.
@@ -29,3 +31,19 @@ The powers d₁² − r₁² and d₂² − r₂² are quadratic in the coordina
 ## Worked example
 
 Two circles have centres 8 apart and radii 3 and 5. Where does the radical axis meet the centre line? **Step 1.** Set x² − 9 = (8−x)² − 25. **Step 2.** Expand: x² − 9 = 64 − 16x + x² − 25. **Step 3.** 16x = 48, so x = 3 from the first centre. **Answer.** 3 units from the centre of the smaller circle. **Check.** Powers: 9 − 9 = 0 and 25 − 25 = 0, equal as required.
+
+## Definition
+
+Points with equal power with respect to two circles lie on a line called the radical axis.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The radical axis is to skip the step "Identify the given information for equal powers" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power of a point and applies them to The radical axis.

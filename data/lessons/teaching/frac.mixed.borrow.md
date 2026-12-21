@@ -45,3 +45,11 @@ Now subtract:
 ### Common mistake
 
 Borrowing one whole adds \(b/b\), not \(1/b\). From \(5\frac{1}{4}\) with denominator 4 you get \(4\frac{5}{4}\), not \(4\frac{2}{4}\). The numerator rises by the denominator, because one whole is that many copies of the unit fraction.
+
+## Definition
+
+The borrowed whole is rewritten as a fraction with the same denominator, so the total value does not change and the fractional part becomes large enough to subtract.
+
+## Related concepts
+
+This lesson builds on Subtract mixed numbers and Subtracting a fraction from a whole number and provides the foundation for Borrowing twice with mixed numbers.

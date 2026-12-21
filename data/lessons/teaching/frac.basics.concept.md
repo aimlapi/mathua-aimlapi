@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 The size of a fraction is not decided by the size of its parts alone. A learner may read 1/8 as larger than 1/3 because 8 is larger than 3, but a denominator of 8 cuts the whole into smaller pieces, so 1/8 lies closer to zero than 1/3. Compare the two fractions on one number line, or rewrite them over a common denominator, before judging size.
+
+## Definition
+
+The denominator counts the equal pieces into which the whole is cut, and the numerator counts how many of those pieces are taken.
+
+## Related concepts
+
+This lesson builds on Division as equal sharing and provides the foundation for Numerator and denominator, A fraction as a division, Whole numbers written as fractions and Equal parts of a whole.

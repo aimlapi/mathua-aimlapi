@@ -49,3 +49,15 @@ Describe the envelope of $y = e^{-0.1t}\sin(4t)$.
 ### Counterexample
 
 The envelope is not the amplitude of the carrier, and multiplying the two independently is a modelling shortcut that can fail. For $y = (1 + \sin t)\cos(20t)$ the positive envelope is $1 + \sin t$ while the negative one is $-(1+\sin t)$ only if the factor stays positive; here it touches zero, so the oscillation pinches rather than staying symmetric, and an assumed constant amplitude is wrong.
+
+## Definition
+
+When a fast wave is multiplied by a slow one, the product lies inside a pair of curves that touch it once per cycle; those curves form the envelope.
+
+### Common mistake
+
+A common mistake when working with The envelope of a modulated wave is to skip the step "Read the amplitude from the slow factor" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Amplitude of a graph and Product-to-sum formulas and applies them to The envelope of a modulated wave.

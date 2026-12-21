@@ -43,3 +43,15 @@ Compute a 2-form on $\mathbb{R}^3$ applied to two vectors.
 ### Counterexample
 
 In characteristic 2 the exterior algebra loses its alternating character, so the sign matters. There $(x+y)\wedge(x+y) = 0$ gives $x\wedge y + y \wedge x = 0$, which in characteristic 2 says $x\wedge y = y\wedge x$: the wedge product becomes symmetric. The determinant interpretation survives only through a different sign convention, and the algebra is not the one used in differential geometry.
+
+## Definition
+
+Exterior algebra studies the exterior algebra is the quotient of the tensor algebra in which repeated vectors vanish.
+
+### Common mistake
+
+A common mistake when working with Exterior algebra is to skip the step "State the relation behind exterior algebra" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tensor products of modules and applies them to Exterior algebra.

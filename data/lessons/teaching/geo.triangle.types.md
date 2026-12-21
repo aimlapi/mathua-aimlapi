@@ -76,3 +76,15 @@ A triangle has sides 5, 5 and 8. Classify it by sides and by angles.
 **Answer.** Isosceles and obtuse.
 
 **Check.** The base angles are (180 − θ)/2 with θ obtuse, so both are acute, as an obtuse isosceles triangle requires.
+
+## Definition
+
+A **triangle** is a closed figure with three straight sides and three angles.
+
+### Common mistake
+
+A common mistake when working with Types of triangles is to skip the step "Count equal sides: 0 scalene, 2 isosceles, 3 equilateral" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Types of angles: acute, right, obtuse and provides the foundation for Triangle angle sum is 180 degrees, Area of a triangle, Similar figures and scale factors and The triangle inequality.

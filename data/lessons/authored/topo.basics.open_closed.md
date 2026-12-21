@@ -68,3 +68,11 @@ The two structural rules are the ones used constantly:
 | Arbitrary intersection | not necessarily open | closed |
 
 The two "not necessarily" entries come from the same counterexample seen from the two sides: \((-1/n, 1/n)\) are open with non-open intersection, and \([1/n, 1]\) are closed with non-closed union. A topology on an arbitrary set is exactly a choice of which subsets are declared open and satisfies the two open-set rules, together with \(\varnothing\) and \(X\); metric spaces are one way to produce such a choice, and the next concept replaces balls by open sets.
+
+### Common mistake
+
+A common mistake when working with Open and closed sets is to skip the step "Prove (0, 1) is open by choosing r = min(x, 1 - x)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and provides the foundation for Open and closed sets in the plane, Continuity in topological spaces, Compact sets and Connected spaces.

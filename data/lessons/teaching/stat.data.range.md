@@ -64,13 +64,13 @@ Note the severe drop in 2020 is probably explained by under-diagnosing, when peo
 What was the *rate of change* in Oregon invasive cancer diagnoses between 2000 and 2010? The total (net) change in diagnoses over that timespan is
 
 $$
- 19887 - 17458 = 2429 
+ 19887 - 17458 = 2429
 $$
 
 meaning that there were 2429 more invasive cancer incidents in 2010 than in 2000. Since 10 years passed (which you can calculate as $2010-2000$), the rate of change is 2429 diagnoses per 10 years, or
 
 $$
- \frac{2429\,\text{diagnoses}}{10\,\text{year}}=242.9\,\frac{\text{diagnoses}}{\text{year}} 
+ \frac{2429\,\text{diagnoses}}{10\,\text{year}}=242.9\,\frac{\text{diagnoses}}{\text{year}}
 $$
 
 We read that last quantity as "242.9 diagnoses per year". This rate of change means that between the years 2000 and 2010, there were 242.9 more diagnoses *each* year, on average. This is just an average over those ten years---it does not mean that the diagnoses grew by exactly this much each year.
@@ -94,7 +94,7 @@ Rate of Change
 If $\left(x_1,y_1\right)$ and $\left(x_2,y_2\right)$ are two data points from a set of two-variable data, then the *rate of change* between them is
 
 $$
- \frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1} 
+ \frac{\text{change in y}}{\text{change in x}}=\frac{\Delta y}{\Delta x}=\frac{y_2-y_1}{x_2-x_1}
 $$
 
 . The Greek letter delta, $\Delta$, is used to represent "change in" since it is the first letter of the Greek word for "difference".
@@ -127,7 +127,7 @@ However if we step back, there does seem to be an overall upward trend that is c
 The rate of change between those two points is
 
 $$
- \frac{(31-27.7)\,\text{pct. points}}{(2018-2005)\,\text{years}}=\frac{3.4\,\text{pct. points}}{13\,\text{years}}\approx0.2615\,\frac{\text{pct. points}}{\text{year}} 
+ \frac{(31-27.7)\,\text{pct. points}}{(2018-2005)\,\text{years}}=\frac{3.4\,\text{pct. points}}{13\,\text{years}}\approx0.2615\,\frac{\text{pct. points}}{\text{year}}
 $$
 
 So we might say that *on average*, the rate of change expressed by this data is 0.2615 percentage points per year.
@@ -170,3 +170,11 @@ The range depends only on the two extreme order statistics. For \(n\) independen
 E[R]=n(n-1)\int_0^1 r^{n-1}(1-r)\,dr=\frac{n-1}{n+1}.
 \]
 The expectation approaches the full width only as \(n\) grows, so the raw range is a biased estimate of the span and its bias depends on sample size. Its breakdown point is zero, and it is blind to every observation between the extremes, which is exactly the information the standard deviation uses.
+
+### Common mistake
+
+A common mistake when working with Find the range of a data set is to skip the step "Plot yearly top-1% shares from the table" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and provides the foundation for Sample space: list all possible outcomes, Histograms and The midrange.

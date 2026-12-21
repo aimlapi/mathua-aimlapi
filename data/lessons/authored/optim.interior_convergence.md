@@ -2,6 +2,8 @@
 
 Interior-point methods converge in a number of iterations that grows with the logarithm of the accuracy rather than with the problem size.
 
+This lesson develops Convergence of interior-point methods in optimization. It brings together The iteration count, Work per iteration and Polynomial bounds and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The iteration count
 
 Each step reduces the complementarity gap by a constant factor. Reaching a gap from an initial gap takes about the logarithm of the ratio divided by the logarithm of the reduction.
@@ -41,3 +43,11 @@ For self-concordant barriers, a path-following method reaches duality gap \(\eps
 ### Common mistake
 
 Expecting the iteration count to grow with the number of variables. It grows with the logarithm of the accuracy, and a linear program with a million variables still takes tens of iterations.
+
+## Definition
+
+Its size grows with the variables and constraints, so total work is the iteration count times the factorisation.
+
+## Related concepts
+
+This lesson builds on Primal-dual interior-point methods and applies them to Convergence of interior-point methods.

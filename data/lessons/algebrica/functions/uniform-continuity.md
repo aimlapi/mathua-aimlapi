@@ -55,3 +55,11 @@ Two consequences used later: a uniformly continuous function sends Cauchy sequen
 ### Counterexample
 
 Continuity on a non-compact domain does not upgrade to uniform continuity. On $(0,1)$ the function $f(x) = 1/x$ is continuous, yet for $\varepsilon = 1$ no $\delta$ works: take $x = 1/n$ and $y = 1/(n+1)$, whose distance is $\frac{1}{n(n+1)} \to 0$ while $|f(x) - f(y)| = 1$. The same phenomenon appears on $\mathbb{R}$ with $f(x) = x^2$, where $x = n$ and $y = n + 1/n$ differ by $1/n$ and the values differ by $2 + 1/n^2$. In both cases the derivative is unbounded, and Heine–Cantor's theorem does not apply because the domain is not compact.
+
+### Common mistake
+
+A common mistake when working with Uniform continuity is to skip the step "Write forall epsilon exists delta that works for every pair of points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and provides the foundation for Uniform continuity.

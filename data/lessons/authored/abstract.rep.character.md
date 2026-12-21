@@ -43,3 +43,15 @@ Compute the character table entry for the 2-dimensional representation of $S_3$.
 ### Counterexample
 
 Characters need not be real-valued, and a real character does not mean the representation is realisable over $\mathbb{R}$. The 1-dimensional character $g \mapsto \omega$ for $\omega = e^{2\pi i/3}$ has complex values, while the 2-dimensional irreducible of $C_3$ has real character but is not definable over $\mathbb{R}$ in some groups. The Frobenius–Schur indicator distinguishes the cases, and the character alone does not.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Characters of group representations is to skip the step "State the relation behind characters of group representations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and provides the foundation for Induced representations, Permutation characters, Orthogonality relations and Fourier analysis on finite groups.

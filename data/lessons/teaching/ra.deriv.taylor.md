@@ -2,6 +2,8 @@
 
 **Taylor's theorem:** a sufficiently differentiable function equals its Taylor polynomial plus a remainder, so the polynomial approximates the function with a quantified error.
 
+This lesson develops Taylor's theorem in real analysis. It brings together The polynomial and the remainder, Taylor series and its convergence and Worked: a coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The polynomial and the remainder
 
 Taylor's theorem writes a function as its Taylor polynomial of degree n at a point plus a remainder. The polynomial matches the value and the first n derivatives at the point, so it hugs the function there. The remainder measures the error away from the point, and the Lagrange form of the remainder is the next derivative evaluated at some intermediate point, divided by the factorial of n plus one, times the distance raised to n plus one. The theorem is therefore an exact identity, not merely an expansion.
@@ -41,3 +43,11 @@ Approximate $e^{0.1}$ with the second-order Taylor polynomial at 0 and bound the
 ### Counterexample
 
 Smoothness does not give convergence of the Taylor series. The function $f(x) = e^{-1/x^2}$ for $x \ne 0$ and $f(0) = 0$ has every derivative equal to 0 at the origin, so its Taylor series is identically zero, yet $f(x) > 0$ for $x \ne 0$. The remainder formula holds for each $n$ with some $c_n$, but those points do not cooperate as $n \to \infty$, so the series converges to the wrong function.
+
+### Common mistake
+
+A common mistake when working with Taylor's theorem is to skip the step "Match the derivatives at the point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and applies them to Taylor's theorem.

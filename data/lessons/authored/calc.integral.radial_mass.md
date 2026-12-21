@@ -1,5 +1,7 @@
 # Mass from a radial density
 
+This lesson develops Mass from a radial density in calc2. It brings together Density on a disk, The radial integral and A constant density and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Density on a disk
 
 When density depends only on distance from the centre, a thin ring of radius \(r\) and width \(dr\) carries mass \(\rho(r) \cdot 2\pi r\,dr\). The ring's area is what makes the extra factor \(r\) appear. A disk of radius 2 cut into rings of width 0.1 holds about 20 rings.
@@ -43,3 +45,15 @@ and the second term is negligible compared with the first as $dr\to0$. The mass 
 $$\sum_i \rho(r_i^*)\,2\pi r_i^*\,\Delta r_i,$$
 
 which converges to $2\pi\int_0^R r\rho(r)\,dr$. For constant density the integral is $\rho\cdot 2\pi R^2/2=\rho\pi R^2$, the density times the area, and scaling $r$ by a factor scales the mass by the square of that factor.
+
+## Definition
+
+The ring's area is what makes the extra factor \(r\) appear.
+
+### Common mistake
+
+A common mistake when working with Mass from a radial density is to skip the step "Describe a thin ring" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Center of mass by integration and Volume of solids of revolution and applies them to Mass from a radial density.

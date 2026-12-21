@@ -2,6 +2,8 @@
 
 Levy's characterisation says a continuous local martingale with quadratic variation \(t\) is a Brownian motion.
 
+This lesson develops Levy's characterisation in probability theory. It brings together Statement, Why continuity matters and Use and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 If \(M\) is a continuous local martingale started at zero and \([M]_t=t\), then \(M\) is a standard Brownian motion.
@@ -57,3 +59,11 @@ P(M_1\le 2)=P(B_1\le1)=\Phi(1)\approx0.8413 .
 ### Common mistake
 
 The hypothesis \([M]_t=t\) cannot be replaced by \(\mathbb{E}[M_t^2]=t\). That weaker condition holds for many martingales that are not Brownian, for example \(M_t=\int_0^t\sigma_s\,dB_s\) with \(\mathbb{E}[\sigma_s^2]=1\) but random \(\sigma\). Levy needs the pathwise quadratic variation.
+
+## Definition
+
+Levy's characterisation says a continuous local martingale with quadratic variation \(t\) is a Brownian motion.
+
+## Related concepts
+
+This lesson builds on Martingale representation and applies them to Levy's characterisation.

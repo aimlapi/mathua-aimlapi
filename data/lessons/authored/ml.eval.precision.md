@@ -1,5 +1,7 @@
 # Precision
 
+This lesson develops Precision in machine learning. It brings together Of the positives predicted, The cost it measures and Trading against recall and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Of the positives predicted
 
 Precision is the fraction of the cases the model called positive that really are positive:
@@ -43,3 +45,11 @@ The denominator counts all positive predictions, each either correct or not, so 
 ### Common mistake
 
 reporting precision without the threshold; precision is a curve indexed by the operating point, not a single property of the model.
+
+## Definition
+
+Precision is the fraction of the cases the model called positive that really are positive:.
+
+## Related concepts
+
+This lesson builds on Accuracy and provides the foundation for The F1 score.

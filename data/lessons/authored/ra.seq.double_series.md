@@ -2,6 +2,8 @@
 
 A double series sums a rectangular array of terms. It can be summed by rows, by columns or over finite grids.
 
+This lesson develops Double series in real analysis. It brings together Finite rectangular sum, Convergence by rows and Absolute convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Finite rectangular sum
 
 For a finite grid, the double sum is the sum of every entry. If the entries are i plus j, the row sums form an arithmetic progression. The total is the sum of those row sums.
@@ -43,3 +45,15 @@ Evaluate $\sum_{m \ge 0}\sum_{n \ge 0} 2^{-(m+n)}$.
 ### Counterexample
 
 Without absolute convergence the order matters. Take $a_{mn} = 1$ if $m = n$, $-1$ if $m = n+1$, and 0 otherwise. Summing by rows, each row sums to zero, so the row-first iterated sum is 0; summing by columns, the first column is 1 and every other column is 0, so the column-first sum is 1. Neither iterated sum is absolutely convergent, and the two disagree by exactly the mass that escapes along the diagonal boundary.
+
+## Definition
+
+For a finite grid, the double sum is the sum of every entry.
+
+### Common mistake
+
+A common mistake when working with Double series is to skip the step "Write the governing relation for double series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series and partial sums and applies them to Double series.

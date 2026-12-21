@@ -49,3 +49,11 @@ Use exactness to identify a quotient.
 ### Counterexample
 
 A sequence can be exact at every spot except one, and a single failure breaks the conclusions. The sequence $0 \to \mathbb{Z} \xrightarrow{4} \mathbb{Z} \xrightarrow{2} \mathbb{Z}/2 \to 0$ fails exactness in the middle, since the image of multiplication by 4 is $4\mathbb{Z}$ while the kernel of reduction mod 2 is $2\mathbb{Z}$; the cokernel of the first map has order 4 but the kernel of the second has order 2. Partial exactness is not enough for the isomorphism theorems.
+
+### Common mistake
+
+A common mistake when working with Exact sequences is to skip the step "Check kernel of ×2 is 0" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tensor products of modules and provides the foundation for Ext and Tor, Spectral sequences and Chain homotopies.

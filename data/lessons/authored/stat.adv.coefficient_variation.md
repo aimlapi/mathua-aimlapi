@@ -59,3 +59,11 @@ The constant cancels, which is exactly why the ratio is unitless. A change of un
 ### Common mistake
 
 A negative mean makes the ratio negative without any change in spread, so the sign of the coefficient says nothing about variability. The measure is also undefined at a mean of zero, where the ratio blows up even though the data may be perfectly well behaved.
+
+## Definition
+
+A standard deviation of 5 points means something different for a test scored out of 20 and for a salary measured in thousands, so dividing by the mean produces a unitless number that can be compared across measurements.
+
+## Related concepts
+
+This lesson builds on Standard deviation and applies them to Coefficient of variation.

@@ -41,3 +41,11 @@ The argument averages the error over all $2^n$ target functions on $n$ points. F
 ### Common mistake
 
 concluding that learning is impossible; the theorem is about the uniform average over all targets, not about any real task with structure.
+
+## Definition
+
+Any advantage on one problem is paid for on another.
+
+## Related concepts
+
+This lesson builds on The bias-variance tradeoff and applies them to The no free lunch theorem.

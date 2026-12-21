@@ -1,5 +1,7 @@
 # Complex Eigenvalues
 
+This lesson develops Complex eigenvalues in linear algebra. It brings together A rotation has no real eigenvector, Complex conjugate pairs and Trace and determinant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A rotation has no real eigenvector
 
 A rotation in the plane generally has no real eigenvector, because no nonzero vector is mapped to a scalar multiple of itself. Its characteristic equation has a negative discriminant and therefore a conjugate pair of complex eigenvalues.
@@ -55,3 +57,11 @@ $A=\begin{pmatrix}0&-1\\1&0\end{pmatrix}$.
 ### Common mistake
 
 Expecting real eigenvectors for a rotation, or forgetting that a real matrix cannot have a single non-real eigenvalue without its conjugate.
+
+## Definition
+
+A rotation in the plane generally has no real eigenvector, because no nonzero vector is mapped to a scalar multiple of itself.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and Quadratic equations with complex solutions and applies them to Complex eigenvalues.

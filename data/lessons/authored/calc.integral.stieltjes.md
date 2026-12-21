@@ -1,5 +1,7 @@
 # Riemann-Stieltjes integrals
 
+This lesson develops Riemann-Stieltjes integrals in calc2. It brings together Riemann-Stieltjes sums, Step integrators and Summing the jumps and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Riemann-Stieltjes sums
 
 A Riemann-Stieltjes sum replaces the width \(\Delta x\) by an increment \(\Delta\alpha\), so it reads \(\sum f(t_i)(\alpha(x_i) - \alpha(x_{i-1}))\). Taking \(\alpha(x) = x\) returns the ordinary Riemann sum. Taking \(\alpha(x) = 2x\) doubles every sum, so the integral doubles as well.
@@ -35,3 +37,15 @@ For a partition $a=x_0<\dots<x_n=b$ and sample points $t_i\in[x_{i-1},x_i]$, the
 $$\sum_{i=1}^n f(t_i)\big(\alpha(x_i)-\alpha(x_{i-1})\big).$$
 
 If $\alpha$ is continuously differentiable, the mean value theorem gives $\Delta\alpha_i=\alpha'(\xi_i)\Delta x_i$, and the sum becomes a Riemann sum for $f\alpha'$ after an error controlled by the uniform continuity of $\alpha'$. Hence $\int f\,d\alpha=\int f\alpha'\,dx$. If $\alpha$ is a step function, each increment is zero except across a jump, where it equals the jump size, so the integral collapses to a finite sum of $f$ at the jump points weighted by the jumps. Linearity in the integrator follows directly from the sums and lets these cases be combined.
+
+## Definition
+
+If \(\alpha\) jumps by 2 at \(x = 1\) and by 3 at \(x = 2\), then the integral of \(f\) is \(2f(1) + 3f(2)\).
+
+### Common mistake
+
+A common mistake when working with Riemann-Stieltjes integrals is to skip the step "Write a Riemann-Stieltjes sum" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Riemann sums and applies them to Riemann-Stieltjes integrals.

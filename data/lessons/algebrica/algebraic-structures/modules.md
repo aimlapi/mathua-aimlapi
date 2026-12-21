@@ -1,5 +1,6 @@
 # Modules
 
+This lesson develops Modules: definition, examples, and properties in abstract algebra. It brings together Definition, Properties and Algebraic hierarchy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -7,7 +8,7 @@ A module is the algebraic structure obtained by replacing the field of scalars i
 
 Let \(R\) be a ring with unity. A left module over \(R\), or simply a left \(R\)-module, is an abelian group \((M, +)\) equipped with a scalar multiplication \(\cdot : R \times M \to M\) satisfying the following axioms:
 
-- Distributivity over module addition: for all \(r \in R\) and \(\mathbf{u}, \mathbf{v} \in M\), one has \(r \cdot (\mathbf{u} + \mathbf{v}) = r \cdot \mathbf{u} + r \cdot \mathbf{v}\). 
+- Distributivity over module addition: for all \(r \in R\) and \(\mathbf{u}, \mathbf{v} \in M\), one has \(r \cdot (\mathbf{u} + \mathbf{v}) = r \cdot \mathbf{u} + r \cdot \mathbf{v}\).
 - Distributivity over ring addition: for all \(r, s \in R\) and \(\mathbf{v} \in M\), one has \((r + s) \cdot \mathbf{v} = r \cdot \mathbf{v} + s \cdot \mathbf{v}\).
 - Compatibility with ring multiplication: for all \(r, s \in R\) and \(\mathbf{v} \in M\), one has \((rs) \cdot \mathbf{v} = r \cdot (s \cdot \mathbf{v})\).
 - Identity action: for all \(\mathbf{v} \in M\), the multiplicative identity \(1 \in R\) satisfies \(1 \cdot \mathbf{v} = \mathbf{v}\).
@@ -21,8 +22,8 @@ A right module over \(R\) is defined analogously by placing the scalar on the ri
 
 Several elementary consequences follow directly from the axioms. For any \(\mathbf{v} \in M\), multiplication by the additive identity of the ring satisfies \(0 \cdot \mathbf{v} = \mathbf{0}\). To see this, one writes:
 
-\[  
-0 \cdot \mathbf{v} = (0 + 0) \cdot \mathbf{v} = 0 \cdot \mathbf{v} + 0 \cdot \mathbf{v}  
+\[
+0 \cdot \mathbf{v} = (0 + 0) \cdot \mathbf{v} = 0 \cdot \mathbf{v} + 0 \cdot \mathbf{v}
 \]
 
 and then cancels \(0 \cdot \mathbf{v}\) from both sides using the abelian group structure of \((M, +)\). An analogous argument shows that \(r \cdot \mathbf{0} = \mathbf{0}\) for every \(r \in R\), and that \((-r) \cdot \mathbf{v} = -(r \cdot \mathbf{v}) = r \cdot (-\mathbf{v})\) for all \(r \in R\) and \(\mathbf{v} \in M\). In particular, taking \(r = 1\) one obtains \((-1) \cdot \mathbf{v} = -\mathbf{v}\).
@@ -47,8 +48,8 @@ A module sits between rings and vector spaces in this picture. It is constructed
 
 The most fundamental example is the following. Every abelian group \((A, +)\) carries a unique structure of \(\mathbb{Z}\)-module, in which the scalar multiplication of an integer \(n\) by an element \(a \in A\) is defined by repeated addition. For \(n > 0\) one sets:
 
-\[  
-n \cdot a = \underbrace{a + a + \cdots + a}_{n \text{ summands}}  
+\[
+n \cdot a = \underbrace{a + a + \cdots + a}_{n \text{ summands}}
 \]
 
 For \(n < 0\) one sets \(n \cdot a = -((-n) \cdot a)\), and for \(n = 0\) one sets \(0 \cdot a = 0\). The four module axioms reduce in this case to standard properties of integer multiples in an abelian group, so the theory of \(\mathbb{Z}\)-modules and the theory of abelian groups coincide.
@@ -74,8 +75,8 @@ As an example, consider the \(\mathbb{Z}\)-module \(\mathbb{Z}\) and the subset 
 
 A subset \(S \subseteq M\) is called linearly independent over \(R\) if the only finite combination
 
-\[  
-r_1 \mathbf{v}_1 + r_2 \mathbf{v}_2 + \cdots + r_k \mathbf{v}_k = \mathbf{0}  
+\[
+r_1 \mathbf{v}_1 + r_2 \mathbf{v}_2 + \cdots + r_k \mathbf{v}_k = \mathbf{0}
 \]
 
 with \(\mathbf{v}_i \in S\) and \(r_i \in R\) is the trivial one in which every coefficient \(r_i\) is equal to zero. The set \(S\) is said to span \(M\) if every element of \(M\) can be written as a finite \(R\)-linear combination of elements of \(S\). A basis of \(M\) is a linearly independent spanning set.
@@ -91,24 +92,24 @@ Not every module is free. The \(\mathbb{Z}\)-module \(\mathbb{Z}/n\mathbb{Z}\) a
 
 A module homomorphism, also called an \(R\)-linear map, is a function \(\varphi : M \to N\) between two left \(R\)-modules that preserves both the additive structure and the action of the ring. Explicitly, \(\varphi\) is a homomorphism if for all \(\mathbf{u}, \mathbf{v} \in M\) and all \(r \in R\) the following two identities hold:
 
-\[\varphi(\mathbf{u} + \mathbf{v}) = \varphi(\mathbf{u}) + \varphi(\mathbf{v})\]  
+\[\varphi(\mathbf{u} + \mathbf{v}) = \varphi(\mathbf{u}) + \varphi(\mathbf{v})\]
 \[\varphi(r \cdot \mathbf{v}) = r \cdot \varphi(\mathbf{v})\]
 
 These two conditions can be combined into the single requirement that \(\varphi(r\mathbf{u} + s\mathbf{v}) = r \varphi(\mathbf{u}) + s \varphi(\mathbf{v})\) for all \(r, s \in R\) and \(\mathbf{u}, \mathbf{v} \in M\). The kernel and image of a module homomorphism are defined as follows:
 
-\[\ker(\varphi) = \{\mathbf{v} \in M : \varphi(\mathbf{v}) = \mathbf{0}\}\]  
+\[\ker(\varphi) = \{\mathbf{v} \in M : \varphi(\mathbf{v}) = \mathbf{0}\}\]
 \[\mathrm{im}(\varphi) = \{\varphi(\mathbf{v}) : \mathbf{v} \in M\}\]
 
 The kernel is a submodule of \(M\), and the image is a submodule of \(N\). A homomorphism is injective if and only if its kernel reduces to the zero submodule.
 
 A module homomorphism that is bijective is called a module isomorphism, and two modules are isomorphic, written \(M \cong N\), if an isomorphism between them exists. As an illustration of how flexible the notion can be, consider the \(\mathbb{Z}\)-module \(\mathbb{Z}\) and the map \(\varphi : \mathbb{Z} \to \mathbb{Z}\) defined by \(\varphi(a) = 2a\). For any \(a, b \in \mathbb{Z}\) one has:
 
-\[  
-\begin{align}  
-\varphi(a + b) &= 2(a + b) \\\\[6pt]  
-&= 2a + 2b \\\\[6pt]  
-&= \varphi(a) + \varphi(b)  
-\end{align}  
+\[
+\begin{align}
+\varphi(a + b) &= 2(a + b) \\\\[6pt]
+&= 2a + 2b \\\\[6pt]
+&= \varphi(a) + \varphi(b)
+\end{align}
 \]
 
 A direct verification also shows \(\varphi(n \cdot a) = 2na = n \cdot \varphi(a)\) for every \(n \in \mathbb{Z}\), so \(\varphi\) is \(\mathbb{Z}\)-linear. Its kernel is the trivial submodule \(\{0\}\), so \(\varphi\) is injective, and its image is the proper submodule \(2\mathbb{Z}\). The map \(\varphi\) is therefore an isomorphism between \(\mathbb{Z}\) and its proper submodule \(2\mathbb{Z}\), a phenomenon that cannot occur for finite-dimensional vector spaces, where an injective linear map from a space to itself is necessarily surjective.
@@ -140,3 +141,11 @@ Describe $\mathbb{Z}/6\mathbb{Z}$ as a $\mathbb{Z}$-module and its submodules.
 ### Counterexample
 
 Not every abelian group is a module over every ring, and the action matters. The group $\mathbb{Z}/2$ is a $\mathbb{Z}$-module, but it cannot be a $\mathbb{Z}[x]$-module of the form with $x$ acting as 2, since 2 acts as zero and the module structure would force $x$ to act as zero too, collapsing the structure. Module structure is extra data, and a set with an abelian group structure alone does not determine it.
+
+### Common mistake
+
+A common mistake when working with Modules: definition, examples, and properties is to skip the step "Add vectors in the abelian group (M,+)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fields: definition, examples, and properties and provides the foundation for Tensor products of modules, Submodules and quotient modules, Module homomorphisms and Group representations.

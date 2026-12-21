@@ -1,5 +1,7 @@
 # Evaluating a Laplace transform
 
+This lesson develops Evaluating a Laplace transform in differential equations. It brings together The transform of a power, Evaluating at a point and Why the factorial appears and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The transform of a power
 
 The Laplace transform of a power of the variable is a factorial over a power of the transform variable. So the transform of the power turns an exponent into a factorial, and evaluating at a point turns the expression into a number.
@@ -43,3 +45,11 @@ Let $u=1+\cos\theta$ on the unit circle.
 ### Common mistake
 
 Averaging over an area instead of a circle, or keeping the $\cos\theta$ term in the centre value: it integrates to zero.
+
+## Definition
+
+The Laplace transform of a power of the variable is a factorial over a power of the transform variable.
+
+## Related concepts
+
+This lesson builds on Laplace transforms and applies them to Evaluating a Laplace transform.

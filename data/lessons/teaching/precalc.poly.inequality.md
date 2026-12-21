@@ -41,3 +41,7 @@ By the factorisation theorem, $p$ is a nonzero constant times a product of power
 ### Common mistake
 
 Writing the solution outside the roots for a positive leading coefficient. A positive quadratic opens upward, so it is negative between its roots, not outside them.
+
+## Related concepts
+
+This lesson builds on The multiplicity of a zero and provides the foundation for Sign charts for rational functions, Nonlinear inequalities in two variables and Sign charts for functions.

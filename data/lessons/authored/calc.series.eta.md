@@ -1,5 +1,7 @@
 # The Dirichlet eta function
 
+This lesson develops The Dirichlet eta function in calc2. It brings together Alternating the zeta series, Relation to the zeta function and Values at even integers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Alternating the zeta series
 
 The eta function alternates the zeta terms: \(\eta(s) = \sum_{n=1}^{\infty} (-1)^{n-1} n^{-s}\). At \(s = 1\) the series is \(1 - 1/2 + 1/3 - 1/4 + \cdots\), whose first four terms total 0.5833 and whose limit is \(\ln 2 \approx 0.6931\). Alternation makes the series converge at \(s = 1\), where zeta fails.
@@ -41,3 +43,15 @@ so the odd part is \((1-2^{-s})\zeta(s)\). The eta series is the odd part minus 
 \eta(s)=\sum_{\mathrm{odd}}\frac1{n^s}-\sum_{\mathrm{even}}\frac1{n^s}=(1-2^{-s})\zeta(s)-2^{-s}\zeta(s)=(1-2^{1-s})\zeta(s).
 \]
 This proves the identity where both series converge absolutely. The eta series converges for \(\operatorname{Re}s>0\) by the alternating test, and the right side extends meromorphically, so the identity continues to the larger half-plane. At \(s=1\) the factor vanishes like \((1-s)\ln 2\) while \(\zeta\) has a simple pole, and the product tends to \(\ln 2\). At even integers the known zeta values give \(\eta(2)=\pi^2/12\) and \(\eta(4)=7\pi^4/720\).
+
+## Definition
+
+At \(s = 1\) the series is \(1 - 1/2 + 1/3 - 1/4 + \cdots\), whose first four terms total 0.5833 and whose limit is \(\ln 2 \approx 0.6931\).
+
+### Common mistake
+
+A common mistake when working with The Dirichlet eta function is to skip the step "Write the alternating zeta series" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Alternating series and Leibniz criterion and The Riemann zeta function as a series and applies them to The Dirichlet eta function.

@@ -54,3 +54,7 @@ Map $z = 1$, $z = i$ and $z = \infty$ to the sphere and check the inversion.
 ### Common mistake
 
 Placing $\infty$ at the south pole. The projection is from the north pole, so 0 goes to the south pole and $\infty$ to the north; swapping them reverses the orientation of every statement about vanishing and poles at infinity.
+
+## Related concepts
+
+This lesson builds on Polar form of complex numbers and Topological manifolds and provides the foundation for Möbius transformations and Riemann surfaces.

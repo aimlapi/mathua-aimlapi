@@ -69,3 +69,15 @@ The identity counts dimensions, so it cannot see torsion. For
 the free ranks of `H_0 = Z/2` and `H_1 = 0` also sum to `0`, yet `H_0` is not free.
 Over `Z` the statement holds only for ranks of free parts, and an alternating sum
 of ranks can never be used to conclude that homology vanishes.
+
+## Definition
+
+A chain complex is a sequence of abelian groups with boundary maps whose composition is zero.
+
+### Common mistake
+
+A common mistake when working with Chain complexes is to skip the step "Count the boundary maps" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Simplicial homology and provides the foundation for Long exact sequences, The Kunneth formula and The Euler-Poincare formula.

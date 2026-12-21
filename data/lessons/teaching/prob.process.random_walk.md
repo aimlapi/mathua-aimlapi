@@ -2,6 +2,8 @@
 
 **Random walk:** the partial sum $S_n$ of a sequence of independent steps, each plus one with some probability $p$ and minus one otherwise.
 
+This lesson develops Random walks in probability theory. It brings together Steps and partial sums, Worked: variance after several steps and Recurrence and transience and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Steps and partial sums
 
 A random walk accumulates independent increments, so its mean and variance grow linearly in the number of steps. Each step contributes the same mean and the same variance, and independence makes the variances add. This linear accumulation is what distinguishes a walk from a stationary process.
@@ -35,3 +37,7 @@ Subtracting \(n+1\) from the left and \(n\) from the right shows that \(S_{n+1}^
 ### Common mistake
 
 The simple symmetric walk is recurrent in one and two dimensions but transient in three. It is not true that a random walk returns to its starting point in every dimension. The dimension enters through the expected number of returns, which is infinite only up to dimension two.
+
+## Related concepts
+
+This lesson builds on Markov chains and provides the foundation for Brownian motion.

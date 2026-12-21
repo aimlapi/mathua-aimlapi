@@ -2,6 +2,8 @@
 
 The Grundy number is the most colours a greedy colouring can be forced to use.
 
+This lesson develops The Grundy number in graph theory. It brings together Greedy colouring, The definition and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Greedy colouring
 
 A greedy colouring visits the vertices in a fixed order and gives each vertex the smallest colour not used by an earlier neighbour. Different orders can produce different numbers of colours.
@@ -45,3 +47,7 @@ Compute $\Gamma(C_5)$.
 ### Common mistake
 
 Assuming greedy colouring always uses $\chi$ colours; a bad order can waste colours, and the Grundy number measures the worst case.
+
+## Related concepts
+
+This lesson builds on The chromatic polynomial and applies them to The Grundy number.

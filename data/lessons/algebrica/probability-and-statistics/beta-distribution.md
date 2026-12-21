@@ -1,3 +1,5 @@
+This lesson develops Beta distribution in statistics. It brings together Introduction to the beta distribution, The shape of the beta distribution and Key features and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the beta distribution
 
 The **beta distribution** is a continuous probability distribution defined over the open [interval](<../intervals/>) \( (0, 1) \). It depends on two positive numbers, \( \alpha \) and \( \beta \), which determine how the curve bends and how its mass is distributed along the interval. Because it only takes values between 0 and 1, it is often used to describe random quantities that represent proportions, ratios, or probabilities, situations where the outcomes are naturally limited within these bounds. In formal terms, the beta distribution is defined by the following probability density function:
@@ -166,3 +168,11 @@ E[X]=\frac{1}{B(\alpha,\beta)}\int_0^1 x^{\alpha}(1-x)^{\beta-1}dx
 =\frac{\alpha}{\alpha+\beta},
 \]
 using \(\Gamma(\alpha+1)=\alpha\Gamma(\alpha)\). Repeating the argument for \(E[X^2]\) gives \(B(\alpha+2,\beta)/B(\alpha,\beta)=\alpha(\alpha+1)/((\alpha+\beta)(\alpha+\beta+1))\), and subtracting the squared mean produces the variance. The beta family is the natural prior for a proportion because its support is \((0,1)\) and its two parameters can encode any balance of prior successes and failures.
+
+### Common mistake
+
+A common mistake when working with Beta distribution is to skip the step "Confine x to (0,1) for proportions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Gamma distribution and provides the foundation for Conjugate priors.

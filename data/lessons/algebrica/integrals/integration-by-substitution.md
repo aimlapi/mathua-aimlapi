@@ -1,5 +1,6 @@
 # Integration by Substitution
 
+This lesson develops U-substitution in calc2. It brings together How substitution simplifies integration, Recognizing when to use substitution and Substitution patterns and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## How substitution simplifies integration
 
@@ -322,3 +323,15 @@ Integrating both sides over $[a,b]$ and applying the fundamental theorem of calc
 $$\int_a^b f(g(x))g'(x)\,dx=F(g(b))-F(g(a))=\int_{g(a)}^{g(b)}f(u)\,du.$$
 
 The rule is therefore the chain rule read backwards. In practice one sets $u=g(x)$ and $du=g'(x)dx$, changes the limits to $g(a)$ and $g(b)$, and integrates in $u$. The substitution must be one-to-one on the interval, or the interval must be split where $g'$ changes sign, because otherwise different $x$ values are mapped to the same $u$ and the limits no longer describe the same set. For an indefinite integral the answer is rewritten in $x$ using $u=g(x)$.
+
+## Definition
+
+Integration by substitution is a technique used to simplify an integral by introducing a suitable substitution.
+
+### Common mistake
+
+A common mistake when working with U-substitution is to skip the step "Spot u = g(x) hiding inside f" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power rule for integration and Chain rule and provides the foundation for Integration by parts, Trigonometric substitution for integrals, Weierstrass substitution (tangent half-angle) and Integrals of irrational functions.

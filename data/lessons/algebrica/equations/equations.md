@@ -1,5 +1,6 @@
 # Equations
 
+This lesson develops Solve multi-step equations in algebra. It brings together What are equations, Solution to an equation and Equivalent equations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## What are equations
 
@@ -15,10 +16,10 @@ a representation that simplifies their study, highlights their structure, and pr
 
 The solution to an equation is any value of the variables that makes the equality true. Depending on the equation and its structure, the solution set may contain:
 
-+ a unique solution  
-+ multiple solutions  
-+ infinitely many solutions  
-+ no solution at all  
++ a unique solution
++ multiple solutions
++ infinitely many solutions
++ no solution at all
 
 > In some cases, such as with trigonometric equations, the set of solutions can be infinite because the functions involved are periodic.
 
@@ -131,3 +132,11 @@ Solve $3(2x-4)+5=2x+9$.
 ### Common mistake
 
 Distributing the 3 over only the first term inside the parentheses, which drops $-12$.
+
+## Definition
+
+An equation is a mathematical statement asserting that two expressions take the same value, typically written in the form \( F(x) = G(x) \), where one or more variables act as unknowns ranging over some specified set, such as \( \mathbb{R} \) or \( \mathbb{C} \).
+
+## Related concepts
+
+This lesson builds on Solve ax + b = c and Distributive property and provides the foundation for Variables on both sides of an equation, Solve multi-step inequalities, Equations involving absolute value and Rational equations.

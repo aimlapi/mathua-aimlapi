@@ -2,6 +2,8 @@
 
 Crowding distance measures how isolated a point is along a front. Selection uses it to keep the front spread out.
 
+This lesson develops Crowding distance in optimization. It brings together Neighbours, The distance and Boundary points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Neighbours
 
 Sort the front by one objective and look at the points on either side. The gap to the neighbours is the contribution of that objective.
@@ -41,3 +43,11 @@ Crowding distance approximates the perimeter of the cuboid spanned by a point's 
 ### Common mistake
 
 Using raw objective values without normalising. A objective measured in thousands then dominates the distance completely, and the spread collapses onto one axis.
+
+## Definition
+
+Crowding distance measures how isolated a point is along a front.
+
+## Related concepts
+
+This lesson builds on Non-dominated sorting and applies them to Crowding distance.

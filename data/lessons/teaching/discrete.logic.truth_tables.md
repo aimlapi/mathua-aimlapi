@@ -1,5 +1,7 @@
 # Truth Tables
 
+This lesson develops Truth tables in discrete math. It brings together Section 3.1 Propositional Logic, Subsection  Truth Tables and Subsection  Logical Equivalence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 3.1 Propositional Logic
 
 ######  Investigate!
@@ -276,3 +278,11 @@ The truth table lists every assignment of the $n$ variables exactly once, becaus
 ### Common mistake
 
 Stopping the table at the rows where the hypothesis is true, which cannot detect a tautology.
+
+## Definition
+
+Recall that all trolls are either always-truth-telling knights or always-lying knaves.
+
+## Related concepts
+
+This lesson builds on Logical connectives: AND, OR, NOT, IMPLIES and provides the foundation for Quantifiers: universal and existential, Logical equivalence, De Morgan and normal forms, Tautologies, contradictions and contingencies and Boolean functions.

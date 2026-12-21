@@ -45,3 +45,11 @@ Find the local extrema of $f(x)=x^3-3x$.
 ### Common mistake
 
 Calling every place where the graph flattens an extremum. A factor of even multiplicity, such as $(x-2)^2$ in $(x-2)^3$, makes the graph flatten without turning around.
+
+## Definition
+
+A local maximum is a value at least as large as every nearby value, and a local minimum is a value at most as large as every nearby value.
+
+## Related concepts
+
+This lesson builds on Increasing and decreasing intervals and applies them to Local extrema.

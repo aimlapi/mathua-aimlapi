@@ -43,3 +43,11 @@ The fundamental theorem of algebra gives a full factorisation over $\mathbb C$. 
 ### Common mistake
 
 Concluding from irreducibility over $\mathbb R$ that the polynomial has no factorisation at all. It factors; the factors simply have no real roots.
+
+## Definition
+
+A real polynomial of degree n has exactly n linear factors when complex factors are allowed.
+
+## Related concepts
+
+This lesson builds on The conjugate-root theorem and The rational-root theorem and applies them to Factoring over the complex numbers.

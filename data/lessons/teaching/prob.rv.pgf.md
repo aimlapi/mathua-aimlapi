@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Probability generating functions in probability theory. It brings together Encoding a count distribution, Derivatives and moments and Sums of independent counts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Encoding a count distribution
 
 For a nonnegative integer-valued random variable, the probability generating function is
@@ -63,3 +65,11 @@ Let $X$ be Poisson with mean 3. Find its mean and variance from $G(s)=e^{3(s-1)}
 ### Common mistake
 
 reading $G''(1)$ as $E[X^2]$. It is the factorial moment $E[X(X-1)]$; for this Poisson, $E[X^2]$ is 12, not 9.
+
+## Definition
+
+For a nonnegative integer-valued random variable, the probability generating function is.
+
+## Related concepts
+
+This lesson builds on Moment generating functions and The probability mass function and applies them to Probability generating functions.

@@ -2,6 +2,8 @@
 
 Infinite descent proves a statement by assuming a smallest counterexample and constructing a smaller one. The contradiction is with well-ordering, not with the statement directly.
 
+This lesson develops Infinite descent in discrete math. It brings together Well-ordering, The descent step and The contradiction and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Well-ordering
 
 Every nonempty set of positive integers has a least element. Descent uses that least element as the starting point.
@@ -47,3 +49,11 @@ Show that $\sqrt{2}$ is irrational by descent.
 ### Common mistake
 
 Claiming descent without proving the new witness is strictly smaller. "We can repeat this" is only valid when a measure in $\mathbb{N}$ decreases at each step.
+
+## Definition
+
+The contradiction is with well-ordering, not with the statement directly.
+
+## Related concepts
+
+This lesson builds on Proof by cases and applies them to Infinite descent.

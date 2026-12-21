@@ -39,3 +39,11 @@ L-BFGS keeps the last \(m\) displacement-gradient pairs and applies the two-loop
 ### Common mistake
 
 Storing the full inverse Hessian approximation while claiming limited memory. The point of L-BFGS is that only the \(m\) pairs are kept; materialising a dense matrix restores the \(O(n^2)\) cost the method exists to avoid.
+
+## Definition
+
+A quasi-Newton method stores an approximate inverse Hessian, which is a full matrix.
+
+## Related concepts
+
+This lesson builds on The BFGS update and The Wolfe conditions and applies them to Limited-memory quasi-Newton.

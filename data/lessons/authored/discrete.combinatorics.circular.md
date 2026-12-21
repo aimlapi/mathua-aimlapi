@@ -1,5 +1,7 @@
 # Circular arrangements
 
+This lesson develops Circular arrangements in discrete math. It brings together Why rotations are the same, The (n-1)! rule and Reversals and reflections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why rotations are the same
 
 Arranging \(n\) people around a round table counts fewer orders than arranging them in a row, because a rotation of the whole table is not a new seating. The row has \(n!\) orders, and each seating at the table is written by exactly \(n\) of them, one for each person who could be counted as first.
@@ -45,3 +47,11 @@ Seat five people $A,B,C,D,E$ around a table.
 ### Common mistake
 
 Using $n!$ counts every rotation separately: the five rotations of one seating are five of the 120 arrangements. A second error is applying the halving to $n=2$, where the reversal is the identity map and the count stays $(2-1)!=1$.
+
+## Definition
+
+Arranging \(n\) people around a round table counts fewer orders than arranging them in a row, because a rotation of the whole table is not a new seating.
+
+## Related concepts
+
+This lesson builds on Factorials and applies them to Circular arrangements.

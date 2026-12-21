@@ -1,5 +1,6 @@
 # Unit Circle
 
+This lesson develops Unit circle: sine and cosine of standard angles in trigonometry. It brings together Definition, Fundamental trigonometric identity and Angles on the unit circle and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -154,3 +155,11 @@ Find the arc length and sector area for $r = 3$ and $\theta = 2\pi/3$.
 ### Counterexample
 
 Degrees and radians are not interchangeable in these formulas. Using $\theta = 120$ instead of $2\pi/3$ would give arc length 360 and area $540\pi$ for the same sector, absurd sizes. The radian measure is the dimensionless ratio of arc to radius, which is exactly why the formulas carry no conversion factor.
+
+### Common mistake
+
+A common mistake when working with Unit circle: sine and cosine of standard angles is to skip the step "Center radius 1 at origin O" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Radians and degrees conversion and Plot points on the coordinate plane and provides the foundation for Polar form of complex numbers, Argument of a complex number, Exact values for 30°, 45°, 60° and Polar coordinates.

@@ -37,3 +37,11 @@ Both lie above one half, so compare them directly: \(7 \times 5 = 35\) and \(3 \
 ### Common mistake
 
 Twice the numerator is compared with the denominator, not with the numerator. \(\frac{5}{9}\) is above one half because \(10 > 9\), although \(5 < 9\). Comparing numerator with denominator alone would wrongly rank it below one half.
+
+## Definition
+
+One half is a benchmark that makes many comparisons cheap.
+
+## Related concepts
+
+This lesson builds on Benchmark fractions: closer to 0, 1/2, or 1 and applies them to Comparing to one half.

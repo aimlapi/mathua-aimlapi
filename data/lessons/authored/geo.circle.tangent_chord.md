@@ -1,5 +1,7 @@
 # The tangent and a chord
 
+This lesson develops The tangent-chord angle in geometry. It brings together The tangent-chord angle, Half the intercepted arc and The same halving as before and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The tangent-chord angle
 
 An angle formed by a tangent and a chord drawn from the point of contact is half the arc the chord cuts off. An intercepted arc of 100 degrees gives an angle of 50.
@@ -29,3 +31,19 @@ Draw the chord and the diameter from the contact point. The tangent is perpendic
 ## Worked example
 
 A tangent and chord make 65° at the point of contact. Find the inscribed angle in the alternate segment. **Step 1.** It equals the tangent-chord angle. **Step 2.** So 65°. **Step 3.** Angles in the other segment are 115°. **Answer.** 65°. **Check.** 65 + 115 = 180, as supplementary positions on opposite sides require.
+
+## Definition
+
+An angle formed by a tangent and a chord drawn from the point of contact is half the arc the chord cuts off.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The tangent-chord angle is to skip the step "Identify the angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent lines from a point and Inscribed and central angles and applies them to The tangent-chord angle.

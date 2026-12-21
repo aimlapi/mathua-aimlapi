@@ -2,6 +2,8 @@
 
 The exsecant is secant minus one and measures the part of the secant beyond the unit circle.
 
+This lesson develops Exsecant and excosecant in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The exsecant is secant minus one and measures the part of the secant beyond the unit circle. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Compute the exsecant and versine at $\theta = \pi/3$.
 ### Counterexample
 
 These functions were designed for numerical accuracy near zero, and their small-angle behaviour is the point. For $\theta = 0.001$ the secant rounds to 1.0000005 in single precision, losing the information, while the exsecant is about $5\times10^{-7}$ and keeps it. Using them outside their small-angle purpose gains nothing and obscures the geometry.
+
+## Definition
+
+The exsecant is secant minus one and measures the part of the secant beyond the unit circle.
+
+### Common mistake
+
+A common mistake when working with Exsecant and excosecant is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reciprocal trig functions: csc, sec, cot and applies them to Exsecant and excosecant.

@@ -2,6 +2,8 @@
 
 The effective annual rate is the single yearly growth factor that matches a nominal rate compounded several times per year. It makes competing offers comparable.
 
+This lesson develops Effective annual rate in precalculus. It brings together The formula, Continuous limit and Comparison and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The formula
 
 With nominal rate r compounded n times per year, the effective rate is one plus r over n, raised to n, minus one.
@@ -51,3 +53,11 @@ Quoting the nominal rate as the effective one. On 10,000 the difference between 
 ## Theorem (continuous compounding is the limit of frequent compounding)
 
 $P\left(1+\frac{r}{n}\right)^{nt}\to Pe^{rt}$ as $n\to\infty$.
+
+## Definition
+
+The effective annual rate is the single yearly growth factor that matches a nominal rate compounded several times per year.
+
+## Related concepts
+
+This lesson builds on Compound interest and applies them to Effective annual rate.

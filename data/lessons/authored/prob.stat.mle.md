@@ -2,6 +2,8 @@
 
 The maximum likelihood estimator chooses the parameter that makes the observed sample most probable.
 
+This lesson develops Maximum likelihood in probability theory. It brings together Definition, Properties and Computation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The estimator maximises the likelihood, or equivalently the log likelihood, over the parameter space.
@@ -53,3 +55,7 @@ The variance estimate is the average squared deviation from \(\bar x\):
 ### Common mistake
 
 The maximum likelihood estimator is not always unbiased. Here \(\hat\sigma^{2}\) has expectation \(8\cdot(4/5)=6.4\) if the true variance were 8, so it is biased low by a factor \((n-1)/n\). Invariance concerns reparameterisation, not unbiasedness.
+
+## Related concepts
+
+This lesson builds on The Cramer-Rao bound and provides the foundation for Confidence procedures.

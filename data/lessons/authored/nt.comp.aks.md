@@ -2,6 +2,8 @@
 
 The AKS test decides primality in deterministic polynomial time. It replaces random bases with an identity between polynomials.
 
+This lesson develops The AKS primality test in number theory. It brings together The identity, The modulus and The cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The identity
 
 A number n is prime exactly when the polynomial X plus a raised to n is congruent to X to the n plus a modulo n for every a in a bounded range.
@@ -41,3 +43,11 @@ For prime $n$ every binomial coefficient $\binom nk$ with $0<k<n$ is divisible b
 ### Common mistake
 
 Reading AKS as a practical algorithm. Its importance is the polynomial bound; for real inputs Miller-Rabin and ECPP are far faster.
+
+## Definition
+
+A number n is prime exactly when the polynomial X plus a raised to n is congruent to X to the n plus a modulo n for every a in a bounded range.
+
+## Related concepts
+
+This lesson builds on The Miller-Rabin test and applies them to The AKS primality test.

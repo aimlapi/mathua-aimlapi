@@ -105,3 +105,11 @@ If you want to check your solution set to a linear inequality, what exactly are 
 ### Common mistake
 
 The reversal rule applies only to multiplication or division by a negative number, not to addition or subtraction. In −2x + 5 ≤ 11, subtracting 5 keeps the direction, and dividing by −2 reverses it, giving x ≥ −3. Applying the reversal at the wrong step flips the solution set.
+
+## Definition
+
+One difference is that when we multiply or divide by a negative number on both sides of an inequality, the direction of the inequality symbol must switch.
+
+## Related concepts
+
+This lesson builds on Solve one-step inequalities and Solve ax + b = c and provides the foundation for Solve multi-step inequalities, Write and solve inequality word problems and Compound inequalities in one variable.

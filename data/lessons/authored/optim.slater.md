@@ -37,3 +37,11 @@ Slater's condition asks for a point satisfying every inequality strictly and eve
 ### Common mistake
 
 Demanding a strictly feasible point for an equality constraint. That is impossible by definition, and the affine version of the condition exists precisely to avoid the false conclusion that strong duality fails.
+
+## Definition
+
+The condition is about the geometry of the feasible set rather than about the objective.
+
+## Related concepts
+
+This lesson builds on Convex sets, The Lagrange dual function, Strict convexity and uniqueness and Subgradients and provides the foundation for Strong duality.

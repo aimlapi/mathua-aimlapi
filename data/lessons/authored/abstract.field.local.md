@@ -2,6 +2,8 @@
 
 A local field is complete with respect to a discrete valuation and has a finite residue field. Its extensions are described by ramification and residue degree.
 
+This lesson develops Local fields in abstract algebra. It brings together Definition, Ramification and Residue field and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A local field carries a discrete valuation, is complete in that valuation and has a finite residue field.
@@ -45,3 +47,11 @@ Compute $e$ and $f$ for $\mathbb{Q}_p(\sqrt p)/\mathbb{Q}_p$ with $p$ odd.
 ### Counterexample
 
 Unramified extensions have $e = 1$, and the two extremes are genuinely different. For $\mathbb{Q}_p(\zeta_{p-1})/\mathbb{Q}_p$ the extension is unramified with $f = p-1$ and $e = 1$, since the roots of unity of order prime to $p$ lift from the residue field. Neither $e$ nor $f$ alone determines the extension, and the pair $(e,f)$ is the invariant that does.
+
+### Common mistake
+
+A common mistake when working with Local fields is to skip the step "Find the valuation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Valuation rings and applies them to Local fields.

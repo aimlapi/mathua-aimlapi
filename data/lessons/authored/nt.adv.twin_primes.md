@@ -2,6 +2,8 @@
 
 Twin primes are pairs of primes that differ by 2. Their distribution is one of the oldest open problems in number theory.
 
+This lesson develops Twin primes in number theory. It brings together Twin pairs, Searching upward and Testing a candidate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Twin pairs
 
 A twin-prime pair has the form p and p plus 2, with both numbers prime. The first pairs are 3 and 5, 5 and 7, 11 and 13 and 17 and 19. The gap between the primes is always 2.
@@ -41,3 +43,11 @@ Find the twin pairs below 50.
 ### Common mistake
 
 Concluding infinitude from a growing list, or noting that both members are odd (they must be, since one of three consecutive odd numbers is divisible by 3, which is why $(3,5)$ is the only pair involving 3).
+
+## Definition
+
+Twin primes are pairs of primes that differ by 2.
+
+## Related concepts
+
+This lesson builds on Prime gaps and the next prime and applies them to Twin primes.

@@ -2,6 +2,8 @@
 
 An acyclic colouring is proper and every two colour classes induce a forest.
 
+This lesson develops Acyclic coloring in graph theory. It brings together The definition, The bound and Basic values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 A proper colouring is acyclic when the union of any two colour classes is a forest. Equivalently, no cycle uses only two colours.
@@ -45,3 +47,7 @@ Show that $C_5$ needs three colours acyclically.
 ### Common mistake
 
 Believing acyclic colouring only forbids monochromatic cycles, which a proper colouring already excludes.
+
+## Related concepts
+
+This lesson builds on Edge coloring and applies them to Acyclic coloring.

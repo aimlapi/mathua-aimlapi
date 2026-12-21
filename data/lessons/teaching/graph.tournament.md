@@ -35,3 +35,7 @@ For the Hamiltonian path, order vertices by outdegree and check that consecutive
 ### Common mistake
 
 assuming every tournament is strongly connected; the transitive tournament is not.
+
+## Related concepts
+
+This lesson builds on Distance and diameter and applies them to Tournaments.

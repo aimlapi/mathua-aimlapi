@@ -2,6 +2,8 @@
 
 A symmetric polynomial is unchanged by every permutation of its variables. The elementary symmetric polynomials generate all of them.
 
+This lesson develops Symmetric polynomials in abstract algebra. It brings together Elementary symmetric polynomials, Power sums and The fundamental theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Elementary symmetric polynomials
 
 The elementary symmetric polynomial e k is the sum of all products of k distinct variables. For three variables, e2 is ab plus ac plus bc and e3 is abc. These are the coefficients that appear in a monic polynomial with roots the variables.
@@ -41,3 +43,15 @@ Express $x^2 + y^2$ in elementary symmetric functions.
 ### Counterexample
 
 The theorem is for symmetric polynomials, and near-symmetric expressions escape it. The polynomial $x^2y + xy^2 = xy(x+y) = e_1e_2$ is symmetric, but $x^2y + y^2z + z^2x$ is not symmetric: swapping $x$ and $y$ gives a different polynomial. Cyclic symmetry is weaker than full symmetry, and the elementary symmetric functions generate only the fully symmetric ones.
+
+## Definition
+
+A symmetric polynomial is unchanged by every permutation of its variables.
+
+### Common mistake
+
+A common mistake when working with Symmetric polynomials is to skip the step "State the relation for symmetric polynomials" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Polynomial rings and field extensions and applies them to Symmetric polynomials.

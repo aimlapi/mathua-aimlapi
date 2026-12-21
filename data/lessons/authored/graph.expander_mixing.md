@@ -2,6 +2,8 @@
 
 The expander mixing lemma says a small second eigenvalue forces every pair of vertex sets to meet in nearly the expected number of edges.
 
+This lesson develops The expander mixing lemma in graph theory. It brings together The estimate, Consequences and The parameters and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The estimate
 
 For a \(d\)-regular graph with second adjacency eigenvalue \(\lambda\), every two sets \(S,T\) satisfy \(\left|e(S,T)-\frac{d|S||T|}{n}\right|\le\lambda\sqrt{|S||T|}\). The first term is the edge count a random \(d\)-regular graph would give.
@@ -42,3 +44,11 @@ Let $x,y$ be the indicator vectors of $S,T$. Decompose them in the orthonormal e
 ### Common mistake
 
 using $\lambda_2$ instead of the larger of $|\lambda_2|$ and $|\lambda_n|$; a bipartite graph has a large negative eigenvalue and the bound fails without it.
+
+## Definition
+
+The first term is the edge count a random \(d\)-regular graph would give.
+
+## Related concepts
+
+This lesson builds on Algebraic connectivity and applies them to The expander mixing lemma.

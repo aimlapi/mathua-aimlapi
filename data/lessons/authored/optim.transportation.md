@@ -39,3 +39,11 @@ A transportation problem is feasible when total supply equals total demand, and 
 ### Common mistake
 
 Optimising each row independently. The costs couple through the shared demands, and a locally cheap row can force an expensive column elsewhere.
+
+## Definition
+
+Without balancing, the constraints are inconsistent or a destination is left unmet.
+
+## Related concepts
+
+This lesson builds on Linear programming standard form and The simplex pivot and provides the foundation for The integrality gap.

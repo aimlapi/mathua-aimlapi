@@ -27,3 +27,11 @@ The two cases are easy to confuse. The position of the zero matters. Zero in the
 ### Common mistake
 
 Saying \(5 \div 0 = 0\) because the dividend is small. Zero as a divisor is undefined, not zero.
+
+## Definition
+
+The position of a zero decides whether a division is allowed, so the two cases are worth separating before any rule is memorised.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and applies them to Division by zero.

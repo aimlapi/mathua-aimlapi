@@ -1,5 +1,7 @@
 # Descartes' rule of signs
 
+This lesson develops Descartes' rule of signs in precalculus. It brings together Counting sign changes, What the count bounds and Using it with the candidates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting sign changes
 
 Read the coefficients of a polynomial in order of descending degree and count how many times the sign flips. For \(x^3 - 2x^2 - x + 3\) the signs are \(+,-,-,+\), which change twice.
@@ -41,3 +43,11 @@ Order the nonzero roots as $c_1 \le c_2 \le \cdots \le c_k$. Factoring $p$ over 
 ### Common mistake
 
 Counting sign changes in a list that includes the missing terms as zeros, or applying the rule to $p(x)$ a second time instead of to $p(-x)$ when counting negative roots.
+
+## Definition
+
+For \(x^3 - 2x^2 - x + 3\) the signs are \(+,-,-,+\), which change twice.
+
+## Related concepts
+
+This lesson builds on The rational-root theorem and applies them to Descartes' rule of signs.

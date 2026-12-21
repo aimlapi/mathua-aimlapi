@@ -37,3 +37,11 @@ A cut is valid when every integer feasible point satisfies it. Adding valid cuts
 ### Common mistake
 
 Cutting with an inequality that holds only at the current LP optimum. A cut must hold at every integer feasible point, or it deletes the true answer along with the fractional one.
+
+## Definition
+
+A cutting plane is an inequality that every integer feasible point satisfies and that the current fractional relaxation solution violates.
+
+## Related concepts
+
+This lesson builds on Integer programming and provides the foundation for The integrality gap, Benders decomposition and Branch and cut.

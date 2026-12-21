@@ -2,6 +2,8 @@
 
 A Hilbert space is a complete inner-product space. The inner product supplies angles, orthogonality and Parseval's identity.
 
+This lesson develops Hilbert spaces in real analysis. It brings together Inner product, Orthogonality and Finite Parseval and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inner product
 
 The inner product of two vectors is the sum of the products of corresponding components. It is symmetric and linear in each argument. Its square is bounded by the product of the squared norms.
@@ -43,3 +45,15 @@ Recover the inner product on $\mathbb{R}^2$ from its Euclidean norm.
 ### Counterexample
 
 The $\ell^\infty$ norm on $\mathbb{R}^2$ fails the law. Take $x = (1,0)$ and $y = (0,1)$: then $\|x+y\|_\infty = 1$ and $\|x-y\|_\infty = 1$, so the left side is 2, while the right side is $2\cdot1 + 2\cdot1 = 4$. The same computation rules out $\ell^1$, and both spaces are therefore normed but not inner product spaces.
+
+## Definition
+
+A Hilbert space is a complete inner-product space.
+
+### Common mistake
+
+A common mistake when working with Hilbert spaces is to skip the step "Write the governing relation for hilbert spaces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Banach spaces and provides the foundation for The Riesz representation theorem and Orthogonal projection in Hilbert space.

@@ -2,6 +2,8 @@
 
 ![Graph of a quadratic equation](/diagrams/algebrica/quadratic-equations.svg)
 
+This lesson develops Quadratic equations: overview and solving methods in algebra. It brings together Introduction, Resolution methods and Quadratic formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 A quadratic equation is a second-degree polynomial equation
@@ -93,13 +95,13 @@ quadratic formula is preferable.
 
 ## How to solve a quadratic equation
 
-+ Rewrite the equation in standard form: \( ax^2 + bx + c = 0 \).  
-+ Calculate the discriminant: \( \Delta = b^2 - 4ac \).  
-+ Use the quadratic formula:  
++ Rewrite the equation in standard form: \( ax^2 + bx + c = 0 \).
++ Calculate the discriminant: \( \Delta = b^2 - 4ac \).
++ Use the quadratic formula:
    \[
    x = \frac{-b \pm \sqrt{\Delta}}{2a}
-   \]  
-+ Simplify the result.  
+   \]
++ Simplify the result.
 + If \( \Delta \geq 0 \), the solutions are real; if \( \Delta < 0 \), the solutions are complex conjugates.
 
 > The quadratic formula is the universal method, but not always the most efficient. When the equation is incomplete or admits an obvious factorization, the roots can often be obtained more quickly by direct inspection.
@@ -188,3 +190,11 @@ Expand the completed form: $a\left(x+\tfrac{b}{2a}\right)^2=a\left(x^2+\tfrac{b}
 ### Common mistake
 
 halving $b$ but not squaring it, which shifts the vertex and the roots.
+
+## Definition
+
+A quadratic equation is a second-degree polynomial equation in one variable.
+
+## Related concepts
+
+This lesson builds on Solve quadratics by factoring, Completing the square and Quadratic formula and applies them to Quadratic equations: overview and solving methods.

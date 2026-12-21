@@ -2,6 +2,8 @@
 
 The lasso uses an absolute-value penalty instead of a quadratic one. The penalty drives some coefficients exactly to zero.
 
+This lesson develops The lasso in optimization. It brings together The objective, Sparsity and A closed form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The objective
 
 The objective is the squared residual plus a positive multiple of the sum of absolute coefficients. The absolute value is not differentiable at zero, which is where sparsity comes from.
@@ -41,3 +43,11 @@ The subgradient condition is \(\theta-y+\lambda\,\mathrm{sign}(\theta)=0\) for n
 ### Common mistake
 
 Rounding a small coefficient to zero by hand after a ridge fit. The lasso produces exact zeros by construction, and post-hoc rounding changes the solution to a different problem.
+
+## Definition
+
+The objective is the squared residual plus a positive multiple of the sum of absolute coefficients.
+
+## Related concepts
+
+This lesson builds on Regularised least squares and applies them to The lasso.

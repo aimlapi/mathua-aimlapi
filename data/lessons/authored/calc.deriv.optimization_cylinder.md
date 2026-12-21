@@ -2,6 +2,8 @@
 
 A cylinder optimization problem usually fixes the volume or the surface area. The constraint reduces the problem to one variable.
 
+This lesson develops Optimization: cylinder dimensions in calc1. It brings together Cylinder volume, The constraint and The optimal dimensions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cylinder volume
 
 The volume is pi r squared h. Fixing the volume expresses h in terms of r. The surface area or another quantity then becomes a function of r alone.
@@ -53,3 +55,11 @@ The minimum area is \(6\pi r^2\approx 553.6\ \text{cm}^2\).
 ### Common mistake
 
 The formula changes if the cylinder is open at the top: the cap term becomes \(\pi r^2\), and the optimum is different. A second error is to treat \(h\) as independent of \(r\); the volume constraint ties them together, and ignoring it produces a two-variable problem with no interior critical point.
+
+## Definition
+
+The volume is pi r squared h.
+
+## Related concepts
+
+This lesson builds on Optimization problems and applies them to Optimization: cylinder dimensions.

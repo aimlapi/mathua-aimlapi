@@ -2,6 +2,8 @@
 
 The Gudermannian function converts a hyperbolic angle into an ordinary angle by \(gd(u) = 2\arctan(e^{u}) - \pi/2\).
 
+This lesson develops The Gudermannian angle in trigonometry. It brings together Defining the angle, Degrees from a hyperbolic input and The tangent relation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Defining the angle
 
 The definition is equivalent to two others that are easier to use: \(\sin(gd\,u) = \tanh u\) and
@@ -52,3 +54,15 @@ Find the Gudermannian of 1 and verify both relations.
 ### Counterexample
 
 The Gudermannian is not the inverse of the hyperbolic tangent, despite relating them. The map $\operatorname{artanh}$ takes $(-1,1)$ onto $\mathbb{R}$, while $\operatorname{gd}$ takes $\mathbb{R}$ onto a bounded interval; composing them in either order has a domain problem. The relation is $\sin(\operatorname{gd} x) = \tanh x$, an equality of functions, not of inverses.
+
+## Definition
+
+The definition is equivalent to two others that are easier to use: \(\sin(gd\,u) = \tanh u\) and \(\tan(gd\,u) = \sinh u\).
+
+### Common mistake
+
+A common mistake when working with The Gudermannian angle is to skip the step "Write the definition with the exponential" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic tangent and cotangent functions and Arctangent and arccotangent functions and applies them to The Gudermannian angle.

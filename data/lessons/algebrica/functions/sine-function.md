@@ -1,3 +1,5 @@
+This lesson develops Sine function: properties, derivatives, and integrals in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the sine function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The geometric construction of the sine from the unit circle is developed in sine and cosine. Here the sine is treated as a real function of a real variable.
@@ -107,3 +109,15 @@ Solve $\sin x = 0.6$ for $x \in [-\pi/2,\pi/2]$.
 ### Counterexample
 
 Sine is not injective on its whole domain, so the inverse requires a restriction. Both $\pi/6$ and $5\pi/6$ have sine $1/2$, and a naive inverse would have to return both or neither. The principal branch is a choice, and reporting $\arcsin(1/2) = \pi/6$ as the only solution of the equation is incomplete.
+
+## Definition
+
+The geometric construction of the sine from the unit circle is developed in sine and cosine.
+
+### Common mistake
+
+A common mistake when working with Sine function: properties, derivatives, and integrals is to skip the step "Read the period 2pi and amplitude 1 off the wave graph" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine and cosine definitions in right triangles and What is a function: domain and range and provides the foundation for Cosine function: properties, derivatives, and integrals, Tangent function: asymptotes, derivative, and integral, Cosecant function: reciprocal properties and calculus and Arcsine function: inverse properties and calculus.

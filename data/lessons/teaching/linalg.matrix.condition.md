@@ -43,3 +43,7 @@ Take $A=\operatorname{diag}(1,0.001)$ and $b=(1,0)$.
 ### Common mistake
 
 Thinking a large condition number makes an answer wrong. It bounds how much an input error can be amplified; exact data with an ill-conditioned matrix still gives an exact answer, and a well-conditioned matrix with bad data still gives a wrong one.
+
+## Related concepts
+
+This lesson builds on Singular value decomposition and The norm of a vector and provides the foundation for Forward error.

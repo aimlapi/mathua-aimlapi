@@ -45,3 +45,11 @@ $y'=-100(y-\cos t)-\sin t$ at $t=0$, $y_0=1$, $h=0.01$, $\gamma=0.5$.
 ### Common mistake
 
 Reusing an old Jacobian for many steps without checking convergence. Linearly implicit methods tolerate this briefly, but a stale $J$ turns the L-stability into an unstable scheme on genuinely nonlinear problems.
+
+## Definition
+
+The right-hand side at the new time is replaced by its first-order Taylor expansion about the current state.
+
+## Related concepts
+
+This lesson builds on Implicit Euler and stiff equations and Backward differentiation formulas and applies them to Rosenbrock methods.

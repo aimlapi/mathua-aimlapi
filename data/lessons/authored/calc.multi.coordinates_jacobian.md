@@ -1,5 +1,7 @@
 # Volume elements in cylindrical and spherical coordinates
 
+This lesson develops Volume elements in cylindrical and spherical coordinates in calc3. It brings together Cylindrical, Spherical and Choosing coordinates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cylindrical
 
 Cylindrical coordinates replace the plane's polar coordinates and keep the height:
@@ -50,3 +52,11 @@ $$\left(\int_0^{2\pi}d\theta\right)\left(\int_0^{\pi}\sin\varphi\,d\varphi\right
 ### Common mistake
 
 Forgetting the factor $\rho^2\sin\varphi$ and integrating $d\rho\,d\varphi\,d\theta$. That computes the volume of a box in parameter space, not of the ball; the result $\pi$ is wrong by a factor of $4/3$.
+
+## Definition
+
+The factor \(r\) is the same one the polar area element carries, because moving through a small angle traces an arc whose length grows with the radius.
+
+## Related concepts
+
+This lesson builds on The Jacobian of a linear change of variables and provides the foundation for Spherical harmonics in three dimensions.

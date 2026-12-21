@@ -41,3 +41,11 @@ So \(5/6 = 20/24\) and \(3/8 = 9/24\).
 ### Common mistake
 
 The product of the denominators is a common denominator but seldom the least. For 6 and 8 the product 48 doubles every numerator compared with 24. Multiplying is a safe fallback, not the definition.
+
+## Definition
+
+The least common denominator is the smallest number that both denominators divide.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and Add fractions with different denominators and applies them to The least common denominator.

@@ -47,3 +47,7 @@ For fixed $G$ the objective is $\int p_{\text{data}}\log D+p_g\log(1-D)$, maximi
 ### Common mistake
 
 training $D$ to optimality at every step in practice; the gradient to $G$ then vanishes and the generator stops improving.
+
+## Related concepts
+
+This lesson builds on Convolutional neural networks and applies them to Generative adversarial networks.

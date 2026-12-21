@@ -37,3 +37,15 @@ Evaluate 2 + 3 × 0.5².
 ### Common mistake
 
 Multiplications happen before additions, even when the addition appears first. Reading 2 + 3 × 0.5 as (2 + 3) × 0.5 gives 2.5, but the correct value is 3.5 for that expression without the exponent. Work through the hierarchy rather than left to right.
+
+## Definition
+
+The tenths are 6 and 5, so 0.6 is greater.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Compare decimal values and applies them to Ordering decimals.

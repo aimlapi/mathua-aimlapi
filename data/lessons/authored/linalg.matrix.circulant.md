@@ -2,6 +2,8 @@
 
 A circulant matrix has each row equal to a cyclic shift of the first row. Its eigenvalues are discrete Fourier coefficients.
 
+This lesson develops Circulant matrices in linear algebra. It brings together Circulant determinant, Trace and Entries and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Circulant determinant
 
 For a 3x3 circulant with first row a, b and c, the determinant is a cubed plus b cubed plus c cubed minus 3abc. This is the product of the three Fourier eigenvalues. The formula is a compact test of the matrix.
@@ -43,3 +45,11 @@ Take $n=3$ and first row $(1,2,3)$.
 ### Common mistake
 
 Forgetting that circulants are normal but not symmetric, so the eigenvalues are complex in general; and expecting the first row itself to be the eigenvector.
+
+## Definition
+
+Its eigenvalues are discrete Fourier coefficients.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and applies them to Circulant matrices.

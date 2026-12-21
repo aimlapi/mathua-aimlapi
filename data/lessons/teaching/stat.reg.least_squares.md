@@ -69,3 +69,15 @@ $$\begin{pmatrix} 2n & 2\sum x_i \\ 2\sum x_i & 2\sum x_i^2 \end{pmatrix}$$
 has determinant $4nS_{xx} > 0$ and positive diagonal entries, so $Q$ is strictly convex whenever the $x$ values are not all equal.
 
 Dividing the slope formula by the spreads gives $b_1 = r\,s_y/s_x$: the least-squares slope is the correlation rescaled to the units of the two variables. That is why the sign of the slope always matches the sign of the correlation.
+
+## Definition
+
+The least-squares line is the line that makes the sum of squared vertical residuals as small as possible.
+
+### Common mistake
+
+A common mistake when working with The least-squares regression line is to skip the step "Write y-hat = b0 + b1 x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Correlation coefficient and Slope-intercept form y = mx + b and provides the foundation for Residuals and prediction error, Inference for the regression slope, Logistic regression for binary outcomes and Multiple regression.

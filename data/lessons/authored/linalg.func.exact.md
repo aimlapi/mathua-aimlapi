@@ -45,3 +45,11 @@ Let $i:\mathbb R^2\to\mathbb R^4$, $i(x,y)=(x,y,0,0)$, and $\pi:\mathbb R^4\to\m
 ### Common mistake
 
 Writing a sequence that is exact at every space but using maps that fail it at one spot; exactness is a pointwise condition, not a global one.
+
+## Definition
+
+An exact sequence is a chain of linear maps in which the image of each map equals the kernel of the next.
+
+## Related concepts
+
+This lesson builds on Quotient spaces and applies them to Exact sequences of maps.

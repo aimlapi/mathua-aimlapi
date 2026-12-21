@@ -1,3 +1,5 @@
+This lesson develops Chi-square distribution in statistics. It brings together From squared normals to the chi-square distribution, From the gamma to the chi-square distribution and Key features and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From squared normals to the chi-square distribution
 
 The **chi-square distribution** is a continuous probability distribution that arises from analyzing how the sum of squared observations behaves when those observations follow a standard normal distribution. More precisely, when we say that it comes from the sum of squares, we mean the following procedure:
@@ -61,7 +63,7 @@ In practice, the true mean \(\mu\) is unknown and is replaced by the sample mean
 
 ## Understanding chi-square critical values
 
-Once we know that the statistic:  
+Once we know that the statistic:
 \[\chi^{2} = \frac{(n-1)S^{2}}{\sigma^{2}} \] follows a chi-square distribution with \(k = n - 1\) degrees of freedom under normality, the next step is to determine whether the observed value of \(\chi^{2}\) is compatible with a hypothesized population variance. To answer this, we need the critical values of the chi-square distribution, that is, the points \(x\) satisfying:
 
 \[P(\chi^{2}_{k} \le x) = p \]
@@ -79,15 +81,15 @@ An example of a chi-square table is shown below. The rows correspond to the degr
 
 These tables make it possible to locate the critical values required when constructing confidence intervals or performing hypothesis tests for a population variance. The fragment below illustrates the first few degrees of freedom together with commonly used probability levels; the ellipses indicate that both the rows and columns extend further.
 
-\(k\)| \(\chi^2_{.995}\)| \(\chi^2_{.990}\)| \(\chi^2_{.975}\)| \(\chi^2_{.950}\)| \(\chi^2_{.900}\)| …  
----|---|---|---|---|---|---  
-1| 0.000| 0.000| 0.001| 0.004| 0.016| …  
-2| 0.010| 0.020| 0.051| 0.103| 0.211| …  
-3| 0.072| 0.115| 0.216| 0.352| 0.584| …  
-4| 0.207| 0.297| 0.484| 0.711| 1.064| …  
-5| 0.412| 0.554| 0.831| 1.145| 1.610| …  
-…| …| …| …| …| …| …  
-  
+\(k\)| \(\chi^2_{.995}\)| \(\chi^2_{.990}\)| \(\chi^2_{.975}\)| \(\chi^2_{.950}\)| \(\chi^2_{.900}\)| …
+---|---|---|---|---|---|---
+1| 0.000| 0.000| 0.001| 0.004| 0.016| …
+2| 0.010| 0.020| 0.051| 0.103| 0.211| …
+3| 0.072| 0.115| 0.216| 0.352| 0.584| …
+4| 0.207| 0.297| 0.484| 0.711| 1.064| …
+5| 0.412| 0.554| 0.831| 1.145| 1.610| …
+…| …| …| …| …| …| …
+
 ##### Complete versions of chi-square tables are widely available online and in most statistical reference books, providing a full set of critical values for many degrees of freedom and probability levels.
 
 These critical values are essential for constructing confidence intervals for the population variance. If we choose a confidence level of \(1 - \alpha\), the parameter \(\alpha\) represents the total probability excluded from the interval. In a two-tailed setting, this probability is split evenly between the two tails, so that each tail contains \(\alpha/2\). The central region of the chi-square distribution is therefore bounded by the two quantiles
@@ -100,13 +102,13 @@ Here, \(\chi^{2}_{p,\,k}\) denotes the \(p\)-th quantile of the chi-square distr
 
 A manufacturer of industrial pressure sensors reports that the output variability of its devices follows a normal distribution with a standard deviation of \(\sigma = 0.8\) PSI (pounds per square inch). To verify whether the declared variability is plausible, an engineer decides to test four sensors selected at random (thus \(n = 4\)) and records their deviations from the nominal pressure. The measurements, together with the deviations from the sample mean, are summarized in the following table.
 
-Sensor| Measured deviation (PSI)| \(X_i - \bar X\)| \((X_i - \bar X)^2\)  
----|---|---|---  
-1| 0.5| -0.075| 0.0056  
-2| 1.1| 0.525| 0.2756  
-3| -0.2| -0.775| 0.6006  
-4| 0.9| 0.325| 0.1056  
-  
+Sensor| Measured deviation (PSI)| \(X_i - \bar X\)| \((X_i - \bar X)^2\)
+---|---|---|---
+1| 0.5| -0.075| 0.0056
+2| 1.1| 0.525| 0.2756
+3| -0.2| -0.775| 0.6006
+4| 0.9| 0.325| 0.1056
+
 To proceed with the analysis, the sample mean is first computed:
 
 \[\bar X = \frac{0.5 + 1.1 - 0.2 + 0.9}{4} = 0.575 \]
@@ -155,3 +157,11 @@ Let \(Z_1,\dots,Z_k\) be independent standard normal and \(X=\sum Z_i^2\). The d
 g(z)=\frac{1}{\sqrt{2\pi z}}e^{-z/2},\qquad z>0,
 \]
 which is the \(\Gamma(1/2,2)\) density. A sum of independent gamma variables with the same scale adds their shape parameters, so \(X\) is \(\Gamma(k/2,2)\), whose density is the chi-square density above. Reading the mean and variance from the gamma form gives \(k\) and \(2k\). The chi-square distribution is therefore the distribution of a sum of squared errors, which is why it appears in goodness-of-fit statistics, in the sampling distribution of the sample variance and in likelihood-ratio tests.
+
+### Common mistake
+
+A common mistake when working with Chi-square distribution is to skip the step "Square each standard normal Zi into Zi^2" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and provides the foundation for The chi-square goodness-of-fit test.

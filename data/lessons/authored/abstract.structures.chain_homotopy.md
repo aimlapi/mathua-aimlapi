@@ -2,6 +2,8 @@
 
 A chain homotopy witnesses that two chain maps induce the same map on homology. It is the chain-level version of a homotopy.
 
+This lesson develops Chain homotopies in abstract algebra. It brings together Definition, Boundary and Components and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A homotopy \(s\) satisfies \(f-g=\partial s+s\partial\), so the two maps agree after passing to homology.
@@ -45,3 +47,11 @@ Show the identity and a projection are homotopic on a contractible complex.
 ### Counterexample
 
 Chain homotopy is stronger than equal induced maps, so the converse fails. On a complex with $H_n = 0$ all maps induce zero on homology, but not every pair of chain maps is homotopic: the degree maps on a circle scaled by 2 and by 3 induce multiplication by 2 and 3 on $H_1$, which differ; two maps that both killed $H_1$ would still fail to be homotopic if their difference were not a boundary at the chain level. Equal homology action does not produce a homotopy.
+
+### Common mistake
+
+A common mistake when working with Chain homotopies is to skip the step "Write the relation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exact sequences and applies them to Chain homotopies.

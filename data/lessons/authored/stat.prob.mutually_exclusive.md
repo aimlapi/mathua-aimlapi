@@ -59,3 +59,15 @@ so $P(B) \ge P(A \cap B)$, which is already clear. A sharper consequence comes f
 $$P(A) + P(B) - P(A \cap B) \le 1.$$
 
 If the events are disjoint, the intersection term is zero, and the inequality becomes $P(A) + P(B) \le 1$. So a sum of marginal probabilities above one proves that disjointness is impossible. A sum at most one only proves that disjointness is available; the actual events may still overlap.
+
+## Definition
+
+Two events are mutually exclusive when they cannot happen at the same time.
+
+### Common mistake
+
+A common mistake when working with Mutually exclusive events is to skip the step "Define an empty intersection" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compound events: and / or and applies them to Mutually exclusive events.

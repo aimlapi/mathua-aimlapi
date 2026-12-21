@@ -2,6 +2,8 @@
 
 The exponent is the least positive integer killing every element. It is the least common multiple of the element orders.
 
+This lesson develops The exponent of a group in abstract algebra. It brings together Definition, Examples and Dihedral case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The exponent \(e\) satisfies \(g^e=1\) for every \(g\), and divides \(|G|\) by Lagrange's theorem.
@@ -45,3 +47,11 @@ Compute the exponent of $S_3$ and of $D_4$.
 ### Counterexample
 
 The exponent can be a proper divisor of the order, so it does not detect the group size. Every nonidentity element of $C_2 \times C_2$ has order 2, giving exponent 2 for a group of order 4; the same exponent occurs for $C_2$ of order 2. Exponent and order together give more information than either alone, which is why both appear in the classification of groups of small order.
+
+### Common mistake
+
+A common mistake when working with The exponent of a group is to skip the step "Take the lcm" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Order of a group and its elements and applies them to The exponent of a group.

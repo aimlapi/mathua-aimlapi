@@ -90,7 +90,7 @@ Write $\frac{43}{22}$ as a decimal.
 
 #### Solution
 
-Divide 43 by 22.  
+Divide 43 by 22.
 
 Notice that the differences of 120 and 100 repeat, so there is a repeat in the digits of the quotient; 54 will repeat endlessly. The first decimal place in the quotient, 9, is not part of the pattern. So,
 
@@ -300,7 +300,7 @@ If we want the exact circumference or area of a circle, we leave the symbol $\pi
 
 ### Properties of Circles
 
-  
+
 $$
 \begin{array}{l}
 {r\ \text{is the length of the radius.}} \\
@@ -448,3 +448,11 @@ Convert 0.36 to a fraction in lowest terms.
 ### Common mistake
 
 The denominator is the power of ten for the last place, not the number of digits times ten. Writing 0.36 as 36/10 gives 3.6, ten times too large. Count decimal places: one place gives tenths, two gives hundredths, three gives thousandths.
+
+## Definition
+
+The value is unchanged by simplifying, though the unsimplified form shows the place value most clearly.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal by division and Reduce fraction to lowest terms and provides the foundation for Repeating decimals as fractions.

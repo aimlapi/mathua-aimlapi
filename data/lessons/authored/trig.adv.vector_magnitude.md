@@ -1,5 +1,7 @@
 # The magnitude of a vector
 
+This lesson develops Magnitude of a vector in trigonometry. It brings together An arrow with components, The hypotenuse of the components and Why the signs drop out and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A vector as an arrow
 
 A vector such as \(\langle 6, 8 \rangle\) is a displacement: 6 along one axis and 8 along the other,
@@ -52,3 +54,15 @@ Find the unit vector in the direction of $(3, -4)$.
 ### Counterexample
 
 The magnitude is not additive, and summing magnitudes overestimates any resultant. Two unit vectors at right angles have a resultant of length $\sqrt2$, not 2; treating magnitudes as additive would double the answer. The triangle inequality is the correct statement, and it is strict except when the vectors are parallel.
+
+## Definition
+
+A vector such as \(\langle 6, 8 \rangle\) is a displacement: 6 along one axis and 8 along the other, with the order fixed.
+
+### Common mistake
+
+A common mistake when working with Magnitude of a vector is to skip the step "Read the components as displacements along two axes" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Right triangle trigonometry and provides the foundation for Dot product and Scalar projection of a vector.

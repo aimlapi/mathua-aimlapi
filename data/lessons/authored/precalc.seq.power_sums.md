@@ -2,6 +2,8 @@
 
 The sums of the first n integers, squares and cubes have closed formulas. They turn many finite sums into arithmetic.
 
+This lesson develops Sums of powers in precalculus. It brings together Sum of the first n integers, Squares and cubes and Using the formulas and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sum of the first n integers
 
 The sum from one to n of k is n times n plus one divided by two. Pairing the first and last terms explains the formula. The result is always an integer.
@@ -44,3 +46,11 @@ Evaluate $\sum_{k=1}^{4}k$, $\sum_{k=1}^{4}k^2$ and $\sum_{k=1}^{4}k^3$ both way
 ### Common mistake
 
 Using $\sum k^3=\left(\sum k^2\right)^2$ or forgetting the $2n+1$ factor in the square sum. The cube sum squares the *first* power sum, not the second.
+
+## Definition
+
+The sum from one to n of k is n times n plus one divided by two.
+
+## Related concepts
+
+This lesson builds on Summation notation: evaluating sigma expressions and applies them to Sums of powers.

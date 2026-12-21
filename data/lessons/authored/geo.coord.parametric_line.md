@@ -2,6 +2,8 @@
 
 A parametric line starts at a point and moves along a direction. The parameter scales the direction vector.
 
+This lesson develops Parametric equations of a line in geometry. It brings together The form, One parameter and Coordinates and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The form
 
 The line (x,y)=(x0,y0)+t(dx,dy) passes through the base point and has direction (dx,dy).
@@ -31,3 +33,19 @@ Each t gives the point reached by moving t times the direction from P, so all su
 ## Worked example
 
 Give parametric equations for the line through (1,2) with direction (3,−1), and find the point at t = 2. **Step 1.** x = 1 + 3t, y = 2 − t. **Step 2.** At t = 2: x = 7, y = 0. **Step 3.** The point is (7,0). **Answer.** (1+3t, 2−t), giving (7,0). **Check.** The slope from (1,2) to (7,0) is −2/6 = −1/3, matching the direction ratio −1/3.
+
+## Definition
+
+Each coordinate is a separate linear expression in the same parameter t.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Parametric equations of a line is to skip the step "Read the base point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Vectors in the plane and applies them to Parametric equations of a line.

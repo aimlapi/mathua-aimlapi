@@ -2,6 +2,8 @@
 
 A harmonic conjugate v pairs with a harmonic function u to form an analytic function u plus i v.
 
+This lesson develops Harmonic conjugates in complex numbers. It brings together Find the conjugate, Verify the Cauchy-Riemann equations and Check harmonicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Find the conjugate
 
 Integrate the Cauchy-Riemann equations. The x derivative of v equals minus the y derivative of u. The y derivative of v equals the x derivative of u. The two integrations must agree up to a constant.
@@ -41,3 +43,11 @@ Find a harmonic conjugate of $u=x^2-y^2$.
 ### Common mistake
 
 Integration must use both equations, and the constant of integration may depend on the other variable. Taking $v_y=2x$ and writing $v=2xy$ without checking $v_x$ happens to work here but fails in general: for $u=x^2-y^2+2y$ the same first step gives $v=2xy+\phi(x)$, and the second equation forces $\phi'(x)=-2$, so $\phi=-2x+C$ and the true conjugate is $v=2xy-2x+C$; dropping the $x$-dependent term breaks Cauchy-Riemann.
+
+## Definition
+
+A pair that satisfies them is analytic as a complex function.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and mean value and Cauchy-Riemann equations and applies them to Harmonic conjugates.

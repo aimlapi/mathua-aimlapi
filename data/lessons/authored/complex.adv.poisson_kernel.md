@@ -2,6 +2,8 @@
 
 The Poisson kernel solves the Dirichlet problem in the unit disk. It averages boundary values with a harmonic weight.
 
+This lesson develops The Poisson kernel in complex numbers. It brings together Evaluate the kernel, Integrate against a boundary value and Recover the boundary limit and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate the kernel
 
 At the centre the kernel is 1. At radius r and angle zero it is 1 plus r over 1 minus r. The kernel is positive and integrates to 1 over the circle.
@@ -47,3 +49,11 @@ The Fourier coefficient of $\cos t=e^{it}/2+e^{-it}/2$ picks out the $n=1$ term 
 ### Common mistake
 
 Using $P_r$ for the half-plane or the wrong sign in the denominator. The disc kernel is normalised so $\frac{1}{2\pi}\int_0^{2\pi}P_r(\theta-t)\,dt=1$; a formula that does not integrate to 1 cannot reproduce constant boundary data, which is the first check to run.
+
+## Definition
+
+At the centre the kernel is 1.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and mean value and Cauchy integral formula and applies them to The Poisson kernel.

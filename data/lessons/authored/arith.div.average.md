@@ -25,3 +25,11 @@ Four tests score 18, 22, 20 and 24. The total is 84, and \(84 \div 4 = 21\). Che
 ### Common mistake
 
 Adding the values and dividing by the number of values plus one, or dividing by the largest value.
+
+## Definition
+
+An average is a total shared out equally, so division undoes the multiplication that built the total.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and applies them to Finding the mean of four numbers.

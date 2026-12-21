@@ -1,5 +1,7 @@
 # Quadratic equations in a trigonometric function
 
+This lesson develops Quadratic trigonometric equations in trigonometry. It brings together A quadratic in a ratio, Factoring into ratios and Counting the angles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A quadratic in disguise
 
 An equation like \(2\sin^{2}x + \sin x - 1 = 0\) has three terms, one of which is the square of
@@ -53,3 +55,15 @@ Solve $2\sin^2\theta - \sin\theta - 1 = 0$.
 ### Counterexample
 
 Not every root of the quadratic corresponds to an angle, and keeping an out-of-range root invents solutions. The equation $\sin^2\theta + 3\sin\theta + 2 = 0$ factors as $(\sin\theta + 1)(\sin\theta + 2)$, with roots $-1$ and $-2$; the second is impossible, and only $\theta = 3\pi/2$ solves the original. The range check is a necessary step, not a formality.
+
+## Definition
+
+An equation like \(2\sin^{2}x + \sin x - 1 = 0\) has three terms, one of which is the square of another.
+
+### Common mistake
+
+A common mistake when working with Quadratic trigonometric equations is to skip the step "Substitute one trigonometric ratio for the unknown" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic trigonometric equations and provides the foundation for Extraneous solutions in trigonometric equations.

@@ -2,6 +2,8 @@
 
 Out-of-distribution detection flags inputs that do not belong to the training distribution. A score summarises unfamiliarity, and a threshold turns the score into a decision.
 
+This lesson develops Out-of-distribution detection in machine learning. It brings together The score, The threshold and The evaluation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The score
 
 A confidence score, an energy or a distance in feature space can serve. The choice fixes which unfamiliar inputs are detectable.
@@ -41,3 +43,11 @@ The AUROC is the Mann-Whitney statistic, so it is threshold-free and measures th
 ### Common mistake
 
 tuning the threshold on the OOD test set; the reported detection rate is then optimistic and does not transfer.
+
+## Definition
+
+The choice fixes which unfamiliar inputs are detectable.
+
+## Related concepts
+
+This lesson builds on Calibration and reliability diagrams and applies them to Out-of-distribution detection.

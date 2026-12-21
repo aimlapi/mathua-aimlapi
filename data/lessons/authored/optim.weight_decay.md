@@ -39,3 +39,11 @@ Gradient descent on a quadratic penalty is the same as multiplying the weight by
 ### Common mistake
 
 Assuming the two forms are interchangeable in every optimiser. They agree only where the update is a plain scaled gradient.
+
+## Definition
+
+The two readings agree in the simplest case and diverge once the step is adaptive.
+
+## Related concepts
+
+This lesson builds on AdamW and decoupled weight decay and applies them to Weight decay as a constraint.

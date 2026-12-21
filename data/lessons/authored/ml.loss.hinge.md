@@ -1,5 +1,7 @@
 # Hinge loss
 
+This lesson develops Hinge loss in machine learning. It brings together Margin, Loss and Subgradient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Margin
 
 The margin of a classifier is the label times the score. A positive margin means the prediction is on the correct side. A margin of at least one is required for zero hinge loss.
@@ -41,3 +43,11 @@ The function is piecewise linear with a kink at $yf=1$: for $yf<1$ the derivativ
 ### Common mistake
 
 using hinge loss and then interpreting the output as a probability; the score is a margin, and converting it to a probability needs a separate calibration step.
+
+## Definition
+
+The margin of a classifier is the label times the score.
+
+## Related concepts
+
+This lesson builds on Support vector machines and margins and applies them to Hinge loss.

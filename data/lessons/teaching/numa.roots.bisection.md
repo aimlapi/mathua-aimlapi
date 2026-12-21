@@ -2,6 +2,8 @@
 
 **Bisection:** repeatedly halve an interval that contains a sign change of the function, keeping the half whose endpoints still bracket a root.
 
+This lesson develops The bisection method in numerical analysis. It brings together Halving a bracket, Worked: counting the steps and Strengths and limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Halving a bracket
 
 If a continuous function has opposite signs at two points, it has a root between them. Evaluating the midpoint decides which half still brackets a root, and the interval is replaced by that half. Each step halves the uncertainty in the location of the root, so the width falls by a factor of two every time.
@@ -36,3 +38,7 @@ Find the root of $x^3-x-2$ in $(1,2)$ to $10^{-2}$.
 ### Common mistake
 
 Stopping when the interval is small but reporting the endpoint rather than the midpoint, which doubles the error.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and provides the foundation for Fixed-point iteration, The method of false position and Bracketing versus open methods.

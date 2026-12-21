@@ -41,3 +41,15 @@ Apply the principle to the functionals $\varphi_n(f) = n\int_0^{1/n} f(t)\,dt$ o
 ### Counterexample
 
 Completeness of the domain is essential. On the space of finitely supported sequences with the sup norm, which is incomplete, let $\varphi_n(x) = n x_n$. For each fixed $x$ only finitely many coordinates are nonzero, so $|\varphi_n(x)|$ is eventually zero and the family is pointwise bounded, yet $\|\varphi_n\| = n$ is unbounded. The missing limits are what allow the norms to escape.
+
+## Definition
+
+The hypothesis is pointwise, and the conclusion is uniform over the whole space.
+
+### Common mistake
+
+A common mistake when working with The uniform boundedness principle is to skip the step "Fix a point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Banach spaces and applies them to The uniform boundedness principle.

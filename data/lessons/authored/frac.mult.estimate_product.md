@@ -22,3 +22,11 @@ Multiplying does not always enlarge. When both factors lie between 0 and 1 the p
 is smaller than either one: \(\frac{7}{8} \times \frac{5}{6} = \frac{35}{48}\), about
 0.729, which is below both \(\frac{7}{8}\) and \(\frac{5}{6}\). An estimate near 1.7
 comes from adding the factors instead of multiplying them.
+
+## Definition
+
+Because both factors lie between 0 and 1 in many cases, the product is smaller than either one.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Estimating a product of fractions.

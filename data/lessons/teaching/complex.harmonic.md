@@ -57,3 +57,7 @@ Take $f(z)=z^3$, so $u=x^3-3xy^2$ and $v=3x^2y-y^3$.
 ### Common mistake
 
 A harmonic function of two variables is not automatically the real part of an analytic function on a domain that is not simply connected. On the punctured plane $u=\log|z|$ is harmonic, since $u_{xx}+u_{yy}=0$ away from the origin, but no single-valued analytic $f$ on $\mathbb{C}\setminus\{0\}$ has $\operatorname{Re}f=\log|z|$; the required imaginary part would be $\arg z$, which cannot be defined continuously around the hole.
+
+## Related concepts
+
+This lesson builds on Analytic functions and provides the foundation for The maximum modulus principle, Harmonic conjugates, The Poisson kernel and Jensen's formula.

@@ -1,3 +1,5 @@
+This lesson develops Cotangent function: asymptotes, derivative, and integral in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the cotangent function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 > The geometric construction of the cotangent from the unit circle is developed in tangent and cotangent. Here, the cotangent is treated as a real function of a real variable.
@@ -86,3 +88,15 @@ Evaluate $\cot(3\pi/4)$ and verify it is negative.
 ### Counterexample
 
 Cotangent is not the reciprocal of cosine, and the confusion changes values. At $\pi/4$ the cotangent is 1 while $\sec(\pi/4) = \sqrt2$; the reciprocal of the cosine is the secant, and the reciprocal of the tangent is the cotangent. The naming is not a guide to the definition.
+
+## Definition
+
+Its graph is a periodic curve with period $\pi$ and has vertical asymptotes where the sine of $x$ vanishes, at $x = k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is all of $\mathbb{R}.$.
+
+### Common mistake
+
+A common mistake when working with Cotangent function: asymptotes, derivative, and integral is to skip the step "Write cot(x) as cos(x)/sin(x) and read off period pi" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent function: asymptotes, derivative, and integral and applies them to Cotangent function: asymptotes, derivative, and integral.

@@ -45,3 +45,7 @@ Descent lemma: $f(x-\eta g)\le f(x)-\eta\|g\|^2+\frac{L\eta^2}{2}\|g\|^2=f(x)-\e
 ### Common mistake
 
 using a step size above $2/L$; the iterates then oscillate with growing amplitude even for a convex quadratic.
+
+## Related concepts
+
+This lesson builds on Derivative as slope of tangent line and Dot product of two vectors and provides the foundation for Backpropagation in neural networks, Regularization (L2 weight decay), Momentum and Adam optimization and Stochastic gradient descent.

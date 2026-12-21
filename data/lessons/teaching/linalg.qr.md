@@ -49,3 +49,7 @@ Factor $A=\begin{pmatrix}1&1\\1&0\end{pmatrix}$.
 ### Common mistake
 
 Using the unnormalised remainders as columns of $Q$; without normalisation $Q^{\mathsf T}Q\neq I$ and the triangle form is lost.
+
+## Related concepts
+
+This lesson builds on LU decomposition, Inner products and orthogonality, The Gram-Schmidt process and Householder reflections and provides the foundation for Singular value decomposition, Least squares by QR and The QR algorithm.

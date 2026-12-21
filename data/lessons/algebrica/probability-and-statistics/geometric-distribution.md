@@ -1,3 +1,5 @@
+This lesson develops Geometric distribution in statistics. It brings together Introduction to the geometric distribution, Key features and Deriving the geometric distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the geometric distribution
 
 The **geometric distribution** describes the number of independent trials required to observe the first success in a repeated experiment. The setting involves a sequence of identical [Bernoulli trials](<../bernoulli-distribution/>), each with the same probability of success, so the distribution models a waiting time rather than a fixed number of successes. Unlike distributions based on sampling without replacement, for example the [hypergeometric distribution](<../hypergeometric-distribution/>) where the probability of success changes after each draw, the geometric distribution assumes that the success probability remains constant across all trials.
@@ -128,3 +130,7 @@ In continuous time, this role is played by the exponential distribution, where e
 Even though one distribution is discrete and the other continuous, they share a distinctive structural property: memorylessness. For the geometric distribution, \[P(X > m + n \mid X > m) = P(X > n) \] and the exponential distribution satisfies the corresponding identity, \[P(T > s + t \mid T > s) = P(T > t) \]
 
 This property shows that the probability of waiting additional time does not depend on how long one has already waited. Among standard distributions, the geometric is the only discrete law with this feature, and the exponential is the only continuous one.
+
+### Common mistake
+
+A common mistake when working with Geometric distribution is to skip the step "Count k-1 failures before the first success" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.

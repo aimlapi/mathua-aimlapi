@@ -1,5 +1,7 @@
 # Area in polar coordinates
 
+This lesson develops Area in polar coordinates in calc3. It brings together Half the square of the radius, Why the half and Sweeping a region and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Half the square of the radius
 
 The area swept by a polar curve between two angles is
@@ -54,3 +56,11 @@ $$\int_0^{2\pi}1\,d\theta=2\pi,\qquad \int_0^{2\pi}2\cos\theta\,d\theta=0,\qquad
 ### Common mistake
 
 Integrating $r$ instead of $r^2$. The differential element is a thin triangle of area $\tfrac12r^2d\theta$; using $r\,d\theta$ gives the arc-length element instead and produces a length, not an area.
+
+## Definition
+
+The area swept by a polar curve between two angles is.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and Polar coordinates: conversion between polar and rectangular and applies them to Area in polar coordinates.

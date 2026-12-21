@@ -1,5 +1,7 @@
 # Fundamental Theorem of Arithmetic
 
+This lesson develops Fundamental theorem of arithmetic in number theory. It brings together Prime Factorisation, Uniqueness and Counting Factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Prime Factorisation
 
 The fundamental theorem of arithmetic says that every integer greater than one factors into primes, and the factorisation is unique apart from the order of the factors. This turns the primes into the multiplicative building blocks of the integers. A proof uses the Euclidean algorithm and the fact that a prime dividing a product must divide one of its factors.
@@ -35,3 +37,11 @@ Existence by strong induction: if $n$ is prime it is its own product; otherwise 
 ### Common mistake
 
 Stopping at a composite factor, such as writing $360 = 36\cdot 10$ as if it were a prime factorization, which breaks both uniqueness and any divisor count read from it.
+
+## Definition
+
+The fundamental theorem of arithmetic says that every integer greater than one factors into primes, and the factorisation is unique apart from the order of the factors.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and Euclidean algorithm for GCD and provides the foundation for The abc conjecture.

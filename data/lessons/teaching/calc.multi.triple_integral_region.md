@@ -1,5 +1,7 @@
 # Triple Integrals over General Regions
 
+This lesson develops Triple integrals over general regions in calc3. It brings together Describing a General Region, Setting Up the Integral and Evaluating and Checking and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Describing a General Region
 
 A general three-dimensional region is usually described by inequalities rather than a single box. A common example is the tetrahedron cut from the first octant by a plane such as \(x/a+y/b+z/c=1\). The outer integral runs over the range of one variable, and the inner limits are functions of the variables that remain. Writing the region as a set of inequalities is the step that turns a picture into an iterated integral.
@@ -48,3 +50,11 @@ $$\iiint_E z\,dV=\iint_D\frac{(1-x-y)^2}{2}\,dA=\int_0^1\frac{(1-x)^3}{6}\,dx=\f
 ### Common mistake
 
 Using $0\le z\le1$ and then restricting $x+y\le1$ separately. The upper limit of $z$ depends on $(x,y)$; a constant limit describes a cylinder, not the tetrahedron.
+
+## Definition
+
+A general three-dimensional region is usually described by inequalities rather than a single box.
+
+## Related concepts
+
+This lesson builds on Triple integrals over a box and Double integrals over a general region and provides the foundation for Moments and centers of mass in three dimensions.

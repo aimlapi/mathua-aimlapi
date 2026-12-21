@@ -80,3 +80,11 @@ The degrees of freedom are \(n-1\) because \(S^2\) is computed around \(\bar{X}\
 ### Common mistake
 
 The interval is not a prediction interval for a future observation. A prediction interval must add the observation's own variance, so it is wider by a factor that grows as the sample shrinks.
+
+## Definition
+
+When the population standard deviation is unknown, a confidence interval for a mean uses the sample standard deviation and a t critical value.
+
+## Related concepts
+
+This lesson builds on Student's t-distribution and Confidence intervals and applies them to Confidence interval for a mean with t.

@@ -2,6 +2,8 @@
 
 Without differentiability the KKT gradient condition becomes an inclusion. Zero must lie in the sum of the objective subdifferential and the constraint normals.
 
+This lesson develops KKT conditions without smoothness in optimization. It brings together Subdifferential sum, Inclusion test and Multiplier sign and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Subdifferentials in KKT
 
 Each nonsmooth term contributes a set rather than a vector. The stationarity condition asks whether the sets can combine to contain zero.
@@ -47,3 +49,11 @@ where \(N_C(x) = \{v : v^\top(z - x) \le 0 \ \forall z \in C\}\). The condition 
 ### Common mistake
 
 Requiring a single subgradient to vanish. On a kink the subdifferential is an interval or a set, and any member plus a normal direction may sum to zero; testing one arbitrarily chosen subgradient declares a correct optimum non-optimal.
+
+## Definition
+
+A single choice from each set is enough to witness it.
+
+## Related concepts
+
+This lesson builds on Nonsmooth optimality and Karush-Kuhn-Tucker conditions and applies them to KKT conditions without smoothness.

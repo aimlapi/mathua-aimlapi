@@ -45,3 +45,11 @@ Now $\lambda$ is periodic and its lift can be pushed through the exponential: th
 ### Common mistake
 
 Believing Picard forbids omitting any value, so that a non-constant entire function must be surjective. $e^{z}$ is the standard counterexample to that stronger claim: one exception is allowed, and it is attained.
+
+## Definition
+
+The omitted value is called the exceptional value.
+
+## Related concepts
+
+This lesson builds on Liouville's theorem and The maximum modulus principle and applies them to Picard's theorem.

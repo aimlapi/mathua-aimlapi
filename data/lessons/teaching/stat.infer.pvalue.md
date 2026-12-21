@@ -39,3 +39,11 @@ for an upper-tailed test, with the inequality reversed for a lower tail and both
 ### Common mistake
 
 The p-value is not the probability that the null is true, and \(1-p\) is not the probability that the alternative is true. It is a tail probability computed under the null, and it says nothing about effect size or about the prior plausibility of the hypothesis.
+
+## Definition
+
+It measures compatibility with the null; it is not the probability that the null is true.
+
+## Related concepts
+
+This lesson builds on The one-sample z statistic and Standard normal distribution and Z-table and provides the foundation for Type I and II errors and power, Permutation tests and Multiple comparisons and false discovery rate.

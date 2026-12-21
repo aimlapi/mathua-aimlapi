@@ -1,5 +1,7 @@
 # Linear Programming in Two Variables
 
+This lesson develops Linear programming in two variables in algebra. It brings together Feasible Regions, Corner Points and Optimising and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Feasible Regions
 
 A linear programming problem asks for the largest or smallest value of a linear objective subject to linear inequalities. Each inequality describes a half-plane, and the solution set of the whole system is their intersection, called the feasible region. Drawing the boundary lines and testing one point per region is enough to shade the correct side. The feasible region is usually a polygon, and it may be unbounded, which matters when the objective has no maximum.
@@ -37,3 +39,11 @@ Maximise $z=3x+2y$ subject to $x+y\le4$, $x\ge0$, $y\ge0$.
 ### Common mistake
 
 Testing only the intercepts of one constraint, or searching the interior, which never improves on the vertices for a linear objective.
+
+## Definition
+
+Each inequality describes a half-plane, and the solution set of the whole system is their intersection, called the feasible region.
+
+## Related concepts
+
+This lesson builds on Systems of inequalities and Systems of equations: elimination method and provides the foundation for Linear programming standard form.

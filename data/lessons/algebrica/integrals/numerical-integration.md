@@ -1,3 +1,5 @@
+This lesson develops Numerical integration in calc2. It brings together Integrals without elementary antiderivatives, General principle of a quadrature formula and The rectangle and midpoint rules and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Integrals without elementary antiderivatives
 
 1.The [Fundamental Theorem of Calculus](<../fundamental-theorem-of-calculus/>) gives a way for evaluating a [definite integral](<../definite-integrals/>). If an antiderivative exists, the value of the integral becomes the difference between the interval endpoints. However, many integrands do not have a primitive expressible by elementary [functions](<../functions>) and method such as [substitution](<../integration-by-substitution/>), [integration by parts](<../integration-by-parts/>), and [Weierstrass substitution](<../the-weierstrass-substitution/>) often cannot yield a closed form.
@@ -11,7 +13,7 @@ $$\int_0^1 e^{-x^2}\\\\\,dx$$
 4.The numerical evaluation of such integrals follows a different conceptual route. Instead of looking for an exact symbolic expression, one builds an approximation whose accuracy can be controlled and improved as needed. The branch of analysis that studies these procedures is called numerical integration, the latter term being a remembrance of the geometric origin of the integral as the area of a planar region.
 
 > 5.
-> 
+>
 > Numerical methods become indispensable when the analytical route is unavailable or prohibitively expensive but when a primitive exists and is reasonably accessible, the exact evaluation through the Fundamental Theorem of Calculus remains the method of choice.
 
 ## General principle of a quadrature formula
@@ -37,7 +39,7 @@ $$ F_1 = \int_a^b f(x)\\\\\,dx \approx \sum_{k=0}^{n} w_k\\\\\,f(x_k) $$
 11.**Definition 1.** A quadrature rule is said to have degree of exactness $m$ if it integrates exactly every polynomial of degree at most $m$.
 
 > 12.
-> 
+>
 > This notion provides a useful theoretical measure of the precision of a method, and it is the starting point for the construction of more refined formulas such as the Gauss quadrature rules.
 
 ## The rectangle and midpoint rules
@@ -61,7 +63,7 @@ $$ \left| \int_a^b f(x)\\\\\,dx - h\sum_{k=1}^{n} f(\bar{x}_k) \right| \le \frac
 17.The error therefore decreases as $h^2$ and halving $h$ reduces the bound by a factor of 4. This is already a clear improvement over the left and right rectangle rules, whose error scales linearly with $h$ and which therefore converge much more slowly to the exact value of the integral.
 
 > 18.
-> 
+>
 > The midpoint rule integrates exactly every polynomial of degree at most one. The geometric reason is that the area of a rectangle whose base coincides with the subinterval and whose height equals the value of an affine function at the midpoint is exactly the integral of the affine function over the subinterval. This degree of exactness is the source of the second-order convergence.
 
 ## The trapezoidal rule
@@ -85,7 +87,7 @@ $$ \left| \int_a^b f(x)\\\\\,dx - \frac{h}{2}\Bigl[f(a) + f(b) + 2 \sum_{k=1}^{n
 23.The decay is again of order $h^2$, and the asymptotic behaviour coincides with that of the midpoint rule. The constant appearing in the trapezoidal bound is, however, twice as large as that for the midpoint rule, so the two methods are comparable in convergence order, but the midpoint rule is slightly more accurate in the leading constant.
 
 > 24.
-> 
+>
 > The trapezoidal and midpoint rules share the same degree of exactness, namely one. The reason why the trapezoidal formula carries a larger error constant lies in the fact that it samples the integrand only at the endpoints of each subinterval, where the error of polynomial interpolation tends to be larger, while the midpoint rule samples at the centre, where this error is naturally smaller. This observation already suggests that not all sampling strategies are equally efficient, an idea that lies at the heart of the Gauss quadrature rules.
 
 ## Simpson's rule
@@ -105,23 +107,23 @@ $$ \left| \int_a^b f(x)\\\\\,dx - S_n \right| \le \frac{(b-a)\\\,h^4}{180} \max_
 28.where $S_n$ stands for the right-hand side of formula $F_4$. The error now decreases as the fourth power of the step size, and halving $h$ reduces the bound by a factor of sixteen. This represents a dramatic improvement over the second-order behaviour of the trapezoidal and midpoint rules, and it explains why Simpson's formula has historically occupied a central role in numerical quadrature.
 
 > 29.
-> 
+>
 > Although Simpson's rule is built by interpolating a [polynomial](<../polynomials>) of degree two, an additional cancellation of symmetric terms in the error expansion makes the rule exact on polynomials of degree three as well. The degree of exactness is therefore three, not two, and the gain of two orders of accuracy with respect to the trapezoidal rule is the manifestation of this fortunate phenomenon.
 
 ## Comparison and order of convergence
 
 30.The three formulas just discussed belong to the family of Newton-Cotes rules of low order, characterised by the use of equally spaced nodes and by the integration of a polynomial interpolant of fixed degree. The order of convergence summarises in a single number the rate at which the error decreases as the number of subdivisions grows. The following table collects the relevant information.
 
-Rule| Degree of exactness| Global error  
----|---|---  
-Midpoint| 1| $O(h^2)$  
-Trapezoidal| 1| $O(h^2)$  
-Simpson| 3| $O(h^4)$  
-  
+Rule| Degree of exactness| Global error
+---|---|---
+Midpoint| 1| $O(h^2)$
+Trapezoidal| 1| $O(h^2)$
+Simpson| 3| $O(h^4)$
+
 31.The qualitative consequence is striking. To divide the error by a factor of one hundred it is sufficient to roughly triple the number of subdivisions when using Simpson's method, while the trapezoidal rule would require multiplying that number by ten. Since the cost of a quadrature method is dominated by the number of evaluations of the integrand, and since each evaluation can be expensive in real applications, the practical advantage of Simpson's rule is considerable.
 
 > 32.
-> 
+>
 > The qualitative difference between second-order and fourth-order convergence is decisive in any setting where high precision is required from a limited budget of function evaluations. This is why Simpson's rule, and the higher-order Newton-Cotes formulas obtained by analogous constructions, occupy a privileged position among elementary quadrature methods.
 
 ## Example 1
@@ -134,14 +136,14 @@ $$ \int_0^1 e^{-x^2}\\\\\,dx $$
 
 35.We choose $n = 4$ subintervals of equal width $h = 1/4$. The nodes of the partition and the corresponding values of the integrand are listed in the following table.
 
-k| $x_k$| $f(x_k) = e^{-x_k^2}$  
----|---|---  
-0| 0.00| 1.000000  
-1| 0.25| 0.939413  
-2| 0.50| 0.778801  
-3| 0.75| 0.569783  
-4| 1.00| 0.367879  
-  
+k| $x_k$| $f(x_k) = e^{-x_k^2}$
+---|---|---
+0| 0.00| 1.000000
+1| 0.25| 0.939413
+2| 0.50| 0.778801
+3| 0.75| 0.569783
+4| 1.00| 0.367879
+
 36.Applying the composite trapezoidal formula $(3)$, the endpoint values contribute with weight one and the three interior values contribute with weight two. A direct substitution gives:
 
 $$ \begin{align} T_4 &= \frac{0.25}{2} \, \Bigl[1.000000 + 0.367879 + 2(0.939413 + 0.778801 + 0.569783)\Bigr] \\\\\\\\[0pt] &= 0.125 \, (1.367879 + 4.575994) \\\\\\\\[3pt] &= 0.742984 \end{align} $$
@@ -199,3 +201,15 @@ For Simpson's rule, interpolate $f$ by the quadratic through three equally space
 $$\int_{x_0}^{x_2}f\approx\frac{h}{3}\big(f_0+4f_1+f_2\big).$$
 
 Summing over $n/2$ double panels with $n$ even produces the composite rule. The error of each rule comes from integrating the interpolation error: the linear interpolant has error $f''(\xi)(x-x_0)(x-x_0-h)/2$, whose integral is $-h^3f''/12$, and the quadratic interpolant has error $f'''(\xi)(x-x_0)(x-x_1)(x-x_2)/6$, whose integral over the panel vanishes, leaving the fourth-order term responsible for Simpson's $h^4$ accuracy.
+
+## Definition
+
+2.A typical example is provided by the following integral, which appears in the theory of the [normal distribution](<../normal-distribution>) and whose integrand has no antiderivative within the elementary functions:.
+
+### Common mistake
+
+A common mistake when working with Numerical integration is to skip the step "Flag e^(-x^2) as non-elementary" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Trapezoidal rule for numerical integration and The Euler-Maclaurin formula.

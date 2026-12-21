@@ -52,3 +52,11 @@ Read from left to right. A smaller symbol before a larger one subtracts, and a s
 ### Common mistake
 
 Adding every symbol regardless of position, so XL becomes 60 instead of 40.
+
+## Definition
+
+Add the symbols from left to right, and subtract when a smaller value is written before a larger one.
+
+## Related concepts
+
+This lesson builds on Tens and units place value and applies them to Roman numerals.

@@ -2,6 +2,8 @@
 
 A stationary iteration converges linearly when its error shrinks by a fixed factor per step. The factor is the spectral radius of the iteration matrix.
 
+This lesson develops Convergence rates in linear algebra. It brings together Rate, Digits and Acceleration and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rate
 
 After k steps the error is bounded by the spectral radius to the power k times the initial error. The logarithm of the reciprocal gives the asymptotic rate.
@@ -43,3 +45,11 @@ Take $\rho=0.5$, $\tau=10^{-6}$, $\|e_0\|=1$.
 ### Common mistake
 
 Reading $\rho$ as the number of correct digits per iteration. The digits gained per step are $-\log_{10}\rho$, so $\rho=0.5$ gives about 0.3 digits.
+
+## Definition
+
+The factor is the spectral radius of the iteration matrix.
+
+## Related concepts
+
+This lesson builds on Jacobi splitting and provides the foundation for Krylov subspaces.

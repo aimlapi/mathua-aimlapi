@@ -2,6 +2,8 @@
 
 Completion passes to inverse limits of quotients by powers of an ideal. It adds limits that the ring did not contain.
 
+This lesson develops Completions of rings in abstract algebra. It brings together Definition, Example and Stages and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The \(I\)-adic completion is the inverse limit of the rings \(R/I^n\).
@@ -45,3 +47,11 @@ Compute the $p$-adic completion of $\mathbb{Z}$.
 ### Counterexample
 
 Completing can lose information when the ideal is not separating. Take $R = k[x]/(x^2)$ and $I = (x)$; then $I^2 = (0)$, so every quotient $R/I^n$ is $R$ itself and the completion is $R$, gaining nothing. Worse, for a non-Noetherian ring the completion map can fail to be injective: with $R = k[x_1, x_2, \ldots]/(x_1, x_2^2, x_3^3, \ldots)$ and $I$ the maximal ideal, some nonzero elements lie in every power and are annihilated by completion.
+
+### Common mistake
+
+A common mistake when working with Completions of rings is to skip the step "Take quotients" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Local rings and provides the foundation for The p-adic numbers.

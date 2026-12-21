@@ -37,3 +37,11 @@ Two similar rectangles have widths 4 cm and 6 cm. The smaller has area 12 cm². 
 ### Common mistake
 
 Areas scale with the square of the length factor, not linearly. Multiplying the area by 1.5 gives 18 cm², but the correct value is 27; the missing factor is the second dimension. Square for area, cube for volume.
+
+## Definition
+
+Areas scale by the square of the factor and volumes by its cube, which is why doubling a side quadruples the area.
+
+## Related concepts
+
+This lesson builds on Solve a proportion and applies them to Ratios in similar figures.

@@ -2,6 +2,8 @@
 
 This lesson develops the definition, the main calculation and the interpretation of the idea.
 
+This lesson develops Transformations of random vectors in probability theory. It brings together The Jacobian, Linear changes of variable and Sums and differences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Jacobian
 
 A transformation from one vector of variables to another changes density by the absolute value of the Jacobian determinant. If $u=T(x)$ is one-to-one and differentiable, then
@@ -61,3 +63,11 @@ Let $X$ and $Y$ be independent uniform variables on $(0,1)$ and set $S=X+Y$, $D=
 ### Common mistake
 
 dropping the Jacobian factor or forgetting to transform the support. Dropping $1/2$ would give a marginal density $2s$ that integrates to 2, and keeping the old square support would integrate over points that no pair $(x,y)$ in the unit square can produce.
+
+## Definition
+
+If $u=T(x)$ is one-to-one and differentiable, then.
+
+## Related concepts
+
+This lesson builds on Transformations of random variables and Joint densities and provides the foundation for Gaussian processes.

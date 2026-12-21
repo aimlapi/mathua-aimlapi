@@ -2,6 +2,8 @@
 
 The tangent triple-angle formula writes \(\tan 3x\) in terms of \(t = \tan x\) alone, as \((3t - t^{3})/(1 - 3t^{2})\).
 
+This lesson develops The tangent triple-angle formula in trigonometry. It brings together The triple-angle formula, The reciprocal tangent case and Signs and reductions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The triple-angle formula
 
 The formula comes from adding \(2x\) and \(x\). A good test is an angle whose triple is already
@@ -51,3 +53,15 @@ Compute $\tan 3\theta$ for $\tan\theta = 1/2$.
 ### Counterexample
 
 A zero denominator signals an excluded angle, not an infinite tangent value to be trusted. At $\tan\theta = 1/\sqrt3$ the denominator $1 - 3\tan^2\theta$ vanishes, corresponding to $3\theta = \pi/2$ where the tangent does not exist. Returning a spurious value would place a finite slope where the graph has a vertical asymptote.
+
+## Definition
+
+A good test is an angle whose triple is already known.
+
+### Common mistake
+
+A common mistake when working with The tangent triple-angle formula is to skip the step "Rewrite the triple angle from the tangent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Triple-angle formulas and Tangent definition and ratio identity and applies them to The tangent triple-angle formula.

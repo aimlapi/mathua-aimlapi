@@ -45,3 +45,11 @@ The $l=0$ solution.
 ### Common mistake
 
 Mixing the two radial powers: $r^{l}$ and $r^{-(l+1)}$ are the two independent solutions, and using $r^l$ outside a ball gives a solution that does not decay.
+
+## Definition
+
+On the sphere the eigenfunctions of the Laplace-Beltrami operator are the spherical harmonics.
+
+## Related concepts
+
+This lesson builds on Separation in polar coordinates and Legendre polynomials and applies them to Spherical harmonics.

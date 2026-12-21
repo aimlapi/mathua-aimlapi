@@ -37,3 +37,11 @@ Mix 200 mL of 10% acid with 300 mL of 25% acid. Find the concentration of the mi
 ### Common mistake
 
 Averaging the percentages without weighting by volume is wrong unless the volumes are equal. The simple average of 10% and 25% is 17.5%, but the true value is 19% because the stronger solution is larger. Weight each concentration by its volume before dividing.
+
+## Definition
+
+Mixing solutions requires tracking the solute amount, which is the concentration times the volume.
+
+## Related concepts
+
+This lesson builds on Find X percent of a number and applies them to Percentage concentration of a mixture.

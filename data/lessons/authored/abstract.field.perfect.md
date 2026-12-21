@@ -2,6 +2,8 @@
 
 A field is perfect when every algebraic extension is separable. Finite fields and fields of characteristic zero are perfect.
 
+This lesson develops Perfect fields in abstract algebra. It brings together Definition, Examples and Inseparable degree and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Every irreducible polynomial over a perfect field has distinct roots in a splitting field.
@@ -45,3 +47,11 @@ Check that $\mathbb{F}_p$ is perfect and find the Frobenius.
 ### Counterexample
 
 Not every field of characteristic $p$ is perfect, and the standard example is a function field. In $K = \mathbb{F}_p(t)$ the element $t$ is not a $p$-th power: a $p$-th power of a rational function has numerator and denominator with degrees divisible by $p$, while $t$ has degree 1. The polynomial $x^p - t$ is irreducible but inseparable, since its derivative $px^{p-1}$ vanishes.
+
+### Common mistake
+
+A common mistake when working with Perfect fields is to skip the step "Take an irreducible" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Separable extensions and applies them to Perfect fields.

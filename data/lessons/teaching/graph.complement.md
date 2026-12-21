@@ -41,3 +41,7 @@ The other $n-1-\deg(v)$ vertices are exactly the non-neighbours, and each become
 ### Common mistake
 
 expecting $C_4$ to be self-complementary: its complement is two disjoint edges, not a 4-cycle.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and provides the foundation for Graph automorphisms, Cographs and Split graphs.

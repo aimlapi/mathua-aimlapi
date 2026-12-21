@@ -39,3 +39,11 @@ Show $x^3 + x - 1 = 0$ has a root in $(0,1)$.
 ### Counterexample
 
 Continuity is essential. On $[0,1]$ let $f = 0$ for $x < 1/2$ and $f = 1$ for $x \ge 1/2$. Then $f(0) = 0 < 1/2 < 1 = f(1)$ but no point has value $1/2$. The supremum argument fails at the last step because $f$ has no continuity at $c$ to force the value.
+
+### Common mistake
+
+A common mistake when working with The intermediate value theorem is to skip the step "Assume continuity on the closed interval" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and its algebra and applies them to The intermediate value theorem.

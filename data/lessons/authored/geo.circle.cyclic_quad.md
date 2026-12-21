@@ -1,5 +1,7 @@
 # Cyclic quadrilaterals
 
+This lesson develops Cyclic quadrilaterals in geometry. It brings together Opposite angles are supplementary, Why it holds and Special cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Opposite angles are supplementary
 
 A quadrilateral whose four vertices all lie on a circle is cyclic, and its opposite angles add to 180 degrees. That is a strong constraint: once one angle is known, so is the one across the circle.
@@ -29,3 +31,19 @@ If the quadrilateral is cyclic, the two opposite angles subtend the two arcs tha
 ## Worked example
 
 A cyclic quadrilateral has angles 85° and 95° opposite. Verify. **Step 1.** Sum 180°. **Step 2.** The other pair must also sum to 180°. **Step 3.** So the remaining angles are x and 180° − x. **Answer.** Consistent with cyclicity. **Check.** All four sum to 360°, as any quadrilateral's angles do.
+
+## Definition
+
+A quadrilateral whose four vertices all lie on a circle is cyclic, and its opposite angles add to 180 degrees.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Cyclic quadrilaterals is to skip the step "State the property" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Inscribed and central angles and applies them to Cyclic quadrilaterals.

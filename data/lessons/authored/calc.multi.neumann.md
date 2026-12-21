@@ -2,6 +2,8 @@
 
 The Neumann problem prescribes the normal derivative on the boundary. A solution exists only when the boundary flux is compatible with the sources.
 
+This lesson develops The Neumann problem in calc3. It brings together Normal derivative, Compatibility integral and Constant shift and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Normal derivative
 
 The normal derivative is the rate of change across the boundary. On an interval it reduces to the derivative at the endpoints. The sign depends on the chosen outward normal.
@@ -51,3 +53,11 @@ Solve $\Delta u = 0$ in the unit disc with $\partial_\nu u = \cos\theta$ on the 
 ### Common mistake
 
 Data with nonzero mean, such as $\partial_\nu u = 1$, is not solvable: the integral of $g$ is $2\pi \neq 0$, and the divergence theorem forbids any solution. A computation that produces one has made a sign or normalisation error.
+
+## Definition
+
+A solution exists only when the boundary flux is compatible with the sources.
+
+## Related concepts
+
+This lesson builds on The Poisson equation and applies them to The Neumann problem.

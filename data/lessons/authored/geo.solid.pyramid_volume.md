@@ -1,5 +1,7 @@
 # The volume of a pyramid
 
+This lesson develops The volume of a pyramid in geometry. It brings together One third of a prism, Why the third and Cones and other pyramids and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One third of a prism
 
 A pyramid's volume is one third of the prism with the same base and height:
@@ -35,3 +37,15 @@ Three congruent pyramids assemble into a prism with the same base and height, so
 ## Worked example
 
 Find the volume of a square pyramid with base side 6 and height 9. **Step 1.** Base area 36. **Step 2.** V = ⅓·36·9 = 108. **Step 3.** The prism would be 324. **Answer.** 108 cubic units. **Check.** Three such pyramids fill the 6 by 6 by 9 prism, whose volume is 324.
+
+## Definition
+
+A pyramid's volume is one third of the prism with the same base and height:.
+
+### Common mistake
+
+A common mistake when working with The volume of a pyramid is to skip the step "State the volume formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Volume of rectangular prism and provides the foundation for Cones, Euler formula for polyhedra and Regular tetrahedra.

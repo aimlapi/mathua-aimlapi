@@ -47,3 +47,11 @@ Take $\Omega = [0,1]^2$, $u = x$, $v = x^2$, and verify the first identity numer
 ### Common mistake
 
 The normal is outward at every piece of the boundary. Using an inward normal on one side flips that side's sign and destroys the equality, which is the usual source of a missing minus sign.
+
+## Definition
+
+Green's identities are integration-by-parts formulas for the Laplacian.
+
+## Related concepts
+
+This lesson builds on Green's theorem and The divergence theorem and applies them to Green's identities.

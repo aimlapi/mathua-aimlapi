@@ -37,3 +37,11 @@ Convert the mixed number: \(2\frac{1}{2} = \frac{5}{2}\). Then multiply by the r
 ### Common mistake
 
 Do not invert the mixed number itself. \(2\frac{1}{2} \div \frac{3}{4}\) is not \(2\frac{2}{1} \times \frac{3}{4}\). Convert to \(5/2\) first, then invert only the divisor.
+
+## Definition
+
+Doing either step out of order is the usual source of a wrong answer.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and Convert mixed number to improper fraction and provides the foundation for Dividing a mixed number by a whole number.

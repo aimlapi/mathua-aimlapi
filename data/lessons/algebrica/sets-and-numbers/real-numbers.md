@@ -141,3 +141,11 @@ Classify −7, 0.4 and √2.
 ### Common mistake
 
 Every integer is rational, because it can be written over 1. Calling −7 irrational or saying the rationals exclude negatives confuses the integers with something narrower. A rational is any ratio of two integers with nonzero denominator.
+
+## Definition
+
+The real numbers combine the rationals, which are ratios of integers, with the irrationals, which cannot be so written.
+
+## Related concepts
+
+This lesson builds on Compare decimal values and provides the foundation for Types of numbers, Graph an inequality on a number line, Graphs of proportional relationships and Reading graphs of relationships.

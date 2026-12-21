@@ -33,3 +33,7 @@ The cost of a search is the depth of the target plus one. If keys arrive in rand
 ### Common mistake
 
 The average-case bound assumes random insertion order, not random search keys. A tree built from sorted input and then queried randomly is still a chain, and the balancing rotations of an AVL or red-black tree are what remove the dependence on insertion order.
+
+## Related concepts
+
+This lesson builds on Binary search and ordered-search invariants and Trees and spanning trees and provides the foundation for Balanced search trees.

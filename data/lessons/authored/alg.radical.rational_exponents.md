@@ -61,3 +61,11 @@ Evaluate $8^{2/3}$ and $16^{-3/4}$.
 ### Common mistake
 
 Reading $8^{2/3}$ as $\sqrt[3]{8^2}$ is correct, but $8^{2/3}=8^{2}/8^{3}$ is not: the exponent is a single fraction, not a subtraction.
+
+## Definition
+
+The denominator of the exponent is the root, and the numerator is the power, so \(a^{m/n}\) means the \(n\)-th root of \(a\), raised to the \(m\)-th power.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and Square roots of perfect squares and provides the foundation for Simplifying radical expressions, Operations with radicals and Equations with rational exponents.

@@ -2,6 +2,8 @@
 
 A weak solution satisfies the equation after multiplication by a test function and integration by parts.
 
+This lesson develops Weak solutions of elliptic problems in calc3. It brings together The weak formulation, Existence by Lax-Milgram and A one-dimensional example and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The weak formulation
 
 For \(-\Delta u=f\) with zero boundary values the weak form asks that the integral of \(\nabla u\cdot\nabla v\) equals the integral of \(fv\), for every test \(v\) vanishing on the boundary.
@@ -61,3 +63,11 @@ solutions agree.
 Requiring two classical derivatives in the definition. The whole point is that $f$ may only be
 $L^2$, so $u$ need not be $C^2$; the identity with test functions replaces pointwise
 differentiation.
+
+## Definition
+
+The derivatives fall on the test function, so less regularity is needed.
+
+## Related concepts
+
+This lesson builds on Sobolev spaces and The Dirichlet problem and applies them to Weak solutions of elliptic problems.

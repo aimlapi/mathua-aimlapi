@@ -2,6 +2,8 @@
 
 Elliptical distributions have level sets that are ellipses centred at a common point. They share the linear structure of the multivariate normal without requiring Gaussian tails.
 
+This lesson develops Elliptical distributions in probability theory. It brings together Representation, Covariance and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Representation
 
 A random vector is elliptical when it equals a location plus a random scale times a fixed matrix applied to a uniform direction on the sphere.
@@ -75,3 +77,11 @@ Elliptical does not mean Gaussian. The family keeps the linear and affine
 closure of the normal law but allows heavy tails through the radial variable \(R\).
 A multivariate \(t\) distribution is elliptical and has polynomial tails, so
 assuming normal marginals from an elliptical shape understates tail risk.
+
+## Definition
+
+Elliptical distributions have level sets that are ellipses centred at a common point.
+
+## Related concepts
+
+This lesson builds on The multivariate normal and applies them to Elliptical distributions.

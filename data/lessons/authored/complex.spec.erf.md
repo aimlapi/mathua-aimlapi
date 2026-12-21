@@ -2,6 +2,8 @@
 
 The error function is the integral of the Gaussian, with values pinned at zero and infinity.
 
+This lesson develops The error function in complex numbers. It brings together Definition, Special values and Gaussian integral and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 \(\operatorname{erf}(z)=\frac{2}{\sqrt{\pi}}\int_{0}^{z}e^{-t^{2}}dt\).
@@ -47,3 +49,7 @@ Estimate $\operatorname{erf}(1)$ from the series and compare with the known valu
 ### Common mistake
 
 Treating $\operatorname{erf}$ as having a branch cut because it is written as an integral. The integrand $e^{-t^2}$ is entire and has no singularities, so the integral depends only on the endpoints and defines an entire function.
+
+## Related concepts
+
+This lesson builds on Exponential form of complex numbers (Euler's formula) and applies them to The error function.

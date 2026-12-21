@@ -35,3 +35,7 @@ Each operation is a special case of the others in the appropriate sense: contrac
 ### Common mistake
 
 Confusing a minor with a subgraph: contracting edges can create edges that were not present, so a minor need not be a subgraph.
+
+## Related concepts
+
+This lesson builds on Kuratowski's theorem and provides the foundation for Treewidth, The Hadwiger number and Apex graphs.

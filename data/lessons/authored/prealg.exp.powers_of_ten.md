@@ -37,3 +37,11 @@ Evaluate 10⁴, 10⁰ and 10⁻³.
 ### Common mistake
 
 A negative exponent is not a negative value. 10⁻³ = 0.001, not −1000; the sign of the exponent controls the direction of the shift, not the sign of the result. Only a minus on the whole expression makes it negative.
+
+## Definition
+
+Powers of ten are the backbone of place value and scientific notation: 10³ is a thousand, 10⁻² is a hundredth.
+
+## Related concepts
+
+This lesson builds on Evaluate simple exponents and Multiply and divide by powers of ten and applies them to Powers of ten and their exponents.

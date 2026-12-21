@@ -60,3 +60,15 @@ $\Delta$ does not determine the knot. The Kinoshita–Terasaka knot and the Conw
 $\Delta(t) = 1$, exactly like the unknot, yet neither is trivial. Any argument of the form
 "$\Delta = 1$, therefore unknot" is therefore invalid, and $\Delta$ cannot certify knottedness in
 general.
+
+## Definition
+
+The Alexander polynomial is a Laurent polynomial invariant of a knot.
+
+### Common mistake
+
+A common mistake when working with The Alexander polynomial is to skip the step "Read the polynomial degree" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Knot theory basics and provides the foundation for Skein relations.

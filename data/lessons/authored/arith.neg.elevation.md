@@ -27,3 +27,11 @@ A valley floor is at \(-30\) m and a ridge at 12 m. The climb is \(12 - (-30) = 
 ### Common mistake
 
 Subtracting 12 from 30 to get 18 m, which ignores the crossing of sea level.
+
+## Definition
+
+Sea level is the zero reference, so positions below it must be written with a minus sign.
+
+## Related concepts
+
+This lesson builds on Add and subtract negative numbers and applies them to Elevation difference.

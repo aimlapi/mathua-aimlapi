@@ -41,3 +41,15 @@ Substituting and expanding $P(A \cup B)$ gives
 $$P(A \cup B \cup C) = P(A) + P(B) + P(C) - P(A \cap B) - P(A \cap C) - P(B \cap C) + P(A \cap B \cap C).$$
 
 The pattern alternates: add the singles, subtract the pairs, add the triples. Each outcome in exactly $m$ of the events is counted $\binom{m}{1} - \binom{m}{2} + \binom{m}{3} - \cdots = 1$ times, which is why the alternating sum is exact rather than a bound. Dropping the intersection terms leaves the union bound $P(A \cup B) \le P(A) + P(B)$, useful when the overlap is unknown.
+
+## Definition
+
+Its probability is not the sum of the two probabilities unless the events cannot both happen.
+
+### Common mistake
+
+A common mistake when working with The addition rule for probability is to skip the step "List outcomes in either event" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and applies them to The addition rule for probability.

@@ -2,6 +2,8 @@
 
 Spectral methods represent the solution in a global basis of smooth functions. For smooth data the error falls faster than any power of the grid spacing.
 
+This lesson develops Spectral methods in numerical analysis. It brings together Global basis, Convergence and Cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Global basis
 
 Fourier modes suit periodic problems; Chebyshev polynomials suit bounded intervals. The coefficients are computed by a transform.
@@ -41,3 +43,11 @@ The Fourier coefficients of an analytic periodic function decay like $e^{-\delta
 ### Common mistake
 
 applying a spectral method to a discontinuous initial condition; the Gibbs oscillation then limits the accuracy to first order in the jump.
+
+## Definition
+
+The coefficients are computed by a transform.
+
+## Related concepts
+
+This lesson builds on The fast Fourier transform and applies them to Spectral methods.

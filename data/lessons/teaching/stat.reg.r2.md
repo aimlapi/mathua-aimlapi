@@ -43,3 +43,11 @@ $$R^2 = \frac{SSR}{SST} = 1 - \frac{SSE}{SST}.$$
 Because $SSE \ge 0$ and $SSR \le SST$, the ratio lies in $[0,1]$ when an intercept is included and the model is fitted by least squares on the same data. Without an intercept the decomposition fails, and $R^2$ computed from the formula can be negative.
 
 In a simple regression, $SSR = b_1^2S_{xx}$ and $SST = S_{yy}$, so $R^2 = b_1^2S_{xx}/S_{yy} = r^2$. Adding a predictor cannot increase $SSE$, because the larger model contains the smaller one as a special case, so $R^2$ never falls when predictors are added. That monotonicity is why it cannot be used to choose between models of different size without an adjustment.
+
+### Common mistake
+
+A common mistake when working with The coefficient of determination is to skip the step "Write SSE and SST" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Variance and covariance of random variables and Variance and provides the foundation for Information criteria for model selection.

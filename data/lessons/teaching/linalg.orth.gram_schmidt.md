@@ -49,3 +49,11 @@ Orthonormalise $v_1=(1,1,0)$, $v_2=(1,0,1)$.
 ### Common mistake
 
 Subtracting projections onto the original $v_i$ instead of the already-produced $q_i$; the result then fails to be orthogonal. The classical formula is also numerically less stable than the modified version, which subtracts immediately.
+
+## Definition
+
+Each new vector has its projection onto the earlier directions removed, so what remains is perpendicular to all of them.
+
+## Related concepts
+
+This lesson builds on Inner products and orthogonality, Basis and dimension and Projection onto a vector and provides the foundation for QR decomposition.

@@ -41,3 +41,11 @@ Expanding the squared norm of the difference of means gives the three expectatio
 ### Common mistake
 
 using a linear kernel for MMD and concluding two distributions with equal means but different variances are identical.
+
+## Definition
+
+It is zero exactly when the embeddings agree.
+
+## Related concepts
+
+This lesson builds on Reproducing kernel Hilbert spaces and applies them to Maximum mean discrepancy.

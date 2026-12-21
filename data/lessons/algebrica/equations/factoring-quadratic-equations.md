@@ -1,5 +1,6 @@
 # Factoring Quadratic Equations
 
+This lesson develops Solve quadratics by factoring in algebra. It brings together Introduction, Derivation and Solve the factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Introduction
 
@@ -124,3 +125,15 @@ The factorization holds only over \(\mathbb{C}\):
 \[
 x^{2} + 2x + 5 = (x + 1 - 2i)(x + 1 + 2i)
 \]
+
+## Definition
+
+A quadratic equation in standard form is written as:.
+
+### Common mistake
+
+A common mistake when working with Solve quadratics by factoring is to skip the step "Set the equation to zero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Factor trinomials of the form x² + bx + c and provides the foundation for Completing the square, Quadratic equations: overview and solving methods, Incomplete quadratic equations and Solving linear recurrences.

@@ -2,6 +2,8 @@
 
 The floor function is constant between integers and jumps at each integer. Its derivative is zero on every open interval between jumps.
 
+This lesson develops Derivatives of floor and ceiling functions in calc1. It brings together The floor function, Jumps and Derivative on intervals and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The floor function
 
 On an interval between consecutive integers, the floor is constant. The derivative of a constant is zero. At an integer the function jumps and the derivative does not exist.
@@ -43,3 +45,11 @@ Differentiate \(f(x)=x\lfloor x\rfloor\). On \((n,n+1)\) the product rule with t
 ### Common mistake
 
 Saying the floor has derivative 0 everywhere ignores the jumps at integers. It is also wrong to report a finite left derivative at an integer: the left quotient is \(-1/h\), which diverges. The floor is not continuous at integers, so no derivative can exist there.
+
+## Definition
+
+The floor function is constant between integers and jumps at each integer.
+
+## Related concepts
+
+This lesson builds on Derivatives of piecewise functions and Floor and ceiling functions and applies them to Derivatives of floor and ceiling functions.

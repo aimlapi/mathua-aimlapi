@@ -2,6 +2,8 @@
 
 A cycloid is traced by a point on a rolling circle. Its parametric equations combine a linear motion with a rotation.
 
+This lesson develops The cycloid in precalculus. It brings together The cycloid equations, Maximum height and Period and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The cycloid equations
 
 For a circle of radius a rolling along the x-axis, x is a times t minus sine t and y is a times one minus cosine t. The parameter t is the rolling angle. One arch corresponds to t from zero to 2 pi.
@@ -45,3 +47,11 @@ Take $r=1$.
 ### Common mistake
 
 Using the circle's circumference as the arch length ignores the vertical motion; the arch is $8r$, not $2\pi r$.
+
+## Definition
+
+A cycloid is traced by a point on a rolling circle.
+
+## Related concepts
+
+This lesson builds on Parametric equations: converting between parametric and rectangular and applies them to The cycloid.

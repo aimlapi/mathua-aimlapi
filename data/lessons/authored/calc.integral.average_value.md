@@ -1,5 +1,7 @@
 # The average value of a function
 
+This lesson develops The average value of a function in calc3. It brings together Dividing by the width, What average means here and Using it and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dividing by the width
 
 The average value of a continuous function on an interval is its integral divided by the interval's width:
@@ -59,3 +61,11 @@ Dividing by the wrong length, for instance computing $9/1$ or $9/2$, or
 reporting the average as the point where $f$ is largest. A second slip is
 assuming $c$ is always the midpoint: for $f=x^2$ on $[0,3]$ the midpoint
 1.5 gives $2.25\neq3$.
+
+## Definition
+
+The average value of a continuous function on an interval is its integral divided by the interval's width:.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and provides the foundation for Jensen's inequality for integrals.

@@ -37,3 +37,11 @@ The gap is nonnegative for every feasible pair and zero exactly at optimality. F
 ### Common mistake
 
 Using the gap as a stopping test without a primal value. The gap compares two numbers, so a dual-only run has to be paired with a primal candidate before the comparison means anything.
+
+## Definition
+
+The duality gap is the difference between a primal objective value and a dual objective value at a feasible pair.
+
+## Related concepts
+
+This lesson builds on Strong duality and Complementary slackness and provides the foundation for Active-set methods and The saddle-point gap.

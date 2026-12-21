@@ -1,5 +1,7 @@
 # The Invertible Matrix Theorem
 
+This lesson develops The invertible matrix theorem in linear algebra. It brings together Equivalent conditions, Rank and pivots and Determinants and invertibility and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equivalent conditions
 
 The invertible matrix theorem collects many statements that are all true together for a square matrix. Invertibility, a nonzero determinant, full rank, a pivot in every row, and a trivial null space are different ways to describe the same property.
@@ -55,3 +57,11 @@ Invert $A=\begin{pmatrix}2&1\\1&1\end{pmatrix}$.
 ### Common mistake
 
 Concluding invertibility from a nonzero determinant computed with a sign error, or inverting a matrix whose columns are dependent. Check the product $AA^{-1}=I$ as the final test.
+
+## Definition
+
+The invertible matrix theorem collects many statements that are all true together for a square matrix.
+
+## Related concepts
+
+This lesson builds on The inverse of a two-by-two matrix and Rank of a matrix and applies them to The invertible matrix theorem.

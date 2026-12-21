@@ -1,5 +1,7 @@
 # The Jacobian as a change of measure
 
+This lesson develops The Jacobian as a change of measure in calc3. It brings together The determinant of partials, Polar coordinates and Why the factor appears and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The determinant of partials
 
 Changing variables in several variables stretches area and volume, and the local stretch factor is the determinant of the matrix of partial derivatives, written \(\partial(x,y)/\partial(u,v)\).
@@ -48,3 +50,11 @@ Let $T(u,v)=(u^2-v^2,\;2uv)$ and compute the area factor at $(1,1)$.
 ### Common mistake
 
 Using the determinant without its absolute value. A reflection has negative determinant but does not produce negative area.
+
+## Definition
+
+Changing variables in several variables stretches area and volume, and the local stretch factor is the determinant of the matrix of partial derivatives, written \(\partial(x,y)/\partial(u,v)\).
+
+## Related concepts
+
+This lesson builds on Jacobian matrix of a vector function and provides the foundation for The Jacobian of a linear change of variables.

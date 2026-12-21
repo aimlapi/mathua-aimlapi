@@ -1,3 +1,5 @@
+This lesson develops Parabola: equation and graph in algebra. It brings together Conic sections intro, Coefficient geometry and The parabola and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to Conic Sections
 
 When a plane intersects a cone, the shape formed at the intersection, when projected onto the plane, can be a [circumference](<../circumference>), a parabola, an [ellipse](<../ellipse>), or a [hyperbola](<../hyperbola>). These curves are collectively known as conic sections, or simply conics. In more formal terms, a conic is a second-degree plane algebraic curve, defined as the set of points \( (x, y) \in \mathbb{R}^2 \) satisfying a quadratic equation in the variables \( x \) and \( y \):
@@ -202,3 +204,11 @@ Take $y^2=12x$, so $4p=12$ and $p=3$.
 ### Common mistake
 
 Reading $p$ as the whole coefficient: in $y^2=12x$ the focus is $(3,0)$, not $(12,0)$, because the standard form is $4p$.
+
+## Definition
+
+These curves are collectively known as conic sections, or simply conics.
+
+## Related concepts
+
+This lesson builds on Quadratic functions and parabolas and provides the foundation for Classifying a conic from its equation, Focus and directrix of a parabola and Line and conic intersections.

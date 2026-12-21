@@ -1,5 +1,7 @@
 # The least-squares line
 
+This lesson develops The least-squares line in machine learning. It brings together The line through the middle, The formulas and Why squared and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The line through the middle
 
 Fitting a line to data means choosing the slope and intercept that make the vertical distances to the points as small as possible. Squaring those distances and adding them gives a single number to minimise, and the line that minimises it is the least-squares line.
@@ -43,3 +45,11 @@ The objective is a convex quadratic in $w$ with gradient $2X^{\mathsf T}(Xw-y)$,
 ### Common mistake
 
 inverting $X^{\mathsf T}X$ numerically instead of solving the system; the inverse squares the condition number and loses digits.
+
+## Definition
+
+Fitting a line to data means choosing the slope and intercept that make the vertical distances to the points as small as possible.
+
+## Related concepts
+
+This lesson builds on Mean squared error loss and provides the foundation for Prediction from a fitted model, Lasso regression and Polynomial regression.

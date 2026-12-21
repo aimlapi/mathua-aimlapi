@@ -1,3 +1,5 @@
+This lesson develops Bernoulli distribution in statistics. It brings together Introduction to the Bernoulli distribution, Key features and Mean of the Bernoulli distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the Bernoulli distribution
 
 The Bernoulli distribution models the outcome of a single experiment that can result in only two mutually exclusive events: success or failure. Such an experiment is known as a Bernoulli trial. A [discrete random variable](<../discrete-random-variables/>) is said to follow a Bernoulli distribution when it takes the value 1 if the trial results in success and the value 0 if it results in failure. The uncertainty of the experiment is governed entirely by a single parameter \( p \), which represents the probability of success in that trial. A Bernoulli trial must satisfy a few basic conditions:
@@ -60,12 +62,12 @@ The [variance](<../variance-and-covariance-of-a-random-variable/>) of a Bernoull
 
 \[\sigma^{2} = \mathrm{Var}(X) = E(X^{2}) - [E(X)]^{2} \]
 
-For a Bernoulli random variable \( X \), only two outcomes are possible:  
+For a Bernoulli random variable \( X \), only two outcomes are possible:
 \[X = 0 \quad \text{or} \quad X = 1 \] Because squaring does not change these values, we have \( X^{2} = X \). Using this property, we can compute the expectation:
 
 \[E(X^{2}) = 0^{2}(1-p) + 1^{2}p = p \]
 
-We already know that:  
+We already know that:
 \[E(X) = p \] so substituting into the variance formula yields:
 
 \[\mathrm{Var}(X) = p - p^{2} = p(1-p) \]
@@ -111,12 +113,12 @@ describes all possible ways in which \( k \) successes can arise from \( n \) tr
 
 The following table offers a concise side-by-side comparison of the Bernoulli and Binomial distributions. Although the two models are closely related, they differ in scope and interpretation: As noted above, the Bernoulli distribution describes a single success–failure experiment, while the Binomial distribution extends this idea to a fixed number of independent and identical trials.
 
-Feature| Bernoulli| Binomial  
----|---|---  
-Number of trials| 1| \( n \)  
-Parameters| \( p \)| \( n, p \)  
-Support| \( {0,1} \)| \( {0, \dots, n} \)  
-Mean| \( p \)| \( np \)  
+Feature| Bernoulli| Binomial
+---|---|---
+Number of trials| 1| \( n \)
+Parameters| \( p \)| \( n, p \)
+Support| \( {0,1} \)| \( {0, \dots, n} \)
+Mean| \( p \)| \( np \)
 Variance| \( p(1-p) \)| \( np(1-p) \)
 
 ## Worked example
@@ -141,3 +143,11 @@ Because \(X\) takes only 0 and 1, \(X^2=X\) and therefore \(E[X^2]=E[X]=p\). Sub
 \operatorname{Var}(X)=E[X^2]-(E[X])^2=p-p^2=p(1-p).
 \]
 The function \(p(1-p)\) is a downward parabola with maximum \(1/4\) at \(p=1/2\) and zeros at \(p=0\) and \(p=1\). That matches intuition: a fair coin is the least predictable case, while a certain outcome has no spread at all. The Bernoulli variable is the building block of every count in the binomial model, where a sum of \(n\) independent copies has mean \(np\) and variance \(np(1-p)\).
+
+### Common mistake
+
+A common mistake when working with Bernoulli distribution is to skip the step "Restrict X to {0,1} for a single trial" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Discrete random variables and provides the foundation for Binomial distribution and Geometric distribution.

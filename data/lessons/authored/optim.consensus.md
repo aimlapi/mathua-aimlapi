@@ -2,6 +2,8 @@
 
 Consensus optimisation gives each agent a local copy of a shared variable and penalises disagreement.
 
+This lesson develops Consensus optimization in optimization. It brings together Local copies, Averaging and Agreement and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Local copies
 
 Each agent holds its own copy and has its own objective. A consensus constraint forces every copy to equal a common value.
@@ -41,3 +43,11 @@ Consensus optimisation reformulates a sum of local objectives as a shared variab
 ### Common mistake
 
 Reading the averaged iterate as a vote. Consensus is minimising the summed cost, and a vote would weight each agent equally regardless of how much a change costs it.
+
+## Definition
+
+The shared value is the average of the local copies.
+
+## Related concepts
+
+This lesson builds on ADMM and provides the foundation for Consensus ADMM.

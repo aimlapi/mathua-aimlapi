@@ -2,6 +2,8 @@
 
 **Uniform convergence:** a mode of convergence of functions in which one index controls the whole domain at once, so the approximation error is bounded simultaneously everywhere.
 
+This lesson develops Uniform convergence in real analysis. It brings together One index for the whole domain, The sup norm criterion and What uniformity buys and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One index for the whole domain
 
 A sequence of functions converges uniformly on a set when, for every positive epsilon, there is an index beyond which every function in the sequence is within epsilon of the limit at every point of the set at once. The one index serves the whole domain, which is what the word uniform names. Pointwise convergence allows the index to depend on the point as well as on epsilon, and the two notions can differ: the sequence of powers of the input converges to zero at every point strictly inside the unit interval, yet not uniformly there, because the index needed near one grows without bound.
@@ -39,3 +41,11 @@ Integrate the uniform limit $\sum_{n\ge1}\frac{\sin(nx)}{n^2}$ term by term over
 ### Counterexample
 
 Pointwise convergence does not permit the interchange. On $[0,1]$ let $f_n$ be the triangle of height $n$ and base $2/n$ centred at $1/n$. Then $f_n \to 0$ pointwise but $\int f_n = 1$ for every $n$, so the limit of the integrals is 1 while the integral of the limit is 0. The convergence is not uniform because the peaks grow without bound.
+
+### Common mistake
+
+A common mistake when working with Uniform convergence is to skip the step "Bound the whole sup of the error" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform continuity and provides the foundation for Interchange of limits, The Weierstrass M-test, The Arzela-Ascoli theorem and The Weierstrass approximation theorem.

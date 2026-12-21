@@ -39,3 +39,11 @@ Check that $f(x) = 3x + 1$ is continuous by the preimage criterion on an interva
 ### Counterexample
 
 Pointwise continuity does not make preimages of open sets open for a map of the *whole* space in one direction only; the criterion fails when continuity is not assumed everywhere at once. Consider the step function $f = 0$ on $(-\infty, 0)$ and $f = 1$ on $[0, \infty)$, and the open set $(0.5, 1.5)$. Its preimage is $[0, \infty)$, which is not open, and $f$ is indeed discontinuous at 0, so the theorem correctly detects the failure rather than merely permitting it.
+
+### Common mistake
+
+A common mistake when working with Continuity in metric spaces is to skip the step "Compare the two metrics point by point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and its algebra and applies them to Continuity in metric spaces.

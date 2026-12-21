@@ -71,3 +71,15 @@ Exactness is not preserved by an arbitrary functor. Apply `(-) tensor Z/2` to
 `0 -> Z/2 --(times 2, i.e. zero)--> Z/2 -> Z/2 -> 0`, which is not exact at the
 left: the image of the first map is not its kernel. The repair is the Tor term, and
 the failure is precisely the statement that `Z/2` is not flat.
+
+## Definition
+
+Long exact sequences are the main computational tool that relates the homology of a space to that of a pair.
+
+### Common mistake
+
+A common mistake when working with Long exact sequences is to skip the step "Add the outer ranks" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain complexes and provides the foundation for The snake lemma and The five lemma.

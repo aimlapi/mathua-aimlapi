@@ -2,6 +2,8 @@
 
 **The binomial distribution** counts successes in a fixed number of independent trials with the same success probability.
 
+This lesson develops The binomial distribution in probability theory. It brings together Bernoulli trials, The binomial probability formula and Mean and variance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Bernoulli trials
 
 A Bernoulli trial has two outcomes, usually called success and failure. Repeat the trial $n$ times, independently, with success probability $p$ on every trial. The random variable $X$ records the total number of successes. Its possible values are the integers from 0 to $n$.
@@ -51,3 +53,11 @@ A fair coin is tossed 10 times. Find $P(X=7)$ and the mean.
 ### Common mistake
 
 omitting the binomial coefficient, which counts the arrangements and is what makes the distribution sum to one.
+
+## Definition
+
+A Bernoulli trial has two outcomes, usually called success and failure.
+
+## Related concepts
+
+This lesson builds on The probability mass function and Binomial distribution and provides the foundation for Occupancy problems.

@@ -1,3 +1,5 @@
+This lesson develops Estimate limits numerically in calc1. It brings together 2.2 The Limit of a Function, Intuitive Definition of a Limit and Definition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 2.2 The Limit of a Function
 
 ### Learning Objectives
@@ -52,7 +54,7 @@ We can estimate limits by constructing tables of functional values and by lookin
 
 #### Evaluating a Limit Using a Table of Functional Values
 
-1.  To evaluate $\underset{x\rightarrow a}{\text{lim}}f(x),$ we begin by completing a table of functional values. We should choose two sets of *x*-values, one set of values approaching *a* and less than *a*, and another set of values approaching *a* and greater than *a*. Table 2.1 demonstrates what your tables might look like.  
+1.  To evaluate $\underset{x\rightarrow a}{\text{lim}}f(x),$ we begin by completing a table of functional values. We should choose two sets of *x*-values, one set of values approaching *a* and less than *a*, and another set of values approaching *a* and greater than *a*. Table 2.1 demonstrates what your tables might look like.
     | *x* | $f(x)$ |  | *x* | $f(x)$ |
     |----|----|----|----|----|
     | $a - 0.1$ | $f\left( {a - 0.1} \right)$ |  | $a + 0.1$ | $f\left( {a + 0.1} \right)$ |
@@ -159,12 +161,12 @@ Looking at a table of functional values or looking at the graph of a function pr
 
 Let *a* be a real number and *c* be a constant.
 
-1.  
+1.
     ``` math
     \underset{x\rightarrow a}{\text{lim}}x = a
     ```
     (2.4)
-2.  
+2.
     ``` math
     \underset{x\rightarrow a}{\text{lim}}c = c
     ```
@@ -341,12 +343,12 @@ We define three types of **infinite limits**.
 
 *Infinite limits from the left:* Let $f(x)$ be a function defined at all values in an open interval of the form $\left( {b,a} \right).$
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is positive infinity and we write  
+1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is positive infinity and we write
     ``` math
     \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.8)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is negative infinity and we write  
+2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x < \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the left is negative infinity and we write
     ``` math
     \underset{x\rightarrow a^{-}}{\text{lim}}f(x) = \text{−}\infty.
     ```
@@ -354,12 +356,12 @@ We define three types of **infinite limits**.
 
 *Infinite limits from the right*: Let $f(x)$ be a function defined at all values in an open interval of the form $\left( {a,c} \right).$
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is positive infinity and we write  
+1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is positive infinity and we write
     ``` math
     \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.10)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is negative infinity and we write  
+2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x > \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* from the right is negative infinity and we write
     ``` math
     \underset{x\rightarrow a^{+}}{\text{lim}}f(x) = \text{−}\infty.
     ```
@@ -367,12 +369,12 @@ We define three types of **infinite limits**.
 
 *Two-sided infinite limit:* Let $f(x)$ be defined for all $x \neq a$ in an open interval containing *a*.
 
-1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is positive infinity and we write  
+1.  If the values of $f(x)$ increase without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is positive infinity and we write
     ``` math
     \underset{x\rightarrow a}{\text{lim}}f(x) = \text{+}\infty.
     ```
     (2.12)
-2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is negative infinity and we write  
+2.  If the values of $f(x)$ decrease without bound as the values of *x* (where $x \neq \textit{a}\text{)}$ approach the number *a*, then we say that the limit as *x* approaches *a* is negative infinity and we write
     ``` math
     \underset{x\rightarrow a}{\text{lim}}f(x) = \text{−}\infty.
     ```
@@ -405,15 +407,15 @@ Begin by constructing a table of functional values.
 
 Table 2.7 Table of Functional Values for $f(x) = \frac{1}{x}$
 
-1.  The values of $1\text{/}x$ decrease without bound as *x* approaches 0 from the left. We conclude that  
+1.  The values of $1\text{/}x$ decrease without bound as *x* approaches 0 from the left. We conclude that
     ``` math
     \underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{−}\infty.
     ```
-2.  The values of $1\text{/}x$ increase without bound as *x* approaches 0 from the right. We conclude that  
+2.  The values of $1\text{/}x$ increase without bound as *x* approaches 0 from the right. We conclude that
     ``` math
     \underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty.
     ```
-3.  Since $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{-}\infty$ and $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty$ have different values, we conclude that  
+3.  Since $\underset{x\rightarrow 0^{-}}{\text{lim}}\frac{1}{x} = \text{-}\infty$ and $\underset{x\rightarrow 0^{+}}{\text{lim}}\frac{1}{x} = \text{+}\infty$ have different values, we conclude that
     ``` math
     \underset{x\rightarrow 0}{\text{lim}}\frac{1}{x}\ \text{DNE.}
     ```
@@ -568,3 +570,11 @@ We can see that as the ratio of speeds approaches 1, that is, as the speed of th
 Table 2.8 Ratio of Masses and Speeds for a Moving Object
 
 Thus, according to Table 2.8, if an object with mass 100 kg is traveling at 0.9999*c*, its mass becomes 7071 kg. Since no object can have an infinite mass, we conclude that no object can travel at or more than the speed of light.
+
+### Common mistake
+
+A common mistake when working with Estimate limits numerically is to skip the step "Tabulate f near a from both sides" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Concept of a limit and provides the foundation for Limit laws and properties.

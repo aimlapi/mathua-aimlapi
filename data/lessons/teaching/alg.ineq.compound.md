@@ -100,14 +100,14 @@ The definition of "or" is very close to the definition of a union where you comb
 Solve the compound inequality.
 
 $$
- x\le 1\quad\text{or}\quad x\gt 4 
+ x\le 1\quad\text{or}\quad x\gt 4
 $$
 
 Writing the solution set to this compound inequality doesn't require any algebra beforehand because each of the inequalities is already solved for $x$. The first thing we should do is understand what each inequality is saying using a graph.
 An "or" statement becomes a union of solution sets, so the solution set to the compound inequality must be:
 
 $$
- (-\infty,1]\cup(4,\infty) 
+ (-\infty,1]\cup(4,\infty)
 $$
 
 .
@@ -117,7 +117,7 @@ $$
 Solve the compound inequality.
 
 $$
- 3-5x\gt-7\quad\text{or}\quad2-x\le-3 
+ 3-5x\gt-7\quad\text{or}\quad2-x\le-3
 $$
 
 First we need to do some algebra to isolate $x$ in each piece. Note that we are going to do algebra on both pieces simultaneously. Also note that the mathematical symbol "or" should be written on each line.
@@ -130,7 +130,7 @@ The solution set for the compound inequality $x\lt2$ is $(-\infty,2)$ and the so
 The union combines both solution sets into one, and so
 
 $$
- (-\infty,2)\cup[5,\infty) 
+ (-\infty,2)\cup[5,\infty)
 $$
 
 We have finished the problem, but for the sake of completeness, let's try to verify that our answer is reasonable.
@@ -158,7 +158,7 @@ This completes the check. Numbers from within the solution region make the compo
 Solve the compound inequality.
 
 $$
- \frac{3}{4}t+2\le \frac{5}{2}\quad\text{or}\quad -\frac{1}{2}(t-3)\lt -2 
+ \frac{3}{4}t+2\le \frac{5}{2}\quad\text{or}\quad -\frac{1}{2}(t-3)\lt -2
 $$
 
 First we will solve each inequality for $t$. Recall that we usually try to clear denominators by multiplying both sides by the least common denominator.
@@ -171,7 +171,7 @@ The solution set to $t\le \frac{2}{3}$ is $\left(-\infty,\frac{2}{3}\right]$ and
 Note that the two sets do not overlap so there will be no way to simplify the union. Thus the solution set to the compound inequality is:
 
 $$
- \left(-\infty,\frac{2}{3}\right]\cup(7,\infty) 
+ \left(-\infty,\frac{2}{3}\right]\cup(7,\infty)
 $$
 
 **Example**
@@ -179,7 +179,7 @@ $$
 Solve the compound inequality.
 
 $$
- 3y-15\gt 6\quad\text{or}\quad7-4y\ge y-3 
+ 3y-15\gt 6\quad\text{or}\quad7-4y\ge y-3
 $$
 
 First we solve each inequality for $y$.
@@ -192,7 +192,7 @@ The solution set to $y\gt 7$ is $(7,\infty)$ and the solution set to $y\le 2$ is
 So the solution set to the compound inequality is:
 
 $$
- (-\infty,2]\cup(7,\infty) 
+ (-\infty,2]\cup(7,\infty)
 $$
 
 ## Three-Part Inequalities
@@ -202,13 +202,13 @@ There are two different kinds of "and" compound inequalities. One type has an ex
 The inequality $1\leq 2\lt 3$ says a lot more than you might think. It actually says four different single inequalities which are highlighted for you to see.
 
 $$
- \highlight{1}\mathbin{\highlight{\leq}}\highlight{2}\mathbin{\lowlight{\lt}}\lowlight{3}\quad \highlight{1}\mathbin{\highlight{\leq}}\lowlight{2}\mathbin{\lowlight{\lt}}\highlight{3}\quad \highlight{1}\mathbin{\lowlight{\leq}}\lowlight{2}\mathbin{\highlight{\lt}}\highlight{3}\quad \lowlight{1}\mathbin{\lowlight{\leq}}\highlight{2}\mathbin{\highlight{\lt}}\highlight{3} 
+ \highlight{1}\mathbin{\highlight{\leq}}\highlight{2}\mathbin{\lowlight{\lt}}\lowlight{3}\quad \highlight{1}\mathbin{\highlight{\leq}}\lowlight{2}\mathbin{\lowlight{\lt}}\highlight{3}\quad \highlight{1}\mathbin{\lowlight{\leq}}\lowlight{2}\mathbin{\highlight{\lt}}\highlight{3}\quad \lowlight{1}\mathbin{\lowlight{\leq}}\highlight{2}\mathbin{\highlight{\lt}}\highlight{3}
 $$
 
 This might seem trivial at first, but if you are presented with an inequality like $-1\lt3\geq2$, at first it might look sensible; however, in reality, you need to check that *all four* linear inequalities make sense. Those are highlighted here.
 
 $$
- \highlight{-1}\mathbin{\highlight{\lt}}\highlight{3}\mathbin{\lowlight{\geq}}\lowlight{2}\quad \highlight{-1}\mathbin{\highlight{\lt}}\lowlight{3}\mathbin{\lowlight{\geq}}\highlight{2}\quad \highlight{-1}\mathbin{\lowlight{\lt}}\lowlight{3}\mathbin{\highlight{\geq}}\highlight{2}\quad \lowlight{-1}\mathbin{\lowlight{\lt}}\highlight{3}\mathbin{\highlight{\geq}}\highlight{2} 
+ \highlight{-1}\mathbin{\highlight{\lt}}\highlight{3}\mathbin{\lowlight{\geq}}\lowlight{2}\quad \highlight{-1}\mathbin{\highlight{\lt}}\lowlight{3}\mathbin{\lowlight{\geq}}\highlight{2}\quad \highlight{-1}\mathbin{\lowlight{\lt}}\lowlight{3}\mathbin{\highlight{\geq}}\highlight{2}\quad \lowlight{-1}\mathbin{\lowlight{\lt}}\highlight{3}\mathbin{\highlight{\geq}}\highlight{2}
 $$
 
 One of these inequalities is false: $-1\ngeq2$. This implies that the entire original inequality, $-1\lt3\geq2$, is nonsense.
@@ -244,7 +244,7 @@ As a general hint, no (nontrivial) three-part inequality can ever be true if the
 Write the solution set to the compound inequality.
 
 $$
- -7\lt x\le 5 
+ -7\lt x\le 5
 $$
 
 The solutions to the three-part inequality $-7\lt x\le 5$ are those numbers that are trapped between $-7$ and 5, including 5 but not $-7$. Keep in mind that there are infinitely many decimal numbers and irrational numbers that satisfy this inequality like $-2.781828$ and $\pi$. We will write these numbers in interval notation as $(-7,5]$ or in set builder notation as $\{x\mid -7\lt x\le 5\}$.
@@ -254,7 +254,7 @@ The solutions to the three-part inequality $-7\lt x\le 5$ are those numbers that
 Solve the compound inequality.
 
 $$
- 4\le 9x+13\lt 20 
+ 4\le 9x+13\lt 20
 $$
 
 $$
@@ -266,7 +266,7 @@ $$
 Solve the compound inequality.
 
 $$
- -13\lt 7-\frac{4}{3}x\le 15 
+ -13\lt 7-\frac{4}{3}x\le 15
 $$
 
 $$
@@ -351,7 +351,7 @@ Raphael's friend is getting married and he's decided to give them some dishes fr
 First, we should define our variable. Let $x$ represent the number of dishes that Raphael can afford. Next we should write a compound inequality that describes this situation. In this case, Raphael wants to spend between $$\$150$$ and $$\$250$$ and, since he's buying $x$ dishes, the price that he will pay is $21.70x+19.99$. All of this translates to a triple inequality
 
 $$
- 150 \lt 21.70x+19.99 \lt 250 
+ 150 \lt 21.70x+19.99 \lt 250
 $$
 
 Now we have to solve this inequality in the usual way.
@@ -428,3 +428,7 @@ Solve $-1<2x+3\le7$.
 ### Common mistake
 
 Reversing only one side of a double inequality when dividing by a negative number, which produces an empty or wrong interval.
+
+## Related concepts
+
+This lesson builds on Solve multi-step inequalities and provides the foundation for Graph linear inequalities in two variables and Area between two curves.

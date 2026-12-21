@@ -2,6 +2,8 @@
 
 Cook's distance measures how much the fitted values of a regression change when one observation is removed, so it ranks observations by influence.
 
+This lesson develops Cook's distance in statistics. It brings together Influence of one point, The 4/n cutoff and A worked check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Influence of one point
 
 An observation is influential when deleting it moves the fitted line noticeably, which is not the same as being an outlier. A point with a large residual but little leverage moves nothing, while a point with a modest residual at the edge of the predictor range can move everything. Cook's distance combines the two, weighting the residual by the leverage \(h_i\) through \(D_i = r_i^2 h_i/(p(1-h_i)^2)\), with p the number of parameters.
@@ -35,3 +37,15 @@ $$D_i = \frac{\sum_j (\hat{y}_j - \hat{y}_j^{(i)})^2}{p\,s^2} = \frac{r_i^2\,h_{
 where $r_i = \hat{e}_i/s$ is the residual in standard-error units and $p$ is the number of parameters. The formula shows the two ingredients: a large residual raises $D_i$, and a large leverage raises it further through the $h_{ii}/(1-h_{ii})^2$ factor. A point with high leverage and a small residual can still be influential, and a large residual at low leverage usually is not.
 
 The $4/n$ cutoff is a heuristic screening level, not a significance test. It flags roughly the observations whose deletion would move the fit by a noticeable fraction of the residual scale, and the appropriate response is to refit without the point and report how much the coefficients move.
+
+## Definition
+
+Cook's distance measures how much the fitted values of a regression change when one observation is removed, so it ranks observations by influence.
+
+### Common mistake
+
+A common mistake when working with Cook's distance is to skip the step "Distinguish influence from a large residual" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Residuals and prediction error and applies them to Cook's distance.

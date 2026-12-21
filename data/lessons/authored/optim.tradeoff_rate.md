@@ -2,6 +2,8 @@
 
 A trade-off rate states how much of one objective must be given up to improve another. It is the local slope of the front.
 
+This lesson develops Trade-off rates in optimization. It brings together Marginal rate, Units and Reading a front and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Marginal rate
 
 Along the front the rate is the change in one objective divided by the change in the other. At a smooth point it is the derivative of the front.
@@ -41,3 +43,11 @@ At a smooth Pareto point the trade-off rate between two objectives equals the ne
 ### Common mistake
 
 Quoting a single trade-off rate as if it held everywhere. The rates change along the front, and a decision made at one point does not transfer to another.
+
+## Definition
+
+It is the local slope of the front.
+
+## Related concepts
+
+This lesson builds on The Pareto front and applies them to Trade-off rates.

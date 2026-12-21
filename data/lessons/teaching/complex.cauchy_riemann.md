@@ -2,6 +2,8 @@
 
 **Cauchy-Riemann equations:** Write $f(z)=u(x,y)+iv(x,y)$ with $z=x+iy$. If $f$ is complex-differentiable at a point then $u_x=v_y$ and $u_y=-v_x$ there; with continuous partials these equations are also sufficient.
 
+This lesson develops Cauchy-Riemann equations in complex numbers. It brings together Worked: z squared satisfies CR everywhere, Worked: the conjugate fails CR everywhere and Worked: e to the z satisfies CR everywhere and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: z squared satisfies CR everywhere
 
 Test $f(z)=z^2$ with $u=x^2-y^2$ and $v=2xy$:
@@ -58,3 +60,7 @@ $$ f'(z)=u_x+iv_x=e^x\cos y+ie^x\sin y=f(z). $$
 ### Common mistake
 
 The equations alone, without continuity of the partials, do not imply differentiability. The standard example is $f(z)=z^5/|z|^4$ for $z\ne0$ and $f(0)=0$, written in polar form as $f=(\cos5\theta+i\sin5\theta)r$; along every line through the origin it is linear, so all directional derivatives exist and Cauchy-Riemann holds at 0, yet $f$ is not differentiable at 0 because $|f(z)|=|z|$ is not $o(|z|)$.
+
+## Related concepts
+
+This lesson builds on Polar form of complex numbers and Partial derivatives and provides the foundation for Residues and the residue theorem, Analytic functions and Harmonic conjugates.

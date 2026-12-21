@@ -2,6 +2,8 @@
 
 The gamma function extends the factorial, and at half-integers its values carry sqrt(pi) times a rational number.
 
+This lesson develops The gamma function at half-integers in complex numbers. It brings together Factorials, Half-integers and Duplication and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Factorials
 
 \(\Gamma(n+1)=n!\) for every nonnegative integer \(n\), so gamma interpolates the factorial.
@@ -47,3 +49,11 @@ Use the functional equation and $\Gamma(1/2)$ to compute $\Gamma(7/2)$.
 ### Common mistake
 
 Writing $\Gamma(1/2) = 1/2$ by analogy with factorials. The Gamma function interpolates the factorial, but $\Gamma(1/2)$ is $\sqrt\pi$, not $(1/2)!$ in the arithmetic sense.
+
+## Definition
+
+Gamma is the factorial with a square root of pi at the half-integers.
+
+## Related concepts
+
+This lesson builds on The complex gamma function and provides the foundation for Euler integrals of the first kind, The hypergeometric function and The polygamma function.

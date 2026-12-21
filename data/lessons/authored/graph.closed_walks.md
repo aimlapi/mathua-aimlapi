@@ -2,6 +2,8 @@
 
 The trace of a power of the adjacency matrix counts closed walks, which links walk counts to the spectrum.
 
+This lesson develops Closed walks and eigenvalues in graph theory. It brings together The identity, Small lengths and Open walks and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The identity
 
 The number of closed walks of length \(k\) equals \(\sum_i \lambda_i^k\), the trace of \(A^k\). Every closed walk contributes to a diagonal entry of the power.
@@ -41,3 +43,11 @@ A closed walk of length $k$ from $v$ is a sequence of $k$ adjacent steps returni
 ### Common mistake
 
 counting closed walks as paths; a closed walk may repeat vertices, and only the length-2 and length-3 cases coincide with edges and triangles.
+
+## Definition
+
+For \(k=2\) the count is \(2m\), twice the number of edges.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and Spectral radius and applies them to Closed walks and eigenvalues.

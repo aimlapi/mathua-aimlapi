@@ -43,3 +43,11 @@ A point $(a,b)$ on the graph of $g$ and $(b,c)$ on the graph of $f$ give the poi
 ### Common mistake
 
 Reading left to right as $g\circ f$, which would use $(b,a)$ instead.
+
+## Definition
+
+When both functions are shown as graphs or tables, the work is a sequence of two readings rather than one formula.
+
+## Related concepts
+
+This lesson builds on Composite functions and Analyzing graphs of functions and applies them to Composition from graphs.

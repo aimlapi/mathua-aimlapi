@@ -41,3 +41,7 @@ The first sentences are the definitions. For the edge count, every edge of $G$ e
 ### Common mistake
 
 assuming a subgraph must be induced, which would rule out spanning trees of a complete graph.
+
+## Related concepts
+
+This lesson builds on Graphs: vertices, edges, and degrees and provides the foundation for Graph products, Girth of a graph and Graph degeneracy.

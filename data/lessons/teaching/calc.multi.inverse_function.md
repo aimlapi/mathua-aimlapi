@@ -42,3 +42,7 @@ which is indeed the inverse of the original matrix.
 ### Common mistake
 
 Concluding global invertibility from a nonzero determinant. The map $(x,y)\mapsto(e^x\cos y,e^x\sin y)$ has determinant $e^{2x}\neq0$ yet is not injective, because $y$ and $y+2\pi$ give the same point.
+
+## Related concepts
+
+This lesson builds on Jacobian matrix of a vector function and applies them to The inverse function theorem.

@@ -22,3 +22,11 @@ Subtraction is not associative. Grouping changes the value:
 \(\left(\frac{5}{6}-\frac{1}{3}\right)-\frac{1}{6}=\frac{1}{3}\), but
 \(\frac{5}{6}-\left(\frac{1}{3}-\frac{1}{6}\right)=\frac{2}{3}\). Convert to a common denominator
 and subtract from left to right, or combine the subtrahends first with care.
+
+## Definition
+
+A chain of two subtractions is performed in order or combined over one denominator.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and applies them to Subtracting three fractions.

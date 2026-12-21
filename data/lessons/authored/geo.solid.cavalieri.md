@@ -2,6 +2,8 @@
 
 Cavalieri's principle says two solids with equal cross-sectional areas at every height have equal volume. The shape of the slices does not matter.
 
+This lesson develops Cavalieri's principle in geometry. It brings together Equal slices, Shearing and Comparing pyramids and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equal slices
 
 If every horizontal slice of one solid has the same area as the corresponding slice of another at the same height, the volumes are equal.
@@ -31,3 +33,19 @@ The volumes are integrals of the cross-sectional area over the height; equal are
 ## Worked example
 
 Show that a sheared stack of coins has the same volume as a straight stack. **Step 1.** Each horizontal slice is a coin of the same area. **Step 2.** The heights agree. **Step 3.** Cavalieri gives equal volumes. **Answer.** The volumes are equal. **Check.** The sheared stack is an oblique cylinder with the same base area and height as the straight one.
+
+## Definition
+
+If every horizontal slice of one solid has the same area as the corresponding slice of another at the same height, the volumes are equal.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Cavalieri's principle is to skip the step "Pair the heights" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The volume of a prism and applies them to Cavalieri's principle.

@@ -37,3 +37,11 @@ So \(\frac{3}{4}\div\frac{1}{8}=6\).
 A matching denominator lets the denominators cancel; it does not let you ignore the
 reciprocal rule. The value is 6, not \(\frac{3}{4}\cdot\frac{1}{8}=\frac{3}{32}\). Dividing the
 denominators as well, \(4\div 8=\frac{1}{2}\), also loses the count of eighths.
+
+## Definition
+
+Both fractions are measured in the same units, so the units cancel and only the numerators are divided.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to Dividing fractions with a common denominator.

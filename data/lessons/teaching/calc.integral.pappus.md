@@ -31,3 +31,11 @@ The same slicing argument applied to a plane region of area $A$ gives the volume
 $$V=2\pi\int r\,dA=2\pi\bar r A.$$
 
 Both theorems require that the axis does not cut the arc or the region, since a piece crossing the axis would sweep overlapping surfaces or signed volumes.
+
+### Common mistake
+
+A common mistake when working with Pappus's centroid theorem is to skip the step "Find the centroid distance d" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Center of mass by integration and Surface area of solids of revolution and applies them to Pappus's centroid theorem.

@@ -1,3 +1,5 @@
+This lesson develops Completing the square in algebra. It brings together Completing the square, Geometric interpretation and Derivation of the quadratic formula and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Completing the square
 
 ![Visual representation of completing the square](/diagrams/algebrica/completing-square.svg)
@@ -152,3 +154,15 @@ The expression \( b^2 - 4ac \), which appears under the square root in the quadr
 + When \( b^2 - 4ac > 0 \) the equation has two distinct real roots.
 + When \( b^2 - 4ac = 0 \) it has a single repeated real root.
 + When \( b^2 - 4ac < 0 \) there are no real roots, since the square root of a negative number is not defined in \( \\mathbb{R} \).
+
+## Definition
+
+Completing the square is a technique used to rewrite a quadratic polynomial in a form that reveals its structural properties.
+
+### Common mistake
+
+A common mistake when working with Completing the square is to skip the step "Half the linear coefficient" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Solve quadratics by factoring and Square roots of perfect squares and provides the foundation for Quadratic formula, Equation and graph of a circle, Quadratic equations: overview and solving methods and Vertex form by completing the square.

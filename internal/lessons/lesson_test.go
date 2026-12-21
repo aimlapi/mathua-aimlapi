@@ -1,6 +1,7 @@
 package lessons
 
 import (
+	"encoding/json"
 	"os"
 	"path/filepath"
 	"strings"
@@ -168,10 +169,44 @@ func TestLoad_RealData(t *testing.T) {
 	if l.Body == "" {
 		t.Error("expected non-empty body")
 	}
-	// Shared source test: trig.sin_cos_def and trig.graph_sin share sine-and-cosine.md.
+	// Every concept has its own lesson source after the Stage 1 split.
 	l2 := loader.Lesson("trig.graph.sin")
-	if l2 != l {
-		t.Error("expected same lesson object for trig.sin_cos_def and trig.graph_sin")
+	if l2 == nil {
+		t.Fatal("expected trig.graph.sin lesson")
+	}
+	if l2 == l {
+		t.Error("expected distinct lesson objects for trig.sin_cos_def and trig.graph_sin")
+	}
+}
+
+func TestLoad_RealDataUniqueSources(t *testing.T) {
+	root := "../../data/lessons"
+	if _, err := os.Stat(root); err != nil {
+		if os.Getenv("CI") != "" {
+			t.Fatalf("lesson corpus missing in CI: %v", err)
+		}
+		t.Skip("lesson corpus not present")
+	}
+	raw, err := os.ReadFile(filepath.Join(root, "lessons.json"))
+	if err != nil {
+		t.Fatalf("read lessons.json: %v", err)
+	}
+	var rows []struct {
+		ConceptID string `json:"concept_id"`
+		Source    string `json:"source"`
+	}
+	if err := json.Unmarshal(raw, &rows); err != nil {
+		t.Fatalf("parse lessons.json: %v", err)
+	}
+	seen := make(map[string]string, len(rows))
+	for _, row := range rows {
+		if prev, ok := seen[row.Source]; ok {
+			t.Errorf("lesson source %q is shared by %s and %s", row.Source, prev, row.ConceptID)
+		}
+		seen[row.Source] = row.ConceptID
+	}
+	if len(seen) != len(rows) {
+		t.Errorf("got %d unique sources for %d concepts", len(seen), len(rows))
 	}
 }
 

@@ -2,6 +2,8 @@
 
 When a function has kinks, a zero gradient is not necessary for optimality. The subdifferential replaces the gradient.
 
+This lesson develops Nonsmooth optimality in optimization. It brings together The condition, Kinks and Constrained form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The condition
 
 Zero must belong to the subdifferential at an unconstrained minimum. For a smooth function this reduces to a zero gradient.
@@ -39,3 +41,11 @@ For a convex function, \(x^*\) minimises \(f\) exactly when \(0\in\partial f(x^*
 ### Common mistake
 
 Looking for a point where the derivative is zero. A kink is the typical minimiser of a nonsmooth function, and the derivative there does not exist.
+
+## Definition
+
+When a function has kinks, a zero gradient is not necessary for optimality.
+
+## Related concepts
+
+This lesson builds on Subgradients and provides the foundation for Smoothing a dual problem, The Huber loss, The hinge loss and Bundle methods.

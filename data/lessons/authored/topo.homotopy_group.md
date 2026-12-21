@@ -45,3 +45,15 @@ Compute $\pi_2(S^1 \vee S^1)$.
 ### Counterexample
 
 Abelian-ness fails at $n = 1$ and cannot be repaired by a clever choice of representatives. In $S^1 \vee S^1$, the loops $a$ and $b$ satisfy $ab \neq ba$, and this is detected by the fact that the only homotopies available are planar, so the two orderings cannot be swapped without tearing the base point away from the wedge.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Higher homotopy groups is to skip the step "State the relation behind higher homotopy groups" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and applies them to Higher homotopy groups.

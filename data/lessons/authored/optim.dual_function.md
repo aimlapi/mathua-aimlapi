@@ -37,3 +37,11 @@ The dual function is a pointwise infimum of affine functions of the multipliers,
 ### Common mistake
 
 Minimising the Lagrangian over the multipliers instead of over the primal variables. The dual function is already the result of that minimisation; the multipliers are then maximised.
+
+## Definition
+
+For any multipliers that keep the constraints penalized in the right direction, that value is a lower bound on the primal optimum.
+
+## Related concepts
+
+This lesson builds on The dual linear program and Lagrange multipliers and provides the foundation for Weak duality, Karush-Kuhn-Tucker conditions, Slater's condition and Augmented Lagrangian.

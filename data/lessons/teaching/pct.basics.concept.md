@@ -549,3 +549,7 @@ Express 37 out of 50 as a percentage.
 ### Common mistake
 
 A percentage is not the count itself. Saying "37 is 37%" confuses the part with the ratio; 37 out of 50 is 74%, and 37% of 50 is 18.5. The percentage is always relative to a base, and without the base it means nothing.
+
+## Related concepts
+
+This lesson builds on Read and write decimals to hundredths and provides the foundation for Convert percentage to decimal, Percentage points and Benchmark percentages.

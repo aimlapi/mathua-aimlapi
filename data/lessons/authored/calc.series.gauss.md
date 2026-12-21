@@ -60,3 +60,15 @@ The difference between the two ratios is \(O(n^{-\min(2,r)})\), which is summabl
 a_nn^{h}=a_1\prod_{k=1}^{n-1}\frac{a_{k+1}(k+1)^{h}}{a_k k^{h}}
 \]
 converges to a positive finite limit \(C\). Hence \(a_n\sim Cn^{-h}\), and \(\sum a_n\) converges exactly when \(\sum n^{-h}\) does, that is when \(h>1\). The case \(h=1\) is the boundary where the test is silent, and the case \(h<1\) diverges. The same computation with \(h=1\) and a bounded correction is Raabe's test, so Gauss's test sits one logarithmic step beyond Raabe.
+
+## Definition
+
+It is a systematic way to handle terms built from gamma functions and rational factors.
+
+### Common mistake
+
+A common mistake when working with Gauss's test is to skip the step "Write the ratio expansion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Raabe's test and applies them to Gauss's test.

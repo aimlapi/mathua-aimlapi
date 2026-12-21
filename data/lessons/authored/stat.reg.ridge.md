@@ -2,6 +2,8 @@
 
 Ridge regression fits a linear model with a penalty on the size of the coefficients, trading a little bias for a large reduction in variance.
 
+This lesson develops Ridge regression in statistics. It brings together The ridge penalty, The closed form and Choosing lambda and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The ridge penalty
 
 Ordinary least squares minimises the residual sum of squares. Ridge minimises that sum plus \(\lambda \sum \beta_j^2\), so large coefficients cost something and the fit prefers modest ones. The intercept is normally left unpenalised. With \(\lambda = 0\) the fit is least squares, while a large \(\lambda\) drives every slope toward zero and the model approaches the mean of the response.
@@ -49,3 +51,15 @@ In the singular value decomposition $X = UDV^\top$, the ordinary estimate has co
 $$\frac{d_j^2}{d_j^2 + \lambda}.$$
 
 Directions with small $d_j$, which are the poorly determined ones, are shrunk hardest; directions with large $d_j$ are barely touched. The bias is $-\lambda(X^\top X + \lambda I)^{-1}\beta$ and the variance falls by the same factors squared. Choosing $\lambda$ by cross-validation balances the two, and standardising the predictors first is essential because the penalty treats coefficients on different scales as comparable when they are not.
+
+## Definition
+
+The intercept is normally left unpenalised.
+
+### Common mistake
+
+A common mistake when working with Ridge regression is to skip the step "Add a penalty on squared coefficients" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Multiple regression and applies them to Ridge regression.

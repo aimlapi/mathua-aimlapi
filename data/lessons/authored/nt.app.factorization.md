@@ -2,6 +2,8 @@
 
 Integer factorisation has no known efficient classical algorithm. Practical methods exploit smooth numbers, cycles and algebraic relations.
 
+This lesson develops Factorisation algorithms in number theory. It brings together Trial division, Fermat's method and Modern methods and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Trial division
 
 Dividing by every prime up to the square root always works. Its cost grows exponentially in the number of digits, so it is only a first step.
@@ -45,3 +47,11 @@ Factor $n=8051$.
 ### Common mistake
 
 Applying the method to a semiprime with far-apart factors such as $n=101\cdot7919$ and concluding the method is broken. The trial count here is $(101+7919)/2-\sqrt n\approx4000$, so the cost is governed by factor closeness, not by the size of $n$. The second error is forgetting that $n$ must be odd; an even $n$ needs a power of two stripped first.
+
+## Definition
+
+Its cost grows exponentially in the number of digits, so it is only a first step.
+
+## Related concepts
+
+This lesson builds on Sieve of Eratosthenes and Brun's sieve and Modular exponentiation and applies them to Factorisation algorithms.

@@ -2,6 +2,8 @@
 
 A spectral sequence is a bookkeeping device that converges to a graded object through successive pages of differentials.
 
+This lesson develops Spectral sequences in abstract algebra. It brings together Pages, Bidegree and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Pages
 
 Each page has a differential whose square is zero, and the next page is the homology of the previous one.
@@ -45,3 +47,15 @@ Use the Leray spectral sequence to compute $H^*(S^1 \times S^1)$.
 ### Counterexample
 
 A spectral sequence can be degenerate and still not determine the total cohomology, because the extension problem remains. Two different filtered modules can have the same associated graded; for instance $\mathbb{Z}/4$ filtered by $0 \subseteq \mathbb{Z}/2 \subseteq \mathbb{Z}/4$ and $\mathbb{Z}/2 \oplus \mathbb{Z}/2$ have isomorphic associated gradeds but are not isomorphic. The spectral sequence converges to the graded pieces, and reconstructing the group needs an extension argument.
+
+## Definition
+
+A spectral sequence is a bookkeeping device that converges to a graded object through successive pages of differentials.
+
+### Common mistake
+
+A common mistake when working with Spectral sequences is to skip the step "Take homology" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Exact sequences and applies them to Spectral sequences.

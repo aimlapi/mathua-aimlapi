@@ -1,3 +1,5 @@
+This lesson develops Even and odd functions in algebra. It brings together Behavior of a function, Even function and Odd function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Behavior of a function
 
 When analyzing the behavior of a [function](<../functions>), it is useful to investigate whether the function exhibits symmetry with respect to the coordinate axes. In this context, functions can be classified as **even** , showing symmetry with respect to the \(y\)-axis, or **odd** , exhibiting symmetry with respect to the origin. In general, a function can be:
@@ -50,7 +52,7 @@ As shown in the figure, the function \( f(x) = x^3 \) is symmetric with respect 
 
 ![](/diagrams/algebrica/even-odd-functions-4-1.png)
 
-Another example of an odd function is the [sine function](<../sine-function>). It is a periodic function with period \( 2\pi \), and its graph is symmetric with respect to the origin. In fact, it is easy to verify that:  
+Another example of an odd function is the [sine function](<../sine-function>). It is a periodic function with period \( 2\pi \), and its graph is symmetric with respect to the origin. In fact, it is easy to verify that:
 \[\sin(-\pi) = -\sin(\pi) = 0 \]
 
 ## Definite integral of odd function
@@ -104,3 +106,11 @@ $f$ is even when $f(-x)=f(x)$ for all $x$ in the domain and odd when $f(-x)=-f(x
 ### Common mistake
 
 Testing a single value such as $x=0$, where every function satisfies both relations.
+
+## Definition
+
+When analyzing the behavior of a [function](<../functions>), it is useful to investigate whether the function exhibits symmetry with respect to the coordinate axes.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and applies them to Even and odd functions.

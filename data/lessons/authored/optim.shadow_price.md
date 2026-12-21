@@ -37,3 +37,11 @@ The optimal value as a function of the right side is the dual function evaluated
 ### Common mistake
 
 Reading the shadow price as the value of relaxing the constraint by any amount. It is a local rate, valid only inside the sensitivity range, and beyond that range the basis changes and the rate changes with it.
+
+## Definition
+
+A shadow price is the rate at which the optimal objective changes when a constraint's right-hand side increases by one unit.
+
+## Related concepts
+
+This lesson builds on Complementary slackness and provides the foundation for Sensitivity ranges.

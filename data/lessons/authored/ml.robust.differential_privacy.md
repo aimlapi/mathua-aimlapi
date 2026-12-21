@@ -2,6 +2,8 @@
 
 Differential privacy bounds how much one record can change the output distribution. The bound is a ratio of probabilities controlled by a privacy parameter.
 
+This lesson develops Differential privacy in machine learning. It brings together The definition, The Laplace mechanism and Composition and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Neighbouring data sets must produce outputs whose probabilities differ by at most a factor \(e^\epsilon\). Smaller \(\epsilon\) means stronger privacy.
@@ -41,3 +43,7 @@ The ratio of Laplace densities at two points differing by at most $\Delta f$ is 
 ### Common mistake
 
 clipping the data after adding noise; the sensitivity must be computed on the clipped range, and post-hoc clipping breaks the guarantee.
+
+## Related concepts
+
+This lesson builds on Bayes' theorem with priors and applies them to Differential privacy.

@@ -2,6 +2,8 @@
 
 The inverse function theorem says a differentiable map with invertible derivative is locally invertible, with a differentiable inverse.
 
+This lesson develops The inverse function theorem in one variable in real analysis. It brings together Local invertibility, The derivative of the inverse and Global consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Local invertibility
 
 If \(f\) is continuously differentiable near \(a\) and \(f'(a) \ne 0\), then \(f\) maps a small interval around \(a\) one-to-one onto an interval around \(f(a)\). For \(f(t) = t^3 + t\) at \(a = 1\) the derivative is 4, and near 2 the map is invertible on a small interval.
@@ -41,3 +43,15 @@ Invert $f(x) = x^3 + 3x$ near $x = 1$.
 ### Counterexample
 
 The condition $f'(a) \ne 0$ is essential. For $f(x) = x^3$ at $a = 0$ we have $f'(0) = 0$, and the inverse $f^{-1}(y) = y^{1/3}$ has derivative $\frac13 y^{-2/3}$, which blows up at 0. The inverse exists and is continuous, but it is not differentiable at the image point, and the formula would read $1/0$.
+
+## Definition
+
+The inverse function theorem says a differentiable map with invertible derivative is locally invertible, with a differentiable inverse.
+
+### Common mistake
+
+A common mistake when working with The inverse function theorem in one variable is to skip the step "Check the derivative is nonzero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The chain rule and applies them to The inverse function theorem in one variable.

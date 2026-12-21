@@ -37,3 +37,11 @@ A block of volume 250 cm³ has mass 675 g. Find its density.
 ### Common mistake
 
 Volume divided by mass gives the reciprocal, not the density. Computing 250/675 ≈ 0.37 gives cm³/g, a specific volume. Check the unit: density is mass per volume, so mass goes on top.
+
+## Definition
+
+Density is mass per unit volume, a rate used to relate a material's mass to the space it occupies.
+
+## Related concepts
+
+This lesson builds on Unit rates and applies them to Density as a rate.

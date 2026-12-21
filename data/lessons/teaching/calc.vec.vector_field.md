@@ -1,5 +1,7 @@
 # Vector Fields
 
+This lesson develops Vector fields in calc3. It brings together A Vector at Every Point, Divergence and Curl and Evaluating a Field and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## A Vector at Every Point
 
 A vector field assigns a vector to each point of a region. In two dimensions it can be written \(\mathbf F(x,y)=\langle P(x,y),Q(x,y)\rangle\), and in three dimensions it has a third component \(R(x,y,z)\). The components are ordinary functions, so a field can be evaluated at a point by substituting the coordinates into each component.
@@ -45,3 +47,11 @@ Take $F(x,y) = (-y,\ x)$, the rotation field, and compute its divergence and sca
 ### Common mistake
 
 Confusing a vector field with a vector-valued function of one variable. A field is defined on points of the plane, so $F(1,2)$ is meaningful and $F'(t)$ is not; the derivatives that make sense are the partial derivatives collected into divergence and curl.
+
+## Definition
+
+The components are ordinary functions, so a field can be evaluated at a point by substituting the coordinates into each component.
+
+## Related concepts
+
+This lesson builds on Vector-valued functions and Partial derivatives and applies them to Vector fields.

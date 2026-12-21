@@ -1,5 +1,7 @@
 # The margin of error
 
+This lesson develops The margin of error in statistics. It brings together Half the interval's width, The critical value and What it does not say and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Half the interval's width
 
 The margin of error is the critical value multiplied by the standard error, and it is half the width of the confidence interval. An interval is reported as the estimate plus or minus the margin, so the margin is the part that expresses uncertainty.
@@ -49,3 +51,11 @@ and for a proportion the conservative choice \(\sigma^2=p(1-p)\le1/4\) yields \(
 ### Common mistake
 
 The margin of error covers sampling variability only. It says nothing about non-sampling errors such as a biased sampling frame, non-response or a badly worded question, and those can dominate the quoted number.
+
+## Definition
+
+The margin of error is the critical value multiplied by the standard error, and it is half the width of the confidence interval.
+
+## Related concepts
+
+This lesson builds on Confidence intervals and applies them to The margin of error.

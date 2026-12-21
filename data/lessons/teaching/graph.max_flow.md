@@ -35,3 +35,7 @@ Weak duality: for any flow $f$ and any cut $(S,T)$, the value $|f|$ equals the n
 ### Common mistake
 
 summing capacities into $t$ as the maximum; a bottleneck upstream can hold the value below that sum.
+
+## Related concepts
+
+This lesson builds on Menger's theorem and provides the foundation for Minimum-cost flow, Circulations, Gomory-Hu trees and Multiway cuts.

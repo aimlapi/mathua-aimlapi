@@ -306,10 +306,10 @@ Elise bought a dress that was discounted $\text{35\%}$ off of the original price
 
 #### Solution
 
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$140  
-Discount rate = 35%  
-Amount of discount = ?  
+(a) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$140
+Discount rate = 35%
+Amount of discount = ?
 
 |  |  |
 |----|----|
@@ -322,10 +322,10 @@ Amount of discount = ?
 | Yes. A \$49 discount is reasonable for a \$140 dress. |  |
 | Write a complete sentence that answers the question. | The amount of discount was \$49. |
 
-(b)  
-Original price = \$140  
-Amount of discount = \$49  
-Sale price = ?  
+(b)
+Original price = \$140
+Amount of discount = \$49
+Sale price = ?
 
 |  |  |
 |----|----|
@@ -354,9 +354,9 @@ Jeannette bought a swimsuit at a sale price of $\text{\$13.95}.$ The original pr
 
 #### Solution
 
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = ?  
+(a) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$31
+Amount of discount = ?
 Sale price = \$13.95
 
 |  |  |
@@ -370,9 +370,9 @@ Sale price = \$13.95
 | Yes. The \$17.05 discount is less than the original price. |  |
 | Write a complete sentence that answers the question. | The amount of discount was \$17.05. |
 
-(b) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = \$17.05  
+(b) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$31
+Amount of discount = \$17.05
 Discount rate = ?
 
 |  |  |
@@ -467,3 +467,11 @@ A meal costs 48, with 8% tax and a 15% tip on the pre-tax amount. Find the total
 ### Common mistake
 
 A tip calculated on the post-tax total is larger than one on the pre-tax total, and mixing conventions changes the answer. Adding the rates as if they compounded (1.08 × 1.15) gives 59.62, which charges a tip on the tax. Decide the base and apply each rate to it.
+
+## Definition
+
+Sales tax and tips are percentages of a base amount, so the total is the base multiplied by one plus the rate.
+
+## Related concepts
+
+This lesson builds on Calculate discounts and sale prices and provides the foundation for Splitting a bill that includes a tip.

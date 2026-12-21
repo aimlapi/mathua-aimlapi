@@ -1,5 +1,6 @@
 # Secant and Cosecant
 
+This lesson develops Reciprocal trig functions: csc, sec, cot in trigonometry. It brings together Secant, Common values of the secant and Trigonometric identities for the secant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Secant
 
@@ -156,3 +157,11 @@ Compute $\sec(\pi/3)$ and $\csc(5\pi/6)$.
 ### Counterexample
 
 Reciprocal does not mean inverse: $\sec\theta \ne \arccos\theta$. At $\theta = 0$ the secant is 1 while $\arccos 0 = \pi/2$, and confusing the two gives a wrong angle. The notation $\sec^{-1}$ is ambiguous for this reason, and $\arccos$ is the unambiguous inverse.
+
+### Common mistake
+
+A common mistake when working with Reciprocal trig functions: csc, sec, cot is to skip the step "Invert cos(theta) to sec(theta) = 1/cos(theta)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Tangent definition and ratio identity and provides the foundation for Secant function: reciprocal properties and calculus, Cosecant function: reciprocal properties and calculus, Exsecant and excosecant and Equations with reciprocal trigonometric functions.

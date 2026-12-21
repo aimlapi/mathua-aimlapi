@@ -39,3 +39,11 @@ The assignment is an integral flow of value $n$ in the bipartite network with un
 ### Common mistake
 
 using a greedy cheapest-edge choice; the row and column conflicts make greedy fail in general.
+
+## Definition
+
+The assignment problem chooses one column for each row of a cost matrix so that the total cost is minimised.
+
+## Related concepts
+
+This lesson builds on Matchings and applies them to The assignment problem.

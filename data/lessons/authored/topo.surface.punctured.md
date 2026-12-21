@@ -51,3 +51,15 @@ Puncture the torus once.
 ### Counterexample
 
 Removing a point from the Klein bottle gives $\chi = -1$ and $H_1 \cong \mathbb{Z} \oplus \mathbb{Z}/2$, which is not free. So the "free of even rank" statement requires orientability, and the torsion of the closed surface survives puncturing. Removing a point from the sphere gives $\chi = 1$ and a space homotopy equivalent to a point, not to a wedge of circles.
+
+## Definition
+
+A punctured surface deformation retracts onto a graph, so its homology is computable by counting.
+
+### Common mistake
+
+A common mistake when working with Punctured surfaces is to skip the step "Subtract one per puncture" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler characteristic and applies them to Punctured surfaces.

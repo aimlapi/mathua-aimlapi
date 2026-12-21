@@ -1,5 +1,7 @@
 # Logistic Growth Models
 
+This lesson develops Logistic growth models in precalculus. It brings together The logistic formula, Reading the parameters and Where growth is fastest and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The logistic formula
 
 The model is P(t) = L / (1 + A e^(-kt)).
@@ -55,3 +57,11 @@ Treating the logistic as exponential growth with a cap bolted on, which predicts
 ## Theorem (the logistic solves its own differential equation uniquely)
 
 The initial value problem $N'=kN(1-N/L)$, $N(0)=N_0\in(0,L)$, has the unique solution above with $A=(L-N_0)/N_0$.
+
+## Definition
+
+The model is P(t) = L / (1 + A e^(-kt)).
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and Asymptotes of a rational function and provides the foundation for The inverse logistic function.

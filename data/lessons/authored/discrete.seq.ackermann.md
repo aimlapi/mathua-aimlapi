@@ -49,3 +49,7 @@ Compute $A(2,2)$.
 ### Common mistake
 
 Evaluating the inner argument as if it were an index. In $A(m,n) = A(m-1, A(m,n-1))$ the second argument of the outer call is the *value* $A(m,n-1)$, not $n-1$; using $n-1$ gives a different, smaller function.
+
+## Related concepts
+
+This lesson builds on The master theorem and applies them to The Ackermann function.

@@ -59,3 +59,11 @@ Take $M = \mathbb{RP}^2$ with homogeneous coordinates and charts $x_0 \neq 0$ an
 ### Counterexample
 
 The open Möbius band is the total space of a nontrivial interval bundle over $S^1$; its orientation double cover is the annulus $S^1 \times (-1,1)$, which is connected, confirming nonorientability. Its boundary circle, by contrast, is an orientable 1-manifold, which shows that orientability is not inherited by subspaces in either direction.
+
+### Common mistake
+
+A common mistake when working with Orientability of manifolds is to skip the step "Attach the outward normal field" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Topological manifolds and provides the foundation for Embedding theorems, De Rham cohomology, Classification of surfaces and Poincare duality.

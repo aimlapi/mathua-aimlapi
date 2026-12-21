@@ -69,3 +69,15 @@ Over `Z` the tensor-only formula is false: `H_2(RP^2 x RP^2)` is not
 `0 -> Z/2 -> H_2 -> Tor(Z/2, Z/2) -> 0`, so `H_2 = (Z/2)^2`, twice what the naive
 product predicts. The extra `Z/2` is the Tor term, and it appears in the same
 degree as the tensor term because the torsion lives in degree 1 on both factors.
+
+## Definition
+
+Over a field the answer is a direct sum of tensor products indexed by degree.
+
+### Common mistake
+
+A common mistake when working with The Kunneth formula is to skip the step "List the degrees" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain complexes and provides the foundation for Homology of tori.

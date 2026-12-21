@@ -2,6 +2,8 @@
 
 An outer product multiplies a column vector by a row vector. The result is a matrix whose entries are all pairwise products.
 
+This lesson develops Outer products in linear algebra. It brings together The outer-product formula, Trace and Rank and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The outer-product formula
 
 For vectors u and v, the outer product u v transpose has entry u sub i times v sub j at row i and column j. Every row is a multiple of v transpose. Every column is a multiple of u.
@@ -43,3 +45,11 @@ Take $u=(1,2)^T$, $v=(3,4)^T$.
 ### Common mistake
 
 Confusing $uv^T$ with the dot product $u^Tv$, which is a scalar; the order of the factors decides the shape.
+
+## Definition
+
+The result is a matrix whose entries are all pairwise products.
+
+## Related concepts
+
+This lesson builds on Matrix multiplication and applies them to Outer products.

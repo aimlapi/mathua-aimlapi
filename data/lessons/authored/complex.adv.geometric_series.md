@@ -45,3 +45,11 @@ Sum $\sum_{n\ge0}\left(\frac{1+i}{2}\right)^n$.
 ### Common mistake
 
 The formula $1/(1-z)$ is only valid inside the unit disc; using it outside gives a finite number for a divergent series. At $z=2$ the formula gives $-1$ while the series $1+2+4+\cdots$ diverges; the correct reading is that $1/(1-z)$ is the analytic continuation of the sum, not its value.
+
+## Definition
+
+The series \(1 + r + r^2 + \cdots\) converges exactly when \(|r| < 1\), and then its sum is \(\frac{1}{1-r}\).
+
+## Related concepts
+
+This lesson builds on Divide complex numbers and Geometric sequences and applies them to Complex geometric series.

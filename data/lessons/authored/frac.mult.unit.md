@@ -21,3 +21,11 @@ A unit fraction multiplies by dividing and the denominator records the division.
 The product of two unit fractions is smaller than either factor:
 \(\frac{1}{3}\times\frac{1}{4}=\frac{1}{12}\), not \(\frac{1}{7}\). Multiplying denominators
 counts a finer partition; it does not add the denominators.
+
+## Definition
+
+The numerator is unchanged and the denominator grows.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Multiplying by a unit fraction.

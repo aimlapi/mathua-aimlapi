@@ -2,6 +2,8 @@
 
 Summation notation is linear. A sum can be split, scaled or combined with another sum over the same index range.
 
+This lesson develops Properties of summation notation in precalculus. It brings together Linearity, Splitting a sum and Changing the index and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Linearity
 
 The sum of a constant times a term is the constant times the sum. The sum of a sum is the sum of the sums. These rules let a complicated sum be separated into known pieces.
@@ -44,3 +46,11 @@ Both identities follow by induction on the number of terms. For the base case $n
 ### Common mistake
 
 Splitting a product term by term, writing $\sum a_kb_k=\sum a_k\sum b_k$. Linearity holds for sums, not for products.
+
+## Definition
+
+The sum of a constant times a term is the constant times the sum.
+
+## Related concepts
+
+This lesson builds on Summation notation: evaluating sigma expressions and applies them to Properties of summation notation.

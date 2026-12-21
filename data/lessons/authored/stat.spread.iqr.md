@@ -1,5 +1,7 @@
 # The interquartile range
 
+This lesson develops The interquartile range in statistics. It brings together The middle half, Splitting at the median and Why it resists outliers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The middle half
 
 The interquartile range is the distance between the upper and lower quartiles, so it measures the spread of the middle half of the data. Half the values lie within it: the quarter below the median and the quarter above.
@@ -43,3 +45,15 @@ For a normal distribution, $Q_1 = \mu - 0.6745\sigma$ and $Q_3 = \mu + 0.6745\si
 $$IQR = 1.349\sigma, \qquad \sigma \approx \frac{IQR}{1.349}.$$
 
 The $1.5\,IQR$ fence sits about 2.7 standard deviations from the mean under normality, which is why it flags roughly $0.7\%$ of normal observations. That calibration is a convention for screening, not a test.
+
+## Definition
+
+The interquartile range is the distance between the upper and lower quartiles, so it measures the spread of the middle half of the data.
+
+### Common mistake
+
+A common mistake when working with The interquartile range is to skip the step "Define the interquartile range" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Find the median and provides the foundation for Box plots and the five-number summary and Detecting outliers.

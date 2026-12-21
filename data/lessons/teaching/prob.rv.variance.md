@@ -2,6 +2,8 @@
 
 **Variance:** $\operatorname{Var}(X) = E[(X - \mu)^2] = E[X^2] - \mu^2$, where $\mu = E[X]$.
 
+This lesson develops Variance by the second moment in probability theory. It brings together Spread about the mean, Worked: a three-point pmf and Scaling and units and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Spread about the mean
 
 Variance averages the squared distance from the mean, so it measures spread rather than location. Expanding the square and using linearity gives the computational form $E[X^2] - \mu^2$, which needs only the first two moments and avoids subtracting from every value. Squaring makes large deviations count disproportionately and keeps the two sides from cancelling.
@@ -41,3 +43,7 @@ A Bernoulli variable has $P(X=1)=p$ and $P(X=0)=1-p$. Compute its variance.
 ### Common mistake
 
 writing $\mathrm{Var}(aX)=a\mathrm{Var}(X)$. The factor is squared, so negative $a$ cannot make a variance negative.
+
+## Related concepts
+
+This lesson builds on Variance and provides the foundation for Covariance, The law of total variance, Chebyshev's inequality and Skewness and kurtosis.

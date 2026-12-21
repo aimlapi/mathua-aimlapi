@@ -41,3 +41,11 @@ Orthogonalising $Aq_j$ against all previous vectors would cost $O(kn)$ per step,
 ### Common mistake
 
 ignoring the loss of orthogonality in finite precision; duplicate Ritz values then appear and the tridiagonal spectrum is polluted.
+
+## Definition
+
+Orthogonality is inherited from symmetry rather than enforced by reorthogonalisation.
+
+## Related concepts
+
+This lesson builds on The conjugate gradient method and applies them to The Lanczos iteration.

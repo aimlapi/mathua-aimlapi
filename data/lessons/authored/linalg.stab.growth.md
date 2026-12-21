@@ -2,6 +2,8 @@
 
 The growth factor of Gaussian elimination is the largest multiplier ratio produced during the factorisation. It controls the size of the backward error.
 
+This lesson develops Growth factors in linear algebra. It brings together Definition, Bound and Practice and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 At each elimination step compare the largest entry of the remaining submatrix with the largest entry of the original matrix. The maximum ratio is the growth factor.
@@ -43,3 +45,7 @@ $A=\begin{pmatrix}10^{-20}&1\\1&1\end{pmatrix}$ without pivoting.
 ### Common mistake
 
 Assuming the bound with $\rho$ is a guarantee of accuracy; a large growth factor only shows the bound is pessimistic or the algorithm unstable, and pivoting is what keeps $\rho$ small.
+
+## Related concepts
+
+This lesson builds on LU decomposition and provides the foundation for Pivoting strategies.

@@ -45,3 +45,11 @@ Convert 4.2 km to metres and to centimetres.
 ### Common mistake
 
 Metric prefixes are powers of ten, not arbitrary factors. Treating a kilometre as 100 metres or a centimetre as 0.1 metre is a factor-of-ten error, and it compounds in area and volume. Learn the three common prefixes and their exponents.
+
+## Definition
+
+The metric system is decimal, so each unit is ten times the next smaller one, and conversions multiply or divide by powers of ten.
+
+## Related concepts
+
+This lesson builds on Multiply and divide by powers of ten and Multiply decimals and provides the foundation for Dimensional analysis, Precision and significant digits, Converting units of weight and mass and Converting square units.

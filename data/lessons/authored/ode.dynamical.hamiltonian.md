@@ -41,3 +41,11 @@ The pendulum $H=\tfrac12p^2-\cos q$.
 ### Common mistake
 
 Reading conserved energy as stability. The pendulum's upright equilibrium $q=\pi$ has a saddle, hence instability, despite $H$ being conserved.
+
+## Definition
+
+Its trajectories lie on level sets of the Hamiltonian, so the phase portrait is a contour map.
+
+## Related concepts
+
+This lesson builds on Linear systems and phase portraits and Stability of equilibria and provides the foundation for Symplectic integrators and Hamilton's equations.

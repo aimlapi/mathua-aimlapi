@@ -49,3 +49,11 @@ List the intermediate fields of $\mathbb{Q}(\sqrt2,\sqrt3)/\mathbb{Q}$.
 ### Counterexample
 
 The correspondence fails without normality of the big extension, which is why Galois is in the hypothesis. For $L = \mathbb{Q}(\sqrt[3]{2})$ over $\mathbb{Q}$ the group is trivial, so the correspondence would predict only $L$ and $\mathbb{Q}$ as intermediate fields, yet $L$ contains no proper intermediate field and the extension is not Galois, so the counting of degrees $[L:K] = 3$ against $|G| = 1$ already contradicts the theorem's conclusion. The map is not surjective onto intermediate fields in general.
+
+### Common mistake
+
+A common mistake when working with Galois correspondence is to skip the step "List subgroups of S_3" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Field extensions and splitting fields and Sylow theorems and provides the foundation for Artin's theorem.

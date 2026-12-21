@@ -1,3 +1,5 @@
+This lesson develops Complement of an event in statistics. It brings together The complement of an event, Worked example and Derivation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The complement of an event
 
 The complement of an event $A$ is the set of outcomes in the sample space that are not in $A$, written $A^c$. Because an experiment must produce some outcome, $A$ and $A^c$ are disjoint and together fill the sample space. That makes the complement the natural tool for questions phrased as "at least one" or "not". Computing the probability directly can mean adding many disjoint cases, while the complement is often a single product or a single known number. The two probabilities always add to exactly one, so knowing either gives the other.
@@ -30,3 +32,15 @@ so $P(A^c) = 1 - P(A)$. The identity holds for every event, and it is exact, not
 2. A weather model gives a 0.35 probability of snow tomorrow. What is the probability that it does not snow?
 
 Answers: (1) $1 - (1/2)^5 = 31/32$. (2) $1 - 0.35 = 0.65$.
+
+## Definition
+
+The complement of an event $A$ is the set of outcomes in the sample space that are not in $A$, written $A^c$.
+
+### Common mistake
+
+A common mistake when working with Complement of an event is to skip the step "List the outcomes outside A as A^c" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Basic probability: P(event) = favourable / total and provides the foundation for Compound events: and / or.

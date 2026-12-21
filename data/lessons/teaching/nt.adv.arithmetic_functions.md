@@ -1,5 +1,7 @@
 # Arithmetic Functions and Dirichlet Convolution
 
+This lesson develops Arithmetic functions and Dirichlet convolution in number theory. It brings together Divisor Functions, Dirichlet Convolution and Multiplicative Functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Divisor Functions
 
 An arithmetic function assigns a number to each positive integer. The divisor function d(n) counts divisors, the sum-of-divisors function sigma(n) adds them, and Euler's totient phi(n) counts the integers up to n that are coprime to n. These functions are the vocabulary in which much of elementary number theory is written.
@@ -39,3 +41,11 @@ using multiplicativity of $f$ and $g$ on coprime arguments. Commutativity follow
 ### Common mistake
 
 Convolving pointwise, $f(n)g(n)$, which is not the Dirichlet product. For $n=4$ that would give $3\cdot3=9$ instead of 10.
+
+## Definition
+
+The divisor function d(n) counts divisors, the sum-of-divisors function sigma(n) adds them, and Euler's totient phi(n) counts the integers up to n that are coprime to n.
+
+## Related concepts
+
+This lesson builds on The sum of the divisors and Möbius function and inversion and provides the foundation for Dirichlet series of arithmetic functions, Abel summation and Partitions of an integer.

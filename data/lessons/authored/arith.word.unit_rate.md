@@ -25,3 +25,11 @@ A cyclist covers 12 km in 3 hours. The unit rate is \(12 \div 3 = 4\) km per hou
 ### Common mistake
 
 Dividing the time by the distance, which gives hours per kilometre and answers a different question.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+## Related concepts
+
+This lesson builds on Multiplication word problems and Division word problems and applies them to Unit rate word problems.

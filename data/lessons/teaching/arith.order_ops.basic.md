@@ -194,3 +194,11 @@ In four plus three times two, the multiplication happens first and the answer is
 ## Worked example
 
 \(6 + 3 \times 4\). Multiply first: \(3 \times 4 = 12\), then add 6: \(6 + 12 = 18\). Reading left to right would give 36, which is wrong.
+
+## Definition
+
+Order of operations is the agreement that decides which operation in an expression is computed first, so the same expression cannot produce two answers.
+
+## Related concepts
+
+This lesson builds on Three-digit addition and Multiply two-digit numbers and provides the foundation for BODMAS with exponents.

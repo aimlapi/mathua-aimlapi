@@ -51,3 +51,7 @@ Solve $u_t=u_{xx}$ on $(0,\pi)$, zero at both ends, with $u(0,x)=\sin2x$.
 ### Common mistake
 
 Using $n\pi/L$ rather than its square as the decay rate, which makes the higher modes decay too slowly.
+
+## Related concepts
+
+This lesson builds on Wave equation and d'Alembert solution and provides the foundation for Laplace equation, Classifying a second-order PDE, Duhamel's principle and Well-posed problems.

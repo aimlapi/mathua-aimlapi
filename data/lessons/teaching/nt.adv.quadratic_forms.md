@@ -1,5 +1,7 @@
 # Binary Quadratic Forms
 
+This lesson develops Binary quadratic forms in number theory. It brings together The Discriminant, Definite and Indefinite Forms and Evaluating a Form and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Discriminant
 
 A binary quadratic form is an expression a x squared plus b x y plus c y squared with integer coefficients. Its discriminant is b squared minus four a c. The discriminant is unchanged by a change of variables with determinant one, so it classifies forms into equivalence classes.
@@ -39,3 +41,11 @@ Reduce $f(x,y)=2x^2+5xy+3y^2$.
 ### Common mistake
 
 Assuming $\Delta$ identifies a form uniquely: many inequivalent forms share a discriminant, which is why the class number is interesting.
+
+## Definition
+
+A binary quadratic form is an expression a x squared plus b x y plus c y squared with integer coefficients.
+
+## Related concepts
+
+This lesson builds on Legendre symbol and Sums of two squares and provides the foundation for The Markov equation and Lattice reduction.

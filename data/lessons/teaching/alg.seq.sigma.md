@@ -39,3 +39,7 @@ Evaluate $\sum_{k=1}^{10}(2k-1)$.
 ### Common mistake
 
 Applying $\sum k=n(n+1)/2$ with $n$ equal to the last index plus one, or forgetting that $\sum 1$ contributes $n$, not 1.
+
+## Related concepts
+
+This lesson builds on Sum of arithmetic series and applies them to Sigma notation.

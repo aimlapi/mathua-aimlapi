@@ -1,5 +1,7 @@
 # Tessellations and angle sums
 
+This lesson develops Tessellations and angle sums in geometry. It brings together Angle sums, Regular angles and Polygons around a vertex and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Angle sums
 
 The interior angles of an n-gon sum to (n - 2) times 180 degrees. This follows by dividing the polygon into n - 2 triangles from one vertex.
@@ -31,3 +33,19 @@ At each vertex the angles of the meeting polygons must sum to 360°. For k congr
 ## Worked example
 
 Can regular octagons tile the plane alone? **Step 1.** Interior angle 135°. **Step 2.** 360/135 is not an integer. **Step 3.** Three octagons give 405°, too much. **Answer.** No, though octagons with squares do tile. **Check.** The truncated square tiling uses 135 + 135 + 90 = 360 at each vertex.
+
+## Definition
+
+This is why the number of regular polygons meeting at a vertex is limited.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Tessellations and angle sums is to skip the step "Identify the given information for angle sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The interior-angle sum of a polygon and applies them to Tessellations and angle sums.

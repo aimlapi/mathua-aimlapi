@@ -2,6 +2,8 @@
 
 Momentum accumulates past steps in a velocity, which damps oscillation across a narrow valley and accelerates along it.
 
+This lesson develops Momentum in optimization. It brings together The recursion, The effective step and Oscillation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The recursion
 
 The velocity is the decay factor times the old velocity minus the step times the gradient, and the point moves by the velocity. The decay factor sets how long memory lasts.
@@ -39,3 +41,11 @@ Unrolling \(v_k=\beta v_{k-1}-\eta g_k\) gives \(v_k=-\eta\sum_{j}\beta^{k-j}g_j
 ### Common mistake
 
 Turning momentum on and forgetting the effective step. The velocity amplifies the step by about \(1/(1-\beta)\), so a rate that was stable without momentum can diverge with it.
+
+## Definition
+
+The velocity is the decay factor times the old velocity minus the step times the gradient, and the point moves by the velocity.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Adam and Optimistic gradient.

@@ -1,5 +1,7 @@
 # Cholesky Factorization
 
+This lesson develops Cholesky factorization in numerical analysis. It brings together Symmetric Positive Definite Matrices, The Cholesky Factor and Solving with the Factor and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Symmetric Positive Definite Matrices
 
 A symmetric matrix is positive definite when every nonzero vector v satisfies v^T A v > 0. This condition guarantees that all eigenvalues are positive and that the matrix has a square-root factor with real entries.
@@ -45,3 +47,11 @@ The LDL factorisation of a positive definite matrix has positive pivots, since e
 ### Common mistake
 
 attempting Cholesky on an indefinite matrix; the square root of a negative pivot appears, which is the intended failure signal.
+
+## Definition
+
+A symmetric matrix is positive definite when every nonzero vector v satisfies v^T A v > 0.
+
+## Related concepts
+
+This lesson builds on LU factorization and The spectral theorem for symmetric matrices and provides the foundation for The generalized eigenvalue problem.

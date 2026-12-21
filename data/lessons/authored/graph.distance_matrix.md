@@ -2,6 +2,8 @@
 
 The distance matrix records shortest-path distances, and its spectrum carries global information about the graph.
 
+This lesson develops The distance matrix in graph theory. It brings together The matrix, Path sums and Diameter and radius and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The matrix
 
 The distance matrix \(D\) has entry \(d(i,j)\), the length of a shortest path. It is symmetric with zero diagonal, and it has size \(n\times n\).
@@ -42,3 +44,11 @@ $$\begin{pmatrix}0&1&2&3\\1&0&1&2\\2&1&0&1\\3&2&1&0\end{pmatrix}.$$
 ### Common mistake
 
 reading distances from the adjacency matrix instead of taking powers; $A^k$ counts walks of length $k$, and the smallest $k$ with a nonzero entry gives the distance.
+
+## Definition
+
+It is symmetric with zero diagonal, and it has size \(n\times n\).
+
+## Related concepts
+
+This lesson builds on Distance and diameter and applies them to The distance matrix.

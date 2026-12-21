@@ -1,3 +1,5 @@
+This lesson develops Trigonometric substitution for integrals in calc2. It brings together How trigonometric substitution works, From substitutions to geometry and The form \\(\sqrt{a^2-x^2}\\) and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## How trigonometric substitution works
 
 Trigonometric substitution is a method for evaluating [integrals](<../indefinite-integrals/>) that contain [square roots](<../radicals/>) of quadratic expressions. Certain algebraic forms become considerably easier to handle once they are rewritten using the [Pythagorean identities](<../pythagorean-identity/>) of trigonometry. The method consists of a change of variables \(x=\phi(\theta)\) chosen so that the quadratic expression under the radical is transformed into the square of a trigonometric function in the new variable.
@@ -427,3 +429,11 @@ Requires
 Enables
 
 The following concepts, [Indefinite Integrals](https://algebrica.org/indefinite-integrals/), [Integration by Substitution](https://algebrica.org/integration-by-substitution/), [Pythagorean Identity](https://algebrica.org/pythagorean-identity/), are required as prerequisites for this entry.
+
+### Common mistake
+
+A common mistake when working with Trigonometric substitution for integrals is to skip the step "Match sqrt(a^2-x^2) to x = a sin th" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on U-substitution and provides the foundation for Integrals yielding inverse trigonometric functions and Elliptic integrals.

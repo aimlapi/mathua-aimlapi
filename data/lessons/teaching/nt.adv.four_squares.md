@@ -1,5 +1,7 @@
 # Lagrange's Four-Square Theorem
 
+This lesson develops Lagrange's four-square theorem in number theory. It brings together Lagrange's Theorem, Two and Three Squares and Counting Representations and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Lagrange's Theorem
 
 Lagrange's four-square theorem states that every nonnegative integer is a sum of four integer squares. One square is sometimes enough, two squares cover many numbers, and three squares cover all numbers except those of the form four to the a times eight b plus seven. The theorem guarantees that the fourth square is always available.
@@ -43,3 +45,11 @@ Write 23 as four squares.
 ### Common mistake
 
 Believing three squares always suffice: Legendre's criterion says $n=4^a(8b+7)$ needs four, and 7, 15, 23 are the first such numbers.
+
+## Definition
+
+Lagrange's four-square theorem states that every nonnegative integer is a sum of four integer squares.
+
+## Related concepts
+
+This lesson builds on Sums of two squares and Quadratic residues and provides the foundation for Sums of three squares and Waring's problem.

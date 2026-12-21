@@ -55,3 +55,11 @@ Simplify $\dfrac{x^2-1}{x^2-4}\cdot\dfrac{x+2}{x+1}$.
 ### Common mistake
 
 Inverting the wrong fraction when dividing, or forgetting to exclude the zeros of the cancelled factors.
+
+## Definition
+
+Multiplication of rational expressions is direct: multiply numerators and multiply denominators, then cancel.
+
+## Related concepts
+
+This lesson builds on Simplifying rational expressions and applies them to Multiply and divide rational expressions.

@@ -39,3 +39,11 @@ Show $f(x) = x^2$ is uniformly continuous on $[0,2]$ and find a modulus.
 ### Counterexample
 
 The same function on $\mathbb{R}$ is not uniformly continuous. For $x_n = n$ and $y_n = n + 1/n$ the inputs differ by $1/n \to 0$ while $|x_n^2 - y_n^2| = 2 + 1/n^2 \ge 2$. Similarly $1/x$ on $(0,1)$ has $|f(1/n) - f(1/(n+1))| = 1$, so no single $\delta$ serves all points; both failures come from the domain not being compact.
+
+### Common mistake
+
+A common mistake when working with Uniform continuity is to skip the step "Fix epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform continuity and Continuity and its algebra and provides the foundation for Uniform convergence, Uniform limits of continuous functions and Lipschitz continuity.

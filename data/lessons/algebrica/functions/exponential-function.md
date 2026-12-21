@@ -1,3 +1,5 @@
+This lesson develops Exponential functions: growth and decay in algebra. It brings together The exponential function, Exponential behavior and Applications and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 1.The exponential function is a [function](<../functions/>) of the form:
@@ -39,7 +41,7 @@ $$a^{-x} = \frac{1}{a^x}$$
 $$ \begin{align} \lim_{x \to -\infty} a^x &= 0^+ \\\\[6pt] \lim_{x \to +\infty} a^x &= +\infty \end{align} $$
 
 > 9.
-> 
+>
 > When $a > 1,$ the exponential function grows without bound as $x \to +\infty$ and approaches zero from above as $x \to -\infty.$ Each unit increase in $x$ multiplies the value of the function by the constant factor $a.$
 
 ## Properties for $a$ between zero and one
@@ -63,7 +65,7 @@ $$ \begin{align} \lim_{x \to -\infty} a^x &= 0^+ \\\\[6pt] \lim_{x \to +\infty} 
 $$ \begin{align} \lim_{x \to -\infty} a^x &= +\infty \\\\[6pt] \lim_{x \to +\infty} a^x &= 0^+ \end{align} $$
 
 > 13.
-> 
+>
 > When $0 < a < 1,$ the exponential function decreases without bound as $x \to -\infty$ and approaches zero from above as $x \to +\infty.$ Each unit increase in $x$ multiplies the value of the function by the constant factor $a,$ which is less than one.
 
 ## Properties for $a$ equal to one
@@ -161,17 +163,17 @@ $$\log x \ll x^k \ll a^x \ll x!$$
 
 34.The table below illustrates this hierarchy for $a = 2.$
 
-$x$| $\log_2 x$| $x^2$| $2^x$| $x!$  
----|---|---|---|---  
-1| 0| 1| 2| 1  
-2| 1| 4| 4| 2  
-4| 2| 16| 16| 24  
-8| 3| 64| 256| 40,320  
-16| 4| 256| 65,536| 2.09 × 10¹³  
-32| 5| 1024| 4.29 × 10⁹| 2.63 × 10³⁵  
-  
+$x$| $\log_2 x$| $x^2$| $2^x$| $x!$
+---|---|---|---|---
+1| 0| 1| 2| 1
+2| 1| 4| 4| 2
+4| 2| 16| 16| 24
+8| 3| 64| 256| 40,320
+16| 4| 256| 65,536| 2.09 × 10¹³
+32| 5| 1024| 4.29 × 10⁹| 2.63 × 10³⁵
+
 > 35.
-> 
+>
 > The hierarchy $\log x \ll x^k \ll a^x \ll x!$ appears in [asymptotic](<../asymptotes/>) analysis and in the classification of [algorithm complexity](<../big-o-notation/>) in computer science, where time and space requirements are measured against these growth rates.
 
 ## Hyperbolic functions derived from the exponential function
@@ -187,7 +189,7 @@ $$\tanh(x) = \frac{\sinh(x)}{\cosh(x)} \quad x \in \mathbb{R} \quad \tanh(x) \in
 37.Because they are defined through the exponential function, hyperbolic functions are smooth and differentiable over $\mathbb{R}.$ The function $\tanh(x)$ is bounded, unlike $\sinh(x)$ and $\cosh(x),$ which grow without bound as $x \to \pm\infty.$
 
 > 38.
-> 
+>
 > Their definitions mirror those of the [trigonometric functions](<../sine-and-cosine/>), with the difference that $\cosh$ and $\sinh$ parametrize the unit [hyperbola](<../hyperbola/>) $x^2 - y^2 = 1$ rather than the [unit circle](<../unit-circle/>) $x^2 + y^2 = 1.$
 
 The Graph
@@ -229,3 +231,7 @@ The functional identity follows from the exponent law $a^{x+y}=a^xa^y$. Strict m
 ### Common mistake
 
 writing the range as $[0,\infty)$ or claiming the graph meets the $x$-axis.
+
+## Definition
+
+1.The exponential function is a [function](<../functions/>) of the form:.

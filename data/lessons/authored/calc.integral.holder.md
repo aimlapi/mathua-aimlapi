@@ -1,5 +1,7 @@
 # Holder's inequality for integrals
 
+This lesson develops Holder's inequality for integrals in calc2. It brings together The inequality, Conjugate exponents and A worked pair and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inequality
 
 Holder's inequality bounds an integral of a product by two separate integrals: \(\int |fg| \le (\int |f|^p)^{1/p}(\int |g|^q)^{1/q}\). Equality holds when \(|f|^p\) is proportional to \(|g|^q\), which is the case of proportional powers throughout the interval. The discrete and integral forms are proved the same way, from Young's inequality for a product of two numbers.
@@ -33,3 +35,15 @@ Integrating over the interval gives
 $$\frac{\|fg\|_1}{\|f\|_p\|g\|_q}\le\frac1p+\frac1q=1,$$
 
 which is Hölder's inequality. The case $p=q=2$ is Cauchy-Schwarz, obtained from $2AB\le A^2+B^2$. Equality in Young's inequality requires $A^p=B^q$, so equality in Hölder requires $|f|^p$ and $|g|^q$ proportional almost everywhere.
+
+## Definition
+
+Equality holds when \(|f|^p\) is proportional to \(|g|^q\), which is the case of proportional powers throughout the interval.
+
+### Common mistake
+
+A common mistake when working with Holder's inequality for integrals is to skip the step "State Holder's inequality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Properties of definite integrals and Riemann sums and applies them to Holder's inequality for integrals.

@@ -2,6 +2,8 @@
 
 A constructive proof of an existential statement exhibits the object it claims exists. The witness may come with an algorithm, which makes the proof computationally useful.
 
+This lesson develops Constructive proofs in discrete math. It brings together Witnesses, Algorithms as witnesses and Constructive logic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Witnesses
 
 To prove \(\exists x\,P(x)\), produce a specific \(x\) and verify \(P(x)\). The verification is part of the proof and cannot be omitted.
@@ -41,3 +43,11 @@ Find integers $a,b$ with $3a+5b=1$.
 ### Common mistake
 
 Proving that a solution must exist without producing one, and calling that constructive. "By the Euclidean algorithm some pair exists" states existence; only an exhibited pair plus a check is constructive.
+
+## Definition
+
+The verification is part of the proof and cannot be omitted.
+
+## Related concepts
+
+This lesson builds on Proof by cases and applies them to Constructive proofs.

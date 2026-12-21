@@ -2,6 +2,8 @@
 
 The number of poles inside a contour is read from the denominator's factors.
 
+This lesson develops Counting poles in complex numbers. It brings together Inside, Outside and Multiplicity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Inside
 
 Factor the denominator and count the roots that lie inside the contour, with multiplicity.
@@ -45,3 +47,11 @@ Count the poles of $\tan z = \dfrac{\sin z}{\cos z}$ in $|z| < 4$, with orders.
 ### Common mistake
 
 Including $3\pi/2$ because it is "in the same family". Its modulus 4.712 exceeds 4; the bound is the boundary of the question, not a suggestion.
+
+## Definition
+
+The number of poles inside a contour is read from the denominator's factors.
+
+## Related concepts
+
+This lesson builds on The argument principle and applies them to Counting poles.

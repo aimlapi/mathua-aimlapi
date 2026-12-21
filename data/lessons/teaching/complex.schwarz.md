@@ -64,3 +64,7 @@ $$f\left(\tfrac12\right) = \tfrac12\cdot\frac{1}{1.25} = \frac{2}{5},\qquad \lef
 ### Common mistake
 
 Applying the lemma to a map that does not fix the origin, such as $f(z) = (z + 1/2)/(1 + z/2)$, which sends 0 to $1/2$. The hypothesis $f(0)=0$ is what makes $f(z)/z$ analytic.
+
+## Related concepts
+
+This lesson builds on Conformal mappings and applies them to Schwarz lemma.

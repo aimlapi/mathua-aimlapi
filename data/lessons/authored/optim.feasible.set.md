@@ -39,3 +39,11 @@ The feasible set is the intersection of the sets defined by the individual const
 ### Common mistake
 
 Checking only the vertices. A vertex test finds the optimum of a linear objective but says nothing about whether the interior is feasible, and for a nonlinear objective the interior often holds the answer.
+
+## Definition
+
+The feasible set is every point that satisfies all constraints at once.
+
+## Related concepts
+
+This lesson builds on Anatomy of an optimization problem and provides the foundation for Linear programming standard form.

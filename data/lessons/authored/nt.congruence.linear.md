@@ -1,5 +1,7 @@
 # Linear congruences
 
+This lesson develops Linear congruences in number theory. It brings together Invertible coefficients, When the coefficient is not a unit and Least non-negative solutions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Invertible coefficients
 
 A congruence whose coefficient is coprime to the modulus can be solved by multiplying both sides by the coefficient's inverse. That inverse exists because of the coprimality, and it turns the congruence into one whose coefficient is one.
@@ -45,3 +47,11 @@ Solve $6x\equiv 9\pmod{15}$.
 ### Common mistake
 
 Dividing both sides by $g$ and forgetting to divide the modulus as well, which silently drops two of the three solutions.
+
+## Definition
+
+A congruence whose coefficient is coprime to the modulus can be solved by multiplying both sides by the coefficient's inverse.
+
+## Related concepts
+
+This lesson builds on Congruence relations and provides the foundation for Hensel's lemma.

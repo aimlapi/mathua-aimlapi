@@ -44,3 +44,11 @@ Compute the interior, closure and boundary of $A=[0,1)\cup\{2\}$ in $\mathbb{R}$
 ### Counterexample
 
 $\operatorname{int}\mathbb{Q}=\emptyset$ and $\overline{\mathbb{Q}}=\mathbb{R}$, so $\partial\mathbb{Q}=\mathbb{R}$. A set can therefore equal its boundary while being dense, which is why "boundary" must not be pictured as a curve: the formulas above, not the picture, are the definition.
+
+### Common mistake
+
+A common mistake when working with Interior, closure and boundary is to skip the step "Find the largest open set inside A" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and provides the foundation for Dense sets and separability.

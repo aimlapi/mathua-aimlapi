@@ -1,5 +1,7 @@
 # The Riemann Mapping Theorem
 
+This lesson develops The Riemann mapping theorem in complex numbers. It brings together Conformal equivalence, The mapping theorem and Boundary behaviour and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Conformal equivalence
 
 Two domains are conformally equivalent when a one-to-one analytic map sends one onto the other with an analytic inverse. Conformal equivalence preserves angles, harmonic functions and the local structure of analytic functions. The unit disc is the model domain for the simply connected case.
@@ -57,3 +59,11 @@ $$\varphi(i) = \frac{i-1}{i+1}\cdot\frac{1-i}{1-i} = \frac{2i}{2} = i, \qquad |\
 ### Common mistake
 
 Forgetting the properness hypothesis. The theorem is about $D \subsetneq \mathbb{C}$; the whole plane is simply connected but no analytic bijection $\mathbb{C} \to \mathbb{D}$ exists, by Liouville applied to the inverse.
+
+## Definition
+
+Two domains are conformally equivalent when a one-to-one analytic map sends one onto the other with an analytic inverse.
+
+## Related concepts
+
+This lesson builds on Conformal mappings and Domains in the complex plane and applies them to The Riemann mapping theorem.

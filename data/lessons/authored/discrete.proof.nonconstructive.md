@@ -2,6 +2,8 @@
 
 A nonconstructive proof establishes that an object exists without producing it. Counting arguments and contradiction are the usual routes.
 
+This lesson develops Nonconstructive proofs in discrete math. It brings together Counting, Contradiction and The cost and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Counting
 
 If more objects have a property than fail it, one with the property must exist. The proof never names that object.
@@ -43,3 +45,11 @@ Show that among any 367 people two share a birthday.
 ### Common mistake
 
 Presenting a counting argument and then claiming it identifies the pair. The pigeonhole principle proves existence only; finding the pair needs additional information.
+
+## Definition
+
+Counting arguments and contradiction are the usual routes.
+
+## Related concepts
+
+This lesson builds on Proof by cases and applies them to Nonconstructive proofs.

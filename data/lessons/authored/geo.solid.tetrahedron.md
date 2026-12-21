@@ -2,6 +2,8 @@
 
 A regular tetrahedron has four equilateral triangular faces. It is the simplest Platonic solid and the three-dimensional simplex.
 
+This lesson develops Regular tetrahedra in geometry. It brings together Faces and vertices, The height and Symmetry and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Faces and vertices
 
 A tetrahedron has four faces, four vertices and six edges. Each vertex meets three faces.
@@ -31,3 +33,19 @@ The faces are equilateral triangles of area (√3/4)a², and the height follows 
 ## Worked example
 
 Find the volume of a regular tetrahedron of edge 3. **Step 1.** a³ = 27. **Step 2.** 27/(6√2) = 27√2/12. **Step 3.** Numerically 3.18. **Answer.** 9√2/4 ≈ 3.18 cubic units. **Check.** The height is 3√(2/3) ≈ 2.449, and ⅓·(9√3/4)·2.449 ≈ 3.18, matching.
+
+## Definition
+
+It is the simplest Platonic solid and the three-dimensional simplex.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Regular tetrahedra is to skip the step "Count the faces" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The volume of a pyramid and provides the foundation for Regular octahedra.

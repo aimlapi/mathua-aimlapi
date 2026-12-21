@@ -37,3 +37,7 @@ Fix $x$ not a node and let $g(t)=f(t)-p(t)-K\prod(t-x_i)$, choosing $K$ so that 
 ### Common mistake
 
 using the bound at the midpoint when the maximum of the derivative is taken over a larger interval, which understates the error.
+
+## Related concepts
+
+This lesson builds on Lagrange interpolation and provides the foundation for Chebyshev nodes and Extrapolation and its dangers.

@@ -45,3 +45,11 @@ Let $V=\mathbb R^3$ with basis $e_1,e_2,e_3$.
 ### Common mistake
 
 Including the pairs $i=j$, which are zero, or counting both orders and so doubling the dimension.
+
+## Definition
+
+The exterior square is the quotient of the tensor square by the relation that identifies a tensor with the negative of its swap.
+
+## Related concepts
+
+This lesson builds on Tensor products of vector spaces and provides the foundation for Wedge products of vectors.

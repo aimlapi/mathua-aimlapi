@@ -2,6 +2,8 @@
 
 A parabola is the set of points equidistant from a focus and a directrix. Its standard form makes both easy to read.
 
+This lesson develops Focus and directrix of a parabola in algebra. It brings together The standard form, Focus and directrix and The latus rectum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The standard form
 
 The upward parabola \(y=x^2/(4p)\) has vertex at the origin. The number \(p\) is the distance from the vertex to the focus.
@@ -47,3 +49,11 @@ Find the focus and directrix of $y^2=12x$.
 ### Common mistake
 
 Placing the focus at $(0,p)$ for a parabola opening right, or using $p=12$ instead of $p=3$.
+
+## Definition
+
+A parabola is the set of points equidistant from a focus and a directrix.
+
+## Related concepts
+
+This lesson builds on Parabola: equation and graph and applies them to Focus and directrix of a parabola.

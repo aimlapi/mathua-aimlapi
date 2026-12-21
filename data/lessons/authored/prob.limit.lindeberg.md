@@ -72,3 +72,11 @@ unbounded variables provided that their contribution above any fixed multiple of
 the total scale \(s_n\) becomes negligible. A single heavy-tailed term can satisfy
 boundedness yet fail Lindeberg, and a bounded array can satisfy Lindeberg without
 any uniform bound across \(n\).
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on The central limit theorem and applies them to The Lindeberg condition.

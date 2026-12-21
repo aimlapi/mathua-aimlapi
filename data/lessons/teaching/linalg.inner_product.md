@@ -49,3 +49,7 @@ Check the inequality for $u=(1,2)$, $v=(3,-1)$.
 ### Common mistake
 
 Applying the inequality to a complex inner product without the absolute value; there $u\cdot v$ can be complex and only $|u\cdot v|\le\|u\|\|v\|$ is meaningful.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and Span and linear independence and provides the foundation for QR decomposition, Orthogonal complements, The spectral theorem for symmetric matrices and The Gram-Schmidt process.

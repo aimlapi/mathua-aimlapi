@@ -1,5 +1,7 @@
 # Domain of a Composite Function
 
+This lesson develops Domain of a composite function in algebra. It brings together Composition Order, Inner Domain and Outer Restrictions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Composition Order
 
 The composite function f(g(x)) applies g first and then f. Its domain is not simply the domain of g. A value x must be allowed by g, and the output g(x) must be allowed by f. Both conditions have to hold, so the domain of the composite is the set of x in the domain of g for which g(x) lies in the domain of f. Missing the second condition is the usual mistake.
@@ -29,3 +31,11 @@ The domain of $f\\circ g$ is $\\{x\\in D_g: g(x)\\in D_f\\}$, a subset of $D_g$ 
 ### Common mistake
 
 Writing $\mathbb R$ because both formulas look defined, ignoring the restricted range of $g$.
+
+## Definition
+
+Its domain is not simply the domain of g.
+
+## Related concepts
+
+This lesson builds on Composite functions and Determining the domain of a function and applies them to Domain of a composite function.

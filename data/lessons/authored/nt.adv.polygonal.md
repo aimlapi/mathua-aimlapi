@@ -2,6 +2,8 @@
 
 Polygonal numbers arrange dots into regular polygons. The s-gonal sequence is quadratic in the index, and its consecutive differences are arithmetic.
 
+This lesson develops Polygonal numbers in number theory. It brings together The polygonal formula, Recovering the index and Consecutive differences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The polygonal formula
 
 The nth s-gonal number is ((s minus 2) n squared minus (s minus 4) n) divided by 2. For s equal to 3 it gives the triangular numbers, and for s equal to 4 it gives the squares. The formula is a quadratic polynomial in n.
@@ -45,3 +47,11 @@ Compute the fourth pentagonal and hexagonal numbers.
 ### Common mistake
 
 Using the index $n$ as the number of dots on a side without adding the extra dot of the figure. The formula already encodes that; substituting $k=5,n=4$ must give 22, not $3\cdot 4+1=13$.
+
+## Definition
+
+The s-gonal sequence is quadratic in the index, and its consecutive differences are arithmetic.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for Pentagonal numbers.

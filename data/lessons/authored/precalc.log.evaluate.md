@@ -1,5 +1,7 @@
 # Evaluating logarithms
 
+This lesson develops Evaluating logarithms in precalculus. It brings together The definition, The rules and Common values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 \(\log_a b\) is the exponent that turns \(a\) into \(b\): it is the \(x\) with \(a^x = b\). So \(\log_2 8 = 3\) because \(2^3 = 8\), and the definition is the whole method for exact values.
@@ -47,3 +49,7 @@ Evaluate $\log_3 81$ and $\log_2 10$.
 ### Common mistake
 
 Writing $\log_2 10=\ln 10-\ln 2=1.609$. Change of base is a quotient of logarithms, not a difference.
+
+## Related concepts
+
+This lesson builds on What is a logarithm and provides the foundation for Solving logarithmic equations, Logarithmic scales, Changing the logarithm base and The laws of logarithms.

@@ -37,3 +37,7 @@ The variance of an average is $\frac1{B^2}\sum_{i,j}\mathrm{Cov}(f_i,f_j)=\frac1
 ### Common mistake
 
 adding more trees to a fully correlated ensemble; the variance stops improving at the correlation floor.
+
+## Related concepts
+
+This lesson builds on Gini impurity and Train/validation split and cross-validation and provides the foundation for Gradient boosting, Stacking ensembles and Voting classifiers.

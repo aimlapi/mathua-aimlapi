@@ -38,3 +38,11 @@ Comparing hundredths: \(0.370<0.375<0.400\), so \(37\%<\frac{3}{8}<0.4\).
 A percent is a fraction over 100, so \(37\%=0.37\), not 3.7. Dividing by 100 moves the
 decimal point two places left, and only one place left is the common slip. Keeping the entries in
 different forms and comparing the numerals 37, 3 and 4 is invalid because the units differ.
+
+## Definition
+
+A single quantity can be written as a fraction, as a decimal or as a percent, and each form is useful in a different setting.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal and Compare fractions: which is larger and applies them to Comparing fractions decimals and percents.

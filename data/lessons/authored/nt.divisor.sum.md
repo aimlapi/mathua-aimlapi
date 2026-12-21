@@ -1,5 +1,7 @@
 # The sum of the divisors
 
+This lesson develops The sum of the divisors in number theory. It brings together Each prime contributes a series, Multiplying the series and Perfect numbers and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Each prime contributes a series
 
 The divisors of a prime power are the powers below it, so their sum is a geometric series. For the whole number, every divisor is a product of one choice from each prime's list, and the sum over all of them factors accordingly.
@@ -41,3 +43,11 @@ Expanding $\prod_i(1+p_i+\cdots+p_i^{a_i})$ yields exactly the terms $p_1^{b_1}\
 ### Common mistake
 
 Applying the geometric formula to only the largest prime power, or writing $(p^{a+1}-1)/p$ because the denominator is forgotten. For $p=3,a=2$ that gives $26/3$, which is not an integer and cannot be a divisor sum.
+
+## Definition
+
+The divisors of a prime power are the powers below it, so their sum is a geometric series.
+
+## Related concepts
+
+This lesson builds on Counting divisors and provides the foundation for Arithmetic functions and Dirichlet convolution and Aliquot sums.

@@ -67,3 +67,11 @@ m(4)=u_1+u_2+u_3+u_4
 ### Common mistake
 
 The renewal count is not exactly \(t/\mu\) at a finite time. Here the asymptotic rate predicts 2 renewals by time 4, while the exact mean is 1.827. The limit describes a long horizon, and the gap is the lattice effect of integer interarrival times.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on The Poisson process and applies them to Renewal theory.

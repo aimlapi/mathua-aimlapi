@@ -39,3 +39,11 @@ SVRG converges linearly with a constant step for strongly convex smooth objectiv
 ### Common mistake
 
 Skipping the snapshot pass. Without the full gradient the correction has nothing to subtract, and the variance reduction disappears.
+
+## Definition
+
+Full gradients are accurate and expensive.
+
+## Related concepts
+
+This lesson builds on Variance reduction and A gradient descent step and provides the foundation for The SAGA estimator, Control variates, Snapshots and epochs and Gradient aggregation.

@@ -46,3 +46,11 @@ $$ d(x_n,(0,1)) = \sqrt{(1/n)^2 + (1/n)^2} = \frac{\sqrt{2}}{n}. $$
 ### Counterexample
 
 With the discrete metric $d(x,y)=1$ for $x \ne y$, a sequence converges only if it is eventually constant. The sequence $1/n$ is Cauchy-looking but does not converge: for $\varepsilon = 1/2$ every tail contains two distinct points at distance 1. Convergence is a statement about the topology, so changing the metric without changing the underlying set can destroy it.
+
+### Common mistake
+
+A common mistake when working with Convergence in metric spaces is to skip the step "Bound the distance to the limit" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and provides the foundation for Completeness and Cauchy sequences.

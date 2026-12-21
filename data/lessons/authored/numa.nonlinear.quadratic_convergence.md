@@ -41,3 +41,7 @@ Iterating the inequality gives $\|e_k\|\le C^{-1}(C\|e_0\|)^{2^k}$ by induction:
 ### Common mistake
 
 expecting quadratic convergence far from the root; outside the neighbourhood of $x^*$ Newton can diverge or cycle.
+
+## Related concepts
+
+This lesson builds on Newton's method for systems and applies them to Quadratic convergence.

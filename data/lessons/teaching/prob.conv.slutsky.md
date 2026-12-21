@@ -39,3 +39,7 @@ A sample of size 100 has mean 5.2 and sample standard deviation 2.0. Test the nu
 ### Common mistake
 
 applying Slutsky when the scale estimate converges to a random limit rather than a constant. The theorem needs a constant $c$; a denominator that keeps its own randomness changes the limit law.
+
+## Related concepts
+
+This lesson builds on Convergence in distribution and applies them to Slutsky's theorem.

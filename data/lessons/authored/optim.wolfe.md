@@ -37,3 +37,11 @@ For a continuously differentiable function bounded below along the direction, a 
 ### Common mistake
 
 Forgetting \(c_1<c_2\). With the constants reversed the two inequalities can exclude each other and no step is ever accepted.
+
+## Definition
+
+The first ensures progress, the second ensures the step is long enough that the slope has flattened appreciably.
+
+## Related concepts
+
+This lesson builds on The Armijo condition and provides the foundation for The BFGS update, Limited-memory quasi-Newton and Interpolation line search.

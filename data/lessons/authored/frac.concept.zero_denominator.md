@@ -27,3 +27,7 @@ Cancelling a common factor can hide a zero denominator.
 The expression \((x-3)/((x-3)(x+2))\) simplifies to \(1/(x+2)\), but it is still undefined at
 \(x=3\), where the original denominator is zero. Simplification does not restore a value that
 the original expression never had.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and applies them to Why the denominator cannot be zero.

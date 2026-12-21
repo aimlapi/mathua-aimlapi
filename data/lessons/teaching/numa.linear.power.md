@@ -35,3 +35,7 @@ Expand $v_0=\sum c_iu_i$ in the eigenbasis. Then $A^kv_0=\sum c_i\lambda_i^ku_i=
 ### Common mistake
 
 applying the power method when the two largest eigenvalues have equal modulus; the iterates then oscillate and do not converge.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and provides the foundation for Inverse power iteration, The Rayleigh quotient and Deflation.

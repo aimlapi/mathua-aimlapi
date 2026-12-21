@@ -2,6 +2,8 @@
 
 Bessel functions solve the radial part of the Laplacian in polar coordinates.
 
+This lesson develops Bessel functions of the first kind in calc3. It brings together The Bessel equation, The series solution and A worked value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Bessel equation
 
 The equation is \(x^{2}y''+xy'+(x^{2}-n^{2})y=0\) for a nonnegative integer order \(n\).
@@ -60,3 +62,11 @@ has only even powers. Both hold.
 
 Assuming $J_n$ vanishes at multiples of $\pi$ like sines. The zeros $2.405,5.520,8.654,\dots$ are
 not equally spaced, and $J_0(0)=1$ while $\sin0=0$.
+
+## Definition
+
+The equation is \(x^{2}y''+xy'+(x^{2}-n^{2})y=0\) for a nonnegative integer order \(n\).
+
+## Related concepts
+
+This lesson builds on Sturm-Liouville problems and applies them to Bessel functions of the first kind.

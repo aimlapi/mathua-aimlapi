@@ -2,6 +2,8 @@
 
 Schur's lemma studies Schur's lemma constrains maps between irreducible representations. The lesson separates the setup, the computation and the interpretation so practice can test each move.
 
+This lesson develops Schur's lemma in abstract algebra. It brings together Endomorphisms, Division algebras and Intertwiners and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Endomorphisms
 
 Endomorphisms starts from the defining objects. Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
@@ -43,3 +45,15 @@ Count the equivariant endomorphisms of an irreducible complex representation.
 ### Counterexample
 
 Algebraic closure matters, and over $\mathbb{R}$ Schur's lemma takes a weaker form. The 2-dimensional real representation of $C_3$ by rotation on $\mathbb{R}^2$ is irreducible over $\mathbb{R}$, but the rotation by $120^\circ$ is an equivariant endomorphism that is not a scalar multiple of the identity; it satisfies $T^2 + T + 1 = 0$. Non-scalar endomorphisms exist because the characteristic polynomial has no real root, and the division algebra of endomorphisms is $\mathbb{C}$, not $\mathbb{R}$.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+### Common mistake
+
+A common mistake when working with Schur's lemma is to skip the step "State the relation behind schur's lemma" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Group representations and applies them to Schur's lemma.

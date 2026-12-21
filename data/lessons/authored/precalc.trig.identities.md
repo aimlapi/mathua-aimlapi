@@ -2,6 +2,8 @@
 
 The Pythagorean identities follow from the unit circle. Dividing the defining identity by cosine squared or sine squared produces the tangent and cotangent forms.
 
+This lesson develops Pythagorean identities in precalculus. It brings together The main identity, Dividing through and Using an identity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The main identity
 
 Sine squared plus cosine squared equals one for every angle, because the point lies on the unit circle.
@@ -47,3 +49,11 @@ Given $\sin\theta=\frac35$ with $\theta$ in quadrant II, find $\cos\theta$, $\ta
 ### Common mistake
 
 Writing $\sin 2\theta=2\sin\theta$. The correct double-angle form is $2\sin\theta\cos\theta$; the mistaken version would give $\frac65$, outside the range of sine.
+
+## Definition
+
+Every form is the same circle equation in different coordinates.
+
+## Related concepts
+
+This lesson builds on The unit circle and applies them to Pythagorean identities.

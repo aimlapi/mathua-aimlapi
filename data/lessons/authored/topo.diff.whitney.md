@@ -43,3 +43,15 @@ Take $M = S^2$, so $m = 2$.
 ### Counterexample
 
 The Klein bottle $K$ is a compact surface, so Whitney guarantees an embedding in $\mathbb{R}^4$, and it has one. It cannot be embedded in $\mathbb{R}^3$: every closed surface embedded in $\mathbb{R}^3$ is the boundary of a compact region, hence orientable, and $K$ is nonorientable. The bound $2m$ is the guarantee, not the optimum, and the optimum depends on the manifold.
+
+## Definition
+
+The bound is sharp for projective spaces and gives the standard way to treat abstract manifolds as subsets of a Euclidean space.
+
+### Common mistake
+
+A common mistake when working with The Whitney embedding theorem is to skip the step "Double the manifold dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Embedding theorems and applies them to The Whitney embedding theorem.

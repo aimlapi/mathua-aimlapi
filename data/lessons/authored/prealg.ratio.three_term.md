@@ -31,3 +31,15 @@ Divide 60 in the ratio 2 : 3 : 5.
 ### Common mistake
 
 The divisor is the sum of the ratio numbers, not the largest one. Dividing 60 by 5 gives shares of 12 and amounts 24, 36, 60, which sum to 120. Add the parts first and divide the total by that sum.
+
+## Definition
+
+Each quantity is found by multiplying one share by its ratio number.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on What is a ratio and applies them to Three-term ratios.

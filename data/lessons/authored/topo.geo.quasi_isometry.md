@@ -2,6 +2,8 @@
 
 A quasi-isometry distorts distances by a bounded additive and multiplicative error. It is the right equivalence for large-scale geometry, and it preserves growth degree.
 
+This lesson develops Quasi-isometries in topology. It brings together The distortion constants, Abelian dimensions and Comparing metrics and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The distortion constants
 
 A quasi-isometry satisfies \(d(x,y)/C - D \le d(fx,fy) \le C d(x,y) + D\). The multiplicative constant \(C\) and the additive constant \(D\) are the two parameters.
@@ -49,3 +51,15 @@ Show that $\mathbb{Z}$ with the usual metric is quasi-isometric to $\mathbb{R}$.
 ### Counterexample
 
 Quasi-isometry does not preserve the topology, only large-scale geometry, and it can collapse infinite sets. The map $f : \mathbb{R} \to \mathbb{Z}$ above is a quasi-isometry, yet it is not continuous, and it sends the open interval $(0,1)$, which is uncountable, into the two-point set $\{0,1\}$. In the other direction, $\mathbb{Z}$ and $\mathbb{Z}^2$ are not quasi-isometric: a quasi-isometry would give $\beta_{\mathbb{Z}}(Cn) \ge \beta_{\mathbb{Z}^2}(n)$ by the growth theorem, but $2Cn + 1 \ge 2n^2 + 2n + 1$ fails for large $n$. So degree of polynomial growth is a quasi-isometry invariant while cardinality and topology are not.
+
+## Definition
+
+It is the right equivalence for large-scale geometry, and it preserves growth degree.
+
+### Common mistake
+
+A common mistake when working with Quasi-isometries is to skip the step "Count the constants" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cayley graphs and provides the foundation for Ends of groups and The Svarc-Milnor lemma.

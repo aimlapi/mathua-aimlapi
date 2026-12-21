@@ -43,3 +43,7 @@ Compare three graphs.
 ### Common mistake
 
 Concluding that a graph with $\Delta=3$ needs 4 colours; only $K_4$ does among connected cubic graphs.
+
+## Related concepts
+
+This lesson builds on Graph coloring and chromatic number and provides the foundation for Defective coloring.

@@ -705,3 +705,11 @@ Divide, and write the answer in simplified form: $\frac{5}{14} \div \frac{15}{28
 ### Common mistake
 
 The product of two proper fractions is smaller than both: $\frac{2}{3} \times \frac{3}{5} = \frac{6}{15} = \frac{2}{5}$, not $\frac{5}{8}$ from adding the parts. Multiplication here is scaling, not repeated addition of the same quantity.
+
+## Definition
+
+Multiplication of fractions scales one quantity by another, so the result is usually smaller than either factor when both lie below one.
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and Times tables 1 to 12 and provides the foundation for Multiply fraction by a whole number, Divide fractions by multiplying by reciprocal, Multiply mixed numbers and Fraction multiplication word problems.

@@ -21,3 +21,11 @@ The minuend is the subtrahend plus whatever the subtraction removed.
 ### Common mistake
 
 If \(x - \frac{3}{5} = \frac{1}{10}\), then \(x = \frac{6}{10} + \frac{1}{10} = \frac{7}{10}\), not \(\frac{1}{2}\) from subtracting again. A missing minuend is the sum of the subtrahend and the difference.
+
+## Definition
+
+The minuend is the number a subtraction starts from.
+
+## Related concepts
+
+This lesson builds on Subtract fractions with different denominators and applies them to Finding a missing minuend.

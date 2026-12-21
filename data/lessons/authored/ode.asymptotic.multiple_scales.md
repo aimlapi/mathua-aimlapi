@@ -43,3 +43,11 @@ Take $y(0)=1$, $y'(0)=0$, $\varepsilon=0.1$, ask for $y(10)$.
 ### Common mistake
 
 Using the one-timing expansion $e^{-t}+\varepsilon(\ldots)$, which predicts no damping at all and fails badly by $t=10$.
+
+## Definition
+
+The solution is allowed to depend on the fast time and on one or more slow times scaled by powers of the parameter.
+
+## Related concepts
+
+This lesson builds on Regular perturbation and Forced oscillations and provides the foundation for The Poincare-Lindstedt method and Averaging.

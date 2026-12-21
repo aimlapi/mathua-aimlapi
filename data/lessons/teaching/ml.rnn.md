@@ -45,3 +45,7 @@ Unrolling the recurrence shows that the output at step $T$ depends on $h_0$ thro
 ### Common mistake
 
 truncating backpropagation through time and expecting the model to learn long-range dependencies; the truncation window is an upper bound on the dependency length it can see.
+
+## Related concepts
+
+This lesson builds on Convolutional neural networks and provides the foundation for Transformers and attention.

@@ -21,3 +21,11 @@ Cancelling across a product is one application of the same rule, used several ti
 ### Common mistake
 
 Cancel only a numerator against a denominator, never two numerators: in \(\frac{2}{3} \times \frac{9}{10} \times \frac{5}{6}\) the legal pairs are 9 with 3, 2 with 10 and 5 with 5. Cancelling the 2 against the 9 removes a factor that is not shared and changes the value.
+
+## Definition
+
+Three factors give more chances to cancel, and cancelling across the entire product is the efficient route.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Multiplying three fractions.

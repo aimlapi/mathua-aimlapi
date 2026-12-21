@@ -2,6 +2,8 @@
 
 When every capacity is an integer, a maximum flow can be chosen integral. The theorem is what makes flow algorithms combinatorial rather than continuous.
 
+This lesson develops The integral flow theorem in graph theory. It brings together Integral optima, The cut value and Total unimodularity and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Integral optima
 
 If all capacities are integers, the maximum flow value is an integer and some maximum flow assigns an integer to every edge. The result follows from augmenting along paths with integral residual capacity.
@@ -39,3 +41,15 @@ Every augmenting path has integer residual capacity equal to the minimum of inte
 ### Common mistake
 
 claiming integrality for arbitrary real capacities; the theorem needs integer (or rational, after scaling) data.
+
+## Definition
+
+When every capacity is an integer, a maximum flow can be chosen integral.
+
+## Notation
+
+A graph is written \(G=(V,E)\) with vertex set \(V\) and edge set \(E\). Adjacency is written \(u \sim v\).
+
+## Related concepts
+
+This lesson builds on Max-flow min-cut and applies them to The integral flow theorem.

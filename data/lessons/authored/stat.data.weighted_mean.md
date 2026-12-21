@@ -53,3 +53,11 @@ This identity requires the weights to be positive integers, and the formula exte
 ### Common mistake
 
 A weight is not a value. Adding a weight to the list of observations, or averaging the weights with the values, produces a number with no interpretation. Weights must also be positive: a negative weight can put the weighted mean outside the range of the data.
+
+## Definition
+
+A final grade is the standard example: a project worth one tenth of the course should not count as much as a final examination worth half.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to Weighted mean.

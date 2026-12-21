@@ -2,6 +2,8 @@
 
 A cage is the smallest regular graph of a given degree and girth. Cages are the extremal witnesses for the Moore bound.
 
+This lesson develops Cages in graph theory. It brings together The Moore bound, Known cages and Counting edges and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Moore bound
 
 A graph of minimum degree \(r\) and girth \(g\) has at least \(1+r+r(r-1)+\cdots+r(r-1)^{(g-3)/2}\) vertices when \(g\) is odd, and one fewer term when \(g\) is even. The bound counts the breadth-first tree around a vertex.
@@ -39,3 +41,11 @@ Take a vertex $v$ and grow the ball of radius $r$ around it. Because the girth i
 ### Common mistake
 
 using the even-girth bound for odd girth, which overcounts the last layer.
+
+## Definition
+
+A cage is the smallest regular graph of a given degree and girth.
+
+## Related concepts
+
+This lesson builds on Girth of a graph and applies them to Cages.

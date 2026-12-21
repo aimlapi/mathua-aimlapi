@@ -50,3 +50,15 @@ Two tuning forks at 440 Hz and 444 Hz sound together. Find the beat frequency.
 ### Counterexample
 
 The beat frequency is the difference, not half of it, and reporting the argument's rate doubles the error. For 440 and 444 Hz the modulation factor runs at 2 Hz while the loudness maxima occur at 4 Hz, because the cosine goes through a full loud-soft-loud cycle twice as fast as a full signed cycle. Careless reading of the formula gives 1 beat per second instead of 2 in the other convention.
+
+## Definition
+
+Two waves of nearly equal frequency add to a fast wave whose loudness rises and falls at the difference of the two frequencies; that slow rise and fall is the beat.
+
+### Common mistake
+
+A common mistake when working with Beats in combined waveforms is to skip the step "Add the two waves with the sum identity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Combining sine and cosine into one wave and Frequency and period of trigonometric graphs and applies them to Beats in combined waveforms.

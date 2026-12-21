@@ -19,3 +19,11 @@ The numerator is shared, so it factors out and only the denominators combine.
 ### Common mistake
 
 The denominator formula needs a shared numerator. Applying $\frac{a(b+c)}{bc}$ to $\frac{2}{3} + \frac{3}{5}$ with $a = 5$ gives $\frac{40}{15}$, which is far too large. With different numerators, write a common denominator: $\frac{10}{15} + \frac{9}{15} = \frac{19}{15}$. Factor a numerator out only when it is genuinely common to every addend.
+
+## Definition
+
+The shared numerator is factored out and the denominators combine in the remaining factor.
+
+## Related concepts
+
+This lesson builds on Add fractions with same denominator and applies them to Adding fractions with the same numerator.

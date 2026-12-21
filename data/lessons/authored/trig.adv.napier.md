@@ -2,6 +2,8 @@
 
 Napier's analogies express half-angle tangents through side differences.
 
+This lesson develops Napier's analogies in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 Napier's analogies express half-angle tangents through side differences. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ A right spherical triangle has legs $a = 30^\circ$ and $b = 45^\circ$. Find the 
 ### Counterexample
 
 Napier's rules apply only to right spherical triangles, and using them for a plane triangle gives wrong values. In a plane right triangle with legs 30 and 45 units the hypotenuse is about 54.08, not 52.24 degrees, and the two quantities are not comparable at all. The rules are statements about angles on a sphere, and the units alone should prevent the confusion.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with Napier's analogies is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and Law of cosines and applies them to Napier's analogies.

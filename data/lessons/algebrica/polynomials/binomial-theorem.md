@@ -1,3 +1,5 @@
+This lesson develops Binomial theorem in discrete math. It brings together Binomial Theorem, Statement and Binomial coefficient and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Binomial Theorem
 
 ![Pascal's triangle](/diagrams/algebrica/pascals-triangle.svg)
@@ -182,3 +184,15 @@ Summing all the terms, the expansion is:
 \[
 (x - 1)^5 = x^5 - 5x^4 + 10x^3 - 10x^2 + 5x - 1
 \]
+
+## Definition
+
+Each term consists of a binomial coefficient multiplied by a power of \(a\) and a power of \(b\):.
+
+### Common mistake
+
+A common mistake when working with Binomial theorem is to skip the step "Expand (a+b)^n into n+1 terms" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Combinations and applies them to Binomial theorem.

@@ -1,5 +1,7 @@
 # Minimum feedback vertex sets
 
+This lesson develops Minimum feedback vertex sets in graph theory. It brings together Breaking every cycle, Testing a proposed set and Counting the remaining forest and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Breaking every cycle
 
 A feedback vertex set is a set of vertices whose removal leaves a forest. A minimum feedback vertex set has the smallest possible size. Every cycle must lose at least one vertex. In a disjoint union of cycles, one vertex from each cycle is necessary and sufficient. Three disjoint cycles therefore need three vertices.
@@ -33,3 +35,11 @@ Deleting one vertex from each cycle in a spanning tree$\\'$s complement works: a
 ### Common mistake
 
 counting cycles rather than hitting them; overlapping cycles can share one vertex.
+
+## Definition
+
+A feedback vertex set is a set of vertices whose removal leaves a forest.
+
+## Related concepts
+
+This lesson builds on Cut vertices and applies them to Minimum feedback vertex sets.

@@ -59,3 +59,11 @@ Show that $[0,1]/\{0,1\} \cong S^1$.
 ### Counterexample
 
 Quotients of Hausdorff spaces need not be Hausdorff. Take $X = \mathbb{R}\times\{0,1\}$ with the product of the usual topology and the discrete two-point topology, and identify $(x,0)\sim(x,1)$ for every $x \ne 0$, leaving the two copies of 0 distinct. The quotient is the line with two origins. The two origins have no disjoint neighbourhoods, because any neighbourhood of either contains an interval $(-\varepsilon,\varepsilon)$ minus a point, and those overlap. So a Hausdorff space can have a non-Hausdorff quotient.
+
+### Common mistake
+
+A common mistake when working with Quotient topology is to skip the step "Collapse the endpoint class to one point" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity in topological spaces and applies them to Quotient topology.

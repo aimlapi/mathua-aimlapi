@@ -306,10 +306,10 @@ Elise bought a dress that was discounted $\text{35\%}$ off of the original price
 
 #### Solution
 
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$140  
-Discount rate = 35%  
-Amount of discount = ?  
+(a) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$140
+Discount rate = 35%
+Amount of discount = ?
 
 |  |  |
 |----|----|
@@ -322,10 +322,10 @@ Amount of discount = ?
 | Yes. A \$49 discount is reasonable for a \$140 dress. |  |
 | Write a complete sentence that answers the question. | The amount of discount was \$49. |
 
-(b)  
-Original price = \$140  
-Amount of discount = \$49  
-Sale price = ?  
+(b)
+Original price = \$140
+Amount of discount = \$49
+Sale price = ?
 
 |  |  |
 |----|----|
@@ -354,9 +354,9 @@ Jeannette bought a swimsuit at a sale price of $\text{\$13.95}.$ The original pr
 
 #### Solution
 
-(a) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = ?  
+(a) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$31
+Amount of discount = ?
 Sale price = \$13.95
 
 |  |  |
@@ -370,9 +370,9 @@ Sale price = \$13.95
 | Yes. The \$17.05 discount is less than the original price. |  |
 | Write a complete sentence that answers the question. | The amount of discount was \$17.05. |
 
-(b) Before beginning, you may find it helpful to organize the information in a list.  
-Original price = \$31  
-Amount of discount = \$17.05  
+(b) Before beginning, you may find it helpful to organize the information in a list.
+Original price = \$31
+Amount of discount = \$17.05
 Discount rate = ?
 
 |  |  |
@@ -467,3 +467,11 @@ A jacket marked 64 is discounted 25%. Find the sale price.
 ### Common mistake
 
 The discount is a percentage of the original, not of the sale price. Adding the discount back with the same rate on the sale price gives 48 × 1.25 = 60, not the original 64, because the two rates apply to different bases. To reverse a discount, divide by the multiplier rather than adding the percentage back.
+
+## Definition
+
+A discount subtracts a percentage of the original price, so the sale price is the original multiplied by one minus the rate.
+
+## Related concepts
+
+This lesson builds on Percentage increase and decrease and provides the foundation for Tax and tip calculations.

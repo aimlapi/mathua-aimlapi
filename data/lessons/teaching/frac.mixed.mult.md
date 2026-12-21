@@ -326,8 +326,8 @@ We’ll add fraction bars to our set of grouping symbols from Use the Language o
 
 ### Grouping Symbols
 
-  
-  
+
+
 
 ### How To
 
@@ -424,3 +424,11 @@ Simplify: $\frac{7(-1) + 9(-3)}{-5(3)-2}.$
 ### Common mistake
 
 \(1\frac{1}{2} \times 1\frac{1}{2} = \frac{3}{2} \times \frac{3}{2} = \frac{9}{4} = 2\frac{1}{4}\), not \(1\frac{1}{4}\) from multiplying the wholes and the fractions separately. The whole part is not a separate term to copy across.
+
+## Definition
+
+What happens when you are asked to multiply or divide mixed numbers?
+
+## Related concepts
+
+This lesson builds on Convert mixed number to improper fraction and Multiply fractions and provides the foundation for Multiplying mixed numbers using improper fractions.

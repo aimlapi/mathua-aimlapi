@@ -1,5 +1,7 @@
 # Total Boundedness
 
+This lesson develops Total boundedness in real analysis. It brings together Balls of radius epsilon, Total boundedness and compactness and Finite nets and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Balls of radius epsilon
 
 A metric space is totally bounded when, for every positive epsilon, finitely many balls of radius epsilon cover the space. The number of balls may depend on epsilon, and the centres must lie in the space. Total boundedness is a uniform finiteness condition, stronger than ordinary boundedness in general metric spaces.
@@ -43,3 +45,15 @@ Show the unit interval is totally bounded.
 ### Counterexample
 
 Total boundedness fails for the unit ball of an infinite-dimensional Hilbert space. The orthonormal vectors $e_1, e_2, \ldots$ satisfy $\|e_m - e_n\| = \sqrt{2}$, so no ball of radius below $\sqrt2/2$ can contain two of them, and no finite set can be a $\sqrt2/2$-net. The ball is closed and bounded, showing that in infinite dimensions closed and bounded is far weaker than compact.
+
+## Definition
+
+A metric space is totally bounded when, for every positive epsilon, finitely many balls of radius epsilon cover the space.
+
+### Common mistake
+
+A common mistake when working with Total boundedness is to skip the step "Explain the main idea of balls of radius epsilon" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Compactness and Completeness and applies them to Total boundedness.

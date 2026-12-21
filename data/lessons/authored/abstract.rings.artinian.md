@@ -2,6 +2,8 @@
 
 An Artinian ring satisfies the descending chain condition on ideals. In the commutative case it is a finite product of Artinian local rings.
 
+This lesson develops Artinian rings in abstract algebra. It brings together Definition, Structure and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 Every descending chain of ideals stabilises, which is the mirror image of the Noetherian condition.
@@ -45,3 +47,11 @@ Check that $\mathbb{Z}_8$ is Artinian and find its ideals.
 ### Counterexample
 
 The implication reverses only in dimension zero, so the asymmetry between the conditions is real. In $k[x]$ the ideals $(x^n)$ form a strictly descending chain $(x) \supsetneq (x^2) \supsetneq \cdots$ that never stabilises, so $k[x]$ is not Artinian, while it is Noetherian because $k$ is a field and polynomial rings over Noetherian rings are Noetherian. Noetherian does not imply Artinian.
+
+### Common mistake
+
+A common mistake when working with Artinian rings is to skip the step "Take a descending chain" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Noetherian rings and Hilbert basis theorem and applies them to Artinian rings.

@@ -41,3 +41,15 @@ Show $f_n(x) = 1 - (1 - x)^n$ increases uniformly to 1 on $[0,1/2]$.
 ### Counterexample
 
 Every hypothesis matters. On the non-compact $(0,1)$ the functions $f_n(x) = x^n$ decrease pointwise to 0, yet $\sup_x f_n(x) = 1$ for every $n$, so the convergence is not uniform. Monotonicity alone is not enough without compactness, and compactness alone is not enough without monotonicity, as the moving-bump examples show.
+
+## Definition
+
+It is the standard route from a pointwise limit to a uniform one on a compact interval.
+
+### Common mistake
+
+A common mistake when working with Dini's theorem is to skip the step "Assume pointwise monotone convergence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform convergence and applies them to Dini's theorem.

@@ -51,3 +51,15 @@ Compute the boundaries of two hyperbolic groups.
 ### Counterexample
 
 The construction needs hyperbolicity. In $X = \mathbb{R}^2$, geodesic rays from the origin are the straight half-lines, and two rays are at bounded distance only if they are the same ray, so the boundary as defined above is the whole circle of directions. Now perturb the metric by a quasi-isometry that stretches the plane unevenly, for instance $f(x,y) = (x, y + \sin x)$ with derivative bounded between 0 and 2: it is a quasi-isometry, but the images of the coordinate rays are not within bounded distance of straight rays, and the induced map on directions is not well defined as a map of ray classes, because two rays that coincide asymptotically in the plane can be sent to curves that diverge. The invariance theorem recovers exactly what hyperbolicity supplied: a unique geodesic representative within bounded distance of every quasi-geodesic, which $\mathbb{R}^2$ does not have.
+
+## Definition
+
+The boundary of a hyperbolic group is the set of directions at infinity.
+
+### Common mistake
+
+A common mistake when working with Group boundaries is to skip the step "Count the boundary points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic groups and applies them to Group boundaries.

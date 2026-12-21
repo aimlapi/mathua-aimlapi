@@ -41,3 +41,15 @@ the earliest-start rule takes \([0,10)\) and then nothing, for one interval. The
 **Example (greedy coin change fails).** Coin change shows the same failure in a different setting. With denominations \(1, 3, 4\) and target 6, the rule take the largest coin that fits gives \(4 + 1 + 1\), three coins, while \(3 + 3\) uses two. Here the local measure, the size of the coin, is not the right one; the greedy rule that does work measures the remaining problem, which is why the correct algorithm for general denominations is the dynamic program \(d(t) = 1 + \min_{c \le t} d(t-c)\) rather than a greedy scan.
 
 A weighted version of interval scheduling fails for earliest finish as well. With weights, choosing the interval that finishes first can exclude a slightly later, much heavier interval, and no exchange repairs it; the correct method is again a dynamic program over the sorted endpoints. The counterexample is not a defect of one rule but evidence about what the rule has to measure.
+
+## Definition
+
+That is a claim about the future, not just the present: the locally best choice must be part of some globally optimal solution.
+
+### Common mistake
+
+A common mistake when working with Greedy algorithms and exchange arguments is to skip the step "State interval scheduling as maximising the number of pairwise disjoint intervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Proof by cases and provides the foundation for Dijkstra's algorithm and Huffman coding.

@@ -1,5 +1,7 @@
 # Manifolds with boundary
 
+This lesson develops Manifolds with boundary in topology. It brings together Charts with Half-Space, The Boundary and Products and Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Charts with Half-Space
 
 A manifold with boundary is locally homeomorphic either to Euclidean space or to a half-space. Points of the second type form the boundary. The definition is local, so a single space can have interior points and boundary points at once.
@@ -51,3 +53,15 @@ Let $M = [0,1] \times [0,1]$.
 ### Counterexample
 
 The topological boundary of a subset is not the manifold boundary. The open unit disc in $\mathbb{R}^2$ has topological boundary the unit circle, yet as a manifold it has empty boundary, because every one of its points, including those near the circle, has a neighbourhood homeomorphic to $\mathbb{R}^2$. Conversely the closed unit disc has manifold boundary equal to the circle and topological boundary also the circle, so the two notions coincide there only because the disc is closed. Conflating them leads to claiming that a surface without boundary has an edge.
+
+## Definition
+
+A manifold with boundary is locally homeomorphic either to Euclidean space or to a half-space.
+
+### Common mistake
+
+A common mistake when working with Manifolds with boundary is to skip the step "Explain charts with half-space" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Topological manifolds and The subspace topology and provides the foundation for Handle decompositions and Surfaces with boundary.

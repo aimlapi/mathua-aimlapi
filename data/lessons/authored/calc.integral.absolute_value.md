@@ -2,6 +2,8 @@
 
 An absolute value removes a sign, so integrate it by splitting at the point where the expression inside is zero.
 
+This lesson develops Integrals of absolute values in calc1. It brings together Where the sign changes, Symmetry and Checking the area and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Where the sign changes
 
 The expression inside the absolute value changes sign at its zero. Split the integral there.
@@ -55,3 +57,11 @@ The total is \(9/2 + 2 = 13/2\).
 ### Common mistake
 
 Writing \(\int |f| = |\int f|\) is false whenever \(f\) changes sign: here \(\int_{-2}^{3}(x-1)\,dx = 5/2\), while \(\int |x-1| = 13/2\). The absolute value belongs inside the integral.
+
+## Definition
+
+An absolute value removes a sign, so integrate it by splitting at the point where the expression inside is zero.
+
+## Related concepts
+
+This lesson builds on Definite integrals and area and applies them to Integrals of absolute values.

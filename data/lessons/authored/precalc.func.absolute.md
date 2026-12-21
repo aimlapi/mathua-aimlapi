@@ -45,3 +45,11 @@ Solve $|2x-5| < 3$.
 ### Common mistake
 
 Writing $2x-5 < 3$ only. The absolute value hides two cases, and keeping just one loses half the solution set.
+
+## Definition
+
+Its graph is a V shape with a corner at the input where the expression inside vanishes.
+
+## Related concepts
+
+This lesson builds on Function transformations: shifts, reflections, stretches and applies them to Absolute value functions.

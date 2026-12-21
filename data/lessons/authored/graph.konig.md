@@ -2,6 +2,8 @@
 
 Konig's theorem equates the maximum matching and the minimum vertex cover in a bipartite graph.
 
+This lesson develops Konig's theorem in graph theory. It brings together The equality, Duality and Small examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The equality
 
 In a bipartite graph the size of a maximum matching equals the size of a minimum vertex cover. One inequality is immediate, since a cover must meet every edge of a matching, and the other comes from an augmenting-path argument.
@@ -39,3 +41,11 @@ Take a maximum matching and build the alternating tree from the unmatched vertic
 ### Common mistake
 
 applying the equality to an odd cycle; the alternating-tree construction breaks because the odd cycle closes.
+
+## Definition
+
+One inequality is immediate, since a cover must meet every edge of a matching, and the other comes from an augmenting-path argument.
+
+## Related concepts
+
+This lesson builds on Vertex covers and Matchings and applies them to Konig's theorem.

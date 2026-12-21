@@ -45,3 +45,7 @@ A fair coin is tossed 100 times. Estimate $P(S_{100}\le45)$ by the normal approx
 ### Common mistake
 
 applying the theorem to variables with infinite variance or to a fixed small $n$ without checking the skew. The conclusion needs $\sigma^2<\infty$, and at small $n$ a skewed summand, such as a Bernoulli with $p=0.05$, needs a much larger sample before the normal shape appears.
+
+## Related concepts
+
+This lesson builds on The continuity theorem and The central limit theorem and provides the foundation for Concentration inequalities.

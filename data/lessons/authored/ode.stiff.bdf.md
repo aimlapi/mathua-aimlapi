@@ -44,3 +44,11 @@ $y'=-5y$, $y(0)=1$, $h=0.1$, BDF2 from exact $y_1=e^{-0.5}=0.60653$.
 ### Common mistake
 
 Using BDF6 for accuracy while ignoring its narrow stability angle: for problems with eigenvalues near the imaginary axis the method is unstable even though it is formally high order.
+
+## Definition
+
+The family is implicit and includes methods that remain stable on stiff problems.
+
+## Related concepts
+
+This lesson builds on Multistep methods and A-stability and provides the foundation for Rosenbrock methods and Differential-algebraic equations.

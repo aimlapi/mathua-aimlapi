@@ -1,5 +1,7 @@
 # The Weierstrass Approximation Theorem
 
+This lesson develops The Weierstrass approximation theorem in real analysis. It brings together Polynomial approximation, Bernstein polynomials and Density of polynomials and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Polynomial approximation
 
 Every continuous function on a closed bounded interval can be approximated uniformly by polynomials. For every positive epsilon there is a polynomial whose distance from the function, measured in the supremum norm, is smaller than epsilon. The polynomial can be chosen with real coefficients and its degree depends on the function and on epsilon.
@@ -43,3 +45,15 @@ Approximate $f(x) = |x - 1/2|$ on $[0,1]$ by a low-degree Bernstein polynomial a
 ### Counterexample
 
 The theorem is about a compact interval. On $\mathbb{R}$ uniform polynomial approximation of $e^x$ is impossible, because a nonzero polynomial is unbounded while $e^{x}$ is bounded below: take a polynomial $p$ with $\sup_x |p(x) - e^x| < 1$; then $p$ is bounded above by $e^x + 1$ for $x \to \infty$, forcing $p$ to have even degree with positive leading coefficient, and as $x \to -\infty$ the polynomial tends to $+\infty$ while $e^x \to 0$, contradicting the bound. Compactness of the domain is essential.
+
+## Definition
+
+For every positive epsilon there is a polynomial whose distance from the function, measured in the supremum norm, is smaller than epsilon.
+
+### Common mistake
+
+A common mistake when working with The Weierstrass approximation theorem is to skip the step "Explain the main idea of polynomial approximation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Uniform convergence and The extreme value theorem and applies them to The Weierstrass approximation theorem.

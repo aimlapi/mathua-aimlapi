@@ -1,5 +1,7 @@
 # Equations of spheres
 
+This lesson develops Equations of spheres in geometry. It brings together Centre and radius, Building the equation and Testing a point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Centre and radius
 
 The standard equation of a sphere is (x - h)^2 + (y - k)^2 + (z - l)^2 = r^2. The center is (h, k, l) and the radius is the square root of the right side.
@@ -31,3 +33,19 @@ The equation states a constant distance r from the centre in three dimensions. E
 ## Worked example
 
 Find the centre and radius of x² + y² + z² − 2x + 6y = 6. **Step 1.** Complete: (x−1)² + (y+3)² + z² = 6 + 1 + 9. **Step 2.** That is 16. **Step 3.** Centre (1,−3,0), radius 4. **Answer.** (1,−3,0) with r = 4. **Check.** The point (5,−3,0) satisfies the equation and is 4 from the centre.
+
+## Definition
+
+The standard equation of a sphere is (x - h)^2 + (y - k)^2 + (z - l)^2 = r^2.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Equations of spheres is to skip the step "Identify the given information for centre and radius" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Distance in three dimensions and applies them to Equations of spheres.

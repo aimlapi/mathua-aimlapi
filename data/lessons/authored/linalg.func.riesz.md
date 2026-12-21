@@ -2,6 +2,8 @@
 
 Every linear functional on a finite-dimensional inner product space is evaluation against a unique vector. This identifies the dual with the space itself.
 
+This lesson develops Riesz representation for inner products in linear algebra. It brings together Existence, Uniqueness and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Existence
 
 Choose an orthonormal basis and read the coefficients of the functional. The vector built from those coefficients represents the functional.
@@ -45,3 +47,11 @@ On $\mathbb R^2$, $\varphi(x_1,x_2)=3x_1-2x_2$.
 ### Common mistake
 
 Forgetting the conjugation in the complex case, which makes the map anti-linear in the second slot and the representing vector wrong.
+
+## Definition
+
+Every linear functional on a finite-dimensional inner product space is evaluation against a unique vector.
+
+## Related concepts
+
+This lesson builds on The dual space and Inner products and orthogonality and applies them to Riesz representation for inner products.

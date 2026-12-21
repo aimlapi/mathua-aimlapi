@@ -1,5 +1,7 @@
 # Grouping the terms of a series
 
+This lesson develops Grouping the terms of a series in calc2. It brings together Parentheses in a series, Grouping a convergent series and Grouping a divergent series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parentheses in a series
 
 Parentheses merge neighbouring terms, so a grouped series is the sequence of partial sums at selected indices. The series \(1 - 1 + 1 - 1 + \cdots\) has partial sums 1, 0, 1, 0. Grouped as \((1-1) + (1-1) + \cdots\) every partial sum is 0. The grouped series converges to 0.
@@ -34,3 +36,15 @@ B_K=b_1+\cdots+b_K=a_1+\cdots+a_{n_K}=S_{n_K},
 a subsequence of the original partial sums \(S_N\). Since \(S_N\to L\), every subsequence converges to \(L\), so the grouped series converges to \(L\). This argument uses convergence of the original series and nothing else.
 
 The converse fails. A grouped series can converge while the original oscillates between group boundaries, as the \(1-1+1-\cdots\) example shows. The obstruction is that the omitted partial sums inside each group need not settle. If the terms tend to zero and the group lengths are bounded, then the partial sums inside a group differ from the group endpoint by at most the sum of the group, which tends to zero, and convergence does pass back. Without such a condition, parentheses may only be added after convergence is known.
+
+## Definition
+
+Parentheses merge neighbouring terms, so a grouped series is the sequence of partial sums at selected indices.
+
+### Common mistake
+
+A common mistake when working with Grouping the terms of a series is to skip the step "Describe parentheses as a subsequence of partial sums" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Operations on series and Series: definition and convergence and applies them to Grouping the terms of a series.

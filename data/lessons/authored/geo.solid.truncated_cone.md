@@ -2,6 +2,8 @@
 
 A truncated cone is the part of a cone between two parallel planes. Its volume depends on the two radii and the height between them.
 
+This lesson develops Truncated cones in geometry. It brings together The volume formula, The quadratic factor and Slant height and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The volume formula
 
 A frustum with radii R and r and height h has volume pi h over 3 times R squared plus R r plus r squared.
@@ -31,3 +33,19 @@ Similarity of the two cones fixes every length ratio, so the top radius and heig
 ## Worked example
 
 A cone of height 12 and radius 4 is cut 3 units from the apex. Find the top radius. **Step 1.** The ratio is 3/12 = 1/4. **Step 2.** Radius 4·1/4 = 1. **Step 3.** The top cone has height 3. **Answer.** Radius 1. **Check.** The small cone is similar with scale 1/4, so its volume is 1/64 of the original.
+
+## Definition
+
+A truncated cone is the part of a cone between two parallel planes.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Truncated cones is to skip the step "Square both radii" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Frustums and applies them to Truncated cones.

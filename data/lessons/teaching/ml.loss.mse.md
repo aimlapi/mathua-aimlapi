@@ -47,3 +47,7 @@ Differentiating the sum of squares term by term gives the gradient. For the like
 ### Common mistake
 
 comparing MSE values across datasets measured in different units; the squaring makes the number scale-dependent.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and Calculate the mean and provides the foundation for Cross-entropy loss, The least-squares line, Mean absolute error and Huber loss.

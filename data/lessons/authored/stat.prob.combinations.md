@@ -2,6 +2,8 @@
 
 A combination counts the subsets of a given size drawn from a larger set, so two selections that differ only in order are counted once.
 
+This lesson develops Counting unordered selections in statistics. It brings together Order does not matter, Dividing out the orderings and A worked count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Order does not matter
 
 A hand of cards is the standard case. The five cards dealt are the same hand whatever order they arrive in, so the count must not multiply by the orders. Choosing 3 of 7 books for a bag gives 35 selections rather than the 210 ordered sequences, because each selection has \(3! = 6\) orders.
@@ -31,3 +33,15 @@ Two identities follow directly. Replacing $k$ by $n-k$ leaves the formula unchan
 $$\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k},$$
 
 which is the row-to-row rule of Pascal's triangle.
+
+## Definition
+
+A combination counts the subsets of a given size drawn from a larger set, so two selections that differ only in order are counted once.
+
+### Common mistake
+
+A common mistake when working with Counting unordered selections is to skip the step "Identify a selection where order is irrelevant" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental counting principle and applies them to Counting unordered selections.

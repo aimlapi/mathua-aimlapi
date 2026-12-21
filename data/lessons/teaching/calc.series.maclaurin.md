@@ -1,5 +1,7 @@
 # Maclaurin series
 
+This lesson develops Maclaurin series in calc2. It brings together Taylor series centred at zero, Standard Maclaurin series and Building new series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Taylor series centred at zero
 
 
@@ -59,3 +61,15 @@ for some \(\xi\) between zero and \(x\). The series represents the function at \
 R=\frac{1}{\limsup_{n\to\infty}\left|f^{(n)}(0)/n!\right|^{1/n}},
 \]
 or from the distance to the nearest singularity of the function in the complex plane. For \(e^x\) and \(\sin x\) the derivatives are bounded on every interval and the factorial in the denominator wins, so the remainder tends to zero everywhere and the radius is infinite. For \(1/(1-x)\) the coefficients are all one, the root test gives radius one and the singularity at \(x=1\) explains it.
+
+## Definition
+
+A Maclaurin series is a Taylor series with centre zero.
+
+### Common mistake
+
+A common mistake when working with Maclaurin series is to skip the step "A Maclaurin series is a Taylor series with centre zero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Taylor series and Radius and interval of convergence and applies them to Maclaurin series.

@@ -22,3 +22,7 @@ Density is a property of the whole set of fractions, not of one fixed grid. Betw
 and \(1/2\) there is no fraction with denominator 4, yet \(3/8\) lies between them.
 The claim is that some fraction lies between any two distinct fractions, and the witness may
 need a denominator larger than either one.
+
+## Related concepts
+
+This lesson builds on Fractions on the number line and applies them to Density of fractions on the number line.

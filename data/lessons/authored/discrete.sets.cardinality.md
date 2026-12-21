@@ -49,3 +49,7 @@ In a class of 30 learners, 12 study French, 9 study Spanish and 4 study both.
 ### Common mistake
 
 Adding $|A| + |B|$ and forgetting the subtraction. Here that would report 21 learners, more than the 13 who actually study a language, and the total would exceed the class size.
+
+## Related concepts
+
+This lesson builds on Countable and uncountable sets and applies them to Cardinality of finite sets.

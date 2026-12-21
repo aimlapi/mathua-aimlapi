@@ -2,6 +2,8 @@
 
 This lesson develops trigonometric limits through three connected ideas. Work through the sections in order and check each example before moving on.
 
+This lesson develops Trigonometric limits in calc1. It brings together The fundamental sine limit, Scaling the argument and Related trigonometric limits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The fundamental sine limit
 
 The limit of sine of x divided by x as x approaches zero is one. The angle must be measured in radians for this limit to hold.
@@ -65,3 +67,7 @@ As \(x \to 0\), also \(5x \to 0\), so the second factor tends to 1. The limit is
 ### Common mistake
 
 The limit \(\sin x / x \to 1\) holds only in radians. In degrees the same quotient tends to \(\pi/180\), because a degree is a different unit. The limit also applies to a ratio, not to a difference: \(\sin x - x\) is of order \(x^{3}\), and replacing \(\sin x\) by \(x\) inside that difference gives the wrong answer.
+
+## Definition
+
+The limit of sine of x divided by x as x approaches zero is one.

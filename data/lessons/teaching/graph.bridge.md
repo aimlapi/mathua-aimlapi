@@ -42,3 +42,7 @@ If $e=uv$ lies on a cycle $C$, then $C-e$ is a $u$--$v$ path in $G-e$, so $G-e$ 
 ### Common mistake
 
 calling an edge a bridge because its removal disconnects some pair, when it must disconnect the whole graph into more components.
+
+## Related concepts
+
+This lesson builds on Cut vertices and provides the foundation for Blocks and biconnected components.

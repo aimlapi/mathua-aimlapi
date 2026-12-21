@@ -37,3 +37,11 @@ The order is \(2\frac{2}{3}<2\frac{3}{4}<3\frac{1}{10}\).
 A larger fractional part cannot overturn a larger whole part: \(2\frac{7}{8}<3\frac{1}{16}\)
 because 2 is below 3, even though \(\frac{7}{8}\) is far above \(\frac{1}{16}\). Compare whole parts
 before fractional parts, and compare fractions only after the whole parts tie.
+
+## Definition
+
+Mixed numbers are ordered by their whole parts first, because a whole unit outweighs any proper fraction.
+
+## Related concepts
+
+This lesson builds on Convert mixed number to improper fraction and Compare fractions: which is larger and applies them to Ordering mixed numbers.

@@ -2,6 +2,8 @@
 
 A permutation character records the fixed points of each group element. Its inner product with the trivial character counts orbits.
 
+This lesson develops Permutation characters in abstract algebra. It brings together Definition, Orbits and Cycles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 The character of a permutation representation evaluated at an element is the number of points that element fixes.
@@ -45,3 +47,11 @@ Compute the permutation character of $S_4$ acting on the six edges of the comple
 ### Counterexample
 
 A permutation character need not be irreducible, and decomposing it requires the character inner product rather than the fixed-point count alone. For the action of $S_3$ on three points, $\chi = (3,1,0)$ on classes $(1),(2),(3)$, and $\langle\chi,\chi\rangle = (9 + 3 + 0)/6 = 2$, so $\chi$ splits as the trivial character plus a 2-dimensional irreducible. Reading $\chi$ as a single irreducible would be wrong, and the inner product is what detects the split.
+
+### Common mistake
+
+A common mistake when working with Permutation characters is to skip the step "Evaluate on elements" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Characters of group representations and applies them to Permutation characters.

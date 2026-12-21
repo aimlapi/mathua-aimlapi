@@ -2,6 +2,8 @@
 
 The incidence matrix records which vertex meets which edge, and its Gram matrix recovers the Laplacian.
 
+This lesson develops The incidence matrix in graph theory. It brings together The matrix, The Gram matrix and Rank and components and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The matrix
 
 For a graph with \(n\) vertices and \(m\) edges, the incidence matrix \(B\) has size \(n\times m\). An entry is one when the vertex is an endpoint of the edge and zero otherwise.
@@ -43,3 +45,11 @@ The $(u,v)$ entry of $BB^{\mathsf T}$ is $\sum_e B_{ue}B_{ve}$. When $u=v$ each 
 ### Common mistake
 
 forgetting the orientation signs, which turns $D-A$ into $D+A$ and loses the zero row sums.
+
+## Definition
+
+An entry is one when the vertex is an endpoint of the edge and zero otherwise.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and applies them to The incidence matrix.

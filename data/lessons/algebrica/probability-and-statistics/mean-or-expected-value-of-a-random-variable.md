@@ -1,3 +1,5 @@
+This lesson develops Expected value of a random variable in statistics. It brings together What is the expected value of a random variable?, Properties of the expected value of a random variable and Expectation for jointly distributed variables and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the expected value of a random variable?
 
 The [mean](<../introduction-to-the-mean>) represents a fundamental statistical measure that characterizes the central tendency of a dataset. It reduces an entire distribution to a single, informative quantity indicating the point around which values are balanced.
@@ -26,15 +28,15 @@ where \(f(x)\) is the probability density function of the random variable \(X\),
 
 ## Properties of the expected value of a random variable
 
-The expected value possesses several fundamental properties that emerge from its definition and are valid for both discrete and continuous random variables. The monotonicity property states that if one random variable is always greater than or equal to another for every possible outcome, then the same relation holds for their expected values. In other words, if for all outcomes \( \omega \) we have \( X(\omega) \ge Y(\omega) \), it follows that  
+The expected value possesses several fundamental properties that emerge from its definition and are valid for both discrete and continuous random variables. The monotonicity property states that if one random variable is always greater than or equal to another for every possible outcome, then the same relation holds for their expected values. In other words, if for all outcomes \( \omega \) we have \( X(\omega) \ge Y(\omega) \), it follows that
 \[E(X) \ge E(Y) \] This expresses the idea that expectation preserves order: the mean of a larger quantity cannot be smaller than the mean of a smaller one.
 
 
-The linearity with respect to constants indicates how expectation reacts to a constant multiplier. When a random variable \( X \) is multiplied by a real constant \( c \), the expected value scales by the same factor, that is,  
+The linearity with respect to constants indicates how expectation reacts to a constant multiplier. When a random variable \( X \) is multiplied by a real constant \( c \), the expected value scales by the same factor, that is,
 \[E(cX) = c\,E(X) \] This reflects the fact that multiplying all possible values of \( X \) by the same constant simply stretches or compresses its distribution, without altering the underlying proportional relationships.
 
 
-Finally, the additivity property establishes that the expected value of the sum of two random variables equals the sum of their individual expectations:  
+Finally, the additivity property establishes that the expected value of the sum of two random variables equals the sum of their individual expectations:
 \[E(X + Y) = E(X) + E(Y) \] This result is particularly important because it holds regardless of whether the variables are independent or not.
 
 ## Expectation for jointly distributed variables
@@ -57,11 +59,11 @@ Consider a discrete random variable \(X\) that represents the number of defectiv
 
 The possible values of \(X\) are 0, 1, and 2, corresponding to the number of defective items in the sample. Assuming independence between draws, the probability distribution is:
 
-\(x\)| 0| 1| 2  
----|---|---|---  
-\(f(x)\)| \(0.9^2\)| \(2 \cdot 0.1 \cdot 0.9\)| \(0.1^2\)  
-\(f(x)\)| 0.81| 0.18| 0.01  
-  
+\(x\)| 0| 1| 2
+---|---|---|---
+\(f(x)\)| \(0.9^2\)| \(2 \cdot 0.1 \cdot 0.9\)| \(0.1^2\)
+\(f(x)\)| 0.81| 0.18| 0.01
+
 Using the formula for the mean of a discrete random variable
 
 \[\mu = E(X) = \sum_x x f(x) \]
@@ -78,7 +80,7 @@ Let’s now consider an example that involves the continuous case, where the ran
 
 \[f(x) = \begin{cases} \dfrac{2x}{25^2} & 0 \le x \le 25 \\\\[6pt] 0 & \text{otherwise} \end{cases} \]
 
-The expected value, or mean, represents the theoretical average lifetime of the bulb.  
+The expected value, or mean, represents the theoretical average lifetime of the bulb.
 For a continuous random variable, it is defined as:
 
 \[\mu = E(X) = \int_{-\infty}^{+\infty} x f(x)\,dx \]
@@ -134,3 +136,11 @@ The variance identity follows from expanding around $\mu = E[X]$:
 $$\operatorname{Var}(X) = E[(X-\mu)^2] = E[X^2] - 2\mu E[X] + \mu^2 = E[X^2] - \mu^2.$$
 
 Two consequences are worth stating. A constant has variance zero, and $\operatorname{Var}(aX+b) = a^2\operatorname{Var}(X)$: shifting does not change spread, while scaling multiplies the variance by the square of the factor. For continuous variables the same derivations run with sums replaced by integrals and pmfs by densities.
+
+### Common mistake
+
+A common mistake when working with Expected value of a random variable is to skip the step "Weight each x by f(x) and sum into E(X)" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Discrete random variables and provides the foundation for Expectation of a function of a random variable.

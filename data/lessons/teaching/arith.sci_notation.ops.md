@@ -48,7 +48,7 @@ Multiplying a number by $10^n$ where $n$ is a positive integer had the effect of
 Every number can be written as a product of a number between 1 and 10 and a power of 10. For example, $650 = 6.5 \times 100$. Since $100 = 10^2$, we can also write
 
 $$
- 650 = 6.5 \times 10^{2} 
+ 650 = 6.5 \times 10^{2}
 $$
 
 and this is our first example of writing a number in scientific notation.
@@ -101,7 +101,7 @@ To see how this works with a digit other than 1, let's look at 0.005. When we st
 In practice, we won't generally do that much computation. To write a small number in scientific notation we start as we did before and place the decimal point behind the first nonzero digit. We then count the number of decimal places between where the decimal had originally been and where it now is. Keep in mind that negative powers of ten are used to help represent very small numbers (smaller than 1) and positive powers of ten are used to represent very large numbers (larger than 1). So to convert 0.005 to scientific notation, we have:
 
 $$
- 0\overbrace{.\highlight{005}}^{3}=5\times 10^{-3} 
+ 0\overbrace{.\highlight{005}}^{3}=5\times 10^{-3}
 $$
 
 **Example**
@@ -109,7 +109,7 @@ $$
 In quantum mechanics, there is an important value called . Written as a decimal, the value of Planck's constant (rounded to six significant digits) is
 
 $$
- 0.000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,662\,607 
+ 0.000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,662\,607
 $$
 
 .
@@ -117,7 +117,7 @@ $$
 In scientific notation, this number will be $6.62607\times 10^{\mathord{?}}$. To determine the exponent, we need to count the number of places from where the decimal originally is to where we will move it (following the first "6"):
 
 $$
- 0\overbrace{.\highlight{000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,6}}^{34\text{ places}}62\,607 
+ 0\overbrace{.\highlight{000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,000\,6}}^{34\text{ places}}62\,607
 $$
 
 So in scientific notation, Planck's Constant is $6.62607 \times 10^{-34}$. It will be much easier to use $6.62607 \times 10^{-34}$ in a calculation, and an added benefit is that scientific notation quickly communicates both the value and the order of magnitude of Planck's Constant.
@@ -211,7 +211,7 @@ $$
 Which number is very large and which number is very small?
 
 $$
- 9.99\times10^{-47}\qquad1.01\times10^{23} 
+ 9.99\times10^{-47}\qquad1.01\times10^{23}
 $$
 
 **Exercise**
@@ -228,3 +228,7 @@ Why do we bother having scientific notation for numbers?
 ### Common mistake: leaving the digit part outside the one-to-ten range
 
 Multiplying 4 times 10 cubed by 3 times 10 squared gives 12 times 10 to the fifth, which is not standard form. The digit part must be between one and ten, so the answer becomes 1.2 times 10 to the sixth. Adjust after every multiplication.
+
+## Related concepts
+
+This lesson builds on Scientific notation and applies them to Operations with scientific notation.

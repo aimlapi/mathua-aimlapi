@@ -39,3 +39,11 @@ $23=8+8+1+1+1+1+1+1+1$ uses exactly nine cubes. With integer cubes allowed the r
 ### Common mistake
 
 Assuming four cubes suffice because of Lagrange's four-square theorem. Squares and cubes behave differently: four squares always suffice, but four cubes do not, and non-negative cubes need up to nine.
+
+## Definition
+
+The problem is a famous open case of Waring's problem.
+
+## Related concepts
+
+This lesson builds on Waring's problem and applies them to Sums of four cubes.

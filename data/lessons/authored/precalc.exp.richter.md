@@ -2,6 +2,8 @@
 
 The Richter magnitude of an earthquake is a logarithm of the amplitude recorded by a seismograph. One unit of magnitude multiplies the amplitude by ten.
 
+This lesson develops The Richter scale in precalculus. It brings together The definition, Comparing events and Energy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 Magnitude is the base-ten logarithm of the ratio of amplitude to a reference amplitude, so equal differences in magnitude are equal ratios of amplitude.
@@ -49,3 +51,7 @@ Treating magnitude as proportional to energy, so that a two-step rise is called 
 ## Theorem (the scale is defined up to its reference)
 
 Changing the reference amplitude $A_0$ to $cA_0$ shifts every magnitude by the constant $-\log_{10}c$ and leaves all differences unchanged.
+
+## Related concepts
+
+This lesson builds on Logarithmic scales and applies them to The Richter scale.

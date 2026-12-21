@@ -59,3 +59,11 @@ Stolz-Cesaro gives the same limit for \(a_{n}/b_{n}\), namely \(1/2\).
 ### Common mistake
 
 Stolz-Cesaro requires the denominator to be strictly monotone and unbounded in the first form. Applying it to \(a_{n} = (-1)^{n}\) and \(b_{n} = (-1)^{n}\) is invalid, because \(b_{n}\) is not monotone, and the ratio of differences does not determine the ratio of terms.
+
+## Definition
+
+The Stolz-Cesaro theorem is the discrete analogue of L'Hopital's rule.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and applies them to The Stolz-Cesaro theorem.

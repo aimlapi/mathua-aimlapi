@@ -37,3 +37,19 @@ The midpoint of a point and its image lies on the mirror line, and the joining s
 ## Worked example
 
 Reflect (3,5) across the line y = x and across the x-axis. **Step 1.** Across y = x: swap coordinates to (5,3). **Step 2.** Across the x-axis: negate y to (3,−5). **Step 3.** Both preserve distance from the origin. **Answer.** (5,3) and (3,−5). **Check.** The distance 5.83 is unchanged in the first case, and the second keeps x and flips y, as a mirror in the axis must.
+
+## Definition
+
+Mirror Images is one part of the larger picture.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Reflections is to skip the step "Identify the objects and labels" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Plot points on the coordinate plane and Lines in the coordinate plane and provides the foundation for Isometries and their invariants and Glide reflections.

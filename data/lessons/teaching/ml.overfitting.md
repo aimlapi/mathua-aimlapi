@@ -45,3 +45,7 @@ A uniform-convergence bound says that with probability $1-\delta$ every hypothes
 ### Common mistake
 
 judging a model by its training error and concluding that a deeper network is always better.
+
+## Related concepts
+
+This lesson builds on Regularization (L2 weight decay) and provides the foundation for Train/validation split and cross-validation, The bias-variance tradeoff, Early stopping and VC dimension.

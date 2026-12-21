@@ -1,3 +1,5 @@
+This lesson develops Geometric series and its sum in calc2. It brings together Geometric series definition, Worked geometric sums and Nature of geometric series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is a geometric series
 
 The **geometric series** is defined as the infinite sum:
@@ -153,3 +155,7 @@ Applying the formula when $|r|\ge1$, for instance summing $2+4+8+\cdots$ to $\fr
 ## Theorem (the repeating-decimal series and divergence)
 
 For $|r|\ge1$ the geometric series $\sum ar^k$ diverges. Every eventually periodic decimal is a geometric series, so for example $0.\overline{9}=1$.
+
+## Related concepts
+
+This lesson builds on Series: definition and convergence and provides the foundation for Lambert series, Convergence of double series, Ordinary generating functions as series and Arithmetico-geometric series.

@@ -2,6 +2,8 @@
 
 The Courant-Friedrichs-Lewy condition says a numerical domain of dependence must contain the physical one. For advection it caps the time step at one cell crossing.
 
+This lesson develops The CFL condition in numerical analysis. It brings together The number, What it means and Refinement and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The number
 
 With speed \(c\), spacing \(\Delta x\) and step \(\Delta t\), the Courant number is \(C=c\Delta t/\Delta x\). Explicit advection requires \(C\le 1\).
@@ -41,3 +43,11 @@ Von Neumann analysis gives the amplification $g=1-C(1-e^{-i\theta})$, whose modu
 ### Common mistake
 
 believing the CFL condition is about accuracy and using $C=2$ with a higher-order scheme; implicit schemes can evade the stability limit but explicit ones cannot.
+
+## Definition
+
+With speed \(c\), spacing \(\Delta x\) and step \(\Delta t\), the Courant number is \(C=c\Delta t/\Delta x\).
+
+## Related concepts
+
+This lesson builds on Finite differences for numerical derivatives and provides the foundation for The explicit heat scheme and Upwind differencing.

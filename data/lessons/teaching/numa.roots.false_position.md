@@ -38,3 +38,7 @@ One step for $x^3-x-2$ on $[1,2]$.
 ### Common mistake
 
 Updating the same endpoint every time, which happens when the function is convex and makes one side converge to the boundary; a modified rule switches sides.
+
+## Related concepts
+
+This lesson builds on The bisection method and provides the foundation for Brent's method.

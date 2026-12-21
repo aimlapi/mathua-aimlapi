@@ -43,3 +43,15 @@ Let $f \colon S^1 \to S^1$, $f(z) = z^k$ with $k \ge 1$, and take the regular va
 ### Counterexample
 
 The constant map $f(z) = 1$ has degree 0: every point is critical, and choosing any regular value other than 1 gives an empty preimage. Yet $f$ is not surjective, so nothing is contradicted. The converse of the last clause fails: degree 0 does not force $f$ to miss a point, since a map of degree 0 can still be surjective, for example a map that wraps once positively and once negatively.
+
+## Definition
+
+It is invariant under homotopy and computes the induced map on top homology.
+
+### Common mistake
+
+A common mistake when working with The degree of a smooth map is to skip the step "Read the exponent" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Degree of a map and applies them to The degree of a smooth map.

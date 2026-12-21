@@ -2,6 +2,8 @@
 
 Two submanifolds are transverse when their tangent spaces span the ambient tangent space at every intersection point. The intersection is then a submanifold of predictable dimension.
 
+This lesson develops Transversality in topology. It brings together Dimension of the intersection, Codimension adds and Generic position and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dimension of the intersection
 
 For transverse submanifolds \(A\) and \(B\) of an \(n\)-manifold, \(\dim(A \cap B) = \dim A + \dim B - n\). Two curves in a surface meet in points when the sum equals the surface dimension.
@@ -43,3 +45,15 @@ Let $F \colon \mathbb{R} \to \mathbb{R}^2$, $F(t) = (t, t^2)$ and $Z = \{(x,y) :
 ### Counterexample
 
 Let $G \colon \mathbb{R}^2 \to \mathbb{R}^2$, $G(s,t) = (s, st)$, and $Z = \{(x,y) : y = 0\}$. Then $G^{-1}(Z) = \{st = 0\}$, the union of the two coordinate axes, which is not a submanifold of $\mathbb{R}^2$. At the origin $dG$ has matrix with rows $(1,0)$ and $(0,0)$, rank 1, so the image of $dG$ is the $x$-axis, which already equals $TZ$; the sum is not all of $\mathbb{R}^2$ and transversality fails. The preimage of a submanifold need not be a submanifold when the map is not transverse.
+
+## Definition
+
+Two submanifolds are transverse when their tangent spaces span the ambient tangent space at every intersection point.
+
+### Common mistake
+
+A common mistake when working with Transversality is to skip the step "Add the dimensions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sard's theorem and applies them to Transversality.

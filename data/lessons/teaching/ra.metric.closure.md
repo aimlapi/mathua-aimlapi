@@ -2,6 +2,8 @@
 
 **Closure and interior:** the closure adds every limit point, the interior removes every boundary point, and the boundary is what lies between them.
 
+This lesson develops Closure and interior in real analysis. It brings together The closure, The interior and The boundary and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The closure
 
 The closure of a set is the set together with all of its limit points, and it is the smallest closed set containing the original. A point lies in the closure exactly when every ball around it meets the set, and equivalently when some sequence drawn from the set converges to it. The closure of an open interval adds its two endpoints, and the closure of the rationals is the whole line, which is the density of the rationals restated. The closure operation is idempotent, since closing a closed set adds nothing.
@@ -39,3 +41,11 @@ Compute the closure of $A = \{1/n : n \ge 1\}$ in $\mathbb{R}$.
 ### Counterexample
 
 The closure can be much larger than the set, and density is the extreme case. $\overline{\mathbb{Q}} = \mathbb{R}$, because every interval contains a rational, so the closure of a countable set is uncountable. Anyone treating the closure as "the set plus finitely many points" is caught by this example.
+
+### Common mistake
+
+A common mistake when working with Closure and interior is to skip the step "Add the limit points to the set" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Open and closed sets and applies them to Closure and interior.

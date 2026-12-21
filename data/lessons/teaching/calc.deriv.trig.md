@@ -1,3 +1,5 @@
+This lesson develops Derivatives of sine and cosine in calc1. It brings together 3.5 Derivatives of Trigonometric Functions, Derivatives of the Sine and Cosine Functions and Theorem 3.8 and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## 3.5 Derivatives of Trigonometric Functions
 
 ### Learning Objectives
@@ -407,3 +409,15 @@ Since $v\left( \frac{\pi}{4} \right) = - \frac{1}{\sqrt{2}} < 0$ and $a\left( \f
 ### Checkpoint 3.33
 
 A block attached to a spring is moving vertically. Its position at time $t$ is given by $s(t) = 2\text{sin} t.$ Find $v\left( \frac{5\pi}{6} \right)$ and $a\left( \frac{5\pi}{6} \right).$ Compare these values and decide whether the block is speeding up or slowing down.
+
+## Definition
+
+One of the most important types of motion in physics is simple harmonic motion, which is associated with such systems as an object with mass oscillating on a spring.
+
+### Common mistake
+
+A common mistake when working with Derivatives of sine and cosine is to skip the step "Differentiate sin x to cos x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Chain rule and Graph of sine function and provides the foundation for Derivatives of tangent, secant, cosecant, cotangent and Derivatives of inverse trigonometric functions.

@@ -37,3 +37,11 @@ How many lengths of \(3/8\) fit into 6?
 ### Common mistake
 
 The count is not the reciprocal of the fraction on its own. Three eighths fits 16 times into 6, not \(8/3\) times. The whole number multiplies the reciprocal, so the answer grows with the whole.
+
+## Definition
+
+A question that asks how many fractions fit into a whole is a division question.
+
+## Related concepts
+
+This lesson builds on Divide fractions by multiplying by reciprocal and applies them to How many fractions fit into a whole.

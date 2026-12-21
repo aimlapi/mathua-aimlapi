@@ -2,6 +2,8 @@
 
 The polygamma functions are derivatives of the digamma function, and their differences give harmonic numbers.
 
+This lesson develops The polygamma function in complex numbers. It brings together Digamma, Harmonic numbers and Poles and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Digamma
 
 \(\psi(z)=\Gamma'(z)/\Gamma(z)\), and \(\psi(1)=-\gamma\).
@@ -47,3 +49,11 @@ Compute $\psi^{(1)}(1)$ and $\psi^{(2)}(1)$.
 ### Common mistake
 
 Dropping the $m!$ factor. For $m=2$ the coefficient is 2, not 1; without it the value at 1 would be $-\zeta(3)$, half the correct magnitude.
+
+## Definition
+
+The polygamma functions are derivatives of the digamma function, and their differences give harmonic numbers.
+
+## Related concepts
+
+This lesson builds on The gamma function at half-integers and applies them to The polygamma function.

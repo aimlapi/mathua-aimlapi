@@ -43,3 +43,11 @@ Take $\mathbf a=(3,4)$ and $\mathbf b=(1,0)$.
 ### Common mistake
 
 Dividing by $|\mathbf b|$ instead of $\mathbf b\cdot\mathbf b$ gives $3(1,0)/1$ here only by accident; for $\mathbf b=(2,0)$ it would double the answer.
+
+## Definition
+
+The projection of v onto u is the scalar k u, where k is the dot product of v and u divided by the squared length of u.
+
+## Related concepts
+
+This lesson builds on Dot product and angle between vectors and Unit vectors and applies them to Decomposing a vector into orthogonal components.

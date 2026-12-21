@@ -2,6 +2,8 @@
 
 GMRES minimises the residual over a Krylov subspace. It is the standard Krylov method for nonsymmetric systems.
 
+This lesson develops GMRES in linear algebra. It brings together Minimisation, Residual and Restarting and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Minimisation
 
 At step k GMRES chooses the Krylov vector whose residual has the smallest norm. The least-squares problem is solved in the Arnoldi basis.
@@ -45,3 +47,11 @@ $A=\begin{pmatrix}4&1\\1&3\end{pmatrix}$, $b=(1,2)$, $x_0=0$.
 ### Common mistake
 
 Forgetting that GMRES stores the whole basis, so the cost grows with the iteration count and restarts are needed in practice.
+
+## Definition
+
+It is the standard Krylov method for nonsymmetric systems.
+
+## Related concepts
+
+This lesson builds on Arnoldi basis construction and applies them to GMRES.

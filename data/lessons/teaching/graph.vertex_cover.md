@@ -16,3 +16,11 @@ A cover chooses vertices and pays for them; every edge must have at least one ch
 ## König's theorem
 
 In a bipartite graph, the maximum matching size equals the minimum vertex cover size: $\nu(G) = \tau(G)$. This is König's theorem, and it gives a polynomial algorithm for both problems on bipartite graphs. For general graphs equality fails; the odd cycle $C_5$ has matching number 2 and cover number 3.
+
+### Common mistake
+
+A common mistake when working with Vertex covers is to skip the step "Hit every edge" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Bipartite graphs and matchings and provides the foundation for Independent sets, Domination number, Edge covers and Konig's theorem.

@@ -63,3 +63,15 @@ P(4,3,1)=280\cdot0.0003375=0.0945.
 ## Derivation
 
 Every sequence with \(n_1\) outcomes in category 1, \(n_2\) in category 2 and so on has the same probability \(p_1^{n_1}\cdots p_k^{n_k}\), because the trials are independent and the order does not enter the product. The number of such sequences is the multinomial coefficient, which counts the \(n!\) orderings of the trials and divides by the \(n_i!\) orderings within each category, since those do not change the sequence of categories. Multiplying the two gives the mass function. Summing it over all count vectors with total \(n\) gives \((p_1+\cdots+p_k)^n=1\) by the multinomial theorem, which is the normalisation check. Each marginal count \(N_i\) is binomial with parameters \(n\) and \(p_i\), because a trial either lands in category \(i\) or does not, so \(E[N_i]=np_i\) and \(\operatorname{Var}(N_i)=np_i(1-p_i)\).
+
+## Definition
+
+After \(n\) independent trials the data are the counts in each category, and the distribution describes how those counts vary.
+
+### Common mistake
+
+A common mistake when working with Multinomial distribution is to skip the step "Write the multinomial coefficient" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Binomial distribution and applies them to Multinomial distribution.

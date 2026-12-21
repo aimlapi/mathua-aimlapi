@@ -2,6 +2,8 @@
 
 A Green function is the response of a boundary value problem to a unit point source.
 
+This lesson develops Green functions for the Laplacian in calc3. It brings together The defining property, The fundamental solution and A Green function on a disk and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The defining property
 
 The Green function of a region satisfies \(-\Delta G=\delta\) inside and \(G=0\) on the boundary.
@@ -55,3 +57,11 @@ On the unit disc, $G(z,\zeta) = \frac{1}{2\pi}\log\left|\frac{z - \zeta}{1 - \ba
 ### Common mistake
 
 $G$ is symmetric in its two arguments for the Dirichlet problem, so the normal derivative can be taken in either variable. Taking it in the wrong variable while keeping the boundary data attached to the other one produces a sign error rather than an error of principle.
+
+## Definition
+
+A Green function is the response of a boundary value problem to a unit point source.
+
+## Related concepts
+
+This lesson builds on The Laplacian and The fundamental solution and provides the foundation for The heat kernel on the real line and Weak derivatives.

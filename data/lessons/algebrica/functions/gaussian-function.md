@@ -1,3 +1,5 @@
+This lesson develops Gaussian function: moments, FWHM, convolution in statistics. It brings together Definition, Inflection points and concavity and The Gaussian integral and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 A Gaussian function of a real variable is a real multiple of the exponential function with a negative quadratic exponent. Its general form depends on three parameters:
@@ -234,3 +236,11 @@ so the inner integral is \(\sqrt{2\pi}\). Substituting \(t=(x-b)/c\) scales the 
 \int_{-\infty}^{\infty}ae^{-(x-b)^2/(2c^2)}dx=ac\sqrt{2\pi}.
 \]
 Setting \(a=1/(c\sqrt{2\pi})\) makes the area one and produces the normal density. The width at half maximum comes from solving \(e^{-(x-b)^2/(2c^2)}=1/2\), which gives a half-width \(c\sqrt{2\ln2}\) and a full width \(2c\sqrt{2\ln2}\approx2.355c\). The parameter \(c\) is therefore the standard deviation of the corresponding normal density, and the inflection points sit at \(b\pm c\).
+
+### Common mistake
+
+A common mistake when working with Gaussian function: moments, FWHM, convolution is to skip the step "Evaluate e^(-x^2) at x = 0" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Normal (Gaussian) distribution and Exponential functions: growth and decay and applies them to Gaussian function: moments, FWHM, convolution.

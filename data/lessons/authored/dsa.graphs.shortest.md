@@ -33,3 +33,7 @@ Nonnegative weights are what make the argument work. If an edge could have negat
 ### Common mistake
 
 With a negative edge the invariant fails. On \(A \to B = 2\), \(A \to C = 5\), \(C \to B = -4\), Dijkstra extracts \(B\) at 2 and finalises it, but the path \(A \to C \to B\) has length 1. Bellman-Ford, which relaxes every edge repeatedly, handles this case and also detects negative cycles.
+
+## Related concepts
+
+This lesson builds on Breadth-first and depth-first traversal, Heaps, heapsort and priority queues and Shortest path algorithms and applies them to Dijkstra's algorithm and shortest paths.

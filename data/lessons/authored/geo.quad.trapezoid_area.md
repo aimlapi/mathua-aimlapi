@@ -1,5 +1,7 @@
 # The area of a trapezoid
 
+This lesson develops The area of a trapezoid in geometry. It brings together The average of the parallel sides, Why the average and Special cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The average of the parallel sides
 
 A trapezoid has one pair of parallel sides, and its area is the average of those two sides times the height:
@@ -33,3 +35,15 @@ Two congruent trapezoids join along a leg to form a parallelogram with base b₁
 ## Worked example
 
 Find the area of a trapezoid with parallel sides 5 and 11 and height 6. **Step 1.** Sum the parallels: 16. **Step 2.** Halve: 8. **Step 3.** Multiply by height: 48. **Answer.** 48 square units. **Check.** The midsegment is 8, and 8 × 6 = 48.
+
+## Definition
+
+A trapezoid has one pair of parallel sides, and its area is the average of those two sides times the height:.
+
+### Common mistake
+
+A common mistake when working with The area of a trapezoid is to skip the step "State the formula" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Area of rectangles and parallelograms and applies them to The area of a trapezoid.

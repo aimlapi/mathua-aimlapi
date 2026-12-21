@@ -2,6 +2,8 @@
 
 The gradient noise in stochastic descent comes from sampling and is usually assumed bounded or sub-Gaussian.
 
+This lesson develops Gradient noise in optimization. It brings together Variance, Bias and Heavy tails and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Variance
 
 The variance of a one-sample estimate is the variance of the per-sample gradient. A batch divides it by the batch size.
@@ -41,3 +43,11 @@ For strongly convex \(f\) with \(\mu\)-smoothness and bounded gradient variance,
 ### Common mistake
 
 Attributing the residual error to a bug. The oscillation is the algorithm's stationary distribution, and the remedy is a smaller or averaged step, not a different formula.
+
+## Definition
+
+The gradient noise in stochastic descent comes from sampling and is usually assumed bounded or sub-Gaussian.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Sample complexity.

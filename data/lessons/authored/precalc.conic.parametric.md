@@ -2,6 +2,8 @@
 
 A conic can be described by a parameter instead of a single implicit equation. The parameter traces the curve as it varies.
 
+This lesson develops Parametric equations of conics in precalculus. It brings together Parametric coordinates, Eliminating the parameter and Identifying the conic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parametric coordinates
 
 A circle uses cosine and sine. An ellipse scales those coordinates by its semi-axes. A hyperbola uses hyperbolic functions or a rational parameterization.
@@ -42,3 +44,11 @@ $\frac{x^2}{9}+\frac{y^2}{4}=1$ with $a=3$, $b=2$.
 ### Common mistake
 
 Using $(a\sin t,b\cos t)$ interchangeably with $(a\cos t,b\sin t)$ without tracking where $t=0$ lands; the two trace the same curve in opposite directions from different starting points.
+
+## Definition
+
+The result is the implicit equation of the conic.
+
+## Related concepts
+
+This lesson builds on Classifying a general conic and Parametric equations: converting between parametric and rectangular and applies them to Parametric equations of conics.

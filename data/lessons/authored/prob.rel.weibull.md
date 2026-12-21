@@ -2,6 +2,8 @@
 
 The Weibull distribution is the standard lifetime family with a shape parameter that controls the hazard's trend.
 
+This lesson develops The Weibull distribution in probability theory. It brings together Survival, Hazard and Special case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Survival
 
 Survival is the exponential of minus \((t/\lambda)^k\), with scale \(\lambda\) and shape \(k\).
@@ -65,3 +67,11 @@ t=1000\sqrt{\ln2}\approx832.6\ \text{hours}.
 ### Common mistake
 
 A shape above one does not make the mean exceed the scale. For \(k>1\), \(\Gamma(1+1/k)<1\), so the mean \(\lambda\Gamma(1+1/k)\) is below \(\lambda\); here \(886.2<1000\). The scale is not the mean except in the exponential case \(k=1\), where \(\Gamma(2)=1\).
+
+## Definition
+
+The Weibull distribution is the standard lifetime family with a shape parameter that controls the hazard's trend.
+
+## Related concepts
+
+This lesson builds on Survival functions and applies them to The Weibull distribution.

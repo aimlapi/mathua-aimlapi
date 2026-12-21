@@ -30,3 +30,7 @@ so \(vP\) is a probability vector. Conversely, if \(vP\) is a probability vector
 ### Common mistake
 
 The condition is on rows, not columns. Writing a transition matrix with columns summing to one reverses the multiplication convention and computes \(Pv\) instead of \(vP\). Both conventions appear in the literature, but a matrix cannot be used with both at once.
+
+## Related concepts
+
+This lesson builds on Markov chains and provides the foundation for Stationary distributions.

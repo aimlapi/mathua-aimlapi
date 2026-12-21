@@ -2,6 +2,8 @@
 
 The sign test compares paired observations by counting how many differences are positive, ignoring their sizes.
 
+This lesson develops The sign test in statistics. It brings together Signs of differences, The test statistic and A worked count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Signs of differences
 
 Subtract one measurement from the other for each pair and record only whether the difference is positive, negative or zero. For ten pairs with differences 3, minus 1, 4, 2, minus 2, 5, 1, 3, 2 and 6 there are 8 positive signs and 2 negative signs. The magnitudes 6 and 1 count the same, which is both the price and the protection of the method.
@@ -31,3 +33,15 @@ capped at 1, where $k$ is the observed count. For large $n$ the binomial is appr
 $$z = \frac{|K - n/2| - 1/2}{\sqrt{n/4}}.$$
 
 The test uses only the signs. It therefore tolerates outliers and needs no assumption about the shape of the differences, at the cost of throwing away the sizes. Ties are either dropped or split evenly, and the sample size in the formula becomes the number of untied pairs.
+
+## Definition
+
+The sign test compares paired observations by counting how many differences are positive, ignoring their sizes.
+
+### Common mistake
+
+A common mistake when working with The sign test is to skip the step "Subtract each pair in a fixed direction" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Nonparametric tests and applies them to The sign test.

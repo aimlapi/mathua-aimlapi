@@ -1,5 +1,7 @@
 # The Ratio Test
 
+This lesson develops Ratio test for series convergence in calc2. It brings together The ratio test, Worked examples and When it is inconclusive and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The test
 
 For \(\sum a_{n}\) with \(a_{n} \neq 0\), compute
@@ -55,3 +57,15 @@ The tail of $\sum|a_n|$ is therefore dominated by a constant times the geometric
 If $L>1$, then eventually $|a_{n+1}|>|a_n|$, so the terms increase in modulus and cannot tend to zero. The series diverges.
 
 If $L=1$ the test is inconclusive, as $\sum1/n$ and $\sum1/n^2$ both have ratio limit one. The root test is stronger in general, because the ratio limit may fail to exist while the root limit superior does; when the ratio limit exists, the two tests give the same threshold.
+
+## Definition
+
+Then \(L < 1\) forces absolute convergence, \(L > 1\) (including \(\infty\)) forces divergence, and \(L = 1\) is inconclusive, the test says nothing and a comparison, integral, or root test is needed.
+
+### Common mistake
+
+A common mistake when working with Ratio test for series convergence is to skip the step "Form the ratio of consecutive terms" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Series with positive terms and provides the foundation for Raabe's test and Comparison and ratio tests.

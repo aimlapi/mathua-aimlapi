@@ -2,6 +2,8 @@
 
 The Jacobi method drives a symmetric matrix towards diagonal form with plane rotations. Each rotation annihilates one off-diagonal pair and leaves the spectrum unchanged.
 
+This lesson develops Jacobi rotations in numerical analysis. It brings together One rotation, A sweep and Guarantees and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One rotation
 
 The angle is chosen so the chosen off-diagonal entry becomes zero. The rotation acts on rows and columns p and q only, so the rest of the matrix is untouched.
@@ -41,3 +43,11 @@ Under the rotation the $(i,j)$ entry becomes $(a_{ii}-a_{jj})\sin\theta\cos\thet
 ### Common mistake
 
 rotating in the wrong plane or with the wrong sign in $	an2	heta$, which doubles the off-diagonal entry instead of removing it.
+
+## Definition
+
+The angle is chosen so the chosen off-diagonal entry becomes zero.
+
+## Related concepts
+
+This lesson builds on Gaussian elimination and applies them to Jacobi rotations.

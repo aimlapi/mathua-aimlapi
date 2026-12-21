@@ -1,3 +1,5 @@
+This lesson develops Variance in statistics. It brings together Introduction to mean deviations, Variance and Variance of discrete and continuous random variables and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to mean deviations
 
 One of the key principles in statistics is that the [mean](<../introduction-to-the-mean>) alone cannot fully describe a dataset. What truly matters is understanding how the individual observations are spread around the mean, that is, how far each value deviates from the central tendency. For this reason, it is essential to introduce the concept of **mean deviations** , expressed by the following general formula:
@@ -18,14 +20,14 @@ Here, \(x_i\) represents the \(i-th\) observation in the dataset, while \(M\) de
 
 To illustrate how the quadratic mean deviation is computed, let us consider a simple dataset composed of five observed values. This measure will allow us to understand how far, on average, each observation lies from the mean when larger deviations are given proportionally greater weight. The dataset is as follows:
 
-\(X_i\)| Observation  
----|---  
-\(x_{1}\)| 3  
-\(x_{2}\)| 5  
-\(x_{3}\)| 7  
-\(x_{4}\)| 10  
-\(x_{5}\)| 15  
-  
+\(X_i\)| Observation
+---|---
+\(x_{1}\)| 3
+\(x_{2}\)| 5
+\(x_{3}\)| 7
+\(x_{4}\)| 10
+\(x_{5}\)| 15
+
 The [arithmetic mean](<../arithmetic-mean>) of the observations is:
 
 \[\bar{x} = \frac{3 + 5 + 7 + 10 + 15}{5} = \frac{40}{5} = 8 \]
@@ -33,14 +35,14 @@ The [arithmetic mean](<../arithmetic-mean>) of the observations is:
 
 Next, we calculate the squared deviations of each observation from the mean:
 
-\(x_i\)| \(x_i - \bar{x}\)| \((x_i - \bar{x})^2\)  
----|---|---  
-3| -5| 25  
-5| -3| 9  
-7| -1| 1  
-10| 2| 4  
-15| 7| 49  
-  
+\(x_i\)| \(x_i - \bar{x}\)| \((x_i - \bar{x})^2\)
+---|---|---
+3| -5| 25
+5| -3| 9
+7| -1| 1
+10| 2| 4
+15| 7| 49
+
 The sum of squared deviations is:
 
 \[\sum (x_i - \bar{x})^2 = 25 + 9 + 1 + 4 + 49 = 88 \]
@@ -95,30 +97,30 @@ Here, \(M(x^2)\) represents the mean of the squared observations, while \(M\) de
 
 Let us now compute the variance for the following dataset, which consists of five observed values:
 
-\(X_i\)| Observation  
----|---  
-\(x_{(1)}\)| 5  
-\(x_{(2)}\)| 7  
-\(x_{(3)}\)| 9  
-\(x_{(4)}\)| 12  
-\(x_{(5)}\)| 17  
-  
+\(X_i\)| Observation
+---|---
+\(x_{(1)}\)| 5
+\(x_{(2)}\)| 7
+\(x_{(3)}\)| 9
+\(x_{(4)}\)| 12
+\(x_{(5)}\)| 17
+
 The first step is to determine the mean of the observations. By summing all the values and dividing by the number of cases, we obtain:
 
 \[M = \frac{5 + 7 + 9 + 12 + 17}{5} = \frac{50}{5} = 10 \]
 
 
-Each observation can now be compared with the mean to find out how far it deviates from it.  
+Each observation can now be compared with the mean to find out how far it deviates from it.
 We then square these deviations to avoid sign cancellation and to give greater weight to larger differences:
 
-\(x_i\)| \(x_i - M\)| \((x_i - M)^2\)  
----|---|---  
-5| -5| 25  
-7| -3| 9  
-9| -1| 1  
-12| 2| 4  
-17| 7| 49  
-  
+\(x_i\)| \(x_i - M\)| \((x_i - M)^2\)
+---|---|---
+5| -5| 25
+7| -3| 9
+9| -1| 1
+12| 2| 4
+17| 7| 49
+
 Adding up all the squared deviations gives:
 
 \[\sum (x_i - M)^2 = 25 + 9 + 1 + 4 + 49 = 88 \]
@@ -138,13 +140,13 @@ The variance of this dataset is therefore equal to:
 
 In some cases, the variance can be computed more efficiently by using an alternative expression that involves the mean of the squared values and the square of the mean. This formulation provides the same result as the standard definition but simplifies the calculation, especially when the necessary sums are already known. Let’s see how it works through a simple example. Consider the following dataset:
 
-\(i\)| \(x_i\)  
----|---  
-1| 3  
-2| 9  
-3| 11  
-4| 14  
-  
+\(i\)| \(x_i\)
+---|---
+1| 3
+2| 9
+3| 11
+4| 14
+
 First, we calculate the mean of the observations:
 
 \[M = \frac{3 + 9 + 11 + 14}{4} = \frac{37}{4} = 9.25 \]
@@ -222,3 +224,7 @@ The identity separates the second moment, which is easy to accumulate from data,
 ### Common mistake
 
 The two forms are not interchangeable when the mean is large and the spread is small: subtracting two nearly equal large numbers loses precision. Centring the data first, as in the definition, is numerically safer. A second error is to average the squared deviations without squaring, which produces zero for any data set and describes nothing.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and provides the foundation for Variance by the second moment, Variance and covariance of random variables, One-way ANOVA and The coefficient of determination.

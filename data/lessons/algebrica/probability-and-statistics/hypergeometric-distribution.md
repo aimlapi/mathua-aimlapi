@@ -1,3 +1,5 @@
+This lesson develops Hypergeometric distribution in statistics. It brings together Introduction to the hypergeometric distribution, Key features and Mean of the hypergeometric distribution and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction to the hypergeometric distribution
 
 The hypergeometric distribution is a discrete probability distribution that describes the number of successes drawn from a finite population without replacement. Unlike the [binomial distribution](<../binomial-distribution/>), where each trial is independent and the probability of success stays constant, the hypergeometric setting involves draws that change the composition of the population at every step. As a consequence, the probability of selecting a success varies after each extraction.
@@ -135,28 +137,28 @@ Despite these differences, the two distributions are closely related. When the p
 ##### This approximation highlights how the two models describe similar situations from different perspectives: the binomial focuses on idealized independent trials, while the hypergeometric captures the more realistic behavior of sampling from a finite population.
 
 
-  * **Sampling**  
-Hypergeometric: without replacement  
+  * **Sampling**
+Hypergeometric: without replacement
 Binomial: with replacement or independent trials
 
-  * **Probability of success**  
-Hypergeometric: changes after each draw  
+  * **Probability of success**
+Hypergeometric: changes after each draw
 Binomial: remains constant
 
-  * **Independence**  
-Hypergeometric: dependent draws  
+  * **Independence**
+Hypergeometric: dependent draws
 Binomial: independent trials
 
-  * **Population**  
-Hypergeometric: finite population explicitly matters  
+  * **Population**
+Hypergeometric: finite population explicitly matters
 Binomial: population treated as infinite or irrelevant
 
-  * **When it is used**  
-Hypergeometric: batch sampling, quality control, card problems  
+  * **When it is used**
+Hypergeometric: batch sampling, quality control, card problems
 Binomial: repeated [Bernoulli experiments](<../bernoulli-distribution/>)
 
-  * **Conceptual idea**  
-Hypergeometric: removing items alters future probabilities  
+  * **Conceptual idea**
+Hypergeometric: removing items alters future probabilities
 Binomial: each draw leaves probabilities unchanged
 
 ## Worked example
@@ -202,3 +204,7 @@ The factor \((N-n)/(N-1)\) is the finite population correction. It is below one 
 ### Common mistake
 
 Sampling without replacement from a small batch is not binomial. The binomial variance overstates the spread because it ignores the negative dependence between draws.
+
+## Related concepts
+
+This lesson builds on Binomial distribution and applies them to Hypergeometric distribution.

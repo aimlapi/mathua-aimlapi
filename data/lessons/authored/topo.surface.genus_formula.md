@@ -2,6 +2,8 @@
 
 The genus is recovered from the Euler characteristic by a linear formula. With boundary circles present, the formula carries one extra term.
 
+This lesson develops The genus formula in topology. It brings together Closed orientable surfaces, With boundary and Nonorientable surfaces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Closed orientable surfaces
 
 For a closed orientable surface, \(g = (2 - \chi)/2\). The numerator is always even because the Euler characteristic of an orientable surface is even.
@@ -47,3 +49,15 @@ Identify the surface with $\chi = -1$ that is nonorientable.
 ### Counterexample
 
 The Euler characteristic alone does not determine the surface: $\chi = -2$ is realised by the orientable genus-2 surface and by $4\mathbb{RP}^2$. Both are closed, connected and have the same Euler characteristic, and they are not homeomorphic because one is orientable and the other is not. Any classification claim resting on $\chi$ alone is therefore false.
+
+## Definition
+
+The genus is recovered from the Euler characteristic by a linear formula.
+
+### Common mistake
+
+A common mistake when working with The genus formula is to skip the step "Subtract from two" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Classification of surfaces and applies them to The genus formula.

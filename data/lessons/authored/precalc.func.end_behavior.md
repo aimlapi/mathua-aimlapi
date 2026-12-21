@@ -2,6 +2,8 @@
 
 End behavior describes what a function does as its input grows without bound in either direction. For polynomials the leading term decides it.
 
+This lesson develops End behavior in precalculus. It brings together Leading term, Even and odd degree and Rational functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Leading term
 
 The term of highest degree dominates for large inputs, so the sign and degree of that term fix both ends of the graph.
@@ -43,3 +45,11 @@ Describe the end behaviour of $f(x) = \frac{3x^2-5}{2x^2+x}$.
 ### Common mistake
 
 Comparing degrees but not leading coefficients, and reporting an asymptote of 1 because the degrees match. The ratio of leading coefficients is what survives.
+
+## Definition
+
+End behavior describes what a function does as its input grows without bound in either direction.
+
+## Related concepts
+
+This lesson builds on Sketching polynomial graphs and applies them to End behavior.

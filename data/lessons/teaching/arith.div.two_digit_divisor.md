@@ -27,3 +27,11 @@ If multiplying the trial digit by the divisor gives a product larger than the cu
 ## Worked example
 
 \(1{,}176 \div 24\). Estimate \(24 \times 50 = 1{,}200\), so try 49: \(24 \times 49 = 24 \times 50 - 24 = 1{,}176\). The quotient is 49.
+
+## Definition
+
+A two-digit divisor removes the comfort of the times tables, so the quotient must be estimated before it is checked.
+
+## Related concepts
+
+This lesson builds on Long division and Multiply two two-digit numbers and provides the foundation for Estimate quotients and Dividing by a three-digit divisor.

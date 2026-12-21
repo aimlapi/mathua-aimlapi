@@ -2,6 +2,8 @@
 
 Upwind differencing takes the spatial derivative from the side the flow comes from. It keeps the scheme stable at the cost of artificial diffusion.
 
+This lesson develops Upwind differencing in numerical analysis. It brings together The stencil, Numerical diffusion and Accuracy and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The stencil
 
 For positive speed the backward difference is used, so the stencil leans upstream. For negative speed the forward difference is used.
@@ -43,3 +45,11 @@ Taylor expanding the backward difference and the time step gives $u_t+au_x=-\fra
 ### Common mistake
 
 using a centred difference for the advection term because it is second order; it is unstable for any $C$, producing oscillations that grow.
+
+## Definition
+
+For positive speed the backward difference is used, so the stencil leans upstream.
+
+## Related concepts
+
+This lesson builds on The CFL condition and applies them to Upwind differencing.

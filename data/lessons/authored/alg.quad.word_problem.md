@@ -53,3 +53,11 @@ The translation step produces an equation $ax^2+bx+c=0$ whose solutions are the 
 ### Common mistake
 
 keeping the negative root, which would give a negative width.
+
+## Definition
+
+An area problem becomes quadratic when a rectangle's length is described in terms of its width.
+
+## Related concepts
+
+This lesson builds on Quadratic formula and applies them to Quadratic word problems: area.

@@ -2,6 +2,8 @@
 
 Vinogradov proved that every sufficiently large odd integer is a sum of three primes. It is the odd case of Goldbach's conjecture, settled asymptotically.
 
+This lesson develops Vinogradov's theorem in number theory. It brings together The statement, The method and Small cases and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The statement
 
 There is a bound beyond which every odd integer is a sum of three primes. The bound is effective but enormous in the original proof.
@@ -47,3 +49,11 @@ Express 77 as a sum of three primes.
 ### Common mistake
 
 Expecting three *distinct* primes or requiring all summands odd. Three odd primes sum to an odd number only if... three odds sum to an odd, so that part is fine, but repetitions are permitted and usually necessary.
+
+## Definition
+
+Vinogradov proved that every sufficiently large odd integer is a sum of three primes.
+
+## Related concepts
+
+This lesson builds on Goldbach partitions and provides the foundation for The circle method and Schnirelmann density.

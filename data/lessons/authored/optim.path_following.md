@@ -39,3 +39,11 @@ A path-following method keeps every iterate inside a neighbourhood of the centra
 ### Common mistake
 
 Jumping to a very large \(t\). The Newton step then starts far from the new target and the iterate leaves the neighbourhood, which costs more total work than a geometric schedule.
+
+## Definition
+
+A point lies in the neighbourhood when every slack-multiplier product is between one minus theta and one plus theta times mu.
+
+## Related concepts
+
+This lesson builds on The central path and provides the foundation for Primal-dual interior-point methods.

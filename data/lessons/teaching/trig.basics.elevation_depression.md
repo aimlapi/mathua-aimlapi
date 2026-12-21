@@ -1,5 +1,7 @@
 # Angles of Elevation and Depression
 
+This lesson develops Angles of elevation and depression in trigonometry. It brings together Looking Up and Looking Down, Choosing a Ratio and Solving a Height or Distance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Looking Up and Looking Down
 
 An angle of elevation is measured upward from the horizontal. An angle of depression is measured downward from the horizontal.
@@ -49,3 +51,15 @@ A tower is 40 m away and its top is 30 m above eye level. Find the elevation ang
 ### Counterexample
 
 Vertical heights are not slant distances, and substituting one for the other is the usual surveying error. If the 50 m line of sight were used as the adjacent side, the computed angle would be $\arctan(30/50) \approx 31^\circ$, five degrees too small. The adjacent side is the horizontal distance, and the slant is the hypotenuse.
+
+## Definition
+
+An angle of elevation is measured upward from the horizontal.
+
+### Common mistake
+
+A common mistake when working with Angles of elevation and depression is to skip the step "An angle of elevation is measured upward from the horizontal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Right triangle trigonometry and Radians and degrees conversion and applies them to Angles of elevation and depression.

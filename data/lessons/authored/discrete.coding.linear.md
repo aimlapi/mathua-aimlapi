@@ -42,3 +42,11 @@ $$G=\begin{pmatrix}1&0&1&1\\0&1&1&0\end{pmatrix}.$$
 ### Common mistake
 
 The minimum distance is the minimum weight of a nonzero codeword, not the average weight and not the minimum weight of the generator's rows alone; here the rows have weights 3 and 2, and the code's distance happens to equal 2 for a genuine reason, but that coincidence needs the proof above rather than an inspection of $G$.
+
+## Definition
+
+A linear code is a vector subspace of a finite vector space.
+
+## Related concepts
+
+This lesson builds on Hamming codes and provides the foundation for Generator and parity-check matrices, Cyclic codes, Reed-Solomon codes and Convolutional codes.

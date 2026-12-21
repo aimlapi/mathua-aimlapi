@@ -2,6 +2,8 @@
 
 The Dirac delta in several variables is a unit source concentrated at a point.
 
+This lesson develops The Dirac delta in several variables in calc3. It brings together The defining property, Scaling and translation and The delta as a measure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The defining property
 
 Integrating \(\delta(x-a)\) against a test function returns the value at \(a\).
@@ -62,3 +64,11 @@ $x^2$ contributes 4, and indeed $1+4=5$.
 
 Writing $\delta(x)^2$, $\delta(x)/x$ or "$\delta(0)=\infty$" as if the delta were a function. It is
 a functional; only integrals against test functions are defined.
+
+## Definition
+
+The Dirac delta in several variables is a unit source concentrated at a point.
+
+## Related concepts
+
+This lesson builds on The fundamental solution and Multivariable convolution and provides the foundation for Weak derivatives.

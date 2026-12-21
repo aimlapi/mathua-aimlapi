@@ -2,6 +2,8 @@
 
 A Tauberian theorem recovers ordinary convergence from a generalized sum under an extra condition. The condition rules out oscillation.
 
+This lesson develops Tauberian theorems in calc2. It brings together Tauberian implication, The condition and A counterexample and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Tauberian implication
 
 A generalized method may sum a divergent series. A Tauberian theorem adds a hypothesis that forces ordinary convergence. The conclusion is then the same sum.
@@ -35,3 +37,15 @@ Therefore
 |S_n-\sigma_n|\le\frac1n\sum_{j=1}^{n}j|a_j|.
 \]
 If \(ja_j\to0\), the average of the null sequence \(j|a_j|\) also tends to zero, so \(S_n-\sigma_n\to0\). Since \(\sigma_n\to s\), it follows that \(S_n\to s\). This is Littlewood's Tauberian theorem with the condition \(na_n\to0\); the weaker condition \(a_n=O(1/n)\) also suffices with more work. The condition is exactly what rules out the oscillation in \(1-1+1-\cdots\), whose terms are too large for the average to pin down the partial sums. Tauberian theorems therefore convert a generalized sum into an ordinary one only when an extra size condition forbids the partial sums from oscillating.
+
+## Definition
+
+The conclusion is then the same sum.
+
+### Common mistake
+
+A common mistake when working with Tauberian theorems is to skip the step "State the relation used in tauberian implication" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cesaro summability and Operations on series and applies them to Tauberian theorems.

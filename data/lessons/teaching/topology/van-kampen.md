@@ -75,3 +75,15 @@ Let $X = S^1 \vee S^1$, with $U$ a neighbourhood of one circle plus a small arc 
 ### Counterexample
 
 The intersection must be path-connected, and it must be open in a way that lets the cover argument run. Let $X$ be the union of two circles tangent at one point, but take $U$ to be one circle and $V$ the other circle, both closed. Each is not open in $X$, the intersection is a single point, and $X$ is not the union of two open sets of the required kind. The naive formula would give $\mathbb{Z} * \mathbb{Z}$, which happens to be correct here, but the same naive reasoning applied to the union of two closed discs touching at a point would wrongly claim the union is simply connected as a free product of trivial groups while ignoring that the union fails the openness hypothesis.
+
+## Definition
+
+The fundamental group of a union can be assembled from the pieces, provided the overlap is nice.
+
+### Common mistake
+
+A common mistake when working with Van Kampen theorem is to skip the step "Name the hypotheses on U, V, and their intersection" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fundamental group calculations and Covering spaces and applies them to Van Kampen theorem.

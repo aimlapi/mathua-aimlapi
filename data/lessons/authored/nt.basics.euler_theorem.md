@@ -2,6 +2,8 @@
 
 Euler's theorem says every unit modulo n becomes 1 when raised to the totient of n. It generalises Fermat's little theorem from primes to arbitrary moduli.
 
+This lesson develops Euler's theorem in number theory. It brings together Euler's totient, Reducing an exponent and Multiples of phi and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Euler's totient
 
 The totient phi of n counts the integers from 1 to n that are coprime to n. For a prime power p to the k it is p to the k minus p to the k minus 1. A product of coprime factors multiplies their totients.
@@ -39,3 +41,11 @@ Let $r_1,\dots,r_{\varphi(m)}$ be the residues coprime to $m$. Multiplication by
 ### Common mistake
 
 Applying the theorem without coprimality: $2^{\varphi(4)}=2^2=4\not\equiv 1\pmod 4$, because $\gcd(2,4)=2$.
+
+## Definition
+
+The totient phi of n counts the integers from 1 to n that are coprime to n.
+
+## Related concepts
+
+This lesson builds on Euler's totient function and Modular exponentiation and applies them to Euler's theorem.

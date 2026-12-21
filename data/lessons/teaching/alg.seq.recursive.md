@@ -1,5 +1,7 @@
 # Recursively Defined Sequences
 
+This lesson develops Recursively defined sequences in algebra. It brings together Recursive Rules, Arithmetic and Geometric Recursion and Closed Forms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Recursive Rules
 
 A recursively defined sequence gives one or more starting values and a rule that produces each later term from earlier ones. For example, a1 = 3 and a(n+1) = a(n) + 4 defines an arithmetic sequence by repeated addition. The rule is not a formula for the nth term directly; it is a procedure, and generating terms means applying it in order. Writing the first several terms is the fastest way to see the pattern.
@@ -37,3 +39,7 @@ For $a_1=3$, $a_{n+1}=2a_n-1$, find $a_4$ and a closed form for this recursion.
 ### Common mistake
 
 Assuming every recursion is arithmetic or geometric; a general $f$ needs its own closed form or none exists.
+
+## Related concepts
+
+This lesson builds on Arithmetic sequences and Geometric sequences and provides the foundation for Fibonacci and Binet's formula.

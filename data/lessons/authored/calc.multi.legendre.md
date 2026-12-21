@@ -2,6 +2,8 @@
 
 Legendre polynomials are the orthogonal polynomials on the interval from -1 to 1 with unit weight.
 
+This lesson develops Legendre polynomials and their generating function in calc3. It brings together The generating function, The recurrence relation and Orthogonality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The generating function
 
 The generating function is \((1-2xt+t^{2})^{-1/2}\), whose expansion in powers of \(t\) has the polynomials as coefficients.
@@ -63,3 +65,11 @@ $\int_{-1}^{1}x\cdot\frac{3x^2-1}{2}\,dx=\frac12\int_{-1}^{1}(3x^3-x)\,dx$.
 
 Orthogonality is with respect to the unweighted integral on $(-1,1)$ only. Using
 $\int_0^1 P_mP_n$ or dropping the factor $\frac{2}{2n+1}$ breaks the identity.
+
+## Definition
+
+Legendre polynomials are the orthogonal polynomials on the interval from -1 to 1 with unit weight.
+
+## Related concepts
+
+This lesson builds on Sturm-Liouville problems and provides the foundation for Spherical harmonics in three dimensions.

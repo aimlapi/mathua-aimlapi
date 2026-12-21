@@ -54,3 +54,7 @@ Find the radius of convergence of $\displaystyle\sum_{n\ge0}\frac{n^2}{2^n}z^n$ 
 ### Common mistake
 
 Assuming convergence at the boundary point $|z-a| = R$. For $\sum z^n/n$ the radius is 1, the series diverges at $z=1$ and converges at $z=-1$; the boundary needs its own test.
+
+## Related concepts
+
+This lesson builds on Analytic functions and Power series and provides the foundation for The identity theorem, Analytic continuation and The Weierstrass factorization theorem.

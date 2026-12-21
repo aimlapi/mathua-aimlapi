@@ -37,3 +37,11 @@ At a regular point, a constrained local minimum of \(f\) subject to \(h=0\) sati
 ### Common mistake
 
 Ignoring the regularity condition. Minimise \(x\) subject to \(x^2=0\): the constraint gradient vanishes at the only feasible point and the multiplier equation has no solution even though the point is the minimum.
+
+## Definition
+
+The coefficients are the Lagrange multipliers, and solving the resulting system gives the candidates.
+
+## Related concepts
+
+This lesson builds on Lagrange multipliers and Second-order optimality and saddle points and provides the foundation for Karush-Kuhn-Tucker conditions, Quadratic penalty method, The primal-dual saddle formulation and Optimal control problems.

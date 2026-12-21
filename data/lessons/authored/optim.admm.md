@@ -111,3 +111,11 @@ ADMM minimises the augmented Lagrangian \(\tfrac12(x-3)^2+|z|+u(x-z)+\tfrac{\rho
 ### Common mistake
 
 Choosing a huge penalty to force agreement quickly. The \(x\) and \(z\) iterates then agree but the dual variable converges slowly, and the total iteration count rises.
+
+## Definition
+
+ADMM splits a problem into two blocks that are solved one at a time, and ties them together with a dual update.
+
+## Related concepts
+
+This lesson builds on Augmented Lagrangian and provides the foundation for Consensus optimization, Consensus ADMM and The alternating direction step.

@@ -2,6 +2,8 @@
 
 **Cancellation:** the loss of leading significant digits when two nearly equal numbers are subtracted, which amplifies the relative error already present in the inputs.
 
+This lesson develops Catastrophic cancellation in numerical analysis. It brings together Subtracting close numbers, Worked: a close difference and Avoiding cancellation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Subtracting close numbers
 
 If two numbers agree in their first several digits, the subtraction cancels those digits and leaves a result made mostly of the digits that were uncertain. The absolute error is unchanged but the result is small, so the relative error blows up. The amplification is roughly the sum of the sizes divided by the size of the difference.
@@ -36,3 +38,7 @@ Compute $1-\cos x$ at $x=10^{-8}$ two ways.
 ### Common mistake
 
 Using the textbook formula literally for small arguments; algebraically equivalent forms differ by orders of magnitude in accuracy.
+
+## Related concepts
+
+This lesson builds on Floating-point roundoff and machine epsilon and applies them to Catastrophic cancellation.

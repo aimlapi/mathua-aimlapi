@@ -1,3 +1,5 @@
+This lesson develops Harmonic mean in statistics. It brings together What is the harmonic mean?, Example 1 — average speed over equal segments and Example 2 — average rate over equal periods and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the harmonic mean?
 
 The **harmonic mean** belongs to the broader family of power [means](<../introduction-to-the-mean/>) and plays a distinctive role whenever the data being analyzed combine reciprocally rather than additively. Instead of summing the observations, it takes the reciprocal of each value, computes their arithmetic mean, and then takes the reciprocal of that result.
@@ -43,14 +45,14 @@ Therefore, the harmonic mean speed for the trip is:
 
 Consider a scenario involving a machine that operates at different production rates over five equal time periods. Each period lasts the same amount of time, but the output rate, measured in units per minute, changes due to varying efficiency or workload conditions.
 
-Period| Rate (units/minute)  
----|---  
-1| 10  
-2| 12  
-3| 8  
-4| 15  
-5| 9  
-  
+Period| Rate (units/minute)
+---|---
+1| 10
+2| 12
+3| 8
+4| 15
+5| 9
+
 Since each interval has the same duration, the correct way to find the overall average rate is through the harmonic mean, not the arithmetic one. This is because the slower periods have a stronger impact on the final result, reflecting the inverse relationship between time and rate.
 
 Substituting the observed values we obtain:
@@ -87,3 +89,11 @@ The distance cancels, leaving the harmonic mean. The same algebra applies whenev
 ### Common mistake
 
 The harmonic mean is not appropriate when the distances differ. If the car spends equal times rather than equal distances at each speed, the average is the arithmetic mean. Applying the harmonic mean to equal times, or the arithmetic mean to equal distances, gives the wrong answer.
+
+## Definition
+
+The **harmonic mean** belongs to the broader family of power [means](<../introduction-to-the-mean/>) and plays a distinctive role whenever the data being analyzed combine reciprocally rather than additively.
+
+## Related concepts
+
+This lesson builds on Calculate the mean and applies them to Harmonic mean.

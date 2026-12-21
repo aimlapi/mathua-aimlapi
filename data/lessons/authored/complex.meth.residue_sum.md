@@ -46,3 +46,11 @@ Verify the identity for $f(z) = \dfrac{z^2}{z-1}$.
 ### Common mistake
 
 Summing the finite residues and expecting zero for a rational function. The identity only holds when the point at infinity is included; for $e^z$ there is an essential singularity there, and the statement requires a meromorphic function on the sphere.
+
+## Definition
+
+The sum of all residues of a rational function on the Riemann sphere is zero, so the residue at infinity is minus the finite sum.
+
+## Related concepts
+
+This lesson builds on Residues from the derivative formula and applies them to The sum of residues.

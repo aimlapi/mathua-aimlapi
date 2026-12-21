@@ -165,3 +165,11 @@ Graph $2x-y<3$.
 ### Common mistake
 
 Shading by the sign of the $y$-coefficient instead of testing a point, which fails when the line has a positive slope.
+
+## Definition
+
+Solving using graphing is special because the graphing utility we use can do much of the heavy lifting and all that is left is to analyze the graph that is shown to us.
+
+## Related concepts
+
+This lesson builds on Compound inequalities and Graph a linear equation and applies them to Graph linear inequalities in two variables.

@@ -2,6 +2,8 @@
 
 The aliquot sum adds the proper divisors of a number. It separates numbers into perfect, abundant and deficient classes and begins the study of amicable pairs.
 
+This lesson develops Aliquot sums in number theory. It brings together Proper divisors, Perfect, abundant and deficient and The full divisor sum and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Proper divisors
 
 A proper divisor is a positive divisor smaller than the number. Summing them gives the aliquot sum s of n. The number itself is excluded, which is why a perfect number has s equal to n.
@@ -41,3 +43,11 @@ Classify 12 and 16.
 ### Common mistake
 
 Forgetting that $n$ is excluded. Using $\sigma$ directly and comparing with $2n$ is safe; comparing $\sigma(n)$ with $n$ makes every number look abundant.
+
+## Definition
+
+A proper divisor is a positive divisor smaller than the number.
+
+## Related concepts
+
+This lesson builds on The sum of the divisors and provides the foundation for Perfect, abundant and deficient numbers and Amicable numbers.

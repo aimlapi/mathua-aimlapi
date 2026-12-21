@@ -1,3 +1,5 @@
+This lesson develops Cosecant function: reciprocal properties and calculus in trigonometry. It brings together Introduction, Properties and Limits, derivatives, and integrals of the cosecant function and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 > The geometric construction of the cosecant from the unit circle is developed in secant and cosecant. Here, the cosecant is treated as a real function of a real variable.
@@ -84,3 +86,15 @@ Evaluate $\csc(7\pi/6)$ and its sign.
 ### Counterexample
 
 Cosecant and arcsine are not inverses, and reading the notation that way is a real error. $\csc(\pi/6) = 2$, but $\arcsin(2)$ is undefined because 2 is outside $[-1,1]$. The reciprocal of a function and the inverse function are different operations, and only the latter can be applied to values outside the range of the original.
+
+## Definition
+
+The cosecant function $f(x) = \csc(x)$ assigns to each angle $x,$ measured in radians, the reciprocal of its sine value, defined wherever $\sin(x) \neq 0.$ Its graph is a periodic curve with period $2\pi$ and has vertical asymptotes where the sine of $x$ vanishes, at $x = k\pi$ with $k \in \mathbb{Z}.$ The domain is the set of all real numbers except these points, and the range is $(-\infty, -1] \cup [1, +\infty).$.
+
+### Common mistake
+
+A common mistake when working with Cosecant function: reciprocal properties and calculus is to skip the step "Write csc(x) as 1/sin(x) wherever sine is nonzero" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Reciprocal trig functions: csc, sec, cot and Sine function: properties, derivatives, and integrals and provides the foundation for Graphs of the reciprocal trigonometric functions.

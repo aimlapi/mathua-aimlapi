@@ -39,3 +39,11 @@ Show $\sin x \ge x - x^3/6$ for $x \ge 0$.
 ### Counterexample
 
 An inequality can hold on one side of the origin and fail on the other, so the domain matters. The statement $\sin x \le x$ is true for $x \ge 0$ but false for $x < 0$, where $x$ is negative and the sine is less negative than $x$ only near the ends of each period. The monotonicity proof used the sign of the derivative, which depends on the interval.
+
+### Common mistake
+
+A common mistake when working with Trigonometric inequalities on an interval is to skip the step "Find where the sides are equal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trigonometric inequalities and Graph of sine function and applies them to Trigonometric inequalities on an interval.

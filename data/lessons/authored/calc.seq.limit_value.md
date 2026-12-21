@@ -1,5 +1,7 @@
 # The limit of a rational sequence
 
+This lesson develops The limit of a rational sequence in calc3. It brings together Only the highest powers matter, Comparing the degrees and When the degrees differ and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Only the highest powers matter
 
 For a ratio of polynomials as the index grows, the highest power in each dominates everything else. Dividing numerator and denominator by that power leaves the other terms tending to zero and the limit as the ratio of the two leading coefficients.
@@ -43,3 +45,11 @@ Find $\lim_{n \to \infty} \dfrac{3n^2 + n}{n^2 + 1}$.
 ### Common mistake
 
 Cancelling $n^2$ term by term and announcing $\infty/\infty = 1$, or dividing only the leading terms and losing the $+n$. Dividing every term by the highest power present is the reliable move.
+
+## Definition
+
+So the limit is read off the leading terms in one step, and the lower ones never enter.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and applies them to The limit of a rational sequence.

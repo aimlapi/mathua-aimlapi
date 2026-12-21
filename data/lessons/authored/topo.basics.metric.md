@@ -87,3 +87,11 @@ A map \(f: X \to Y\) between metric spaces is continuous at \(x\) precisely when
 which says \(f(B_X(x,\delta)) \subseteq B_Y(f(x),\varepsilon)\). Both definitions use only the three axioms, through the ball. That is the sense in which the axioms generate the whole theory: open sets are unions of balls, closed sets are their complements and compactness is a covering by balls.
 
 The metric still carries more than topology needs. Replacing \(d\) by \(\min(d,1)\) keeps every ball of radius at most 1 and therefore keeps the same open sets, so the same continuous maps and the same convergent sequences, while changing every distance larger than 1. Topology is what survives that change: it keeps the open sets and forgets the scale.
+
+### Common mistake
+
+A common mistake when working with Metric spaces is to skip the step "Derive non-negativity from identity, symmetry and the triangle inequality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Continuity and types of discontinuity and Dot product of two vectors and provides the foundation for Open and closed sets, Hausdorff spaces, Urysohn metrization theorem and Open balls.

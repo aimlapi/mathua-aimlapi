@@ -37,3 +37,15 @@ Add 12.3 cm and 4.56 cm, reporting to the appropriate precision.
 ### Common mistake
 
 More decimal places do not mean more precision. A calculator showing 16.86 cm for inputs measured to the nearest tenth produces a false precision, and quoting all digits misleads about the measurement's quality. Report to the coarsest place among the inputs.
+
+## Definition
+
+Precision describes how fine the measurement scale is, while accuracy describes closeness to the true value.
+
+## Notation
+
+Decimals use a decimal point to separate whole-number places from tenths and hundredths, as in the number 3.47. Comparisons use \(a < b\), \(a = b\) and \(a > b\), and variables such as \(x\) stand for unknown values.
+
+## Related concepts
+
+This lesson builds on Convert metric units and applies them to Precision and significant digits.

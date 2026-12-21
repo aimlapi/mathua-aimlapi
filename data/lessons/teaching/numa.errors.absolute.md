@@ -36,3 +36,7 @@ Approximate $\sqrt2$ by 1.414.
 ### Common mistake
 
 Reporting absolute error for data of wildly different sizes; 0.001 is excellent for $10^{6}$ and catastrophic for $10^{-6}$.
+
+## Related concepts
+
+This lesson prepares the ground for Floating-point roundoff and machine epsilon, The condition number of a problem, Taylor truncation error and Lagrange interpolation.

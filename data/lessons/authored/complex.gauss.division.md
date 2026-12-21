@@ -37,3 +37,15 @@ Divide $z = 7 + 3i$ by $w = 2 + i$ with remainder in $\mathbb{Z}[i]$.
 ## Derivation
 
 Division in $\mathbb{Z}[i]$ proceeds by dividing in $\mathbb{Q}(i)$ and rounding the real and imaginary parts to the nearest integers. The remainder satisfies $N(r) = N(w)\cdot N(z/w - q) \le N(w)(1/4 + 1/4) = N(w)/2$, which is strictly less than $N(w)$ whenever $w \ne 0$. Rounding ties arbitrarily does not affect the bound, only which remainder is chosen, and this is the step that makes the Euclidean algorithm terminate.
+
+## Definition
+
+The remainder is smaller than the divisor in norm.
+
+### Common mistake
+
+A common mistake when working with Division in the Gaussian integers is to skip the step "Round a real quotient" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Norm in the Gaussian integers and provides the foundation for The Gaussian gcd.

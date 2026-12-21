@@ -41,3 +41,11 @@ Show that "does $M$ print the word hello on some input?" is undecidable.
 ### Common mistake
 
 Confusing "no algorithm decides it" with "we do not know the answer for a particular input". Individual instances are often easy; undecidability says no single procedure works for all instances. A second mistake is reducing in the wrong direction, using halting to "solve" the new problem rather than using the new problem to solve halting.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Turing machines and applies them to The halting problem.

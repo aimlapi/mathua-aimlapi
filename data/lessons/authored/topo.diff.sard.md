@@ -43,3 +43,15 @@ Let $f \colon \mathbb{R} \to \mathbb{R}$, $f(x) = x^2$.
 ### Counterexample
 
 The smoothness hypothesis cannot be weakened to $C^1$. Whitney constructed a $C^1$ function $f \colon \mathbb{R}^2 \to \mathbb{R}$ whose critical set contains a curve and whose critical values contain a nonzero interval, so $f(C)$ has positive measure. Differentiability alone does not control the size of the image of the critical set; Sard's theorem needs enough derivatives for the Taylor estimate, which is why the hypothesis is $k > \max(n-m, 0)$.
+
+## Definition
+
+Its dimension is bounded by the dimension of the source minus one.
+
+### Common mistake
+
+A common mistake when working with Sard's theorem is to skip the step "Subtract one from the source dimension" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Critical points of smooth functions and provides the foundation for Transversality.

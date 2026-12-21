@@ -59,3 +59,7 @@ Compute $h(-20)$.
 ### Common mistake
 
 Applying the formula with $w=4$ or $w=6$ at a general discriminant. Those values belong only to $d=-4$ and $d=-3$; for every other negative discriminant $w=2$, and using $w=4$ doubles the answer.
+
+## Related concepts
+
+This lesson builds on Chebyshev functions and applies them to Class numbers.

@@ -41,3 +41,11 @@ Show $\mathbb{Z}[\sqrt{2}]$ is a domain.
 ### Counterexample
 
 $\mathbb{Z}_6$ shows the failure and its cause. The classes of 2 and 3 are nonzero and multiply to $6 \equiv 0$, so the ring has zero divisors. Cancellation fails concretely: $2\cdot3 = 2\cdot0$ but $3 \ne 0$. The modulus 6 is composite, and the factors of $n$ are exactly the zero divisors of $\mathbb{Z}_n$.
+
+### Common mistake
+
+A common mistake when working with Integral domains is to skip the step "Require commutativity with identity" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Rings and fields and Zero divisors and cancellation and provides the foundation for Prime and maximal ideals and Valuation rings.

@@ -45,3 +45,7 @@ At a threshold $t$ the point is $(FPR(t),TPR(t))$. As $t$ decreases the curve mo
 ### Common mistake
 
 reading AUC as accuracy; a model with AUC 0.75 can have any accuracy depending on the threshold chosen.
+
+## Related concepts
+
+This lesson builds on Train/validation split and cross-validation and provides the foundation for Calibration and reliability diagrams.

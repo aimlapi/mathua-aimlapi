@@ -39,3 +39,7 @@ Let $X_n=1$ with probability $1/n$ and $X_n=0$ otherwise. Show that $X_n\to0$ in
 ### Common mistake
 
 concluding almost-sure convergence from convergence in probability. The two modes differ precisely on sequences whose bad events recur with non-summable probability, as in this example.
+
+## Related concepts
+
+This lesson builds on The weak law of large numbers and provides the foundation for Almost-sure convergence and Convergence in distribution.

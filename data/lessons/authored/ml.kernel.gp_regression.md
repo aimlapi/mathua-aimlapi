@@ -42,3 +42,11 @@ The joint distribution of $y$ and $f_*$ is Gaussian with covariance blocks $K+\s
 ### Common mistake
 
 ignoring the noise term and inverting $K$; the posterior then interpolates the data exactly and the variance collapses to zero at the training points.
+
+## Definition
+
+Gaussian process regression is Bayesian linear regression in a feature space fixed by a kernel.
+
+## Related concepts
+
+This lesson builds on Gaussian process priors and applies them to Gaussian process regression.

@@ -2,6 +2,8 @@
 
 A repeated linear factor needs one term for each power of the factor. The coefficients are found by clearing denominators.
 
+This lesson develops Partial fractions with repeated factors in precalculus. It brings together Repeated linear factors, Clearing denominators and Evaluating coefficients and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Repeated linear factors
 
 For a denominator with a squared linear factor, the decomposition includes a term over the factor and a term over its square. The numerator of the squared term is a constant. The other term may also be constant when the factor is linear.
@@ -48,3 +50,11 @@ Decompose $\dfrac{x^2+1}{x(x-1)^2}$.
 ### Common mistake
 
 Writing a single $\dfrac{B}{x-1}$ term and dropping $\dfrac{C}{(x-1)^2}$. With a repeated factor the lower powers must all appear, and $B$ can legitimately be zero (as here).
+
+## Definition
+
+The coefficients are found by clearing denominators.
+
+## Related concepts
+
+This lesson builds on Partial fraction decomposition and applies them to Partial fractions with repeated factors.

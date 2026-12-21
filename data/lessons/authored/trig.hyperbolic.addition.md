@@ -2,6 +2,8 @@
 
 Hyperbolic functions obey addition formulas like the circular ones, except that the sign of a product term is reversed.
 
+This lesson develops Addition formulas for hyperbolic functions in trigonometry. It brings together The double-angle formulas, Adding two hyperbolic angles and Products of sinh and cosh and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The double-angle formulas
 
 Setting the two arguments equal collapses each addition formula. Thus
@@ -54,3 +56,15 @@ Verify $\tanh(x+y)$ with $x$ and $y$ chosen from a 3-4-5 hyperbolic triple.
 ### Counterexample
 
 The circular double-angle formula for tangent has a minus in the denominator, while the hyperbolic one has a plus. Using the circular sign for the hyperbolic case gives $\frac{6/5}{1 - 9/25} = \frac{6/5}{16/25} = 1.875$, which exceeds the range $(-1,1)$ and is therefore impossible. The sign in the denominator enforces the range.
+
+## Definition
+
+Hyperbolic functions obey addition formulas like the circular ones, except that the sign of a product term is reversed.
+
+### Common mistake
+
+A common mistake when working with Addition formulas for hyperbolic functions is to skip the step "Set both arguments equal" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic identities and Hyperbolic sine and cosine functions and applies them to Addition formulas for hyperbolic functions.

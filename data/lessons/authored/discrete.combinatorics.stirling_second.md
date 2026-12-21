@@ -1,5 +1,7 @@
 # Stirling numbers of the second kind
 
+This lesson develops Stirling numbers of the second kind in discrete math. It brings together Partitions into blocks, The recurrence and Relation to onto functions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Partitions into blocks
 
 The Stirling number of the second kind \(S(m,n)\) counts the ways to split a set of \(m\) distinct items into exactly \(n\) non-empty groups, where the groups are not labelled. Splitting three items into two groups gives \(S(3,2) = 3\).
@@ -48,3 +50,11 @@ Compute $S(4,2)$ and $S(5,3)$.
 ### Common mistake
 
 Using $S(n,k)=kS(n-1,k-1)$, which drops the case where the new element joins an existing block and gives $S(4,2)=2$ instead of 7.
+
+## Definition
+
+The Stirling number of the second kind \(S(m,n)\) counts the ways to split a set of \(m\) distinct items into exactly \(n\) non-empty groups, where the groups are not labelled.
+
+## Related concepts
+
+This lesson builds on Counting onto functions and provides the foundation for Bell numbers.

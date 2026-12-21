@@ -1,5 +1,7 @@
 # Area from three sides
 
+This lesson develops Area from three sides in trigonometry. It brings together An area without a height, The semiperimeter and Where it comes from and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## An area without a height
 
 The usual area formula, \(\tfrac{1}{2} \cdot \text{base} \cdot \text{height}\), needs a height, and
@@ -54,3 +56,15 @@ Find the area of the triangle with sides $5, 6, 7$.
 ### Counterexample
 
 Heron's formula requires the sides to form a triangle, and the radicand turns negative otherwise. For sides $1, 2, 4$ the semiperimeter is 3.5 and the product $3.5\cdot2.5\cdot1.5\cdot(-0.5)$ is negative, so no real area exists. This reflects the triangle inequality failing; a computation that takes the absolute value would invent a triangle that cannot exist.
+
+## Definition
+
+A triangle is still completely determined by its three sides, though, so its area must be recoverable from them alone.
+
+### Common mistake
+
+A common mistake when working with Area from three sides is to skip the step "Note that three sides fix the triangle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of cosines and provides the foundation for Brahmagupta's formula.

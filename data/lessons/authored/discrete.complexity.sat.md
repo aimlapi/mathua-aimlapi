@@ -41,3 +41,11 @@ Decide $(x\vee y)\wedge(\neg x\vee y)\wedge(\neg y\vee z)$.
 ### Common mistake
 
 Many learners assume every restriction of SAT is hard. 2-SAT is in P, Horn-SAT is in P, and only from 3-SAT upward does NP-completeness begin; the boundary is exactly the clause width.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Boolean functions and provides the foundation for NP-complete problems.

@@ -2,6 +2,8 @@
 
 Richardson extrapolation combines two approximations with different step sizes to cancel the leading error term.
 
+This lesson develops Richardson extrapolation in numerical analysis. It brings together The error expansion, The extrapolation formula and Higher order and cautions and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The error expansion
 
 If an approximation has error \(O(h^2)\), halving the step reduces the error by a factor of four. The leading errors at \(h\) and \(h/2\) are proportional.
@@ -48,3 +50,11 @@ The error expansion of the central difference contains only even powers because 
 ### Common mistake
 
 extrapolating a forward difference with the factor 3; the expansion then has an $h$ term and the cancellation fails.
+
+## Definition
+
+The leading errors at \(h\) and \(h/2\) are proportional.
+
+## Related concepts
+
+This lesson builds on Romberg integration and applies them to Richardson extrapolation.

@@ -2,6 +2,8 @@
 
 Conjugation reflects across the real axis, and negation of the conjugate reflects across the imaginary axis.
 
+This lesson develops Reflection in the axes in complex numbers. It brings together Real axis, Imaginary axis and Two reflections and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Real axis
 
 \(\bar z=a-bi\) has the same real part and the opposite imaginary part, so it is the mirror image in the real axis.
@@ -45,3 +47,11 @@ Reflect $z=3+i$ in the line $y=x$.
 ### Common mistake
 
 Using $e^{i\theta}\overline z$ instead of $e^{2i\theta}\overline z$. The half angle reflects the line, not the point, and sends $3+i$ to $i(3-i)/\sqrt2$-scaled nonsense rather than a point with integer coordinates.
+
+## Definition
+
+\(\bar z=a-bi\) has the same real part and the opposite imaginary part, so it is the mirror image in the real axis.
+
+## Related concepts
+
+This lesson builds on Complex conjugate and applies them to Reflection in the axes.

@@ -1,5 +1,7 @@
 # Classification of finite abelian groups
 
+This lesson develops Classification of finite abelian groups in abstract algebra. It brings together Prime Power Pieces, Counting the Types and Invariant Factors and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Prime Power Pieces
 
 Every finite abelian group decomposes into cyclic groups of prime power order.
@@ -53,3 +55,15 @@ Classify abelian groups of order $72 = 2^3 \cdot 3^2$.
 ### Counterexample
 
 Uniqueness of the decomposition is essential to a classification, and without it the statement would be vacuous. $C_6 \cong C_2 \times C_3$ shows that a cyclic group of composite order splits, so cyclic groups of non-prime-power order are not the atoms; the invariant factors $(6)$ and the elementary divisors $(2,3)$ describe the same group. Only the prime-power factors are unique.
+
+## Definition
+
+The decomposition is unique up to reordering of the factors.
+
+### Common mistake
+
+A common mistake when working with Classification of finite abelian groups is to skip the step "Every finite abelian group decomposes into cyclic groups of prime power order" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Direct products of groups and Cyclic groups and provides the foundation for The transfer homomorphism.

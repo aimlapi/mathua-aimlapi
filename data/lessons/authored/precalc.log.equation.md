@@ -1,5 +1,7 @@
 # Solving logarithmic equations
 
+This lesson develops Solving logarithmic equations in precalculus. It brings together Undoing the logarithm, Checking for extraneous solutions and Equations with a sum of logarithms and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Undoing the logarithm
 
 An equation \(\log_a x = k\) is solved by undoing the logarithm with its inverse, the exponential: \(x = a^k\). For \(\log_2 x = 5\) the solution is \(x = 32\).
@@ -49,3 +51,11 @@ Reporting both roots. Substituting $x=-2$ asks for $\log_2(-2)$, which does not 
 ## Theorem (exponential equations reduce to a polynomial by substitution)
 
 An equation of the form $a^{2u}+pa^{u}+q=0$ becomes a quadratic in $y=a^{u}$, and only positive roots of that quadratic are admissible.
+
+## Definition
+
+An equation \(\log_a x = k\) is solved by undoing the logarithm with its inverse, the exponential: \(x = a^k\).
+
+## Related concepts
+
+This lesson builds on Evaluating logarithms and provides the foundation for The inverse logistic function and Exponential inequalities.

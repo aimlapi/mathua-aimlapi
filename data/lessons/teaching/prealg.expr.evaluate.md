@@ -41,7 +41,7 @@ The number we are discussing doesn't have any physical context, so we choose to 
 Any combination of variables and numbers using arithmetic operations (like addition,  multiplication, etc.) is an *algebraic expression*. The following are examples of  algebraic expressions:
 
 $$
- x+1\qquad 2\ell+2w\qquad\frac{\sqrt{x}}{y+1}\qquad nRT 
+ x+1\qquad 2\ell+2w\qquad\frac{\sqrt{x}}{y+1}\qquad nRT
 $$
 
 Note that this definition of "algebraic expression" does *not* include anything with an equal sign ($=$) in it. The idea of an *equation* (which has an equals sign) is discussed in  the section .
@@ -51,7 +51,7 @@ Note that this definition of "algebraic expression" does *not* include anything 
 The expression:
 
 $$
- \frac{5}{9}(F - 32) 
+ \frac{5}{9}(F - 32)
 $$
 
 converts a temperature in degrees Fahrenheit to degrees Celsius. To do this, we need a Fahrenheit temperature, $F$. Then we can *evaluate* the expression. This  means replacing its variable(s) with specific numbers and finding the result as a single,  simplified number.
@@ -251,3 +251,11 @@ What should you watch out for when substituting in a negative number for a varia
 ### Common mistake
 
 Substitute with parentheses, then follow the order of operations. Evaluating 3x + 2 at x = −4 without brackets gives 3 − 4 + 2 = 1, but the correct value is 3(−4) + 2 = −10. A negative substitution changes the sign of the product, and skipping the bracket hides it.
+
+## Definition
+
+Variables and expressions are the basic building blocks for writing algebra.
+
+## Related concepts
+
+This lesson builds on What is a variable and BODMAS with exponents and provides the foundation for Identify and collect like terms, Solve x + b = c, Simple interest and Translate words into algebraic expressions.

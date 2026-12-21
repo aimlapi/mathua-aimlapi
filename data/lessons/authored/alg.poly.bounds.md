@@ -51,3 +51,11 @@ Bound the roots of $x^3-2x^2-5x+6$.
 ### Common mistake
 
 Reading the bound as the largest root; it is an upper limit, often loose by a factor of two or more.
+
+## Definition
+
+Before a root is found, its possible size can be bounded.
+
+## Related concepts
+
+This lesson builds on Roots of a polynomial and applies them to Upper and lower bounds for roots.

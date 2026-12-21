@@ -39,3 +39,11 @@ The prediction is a linear combination of the feature columns, so the normal equ
 ### Common mistake
 
 choosing the degree by training error; every degree at least 4 fits five points exactly, so the comparison is degenerate.
+
+## Definition
+
+Identify what is given, state the governing relation and check the hypotheses before substituting numbers.
+
+## Related concepts
+
+This lesson builds on The least-squares line and applies them to Polynomial regression.

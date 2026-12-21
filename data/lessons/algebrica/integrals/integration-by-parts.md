@@ -1,5 +1,6 @@
 # Integration by Parts
 
+This lesson develops Integration by parts in calc2. It brings together The method of integration by parts, Derivation of the formula and Most common mistakes and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## The method of integration by parts
 
@@ -15,7 +16,7 @@ For definite integrals, the formula extends as:
 \int_a^b f(x)g'(x)\\, dx = \Big[f(x)g(x)\Big]_a^b - \int_a^b f'(x)g(x)\\, dx
 \]
 
-where \( \Big[f(x)g(x)\Big]_a^b = f(b)g(b) - f(a)g(a) \) is the boundary term, which must be evaluated. 
+where \( \Big[f(x)g(x)\Big]_a^b = f(b)g(b) - f(a)g(a) \) is the boundary term, which must be evaluated.
 
 In both cases, \( f \) and \( g \) are assumed to be differentiable on the interval of integration. The method is conceptually simple, but it requires practice to identify which function should be differentiated and which should be integrated in order to simplify the expression.
 
@@ -35,7 +36,7 @@ Integrating both sides with respect to \( x \):
 \int \frac{d}{dx}\big(f(x)g(x)\big)\\,dx = \int f'(x)g(x)\\,dx + \int f(x)g'(x)\\,dx
 \]
 
-The left-hand side is the integral of a derivative, which returns the original function 
+The left-hand side is the integral of a derivative, which returns the original function
 up to a constant:
 
 \[
@@ -61,8 +62,8 @@ This is the integration by parts formula. In the compact notation \( u = f(x) \)
 
 ## How to choose \(u\) and \(dv\)
 
-The method is effective only if the new integral \( \int v\\,du \) is simpler than 
-the original one. This depends entirely on how \( u \) and \( dv \) are assigned, 
+The method is effective only if the new integral \( \int v\\,du \) is simpler than
+the original one. This depends entirely on how \( u \) and \( dv \) are assigned,
 so the choice is not arbitrary. A practical strategy is:
 
 - Choose \( u \) as the factor that becomes simpler when differentiated.
@@ -175,14 +176,14 @@ This gives:
 J = e^x\cos(x) + \int e^x\sin(x)\\,dx = e^x\cos(x) + I
 \]
 
-The original integral \( I \) has reappeared. Substituting back into the expression 
+The original integral \( I \) has reappeared. Substituting back into the expression
 for \( I \):
 
 \[
 I = e^x\sin(x) - \bigl(e^x\cos(x) + I\bigr)
 \]
 
-Both occurrences of \( I \) now appear on the same equation. Collecting them on 
+Both occurrences of \( I \) now appear on the same equation. Collecting them on
 the left-hand side:
 
 \[
@@ -250,9 +251,9 @@ Therefore:
 - `Integral to solve`
   - **IF** the integrand is a product of two functions \( f(x) \cdot g'(x) \)
     - _choose u and dv via LIATE_
-      assign \( u \) to the factor that appears first in the hierarchy  
-      logarithmic, innverse trigonometric, algebraic, trigonometric, exponential  
-      assign \( dv \) to the remaining factor  
+      assign \( u \) to the factor that appears first in the hierarchy
+      logarithmic, innverse trigonometric, algebraic, trigonometric, exponential
+      assign \( dv \) to the remaining factor
     - _compute \( f'(x) \) and \( g(x) \)_
       differentiate \( u \) and integrate \( dv \)
     - _apply the formula_
@@ -270,7 +271,7 @@ Therefore:
         apply the appropriate standard formula, or repeat integration by parts if needed
       - **IF** the integral is definite
         - _evaluate the boundary term \( \bigl[f(x)g(x)\bigr]_a^b \)_
-          compute \( f(b)g(b) - f(a)g(a) \) explicitly  
+          compute \( f(b)g(b) - f(a)g(a) \) explicitly
           omitting this term is a common error
         - _the result is a number_
           no further manipulation is needed
@@ -283,3 +284,11 @@ Therefore:
     - _simplify the integrand first_
       expand, factor, apply trigonometric identities, or split into partial fractions
     - _restart_
+
+## Definition
+
+For indefinite integrals, the formula is:.
+
+## Related concepts
+
+This lesson builds on U-substitution and Product rule and provides the foundation for Integration by partial fractions, Integration strategies (method selection), Reduction formulas for integrals and Integrals involving logarithms.

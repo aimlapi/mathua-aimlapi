@@ -326,8 +326,8 @@ We’ll add fraction bars to our set of grouping symbols from Use the Language o
 
 ### Grouping Symbols
 
-  
-  
+
+
 
 ### How To
 
@@ -424,3 +424,11 @@ Simplify: $\frac{7(-1) + 9(-3)}{-5(3)-2}.$
 ### Common mistake
 
 Multiply before adding: \(3\frac{2}{5} = \frac{3 \cdot 5 + 2}{5} = \frac{17}{5}\), not \(\frac{6}{5}\) from multiplying the whole by the numerator. Forgetting the fraction part entirely gives \(\frac{15}{5}\), which is only 3.
+
+## Definition
+
+What happens when you are asked to multiply or divide mixed numbers?
+
+## Related concepts
+
+This lesson builds on Numerator and denominator and Division with remainders and provides the foundation for Add mixed numbers, Multiply mixed numbers, Dividing mixed numbers and Improper fractions on the number line.

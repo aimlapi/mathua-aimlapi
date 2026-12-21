@@ -1,3 +1,5 @@
+This lesson develops Floor and ceiling functions in precalculus. It brings together Rounding down and rounding up, Comparing a floor or a ceiling with an integer and Division with remainder and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rounding down and rounding up
 
 For every real number $x,$ the floor of $x$ is the greatest integer not exceeding $x,$ and the ceiling of $x$ is the smallest integer not less than $x.$ These choices define two functions from $\mathbb{R}$ to $\mathbb{Z}:$
@@ -406,3 +408,11 @@ Let $n=\lfloor x\rfloor$. By definition $n\le x$ and no integer larger than $n$ 
 ### Common mistake
 
 Rounding toward zero for negative numbers and calling it the floor. The floor of $-2.7$ is $-3$, not $-2$; floor always moves down, ceiling always moves up.
+
+## Definition
+
+For every real number $x,$ the floor of $x$ is the greatest integer not exceeding $x,$ and the ceiling of $x$ is the smallest integer not less than $x.$ These choices define two functions from $\mathbb{R}$ to $\mathbb{Z}:$.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Evaluate a function at a given value and provides the foundation for Derivatives of floor and ceiling functions and Integrals of floor functions.

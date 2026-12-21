@@ -1,5 +1,6 @@
 # Eigenvalues and Eigenvectors
 
+This lesson develops Compute eigenvalues of a 2x2 matrix in linear algebra. It brings together Definition, The characteristic equation and Eigenspaces and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
 
 ## Definition
 
@@ -203,3 +204,7 @@ Solving $Av=\lambda v$ for $\lambda$ by dividing by $v$, or forgetting that $v=0
 ## Theorem (computing eigenpairs)
 
 For $A=\begin{pmatrix}a&b\\c&d\end{pmatrix}$, the characteristic polynomial is $\lambda^2-(a+d)\lambda+(ad-bc)$, and an eigenvector for $\lambda$ is any nonzero solution of $(A-\lambda I)v=0$, found by the cross-pattern $(b,\lambda-a)$ or $(\lambda-d,c)$.
+
+## Related concepts
+
+This lesson builds on Eigenvalues and eigenvectors concept and provides the foundation for Systems of differential equations, Matrix diagonalization, Jordan normal form and The trace as a sum of eigenvalues.

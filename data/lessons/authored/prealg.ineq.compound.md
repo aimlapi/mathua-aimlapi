@@ -37,3 +37,11 @@ Solve −1 < 2x + 3 ≤ 7.
 ### Common mistake
 
 Operations must be applied to all three parts, not just two. Subtracting 3 from the middle and right but not the left changes the comparison; the same operation goes through the entire chain. Dividing by a negative would also reverse both signs.
+
+## Definition
+
+A compound inequality joins two conditions with and or or, and the solution is their intersection or union respectively.
+
+## Related concepts
+
+This lesson builds on Solve two-step inequalities and applies them to Compound inequalities in one variable.

@@ -42,3 +42,11 @@ Strict convexity is convexity plus strictness for distinct points. Weak convexit
 ### Common mistake
 
 Believing strict convexity guarantees the minimum is attained. \(f(x)=e^{-x}\) is strictly convex on the line and has no minimiser at all.
+
+## Definition
+
+Its practical value is uniqueness: a strictly convex function on a convex set has at most one minimizer.
+
+## Related concepts
+
+This lesson builds on Convex sets and Convexity and concavity of functions and provides the foundation for Slater's condition.

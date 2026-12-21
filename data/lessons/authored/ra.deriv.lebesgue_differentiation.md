@@ -2,6 +2,8 @@
 
 The Lebesgue differentiation theorem says the average of an integrable function over small intervals converges to the function at almost every point.
 
+This lesson develops The Lebesgue differentiation theorem in real analysis. It brings together Averages over intervals, Derivative of an integral and Lebesgue points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Averages over intervals
 
 The average of a linear function over an interval is its value at the midpoint. The midpoint is the average of the endpoints. The integral divided by the length gives the average.
@@ -41,3 +43,15 @@ Check the theorem at a point of continuity of $f = \mathbf{1}_{[0,1]}$.
 ### Counterexample
 
 The theorem is false at points of a null set, and the discontinuity can be genuine. For $f = \mathbf{1}_{\mathbb{Q}}$ no point has the limit, since every ball contains rationals and irrationals, yet $f = 0$ almost everywhere and the averaging identity holds almost everywhere by the theorem. The exceptional set is null but nonempty and dense, so pointwise convergence is genuinely weaker than the almost-everywhere statement.
+
+## Definition
+
+The average of a linear function over an interval is its value at the midpoint.
+
+### Common mistake
+
+A common mistake when working with The Lebesgue differentiation theorem is to skip the step "Write the governing relation for the lebesgue differentiation theorem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The Lebesgue integral and applies them to The Lebesgue differentiation theorem.

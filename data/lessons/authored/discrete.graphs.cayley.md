@@ -47,3 +47,11 @@ Count the labelled trees on four vertices and decode the code $(1,1)$.
 ### Common mistake
 
 $n^{n-2}$ counts labelled trees, not unlabelled shapes and not rooted trees. The star on four labels is one labelled tree out of 16, but there are only two unlabelled shapes (star and path) on four vertices.
+
+## Definition
+
+A **labelled tree** is a tree on a fixed vertex set, so two trees count as different when they use different edges even if they have the same shape.
+
+## Related concepts
+
+This lesson builds on Trees and spanning trees and applies them to Labelled trees.

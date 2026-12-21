@@ -1,5 +1,7 @@
 # Minimum Spanning Trees
 
+This lesson develops Minimum spanning trees in graph theory. It brings together Spanning Trees and Weight, Kruskal's Algorithm and Minimum Weight Examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Spanning Trees and Weight
 
 A spanning tree of a connected graph is a tree that uses every vertex. Its weight is the sum of its edge weights, and a minimum spanning tree has the smallest possible weight. Every connected graph has at least one spanning tree.
@@ -39,3 +41,11 @@ For the cut property, take a minimum spanning tree $T$ and a lightest crossing e
 ### Common mistake
 
 adding the globally cheapest edges without checking connectivity, which can create cycles and miss a cheaper combination.
+
+## Definition
+
+A spanning tree of a connected graph is a tree that uses every vertex.
+
+## Related concepts
+
+This lesson builds on Trees and spanning trees and Shortest path algorithms and provides the foundation for Kruskal's and Prim's minimum spanning trees.

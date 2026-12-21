@@ -2,6 +2,8 @@
 
 An idempotent matrix satisfies A squared equal to A. It behaves like a projection, keeping one part of a vector and discarding the rest.
 
+This lesson develops Idempotent matrices in linear algebra. It brings together Projection matrices, Trace and rank and The idempotent test and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Projection matrices
 
 An idempotent matrix is a projection. Applying it twice gives the same result as applying it once. Its eigenvalues are 0 and 1, and its trace equals its rank.
@@ -43,3 +45,11 @@ Take the oblique projection $P=\begin{pmatrix}1&1\\0&0\end{pmatrix}$.
 ### Common mistake
 
 Assuming every idempotent is orthogonal. Only symmetric idempotents satisfy $P^T=P$; this one does not, since $P^T\neq P$.
+
+## Definition
+
+An idempotent matrix is a projection.
+
+## Related concepts
+
+This lesson builds on Matrix powers and applies them to Idempotent matrices.

@@ -51,3 +51,7 @@ The sign test discards magnitudes and keeps only the direction of each differenc
 ### Common mistake
 
 The sign test ignores magnitude, so it has little power when the effects are consistent but small. It also assumes the pairs are independent; repeated measurements on the same subject are not independent pairs.
+
+## Related concepts
+
+This lesson builds on Null and alternative hypotheses and Binomial distribution and provides the foundation for Kruskal-Wallis test, The Wilcoxon signed-rank test, The Mann-Whitney U test and The sign test.

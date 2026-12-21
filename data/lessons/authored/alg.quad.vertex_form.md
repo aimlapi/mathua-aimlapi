@@ -49,3 +49,11 @@ Since $(x-h)^2\ge0$ with equality only at $x=h$, the term $a(x-h)^2$ is nonnegat
 ### Common mistake
 
 reading the vertex as $(h,-k)$ or forgetting that the $k$ absorbs the completed-square correction.
+
+## Definition
+
+Converting from \(y=x^2+bx+c\) is completing the square, and it is a rewriting rather than a new equation.
+
+## Related concepts
+
+This lesson builds on Completing the square and applies them to Vertex form by completing the square.

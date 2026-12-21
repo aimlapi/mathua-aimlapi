@@ -59,3 +59,11 @@ Let $X = \mathbb{R}$ and $K = [0,1]$.
 ### Counterexample
 
 Hausdorffness is essential. Let $X$ be $\mathbb{R}$ with the cofinite topology. It is not Hausdorff, since any two non-empty open sets meet. The subset $K = [0,1]$ is compact: any open cover by cofinite sets has a finite subcover, because one member already omits only finitely many points. But $K$ is not closed, since its complement is infinite and not open. So compact subsets of a non-Hausdorff space need not be closed.
+
+### Common mistake
+
+A common mistake when working with Hausdorff spaces is to skip the step "State the Hausdorff separation axiom" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Metric spaces and Continuity in topological spaces and provides the foundation for Urysohn's lemma and Normal spaces.

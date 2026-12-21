@@ -2,6 +2,8 @@
 
 The do-calculus turns an intervention into an ordinary conditional probability when the graph allows it. It has three rules, each licensed by a graphical condition.
 
+This lesson develops The do-calculus in machine learning. It brings together The intervention, The rules and Identifiability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The intervention
 
 Setting a variable to a value removes the edges into it. The resulting graph describes the post-intervention distribution.
@@ -41,3 +43,11 @@ The truncated factorisation sets the term $p(x\mid\mathrm{pa}(x))$ to a point ma
 ### Common mistake
 
 reading a regression coefficient as a causal effect; coefficients encode observational conditionals, not interventions.
+
+## Definition
+
+The resulting graph describes the post-intervention distribution.
+
+## Related concepts
+
+This lesson builds on Confounding and provides the foundation for Counterfactuals.

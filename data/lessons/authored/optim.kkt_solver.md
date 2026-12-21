@@ -45,3 +45,11 @@ The KKT matrix is symmetric but indefinite: it has \(n\) positive eigenvalues fr
 ### Common mistake
 
 Forming the normal equations \(A H^{-1} A^\top \lambda = b - A H^{-1} g\) and solving them without checking the conditioning. The product squares the condition number, so a badly scaled constraint matrix loses accuracy even when the KKT system itself is well conditioned.
+
+## Definition
+
+A constrained Newton step is a linear system with the KKT matrix.
+
+## Related concepts
+
+This lesson builds on The KKT matrix and The interior-point Newton system and provides the foundation for Inertia correction, Iterative refinement and Jacobian-free Newton-Krylov.

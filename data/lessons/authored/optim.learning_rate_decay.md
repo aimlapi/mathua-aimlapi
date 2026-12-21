@@ -2,6 +2,8 @@
 
 A constant step settles at a noise floor. Decaying the step over time lowers that floor at the cost of slower progress later in training.
 
+This lesson develops Learning-rate decay in optimization. It brings together Step decay, Polynomial decay and Exponential decay and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Step decay
 
 The rate is multiplied by a factor at fixed milestones. It is simple to schedule and easy to reason about, but the drops are abrupt and the milestones are chosen in advance.
@@ -41,3 +43,11 @@ A rate decaying as \(k^{-\alpha}\) with \(\alpha\in(0,1]\) satisfies the Robbins
 ### Common mistake
 
 Decaying to a rate so small that progress stops. A decay with a floor, or a cosine schedule, is used when the budget is finite and a target accuracy is known.
+
+## Definition
+
+The rate is multiplied by a factor at fixed milestones.
+
+## Related concepts
+
+This lesson builds on Step-size schedules and applies them to Learning-rate decay.

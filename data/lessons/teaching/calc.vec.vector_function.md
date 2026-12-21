@@ -2,6 +2,8 @@
 
 A vector-valued function assigns a vector to each value of a parameter. It describes a curve in the plane or in space.
 
+This lesson develops Vector-valued functions in calc3. It brings together Parametrised curves, Derivatives and velocity and Speed and arc length and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Parametrised curves
 
 A vector-valued function has the form \(\mathbf r(t)=\langle x(t),y(t),z(t)\rangle\). Each component is an ordinary function of the parameter \(t\). The endpoint of the vector traces a curve as \(t\) varies.
@@ -49,3 +51,11 @@ Let $r(t) = (t,\ t^2,\ t^3)$ and find the velocity, the acceleration and the spe
 ### Common mistake
 
 Differentiating only the first component, or treating $\int r(t)\,dt$ as a scalar. The integral of a vector function is also componentwise, and both operations act on every coordinate.
+
+## Definition
+
+It describes a curve in the plane or in space.
+
+## Related concepts
+
+This lesson builds on The derivative of a parametrised curve and Partial derivatives and provides the foundation for Vector fields and Normal lines to surfaces.

@@ -50,7 +50,7 @@ Name the fraction of the shape that is shaded in each of the figures.
 
 We need to ask two questions. First, how many equal parts are there? This will be the denominator. Second, of these equal parts, how many are shaded? This will be the numerator.
 
-(a)  
+(a)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are eight equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Five parts are shaded}\text{.}}
@@ -58,7 +58,7 @@ We need to ask two questions. First, how many equal parts are there? This will b
 
 Five out of eight parts are shaded. Therefore, the fraction of the circle that is shaded is $\frac{5}{8}.$
 
-(b)  
+(b)
 \$\begin{array}{lccl}
 \text{How many equal parts are there?} & & & {\text{There are nine equal parts}\text{.}} \\
 \text{How many are shaded?} & & & {\text{Two parts are shaded}\text{.}}
@@ -651,3 +651,11 @@ Order each of the following pairs of numbers, using $<$ or $\text{>:}$
 ### Common mistake
 
 Simplify by dividing, not subtracting: \(\frac{12}{18} = \frac{2}{3}\) after dividing both terms by 6, not \(\frac{10}{16}\) from subtracting 2 from each. Only a common factor may be removed, and subtracting is not division.
+
+## Definition
+
+A fraction is simplified when no factor above one divides both the numerator and the denominator.
+
+## Related concepts
+
+This lesson builds on Find equivalent fractions and Greatest common factor and provides the foundation for Reciprocals, Repeating decimals from fractions, Simplifying with the greatest common factor and Recognising a fraction in lowest terms.

@@ -2,6 +2,8 @@
 
 A low-density parity-check code has a sparse parity-check matrix. Sparsity makes iterative belief propagation cheap, and well-designed codes approach the Shannon limit.
 
+This lesson develops LDPC codes in discrete math. It brings together The parity-check matrix, Iterative decoding and The rate and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The parity-check matrix
 
 Codewords are the vectors orthogonal to every row of a sparse matrix \(H\). Each row is a parity check on a small set of bits.
@@ -43,3 +45,11 @@ Single parity check $x_1\oplus x_2\oplus x_3=0$ over $\mathbb F_2$, with $x_1=1$
 ### Common mistake
 
 Belief propagation is exact only when the graph is a tree; in a graph with short cycles the messages are correlated and the algorithm is heuristic, which is why LDPC codes are designed with large girth rather than run on arbitrary sparse matrices.
+
+## Definition
+
+Codewords are the vectors orthogonal to every row of a sparse matrix \(H\).
+
+## Related concepts
+
+This lesson builds on Linear codes and applies them to LDPC codes.

@@ -1,5 +1,7 @@
 # Solving exponential equations
 
+This lesson develops Solving exponential equations in precalculus. It brings together Equal bases, Logarithms as the general tool and Combining the rules and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Equal bases
 
 When both sides of an equation can be written as powers of the same base, the exponents must be equal:
@@ -47,3 +49,11 @@ Solve $3\cdot 2^{x-1}-5=19$.
 ### Common mistake
 
 Taking logarithms of each term instead of each side, for instance writing $\log(3\cdot2^{x-1})=\log 19$ and then $\log 3+\log 2^{x-1}=\log 19$ but dropping the factor 3 afterwards. Isolate the exponential first; a sum of terms cannot be logged term by term.
+
+## Definition
+
+The step that makes it work is rewriting the constant as a power of the base, which is why the small powers are worth recognising rather than computing.
+
+## Related concepts
+
+This lesson builds on Exponential functions: growth and decay and provides the foundation for Sigmoid activation, Exponential growth and decay models, Fitting an exponential model and Exponential inequalities.

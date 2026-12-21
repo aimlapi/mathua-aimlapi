@@ -2,6 +2,8 @@
 
 **Fourier coefficients:** the numbers that weight the sine and cosine terms in a periodic function's series, computed as integrals of the function against each basis function.
 
+This lesson develops Fourier coefficients in calc2. It brings together The coefficients as projections, Even and odd functions and Convergence and the series and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The coefficients as projections
 
 A periodic function is written as a sum of sines and cosines, and the coefficient of each basis function is the integral of the function against that basis function over a full period, divided by the integral of the basis function squared. The division makes the coefficients the coordinates of the function in an orthogonal basis, exactly as a vector's coordinates are its dot products with the basis vectors. The sines and cosines are orthogonal over the period, so each coefficient is computed independently of the others.
@@ -47,3 +49,11 @@ Suppose $f(x)=a_0/2+\sum(a_n\cos nx+b_n\sin nx)$ converges uniformly. Multiplyin
 $$a_m=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos mx\,dx.$$
 
 The same argument with $\sin mx$ gives $b_m$. Uniform convergence is what licenses the term-by-term integration; for a merely integrable function the formulas still define the coefficients, and the series is interpreted in the mean-square sense.
+
+### Common mistake
+
+A common mistake when working with Fourier coefficients is to skip the step "Multiply by a basis function" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Fourier series and applies them to Fourier coefficients.

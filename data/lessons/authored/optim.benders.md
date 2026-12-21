@@ -2,6 +2,8 @@
 
 Benders decomposition keeps the hard integer variables in a master and the continuous ones in a subproblem. Each subproblem solve adds a cut to the master.
 
+This lesson develops Benders decomposition in optimization. It brings together Subproblem value, Cut intercept and Gap and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Complicating variables
 
 Fixing the complicating variables leaves a subproblem that is easy to solve. Its optimal value is a function of the fixed variables.
@@ -45,3 +47,11 @@ Split the variables into integer \(y\) and continuous \(x\). For fixed \(y\) the
 ### Common mistake
 
 Adding a cut derived from a subproblem that was solved to the wrong tolerance, or adding the cut without the constant term. A cut that is optimistic lets the master choose a \(y\) whose true cost exceeds the claimed bound, and the algorithm then reports a value it never achieved.
+
+## Definition
+
+Fixing the complicating variables leaves a subproblem that is easy to solve.
+
+## Related concepts
+
+This lesson builds on Decomposition and Cutting planes and applies them to Benders decomposition.

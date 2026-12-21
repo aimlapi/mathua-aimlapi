@@ -2,6 +2,8 @@
 
 Subsampling estimates a sum over a large data set from a random part of it. The estimate is unbiased when the sample is uniform.
 
+This lesson develops Subsampling in optimization. It brings together Sampling rate, Cost and Bias and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sampling rate
 
 A rate of one in k means each term is included with probability one over k. The estimate scales the sample average by the inverse rate.
@@ -41,3 +43,11 @@ A uniform subsample of size \(n\) from \(N\) points gives an unbiased estimate o
 ### Common mistake
 
 Subsampling the first rows of a data set. Order is rarely random, and a block sample can be biased by whatever the ordering encodes.
+
+## Definition
+
+The estimate is unbiased when the sample is uniform.
+
+## Related concepts
+
+This lesson builds on First-order methods at scale and applies them to Subsampling.

@@ -2,6 +2,8 @@
 
 **Convolution** gives the distribution of a sum of independent random variables from the distributions of the summands.
 
+This lesson develops Convolution of random variables in probability theory. It brings together Sums of independent variables, The convolution formula and Discrete and continuous examples and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Sums of independent variables
 
 If $X$ and $Y$ are independent, then means add and variances add:
@@ -54,3 +56,11 @@ $$f_Z(z)=\int_0^z 4e^{-2x}e^{-2(z-x)}\,dx.$$
 ### Common mistake
 
 adding the densities, $f_Z=f_X+f_Y$. Adding densities gives total mass two and describes a mixture, not a sum; the sum of two rates-2 exponentials is gamma with shape 2, not exponential with rate 4.
+
+## Definition
+
+If $X$ and $Y$ are independent, then means add and variances add: $$E[X+Y] = E[X] + E[Y], \qquad \operatorname{Var}(X+Y) = \operatorname{Var}(X) + \operatorname{Var}(Y).$$ Named families often stay inside the same family.
+
+## Related concepts
+
+This lesson builds on Transformations of random variables, Independent random variables and The probability density function and applies them to Convolution of random variables.

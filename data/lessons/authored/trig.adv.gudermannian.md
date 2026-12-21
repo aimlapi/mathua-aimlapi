@@ -2,6 +2,8 @@
 
 The Gudermannian function connects circular angles with hyperbolic values.
 
+This lesson develops The Gudermannian function in trigonometry. It brings together The idea, The computation and Reading the result and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The idea
 
 The Gudermannian function connects circular angles with hyperbolic values. The lesson keeps every quantity exact, so the answer can be checked by recomputing it from the stated values. Read the question for the quantity that is requested before choosing a formula. The same concept appears with different numbers, so the method matters more than a remembered answer.
@@ -41,3 +43,15 @@ Compute the Gudermannian at $x = 1$.
 ### Counterexample
 
 The Gudermannian is not the inverse hyperbolic tangent, although both involve $\tanh$. The inverse $\operatorname{artanh}$ maps $(-1,1)$ to $\mathbb{R}$, while $\operatorname{gd}$ maps $\mathbb{R}$ to a bounded interval; composing them in the wrong order gives a domain error. The relation is $\sin(\operatorname{gd} x) = \tanh x$, not equality of the functions.
+
+## Definition
+
+Read the question for the quantity that is requested before choosing a formula.
+
+### Common mistake
+
+A common mistake when working with The Gudermannian function is to skip the step "State the relation used in the idea" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Hyperbolic tangent and cotangent functions and Arctangent and arccotangent functions and applies them to The Gudermannian function.

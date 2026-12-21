@@ -41,3 +41,11 @@ The Pareto front of a continuous bi-objective problem is the image of the set of
 ### Common mistake
 
 Reporting the front as a single point. A front is a set, and collapsing it to one design without stating the trade-off discards the information the front exists to show.
+
+## Definition
+
+The Pareto front is the set of feasible points that no other feasible point dominates.
+
+## Related concepts
+
+This lesson builds on Pareto dominance and provides the foundation for Weighted-sum scalarisation, The epsilon-constraint method, Trade-off rates and Pareto optimality tests.

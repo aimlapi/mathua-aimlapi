@@ -2,6 +2,8 @@
 
 Holder's inequality bounds the integral of a product by the product of Lp and Lq norms. The exponents p and q are conjugate.
 
+This lesson develops Holder's inequality in real analysis. It brings together The inequality, The equality case and Conjugate exponents and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The inequality
 
 For conjugate exponents, the absolute value of the inner product is at most the product of the norms. For p equal to q equal to 2, it reduces to Cauchy-Schwarz. The dot product is the finite model.
@@ -43,3 +45,15 @@ Bound $\int_0^1 x^{1/2}\,dx$ by Hölder with $p = q = 2$.
 ### Counterexample
 
 The conjugate relation $1/p + 1/q = 1$ cannot be dropped. With $p = q = 3$ and $f = g = 1$ on $[0,1]$, the inequality would read $1 \le 1\cdot 1$, which holds, but with $f = x^{-1/3}$ and $g = 1$ we get $\int |fg| = \int x^{-1/3} = 3/2$ while $\|f\|_3 = (\int x^{-1})^{1/3}$ diverges, so the right side is infinite and the inequality is vacuous; the informative failure is $p = 2$, $q = 3$ on $f = g = x^{-1/4}$, where $\int |fg| = \int x^{-1/2} = 2$ but $\|f\|_2\|g\|_3 = \sqrt2 \cdot (\int x^{-3/4})^{1/3}$ is finite and smaller than 2.
+
+## Definition
+
+The exponents p and q are conjugate.
+
+### Common mistake
+
+A common mistake when working with Holder's inequality is to skip the step "Write the governing relation for holder's inequality" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Lp spaces and provides the foundation for The Cauchy-Schwarz inequality.

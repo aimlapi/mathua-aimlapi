@@ -1,5 +1,7 @@
 # The section formula
 
+This lesson develops The section formula in geometry. It brings together Dividing a segment in a ratio, The midpoint as a special case and Recovering an endpoint and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dividing a segment in a ratio
 
 The section formula finds a point that divides a segment in a given ratio. For A = (x1, y1) and B = (x2, y2), a point P that divides AB in the ratio m:n has coordinates ((n x1 + m x2)/(m+n), (n y1 + m y2)/(m+n)). The ratio counts parts from A to P and from P to B. If m = 2 and n = 3, P is closer to A, at two fifths of the way from A to B.
@@ -23,3 +25,19 @@ The point is a weighted average of the endpoints, weighted by the distances to t
 ## Worked example
 
 Find the point dividing (0,0) to (10,8) in the ratio 2 : 3. **Step 1.** Weights 3 and 2. **Step 2.** x = (3·0 + 2·10)/5 = 4. **Step 3.** y = (3·0 + 2·8)/5 = 3.2. **Answer.** (4, 3.2). **Check.** The distance ratio is 2 : 3, and the point is two fifths of the way along, consistent.
+
+## Definition
+
+If m = 2 and n = 3, P is closer to A, at two fifths of the way from A to B.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with The section formula is to skip the step "Identify A, B and the ratio m:n" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Midpoint of a line segment and applies them to The section formula.

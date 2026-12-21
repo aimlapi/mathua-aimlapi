@@ -1,3 +1,5 @@
+This lesson develops Monotone sequences in calc2. It brings together Monotone shape, Monotone convergence theorem and Non-monotone convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 1.A [sequence](<../sequences/>) of real numbers may exhibit a particularly regular pattern of growth or decay: each term may be consistently larger than the previous one, or consistently smaller. Sequences with this property are called monotone. Let $\\{a_n\\}_{n \in \mathbb{N}}$ be a sequence of real numbers. The sequence is said to be monotonically increasing if the following condition holds for every index:
@@ -31,7 +33,7 @@ $$ \lim_{n \to \infty} a_n = \inf\\\\{a_n : n \in \mathbb{N}\\\\} $$
 10.Combining these two inequalities gives $|a_n - L| < \varepsilon \forall n \geq N$, which is exactly the definition of convergence to $L$.
 
 > 11.
-> 
+>
 > The theorem connects convergence directly to the [supremum and infimum](<../supremum-and-infimum/>) of the sequence, showing that monotone sequences always converge to a boundary value of their range when they are bounded, and diverge to infinity when they are not.
 
 ## Example
@@ -78,7 +80,7 @@ $$ s_n = \sum_{k=1}^{n} \frac{1}{k} = 1 + \frac{1}{2} + \frac{1}{3} + \cdots + \
 23.The divergence is slow enough that the unboundedness is not immediately apparent from numerical inspection (for instance, $s_{100} \approx 5.187$ and $s_{10000} \approx 9.787$) yet the sequence grows without bound.
 
 > 24.
-> 
+>
 > This example shows that an increasing sequence can be unbounded even when its terms grow very slowly, and that the monotone convergence theorem provides no shortcut: boundedness must be verified, not assumed.
 
 ## Eventual monotonicity
@@ -104,3 +106,11 @@ The Graph
 Definition
 
 The structure of the entry is shown in the conceptual map, where each branch represents a core component and the sub-nodes highlight the specific notions discussed.
+
+### Common mistake
+
+A common mistake when working with Monotone sequences is to skip the step "Check a_{n+1} >= a_n termwise" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergent and divergent sequences and provides the foundation for Limit of a sequence and Monotone convergence.

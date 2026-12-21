@@ -1,3 +1,5 @@
+This lesson develops Absolute value function in algebra. It brings together Introduction, Graph and symmetry and Properties and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 The [absolute value](<../absolute-value>) of a number, is defined as follows:
@@ -95,3 +97,7 @@ The two branches agree at 0, so the definition is consistent; each branch is lin
 ### Common mistake
 
 simplifying $|x-3|$ to $x-3$ without restricting $x\ge3$.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and applies them to Absolute value function.

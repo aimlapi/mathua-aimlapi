@@ -41,3 +41,7 @@ The algorithm is also the standard way to count inversions. Every time the merge
 ### Common mistake
 
 Merging in place without a temporary buffer is possible but turns the merge into a quadratic shifting step, which destroys the \(n \log n\) bound. The usual implementation allocates one auxiliary array and alternates the roles of source and destination between levels.
+
+## Related concepts
+
+This lesson builds on Recurrences and divide-and-conquer analysis, Arrays, loops and loop invariants and Merge sort and provides the foundation for Quicksort: partitioning and expected time.

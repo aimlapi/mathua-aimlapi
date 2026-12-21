@@ -2,6 +2,8 @@
 
 A residual measures how far an observed value lies from the value predicted by a fitted model. Residuals show what the line missed.
 
+This lesson develops Residuals and prediction error in statistics. It brings together Observed and predicted values, The residual sum of squares and Reading a residual plot and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Observed and predicted values
 
 For an observed response $y_i$ and a fitted value $\hat{y}_i$, the residual is
@@ -47,3 +49,15 @@ $$(I - H)X = X - X = 0,$$
 which is the matrix form of the normal equations: every residual is orthogonal to every column of $X$. With an intercept column this implies $\sum_i \hat{e}_i = 0$, and with a predictor column it implies $\sum_i x_i\hat{e}_i = 0$.
 
 The residuals have covariance $\sigma^2(I - H)$, not $\sigma^2 I$. They are therefore correlated and have smaller variance than the errors, with $\operatorname{Var}(\hat{e}_i) = \sigma^2(1 - h_{ii})$ where $h_{ii}$ is the leverage of observation $i$. Dividing by $\sqrt{1 - h_{ii}}$ gives a standardised residual whose scale is comparable across observations. The residual sum of squares divided by $n - p$ is unbiased for $\sigma^2$, which is why the residual standard error uses $n - p$ rather than $n$.
+
+## Definition
+
+For an observed response $y_i$ and a fitted value $\hat{y}_i$, the residual is.
+
+### Common mistake
+
+A common mistake when working with Residuals and prediction error is to skip the step "Read the observed value" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line and provides the foundation for Cook's distance.

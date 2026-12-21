@@ -2,6 +2,8 @@
 
 Catalan's conjecture says that eight and nine are the only consecutive perfect powers. Mihailescu proved it, so the equation has exactly one solution above one.
 
+This lesson develops Catalan's conjecture in number theory. It brings together The statement, The small case and Why it is hard and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The statement
 
 The only solution of a to the m minus b to the n equals one, with all bases and exponents greater than one, is three squared minus two cubed.
@@ -39,3 +41,11 @@ $3^2-2^3=9-8=1$ is the unique solution. Search a little to see how rare it is: $
 ### Common mistake
 
 Confusing Catalan with the statement that consecutive perfect powers are rare. Catalan asserts the exact count is one; the stronger modern results (Pillai's conjecture) only assert that gaps between perfect powers tend to infinity, which is a different and still open statement.
+
+## Definition
+
+Catalan's conjecture says that eight and nine are the only consecutive perfect powers.
+
+## Related concepts
+
+This lesson builds on Pell's equation and applies them to Catalan's conjecture.

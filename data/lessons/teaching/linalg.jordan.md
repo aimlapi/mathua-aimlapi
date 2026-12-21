@@ -49,3 +49,7 @@ Take $A=\begin{pmatrix}2&1\\0&2\end{pmatrix}$.
 ### Common mistake
 
 Assuming algebraic multiplicity equals the number of blocks. The number of blocks is the geometric multiplicity, $\dim\ker$.
+
+## Related concepts
+
+This lesson builds on Singular value decomposition and Compute eigenvalues of a 2x2 matrix and applies them to Jordan normal form.

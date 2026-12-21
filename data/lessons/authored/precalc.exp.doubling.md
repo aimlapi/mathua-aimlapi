@@ -2,6 +2,8 @@
 
 Doubling time is the time needed for an exponential quantity to grow by a factor of two. It depends only on the growth rate.
 
+This lesson develops Doubling time in precalculus. It brings together The doubling formula, Time from a rate and Reading the doubling time and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The doubling formula
 
 For a quantity A times 2 to the t over T, the doubling time is T. After k doubling periods the value is A times 2 to the k. The initial value scales the result but does not change T.
@@ -42,3 +44,11 @@ A population grows at 7% per year, so $k=0.07$. Find the doubling time and compa
 ### Common mistake
 
 Dividing 100 by the percentage rate as if growth were linear ($100/7=14.3$ years). Compounding finishes the doubling well before that.
+
+## Definition
+
+Doubling time is the time needed for an exponential quantity to grow by a factor of two.
+
+## Related concepts
+
+This lesson builds on Exponential growth and decay models and applies them to Doubling time.

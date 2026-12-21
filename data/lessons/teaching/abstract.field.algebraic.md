@@ -76,3 +76,11 @@ Show $\sqrt2 + \sqrt3$ is algebraic over $\mathbb{Q}$ and find its minimal polyn
 ### Counterexample
 
 The algebraic elements need not be a field in a non-commutative setting, and the proof uses commutativity implicitly. More sharply, a transcendental element generates a purely transcendental extension of infinite degree: $\pi$ has no polynomial over $\mathbb{Q}$ vanishing at it, so $\mathbb{Q}(\pi) \cong \mathbb{Q}(x)$ and is infinite-dimensional. Not every element of an extension is algebraic, and the transcendental case is genuinely different.
+
+## Definition
+
+An element is algebraic over a field \(F\) when some nonzero polynomial with coefficients in \(F\) vanishes at it, and transcendental otherwise.
+
+## Related concepts
+
+This lesson builds on Field extensions and splitting fields and Polynomial rings and field extensions and provides the foundation for Cyclotomic polynomials, Algebraic closure and The primitive element theorem.

@@ -43,3 +43,7 @@ Compute $\int_C (x + y)\,ds$ along the straight segment from $(0,0)$ to $(1,1)$.
 ### Common mistake
 
 Using $ds = dt$ instead of $ds = |r'|\,dt$, which drops the speed factor and makes the answer depend on the parametrisation. For this segment that error returns 1 instead of $\sqrt2$.
+
+## Related concepts
+
+This lesson builds on Line integrals and applies them to Scalar line integrals.

@@ -2,6 +2,8 @@
 
 Lasso regression adds an L1 penalty to least squares. The penalty shrinks coefficients and can set some of them exactly to zero.
 
+This lesson develops Lasso regression in machine learning. It brings together The L1 penalty, Soft thresholding and The objective and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The L1 penalty
 
 The L1 penalty is lambda times the sum of the absolute values of the weights. It grows linearly with each weight rather than quadratically. The penalty value is computed before the data term is combined with it.
@@ -39,3 +41,11 @@ For a single coordinate with the others fixed, the objective is a quadratic in $
 ### Common mistake
 
 using a smooth approximation to the L1 penalty and expecting sparsity; the approximation gives small coefficients but rarely exact zeros.
+
+## Definition
+
+The L1 penalty is lambda times the sum of the absolute values of the weights.
+
+## Related concepts
+
+This lesson builds on The least-squares line and The ridge penalty and provides the foundation for Elastic net.

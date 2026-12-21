@@ -2,6 +2,8 @@
 
 Zeckendorf's theorem writes every positive integer uniquely as a sum of non-consecutive Fibonacci numbers. The greedy choice of the largest Fibonacci number produces the representation.
 
+This lesson develops Zeckendorf representation in discrete math. It brings together The theorem, The greedy algorithm and Uniqueness and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The theorem
 
 Use \(F_2=1,F_3=2,\ldots\) and forbid consecutive indices. Every positive integer has exactly one such sum.
@@ -45,3 +47,11 @@ Represent 100.
 ### Common mistake
 
 Using $F_1 = 1$ as well as $F_2 = 1$. The two ones are the same value, and allowing both breaks uniqueness; the representation uses $F_2 = 1$ only.
+
+## Definition
+
+The gap left is always smaller than the previous Fibonacci number, so indices cannot be consecutive.
+
+## Related concepts
+
+This lesson builds on Solving linear recurrences and applies them to Zeckendorf representation.

@@ -2,6 +2,8 @@
 
 A mini-batch average reduces gradient variance by the batch size while multiplying the cost by the same factor.
 
+This lesson develops Mini-batch gradients in optimization. It brings together The average, The cost and Choosing a batch and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The average
 
 The batch gradient is the mean of the per-sample gradients. Its expectation is unchanged and its variance falls as one over the batch size.
@@ -41,3 +43,11 @@ For independent samples the average of \(b\) gradients has variance \(\sigma^2/b
 ### Common mistake
 
 Assuming a larger batch always speeds training. Beyond a point the per-sample gradient information saturates and the extra cost buys almost no variance reduction.
+
+## Definition
+
+The batch gradient is the mean of the per-sample gradients.
+
+## Related concepts
+
+This lesson builds on Stochastic gradient steps and provides the foundation for Variance reduction.

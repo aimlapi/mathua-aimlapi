@@ -35,3 +35,7 @@ Positivity gives the upper half-plane, and the limits $a^x\to0$ as $x\to-\infty$
 ### Common mistake
 
 keeping the asymptote at $y=0$ after a vertical shift.
+
+## Related concepts
+
+This lesson builds on Evaluate exponential expressions and provides the foundation for Exponential functions from two points.

@@ -29,3 +29,11 @@ Add \(\tfrac25+\tfrac15\) on a number line marked in fifths. Start at 0, move tw
 ### Common mistake
 
 The denominator is not added. A learner who writes \(\tfrac25+\tfrac15=\tfrac3{10}\) is treating the unit name as a quantity. On the number line the tick spacing never changes during the move, so the result must still be measured in fifths.
+
+## Definition
+
+Each fraction is a point on the number line.
+
+## Related concepts
+
+This lesson builds on Add fractions with different denominators and applies them to Adding fractions on the number line.

@@ -25,3 +25,11 @@ A runner covers 10 km in 50 minutes. The pace is \(50 \div 10 = 5\) minutes per 
 ### Common mistake
 
 Reporting speed as kilometres per minute when the question asks for minutes per kilometre.
+
+## Definition
+
+Pace is time per distance, the reciprocal of speed, so the two are easy to confuse.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and applies them to Pace in minutes per kilometre.

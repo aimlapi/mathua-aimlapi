@@ -39,3 +39,11 @@ For any primal feasible \(x\) and any dual feasible \(y\), the dual value is at 
 ### Common mistake
 
 Expecting the gap to close automatically. Weak duality always holds; equality needs convexity and a constraint qualification, which is a separate theorem.
+
+## Definition
+
+Weak duality says the dual objective at any dual-feasible point is at most the primal objective at any primal-feasible point.
+
+## Related concepts
+
+This lesson builds on The Lagrange dual function and provides the foundation for Strong duality, Logarithmic barrier method, Dual certificates and Duality over cones.

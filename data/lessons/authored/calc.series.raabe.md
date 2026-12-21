@@ -59,3 +59,15 @@ For the comparison sequence \(n^{-L}\),
 =1-\frac{L}{n}+O\left(\frac1{n^2}\right).
 \]
 The two ratios differ by \(O(1/n^2)\), which is summable, so the infinite product of ratios converges to a positive finite limit and \(a_n\sim Cn^{-L}\). Therefore \(\sum a_n\) converges exactly when \(\sum n^{-L}\) does, that is when \(L>1\). At \(L=1\) the comparison is the harmonic series and the test cannot decide: \(1/(n\ln n)\) has Raabe limit one and diverges, while \(1/(n(\ln n)^2)\) also has limit one and converges. Bertrand's test resolves that boundary by reading the next, logarithmic correction, which is why Raabe is not the end of the chain.
+
+## Definition
+
+It is sharper than the ratio test when the ratio tends to 1, which is exactly the case the ratio test cannot decide.
+
+### Common mistake
+
+A common mistake when working with Raabe's test is to skip the step "Write the Raabe expression" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Ratio test for series convergence and provides the foundation for Gauss's test.

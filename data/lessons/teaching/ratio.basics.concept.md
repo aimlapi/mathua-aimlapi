@@ -362,7 +362,7 @@ Which is the better buy, the liquid or the powder detergent?
 
 #### Solution
 
-To compare the prices, we first find the unit price for each type of detergent.  
+To compare the prices, we first find the unit price for each type of detergent.
 
 |  |  |  |
 |----|----|----|
@@ -454,3 +454,11 @@ A class has 12 girls and 18 boys. Write the ratio of girls to boys and simplify.
 ### Common mistake
 
 A ratio is ordered, so 2 : 3 and 3 : 2 describe different comparisons. Writing the boys-to-girls ratio as 2 : 3 after computing girls to boys reverses the meaning. Name the quantities in the order used.
+
+## Definition
+
+This comparison is called the debt-to-income ratio.
+
+## Related concepts
+
+This lesson builds on Basic division without remainder and provides the foundation for Simplify a ratio, Three-term ratios, Part-to-whole ratios and Tape diagrams for ratios.

@@ -1,3 +1,5 @@
+This lesson develops Variance and covariance of random variables in statistics. It brings together What is the variance of a random variable?, Deviation and Standard Deviation and Covariance of a random variable and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## What is the variance of a random variable?
 
 In descriptive statistics, the [variance](<../variance>) expresses how much a set of values differs, on average, from its [mean](<../introduction-to-the-mean>). It is obtained by squaring each deviation from the mean and taking their average and is generally expressed as:
@@ -40,10 +42,10 @@ The positive square root of the variance, denoted by \(\sigma\), is known as the
 
 Let us consider a random variable \(X\) representing the number of defective pieces found in a batch of ten components produced by a manufacturing line. Based on previous observations, the probability distribution of \(X\) is given as follows:
 
-\(x\)| 0| 1| 2| 3| 4  
----|---|---|---|---|---  
-\(f(x)\)| 0.1| 0.3| 0.4| 0.1| 0.1  
-  
+\(x\)| 0| 1| 2| 3| 4
+---|---|---|---|---|---
+\(f(x)\)| 0.1| 0.3| 0.4| 0.1| 0.1
+
 Let us now try to calculate the variance and the standard deviation of this random variable.
 
 
@@ -112,13 +114,13 @@ A value close to 1 indicates a strong positive linear relationship and both vari
 
 Let us consider a situation in which two random variables are strongly, but not perfectly, related. The variable \(X\) may represent the number of hours spent studying during a week, and \(Y\) the corresponding result obtained in a short assessment. Their joint probability distribution is defined as follows:
 
-\(X\)| \(Y\)| \(f(x, y)\)  
----|---|---  
-1| 2| 0.2  
-2| 3| 0.3  
-3| 5| 0.3  
-4| 6| 0.2  
-  
+\(X\)| \(Y\)| \(f(x, y)\)
+---|---|---
+1| 2| 0.2
+2| 3| 0.3
+3| 5| 0.3
+4| 6| 0.2
+
 Let us compute the correlation coefficient.
 
 ##### The table shows a clear positive relationship: larger values of \(X\) are generally associated with higher values of \(Y\), though not in a perfectly proportional way.
@@ -178,3 +180,11 @@ Taking expectations and using linearity, with \(E[X]\) and \(E[Y]\) constants,
 E[XY]-E[X]E[Y]-E[Y]E[X]+E[X]E[Y]=E[XY]-E[X]E[Y].
 \]
 The two middle terms combine and cancel one copy of the product of means, leaving the short form. The same expansion shows bilinearity: \(\operatorname{Cov}(X,Y+Z)=\operatorname{Cov}(X,Y)+\operatorname{Cov}(X,Z)\), because expectation is linear in each argument. The covariance is positive when the two variables tend to lie on the same side of their means, negative when they tend to lie on opposite sides, and zero when those tendencies balance.
+
+### Common mistake
+
+A common mistake when working with Variance and covariance of random variables is to skip the step "Square each (x-mu) deviation from the mean" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Variance and provides the foundation for The coefficient of determination and Correlation coefficient.

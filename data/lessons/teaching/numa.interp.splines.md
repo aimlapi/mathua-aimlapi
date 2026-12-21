@@ -35,3 +35,7 @@ Writing $M_i=s''(x_i)$ and integrating the piecewise linear $s''$ twice gives th
 ### Common mistake
 
 imposing $C^2$ but forgetting the end conditions, which leaves an underdetermined system and a spline that is not unique.
+
+## Related concepts
+
+This lesson builds on Newton's divided differences and applies them to Cubic splines.

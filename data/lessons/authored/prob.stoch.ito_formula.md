@@ -2,6 +2,8 @@
 
 The Ito formula is the chain rule for stochastic integrals. A second-derivative term appears because quadratic variation does not vanish.
 
+This lesson develops The Ito formula in probability theory. It brings together Statement, The correction and Worked check and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Statement
 
 For \(f\) twice differentiable, \(df(B_t)=f'(B_t)dB_t+\tfrac12 f''(B_t)dt\). The extra term is the Ito correction.
@@ -43,3 +45,11 @@ Summing over a partition and letting the mesh shrink, the terms of order \((\Del
 ### Common mistake
 
 The Ito correction cannot be dropped when the integrand depends on \(X\). Applying the ordinary chain rule to \(f(x)=x^2\) would give \(d(B_t^2)=2B_t\,dB_t\), but the correct identity is \(d(B_t^2)=2B_t\,dB_t+dt\). The missing \(dt\) changes every moment computed from the process.
+
+## Definition
+
+The Ito formula is the chain rule for stochastic integrals.
+
+## Related concepts
+
+This lesson builds on Quadratic variation and provides the foundation for The Ito isometry and The Fokker-Planck equation.

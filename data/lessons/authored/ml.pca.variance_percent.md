@@ -1,5 +1,7 @@
 # Variance explained by a component
 
+This lesson develops Variance explained by a component in machine learning. It brings together Eigenvalues as variances, The share of the total and Choosing how many components and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Eigenvalues as variances
 
 Principal-component analysis finds the directions in which the data varies most. The eigenvalue of a component is the variance of the data along it, so the components can be ranked by how much of the data's spread each one accounts for.
@@ -39,3 +41,11 @@ The total variance is the trace of $\Sigma$, which equals the sum of the eigenva
 ### Common mistake
 
 choosing the number of components by a fixed threshold such as $95\%$ on data with a very different scale; the threshold is a modelling choice, not a property of PCA.
+
+## Definition
+
+The eigenvalue of a component is the variance of the data along it, so the components can be ranked by how much of the data's spread each one accounts for.
+
+## Related concepts
+
+This lesson builds on Compute eigenvalues of a 2x2 matrix and provides the foundation for Kernel principal components.

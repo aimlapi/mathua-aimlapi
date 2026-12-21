@@ -45,3 +45,7 @@ Group the predictions by their probability and write the Brier score as an avera
 ### Common mistake
 
 improving calibration by binning the test set and refitting on it, which leaks the test data into the model.
+
+## Related concepts
+
+This lesson builds on ROC curves and evaluation metrics and provides the foundation for Log loss and proper scoring rules and Out-of-distribution detection.

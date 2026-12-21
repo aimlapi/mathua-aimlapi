@@ -1,5 +1,7 @@
 # The Mayer-Vietoris sequence
 
+This lesson develops The Mayer-Vietoris sequence in topology. It brings together The Exact Sequence, Connecting Homomorphisms and Computing Homology and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Exact Sequence
 
 Mayer-Vietoris relates the homology of a union to the homology of its pieces and their intersection. For open sets A and B covering X, there is a long exact sequence involving the homology of A, B and their intersection.
@@ -55,3 +57,15 @@ Numerically, with \(H_0(A \cap B) \cong \mathbb{Z}^2\), \(H_0(A) \oplus H_0(B) \
 ### Counterexample
 
 The interiors hypothesis cannot be dropped. Let \(A\) be the closed upper semicircle of \(S^1\) including both endpoints and \(B\) the closed lower semicircle, so \(A \cup B = S^1\) and \(A \cap B = \{N, S\}\). The sequence would force \(H_1(S^1)\) to be the kernel of \(\mathbb{Z}^2 \to \mathbb{Z}^2\), which is again \(\mathbb{Z}\), and to also be the cokernel side computed from \(H_1(A) = H_1(B) = 0\); unwinding it, the sequence asserts \(H_1(S^1) \cong \ker(H_0(A\cap B) \to H_0(A)\oplus H_0(B))\), but with closed arcs the inclusion of the intersection into each arc is not the map the proof needs, and the exactness fails at the \(H_0\) step. The counterexample shows why the proof's subdivision argument requires an open cover: with a closed cover a simplex can cross the seam without lying in either piece.
+
+## Definition
+
+For open sets A and B covering X, there is a long exact sequence involving the homology of A, B and their intersection.
+
+### Common mistake
+
+A common mistake when working with The Mayer-Vietoris sequence is to skip the step "Explain the exact sequence" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Cellular homology and Cohomology and applies them to The Mayer-Vietoris sequence.

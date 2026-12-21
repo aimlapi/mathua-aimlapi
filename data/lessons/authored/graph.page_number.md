@@ -2,6 +2,8 @@
 
 The page number is the book thickness of a graph, the minimum number of pages in a book embedding.
 
+This lesson develops The page number in graph theory. It brings together The definition, Planar graphs and Values and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The page number \(p(G)\) is the smallest number of pages in a book embedding with the vertices on a line. It equals one for outerplanar graphs and grows with the density of the graph.
@@ -41,3 +43,7 @@ The equality with book thickness is definitional. Yannakakis proved that every p
 ### Common mistake
 
 Treating the counting bound as exact, which it is not for complete graphs.
+
+## Related concepts
+
+This lesson builds on Book embeddings and applies them to The page number.

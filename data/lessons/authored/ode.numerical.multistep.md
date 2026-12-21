@@ -2,6 +2,8 @@
 
 A multistep method uses several previous solution values to advance one step. Adams-Bashforth methods are explicit and Adams-Moulton methods are implicit.
 
+This lesson develops Multistep methods in differential equations. It brings together Apply the multistep formula, Determine the order and Check zero stability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Apply the multistep formula
 
 The two-step Adams-Bashforth update is y next equals y plus h times three halves f sub n minus one half f sub n minus 1. The previous slope is stored from the last step. The formula is a weighted average of recent slopes.
@@ -43,3 +45,11 @@ $y'=-2y$, $h=0.1$, exact start $y_1=0.81873$, one further step.
 ### Common mistake
 
 Using a multistep method without a proper startup scheme. The first values must come from a one-step method of at least the same order, otherwise the global order collapses to that of the starter.
+
+## Definition
+
+Adams-Bashforth methods are explicit and Adams-Moulton methods are implicit.
+
+## Related concepts
+
+This lesson builds on Euler's method and provides the foundation for Backward differentiation formulas.

@@ -35,3 +35,15 @@ and use it to find the median and the mode.
 ## Derivation
 
 A stem-and-leaf plot is a histogram turned on its side, with one leaf per observation. Choosing a stem unit of \(10^d\) makes each row an interval of width \(10^d\), and the number of leaves in a row is the bin count, so the profile of row lengths is the shape of the distribution. Unlike a histogram it is lossless: concatenating stem and leaf recovers each observation, provided the leaves are written with a fixed number of digits. Ordering the leaves sorts the data within each bin, so the median can be read by counting to position \((n+1)/2\) through the rows in order, and the modal row is the longest one. The cost is that a large sample produces an unreadable plot, which is where the histogram takes over.
+
+## Definition
+
+For 23, 27, 31, 34, 34 and 38 the stem is the tens digit and the leaf is the units digit, so the 2 row reads 3 7 and the 3 row reads 1 4 4 8.
+
+### Common mistake
+
+A common mistake when working with Stem-and-leaf plots is to skip the step "Choose a cut point for the stem" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Read and create line plots and applies them to Stem-and-leaf plots.

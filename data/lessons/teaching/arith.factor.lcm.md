@@ -438,3 +438,11 @@ Find the LCM using the prime factors method: 60,72
 ### Common mistake: using the product as the least common multiple
 
 Multiplying the two numbers always gives a common multiple, but it is the least one only when the numbers share no factor. Four and six have twelve as their least common multiple, not twenty-four. Listing multiples or using prime factors finds the smallest, which keeps later arithmetic smaller.
+
+## Definition
+
+The least common multiple is the smallest number that both of two numbers divide exactly, and it is what makes denominators match when fractions are added.
+
+## Related concepts
+
+This lesson builds on Greatest common factor and provides the foundation for GCF and LCM word problems, Add fractions with different denominators and Subtract fractions with different denominators.

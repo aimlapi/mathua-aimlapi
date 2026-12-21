@@ -1,3 +1,5 @@
+This lesson develops Extraneous solutions and loss of roots in algebra. It brings together Loss of roots, Correct method and Loss of roots by squaring and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Loss of Roots
 
 Loss of roots occurs when an algebraic manipulation eliminates one or more [roots](<../roots-of-a-polynomial/>) of an [equation](<../equations/>), yielding a result that is only a partial solution set. The most frequent cause is dividing both sides of the equation by an expression containing the unknown, an operation that is valid only when that expression is guaranteed to be nonzero. Consider, for example, the equation:
@@ -99,3 +101,11 @@ Solve $\sqrt{2x+1}=x-1$.
 ### Common mistake
 
 Reporting every root of the squared equation without substitution.
+
+## Definition
+
+Loss of roots occurs when an algebraic manipulation eliminates one or more [roots](<../roots-of-a-polynomial/>) of an [equation](<../equations/>), yielding a result that is only a partial solution set.
+
+## Related concepts
+
+This lesson builds on Rational equations and Irrational equations (equations with radicals) and applies them to Extraneous solutions and loss of roots.

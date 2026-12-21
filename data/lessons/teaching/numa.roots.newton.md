@@ -2,6 +2,8 @@
 
 **Newton's method:** follow the tangent line to the function at the current guess down to the axis, using $x_{k+1} = x_k - f(x_k)/f'(x_k)$.
 
+This lesson develops Newton's method in numerical analysis. It brings together Following the tangent, Worked: one step for a square root and Quadratic convergence and its price and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Following the tangent
 
 Newton replaces the function near the current guess by its tangent line and takes the point where that line crosses the axis as the next guess. Where the function is close to linear the tangent is a good model, so the guess improves quickly. The step is the function value divided by the derivative, subtracted from the current point.
@@ -37,3 +39,7 @@ Find $\sqrt2$ by Newton on $f(x)=x^2-2$ from $x_0=1$.
 ### Common mistake
 
 Starting where $f'=0$, such as $x_0=0$ for $x^2-2$, where the update is undefined, or near a multiple root where convergence degrades to linear.
+
+## Related concepts
+
+This lesson builds on Fixed-point iteration and Derivative as slope of tangent line and provides the foundation for The secant method, Order of convergence, Multiple roots and modified Newton and Horner's method and polynomial roots.

@@ -41,3 +41,11 @@ For $x'=-x+x^3$, $y'=y$, $A=\mathrm{diag}(-1,1)$ is hyperbolic.
 ### Common mistake
 
 Assuming differentiability of the conjugacy. Hartman–Grobman gives a homeomorphism; the map need not be smooth, and quantitative decay rates are not preserved.
+
+## Definition
+
+Angles between orbits, distances and periods are not preserved.
+
+## Related concepts
+
+This lesson builds on Linearisation at a fixed point and applies them to The Hartman-Grobman theorem.

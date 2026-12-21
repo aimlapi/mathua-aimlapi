@@ -39,3 +39,11 @@ A walker goes 5 km on bearing $030^\circ$ then 3 km on bearing $120^\circ$.
 ### Counterexample
 
 Bearings and standard angles run in opposite directions, so using a bearing as if it were measured counterclockwise from east reverses the map. A displacement on bearing $090^\circ$ goes due east, whereas a polar angle of $90^\circ$ also points north; treating them as the same sends the walker in the wrong direction. Mixing the conventions is a frequent navigational error.
+
+### Common mistake
+
+A common mistake when working with Bearings and navigation is to skip the step "Start the measurement at north" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Right triangle trigonometry and Reference angles and quadrants and applies them to Bearings and navigation.

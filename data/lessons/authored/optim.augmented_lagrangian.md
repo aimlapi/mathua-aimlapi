@@ -39,3 +39,11 @@ The augmented Lagrangian is the ordinary Lagrangian plus the quadratic penalty. 
 ### Common mistake
 
 Skipping the multiplier update. With a fixed multiplier the method is an ordinary penalty method and the constraint is never satisfied exactly, however large the weight.
+
+## Definition
+
+The update is a dual ascent step, and it is what drives the multiplier toward its optimal value.
+
+## Related concepts
+
+This lesson builds on Quadratic penalty method and The Lagrange dual function and provides the foundation for Active-set methods, ADMM and Gradient penalties.

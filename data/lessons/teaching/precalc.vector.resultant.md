@@ -42,3 +42,7 @@ Add 5 and 3 at $60^\circ$.
 ### Common mistake
 
 Adding $5+3=8$ assumes the vectors point the same way; at $60^\circ$ the resultant is strictly shorter.
+
+## Related concepts
+
+This lesson builds on Vector operations: addition, subtraction, scalar multiplication and applies them to Resultant vectors.

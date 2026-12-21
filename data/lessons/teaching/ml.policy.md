@@ -45,3 +45,7 @@ The identity $\nabla_\theta\pi_\theta=\pi_\theta\nabla_\theta\log\pi_\theta$ tur
 ### Common mistake
 
 using the raw return without a baseline; the estimator is unbiased but its variance grows with the return scale.
+
+## Related concepts
+
+This lesson builds on Q-learning and provides the foundation for Actor-critic methods.

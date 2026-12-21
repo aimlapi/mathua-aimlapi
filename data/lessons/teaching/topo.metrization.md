@@ -2,6 +2,8 @@
 
 **Urysohn metrization:** Every second-countable regular Hausdorff space is metrizable. Three topological hypotheses buy a compatible metric; in particular compact Hausdorff plus second-countable implies metrizable.
 
+This lesson develops Urysohn metrization theorem in topology. It brings together Worked: the interval is metrizable, Worked: embedding into Hilbert space and When metrizability fails and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Worked: the interval is metrizable
 
 Check [0, 1] against the three hypotheses:
@@ -61,3 +63,11 @@ Apply the theorem to $S^1$.
 ### Counterexample
 
 The Sorgenfrey line is separable, first countable and regular, yet not metrizable: if it were metrizable, separability would give a countable base by the basis theorem for metric spaces, but no countable family of half-open intervals generates the topology, since each point $x$ needs a basic set with infimum exactly $x$ and there are uncountably many such constraints. Separability plus regularity is therefore not enough: the countable base must be assumed, not derived.
+
+### Common mistake
+
+A common mistake when working with Urysohn metrization theorem is to skip the step "Separate points by subintervals" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Urysohn's lemma and Metric spaces and applies them to Urysohn metrization theorem.

@@ -2,6 +2,8 @@
 
 The annihilator of a subspace is the set of functionals that vanish on it. Its dimension is the codimension of the subspace.
 
+This lesson develops Annihilators in linear algebra. It brings together Dimension, Duality and Orthogonality and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Dimension
 
 If W has dimension k inside an n-dimensional space, its annihilator has dimension n minus k. This is the dual statement of rank-nullity.
@@ -45,3 +47,11 @@ In $\mathbb R^3$ let $U=\mathrm{span}(1,1,0)$.
 ### Common mistake
 
 Confusing the annihilator, which lives in the dual, with the orthogonal complement, which lives in $V$ and needs an inner product.
+
+## Definition
+
+The annihilator of a subspace is the set of functionals that vanish on it.
+
+## Related concepts
+
+This lesson builds on The dual space and applies them to Annihilators.

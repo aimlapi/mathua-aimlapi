@@ -2,6 +2,8 @@
 
 Domain adaptation transfers a model from a source domain with labels to a target domain without them. It assumes the two domains share something worth transferring.
 
+This lesson develops Domain adaptation in machine learning. It brings together The discrepancy, The sample sizes and The assumption and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The discrepancy
 
 The source and target feature distributions differ, and the discrepancy measures that difference. Minimising it aligns the representations.
@@ -41,3 +43,11 @@ The bound decomposes the target risk into the source risk on the same classifier
 ### Common mistake
 
 aligning the marginal distributions when the label functions differ; the alignment then destroys the information needed for the target task.
+
+## Definition
+
+The target labels are absent, so the objective uses only its features.
+
+## Related concepts
+
+This lesson builds on Distribution shift and applies them to Domain adaptation.

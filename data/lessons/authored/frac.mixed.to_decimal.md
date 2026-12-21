@@ -39,3 +39,11 @@ Join the parts: \(3 + 0.375 = 3.375\).
 ### Common mistake
 
 The digits after the point are not the numerator. \(3\frac{3}{8}\) is 3.375, not 3.38 or 3.3. The fraction contributes \(3 \div 8\), which is 0.375, not the digit 3.
+
+## Definition
+
+A mixed number becomes a decimal in two parts that are then joined.
+
+## Related concepts
+
+This lesson builds on Convert fraction to decimal and Convert mixed number to improper fraction and provides the foundation for Mixed numbers and percentages.

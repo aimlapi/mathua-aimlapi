@@ -1,3 +1,5 @@
+This lesson develops Euler's number as a limit of a sequence in calc3. It brings together Euler limit of (1+1/n)^n, Series face of e and Irrationality of e and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## How a sequence reveals $e$
 
 1.Euler's number, denoted by $e$, is one of the most important constants in mathematics. There are several equivalent ways to introduce it: through infinite [series](<../series/>), through the natural [exponential function](<../exponential-functions/>), or through the limit of a [sequence](<../sequences/>). This page focuses on the latter approach.
@@ -19,7 +21,7 @@ $$ e := \lim_{n \to \infty} \left(1 + \frac{1}{n}\right)^n $$
 ![For large values of n, the sequence converges to e.](/diagrams/algebrica/euler-number-limit-sequence-1.svg)
 
 > 7.
-> 
+>
 > Each term $a_n$ is strictly less than $e$, and the gap closes as $n$ grows, though the rate of convergence is slow enough that even large values of $n$ yield only a rough approximation of the limit.
 
 8.The following table of values illustrates how the sequence behaves for increasing indices.

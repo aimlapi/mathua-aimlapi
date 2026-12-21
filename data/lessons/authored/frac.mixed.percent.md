@@ -21,3 +21,11 @@ The percent of a mixed number is above 100 and the conversion back must restore 
 A mixed number above 1 has a percent above 100. The value \(2\frac{1}{2}\) is
 250 percent, not 2.5 percent and not 205 percent. The whole number 2 already
 contributes 200 percent, and the half adds another 50.
+
+## Definition
+
+Equivalently, convert to a decimal and move the decimal point two places, which is the same multiplication.
+
+## Related concepts
+
+This lesson builds on Mixed numbers as decimals and Fractions and percentages and applies them to Mixed numbers and percentages.

@@ -2,6 +2,8 @@
 
 **Subsequence:** a sequence obtained by keeping infinitely many terms of a given sequence in their original order, so the indices increase strictly.
 
+This lesson develops Subsequences in real analysis. It brings together Definition and inheritance, Convergence through subsequences and Limits and cluster points and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition and inheritance
 
 A subsequence picks terms from a sequence at strictly increasing positions. Because the positions increase, a subsequence keeps the order of the original and simply discards terms. If the original sequence converges to L, every subsequence converges to L as well: the threshold that worked for the original also works for the subsequence, since its positions are all at least as large. Dropping terms cannot change where the remaining terms settle, only how quickly they arrive.
@@ -39,3 +41,11 @@ Take $x_n = 1/n$ and the subsequence of squares $x_{k^2}$.
 ### Counterexample
 
 Two convergent subsequences with different limits prove divergence. For $x_n = (-1)^n(1 + 1/n)$ the even subsequence is $1 + 1/(2k) \to 1$ and the odd one is $-(1 + 1/(2k+1)) \to -1$. Both are subsequences of one sequence, and a limit would have to be shared by all subsequences, so $x_n$ diverges, even though both subsequential limits are finite.
+
+### Common mistake
+
+A common mistake when working with Subsequences is to skip the step "Choose strictly increasing positions" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Convergence of sequences and provides the foundation for The Bolzano-Weierstrass theorem, The limit superior of a sequence and The limit inferior of a sequence.

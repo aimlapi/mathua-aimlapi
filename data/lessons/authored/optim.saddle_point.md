@@ -43,3 +43,11 @@ for all \(x, y\). For a convex-concave \(L\) — convex in \(x\), concave in \(y
 ### Common mistake
 
 Calling any stationary point a saddle point. Stationarity in both variables is necessary but not sufficient; the inequality against both coordinates is the definition, and a local saddle of a non-convex function need not be a global one.
+
+## Definition
+
+A saddle point is a pair where neither player can improve by moving alone.
+
+## Related concepts
+
+This lesson builds on Minimax problems and Karush-Kuhn-Tucker conditions and provides the foundation for Zero-sum games, The primal-dual saddle formulation and The saddle-point gap.

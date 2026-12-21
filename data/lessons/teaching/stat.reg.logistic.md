@@ -53,3 +53,15 @@ $$\nabla \ell = \sum_i (y_i - p_i)x_i.$$
 The maximum likelihood estimate solves $\sum_i (y_i - \hat{p}_i)x_i = 0$: the residuals are orthogonal to the predictors on the probability scale. The Hessian is $-\sum_i p_i(1-p_i)x_ix_i^\top$, which is negative semidefinite, so the log-likelihood is concave and the solution is unique when the predictors are linearly independent and the data are not separated.
 
 A coefficient is a difference in log-odds per unit of its predictor, holding the others fixed. Exponentiating gives the odds ratio, which is why $e^{\hat{b}_j}$ is the reported effect. Separation, where a predictor perfectly splits the outcomes, drives the estimate to infinity and is a data problem rather than a numerical one.
+
+## Definition
+
+Logistic regression for binary outcomes is part of the statistics curriculum.
+
+### Common mistake
+
+A common mistake when working with Logistic regression for binary outcomes is to skip the step "Explain from probability to log-odds" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line and Sigmoid function (logistic function) and provides the foundation for Poisson regression.

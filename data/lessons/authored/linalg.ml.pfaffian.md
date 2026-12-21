@@ -45,3 +45,7 @@ Take the block diagonal $A=\mathrm{diag}\bigl(\begin{pmatrix}0&1\\-1&0\end{pmatr
 ### Common mistake
 
 Forgetting that the definition needs an even size and a fixed pairing; a general skew matrix of odd size has determinant zero and no Pfaffian.
+
+## Related concepts
+
+This lesson builds on Alternating multilinear forms and applies them to The Pfaffian.

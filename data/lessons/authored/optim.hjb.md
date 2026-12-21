@@ -45,3 +45,11 @@ with terminal condition \(V(x,T) = \phi(x)\). The minimising \(u\) is the optima
 ### Common mistake
 
 Solving the HJB equation but ignoring the boundary condition. Without the terminal condition the solution is one of many, and only the one matching the terminal cost describes the actual cost-to-go.
+
+## Definition
+
+The Hamilton-Jacobi-Bellman equation is the partial differential equation that the value function satisfies.
+
+## Related concepts
+
+This lesson builds on The control Hamiltonian and Local and global minima and applies them to The Hamilton-Jacobi-Bellman equation.

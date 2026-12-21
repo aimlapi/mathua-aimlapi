@@ -2,6 +2,8 @@
 
 A signed measure takes values of either sign while staying countably additive. The Jordan decomposition splits it into two ordinary measures.
 
+This lesson develops Signed measures in real analysis. It brings together Positive and negative parts, Hahn decomposition and Total variation and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Positive and negative parts
 
 Every signed measure is a difference \(\nu = \nu^+ - \nu^-\) of two positive measures, at least one of them finite. For the density \(f(t) = t - 1/2\) on \([0,1]\), the positive part integrates \(f\) where it is positive and the negative part integrates \(-f\) where it is negative.
@@ -41,3 +43,15 @@ Decompose $\nu(E) = \int_E (x - 1)\,dx$ on $[0,2]$.
 ### Counterexample
 
 Uniqueness fails, which is why the theorem is stated as existence. For $\nu = 0$ every set $P$ gives a valid decomposition with $N = X \setminus P$. Only the decomposition of the total variation $|\nu|$ is unique, and even then only up to null sets, so no canonical choice of $P$ exists.
+
+## Definition
+
+Every signed measure is a difference \(\nu = \nu^+ - \nu^-\) of two positive measures, at least one of them finite.
+
+### Common mistake
+
+A common mistake when working with Signed measures is to skip the step "Split a signed measure by sign" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Measurable sets and applies them to Signed measures.

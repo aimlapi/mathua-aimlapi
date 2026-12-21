@@ -2,6 +2,8 @@
 
 An integral of a power of sine or cosine is evaluated by reducing the exponent until the remaining integral is elementary.
 
+This lesson develops Integrals of powers of sine and cosine in trigonometry. It brings together The reduction formula, Odd and even powers and Wallis products and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The reduction formula
 
 Integration by parts gives
@@ -57,3 +59,15 @@ Compute $\int_0^{\pi/2}\sin^4 x\,dx$.
 ### Counterexample
 
 The substitution for odd powers does not apply to even ones, and forcing it produces a non-polynomial remainder. For $\sin^2 x$ the substitution $u = \cos x$ leaves $\int -\sqrt{1-u^2}\,du$, which is no simpler. The even case needs the reduction formula, and applying the odd-case method is a dead end rather than a mistake in arithmetic.
+
+## Definition
+
+An integral of a power of sine or cosine is evaluated by reducing the exponent until the remaining integral is elementary.
+
+### Common mistake
+
+A common mistake when working with Integrals of powers of sine and cosine is to skip the step "Integrate by parts once" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Sine function: properties, derivatives, and integrals and Power-reduction formulas and applies them to Integrals of powers of sine and cosine.

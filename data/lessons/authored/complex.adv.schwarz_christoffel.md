@@ -2,6 +2,8 @@
 
 The Schwarz-Christoffel formula maps the upper half-plane conformally onto a polygon.
 
+This lesson develops The Schwarz-Christoffel mapping in complex numbers. It brings together Identify the vertices, Apply the exponent formula and Check the mapping and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Identify the vertices
 
 The preimages of the polygon vertices lie on the real axis. An n-gon has n such prevertices, with one often at infinity. The order of the vertices determines the order of the factors.
@@ -46,3 +48,11 @@ $$f(z)=\int_0^z\zeta^{-2/3}(1-\zeta)^{-2/3}\,d\zeta .$$
 ### Common mistake
 
 Choosing exponents that do not sum to $-2$. Three right angles, for instance, give $\alpha_k=\tfrac12$ and a sum of $-\tfrac32$; the integral then fails to close, describing an unbounded wedge rather than a triangle. The closing condition $\sum_k(1-\alpha_k)=2$ is the first thing to check.
+
+## Definition
+
+The derivative is a product of z minus x sub k raised to alpha sub k minus 1.
+
+## Related concepts
+
+This lesson builds on Conformal mappings and Möbius transformations and applies them to The Schwarz-Christoffel mapping.

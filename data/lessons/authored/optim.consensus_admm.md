@@ -49,3 +49,11 @@ Minimising over each \(x_i\) is independent, minimising over \(z\) gives the ave
 ### Common mistake
 
 Choosing an enormous \(\rho\) to force consensus quickly. Large \(\rho\) makes the \(x\)-updates nearly equal to \(z\), so progress toward the true minimiser slows dramatically; \(\rho\) balances primal feasibility against objective progress.
+
+## Definition
+
+The copies are pulled together by a penalty, and the average is the consensus value.
+
+## Related concepts
+
+This lesson builds on Consensus optimization and ADMM and applies them to Consensus ADMM.

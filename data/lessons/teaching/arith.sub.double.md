@@ -120,11 +120,11 @@ Model the subtraction: $43 - 26.$
 
 #### Solution
 
-Because $43 - 26$ means 43 take away 26, we begin by modeling the 43.  
+Because $43 - 26$ means 43 take away 26, we begin by modeling the 43.
 
-Now, we need to take away 26, which is 2 tens and 6 ones. We cannot take away 6 ones from 3 ones. So, we exchange 1 ten for 10 ones.  
+Now, we need to take away 26, which is 2 tens and 6 ones. We cannot take away 6 ones from 3 ones. So, we exchange 1 ten for 10 ones.
 
-Now we can take away 2 tens and 6 ones.  
+Now we can take away 2 tens and 6 ones.
 
 Count the number of blocks remaining. There is 1 ten and 7 ones, which is 17.
 
@@ -627,3 +627,11 @@ A patio set is on sale for $\text{\$149}.$ Its regular price is $\text{\$285}.$ 
 ### Common mistake: subtracting the digits without tracking place value
 
 In 63 minus 28 the ones column cannot be done directly, so one ten is regrouped into ten ones and the subtraction becomes 13 minus 8. Subtracting 3 from 8 instead reverses the operation and changes the answer by a fixed amount. Regroup before subtracting.
+
+## Definition
+
+Subtracting a two-digit number from another uses the same column method as addition, with regrouping when a digit on top is smaller.
+
+## Related concepts
+
+This lesson builds on Single-digit subtraction and Two-digit addition and provides the foundation for Subtraction with borrowing, Subtraction word problems, Missing addends and Elapsed time.

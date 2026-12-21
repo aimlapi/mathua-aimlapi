@@ -4,6 +4,8 @@ A first-order ODE is **homogeneous** if it can be written as:
 
 $$\frac{dy}{dx} = F\left(\frac{y}{x}\right)$$
 
+This lesson develops Homogeneous second-order ODEs in differential equations. It brings together Substitution Method, Worked homogeneous solve and Radical homogeneous case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Substitution Method
 
 Use the substitution $v = \frac{y}{x}$, so $y = vx$ and $\frac{dy}{dx} = v + x\frac{dv}{dx}$.
@@ -72,3 +74,7 @@ Solve $y''-3y'+2y=0$, $y(0)=0$, $y'(0)=1$.
 ### Common mistake
 
 Using $e^{rx}$ twice in the repeated case. Two equal roots give one exponential, and the second solution must be multiplied by $x$.
+
+## Related concepts
+
+This lesson builds on First-order linear ODEs and Quadratic formula and provides the foundation for Non-homogeneous second-order ODEs, Systems of differential equations, The roots of the characteristic equation and The Wronskian.

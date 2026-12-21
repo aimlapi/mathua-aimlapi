@@ -50,3 +50,7 @@ Take $c=1$, $f(x)=\sin x$ and $g=0$.
 ### Common mistake
 
 Forgetting the factor $\frac{1}{2c}$ in front of the integral of $g$, or omitting the second profile so that the solution travels only one way.
+
+## Related concepts
+
+This lesson builds on First-order PDEs and characteristics and provides the foundation for Heat equation and separation of variables and Characteristics in higher dimensions.

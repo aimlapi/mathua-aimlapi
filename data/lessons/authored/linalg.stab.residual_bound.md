@@ -2,6 +2,8 @@
 
 A residual bound converts a computable residual into a bound on the error. The conversion uses the inverse of the matrix or its smallest singular value.
 
+This lesson develops Residual bounds in linear algebra. It brings together Basic bound, Relative form and Backward stability and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Basic bound
 
 The error norm is at most the norm of the inverse times the residual norm. This follows directly from multiplying the residual by the inverse.
@@ -45,3 +47,11 @@ $A=\begin{pmatrix}1&0\\0&10^{-3}\end{pmatrix}$, $b=(1,0)$, $x=(1,10^{-3})$.
 ### Common mistake
 
 Using $\|r\|/\|x\|$ or dropping $\kappa$; the residual is a property of the equation, the error of the answer, and only $\kappa$ connects them.
+
+## Definition
+
+The error norm is at most the norm of the inverse times the residual norm.
+
+## Related concepts
+
+This lesson builds on Conditioning of errors and provides the foundation for Componentwise stability.

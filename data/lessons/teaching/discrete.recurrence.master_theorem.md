@@ -1,5 +1,7 @@
 # The Master Theorem
 
+This lesson develops The master theorem in discrete math. It brings together The Divide-and-Conquer Recurrence, Which Case Applies and Reading the Exponent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Divide-and-Conquer Recurrence
 
 A divide-and-conquer algorithm splits an input of size n into a smaller subproblems, each of size n/b, and spends f(n) work outside the recursive calls. Its running time obeys a recurrence of the form T(n) = a T(n/b) + f(n).
@@ -49,3 +51,11 @@ Solve $T(n) = 2T(n/2) + n$ with $T(1) = 1$.
 ### Common mistake
 
 Applying the first case when $f$ matches $n^{\log_ba}$ exactly. At equality the answer carries the extra $\log$ factor; using case one would report $\Theta(n)$, which the unrolling contradicts.
+
+## Definition
+
+The key quantity is log base b of a, the rate at which the number of subproblems outgrows the shrinking input size.
+
+## Related concepts
+
+This lesson builds on Recurrence relations and Comparing growth rates and provides the foundation for Recurrences and divide-and-conquer analysis, Homogeneous linear recurrences, Characteristic roots and Nonhomogeneous recurrences.

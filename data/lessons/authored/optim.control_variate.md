@@ -39,3 +39,11 @@ A control variate with known mean leaves the estimator unbiased for any coeffici
 ### Common mistake
 
 Using a large coefficient that does not match the covariance. An arbitrary \(c\) can increase variance without bound, so the coefficient must be estimated or known.
+
+## Definition
+
+A control variate is a random quantity with a known mean that is correlated with the estimator.
+
+## Related concepts
+
+This lesson builds on Stochastic variance-reduced gradients and provides the foundation for Importance sampling.

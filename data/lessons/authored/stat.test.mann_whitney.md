@@ -2,6 +2,8 @@
 
 The Mann-Whitney U test compares two independent groups using ranks.
 
+This lesson develops The Mann-Whitney U test in statistics. It brings together Rank the pooled sample, Compute U and Read the test conclusion and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Rank the pooled sample
 
 Combine the two groups and rank all observations. Ties receive average ranks. Keep the group labels so the ranks can be split back.
@@ -41,3 +43,15 @@ $$E[U_A] = \frac{n_A n_B}{2}, \qquad \operatorname{Var}(U_A) = \frac{n_A n_B (N+
 and for large samples the standardised $U$ is approximately normal. The exact p-value counts the assignments whose $U$ is at least as extreme as the observed one, which is why small samples need a table or enumeration rather than the normal approximation.
 
 The quantity $U_A/(n_A n_B)$ estimates $P(A > B)$, the probability that a random observation from $A$ exceeds one from $B$. That makes the test a comparison of whole distributions, not only of medians, unless the two distributions have the same shape. Ties are handled by average ranks, with a variance correction for the normal approximation.
+
+## Definition
+
+The complementary value U2 is the total number of pairs minus U1.
+
+### Common mistake
+
+A common mistake when working with The Mann-Whitney U test is to skip the step "State the governing relation for the mann-whitney u test" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Nonparametric tests and The two-sample t test and applies them to The Mann-Whitney U test.

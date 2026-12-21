@@ -39,3 +39,11 @@ Compute $\int_0^1 x e^x\,dx$.
 ### Counterexample
 
 The hypothesis of continuous differentiability is not decorative, and a naive application to a non-smooth factor fails. Take $f(x) = |x|$ and $g' = 1$ on $[-1,1]$. The formula would give $[|x|x]_{-1}^{1} - \int_{-1}^{1}\mathrm{sgn}(x)\cdot x\,dx = 2 - 2\cdot\frac12 = 1$, but directly $\int_{-1}^{1}|x|dx = 1$, so this case happens to agree; replace $f$ by the step function, which is not differentiable, and the boundary term is no longer defined, showing the integration by parts identity needs a genuine derivative.
+
+### Common mistake
+
+A common mistake when working with Integration by parts is to skip the step "Start from the product rule" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Integration by parts and applies them to Integration by parts.

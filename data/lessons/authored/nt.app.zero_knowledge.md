@@ -2,6 +2,8 @@
 
 A zero-knowledge proof convinces a verifier that a statement is true without revealing why. Repeated random challenges make the soundness error shrink geometrically.
 
+This lesson develops Zero-knowledge proofs in number theory. It brings together Commit and challenge, Soundness error and Repetition count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Commit and challenge
 
 The prover commits to a random value, the verifier issues a challenge, and the prover answers in a way that only works if the secret is known.
@@ -52,3 +54,11 @@ Run the protocol with $p=23$, $g=5$, $x=6$, $y=8$.
 ### Common mistake
 
 Committing to the same $k$ twice. Two transcripts with the same $r$ and different $c$ give $x$ outright by the extraction argument, so reuse destroys the secret. The second error is treating "the verifier learned nothing" as a claim about any verifier: the guarantee here is only against an honest verifier, and a malicious verifier needs the stronger Fiat–Shamir or a simulation argument.
+
+## Definition
+
+A zero-knowledge proof convinces a verifier that a statement is true without revealing why.
+
+## Related concepts
+
+This lesson builds on ElGamal encryption and applies them to Zero-knowledge proofs.

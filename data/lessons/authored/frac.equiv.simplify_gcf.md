@@ -22,3 +22,11 @@ Stopping at any common factor leaves work undone. Dividing \(\frac{18}{24}\) by 
 \(\frac{9}{12}\), which is still reducible because 9 and 12 share 3. Dividing by the
 greatest common factor 6 reaches \(\frac{3}{4}\) in one step, and only that form is in
 lowest terms.
+
+## Definition
+
+A fraction is simplified by dividing its numerator and denominator by their greatest common factor.
+
+## Related concepts
+
+This lesson builds on Reduce fraction to lowest terms and applies them to Simplifying with the greatest common factor.

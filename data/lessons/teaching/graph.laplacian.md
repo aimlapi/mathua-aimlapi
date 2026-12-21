@@ -35,3 +35,7 @@ For any $x$, $x^{\mathsf T}Lx=\sum_{ij\sim}(x_i-x_j)^2\ge0$, so $L$ is positive 
 ### Common mistake
 
 computing $D+A$ instead of $D-A$, which loses positive semidefiniteness.
+
+## Related concepts
+
+This lesson builds on Adjacency matrix and provides the foundation for Matrix-tree theorem, Algebraic connectivity, The normalized Laplacian and The signless Laplacian.

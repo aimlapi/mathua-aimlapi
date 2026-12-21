@@ -2,6 +2,8 @@
 
 Proximal gradient takes a gradient step on the smooth part and applies the proximal operator of the nonsmooth part.
 
+This lesson develops Proximal gradient in optimization. It brings together The iteration, The step size and Convergence and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The iteration
 
 The step first moves along the negative gradient of the smooth term. The proximal operator then handles the penalty.
@@ -41,3 +43,11 @@ Proximal gradient converges with step \(1/L\) when the smooth part is \(L\)-smoo
 ### Common mistake
 
 Scaling the proximal step by the step size twice. The proximity term already carries the step, so the shrinkage is \(\eta\lambda\), not \(\lambda\).
+
+## Definition
+
+A larger step can diverge even when the proximal part is exact.
+
+## Related concepts
+
+This lesson builds on Proximal operators and A gradient descent step and provides the foundation for Differentiable layers.

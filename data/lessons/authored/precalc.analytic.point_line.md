@@ -45,3 +45,11 @@ Find the distance from $(1,2)$ to $3x+4y-5=0$.
 ### Common mistake
 
 Forgetting the absolute value and reporting a negative distance, or dividing by $A^2+B^2$ instead of its square root.
+
+## Definition
+
+The distance from a point to a line is the length of the perpendicular segment from the point to the line.
+
+## Related concepts
+
+This lesson builds on Slope and inclination and The distance formula and applies them to Distance from a point to a line.

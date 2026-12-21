@@ -2,6 +2,8 @@
 
 A control variate is a correlated quantity whose mean is known. Subtracting its centred value from the estimator removes part of the noise.
 
+This lesson develops Control variate estimators in numerical analysis. It brings together The estimator, Optimal coefficient and Many controls and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The estimator
 
 \(\hat\theta=X-\beta(Y-\mu_Y)\), where \(\mu_Y\) is known. The correction has mean zero, so the estimator stays unbiased for any beta.
@@ -41,3 +43,11 @@ The variance of $f-\beta(g-Eg)$ is $\sigma_f^2-2\beta\mathrm{Cov}(f,g)+\beta^2\s
 ### Common mistake
 
 using a control variate whose mean is itself estimated; the correction then introduces a bias proportional to that estimation error.
+
+## Definition
+
+A control variate is a correlated quantity whose mean is known.
+
+## Related concepts
+
+This lesson builds on Monte Carlo standard error and applies them to Control variate estimators.

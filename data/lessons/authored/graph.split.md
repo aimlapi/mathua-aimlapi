@@ -37,3 +37,11 @@ If $V=C\cup I$ with $C$ a clique and $I$ independent, then any cycle of length a
 ### Common mistake
 
 calling every chordal graph split; the path $P_4$ is chordal but its complement is again $P_4$, and $P_4$ is not split.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Chordal graphs and The complement of a graph and applies them to Split graphs.

@@ -55,3 +55,11 @@ Add $\dfrac{1}{x-1}+\dfrac{1}{x+1}$.
 ### Common mistake
 
 Adding numerators and denominators separately, writing $\frac{1}{x-1}+\frac{1}{x+1}=\frac{2}{2x}$.
+
+## Definition
+
+With polynomial denominators, the common denominator is built from the factors, and the numerators are rewritten over it before they are combined.
+
+## Related concepts
+
+This lesson builds on Simplifying rational expressions and provides the foundation for Simplifying complex fractions.

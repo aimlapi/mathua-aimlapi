@@ -61,3 +61,11 @@ Take $A=\begin{pmatrix}0.2&0.3\\0.1&0.2\end{pmatrix}$ and $d=(10,5)$.
 ### Common mistake
 
 Using $x=d+Ad$ and stopping there, which counts only the first round of indirect demand; the geometric series is the whole answer.
+
+## Definition
+
+Its entry \(a_{ij}\) is the amount of sector \(i\)'s output needed to produce one unit of sector \(j\)'s output.
+
+## Related concepts
+
+This lesson builds on Homogeneous linear systems and The inverse of a two-by-two matrix and applies them to Leontief input-output models.

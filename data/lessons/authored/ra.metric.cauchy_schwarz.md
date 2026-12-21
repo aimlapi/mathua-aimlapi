@@ -41,3 +41,15 @@ Verify the inequality for $u = (1,2,2)$ and $v = (0,3,4)$.
 ### Counterexample
 
 The inequality is false for a symmetric bilinear form that is not positive definite. On $\mathbb{R}^2$ take $\langle u,v\rangle = u_1v_1 - u_2v_2$ and $u = v = (0,1)$. Then $\langle u,u\rangle = -1$ and the inequality would read $1 \le -1$, which is false. Positive definiteness is what makes the quadratic $p(t)$ nonnegative, and without it the discriminant argument has no content.
+
+## Definition
+
+It is the inequality behind the triangle inequality and the notion of angle in a general inner product space.
+
+### Common mistake
+
+A common mistake when working with The Cauchy-Schwarz inequality is to skip the step "Compute a dot product" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Holder's inequality and applies them to The Cauchy-Schwarz inequality.

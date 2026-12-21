@@ -37,3 +37,11 @@ Factor 12x + 18.
 ### Common mistake
 
 The common factor must divide every term, and what remains inside the parentheses is the quotient. Factoring 12x + 18 as 6(2x + 18) leaves the second term unchanged, and multiplying back gives 12x + 108. Divide each term by the factor.
+
+## Definition
+
+The greatest common factor of the coefficients is the largest number that divides each one.
+
+## Related concepts
+
+This lesson builds on Distributive property and applies them to Factoring out a common factor.

@@ -1,3 +1,5 @@
+This lesson develops Analyzing graphs of functions in algebra. It brings together Introduction, Domain and Symmetry and intercepts and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Introduction
 
 Analyzing the graph of a [function](<../functions>) \(y=f(x)\) allows us to analyze its behavior and key characteristics, providing valuable insights into its mathematical properties. It is a structured process that can be efficiently carried out by following a precise analytical framework, which consists of the following steps.
@@ -32,7 +34,7 @@ The following step is determining whether the function exhibits [symmetry](<../e
 To determine whether the function \(f(x) = x^3 - 2x\) is even or odd, we compute \( f(-x) \). Substituting ( -x ) in place of ( x ) we have: \[\begin{align} f(-x) &= (-x)^3 - 2(-x) \\\\[0.5em] &= -x^3 + 2x \end{align} \]
 
 
-Calculating \( -f(x) \) we obtain:  
+Calculating \( -f(x) \) we obtain:
 \[\begin{align} -f(x) &= -(x^3 - 2x) \\\\[0.5em] &= -x^3 + 2x \end{align} \]
 
 Since \( f(-x) = -f(x) \), the function is odd, meaning it is symmetric with respect to the origin.
@@ -56,7 +58,7 @@ Next, to find the intersection points with the \( x \)-axis, we set \( f(x) = 0 
 
 Solving for \( x \) we have: \[x = 0 \quad \text{or} \quad x^2 - 2 = 0\]
 
-From \( x^2 - 2 = 0 \), we obtain:  
+From \( x^2 - 2 = 0 \), we obtain:
 \[x = \pm \sqrt{2}\]
 
 Thus, the function intersects the \( x \)-axis at the points:
@@ -65,7 +67,7 @@ Thus, the function intersects the \( x \)-axis at the points:
 
 Therefore, the intersections with the Cartesian axes are:
 
-\( y \)-axis: \( (0,0)\)  
+\( y \)-axis: \( (0,0)\)
 \( x \)-axis: \( (0,0) \), \( (\sqrt{2},0) \), \( (-\sqrt{2},0) \)
 
 ## Sign analysis
@@ -74,7 +76,7 @@ Next, we analyze the sign of the function, identifying the intervals where it is
 
 ##### In this context, since we will be dealing with inequalities, it is useful to recall how to perform [sign analysis](<../sign-analysis-in-inequalities/>) in inequalities.
 
-To analyze the sign of the function, we determine where \( f(x) \) is positive, negative, or zero by solving the inequality:  
+To analyze the sign of the function, we determine where \( f(x) \) is positive, negative, or zero by solving the inequality:
 \[x^3 - 2x \gt 0\]
 
 
@@ -87,13 +89,13 @@ From the second factor we obtain: \[x^2-2 \gt 0 \Rightarrow x \gt \sqrt{2} \quad
 
 By multiplying the signs of the first and second factors, we obtain (in black) the intervals where the function is positive.
 
-| \[-\sqrt{2}\]| \[0\]| \[+\sqrt{2}\]|   
----|---|---|---|---  
-| | | |   
-| | | |   
-| | | |   
-| | | |   
-  
+| \[-\sqrt{2}\]| \[0\]| \[+\sqrt{2}\]|
+---|---|---|---|---
+| | | |
+| | | |
+| | | |
+| | | |
+
 Therefore, the function \( x(x^2 - 2) \) is positive for:
 
 \[x \in (-\sqrt{2},0) \cup (+\sqrt{2},+\infty)\]
@@ -111,16 +113,16 @@ Another important step in function analysis is examining its behavior at the bou
 
   * A function \( f(x) \) has a horizontal asymptote if: \[\lim\limits_{x \to \pm\infty} f(x) = L\] where \( L \) is a finite real number. In this case, the line \( y = L \) represents the asymptote, describing the function’s end behavior.
 
-  * A function \( f(x) \) has a vertical asymptote at \( x = x_0 \) if  
+  * A function \( f(x) \) has a vertical asymptote at \( x = x_0 \) if
 \[\lim\limits_{x \to x_0^\pm} f(x) = \pm\infty\] In this case, the line \( x = a \) represents the asymptote, indicating that the function grows unbounded near \( x = a \).
 
-  * A function \( f(x) \) has an oblique asymptote of the form \( y = mx + q \) if the following limits exist and are finite:  
+  * A function \( f(x) \) has an oblique asymptote of the form \( y = mx + q \) if the following limits exist and are finite:
 \[m = \lim\limits_{x \to \pm\infty} \frac{f(x)}{x}\] \[q = \lim\limits_{x \to \pm\infty} \left[ f(x) - mx \right]\]
 
 
 To determine whether horizontal asymptotes exist, we verify whether the following limit exists and is finite: \[\lim\limits_{x \to \pm\infty} f(x)\]
 
-We have:  
+We have:
 \[\lim\limits_{x \to \pm\infty} (x^3 - 2x) = \pm\infty\]
 
 The function tends to infinity in both directions thus, there are no horizontal asymptotes.
@@ -168,10 +170,10 @@ From the sign analysis, it also follows that there is a local maximum at \( -\sq
 
 The function has:
 
-  * A local maximum at:  
+  * A local maximum at:
 \[x = -\sqrt{\frac{2}{3}}, \quad y = \frac{4\sqrt{6}}{9}\]
 
-  * A local minimum at:  
+  * A local minimum at:
 \[x = \sqrt{\frac{2}{3}}, \quad y = \frac{-4\sqrt{6}}{9} \]
 
 
@@ -224,3 +226,11 @@ Let $f(x)=\sqrt{x}$ and $g(x)=-2\sqrt{x-3}+1$.
 ### Common mistake
 
 Reading the shift from the order of operations instead of the form $b(x-h)$. In $g(x)=-2\sqrt{2x-6}+1$ the inside shift is $x-3$, not $x-6$, because $2x-6=2(x-3)$; the horizontal stretch is $1/2$, so the graph is compressed, not shifted by six.
+
+## Definition
+
+It is a structured process that can be efficiently carried out by following a precise analytical framework, which consists of the following steps.
+
+## Related concepts
+
+This lesson builds on What is a function: domain and range and Increasing and decreasing functions and provides the foundation for Transformations of graphs and Composition from graphs.

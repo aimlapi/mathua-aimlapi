@@ -2,6 +2,8 @@
 
 Block coordinate descent moves one group of variables at a time and holds the rest fixed. Each step solves a smaller problem exactly or approximately.
 
+This lesson develops Block coordinate descent in optimization. It brings together Block partial, Block count and Sweep count and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## One block at a time
 
 The variables are partitioned into blocks. A step optimises one block with the others frozen, which reduces the dimension of each solve.
@@ -43,3 +45,11 @@ Block coordinate descent fixes all blocks but one and solves the resulting lower
 ### Common mistake
 
 Assuming coordinate descent converges for any convex function. It can cycle on a non-smooth convex function with coupled coordinates, and it fails on a non-convex function even when each coordinate problem is easy. The guarantee needs either smoothness with a controlled coupling or separability.
+
+## Definition
+
+The variables are partitioned into blocks.
+
+## Related concepts
+
+This lesson builds on Decomposition and Coordinate descent and provides the foundation for Jacobi iteration and Gauss-Seidel iteration.

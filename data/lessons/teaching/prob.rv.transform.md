@@ -2,6 +2,8 @@
 
 **Transformation:** If $Y = g(X)$ for a strictly monotone differentiable $g$, then the density of $Y$ is $f_Y(y) = f_X(g^{-1}(y))\,|\tfrac{d}{dy}g^{-1}(y)|$.
 
+This lesson develops Transformations of random variables in probability theory. It brings together Changing variables, Worked: a linear map and Variance under scaling and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Changing variables
 
 A transformation moves probability mass from the scale of $X$ to the scale of $Y$. The inverse function relocates the density, and the derivative of the inverse corrects for how much the transformation stretches or compresses the axis. The absolute value keeps the density positive regardless of whether $g$ increases or decreases, and the correction is the smooth change-of-variables factor from calculus.
@@ -39,3 +41,7 @@ Let $X$ be uniform on $(0,1)$ and $Y=X^2$. Find the density of $Y$.
 ### Common mistake
 
 forgetting the Jacobian factor, which would give $f_Y(y)=1$ on $(0,1)$ and the wrong expectation $1/2$.
+
+## Related concepts
+
+This lesson builds on The distribution function and provides the foundation for Convolution of random variables, Transformations of random vectors and The probability integral transform.

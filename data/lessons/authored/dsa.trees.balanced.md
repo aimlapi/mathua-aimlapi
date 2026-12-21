@@ -39,3 +39,7 @@ Each insertion performs at most two rotations to restore the balance, and each r
 ### Common mistake
 
 Balancing does not make the tree sorted by insertion order; it preserves the search-tree order and only changes the shape. An in-order traversal of the rotated tree is still 1, 2, 3, which is the check that the rotation did not corrupt the ordering.
+
+## Related concepts
+
+This lesson builds on Binary search trees and Recurrences and divide-and-conquer analysis and applies them to Balanced search trees.

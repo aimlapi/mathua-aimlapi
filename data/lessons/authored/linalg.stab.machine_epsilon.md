@@ -2,6 +2,8 @@
 
 Machine epsilon is the gap between one and the next representable floating-point number. It sets the scale of rounding errors in every operation.
 
+This lesson develops Machine epsilon in linear algebra. It brings together Value, Digits and Arithmetic and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Value
 
 In double precision the significand has fifty-three bits, so the gap at one is two to the minus fifty-two. The unit roundoff is half that gap.
@@ -43,3 +45,11 @@ Compute $0.1+0.2$ in double precision.
 ### Common mistake
 
 Treating $\varepsilon_{\text{mach}}$ as the smallest positive number. That is the underflow threshold near $10^{-308}$, a different and much smaller quantity.
+
+## Definition
+
+Machine epsilon is the gap between one and the next representable floating-point number.
+
+## Related concepts
+
+This lesson builds on Backward error and applies them to Machine epsilon.

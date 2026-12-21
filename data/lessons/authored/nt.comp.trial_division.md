@@ -2,6 +2,8 @@
 
 Trial division tests divisibility by every prime up to the square root. It is the baseline against which every faster factorisation method is measured.
 
+This lesson develops Trial division in number theory. It brings together The bound, The count and When it wins and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The bound
 
 A composite number has a factor at most its square root. Testing beyond that bound cannot find a new factor, so the search stops there.
@@ -45,3 +47,11 @@ Decide $n=91$.
 ### Common mistake
 
 Testing only primes below $n/2$ and calling the search expensive. The square-root bound is what makes trial division usable at all, and stopping early at the first factor is the point.
+
+## Definition
+
+It is the baseline against which every faster factorisation method is measured.
+
+## Related concepts
+
+This lesson builds on Divisibility rules and provides the foundation for Pollard rho and Continued fraction factorisation.

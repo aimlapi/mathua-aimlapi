@@ -2,6 +2,8 @@
 
 The connected sum removes a disc from each surface and glues the two boundary circles. The operation is commutative, associative, and additive on genus.
 
+This lesson develops Connected sums of surfaces in topology. It brings together The Euler characteristic, Genus adds and Nonorientable sums and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Euler characteristic
 
 For closed surfaces \(M_1\) and \(M_2\), \(\chi(M_1 \# M_2) = \chi(M_1) + \chi(M_2) - 2\). Two discs are removed and one annulus is inserted, which accounts for the subtraction of two.
@@ -60,3 +62,15 @@ Compute $\chi(\mathbb{T}^2 \# \mathbb{T}^2)$.
 ### Counterexample
 
 Connected sum does not preserve orientability when one factor is nonorientable: $\mathbb{T}^2 \# \mathbb{RP}^2$ has $\chi = 0 + 1 - 2 = -1$ and is nonorientable, equal to $3\mathbb{RP}^2$. It cannot be a torus with a small defect removed, because the Möbius band inside the projective-plane summand survives every homeomorphism.
+
+## Definition
+
+The operation is commutative, associative, and additive on genus.
+
+### Common mistake
+
+A common mistake when working with Connected sums of surfaces is to skip the step "Subtract two from the sum" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Classification of surfaces and applies them to Connected sums of surfaces.

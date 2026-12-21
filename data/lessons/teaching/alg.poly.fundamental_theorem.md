@@ -1,5 +1,7 @@
 # The Fundamental Theorem of Algebra
 
+This lesson develops The fundamental theorem of algebra in algebra. It brings together The Statement, Real and Complex Roots and Consequences and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Statement
 
 The fundamental theorem of algebra says that every nonconstant polynomial with complex coefficients has at least one complex root. Applying the theorem repeatedly shows that a polynomial of degree n has exactly n roots when they are counted with multiplicity, and it factors completely into n linear factors over the complex numbers. The result is existence, not a method: it guarantees a root without saying how to find it.
@@ -37,3 +39,11 @@ Factor $x^2+4$ over the complex numbers.
 ### Common mistake
 
 Concluding a real polynomial has no roots because its graph misses the axis; it has complex roots, in conjugate pairs.
+
+## Definition
+
+Applying the theorem repeatedly shows that a polynomial of degree n has exactly n roots when they are counted with multiplicity, and it factors completely into n linear factors over the complex numbers.
+
+## Related concepts
+
+This lesson builds on Roots of a polynomial and Quadratic equations with complex solutions and applies them to The fundamental theorem of algebra.

@@ -32,7 +32,7 @@ must be smaller than what you started with.
 A tank holds \(\frac{5}{6}\) of its capacity and \(\frac{4}{5}\) of that water
 is fresh: \(\frac{4}{5} \cdot \frac{5}{6} = \frac{20}{30} = \frac{2}{3}\) of
 capacity is fresh water. Check: \(\frac{2}{3}\) is less than
-\(\frac{5}{6}\), and each factor is proper, so the product had to shrink, 
+\(\frac{5}{6}\), and each factor is proper, so the product had to shrink,
 the multiplication checks out.
 
 ## Worked example
@@ -42,3 +42,11 @@ A tank holds 48 litres and is \(\frac{3}{8}\) full. The amount of water is \(48 
 ### Common mistake
 
 Multiply by the fraction, do not divide by it: \(48 \times \frac{3}{8} = 18\), whereas \(48 \div \frac{3}{8} = 128\) answers how many three-eighths fit in 48, a different question. The word of signals multiplication.
+
+## Definition
+
+The arithmetic is always the same, multiply numerators, multiply denominators, so the real work is spotting the word *of* and deciding what it applies to.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and Multiply fraction by a whole number and applies them to Fraction multiplication word problems.

@@ -51,3 +51,15 @@ Consider the Hopf fibration $p : S^3 \to S^2$ with fibre $S^1$.
 ### Counterexample
 
 Not every surjective map with connected fibres is a fibration, so the sequence cannot be applied blindly. The quotient $q : [0,1] \to S^1$ that identifies the endpoints has connected fibres, but it fails the homotopy lifting property: the homotopy of the endpoint 0 along the circle is not the restriction of any continuous lift, because a lift of the whole circle would have to be continuous and periodic. Hence no long exact sequence of homotopy groups follows from $q$, even though $\pi_1(S^1) = \mathbb{Z}$ happens to match a direct computation.
+
+## Definition
+
+Fibrations studies a fibration is a map with homotopy lifting for every path in the base.
+
+### Common mistake
+
+A common mistake when working with Fibrations is to skip the step "State the relation behind fibrations" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Homotopy and fundamental group and applies them to Fibrations.

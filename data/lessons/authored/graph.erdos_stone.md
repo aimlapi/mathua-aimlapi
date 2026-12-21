@@ -39,3 +39,11 @@ The lower bound comes from the Turan graph $T_r(n)$, which is $H$-free because $
 ### Common mistake
 
 expecting the extremal number to detect the exact structure of $H$; asymptotically only $\chi(H)$ matters.
+
+## Definition
+
+The extremal example is the balanced complete \(r\)-partite graph.
+
+## Related concepts
+
+This lesson builds on Turán's theorem and applies them to The Erdos-Stone theorem.

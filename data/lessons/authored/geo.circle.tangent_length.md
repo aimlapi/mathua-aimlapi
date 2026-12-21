@@ -1,5 +1,7 @@
 # Tangent lines from a point
 
+This lesson develops Tangent lines from a point in geometry. It brings together The tangent is perpendicular to the radius, Using the right triangle and Two tangents from one point and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The tangent is perpendicular to the radius
 
 A tangent meets a circle at exactly one point, and the radius drawn to that point is perpendicular to the tangent. That right angle is the fact that makes every tangent problem a right-triangle problem.
@@ -29,3 +31,15 @@ The radius to the tangent point is perpendicular to the tangent, giving a right 
 ## Worked example
 
 A point is 13 cm from the centre of a circle of radius 5. Find the tangent length. **Step 1.** √(169 − 25) = √144. **Step 2.** That is 12. **Step 3.** Two tangents of equal length exist. **Answer.** 12 cm each. **Check.** 5-12-13 is a Pythagorean triple.
+
+## Definition
+
+A tangent meets a circle at exactly one point, and the radius drawn to that point is perpendicular to the tangent.
+
+### Common mistake
+
+A common mistake when working with Tangent lines from a point is to skip the step "State the right angle" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Pythagorean theorem and Chords and the perpendicular from the centre and provides the foundation for The tangent-chord angle, Secants and tangent-secant segments and Common tangents.

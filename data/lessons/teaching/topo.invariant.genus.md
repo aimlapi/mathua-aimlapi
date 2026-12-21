@@ -47,3 +47,11 @@ Determine the genus of a surface triangulated with $V = 7$, $E = 21$, $F = 14$.
 ### Counterexample
 
 The Euler characteristic alone does not determine a surface, so genus cannot be read off without orientability. $\chi = 0$ is achieved by the torus and by the Klein bottle; $\chi = 1$ by the projective plane, and $\chi = 2$ by the sphere, but also by the closed non-orientable surface with $k = 0$ crosscaps, which does not exist. The classification needs both $\chi$ and the first Stiefel-Whitney class, and neither determines the other.
+
+### Common mistake
+
+A common mistake when working with Genus of a surface is to skip the step "Count the handles" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Euler characteristic and Topological manifolds and provides the foundation for Classification of surfaces.

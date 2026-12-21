@@ -2,6 +2,8 @@
 
 The sumset of two sets is the set of all pairwise sums. Its size measures additive structure, and small sumsets signal arithmetic progressions.
 
+This lesson develops Sumsets in number theory. It brings together The definition, Intervals and Doubling and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The definition
 
 The sumset A plus B contains every a plus b with a in A and b in B. Counting it is the basic problem of additive combinatorics.
@@ -49,3 +51,7 @@ $1+0=1$, $3+0=3$, $5+0=5$, $1+10=11$, $3+10=13$, $5+10=15$.
 ### Common mistake
 
 Assuming $|A+B|=|A|+|B|-1$ always. The bound is an inequality; equality needs the two sets to be arithmetic progressions with the same step.
+
+## Related concepts
+
+This lesson builds on Modular arithmetic and provides the foundation for The Cauchy-Davenport theorem, Freiman's theorem, Additive bases and Additive energy.

@@ -58,3 +58,7 @@ Find the residue at 0 of $f(z)=e^{2z}/z^3$.
 ### Common mistake
 
 The residue is the coefficient of $z^{-1}$, not the value of the function at the pole or the coefficient of the highest negative power. For $f(z)=1/z^5$ the Laurent coefficient $a_{-5}=1$ looks prominent, but $a_{-1}=0$, so the residue is 0 and the integral over any small circle vanishes, even though $f$ blows up violently there.
+
+## Related concepts
+
+This lesson builds on Cauchy-Riemann equations and provides the foundation for Residues at simple poles, Real integrals by residues, The argument principle and Rouché's theorem.

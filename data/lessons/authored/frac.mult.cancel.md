@@ -39,3 +39,11 @@ Cancel 4 against 8: both divide by 4, leaving 1 and 2. Cancel 15 against 9: both
 ### Common mistake
 
 Cancelling is not allowed across addition. A factor may be removed only when it multiplies the whole numerator or the whole denominator. In \(\frac{3+2}{6}\) the 2 is part of a sum and cannot be cancelled against the 6.
+
+## Definition
+
+Cancelling before multiplying divides a factor out of a numerator and a denominator while they are still separate.
+
+## Related concepts
+
+This lesson builds on Multiply fractions and applies them to Cancelling before multiplying.

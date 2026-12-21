@@ -1,5 +1,7 @@
 # Double integrals over a general region
 
+This lesson develops Double integrals over a general region in calc3. It brings together Describing the region, Setting the limits and Choosing an order that fits and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Describing the region
 
 A double integral over a region that is not a rectangle is computed by letting one variable's limits depend on the other. A region of type I is one where \(a \le x \le b\) and, for each \(x\), \(g_1(x) \le y \le g_2(x)\).
@@ -45,3 +47,11 @@ $$\int_0^1\!\!\int_y^1 xy\,dx\,dy=\int_0^1 y\cdot\frac{1-y^2}{2}\,dy=\frac12\lef
 ### Common mistake
 
 Writing constant limits on the inner integral. The inner limits must be functions of the outer variable; constants describe a rectangle, not the triangle.
+
+## Definition
+
+A double integral over a region that is not a rectangle is computed by letting one variable's limits depend on the other.
+
+## Related concepts
+
+This lesson builds on Double integrals over a rectangle and provides the foundation for Flux through a surface, Surface area of a graph, Changing the order of integration and Iterated limits.

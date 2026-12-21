@@ -51,3 +51,11 @@ Find the second derivative of \(x^2e^x\) with the rule. Here \(f=x^2\), \(g=e^x\
 ### Common mistake
 
 Dropping the binomial coefficients gives \(e^x(x^2+2x+2)\), which is wrong at the middle term. The coefficients count the number of ways the derivatives distribute between the two factors, and they are not all one.
+
+## Definition
+
+The coefficient of the term with \(k\) derivatives on the second factor is \(\binom{n}{k}\).
+
+## Related concepts
+
+This lesson builds on Higher-order derivatives and applies them to The Leibniz rule for higher derivatives.

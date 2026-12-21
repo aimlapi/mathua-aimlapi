@@ -2,6 +2,8 @@
 
 An irreducible quadratic factor needs a linear numerator. The discriminant tells whether the quadratic can be factored over the reals.
 
+This lesson develops Partial fractions with irreducible quadratic factors in precalculus. It brings together Irreducible quadratic factors, Clearing denominators and The discriminant and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Irreducible quadratic factors
 
 The decomposition includes a term whose numerator is linear. The denominator is the irreducible quadratic. A repeated quadratic factor needs one term for each power.
@@ -48,3 +50,11 @@ Decompose $\dfrac{x}{(x^2+1)(x-1)}$.
 ### Common mistake
 
 Writing a constant numerator over an irreducible quadratic. The numerator must be linear, otherwise the two sides cannot match in degree.
+
+## Definition
+
+The decomposition includes a term whose numerator is linear.
+
+## Related concepts
+
+This lesson builds on Partial fraction decomposition and applies them to Partial fractions with irreducible quadratic factors.

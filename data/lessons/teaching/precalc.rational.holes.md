@@ -41,3 +41,7 @@ Write $p=(x-c)\tilde p$ and $q=(x-c)\tilde q$. For $x\ne c$ the factors cancel a
 ### Common mistake
 
 Calling $x=3$ a vertical asymptote. The factor cancels, so the function stays bounded; only an uncancelled factor in the denominator produces a vertical asymptote.
+
+## Related concepts
+
+This lesson builds on Asymptotes of a rational function and applies them to Holes in rational graphs.

@@ -41,3 +41,7 @@ Take $a=(1,2,3)$, $b=(4,5,6)$.
 ### Common mistake
 
 Dropping the sign of the middle component. The pattern is $+,-,+$ across the components because of the cofactor alternation.
+
+## Related concepts
+
+This lesson builds on Dot product of two vectors and provides the foundation for Torsion of a space curve.

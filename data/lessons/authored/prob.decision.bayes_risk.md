@@ -58,3 +58,11 @@ Bayes risk is not the training error of a fitted classifier. It is the
 population error of the best possible rule, averaged over \(X\) and \(Y\). A model
 can fit its training sample perfectly and still have a positive Bayes risk, and no
 classifier can drive the population error below \(R^{*}\).
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Conditional expectation and provides the foundation for Minimax decision rules.

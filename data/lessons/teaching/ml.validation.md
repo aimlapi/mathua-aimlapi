@@ -45,3 +45,7 @@ Each held-out fold is independent of the model fitted without it, so its error i
 ### Common mistake
 
 shuffling time series before splitting; the model then sees the future and the validation score is meaningless.
+
+## Related concepts
+
+This lesson builds on Overfitting and generalization and provides the foundation for ROC curves and evaluation metrics, Accuracy, The confusion matrix and Class imbalance.

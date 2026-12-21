@@ -1,5 +1,7 @@
 # The ambiguous case
 
+This lesson develops The ambiguous case in trigonometry. It brings together Why the triple is open, The height as the test and The boundary case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Why side-side-angle is not enough
 
 Two sides and an angle determine a triangle when the angle is between the sides. When it is not, the
@@ -54,3 +56,15 @@ Take $A = 30^\circ$, $b = 10$ and $a = 4$.
 ### Counterexample
 
 Applying the law of sines and taking the principal arcsine silently selects one of two possible triangles. With $A = 30^\circ$, $b = 10$, $a = 6$ we get $\sin B = 5/6$, giving $B \approx 56.4^\circ$ or $B \approx 123.6^\circ$; both satisfy the data and produce different third sides. Reporting only the acute value is a genuine loss of a solution.
+
+## Definition
+
+Two sides and an angle determine a triangle when the angle is between the sides.
+
+### Common mistake
+
+A common mistake when working with The ambiguous case is to skip the step "Contrast a side-side-angle triple with a side-angle-side one" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Law of sines and applies them to The ambiguous case.

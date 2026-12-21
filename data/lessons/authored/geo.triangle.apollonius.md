@@ -1,5 +1,7 @@
 # Apollonius's theorem
 
+This lesson develops Apollonius's theorem in geometry. It brings together The median relation, Using the theorem and Checking with Pythagoras and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The median relation
 
 A median joins a vertex to the midpoint of the opposite side. Apollonius's theorem relates the median length to the three side lengths of the triangle.
@@ -33,3 +35,19 @@ In a triangle with sides b = 7, c = 9 and median m to side a, find m when a = 8.
 **Answer.** The median is 7.
 
 **Check.** Substituting back, 4·49 = 196 and 2·49 + 2·81 − 64 = 98 + 162 − 64 = 196, consistent.
+
+## Definition
+
+The theorem is a generalization of the Pythagorean theorem.
+
+## Notation
+
+Angles are named with the angle symbol, for example \(\angle ABC\), and angle measures are written \(m\angle ABC\) in degrees. Lengths such as \(AB\) and relations such as \(a^2+b^2=c^2\) follow standard geometric notation.
+
+### Common mistake
+
+A common mistake when working with Apollonius's theorem is to skip the step "Identify the given information for the median relation" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Medians and the centroid and applies them to Apollonius's theorem.

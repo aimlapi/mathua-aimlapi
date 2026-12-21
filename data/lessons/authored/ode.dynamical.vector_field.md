@@ -41,3 +41,11 @@ For $F(x,y)=(-y,x)$ the orbits are circles.
 ### Common mistake
 
 Treating the flow as defined for all time. For $F=x^2$ the solution $x_0/(1-tx_0)$ blows up at $t=1/x_0$; the flow is only local.
+
+## Definition
+
+An autonomous system is a vector field, and its solutions are the curves that follow the field.
+
+## Related concepts
+
+This lesson builds on Linear systems and phase portraits and Systems of differential equations and applies them to Vector fields and flows.

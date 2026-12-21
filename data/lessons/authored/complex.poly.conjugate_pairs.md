@@ -2,6 +2,8 @@
 
 A real polynomial has nonreal roots in conjugate pairs, so their number is even.
 
+This lesson develops Conjugate pairs in complex numbers. It brings together The pairing, Counting and Odd degree and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The pairing
 
 If \(p\) has real coefficients and \(p(z)=0\), then \(p(\bar z)=\overline{p(z)}=0\) as well.
@@ -45,3 +47,11 @@ Factor $p(z) = z^4 + 4$ over the reals.
 ### Common mistake
 
 Concluding that a real polynomial cannot have non-real roots "because the coefficients are real". It can: the roots simply occur in conjugate pairs, which is why the real factorisation uses irreducible quadratics rather than linears.
+
+## Definition
+
+A real polynomial has nonreal roots in conjugate pairs, so their number is even.
+
+## Related concepts
+
+This lesson builds on Conjugate roots of real polynomials and applies them to Conjugate pairs.

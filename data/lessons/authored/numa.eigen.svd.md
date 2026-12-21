@@ -41,3 +41,11 @@ The right singular vectors are the eigenvectors of $A^{\mathsf T}A$, and the lef
 ### Common mistake
 
 forming $A^{\mathsf T}A$ explicitly for a badly conditioned matrix; the singular values below $\sqrt{\varepsilon}\sigma_1$ are then lost.
+
+## Definition
+
+The singular values are the square roots of the eigenvalues of \(A^{T}A\).
+
+## Related concepts
+
+This lesson builds on Least squares by QR and applies them to The singular value decomposition.

@@ -41,3 +41,11 @@ For $A=\begin{pmatrix}1&2\\3&4\end{pmatrix}$ compute the three norms.
 ### Common mistake
 
 Assuming all norms agree, or using the largest entry as a norm. They differ, and only induced norms are submultiplicative in the vector sense.
+
+## Definition
+
+The 1-norm and infinity norm are maximum absolute column and row sums, and the Frobenius norm is the Euclidean length of all entries.
+
+## Related concepts
+
+This lesson builds on The norm of a vector and applies them to Matrix norms.

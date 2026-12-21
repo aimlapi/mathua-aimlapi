@@ -41,3 +41,7 @@ Verify for $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$.
 ### Common mistake
 
 Substituting $A$ into $\det(A-\lambda I)$ while treating $\lambda I$ as a scalar; the constant term must be multiplied by $I$.
+
+## Related concepts
+
+This lesson builds on Matrix diagonalization and Matrix multiplication and provides the foundation for Companion matrices and The minimal polynomial.

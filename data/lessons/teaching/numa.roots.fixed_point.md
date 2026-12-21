@@ -36,3 +36,7 @@ Solve $x=\cos x$ starting at $x_0=1$.
 ### Common mistake
 
 Iterating when $|g'|>1$, as for $x=2x-1$ at $x=1$, where the iteration diverges despite having a fixed point.
+
+## Related concepts
+
+This lesson builds on The bisection method and provides the foundation for Newton's method and Continuation methods.

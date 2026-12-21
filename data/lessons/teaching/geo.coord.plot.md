@@ -93,3 +93,11 @@ The coordinates are signed distances along the two perpendicular axes, so the si
 ## Worked example
 
 Plot A(−3, 2) and B(4, −1) and find the quadrant of each. **Step 1.** A is left and up: quadrant II. **Step 2.** B is right and down: quadrant IV. **Step 3.** Both are two steps from the axes. **Answer.** II and IV. **Check.** A has x negative and y positive, matching quadrant II; B has the opposite signs, matching IV.
+
+### Common mistake
+
+A common mistake when working with Plot points on the coordinate plane is to skip the step "Step right for positive x and left for negative x" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Negative numbers on number line and provides the foundation for Slope of a line from two points, Level curves and contour diagrams, Slope fields and solution curves and Distance between two points.

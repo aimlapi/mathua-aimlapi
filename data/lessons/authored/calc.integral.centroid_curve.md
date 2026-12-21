@@ -67,3 +67,15 @@ As the partition is refined and the curve is rectifiable, both sums converge to 
 $$\bar x=\frac{1}{L}\int_C x\,ds,\qquad \bar y=\frac{1}{L}\int_C y\,ds.$$
 
 For a graph $y=f(x)$ the element is $ds=\sqrt{1+f'(x)^2}\,dx$, which recovers the formulas in the lesson. For a straight segment the parameterisation is affine, the weight $ds$ is constant in the parameter, and the average of a linear coordinate is the average of its endpoint values.
+
+## Definition
+
+The centroid of a curve is its balance point.
+
+### Common mistake
+
+A common mistake when working with Centroid of a curve is to skip the step "Average the endpoint x-values" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Center of mass by integration and applies them to Centroid of a curve.

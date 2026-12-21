@@ -43,3 +43,11 @@ Solve $y'=-y+\varepsilon y^2$, $y(0)=1$, to first order.
 ### Common mistake
 
 Trusting the expansion for $t\sim1/\varepsilon$, where $\varepsilon y_1$ grows to order one. The error bound contains $e^{LT}$, not $T$.
+
+## Definition
+
+The leading problem is the unperturbed equation.
+
+## Related concepts
+
+This lesson builds on Perturbation methods and Power-series solutions and provides the foundation for Singular perturbation and The method of multiple scales.

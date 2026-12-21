@@ -49,3 +49,11 @@ Take $f(x,y)=x^2+4y^2$ and the level $c=4$, which is the ellipse $x^2/4+y^2=1$.
 ### Common mistake
 
 Writing the tangent line as $\nabla f\cdot(x,y)=0$ uses a line through the origin; the line must pass through $p$, so the correct form is $\nabla f(p)\cdot\big((x,y)-p\big)=0$.
+
+## Definition
+
+The level curve for value \(k\) is the set of points satisfying \(f(x,y)=k\).
+
+## Related concepts
+
+This lesson builds on Functions of several variables and Plot points on the coordinate plane and provides the foundation for Quadric surfaces.

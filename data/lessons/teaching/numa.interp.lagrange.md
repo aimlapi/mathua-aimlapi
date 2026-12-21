@@ -36,3 +36,7 @@ Each basis polynomial $\ell_i$ is 1 at $x_i$ and 0 at every other node, so the s
 ### Common mistake
 
 computing the coefficients by solving a linear system and forgetting that the answer must also reproduce the values, so sign errors survive.
+
+## Related concepts
+
+This lesson builds on What is a polynomial: terms and degree, Multiply two binomials using FOIL, Plot points on the coordinate plane and Absolute and relative error and provides the foundation for Newton's divided differences, The interpolation error, Least squares and Barycentric interpolation.

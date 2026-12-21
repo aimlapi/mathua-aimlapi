@@ -2,6 +2,8 @@
 
 The integral closure of a domain consists of the elements satisfying a monic polynomial over it. Integrally closed domains are normal.
 
+This lesson develops Integral closure in abstract algebra. It brings together Definition, Normal domains and Quadratic orders and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Definition
 
 An element is integral when it is a root of a monic polynomial with coefficients in the base ring.
@@ -45,3 +47,11 @@ Show $\sqrt2$ is integral over $\mathbb{Z}$ and $\frac12$ is not.
 ### Counterexample
 
 The integral closure need not be a finitely generated module, and dropping the finiteness changes the theory. The integral closure of $\mathbb{Z}$ in $\overline{\mathbb{Q}}$ is the ring of all algebraic integers, which is not Noetherian and not finitely generated over $\mathbb{Z}$, since it contains $\sqrt[n]{2}$ for every $n$ and infinitely many independent units. Finiteness of integral closure holds for Dedekind-type situations, not in general.
+
+### Common mistake
+
+A common mistake when working with Integral closure is to skip the step "Write a monic polynomial" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Dedekind domains and applies them to Integral closure.

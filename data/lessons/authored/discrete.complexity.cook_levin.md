@@ -41,3 +41,11 @@ Suppose the machine runs in $t(n)=n^2$ steps on inputs of length $n$.
 ### Common mistake
 
 Believing the tableau must be exponential because a nondeterministic machine has exponentially many branches. The tableau records one branch, and the formula existentially quantifies over which branch it is, which is why its size stays polynomial.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on NP-complete problems and applies them to The Cook-Levin theorem.

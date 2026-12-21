@@ -39,3 +39,11 @@ Take $a_n = 1 - 1/n$ and $b_n = 1 + 1/n$.
 ### Counterexample
 
 Closedness is essential. The nested open intervals $(0, 1/n)$ have empty intersection: for any $x > 0$ choose $n > 1/x$ and $x \notin (0, 1/n)$. Boundedness is essential too: the nested closed sets $[n, \infty)$ have empty intersection, since no real exceeds every natural number.
+
+### Common mistake
+
+A common mistake when working with Nested intervals is to skip the step "Order the intervals by inclusion" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The completeness axiom and applies them to Nested intervals.

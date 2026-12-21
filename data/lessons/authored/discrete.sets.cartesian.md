@@ -43,3 +43,11 @@ Let $A = \{1,2,3\}$ and $B = \{x,y\}$.
 ### Common mistake
 
 Treating the pairs as unordered and dividing by two. That gives 3, which is the number of two-element subsets of a four-element set, not the number of ordered pairs.
+
+## Definition
+
+The Cartesian product of two sets is the set of ordered pairs with the first coordinate from one set and the second from the other.
+
+## Related concepts
+
+This lesson builds on Countable and uncountable sets and applies them to Cartesian products.

@@ -37,3 +37,11 @@ Solving $\Phi(d - z_{1-\alpha}) = 1 - \beta$ gives $d = z_{1-\alpha} + z_{1-\bet
 $$n = \left(\frac{(z_{1-\alpha} + z_{1-\beta})\,\sigma}{\mu_1 - \mu_0}\right)^2.$$
 
 Three facts follow. Power rises with the standardised effect $d$, so a tiny effect needs a large sample. Lowering $\alpha$ raises the threshold and lowers power at fixed $n$. And for a two-sided test the threshold is $z_{1-\alpha/2}$, which is why two-sided tests need slightly larger samples for the same power.
+
+### Common mistake
+
+A common mistake when working with Type I and II errors and power is to skip the step "Name the Type I error" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Null and alternative hypotheses and p-values and significance and provides the foundation for Power of a hypothesis test.

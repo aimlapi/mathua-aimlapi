@@ -2,6 +2,8 @@
 
 Legendre's three-square theorem decides exactly which integers are sums of three squares. The obstruction is a single residue pattern modulo eight.
 
+This lesson develops Sums of three squares in number theory. It brings together The theorem, The obstruction and Descent and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The theorem
 
 An integer is a sum of three squares unless it has the form four to the a times a number congruent to seven modulo eight. The power of four can be divided out.
@@ -39,3 +41,11 @@ $22=9+9+4=3^2+3^2+2^2$, and $22=8\cdot2+6$ is not $7\pmod 8$, so it is represent
 ### Common mistake
 
 Testing residues modulo 4 instead of modulo 8 after stripping factors of 4. The forbidden shape is $4^a(8b+7)$, so one must divide out the full power of 4 first; 28 looks harmless modulo 8 but reduces to the forbidden 7.
+
+## Definition
+
+Legendre's three-square theorem decides exactly which integers are sums of three squares.
+
+## Related concepts
+
+This lesson builds on Lagrange's four-square theorem and applies them to Sums of three squares.

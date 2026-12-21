@@ -39,3 +39,11 @@ Find the radius for $\sum x^n/n$ and check the endpoints.
 ### Counterexample
 
 Uniform convergence on $(-R,R)$ does not extend to the closed interval. For $\sum x^n$ the radius is 1 and the sum is $1/(1-x)$ on $(-1,1)$, but the convergence is not uniform on $(-1,1)$: the tail at $x$ is $x^{N+1}/(1-x)$, which is unbounded as $x \to 1$. On the compact subinterval $[-r,r]$ it is uniform, and the failure is exactly at the boundary.
+
+### Common mistake
+
+A common mistake when working with Power series is to skip the step "Form the series in powers of the variable" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Power series and applies them to Power series.

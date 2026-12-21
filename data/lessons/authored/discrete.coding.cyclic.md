@@ -43,3 +43,11 @@ Take $n=7$ and $g(x)=1+x+x^3$.
 ### Common mistake
 
 The generator polynomial must divide $x^n-1$; choosing an arbitrary polynomial gives a code that is not cyclic, and the dimension formula $n-\deg g$ then fails. A second mistake is forgetting that the quotient ring uses $x^n-1$, not $x^n+1$, though over $\mathbb F_2$ the two coincide.
+
+## Definition
+
+A useful check is to vary one input and confirm that the answer changes in the direction the definition predicts.
+
+## Related concepts
+
+This lesson builds on Linear codes and provides the foundation for BCH codes.

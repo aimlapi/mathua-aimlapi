@@ -2,6 +2,8 @@
 
 A nonconstant harmonic function attains its maximum and minimum on the boundary of its domain. An interior maximum forces the function to be constant.
 
+This lesson develops The maximum principle in calc3. It brings together Boundary maximum, Interior maximum test and The constant case and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Boundary maximum
 
 The maximum of a harmonic function on a closed disk is attained on the boundary circle. The same statement holds for the minimum. This is the maximum principle.
@@ -43,3 +45,11 @@ Let $u(x,y) = x$ on the unit disc $\Omega = \{x^2 + y^2 < 1\}$.
 ### Common mistake
 
 The principle concerns harmonic functions. For $u = x^2 + y^2$ the maximum on the unit disc is at the boundary but the minimum 0 is at the centre, because $\Delta u = 4 \neq 0$. Applying the principle to such a function produces a false conclusion.
+
+## Definition
+
+The maximum of a harmonic function on a closed disk is attained on the boundary circle.
+
+## Related concepts
+
+This lesson builds on Harmonic functions and applies them to The maximum principle.

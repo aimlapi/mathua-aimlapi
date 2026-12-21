@@ -2,6 +2,8 @@
 
 **Flux integral:** the integral of the normal component of a vector field over an oriented surface, measuring the total flow through the surface.
 
+This lesson develops General flux integrals in calc3. It brings together Normal components, Constant fields and flat surfaces and The divergence theorem and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Normal components
 
 The flux of a vector field through a surface is the integral over the surface of the component of the field normal to the surface, per unit area. Only the part of the field perpendicular to the surface carries through it, so the flux is the field dotted with the unit normal, integrated with the surface element. The orientation, the choice of which way the normal points, is part of the data: reversing it reverses the sign of the flux, and a closed surface is conventionally oriented outward.
@@ -42,3 +44,7 @@ Let $F=(x,y,z)$ and $S$ the unit sphere, parametrised by $r(\phi,\theta)=(\sin\p
 ### Common mistake
 
 Dropping $\sin\phi$ in the spherical cross product, which turns the sphere's area into $2\pi$ instead of $4\pi$.
+
+## Related concepts
+
+This lesson builds on Flux through a surface and provides the foundation for Oriented surface flux.

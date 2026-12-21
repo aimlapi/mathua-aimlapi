@@ -2,6 +2,8 @@
 
 Assembling a Jacobian can dominate the cost of a Newton step. Finite differences need one perturbation per unknown, while automatic differentiation pays a constant factor.
 
+This lesson develops Jacobian assembly in numerical analysis. It brings together Finite differences, Automatic differentiation and Structure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Finite differences
 
 A forward difference needs \(n+1\) evaluations for n unknowns, or \(2n\) for a central difference. The accuracy is \(O(h)\) or \(O(h^{2})\).
@@ -41,3 +43,11 @@ Column $j$ of the Jacobian is approximated by $(F(x+he_j)-F(x))/h$, one extra ev
 ### Common mistake
 
 recomputing the Jacobian at every step for a mildly nonlinear problem; a modified Newton with a frozen Jacobian often converges in comparable time at a fraction of the cost.
+
+## Definition
+
+The accuracy is \(O(h)\) or \(O(h^{2})\).
+
+## Related concepts
+
+This lesson builds on Newton's method for systems and applies them to Jacobian assembly.

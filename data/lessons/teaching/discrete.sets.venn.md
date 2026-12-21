@@ -1,5 +1,7 @@
 # Venn Diagrams
 
+This lesson develops Venn diagrams in discrete math. It brings together Section 0.3 Sets, Subsection  Notation and Special sets. and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ##  Section 0.3 Sets
 
 The most fundamental objects we will use in our studies (and really in all of math) are _sets_. Much of what follows might be review, but it is very important that you are fluent in the language of set theory. Most of the notation we use below is standard, although some might be a little different than what you have seen before.
@@ -371,3 +373,11 @@ Each region is identified by which of $A,B,C$ contain it, giving $2^3=8$ regions
 ### Common mistake
 
 Reading a pairwise label as the region outside the third set, which double counts the centre.
+
+## Definition
+
+The most fundamental objects we will use in our studies (and really in all of math) are _sets_.
+
+## Related concepts
+
+This lesson builds on Set operations: union, intersection, complement and provides the foundation for Relations, functions and partitions.

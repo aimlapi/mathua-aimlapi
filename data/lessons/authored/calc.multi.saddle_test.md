@@ -1,5 +1,7 @@
 # The second-derivative test in two variables
 
+This lesson develops The second-derivative test in two variables in calc3. It brings together The discriminant, Minima, maxima and saddles and Why the test fails when D is zero and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The discriminant
 
 At a critical point of \(f(x,y)\) in two variables, the test uses
@@ -45,3 +47,11 @@ Take $f(x,y)=x^2-y^2$.
 ### Common mistake
 
 Treating $D=0$ as "no extremum". For $f=x^4+y^4$ the origin has $D=0$ and is a strict minimum, while for $f=x^3$ it is not; the test is silent, and the function itself must be examined.
+
+## Definition
+
+The mixed derivative is squared and subtracted, which is what makes the test different from the one-variable case: a large \(f_{xy}\) can pull a point from a minimum into a saddle.
+
+## Related concepts
+
+This lesson builds on Higher-order partial derivatives and provides the foundation for Extrema on a closed region.

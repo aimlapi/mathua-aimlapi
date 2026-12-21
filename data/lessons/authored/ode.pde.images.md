@@ -2,6 +2,8 @@
 
 The method of images enforces a boundary condition by adding a mirror source outside the domain.
 
+This lesson develops The method of images in differential equations. It brings together Place the image source, Enforce the boundary condition and Evaluate the potential and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Place the image source
 
 Reflect the real source across the boundary. The image has the sign that makes the boundary value cancel or match. Its position is the mirror point of the real source.
@@ -41,3 +43,11 @@ Half-line heat flow with $u(0,t)=0$ and $u(x,0)=1$ for $0<x<1$, zero beyond.
 ### Common mistake
 
 Using an even extension, which enforces the Neumann condition $u_x(0,t)=0$ instead of the Dirichlet one.
+
+## Definition
+
+Its position is the mirror point of the real source.
+
+## Related concepts
+
+This lesson builds on Laplace equation and applies them to The method of images.

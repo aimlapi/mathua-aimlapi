@@ -2,6 +2,8 @@
 
 **Markov chain:** a sequence of states in which the next state depends on the present state only and not on the earlier history.
 
+This lesson develops Markov chains in probability theory. It brings together The Markov property, Worked: a two-step transition and The transition matrix and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## The Markov property
 
 Conditionally on the present state, the future is independent of the past. This single assumption is what makes long-run behaviour tractable: the whole transition structure is captured by the one-step probabilities between states. Chains are the simplest models of dependence over time and the starting point for the theory of stochastic processes.
@@ -37,3 +39,7 @@ The second factor is \(p^{(n)}_{kj}\) by time homogeneity, because the chain res
 ### Common mistake
 
 The Markov property does not say that the chain forgets the past unconditionally. It says that, conditional on the present state, the future is independent of the past. A chain started at a favourable state can still behave differently from one started elsewhere; that dependence is carried by the current state, which is the conditioning variable.
+
+## Related concepts
+
+This lesson builds on Marginal distributions and provides the foundation for Random walks, Transition matrices, Recurrence and return times and Branching processes.

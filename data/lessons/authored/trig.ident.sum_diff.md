@@ -1,5 +1,7 @@
 # The sum and difference formulas
 
+This lesson develops Sum and difference formulas in trigonometry. It brings together Why the ratios do not add, The four expansions and Two triangles give a value and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Two angles at once
 
 Knowing the sine of \(\alpha\) and the cosine of \(\beta\) does not tell you the sine of
@@ -59,3 +61,15 @@ Compute $\sin 75^\circ$ using $75^\circ = 45^\circ + 30^\circ$.
 ### Counterexample
 
 The signs in the cosine formula are crossed, and treating them as matching reverses the difference case. For $\cos(\alpha - \beta)$ the formula has a plus sign: $\cos 15^\circ = \cos(45^\circ - 30^\circ) = (\sqrt6 + \sqrt2)/4 \approx 0.966$, positive and large. Using the minus sign would give about 0.259, which is $\sin 15^\circ$ instead.
+
+## Definition
+
+The sine of a sum is not the sum of the sines: \(\sin(30^{\circ} + 60^{\circ}) = 1\), while \(\sin 30^{\circ} + \sin 60^{\circ}\) is about 1.37.
+
+### Common mistake
+
+A common mistake when working with Sum and difference formulas is to skip the step "Recognise that the sine of a sum is not the sum of the sines" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Trigonometric identities and provides the foundation for Product-to-sum formulas, Sum-to-product formulas, Solving equations with identities and Combining sine and cosine into one wave.

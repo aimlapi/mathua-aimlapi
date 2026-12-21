@@ -2,6 +2,8 @@
 
 **Uncountable:** a set that cannot be listed as a sequence; the reals are uncountable, so no enumeration can contain every real number.
 
+This lesson develops The uncountability of the reals in real analysis. It brings together Cantor's diagonal argument, Consequences and A contrast with measure and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Cantor's diagonal argument
 
 Suppose, for contradiction, that the real numbers could be listed. Write each listed number as an infinite decimal and look at the diagonal: the first digit of the first number, the second digit of the second, and so on. Build a new decimal whose nth digit differs from the nth diagonal digit, choosing digits other than nought and nine so the number has a unique expansion. The new number differs from the nth listed number in its nth digit, for every n, so it is missing from the list. No listing can be complete.
@@ -39,3 +41,11 @@ Show the interval $(0,1)$ is uncountable.
 ### Counterexample
 
 One might hope to cover $\mathbb{R}$ with countably many thin sets, and algebraic numbers suggest the attempt: they are countable, being roots of the countably many nonzero polynomials with integer coefficients, yet they miss $\pi$ and $e$. The countable union is genuinely smaller, and a countable cover by intervals is worse still, since each interval has positive length and the union of countably many intervals of lengths $\ell_n > 0$ can be all of $\mathbb{R}$ only if $\sum \ell_n = \infty$ and the arrangement is dense, which the diagonal argument shows cannot enumerate every point.
+
+### Common mistake
+
+A common mistake when working with The uncountability of the reals is to skip the step "Assume a complete list exists" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on Countable sets and provides the foundation for The Schroder-Bernstein theorem, The Cantor set and Cardinal arithmetic.

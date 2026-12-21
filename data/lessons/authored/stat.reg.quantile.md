@@ -2,6 +2,8 @@
 
 Quantile regression estimates conditional quantiles rather than the conditional mean.
 
+This lesson develops Quantile regression in statistics. It brings together Evaluate the quantile loss, Estimate a coefficient and Predict a quantile and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Evaluate the quantile loss
 
 The check loss weights positive and negative residuals by the quantile and one minus the quantile. The loss is asymmetric unless the quantile is one half. Minimising it gives the quantile fit.
@@ -35,3 +37,15 @@ $$\sum_i x_i\left(\tau - \mathbf{1}\{y_i < x_i^\top\beta\}\right),$$
 and a minimiser is any $\beta$ for which zero belongs to that subgradient. For an intercept-only model this condition says that the number of observations below the fitted value is approximately $\tau n$, so the solution is the $\tau$ sample quantile.
 
 No closed form exists in general, and the fit is computed by linear programming. The estimator is equivariant under linear transformations of $y$: adding a constant shifts the fitted quantile by that constant, and multiplying by a positive constant multiplies it. Unlike least squares, it is robust to outliers in the response, because the loss grows linearly rather than quadratically. The price is less efficiency under normality, and a fit that depends on the chosen $\tau$ rather than summarising the whole conditional distribution.
+
+## Definition
+
+The loss is asymmetric unless the quantile is one half.
+
+### Common mistake
+
+A common mistake when working with Quantile regression is to skip the step "State the governing relation for quantile regression" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+
+## Related concepts
+
+This lesson builds on The least-squares regression line and Multiple regression and applies them to Quantile regression.

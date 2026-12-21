@@ -1,3 +1,5 @@
+This lesson develops Quadratic functions and parabolas in algebra. It brings together From equation to parabola, Vertex and symmetry and Read the graph and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## From Equation to Parabola
 
 The graphical representation of the related function \( y = ax^2 + bx + c \), associated with a [quadratic equation](<../quadratic-equations/>) \( ax^2 + bx + c = 0 \), is a [parabola](<../parabola>). Its vertex corresponds to the [maximum or minimum](<..maximum-minimum-and-inflection-points/>) point of the curve, depending on the sign of the coefficient \( a \): the vertex is a minimum if \( a > 0 \) and a maximum if \( a < 0 \). The shape and position of the parabola are determined by the values of the coefficients \( a \), \( b \), and \( c \).
@@ -56,3 +58,11 @@ Write $f$ in vertex form $a(x-h)^2+k$ with $h=-\tfrac{b}{2a}$ as shown by comple
 ### Common mistake
 
 placing the axis at $x=\tfrac{b}{2a}$ with the wrong sign.
+
+## Definition
+
+The graphical representation of the related function \( y = ax^2 + bx + c \), associated with a [quadratic equation](<../quadratic-equations/>) \( ax^2 + bx + c = 0 \), is a [parabola](<../parabola>).
+
+## Related concepts
+
+This lesson builds on Linear functions and their graphs and Quadratic formula and provides the foundation for Parabola: equation and graph and Parabolas as conic sections: focus and directrix.

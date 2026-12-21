@@ -2,6 +2,8 @@
 
 **Moments:** if the characteristic function is differentiable enough at zero, its derivatives give the moments, $\varphi'(0) = i E[X]$ and $\varphi''(0) = -E[X^2]$.
 
+This lesson develops Moments from the characteristic function in probability theory. It brings together Differentiating under the expectation, Worked: the Bernoulli variance and Second moment and variance and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+
 ## Differentiating under the expectation
 
 Differentiating the transform with respect to the parameter brings down a factor of $iX$ each time, so the derivatives at zero encode the moments. The first derivative at zero is $i$ times the mean and the second is minus the second moment. This is the same idea as the moment generating function, made safe by the bounded exponential.
@@ -27,3 +29,7 @@ Differentiating $e^{itX}$ with respect to $t$ brings down a factor $iX$ each tim
 ### Common mistake
 
 treating $\varphi'(0)$ as the mean. It equals $i$ times the mean, and $\varphi''(0)$ is minus the second moment; the imaginary unit must be divided out before comparing with real moments.
+
+## Related concepts
+
+This lesson builds on Characteristic functions and applies them to Moments from the characteristic function.
