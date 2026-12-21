@@ -103,7 +103,7 @@ def concepts(allowed: set[str]) -> list[dict]:
     """
     found: dict[str, dict] = {}
     for name in sorted(os.listdir(CONCEPTS)):
-        if not name.endswith(".json"):
+        if not name.endswith(".json") or name == "enrichment.json":
             continue
         fallback = name[:-5]
         for item in read_json(os.path.join(CONCEPTS, name)):

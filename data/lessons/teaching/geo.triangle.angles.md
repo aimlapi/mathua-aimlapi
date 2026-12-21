@@ -23,7 +23,7 @@ If you know two angles of a triangle, the third is automatic, subtract the two k
 
 Two angles of a triangle measure $62^\circ$ and $71^\circ$. Find the third angle.
 
-*Solution*
+**Solution**
 
 $62^\circ + 71^\circ = 133^\circ$
 
@@ -35,7 +35,7 @@ The third angle measures $47^\circ$. All three are under $90^\circ$, so this is 
 
 A right triangle has one angle measuring $90^\circ$ and another measuring $38^\circ$. Find the third angle.
 
-*Solution*
+**Solution**
 
 $180^\circ - 90^\circ - 38^\circ = 52^\circ$
 

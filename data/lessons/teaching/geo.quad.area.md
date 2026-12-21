@@ -25,7 +25,7 @@ The height must be measured perpendicular to the base, not along the slanted sid
 
 Find the area of a rectangle measuring 8 m by 5 m.
 
-*Solution*
+**Solution**
 
 \[A = 8 \cdot 5 = 40\]
 
@@ -35,7 +35,7 @@ The area is $40\text{ m}^2$.
 
 A parallelogram has base 7 cm, slanted side 5 cm, and height 4 cm. Find its area.
 
-*Solution*
+**Solution**
 
 Use the perpendicular height, not the slanted side:
 

@@ -217,7 +217,7 @@ The engine is the central orchestrator. It holds references to every subsystem a
 | **Scoring** | `internal/scoring/` | Two scores: lifetime topic score (permanent) and weekly score (resets Monday) + `30` daily XP goal `xp.DefaultDailyGoal` (`xp/policy.go`) |
 | **Weakness Propagation** | `Engine.PropagateWeakness` in `internal/engine/engine.go` | If a concept's weakness > 0.3, propagates `w × 0.3` to dependents |
 | **Diagnostic** | `internal/diagnostic/` (`cat.go:1`, `report.go:11`) | Compressed covering set + info-gain CAT with `±0.3` evidence propagation, per-concept `KnowledgeConfidence 0–1`, frontier at max belief drop, supplemental when `<0.7` |
-| **Planner** | `internal/planning/` | Course paths loaded from `data/courses.json` (30 courses) |
+| **Planner** | `internal/planning/` | Course paths loaded from `data/courses.json` (31 courses) |
 | **Lessons** | `internal/lessons/` | Markdown lesson content from `data/lessons/` + 3030 KP shards `data/lessons/kp/*.json` ×3 `audit_lessons.py:191` |
 
 ### DAG (Concept Graph)
@@ -412,7 +412,7 @@ The web server exposes a REST API through Go's standard `net/http` package. No e
 | GET | `/api/leagues` | auth | Weekly leagues with promotion/demotion |
 | POST | `/api/share` | auth | Enable/disable share link (`s_` token `internal/engine/engine.go`) |
 | GET | `/api/share/{token}` | shareLimiter, public | Read-only parent/teacher report |
-| GET | `/api/courses` | auth | Available courses (22) |
+| GET | `/api/courses` | auth | Available courses (31) |
 | GET | `/api/courses/{id}` | auth | Course detail + progress |
 | POST | `/api/courses/{id}/diagnostic` | auth | Set course + activate path |
 | GET | `/api/transcript` | auth | Transcript JSON or `?format=csv` |

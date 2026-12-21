@@ -27,7 +27,7 @@ We write $m\angle ABC$ for "the measure of angle $ABC$." Two angles are **congru
 
 A protractor shows ray $BA$ at $0^\circ$ and ray $BC$ crossing the scale at 65. Classify $\angle ABC$.
 
-*Solution*
+**Solution**
 
 $m\angle ABC = 65^\circ$, which is less than $90^\circ$, so the angle is acute.
 
@@ -35,7 +35,7 @@ $m\angle ABC = 65^\circ$, which is less than $90^\circ$, so the angle is acute.
 
 An angle measures one-fourth of a full turn. What is its measure, and what type is it?
 
-*Solution*
+**Solution**
 
 One-fourth of $360^\circ$ is $\frac{360^\circ}{4} = 90^\circ$. The angle is a right angle.
 

@@ -21,7 +21,7 @@ The more slices, the closer the shape gets to a true rectangle.
 
 Find the area of a circle with radius 5 m. Give an exact answer and one rounded to the nearest tenth.
 
-*Solution*
+**Solution**
 
 Exact: $A = \pi(5)^2 = 25\pi\text{ m}^2$
 
@@ -33,7 +33,7 @@ Rounded:
 
 A circle has diameter 12 cm. Find its area.
 
-*Solution*
+**Solution**
 
 First find the radius: $r = \frac{12}{2} = 6$ cm.
 

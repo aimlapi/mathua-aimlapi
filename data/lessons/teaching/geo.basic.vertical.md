@@ -17,7 +17,7 @@ Angles next to each other in the picture share a side and form a straight line, 
 
 Two lines intersect. One of the four angles measures $60^\circ$. Find the other three.
 
-*Solution*
+**Solution**
 
 The angle vertical to the given one also measures $60^\circ$.
 
@@ -46,7 +46,7 @@ All of these follow from two facts: vertical angles are equal, and corresponding
 
 Parallel lines are cut by a transversal. One angle measures $110^\circ$. What does its same-side interior partner measure?
 
-*Solution*
+**Solution**
 
 Same-side interior angles are supplementary:
 

@@ -71,8 +71,6 @@ Since this equation is for converting a Celsius temperature to a Fahrenheit temp
 
 Graph $y=-\frac{2}{3}x+10$.
 
-*Graphing $y=-\frac{2}{3}x+10$*
-
 ## Writing a Slope-Intercept Equation Given a Graph
 
 We can write a linear equation in slope-intercept form based on its graph. We need to be able to calculate the line's slope and see its $y$-intercept.

@@ -72,7 +72,7 @@ means a new thin concept cannot be added quietly.
 ### 4.1 The course catalog reaches 3030 of the 3030 concepts
 
 Courses carry target sets, and a target expands to its transitive prerequisite closure in
-`internal/planning/planner.go:64` (`collectChain`). Across the 30 courses those closures reach
+`internal/planning/planner.go:64` (`collectChain`). Across the 31 courses those closures reach
 3030 of the 3030 concepts: 0 of them have a node, a generator, a lesson and three KP shards and
 still sit outside every named course path. The wiring batch of 2026-10-19 moved the 149 that used
 to sit there into the courses that teach their subject, and the table stays as the measurement on
@@ -228,14 +228,16 @@ lesson which has outgrown the threshold, the drift this document has now recorde
 
 ### 4.4 Ingestion dropped figures and kept their captions
 
-`docs/lesson-media.md` is the owner of this measurement, and it reports 31 paragraphs across
-17 lessons that read as a caption whose image was dropped: 0 `certain`, 30 `strong` and 1 likely.
-The `certain` tier, captions that open with an auto-numbered `Figure 3.2` label, which the ingestion
-pipeline emits for a figure and which survives when the image does not, had been emptied by
-reclaiming every case, and the Precalculus 2e trigonometry re-ingest of 2026-10-17 restored 49 of
-them along with their lessons' text, as `docs/figure-reclaim.md` records.
-`scripts/audit_lesson_media.py` regenerates the list, and the remaining work is per instance: each
-candidate is either matched to an existing asset in `data/diagrams/meta.json` or removed.
+`docs/lesson-media.md` is the owner of this measurement, and after the 2026-12-21 cleanup it reports
+0 paragraphs across 0 lessons that read as a caption whose image was dropped: 0 `certain`, 0
+`strong` and 0 likely. The `certain` tier, captions that open with an auto-numbered `Figure 3.2`
+label, which the ingestion pipeline emits for a figure and which survives when the image does not,
+had been emptied by reclaiming every case, and the Precalculus 2e trigonometry re-ingest of
+2026-10-17 restored 49 of them along with their lessons' text, as `docs/figure-reclaim.md` records.
+The last `strong` and `likely` rows were standalone `*Solution*` labels turned into bold headings
+and two stripped graph captions removed from teaching lessons. `scripts/audit_lesson_media.py`
+regenerates the list, and the remaining work is per instance: each candidate is either matched to
+an existing asset in `data/diagrams/meta.json` or removed.
 
 ### 4.5 Diagrams and solution schemas are complete against their own rules
 

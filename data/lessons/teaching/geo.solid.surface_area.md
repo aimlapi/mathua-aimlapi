@@ -25,7 +25,7 @@ Surface area answers come in **square units**, each face contributes an area, no
 
 Find the surface area of a prism measuring 5 cm by 4 cm by 3 cm.
 
-*Solution*
+**Solution**
 
 \[SA = 2(5 \cdot 4) + 2(5 \cdot 3) + 2(4 \cdot 3)\]
 \[SA = 40 + 30 + 24 = 94\]
@@ -36,7 +36,7 @@ The surface area is $94\text{ cm}^2$.
 
 A cube has edges of 2 m. Find its surface area.
 
-*Solution*
+**Solution**
 
 All six faces are $2 \times 2$ squares:
 

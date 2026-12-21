@@ -29,7 +29,7 @@ where $B = lw$ is the base area. This viewpoint carries over to cylinders, which
 
 Find the volume of a rectangular prism measuring 5 cm by 4 cm by 3 cm.
 
-*Solution*
+**Solution**
 
 \[V = 5 \cdot 4 \cdot 3 = 60\]
 
@@ -39,7 +39,7 @@ The volume is $60\text{ cm}^3$.
 
 A storage box has a square base with sides of 2 ft and stands 5 ft tall. How many cubic feet does it hold?
 
-*Solution*
+**Solution**
 
 Base area: $B = 2 \cdot 2 = 4\text{ ft}^2$.
 

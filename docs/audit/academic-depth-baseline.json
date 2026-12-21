@@ -35,8 +35,7 @@
       "median_words": 351,
       "proof_gap": 0,
       "verdicts": {
-        "adequate": 1,
-        "strong": 119
+        "strong": 120
       },
       "weak_example": 0
     },
@@ -132,19 +131,6 @@
       "weak_example": 0
     },
     {
-      "concepts": 1,
-      "domain": "enrichment",
-      "generator": "",
-      "kps": 3,
-      "kps_aligned": 1,
-      "median_words": 467,
-      "proof_gap": 0,
-      "verdicts": {
-        "strong": 1
-      },
-      "weak_example": 0
-    },
-    {
       "concepts": 120,
       "domain": "fractions",
       "generator": "fractions",
@@ -197,15 +183,15 @@
       "weak_example": 0
     },
     {
-      "concepts": 119,
+      "concepts": 120,
       "domain": "machine_learning",
       "generator": "machinelearning",
-      "kps": 357,
-      "kps_aligned": 119,
+      "kps": 360,
+      "kps_aligned": 120,
       "median_words": 392,
       "proof_gap": 0,
       "verdicts": {
-        "strong": 119
+        "strong": 120
       },
       "weak_example": 0
     },
@@ -342,15 +328,15 @@
   ],
   "corpus": {
     "concepts": 3030,
-    "domains": 26,
+    "domains": 25,
     "knowledge_points": 9090,
     "lessons_mapped": 3030
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 26,
-      "thin": 3004
+      "adequate": 27,
+      "thin": 3003
     },
     "counterexamples": {
       "adequate": 362,
@@ -370,8 +356,8 @@
       "missing": 1495
     },
     "misconceptions": {
-      "adequate": 2178,
-      "thin": 852
+      "adequate": 2179,
+      "thin": 851
     },
     "notation": {
       "adequate": 2909,
@@ -403,15 +389,12 @@
     "Word count is descriptive only and never enters a verdict, except the foundations introduction length.",
     "A human review entry overrides an automated verdict when one is recorded."
   ],
-  "practice_unmapped_domains": [
-    "enrichment"
-  ],
+  "practice_unmapped_domains": [],
   "proof_gaps": [],
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "adequate": 1,
-    "strong": 3029
+    "strong": 3030
   },
   "weak_examples": []
 }

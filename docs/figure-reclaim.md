@@ -8,9 +8,9 @@ it. The measurement belongs to `scripts/audit_lesson_media.py`, which writes
 
 ## 1. What is missing
 
-31 paragraphs across 17 lessons read as a caption whose image was dropped: 0 `certain`, 30 `strong`
-and 1 `likely`. Every one sits
-in `data/lessons/teaching/`. The `certain` tier, the one that opened with an
+0 paragraphs across 0 lessons read as a caption whose image was dropped: 0 `certain`, 0 `strong`
+and 0 likely. The last 29 standalone italic `Solution` labels and two stripped graph captions in
+`data/lessons/teaching/` were resolved on 2026-12-21. The `certain` tier, the one that opened with an
 auto-numbered `Figure 3.2` label, which the PreTeXt conversion emits for a figure and keeps when it
 drops the image, so that it needed no judgement, held 49 rows again, every one of them restored by
 the Precalculus 2e re-ingest of 2026-10-17, and section 3 records that against the batches that had
@@ -1473,14 +1473,14 @@ origin, the restaurant at `(2,3)` and the pet shop at `(-2,-4)`. The savings gra
 `500 + 150m` with the target at 1700 for the two word-problem lessons, the two twelve-square
 rectangles show `3 · 4 = 4 · 3`, and the standard-form line gains its slope triangles. The
 false-positive `*Solution*` in the points-and-lines lesson becomes bold text. The likely tier
-empties, 8 to 0, and the orphan total falls from 38 to 30; the 30 strong rows are all the
+empties, 8 to 0, and the orphan total falls from 38 to 30; the remaining rows are all the
 same `Solution` false positive.
 
 **The rainbow photograph, 2026-12-02.** The last `certain` row, §6.1's Figure 1, landed in
 `trig.graph.period` as `fig-1-rainbow.png` under `public/diagrams/precalculus/period/`, fetched from
 the OpenStax CDN and credited to "wonderferret"/Flickr under the lesson's CC BY-NC-SA 4.0 license.
 The certain tier moves from 1 to 0, the orphan total from 30 to 29, and the remaining 29 rows are
-`Solution` false positives.
+`Solution` false positives. Those 29 rows and two stripped graph captions were resolved on 2026-12-21.
 
 ## 8. Order of work
 

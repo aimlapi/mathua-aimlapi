@@ -2,7 +2,7 @@
 
 Status: draft, 2026-11-14.
 
-The product is ready to show. The catalogue holds 3,030 concepts across 25 domains and 30 courses. Every concept has a lesson and three knowledge points. The hosted site at mathua.com runs on a Cloudflare Worker with a guarded Fly API origin.
+The product is ready to show. The catalogue holds 3,030 concepts across 25 domains and 31 courses. Every concept has a lesson and three knowledge points. The hosted site at mathua.com runs on a Cloudflare Worker with a guarded Fly API origin.
 
 The goal of this plan is not a single spike of traffic. It is a repeatable path from "someone sees Mathua" to "someone learns with Mathua and tells another person".
 

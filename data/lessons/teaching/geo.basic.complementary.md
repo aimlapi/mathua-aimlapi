@@ -23,7 +23,7 @@ Complementary angles need not touch; supplementary angles that share a side form
 
 Find the complement and the supplement of a $35^\circ$ angle.
 
-*Solution*
+**Solution**
 
 Complement: $90^\circ - 35^\circ = 55^\circ$.
 
@@ -33,7 +33,7 @@ Supplement: $180^\circ - 35^\circ = 145^\circ$.
 
 Two angles are complementary. One measures $2x$ and the other measures $3x$. Find both angles.
 
-*Solution*
+**Solution**
 
 The measures must add to $90^\circ$:
 

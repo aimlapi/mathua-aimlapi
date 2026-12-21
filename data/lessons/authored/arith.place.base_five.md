@@ -63,6 +63,14 @@ A base-ten number is a sum of digits times powers of ten. A base-five number is 
 | 30       | 110₅     | 1 × 25 + 1 × 5 + 0 = 30    |
 | 64       | 224₅     | 2 × 25 + 2 × 5 + 4 = 64    |
 
+## Common mistake
+
+The most common error is writing a base-five numeral with a digit of 5 or larger. For example, 47 is not 52₅ and not 142 with a carried 5: place-value digits must stay in 0 through 4, and five ones must be regrouped as one five. Another common mistake is reading 10₅ as decimal ten, when it means one five and zero ones, so 10₅ = 5. A third is reversing the remainders when converting from base ten; 47 gives remainders 2, 4, 1 from top to bottom, so the numeral is 142₅, not 241₅. Checking the expansion back to base ten catches all three errors.
+
+## See also
+
+The same regrouping rule applies in base ten, where ten ones make one ten. Base-five place value is the model for binary and other positional bases, where the digits run from 0 through one less than the base.
+
 ---
 
 Practice should be answered without a calculator first. Write the place-value expansion, substitute the published values and state the integer result. Then check by converting in the other direction before moving to the next question.

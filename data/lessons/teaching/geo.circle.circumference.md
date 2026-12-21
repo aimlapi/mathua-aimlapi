@@ -21,7 +21,7 @@ For estimating, use $\pi \approx 3.14$ or the fraction $\pi \approx \frac{22}{7}
 
 A circle has diameter 10 inches. Find its circumference exactly, then to the nearest hundredth.
 
-*Solution*
+**Solution**
 
 Exact: $C = \pi d = 10\pi$ inches.
 
@@ -33,7 +33,7 @@ Using $\pi \approx 3.14159$:
 
 Find the circumference of a circle with radius 7 cm.
 
-*Solution*
+**Solution**
 
 \[C = 2\pi r = 2\pi(7) = 14\pi \approx 43.98\text{ cm}\]
 

@@ -112,8 +112,6 @@ Note we chose $x=5$ because it would end up with an integer for $y$. So another 
 
 Now with the $x$- and $y$-intercepts known along with an additional point, we may plot these points and draw the line that runs through them.
 
-*A graph of $3x+5y=60$*
-
 ## Graphing Functions by Plotting Points
 
 Any function, linear or not, can be graphed by building a table of $x$- and $y$-values and plotting points. Let's look at a few more examples.

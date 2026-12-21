@@ -5,8 +5,8 @@ a report, because the remaining decisions are per instance.
 
 ## A. Orphan caption candidates
 
-31 paragraphs across 17 lessons look like a figure caption whose image
-was dropped while its text was kept: **0 certain**, **30 strong**, **1 likely**.
+0 paragraphs across 0 lessons look like a figure caption whose image
+was dropped while its text was kept: no candidates.
 
 `certain` opens with an auto-numbered `Figure 3.2` / `Table 1.4` label, which PreTeXt
 generates for a figure or table and which survives ingestion, no judgement needed.
@@ -21,162 +21,31 @@ so the tiers below do not treat it as evidence either way.
 
 | lesson | line | confidence | text | why |
 | --- | --- | --- | --- | --- |
-| `teaching/alg.func.evaluate.md` | 11 | likely | *Values of $\sqrt{x}$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.func.evaluate.md` | 33 | likely | *Values of $\operatorname{sqrt}(x)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.func.evaluate.md` | 195 | likely | *Unemployment in the United States* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.func.notation.md` | 11 | likely | *Values of $\sqrt{x}$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.func.notation.md` | 33 | likely | *Values of $\operatorname{sqrt}(x)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.func.notation.md` | 195 | likely | *Unemployment in the United States* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.compound.md` | 7 | likely | *Possible SAT Scores* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 42 | likely | *$y=\abs{\frac{2}{3}x+1}$ and $y=3$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 62 | likely | *$y=\abs{\frac{1}{3}x+2}$ and $y=3$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 75 | likely | *Points of intersection for $y=42(x-2)^2-60$ and $y=21x-39$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 81 | likely | *Where $42(x-2)^2-60\ge21x-39$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 86 | likely | *Where $42(x-2)^2-60\lt21x-39$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.ineq.two_var.md` | 121 | likely | *$y=f(x)$ and $y=1.1$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.parallel_perp.md` | 91 | likely | *Summary of Horizontal and Vertical Line Equations* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.parallel_perp.md` | 101 | likely | *Two Trees' Growth Chart* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.parallel_perp.md` | 117 | likely | *The relationship between slopes of perpendicular lines* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.slope.md` | 53 | strong | *Yara's savings* | duplicated 3x in this lesson |
-| `teaching/alg.linear.slope.md` | 61 | strong | *Yara's savings* | duplicated 3x in this lesson |
-| `teaching/alg.linear.slope.md` | 77 | likely | *Amount of gas in Kiran's gas tank* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.slope.md` | 81 | likely | *A Good Slope Triangle* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.slope.md` | 103 | likely | *A three-way foot race* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.slope.md` | 107 | likely | *Find the Slope of Each Line* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.slope.md` | 157 | likely | *Height of a Tree* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.linear.standard_form.md` | 109 | strong | *Intercepts of $2x-3y=-6$* | duplicated 2x in this lesson |
-| `teaching/alg.linear.standard_form.md` | 129 | strong | *Intercepts of $2x-3y=-6$* | duplicated 2x in this lesson |
-| `teaching/alg.linear.standard_form.md` | 208 | likely | *Graphing $2x-3y=0 $ with Slope Triangles* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 53 | likely | *A Generic Rectangle Modeling $2x(3x+4)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 101 | likely | *Using  Method to multiply $(x+2)(x+3)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 107 | likely | *Setting up Generic Rectangles to Multiply $(x+2)(x+3)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 111 | likely | *Using Generic Rectangles to Multiply $(x+2)(x+3)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 147 | likely | *Setting up Generic Rectangles to Multiply $(2x-3y)(4x-5y)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 151 | likely | *Using Generic Rectangles to Multiply $(2x-3y)(4x-5y)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.poly.mult_mono.md` | 215 | likely | *Multiply Each Term by Each Term* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.seq.sum_arith.md` | 11 | likely | *Values of $\sqrt{x}$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.seq.sum_arith.md` | 33 | likely | *Values of $\operatorname{sqrt}(x)$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.seq.sum_arith.md` | 195 | likely | *Unemployment in the United States* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/alg.systems.word.md` | 45 | likely | *Amount in Savings Account* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/arith.sci_notation.ops.md` | 26 | likely | *Whole Number Powers of 10* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/arith.sci_notation.ops.md` | 84 | likely | *Negative Integer Powers of 10* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/arith.sqrt.perfect.md` | 15 | likely | *$\abs{2}$ and $\abs{-2}$* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/geo.basic.angle_measure.md` | 30 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.angle_measure.md` | 38 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.angles.md` | 38 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.complementary.md` | 26 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.complementary.md` | 36 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.points_lines.md` | 30 | likely | *Solution* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/geo.basic.vertical.md` | 20 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.basic.vertical.md` | 49 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.area.md` | 24 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.area.md` | 36 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.circumference.md` | 24 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.circumference.md` | 36 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.parts.md` | 28 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.circle.parts.md` | 38 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.coord.distance.md` | 9 | likely | *Carl's neighborhood* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/geo.coord.midpoint.md` | 9 | likely | *Carl's neighborhood* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/geo.coord.plot.md` | 9 | likely | *Carl's neighborhood* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/geo.quad.area.md` | 28 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.quad.area.md` | 38 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.quad.perimeter.md` | 23 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.quad.perimeter.md` | 33 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.quad.types.md` | 35 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.quad.types.md` | 43 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.solid.surface_area.md` | 28 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.solid.surface_area.md` | 39 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.solid.volume_rect.md` | 32 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.solid.volume_rect.md` | 42 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.angles.md` | 26 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.angles.md` | 38 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.area.md` | 22 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.area.md` | 32 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.types.md` | 34 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/geo.triangle.types.md` | 46 | strong | *Solution* | duplicated 2x in this lesson |
-| `teaching/prealg.eq.one_step_add.md` | 43 | likely | *Add 2 to mystery number to get 6, or subtract 2 from 6 to get mystery number* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_add.md` | 59 | likely | *Multiply mystery number by 2 to get 6, or divide 6 by 2 to get mystery number* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_add.md` | 75 | likely | *Balance scale representing $x+2=6$, and the solution after taking away 2 from each side* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_add.md` | 91 | likely | *Balance scale representing $2x=6$, and the solution after taking away half from each side* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_mult.md` | 43 | likely | *Add 2 to mystery number to get 6, or subtract 2 from 6 to get mystery number* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_mult.md` | 59 | likely | *Multiply mystery number by 2 to get 6, or divide 6 by 2 to get mystery number* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_mult.md` | 75 | likely | *Balance scale representing $x+2=6$, and the solution after taking away 2 from each side* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.one_step_mult.md` | 91 | likely | *Balance scale representing $2x=6$, and the solution after taking away half from each side* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.eq.word.md` | 45 | likely | *Amount in Savings Account* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.expr.distribute.md` | 69 | likely | *Horizontal and Vertical Rectangles* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/prealg.ineq.one_step.md` | 57 | likely | *When two numbers are multiplied by a negative number, their relationship changes* | teaching corpus: standalone emphasis is the dropped-figure shape |
-| `teaching/trig.period.md` | 12 | certain | *Figure 1 Light can be separated into colors because of its wavelike properties. (credit: "won...* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 31 | certain | *Figure 2 The sine function* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 35 | certain | *Figure 3 Plotting values of the sine function* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 48 | certain | *Figure 4 The cosine function* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 54 | certain | *Figure 5* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 58 | certain | *Figure 6 Odd symmetry of the sine function* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 62 | certain | *Figure 7 Even symmetry of the cosine function* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 91 | certain | *Figure 8* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 144 | certain | *Figure 9* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 176 | certain | *Figure 10* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 196 | certain | *Figure 11* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 200 | certain | *Figure 12* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 204 | certain | *Figure 13* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 287 | certain | *Figure 14* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 299 | certain | *Figure 15* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 330 | certain | *Figure 16* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 338 | certain | *Figure 17* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 373 | certain | *Figure 18* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 428 | certain | *Figure 19* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 472 | certain | *Figure 20 A horizontally compressed, vertically stretched, and horizontally shifted sinusoid* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 502 | certain | *Figure 21* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 518 | certain | *Figure 22* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 534 | certain | *Figure 23* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 540 | certain | *Figure 24* | auto-numbered figure/table label |
-| `teaching/trig.period.md` | 556 | certain | *Figure 25* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 21 | certain | *Figure 1* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 25 | certain | *Figure 2* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 36 | certain | *Figure 3 Angle theta, shown as $\angle\theta$* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 40 | certain | *Figure 4* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 46 | certain | *Figure 5* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 52 | certain | *Figure 6* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 56 | certain | *Figure 7 Quadrantal angles are angles in standard position whose terminal side lies along an ...* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 92 | certain | *Figure 8* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 107 | certain | *Figure 9* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 119 | certain | *Figure 10* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 136 | certain | *Figure 11 The angle $t$ sweeps out a measure of one radian. Note that the length of the inter...* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 153 | certain | *Figure 12 (a) In an angle of 1 radian, the arc length $s$ equals the radius $r.$ (b) An angle...* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 157 | certain | *Figure 13 A 45° angle contains one-eighth of the circumference of a circle, regardless of the...* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 200 | certain | *Figure 14 Commonly encountered angles measured in degrees* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 204 | certain | *Figure 15 Commonly encountered angles measured in radians* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 353 | certain | *Figure 16 An angle of 140° and an angle of –220° are coterminal angles.* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 359 | certain | *Figure 17* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 387 | certain | *Figure 18* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 419 | certain | *Figure 19* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 465 | certain | *Figure 20* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 483 | certain | *Figure 21* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 555 | certain | *Figure 22 The area of the sector equals half the square of the radius times the central angle...* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 570 | certain | *Figure 23 The sprinkler sprays 20 ft within an arc of 30°.* | auto-numbered figure/table label |
-| `teaching/trig.radians.md` | 672 | certain | *Figure 24* | auto-numbered figure/table label |
 
 ## B. Prose that promises a figure
 
-32 sentences refer to a figure that is not in the body.
+34 sentences refer to a figure that is not in the body.
 
 | lesson | line | phrase | context |
 | --- | --- | --- | --- |
-| `algebrica/functions/exponential-function.md` | 164 | The table below | 34.The table below illustrates this hierarchy for $a = 2.$ |
-| `algebrica/functions/functions.md` | 56 | The figure shows | The figure shows that the curve on the left (a [parabola](<../parabola/>)) is a function, since each \( x\ \) corresponds to exactly one \( y \), whereas the curve on the right is not, since for \( x_ |
-| `algebrica/probability-and-statistics/chi-square-distribution.md` | 77 | the figure illustrates | The shaded region in the figure illustrates precisely this idea: the dark area corresponds to the probability \(\alpha\), and the boundary between the shaded and unshaded regions marks the critical va |
-| `algebrica/sequences/convergent-and-divergent-sequences.md` | 111 | As shown in the graph | As shown in the graph, when \( q = 2 \), the values of the geometric sequence \( a_n = q^n \) grow [exponentially](<../exponential-function>). As \( n \) increases, each term doubles the previous one, |
-| `algebrica/series/integral-test-for-series-convergence.md` | 21 | The graph illustrates | The graph illustrates the connection between a series and an improper integral as stated by the Integral Test. |
+| `algebrica/functions/exponential-function.md` | 162 | The table below | 34.The table below illustrates this hierarchy for $a = 2.$ |
+| `algebrica/functions/functions.md` | 54 | The figure shows | The figure shows that the curve on the left (a [parabola](<../parabola/>)) is a function, since each \( x\ \) corresponds to exactly one \( y \), whereas the curve on the right is not, since for \( x_ |
+| `algebrica/probability-and-statistics/chi-square-distribution.md` | 75 | the figure illustrates | The shaded region in the figure illustrates precisely this idea: the dark area corresponds to the probability \(\alpha\), and the boundary between the shaded and unshaded regions marks the critical va |
+| `algebrica/sequences/convergent-and-divergent-sequences.md` | 109 | As shown in the graph | As shown in the graph, when \( q = 2 \), the values of the geometric sequence \( a_n = q^n \) grow [exponentially](<../exponential-function>). As \( n \) increases, each term doubles the previous one, |
+| `algebrica/series/integral-test-for-series-convergence.md` | 19 | The graph illustrates | The graph illustrates the connection between a series and an improper integral as stated by the Integral Test. |
 | `teaching/arith.factor.lcm.md` | 77 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168466026521" data-label="" data-summary="The figure shows multiple factor trees with the number 48 at the top. In the first tree two branches are sp |
 | `teaching/arith.factor.lcm.md` | 126 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168467446629" data-label="" data-summary="The figure shows two factor trees with the number 84 at the top. In the first tree two branches are splitti |
-| `teaching/calc.integral.power_rule.md` | 80 | The graph shows | *Figure 5.32 The graph shows speed versus time for the given motion of a car.* |
-| `teaching/calc.integral.power_rule.md` | 133 | The graph shows | *Figure 5.33 The graph shows velocity versus time for a particle moving with a linear velocity function.* |
-| `teaching/calc.integral.power_rule.md` | 332 | The graph shows | *Figure 5.36 The graph shows areas between a curve and the *x*-axis for an odd function.* |
-| `teaching/calc.limit.numeric.md` | 523 | The graph shows | *Figure 2.21 The graph shows $f(x).$* |
+| `teaching/arith.sci_notation.ops.md` | 88 | the table above | Scientific notation can also be useful when working with numbers smaller than 1. As the table above shows, we can represent thousands, millions, billions, trillions, etc., with positive integer expone |
+| `teaching/calc.deriv.convex_jensen.md` | 59 | the graph below | the graph below its chords, which is the inequality. |
+| `teaching/calc.integral.power_rule.md` | 78 | The graph shows | *Figure 5.32 The graph shows speed versus time for the given motion of a car.* |
+| `teaching/calc.integral.power_rule.md` | 131 | The graph shows | *Figure 5.33 The graph shows velocity versus time for a particle moving with a linear velocity function.* |
+| `teaching/calc.integral.power_rule.md` | 330 | The graph shows | *Figure 5.36 The graph shows areas between a curve and the *x*-axis for an odd function.* |
+| `teaching/calc.limit.numeric.md` | 521 | The graph shows | *Figure 2.21 The graph shows $f(x).$* |
 | `teaching/frac.basics.concept.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/frac.basics.equivalent.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/frac.basics.number_line.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/frac.basics.parts.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
-| `teaching/frac.ops.benchmark.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
+| `teaching/frac.ops.benchmark.md` | 206 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/frac.ops.compare.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/frac.ops.simplify.md` | 203 | The figure shows | Each circle is divided into three pieces, so each piece is $\frac{1}{3}$ of the circle. There are four pieces shaded, so there are four thirds or $\frac{4}{3}.$ The figure shows that we also have one  |
 | `teaching/ode.bifurcation.md` | 3 | The picture above | **Bifurcation:** a qualitative change in the phase portrait as a parameter $\mu$ crosses a critical value, the number or stability of equilibria changes. The picture above the threshold is not a conti |
@@ -190,14 +59,14 @@ so the tiers below do not treat it as evidence either way.
 | `teaching/pct.ops.tax_tip.md` | 197 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168468542255" data-label="" data-summary="The figure shows the steps to solving the problem. It shows nine steps. Identify what are asked to find: Wh |
 | `teaching/ratio.ops.proportion.md` | 96 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168468703669" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 4 is to 9 as 12 is to 28. The cr |
 | `teaching/ratio.ops.proportion.md` | 120 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168469699712" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 17.5 is to 37.5 as 7 is to 15. T |
-| `teaching/ratio.ops.scale.md` | 96 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168468703669" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 4 is to 9 as 12 is to 28. The cr |
-| `teaching/ratio.ops.scale.md` | 120 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168469699712" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 17.5 is to 37.5 as 7 is to 15. T |
-| `teaching/trig.radians.md` | 664 | The image below | Water wheels have been used for thousands of years to transfer the power of flowing water to other devices. The image below depicts the design of the the 3rd century Roman water wheel in Hierapolis, a |
+| `teaching/ratio.ops.scale.md` | 94 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168468703669" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 4 is to 9 as 12 is to 28. The cr |
+| `teaching/ratio.ops.scale.md` | 118 | The figure shows | <table class="unnumbered unstyled" data-id="eip-id1168469699712" data-label="" data-summary="The figure shows the steps to finding the cross products of the proportion 17.5 is to 37.5 as 7 is to 15. T |
+| `authored/ml.causal.dag.md` | 23 | the graph above | That last rule is the one most often stated backwards. In the graph above, \(T \to K \leftarrow Y\) is blocked while \(K\) is left alone, and adjusting for \(K\) creates association between \(T\) and  |
 
 ## C. Shipped but unreferenced
 
-726 diagrams ship, 406 URLs are referenced by lesson bodies, and
-**300 content diagrams are referenced by nothing** (site chrome
+813 diagrams ship, 484 URLs are referenced by lesson bodies, and
+**309 content diagrams are referenced by nothing** (site chrome
 with dark/light variants is excluded, components reference those).
 
 These already exist and are already served, so a teaching figure that is missing today
@@ -208,6 +77,10 @@ figure already on disk could be dropped in without authoring anything.
 
 | lesson | references a figure | exact stem match | topic-word match |
 | --- | --- | --- | --- |
+| `algebrica/functions/uniform-continuity.md` | no | `uniform-continuity-1.png`, `uniform-continuity-1.svg` | ,  |
+| `algebrica/integrals/riemann-integrability-criteria.md` | no | `riemann-integrability-criteria-1.svg`, `riemann-integrability-criteria-2.svg`, `riemann-integrability-criteria-3.svg`, `riemann-integrability-criteria-4.svg` | ,  |
+| `algebrica/sequences/cauchy-sequence.md` | no | `cauchy-sequence-1.png`, `cauchy-sequence-1.svg` | ,  |
+| `algebrica/sets-and-numbers/supremum-and-infimum.md` | no | `supremum-and-infimum-1.svg`, `supremum-and-infimum-2.svg` | ,  |
 | `algebrica/complex-numbers/complex-logarithm.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `algebrica/complex-numbers/de-moivre-theorem.md` | no | ,  | `darboux-theorem-1.svg`, `fermat-theorem-1.svg`, `fermat-theorem-2.svg`, `fermat-theorem-3.svg`, `fundamental-theorem-of-calculus-2.svg`, `intermediate-value-theorem-1.svg`, `intermediate-value-theorem-2.svg`, `lagrange-theorem-1.svg` |
 | `algebrica/complex-numbers/fundamental-inequalities-for-complex-numbers.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg`, `fundamental-theorem-of-calculus-2.svg`, `geometric-interpretation-quadratic-inequalities-1.svg` |
@@ -281,13 +154,19 @@ figure already on disk could be dropped in without authoring anything.
 | `authored/alg.systems.cramer.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `authored/alg.systems.graphing.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `authored/alg.systems.matrix_inverse.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
+| `authored/arith.factor.divisor_count.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `authored/arith.factor.gcf_lcm_word.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `authored/arith.factor.square_numbers.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `authored/arith.factor.triangular_numbers.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `authored/arith.mult.area_model.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
 | `authored/arith.mult.lattice.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
 | `authored/arith.mult.partial_products.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
-| `authored/arith.place.base_five.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
+| `authored/arith.mult.powers_ten.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/arith.mult.three_by_three.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/arith.mult.three_by_two.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/arith.order_ops.brackets.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
+| `authored/arith.order_ops.exponents.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
+| `authored/arith.order_ops.negatives.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/arith.place.binary.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
 | `authored/arith.place.expanded.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
 | `authored/arith.place.powers_ten.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
@@ -295,46 +174,70 @@ figure already on disk could be dropped in without authoring anything.
 | `authored/arith.place.tally.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
 | `authored/arith.sqrt.cube.md` | no | ,  | `sqrt-perfect.svg`, `sqrt-simplify.svg` |
 | `authored/arith.sqrt.estimate.md` | no | ,  | `sqrt-perfect.svg`, `sqrt-simplify.svg` |
+| `authored/arith.word.comparison.md` | no | ,  | `add-word.svg`, `div-word.svg`, `mult-word.svg`, `sub-word.svg` |
 | `authored/arith.word.multi_step.md` | no | ,  | `add-word.svg`, `div-word.svg`, `mult-word.svg`, `sub-word.svg` |
+| `authored/arith.word.unit_rate.md` | no | ,  | `add-word.svg`, `div-word.svg`, `mult-word.svg`, `sub-word.svg` |
 | `authored/calc.integral.absolute_value.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.accumulation.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.applied.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.average_value.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.beta_gamma.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.centroid_curve.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.cross_section_volume.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.cross_sections.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.elliptic.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.floor.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.fresnel.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.gauss_legendre.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.holder.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.jensen.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.leibniz.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.mass_density.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.monte_carlo.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.motion.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.parametric_area.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.parametric_length.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.periodic.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.piecewise.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.pumping.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.radial_mass.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.romberg.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.simpson_38.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.stieltjes.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.substitution_value.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.total_distance.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.integral.unbounded.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.integral.wallis.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.polar.area.md` | no | ,  | `polar-coordinates-1.svg`, `polar-coordinates-2.svg` |
 | `authored/calc.polar.slope.md` | no | ,  | `polar-coordinates-1.svg`, `polar-coordinates-2.svg` |
 | `authored/calc.series.abel.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.abel_summation.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.abel_theorem.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.arithmetico_geometric.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.asymptotic.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.bernoulli.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.bertrand.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.borel.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.cauchy_condensation.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.cesaro.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.dirichlet_series.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.double.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.eta.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.euler_maclaurin.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.euler_transform.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.gauss.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.generating.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.grouping.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.kummer.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.lagrange_inversion.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.lambert.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.power_differentiation.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.power_integration.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.power_uniqueness.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.raabe.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.ratio.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.riemann_zeta.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `authored/calc.series.stirling.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.taubian.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/calc.series.uniform_convergence.md` | no | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `authored/complex.adv.analytic_continuation.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
@@ -371,23 +274,93 @@ figure already on disk could be dropped in without authoring anything.
 | `authored/complex.basics.parts.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `authored/complex.basics.powers.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `authored/complex.basics.reciprocal.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.associates.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.division.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.eisenstein.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.gcd.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.norm.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.primes.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.pythagorean.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.theta.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.two_squares.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.gauss.units.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.area.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.centroid.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.circle.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.lattice.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.perpendicular.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.ptolemy.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.reflection.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.rotation.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.spiral.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.geom.triangle.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.branch_cut.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.higher_pole.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.jordan.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.order.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.partial_fractions.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.pole_count.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.residue_sum.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.simple_pole.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.winding.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.meth.zero_count.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.chebyshev.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.conjugate_pairs.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.cyclotomic.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.discriminant.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.fta.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.multiplicity.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.resultant.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.unity_sum.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.vieta_product.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.poly.vieta_sum.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.airy.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.bessel.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.beta.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.erf.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.gamma_half.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.hypergeometric.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.polygamma.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.polylog.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.theta.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
+| `authored/complex.spec.zeta_even.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `authored/complex.topology.domain.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `authored/complex.topology.open_sets.md` | no | ,  | `complex-number-operations-1.svg`, `complex-numbers-1.svg`, `complex-numbers-2.svg`, `complex-numbers-3.svg`, `complex-numbers-exponential-form-1.svg`, `complex-numbers-trigonometric-form-1.svg` |
 | `authored/discrete.sequences.growth_rates.md` | no | ,  | `convergent-and-divergent-sequences-1.svg`, `convergent-and-divergent-sequences-2.svg`, `convergent-and-divergent-sequences-3.svg`, `sequences-of-functions-1.svg` |
 | `authored/discrete.sequences.linear_recurrence.md` | no | ,  | `convergent-and-divergent-sequences-1.svg`, `convergent-and-divergent-sequences-2.svg`, `convergent-and-divergent-sequences-3.svg`, `sequences-of-functions-1.svg` |
+| `authored/frac.concept.equal_parts.md` | no | ,  | `div-concept.svg`, `exp-concept.svg`, `mult-concept.svg` |
+| `authored/frac.concept.proper_improper.md` | no | ,  | `div-concept.svg`, `exp-concept.svg`, `mult-concept.svg` |
+| `authored/frac.concept.unit_meaning.md` | no | ,  | `div-concept.svg`, `exp-concept.svg`, `mult-concept.svg` |
+| `authored/frac.concept.zero_denominator.md` | no | ,  | `div-concept.svg`, `exp-concept.svg`, `mult-concept.svg` |
 | `authored/frac.mult.area_model.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
 | `authored/frac.mult.cancel.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.decimal.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.estimate_product.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.mixed_improper.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.predict.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.scaling.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.three.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.unit.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `authored/frac.mult.whole_cancel.md` | no | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
 | `authored/frac.order.half.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/frac.order.three.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/frac.word.remaining_two_step.md` | no | ,  | `add-word.svg`, `div-word.svg`, `mult-word.svg`, `sub-word.svg` |
+| `authored/geo.circle.arc_sector.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.chord.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.common_tangents.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.cyclic_quad.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.euler_line.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.inscribed_angle.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.inversion.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.nine_point.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.orthogonal.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.power_point.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.radical_axis.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.sagitta.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.segment_area.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.tangent_chord.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.circle.tangent_length.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
+| `authored/geo.circle.thales.md` | no | ,  | `unit-circle-1.svg`, `unit-circle-2.svg`, `unit-circle-3.svg`, `unit-circle-4.svg` |
 | `authored/geo.triangle.altitude.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 | `authored/geo.triangle.apollonius.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 | `authored/geo.triangle.cevian.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
@@ -412,14 +385,19 @@ figure already on disk could be dropped in without authoring anything.
 | `authored/ode.first_order.homogeneous_substitution.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/ode.first_order.riccati.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/ode.integral.fredholm.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/ode.integral.resolvent.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/ode.second_order.bessel.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/ode.second_order.frobenius.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/ode.second_order.legendre.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
+| `authored/ode.systems.coupled.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
+| `authored/prealg.measure.area_units.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/prealg.measure.capacity.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/prealg.measure.convert.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/prealg.measure.metric.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/prealg.measure.precision.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/prealg.measure.temperature.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/prealg.measure.time.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/prealg.measure.weight.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/precalc.parametric.cycloid.md` | no | ,  | `vector-and-parametric-equations-of-a-line-1.svg` |
 | `authored/precalc.polar.intersection.md` | no | ,  | `polar-coordinates-1.svg`, `polar-coordinates-2.svg` |
 | `authored/precalc.polar.symmetry.md` | no | ,  | `polar-coordinates-1.svg`, `polar-coordinates-2.svg` |
@@ -427,34 +405,44 @@ figure already on disk could be dropped in without authoring anything.
 | `authored/precalc.vector.direction_cosines.md` | no | ,  | `vector-and-parametric-equations-of-a-line-1.svg`, `vector-spaces-1.svg` |
 | `authored/precalc.vector.orthogonal_decomposition.md` | no | ,  | `vector-and-parametric-equations-of-a-line-1.svg`, `vector-spaces-1.svg` |
 | `authored/precalc.vector.work.md` | no | ,  | `vector-and-parametric-equations-of-a-line-1.svg`, `vector-spaces-1.svg` |
+| `authored/ra.measure.caratheodory.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.convergence_in_measure.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.dominated_convergence.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.egorov.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.fatou.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.fubini_tonelli.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.lebesgue.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.lebesgue_integral.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.lusin.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.measurable_functions.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.measurable_sets.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.monotone_convergence.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.outer.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.product.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.radon_nikodym.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.measure.signed.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
 | `authored/ra.measure.simple_integral.md` | no | ,  | `angles-and-angular-measure-1.svg`, `angles-and-angular-measure-2.svg` |
+| `authored/ra.order.cardinal.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
+| `authored/ra.order.dedekind.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
+| `authored/ra.order.well_ordering.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `authored/stat.test.kruskal_wallis.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/stat.test.mann_whitney.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/stat.test.permutation.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `authored/stat.test.wilcoxon.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
+| `authored/trig.hyperbolic.addition.md` | no | ,  | `hyperbolic-cosine-function-1.svg`, `hyperbolic-cotangent-function-1.svg`, `hyperbolic-sine-and-cosine-1.svg`, `hyperbolic-sine-and-cosine-2.svg`, `hyperbolic-sine-and-cosine-3.svg`, `hyperbolic-sine-and-cosine-4.svg`, `hyperbolic-sine-and-cosine-5.svg`, `hyperbolic-sine-function-1.svg` |
+| `authored/trig.hyperbolic.catenary.md` | no | ,  | `hyperbolic-cosine-function-1.svg`, `hyperbolic-cotangent-function-1.svg`, `hyperbolic-sine-and-cosine-1.svg`, `hyperbolic-sine-and-cosine-2.svg`, `hyperbolic-sine-and-cosine-3.svg`, `hyperbolic-sine-and-cosine-4.svg`, `hyperbolic-sine-and-cosine-5.svg`, `hyperbolic-sine-function-1.svg` |
+| `authored/trig.hyperbolic.gudermannian.md` | no | ,  | `hyperbolic-cosine-function-1.svg`, `hyperbolic-cotangent-function-1.svg`, `hyperbolic-sine-and-cosine-1.svg`, `hyperbolic-sine-and-cosine-2.svg`, `hyperbolic-sine-and-cosine-3.svg`, `hyperbolic-sine-and-cosine-4.svg`, `hyperbolic-sine-and-cosine-5.svg`, `hyperbolic-sine-function-1.svg` |
+| `authored/trig.hyperbolic.integral.md` | no | ,  | `hyperbolic-cosine-function-1.svg`, `hyperbolic-cotangent-function-1.svg`, `hyperbolic-sine-and-cosine-1.svg`, `hyperbolic-sine-and-cosine-2.svg`, `hyperbolic-sine-and-cosine-3.svg`, `hyperbolic-sine-and-cosine-4.svg`, `hyperbolic-sine-and-cosine-5.svg`, `hyperbolic-sine-function-1.svg` |
 | `teaching/alg.eq.linear.word.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.factor.diff_squares.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/alg.factor.gcf.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/alg.linear.graph.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.linear.horizontal_vertical.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
-| `teaching/alg.linear.parallel_perp.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.linear.point_slope.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
-| `teaching/alg.linear.slope.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
-| `teaching/alg.linear.standard_form.md` | no | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.systems.matrices.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.systems.nonlinear.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.systems.substitution.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/alg.systems.three_var.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
-| `teaching/alg.systems.word.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/arith.factor.divisibility.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/arith.factor.even_odd.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/arith.factor.gcf.md` | no | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
@@ -466,7 +454,6 @@ figure already on disk could be dropped in without authoring anything.
 | `teaching/arith.order_ops.nested.md` | no | ,  | `order-basic.svg`, `order-full.svg`, `order-nested.svg` |
 | `teaching/arith.place.millions.md` | no | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
 | `teaching/arith.sci_notation.ops.md` | no | ,  | `big-o-notation-1.svg` |
-| `teaching/arith.sqrt.perfect.md` | no | ,  | `sqrt-perfect.svg`, `sqrt-simplify.svg` |
 | `teaching/calc.integral.beta.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `teaching/calc.integral.consumer_surplus.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
 | `teaching/calc.integral.double_polar.md` | no | ,  | `integral-test-for-series-convergence-1.svg` |
@@ -546,7 +533,6 @@ figure already on disk could be dropped in without authoring anything.
 | `teaching/geo.triangle.perpendicular_bisector.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 | `teaching/geo.triangle.pythagorean_converse.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 | `teaching/geo.triangle.special_right_45.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
-| `teaching/geo.triangle.types.md` | no | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 | `teaching/linalg.quadratic.definite.md` | no | ,  | `geometric-interpretation-quadratic-equations-1.svg`, `geometric-interpretation-quadratic-equations-2.svg`, `geometric-interpretation-quadratic-equations-3.svg`, `geometric-interpretation-quadratic-inequalities-1.svg`, `geometric-interpretation-quadratic-inequalities-2.svg`, `quadratic-inequalities-1.svg`, `quadratic-inequalities-2.svg`, `quadratic-inequalities-4.svg` |
 | `teaching/linalg.systems.homogeneous.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/linalg.systems.matrix.md` | no | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
@@ -635,7 +621,6 @@ figure already on disk could be dropped in without authoring anything.
 | `algebrica/functions/sigmoid-function.md` | yes | `sigmoid-function-1.svg`, `sigmoid-function-2.svg` | ,  |
 | `algebrica/functions/sign-function.md` | yes | `sign-function-1.svg`, `sign-function-2.svg` | ,  |
 | `algebrica/functions/tangent-function.md` | yes | `tangent-function.png` | ,  |
-| `algebrica/functions/uniform-continuity.md` | yes | `uniform-continuity-1.svg` | ,  |
 | `algebrica/inequalities/irrational-inequalities.md` | yes | `irrational-inequalities-1.svg` | ,  |
 | `algebrica/inequalities/quadratic-inequalities.md` | yes | `quadratic-inequalities-1.svg`, `quadratic-inequalities-2.svg`, `quadratic-inequalities-4.svg`, `quadratic-inequalities-5.svg` | ,  |
 | `algebrica/inequalities/sign-analysis-in-inequalities.md` | yes | `sign-analysis-in-inequalities-1.svg` | ,  |
@@ -664,7 +649,6 @@ figure already on disk could be dropped in without authoring anything.
 | `algebrica/probability-and-statistics/student-t-distribution.md` | yes | `student-t-distribution-1.svg` | ,  |
 | `algebrica/probability-and-statistics/uniform-distribution.md` | yes | `uniform-distribution-1.svg` | ,  |
 | `algebrica/sequences/arithmetic-sequence.md` | yes | `arithmetic-sequence-1.svg` | ,  |
-| `algebrica/sequences/cauchy-sequence.md` | yes | `cauchy-sequence-1.svg` | ,  |
 | `algebrica/sequences/convergent-and-divergent-sequences.md` | yes | `convergent-and-divergent-sequences-1.svg`, `convergent-and-divergent-sequences-2.svg`, `convergent-and-divergent-sequences-3.svg` | ,  |
 | `algebrica/sequences/geometric-sequence.md` | yes | `geometric-sequence-1.svg`, `geometric-sequence-2.svg`, `geometric-sequence-3.svg` | ,  |
 | `algebrica/sequences/sequences-of-functions.md` | yes | `sequences-of-functions-1.svg` | ,  |
@@ -691,7 +675,7 @@ figure already on disk could be dropped in without authoring anything.
 | `algebrica/vectors-and-matrices/vectors.md` | yes | `vectors-1.svg`, `vectors-2.svg`, `vectors-3.svg`, `vectors-4.svg`, `vectors-5.svg`, `vectors-6.svg` | ,  |
 | `algebrica/complex-numbers/roots-of-unity.md` | yes | ,  | `roots-of-a-polynomial-1.svg`, `roots-of-a-polynomial-2.svg`, `roots-of-a-polynomial-3.svg` |
 | `algebrica/derivatives/partial-derivatives.md` | yes | ,  | `derivatives-1.svg` |
-| `algebrica/differential-calculus-theorems/cauchy-theorem.md` | yes | ,  | `cauchy-sequence-1.svg`, `darboux-theorem-1.svg`, `fermat-theorem-1.svg`, `fermat-theorem-2.svg`, `fermat-theorem-3.svg`, `fundamental-theorem-of-calculus-2.svg`, `intermediate-value-theorem-1.svg`, `intermediate-value-theorem-2.svg` |
+| `algebrica/differential-calculus-theorems/cauchy-theorem.md` | yes | ,  | `cauchy-sequence-1.png`, `cauchy-sequence-1.svg`, `darboux-theorem-1.svg`, `fermat-theorem-1.svg`, `fermat-theorem-2.svg`, `fermat-theorem-3.svg`, `fundamental-theorem-of-calculus-2.svg`, `intermediate-value-theorem-1.svg` |
 | `algebrica/differential-calculus-theorems/rolles-theorem.md` | yes | ,  | `darboux-theorem-1.svg`, `fermat-theorem-1.svg`, `fermat-theorem-2.svg`, `fermat-theorem-3.svg`, `fundamental-theorem-of-calculus-2.svg`, `intermediate-value-theorem-1.svg`, `intermediate-value-theorem-2.svg`, `lagrange-theorem-1.svg` |
 | `algebrica/differential-equations/differential-equations.md` | yes | ,  | `differential-of-a-function-1.svg`, `exponential-equations-1.svg`, `geometric-interpretation-quadratic-equations-1.svg`, `geometric-interpretation-quadratic-equations-2.svg`, `geometric-interpretation-quadratic-equations-3.svg`, `linear-equations-1.svg`, `separable-differential-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
 | `algebrica/equations/geometrical-meaning-quadratic-equations.md` | yes | ,  | `exponential-equations-1.svg`, `geometric-interpretation-quadratic-equations-1.svg`, `geometric-interpretation-quadratic-equations-2.svg`, `geometric-interpretation-quadratic-equations-3.svg`, `geometric-interpretation-quadratic-inequalities-1.svg`, `geometric-interpretation-quadratic-inequalities-2.svg`, `linear-equations-1.svg`, `quadratic-inequalities-1.svg` |
@@ -724,11 +708,16 @@ figure already on disk could be dropped in without authoring anything.
 | `algebrica/limits/little-o-notation.md` | yes | ,  | `big-o-notation-1.svg`, `little-o-1.svg` |
 | `algebrica/polynomials/binomial-theorem.md` | yes | ,  | `darboux-theorem-1.svg`, `fermat-theorem-1.svg`, `fermat-theorem-2.svg`, `fermat-theorem-3.svg`, `fundamental-theorem-of-calculus-2.svg`, `intermediate-value-theorem-1.svg`, `intermediate-value-theorem-2.svg`, `lagrange-theorem-1.svg` |
 | `algebrica/probability-and-statistics/exponential-distribution.md` | yes | ,  | `beta-distribution-1.svg`, `chi-square-distribution-1.svg`, `chi-square-distribution-2.svg`, `complex-numbers-exponential-form-1.svg`, `exponential-equations-1.svg`, `gamma-distribution-1.svg`, `normal-distribution-1.svg`, `student-t-distribution-1.svg` |
-| `algebrica/sequences/euler-number-limit-sequence.md` | yes | ,  | `arithmetic-sequence-1.svg`, `cauchy-sequence-1.svg`, `complex-number-operations-1.svg`, `geometric-sequence-1.svg`, `geometric-sequence-2.svg`, `geometric-sequence-3.svg`, `neg-number-line.svg` |
-| `algebrica/series/cauchy-convergence-criterion-series.md` | yes | ,  | `cauchy-sequence-1.svg`, `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
+| `algebrica/sequences/euler-number-limit-sequence.md` | yes | ,  | `arithmetic-sequence-1.svg`, `cauchy-sequence-1.png`, `cauchy-sequence-1.svg`, `complex-number-operations-1.svg`, `geometric-sequence-1.svg`, `geometric-sequence-2.svg`, `geometric-sequence-3.svg`, `neg-number-line.svg` |
+| `algebrica/series/cauchy-convergence-criterion-series.md` | yes | ,  | `cauchy-sequence-1.png`, `cauchy-sequence-1.svg`, `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg` |
 | `algebrica/series/power-series.md` | yes | ,  | `harmonic-series-1.svg`, `integral-test-for-series-convergence-1.svg`, `exp-power-rule.svg` |
 | `algebrica/trigonometry/pythagorean-identity.md` | yes | ,  | `pythagorean-theorem-1.svg`, `pythagorean-theorem-2.svg`, `pythagorean-theorem-3.svg` |
 | `algebrica/vectors-and-matrices/linear-combinations.md` | yes | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
+| `authored/arith.place.base_five.md` | yes | ,  | `place-hundreds.svg`, `place-tens.svg`, `place-thousands.svg` |
+| `teaching/alg.linear.parallel_perp.md` | yes | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
+| `teaching/alg.linear.slope.md` | yes | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
+| `teaching/alg.linear.standard_form.md` | yes | ,  | `linear-equations-1.svg`, `systems-of-linear-equations-in-two-variables-1.svg` |
+| `teaching/alg.systems.word.md` | yes | ,  | `systems-of-linear-equations-in-two-variables-1.svg` |
 | `teaching/arith.factor.composite.md` | yes | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/arith.factor.find.md` | yes | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
 | `teaching/arith.factor.prime.md` | yes | ,  | `factor-composite.svg`, `factor-find.svg`, `factor-gcf.svg`, `factor-lcm.svg`, `factor-prime-fact.svg`, `factor-prime.svg` |
@@ -745,8 +734,10 @@ figure already on disk could be dropped in without authoring anything.
 | `teaching/arith.round.hundreds.md` | yes | ,  | `round-hundreds.svg`, `round-tens.svg`, `round-thousands.svg` |
 | `teaching/arith.round.tens.md` | yes | ,  | `round-hundreds.svg`, `round-tens.svg`, `round-thousands.svg` |
 | `teaching/arith.round.thousands.md` | yes | ,  | `round-hundreds.svg`, `round-tens.svg`, `round-thousands.svg` |
+| `teaching/arith.sqrt.perfect.md` | yes | ,  | `sqrt-perfect.svg`, `sqrt-simplify.svg` |
 | `teaching/calc.integral.power_rule.md` | yes | ,  | `integral-test-for-series-convergence-1.svg` |
 | `teaching/calc.integral.volume.md` | yes | ,  | `integral-test-for-series-convergence-1.svg` |
 | `teaching/frac.mult.whole.md` | yes | ,  | `mult-2-5-10.svg`, `mult-concept.svg`, `mult-double.svg`, `mult-tables.svg`, `mult-triple.svg`, `mult-word.svg`, `neg-mult-div.svg` |
+| `teaching/geo.triangle.types.md` | yes | ,  | `right-triangle-trigonometry-1.svg`, `right-triangle-trigonometry-2.svg`, `right-triangle-trigonometry-3.svg`, `right-triangle-trigonometry-4.svg`, `right-triangle-trigonometry-5.svg` |
 
 wrote data/lessons/figure-audit.json

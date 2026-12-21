@@ -32,7 +32,7 @@ Opposite sides of a parallelogram are not only parallel but also equal in length
 
 A quadrilateral has four equal sides and no right angles. What is it?
 
-*Solution*
+**Solution**
 
 Four equal sides make it a rhombus. Without right angles it is not a square or a rectangle. Classification: rhombus (which is also a parallelogram).
 
@@ -40,7 +40,7 @@ Four equal sides make it a rhombus. Without right angles it is not a square or a
 
 A quadrilateral has one pair of parallel sides of lengths 9 and 5. Can it be a parallelogram?
 
-*Solution*
+**Solution**
 
 No. A parallelogram needs *both* pairs of opposite sides parallel, which forces opposite sides to be equal in length. Since $9 \neq 5$, this shape is a trapezoid.
 

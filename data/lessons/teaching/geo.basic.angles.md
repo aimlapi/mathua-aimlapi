@@ -25,7 +25,7 @@ An angle that opens all the way to a straight line measures exactly $180^\circ$ 
 
 Classify each angle: $\angle P$ measures $35^\circ$, $\angle Q$ measures $90^\circ$, and $\angle R$ measures $125^\circ$.
 
-*Solution*
+**Solution**
 
 - $\angle P$ is acute because $35^\circ < 90^\circ$.
 - $\angle Q$ is right because it measures exactly $90^\circ$.
@@ -35,7 +35,7 @@ Classify each angle: $\angle P$ measures $35^\circ$, $\angle Q$ measures $90^\ci
 
 Can an angle measuring $200^\circ$ be classified as obtuse?
 
-*Solution*
+**Solution**
 
 No. An obtuse angle must measure less than $180^\circ$. An angle of $200^\circ$ is a reflex angle, which is larger than a straight angle.
 

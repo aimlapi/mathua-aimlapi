@@ -360,8 +360,8 @@ def render(a_rows, b_rows, c):
     counts = {t: sum(1 for r in a_rows if r["confidence"] == t) for t in tiers}
     W(f"{len(a_rows)} paragraphs across "
       f"{len({r['lesson'] for r in a_rows})} lessons look like a figure caption whose image")
-    W(f"was dropped while its text was kept: "
-      + ", ".join(f"**{counts[t]} {t}**" for t in tiers if counts[t]) + ".\n")
+    tier_summary = ", ".join(f"**{counts[t]} {t}**" for t in tiers if counts[t]) or "no candidates"
+    W(f"was dropped while its text was kept: {tier_summary}.\n")
     W("`certain` opens with an auto-numbered `Figure 3.2` / `Table 1.4` label, which PreTeXt")
     W("generates for a figure or table and which survives ingestion, no judgement needed.")
     W("`strong` describes a picture, or is duplicated in its lesson. `likely` is the teaching")
