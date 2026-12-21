@@ -100,6 +100,25 @@ def validate(manifest: dict, by_id: dict[str, dict], labels: dict[str, list[str]
         adds = {}
 
     available = targets()
+    # Waves 13 and later use abbreviated subdomain prefixes (for example
+    # `category_theory` with `cat.basics` and `algebraic_geometry` with
+    # `ag.affine`). The curriculum ledger is the owner of those names, so a
+    # subdomain is valid when it starts with the domain or is declared for this
+    # wave and domain in `data/curriculum-coverage.json`.
+    declared_subdomains: dict[str, set[str]] = {}
+    ledger_path = ROOT / "data" / "curriculum-coverage.json"
+    if ledger_path.is_file():
+        try:
+            ledger = load_json(ledger_path)
+        except Exception:
+            ledger = {}
+        for entry in (ledger.get("planned_waves") or []) + (ledger.get("delivered_waves") or []):
+            if isinstance(entry, dict) and entry.get("wave") == manifest.get("wave"):
+                declared = entry.get("subdomains") or []
+                if isinstance(declared, list):
+                    declared_subdomains.setdefault(str(entry.get("domain", "")), set()).update(
+                        str(sub) for sub in declared
+                    )
     counts: dict[str, int] = {}
     seen_ids: dict[str, int] = {}
     seen_labels: dict[str, int] = {}
@@ -125,8 +144,10 @@ def validate(manifest: dict, by_id: dict[str, dict], labels: dict[str, list[str]
             counts[domain] = counts.get(domain, 0) + 1
 
         subdomain = concept.get("subdomain")
-        if not isinstance(subdomain, str) or not subdomain.startswith(f"{domain}."):
-            failures.append(f"{cid}: subdomain must start with {domain!r}.")
+        if not isinstance(subdomain, str) or not (
+            subdomain.startswith(f"{domain}.") or subdomain in declared_subdomains.get(domain, set())
+        ):
+            failures.append(f"{cid}: subdomain must start with {domain!r} or match the wave ledger.")
 
         label = concept.get("label")
         if not isinstance(label, str) or not label.strip():

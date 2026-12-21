@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Kleisli category of a monad: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Kleisli category of a monad",
+      "Identify the objects, morphisms and hypotheses in Kleisli category of a monad",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Kleisli category of a monad: core result",
+    "subgoals": [
+      "Explain the central statement for Kleisli category of a monad in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Kleisli category of a monad: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Kleisli category of a monad",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

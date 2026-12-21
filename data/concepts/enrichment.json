@@ -21889,5 +21889,191 @@
     "encompasses": [
       "frac.mixed.compare_whole"
     ]
+  },
+  {
+    "id": "cat.basics.category",
+    "encompasses": [
+      "abstract.structures.module_hom",
+      "topo.hom.chain_complex"
+    ]
+  },
+  {
+    "id": "cat.basics.morphisms",
+    "encompasses": [
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "cat.basics.isomorphisms",
+    "encompasses": [
+      "cat.basics.morphisms"
+    ]
+  },
+  {
+    "id": "cat.basics.opposite",
+    "encompasses": [
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "cat.basics.subcategory",
+    "encompasses": [
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "cat.basics.concrete",
+    "encompasses": [
+      "cat.basics.subcategory",
+      "abstract.group.def"
+    ]
+  },
+  {
+    "id": "cat.basics.slice",
+    "encompasses": [
+      "cat.basics.category"
+    ]
+  },
+  {
+    "id": "cat.basics.universal",
+    "encompasses": [
+      "cat.basics.isomorphisms"
+    ]
+  },
+  {
+    "id": "cat.basics.thin",
+    "encompasses": [
+      "cat.basics.category",
+      "discrete.sets.partial_order"
+    ]
+  },
+  {
+    "id": "cat.basics.groupoid",
+    "encompasses": [
+      "cat.basics.isomorphisms",
+      "abstract.group.def"
+    ]
+  },
+  {
+    "id": "cat.functors.functor",
+    "encompasses": [
+      "cat.basics.category",
+      "abstract.structures.exact_functor"
+    ]
+  },
+  {
+    "id": "cat.functors.contravariant",
+    "encompasses": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ]
+  },
+  {
+    "id": "cat.functors.faithful",
+    "encompasses": [
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "cat.functors.full",
+    "encompasses": [
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "cat.functors.essentially_surjective",
+    "encompasses": [
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "cat.functors.natural_transformation",
+    "encompasses": [
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "cat.functors.natural_iso",
+    "encompasses": [
+      "cat.functors.natural_transformation"
+    ]
+  },
+  {
+    "id": "cat.functors.functor_category",
+    "encompasses": [
+      "cat.functors.natural_transformation",
+      "cat.functors.functor"
+    ]
+  },
+  {
+    "id": "cat.functors.equivalence",
+    "encompasses": [
+      "cat.functors.full",
+      "cat.functors.faithful",
+      "cat.functors.essentially_surjective"
+    ]
+  },
+  {
+    "id": "cat.functors.skeleton",
+    "encompasses": [
+      "cat.functors.equivalence"
+    ]
+  },
+  {
+    "id": "cat.yoneda.hom_functor",
+    "encompasses": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ]
+  },
+  {
+    "id": "cat.yoneda.representable",
+    "encompasses": [
+      "cat.yoneda.hom_functor",
+      "cat.functors.natural_iso"
+    ]
+  },
+  {
+    "id": "cat.yoneda.universal_element",
+    "encompasses": [
+      "cat.basics.universal",
+      "cat.yoneda.representable"
+    ]
+  },
+  {
+    "id": "cat.yoneda.yoneda_lemma",
+    "encompasses": [
+      "cat.yoneda.representable",
+      "cat.functors.natural_transformation"
+    ]
+  },
+  {
+    "id": "cat.yoneda.yoneda_embedding",
+    "encompasses": [
+      "cat.yoneda.yoneda_lemma",
+      "cat.functors.functor_category"
+    ]
+  },
+  {
+    "id": "cat.yoneda.presheaf",
+    "encompasses": [
+      "cat.functors.contravariant",
+      "cat.functors.functor_category"
+    ]
+  },
+  {
+    "id": "cat.yoneda.presheaf_category",
+    "encompasses": [
+      "cat.yoneda.presheaf",
+      "cat.functors.functor_category"
+    ]
+  },
+  {
+    "id": "cat.yoneda.fully_faithful",
+    "encompasses": [
+      "cat.yoneda.yoneda_embedding",
+      "cat.functors.full",
+      "cat.functors.faithful"
+    ]
   }
 ]

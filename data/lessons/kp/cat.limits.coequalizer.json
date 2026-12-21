@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Coequalizers: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Coequalizers",
+      "Identify the objects, morphisms and hypotheses in Coequalizers",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Coequalizers: core result",
+    "subgoals": [
+      "Explain the central statement for Coequalizers in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Coequalizers: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Coequalizers",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

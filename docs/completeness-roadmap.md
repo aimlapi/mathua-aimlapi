@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,080 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 26 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 32 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,080 / 3,080 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,080 entries across 3,080 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,130 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 27 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 33 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,130 / 3,130 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,130 entries across 3,130 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,080 files, 9,240 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,080 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,130 files, 9,390 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,130 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 25 of 25 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 26 of 26 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -261,9 +261,9 @@ definitions, theorem statements, proofs or proof sketches, worked examples and c
 
 #### Wave 12 completion record (2026-12-21)
 
-Wave 12 is complete. It adds the `logic` domain with 50 concepts across five subdomains, the `logic` course with 19 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/logic`, 50 authored lessons and 50 KP shards. The package has independent recomputation tests, and the generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 12 as delivered and `docs/expansion-waves/wave-12-review.md` records the wave review.
+Wave 12 is complete. It adds the `logic` domain with 50 concepts across five subdomains, the `logic` course with 19 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/logic`, 50 authored lessons and 50 KP shards. The package has independent recomputation tests. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 12 as delivered and `docs/expansion-waves/wave-12-review.md` records the wave review.
 
-- [ ] **Task 3.2 — Wave 13: Category Theory (`category_theory`, course `cat`, +50 concepts)**
+- [x] **Task 3.2 — Wave 13: Category Theory (`category_theory`, course `cat`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `cat.basics` — categories, morphisms (mono/epi/iso/split), opposite categories,
        subcategories, concrete and slice categories, universal properties
@@ -279,6 +279,10 @@ Wave 12 is complete. It adds the `logic` domain with 50 concepts across five sub
        categories, abelian categories and additive functors
   - **Prerequisites:** `abstract_algebra.{groups,rings,structures}`, `topology.{basics,homological}`.
   - **Overlap boundary:** Reference existing `abstract.structures.{exact_sequence,ext,derived_functor,spectral_sequence}` and `topo.hom.*` as concrete instances rather than duplicating homological calculations.
+
+#### Wave 13 completion record (2026-12-21)
+
+Wave 13 is complete. It adds the `category_theory` domain with 50 concepts across five subdomains, the `cat` course with 16 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/categorytheory`, 50 authored lessons and 50 KP shards. The package has independent recomputation tests. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 13 as delivered and `docs/expansion-waves/wave-13-review.md` records the wave review.
 
 - [ ] **Task 3.3 — Wave 14: Algebraic Geometry (`algebraic_geometry`, course `ag`, +50 concepts)**
   - **Subdomains (10 concepts each):**

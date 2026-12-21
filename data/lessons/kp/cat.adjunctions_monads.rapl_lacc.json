@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Right adjoints preserve limits: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Right adjoints preserve limits",
+      "Identify the objects, morphisms and hypotheses in Right adjoints preserve limits",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Right adjoints preserve limits: core result",
+    "subgoals": [
+      "Explain the central statement for Right adjoints preserve limits in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Right adjoints preserve limits: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Right adjoints preserve limits",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

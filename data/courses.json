@@ -3066,5 +3066,29 @@
       "logic.computability_types.arithmetical_hierarchy",
       "logic.computability_types.dependent_types"
     ]
+  },
+  {
+    "id": "cat",
+    "name": "Category Theory",
+    "grade": "university",
+    "description": "Categories, functors, natural transformations, the Yoneda lemma, limits and colimits, adjunctions, monads and additive functors.",
+    "targets": [
+      "cat.basics.slice",
+      "cat.basics.thin",
+      "cat.basics.groupoid",
+      "cat.functors.skeleton",
+      "cat.yoneda.presheaf_category",
+      "cat.yoneda.fully_faithful",
+      "cat.yoneda.cayley",
+      "cat.yoneda.dedekind",
+      "cat.limits.pushout",
+      "cat.adjunctions_monads.unit_counit",
+      "cat.adjunctions_monads.hom_set",
+      "cat.adjunctions_monads.free_forgetful",
+      "cat.adjunctions_monads.rapl_lacc",
+      "cat.adjunctions_monads.kan_extension",
+      "cat.adjunctions_monads.eilenberg_moore",
+      "cat.adjunctions_monads.abelian"
+    ]
   }
 ]

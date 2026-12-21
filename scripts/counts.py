@@ -45,6 +45,7 @@ DOMAIN_LABELS = [
     ("number_theory", "Number Theory"),
     ("differential_equations", "Differential Equations"),
     ("abstract_algebra", "Abstract Algebra"),
+    ("category_theory", "Category Theory"),
     ("machine_learning", "Machine Learning"),
     ("topology", "Topology"),
     ("graph_theory", "Graph Theory"),

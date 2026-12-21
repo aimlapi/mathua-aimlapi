@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Equivalence of categories: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Equivalence of categories",
+      "Identify the objects, morphisms and hypotheses in Equivalence of categories",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Equivalence of categories: core result",
+    "subgoals": [
+      "Explain the central statement for Equivalence of categories in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Equivalence of categories: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Equivalence of categories",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

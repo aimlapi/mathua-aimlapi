@@ -12318,5 +12318,205 @@
   {
     "concept_id": "logic.computability_types.dependent_types",
     "source": "authored/logic.computability_types.dependent_types.md"
+  },
+  {
+    "concept_id": "cat.basics.category",
+    "source": "authored/cat.basics.category.md"
+  },
+  {
+    "concept_id": "cat.basics.morphisms",
+    "source": "authored/cat.basics.morphisms.md"
+  },
+  {
+    "concept_id": "cat.basics.isomorphisms",
+    "source": "authored/cat.basics.isomorphisms.md"
+  },
+  {
+    "concept_id": "cat.basics.opposite",
+    "source": "authored/cat.basics.opposite.md"
+  },
+  {
+    "concept_id": "cat.basics.subcategory",
+    "source": "authored/cat.basics.subcategory.md"
+  },
+  {
+    "concept_id": "cat.basics.concrete",
+    "source": "authored/cat.basics.concrete.md"
+  },
+  {
+    "concept_id": "cat.basics.slice",
+    "source": "authored/cat.basics.slice.md"
+  },
+  {
+    "concept_id": "cat.basics.universal",
+    "source": "authored/cat.basics.universal.md"
+  },
+  {
+    "concept_id": "cat.basics.thin",
+    "source": "authored/cat.basics.thin.md"
+  },
+  {
+    "concept_id": "cat.basics.groupoid",
+    "source": "authored/cat.basics.groupoid.md"
+  },
+  {
+    "concept_id": "cat.functors.functor",
+    "source": "authored/cat.functors.functor.md"
+  },
+  {
+    "concept_id": "cat.functors.contravariant",
+    "source": "authored/cat.functors.contravariant.md"
+  },
+  {
+    "concept_id": "cat.functors.faithful",
+    "source": "authored/cat.functors.faithful.md"
+  },
+  {
+    "concept_id": "cat.functors.full",
+    "source": "authored/cat.functors.full.md"
+  },
+  {
+    "concept_id": "cat.functors.essentially_surjective",
+    "source": "authored/cat.functors.essentially_surjective.md"
+  },
+  {
+    "concept_id": "cat.functors.natural_transformation",
+    "source": "authored/cat.functors.natural_transformation.md"
+  },
+  {
+    "concept_id": "cat.functors.natural_iso",
+    "source": "authored/cat.functors.natural_iso.md"
+  },
+  {
+    "concept_id": "cat.functors.functor_category",
+    "source": "authored/cat.functors.functor_category.md"
+  },
+  {
+    "concept_id": "cat.functors.equivalence",
+    "source": "authored/cat.functors.equivalence.md"
+  },
+  {
+    "concept_id": "cat.functors.skeleton",
+    "source": "authored/cat.functors.skeleton.md"
+  },
+  {
+    "concept_id": "cat.yoneda.hom_functor",
+    "source": "authored/cat.yoneda.hom_functor.md"
+  },
+  {
+    "concept_id": "cat.yoneda.representable",
+    "source": "authored/cat.yoneda.representable.md"
+  },
+  {
+    "concept_id": "cat.yoneda.universal_element",
+    "source": "authored/cat.yoneda.universal_element.md"
+  },
+  {
+    "concept_id": "cat.yoneda.yoneda_lemma",
+    "source": "authored/cat.yoneda.yoneda_lemma.md"
+  },
+  {
+    "concept_id": "cat.yoneda.yoneda_embedding",
+    "source": "authored/cat.yoneda.yoneda_embedding.md"
+  },
+  {
+    "concept_id": "cat.yoneda.presheaf",
+    "source": "authored/cat.yoneda.presheaf.md"
+  },
+  {
+    "concept_id": "cat.yoneda.presheaf_category",
+    "source": "authored/cat.yoneda.presheaf_category.md"
+  },
+  {
+    "concept_id": "cat.yoneda.fully_faithful",
+    "source": "authored/cat.yoneda.fully_faithful.md"
+  },
+  {
+    "concept_id": "cat.yoneda.cayley",
+    "source": "authored/cat.yoneda.cayley.md"
+  },
+  {
+    "concept_id": "cat.yoneda.dedekind",
+    "source": "authored/cat.yoneda.dedekind.md"
+  },
+  {
+    "concept_id": "cat.limits.initial_terminal",
+    "source": "authored/cat.limits.initial_terminal.md"
+  },
+  {
+    "concept_id": "cat.limits.product",
+    "source": "authored/cat.limits.product.md"
+  },
+  {
+    "concept_id": "cat.limits.coproduct",
+    "source": "authored/cat.limits.coproduct.md"
+  },
+  {
+    "concept_id": "cat.limits.equalizer",
+    "source": "authored/cat.limits.equalizer.md"
+  },
+  {
+    "concept_id": "cat.limits.coequalizer",
+    "source": "authored/cat.limits.coequalizer.md"
+  },
+  {
+    "concept_id": "cat.limits.pullback",
+    "source": "authored/cat.limits.pullback.md"
+  },
+  {
+    "concept_id": "cat.limits.pushout",
+    "source": "authored/cat.limits.pushout.md"
+  },
+  {
+    "concept_id": "cat.limits.cone",
+    "source": "authored/cat.limits.cone.md"
+  },
+  {
+    "concept_id": "cat.limits.colimit",
+    "source": "authored/cat.limits.colimit.md"
+  },
+  {
+    "concept_id": "cat.limits.preserves_limits",
+    "source": "authored/cat.limits.preserves_limits.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.adjunction",
+    "source": "authored/cat.adjunctions_monads.adjunction.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.unit_counit",
+    "source": "authored/cat.adjunctions_monads.unit_counit.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.hom_set",
+    "source": "authored/cat.adjunctions_monads.hom_set.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.free_forgetful",
+    "source": "authored/cat.adjunctions_monads.free_forgetful.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.rapl_lacc",
+    "source": "authored/cat.adjunctions_monads.rapl_lacc.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.kan_extension",
+    "source": "authored/cat.adjunctions_monads.kan_extension.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.monad",
+    "source": "authored/cat.adjunctions_monads.monad.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.kleisli",
+    "source": "authored/cat.adjunctions_monads.kleisli.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.eilenberg_moore",
+    "source": "authored/cat.adjunctions_monads.eilenberg_moore.md"
+  },
+  {
+    "concept_id": "cat.adjunctions_monads.abelian",
+    "source": "authored/cat.adjunctions_monads.abelian.md"
   }
 ]

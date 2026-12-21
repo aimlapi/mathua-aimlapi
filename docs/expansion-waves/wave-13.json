@@ -1,0 +1,2501 @@
+{
+  "wave": 13,
+  "pilot_size": 10,
+  "domain_adds": {
+    "category_theory": 50
+  },
+  "concepts": [
+    {
+      "id": "cat.basics.category",
+      "label": "Categories and composition",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "abstract.structures.module_hom",
+        "topo.hom.chain_complex"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Categories and composition: definitions and notation",
+        "Categories and composition: core result",
+        "Categories and composition: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Categories and composition: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Categories and composition",
+            "Identify the objects, morphisms and hypotheses in Categories and composition",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Categories and composition: core result",
+          "subgoals": [
+            "Explain the central statement for Categories and composition in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Categories and composition: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Categories and composition",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.category.md"
+    },
+    {
+      "id": "cat.basics.morphisms",
+      "label": "Monomorphisms and epimorphisms",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Monomorphisms and epimorphisms: definitions and notation",
+        "Monomorphisms and epimorphisms: core result",
+        "Monomorphisms and epimorphisms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Monomorphisms and epimorphisms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Monomorphisms and epimorphisms",
+            "Identify the objects, morphisms and hypotheses in Monomorphisms and epimorphisms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Monomorphisms and epimorphisms: core result",
+          "subgoals": [
+            "Explain the central statement for Monomorphisms and epimorphisms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Monomorphisms and epimorphisms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Monomorphisms and epimorphisms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.morphisms.md"
+    },
+    {
+      "id": "cat.basics.isomorphisms",
+      "label": "Isomorphisms and split morphisms",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.morphisms"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Isomorphisms and split morphisms: definitions and notation",
+        "Isomorphisms and split morphisms: core result",
+        "Isomorphisms and split morphisms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Isomorphisms and split morphisms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Isomorphisms and split morphisms",
+            "Identify the objects, morphisms and hypotheses in Isomorphisms and split morphisms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Isomorphisms and split morphisms: core result",
+          "subgoals": [
+            "Explain the central statement for Isomorphisms and split morphisms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Isomorphisms and split morphisms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Isomorphisms and split morphisms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.isomorphisms.md"
+    },
+    {
+      "id": "cat.basics.opposite",
+      "label": "Opposite categories",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Opposite categories: definitions and notation",
+        "Opposite categories: core result",
+        "Opposite categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Opposite categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Opposite categories",
+            "Identify the objects, morphisms and hypotheses in Opposite categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Opposite categories: core result",
+          "subgoals": [
+            "Explain the central statement for Opposite categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Opposite categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Opposite categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.opposite.md"
+    },
+    {
+      "id": "cat.basics.subcategory",
+      "label": "Subcategories and full subcategories",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Subcategories and full subcategories: definitions and notation",
+        "Subcategories and full subcategories: core result",
+        "Subcategories and full subcategories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Subcategories and full subcategories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Subcategories and full subcategories",
+            "Identify the objects, morphisms and hypotheses in Subcategories and full subcategories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Subcategories and full subcategories: core result",
+          "subgoals": [
+            "Explain the central statement for Subcategories and full subcategories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Subcategories and full subcategories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Subcategories and full subcategories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.subcategory.md"
+    },
+    {
+      "id": "cat.basics.concrete",
+      "label": "Concrete categories",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.subcategory",
+        "abstract.group.def"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Concrete categories: definitions and notation",
+        "Concrete categories: core result",
+        "Concrete categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Concrete categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Concrete categories",
+            "Identify the objects, morphisms and hypotheses in Concrete categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Concrete categories: core result",
+          "subgoals": [
+            "Explain the central statement for Concrete categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Concrete categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Concrete categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.concrete.md"
+    },
+    {
+      "id": "cat.basics.slice",
+      "label": "Slice and coslice categories",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Slice and coslice categories: definitions and notation",
+        "Slice and coslice categories: core result",
+        "Slice and coslice categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Slice and coslice categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Slice and coslice categories",
+            "Identify the objects, morphisms and hypotheses in Slice and coslice categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Slice and coslice categories: core result",
+          "subgoals": [
+            "Explain the central statement for Slice and coslice categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Slice and coslice categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Slice and coslice categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.slice.md"
+    },
+    {
+      "id": "cat.basics.universal",
+      "label": "Universal properties",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.isomorphisms"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Universal properties: definitions and notation",
+        "Universal properties: core result",
+        "Universal properties: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Universal properties: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Universal properties",
+            "Identify the objects, morphisms and hypotheses in Universal properties",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Universal properties: core result",
+          "subgoals": [
+            "Explain the central statement for Universal properties in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Universal properties: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Universal properties",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.universal.md"
+    },
+    {
+      "id": "cat.basics.thin",
+      "label": "Thin categories and monoids",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category",
+        "discrete.sets.partial_order"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Thin categories and monoids: definitions and notation",
+        "Thin categories and monoids: core result",
+        "Thin categories and monoids: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Thin categories and monoids: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Thin categories and monoids",
+            "Identify the objects, morphisms and hypotheses in Thin categories and monoids",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Thin categories and monoids: core result",
+          "subgoals": [
+            "Explain the central statement for Thin categories and monoids in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Thin categories and monoids: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Thin categories and monoids",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.thin.md"
+    },
+    {
+      "id": "cat.basics.groupoid",
+      "label": "Groupoids",
+      "domain": "category_theory",
+      "subdomain": "cat.basics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.isomorphisms",
+        "abstract.group.def"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Groupoids: definitions and notation",
+        "Groupoids: core result",
+        "Groupoids: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Groupoids: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Groupoids",
+            "Identify the objects, morphisms and hypotheses in Groupoids",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Groupoids: core result",
+          "subgoals": [
+            "Explain the central statement for Groupoids in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Groupoids: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Groupoids",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.basics.groupoid.md"
+    },
+    {
+      "id": "cat.functors.functor",
+      "label": "Covariant functors",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.category",
+        "abstract.structures.exact_functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Covariant functors: definitions and notation",
+        "Covariant functors: core result",
+        "Covariant functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Covariant functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Covariant functors",
+            "Identify the objects, morphisms and hypotheses in Covariant functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Covariant functors: core result",
+          "subgoals": [
+            "Explain the central statement for Covariant functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Covariant functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Covariant functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.functor.md"
+    },
+    {
+      "id": "cat.functors.contravariant",
+      "label": "Contravariant functors",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor",
+        "cat.basics.opposite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Contravariant functors: definitions and notation",
+        "Contravariant functors: core result",
+        "Contravariant functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Contravariant functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Contravariant functors",
+            "Identify the objects, morphisms and hypotheses in Contravariant functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Contravariant functors: core result",
+          "subgoals": [
+            "Explain the central statement for Contravariant functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Contravariant functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Contravariant functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.contravariant.md"
+    },
+    {
+      "id": "cat.functors.faithful",
+      "label": "Faithful functors",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Faithful functors: definitions and notation",
+        "Faithful functors: core result",
+        "Faithful functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Faithful functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Faithful functors",
+            "Identify the objects, morphisms and hypotheses in Faithful functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Faithful functors: core result",
+          "subgoals": [
+            "Explain the central statement for Faithful functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Faithful functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Faithful functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.faithful.md"
+    },
+    {
+      "id": "cat.functors.full",
+      "label": "Full functors",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Full functors: definitions and notation",
+        "Full functors: core result",
+        "Full functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Full functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Full functors",
+            "Identify the objects, morphisms and hypotheses in Full functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Full functors: core result",
+          "subgoals": [
+            "Explain the central statement for Full functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Full functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Full functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.full.md"
+    },
+    {
+      "id": "cat.functors.essentially_surjective",
+      "label": "Essentially surjective functors",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Essentially surjective functors: definitions and notation",
+        "Essentially surjective functors: core result",
+        "Essentially surjective functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Essentially surjective functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Essentially surjective functors",
+            "Identify the objects, morphisms and hypotheses in Essentially surjective functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Essentially surjective functors: core result",
+          "subgoals": [
+            "Explain the central statement for Essentially surjective functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Essentially surjective functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Essentially surjective functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.essentially_surjective.md"
+    },
+    {
+      "id": "cat.functors.natural_transformation",
+      "label": "Natural transformations",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Natural transformations: definitions and notation",
+        "Natural transformations: core result",
+        "Natural transformations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Natural transformations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Natural transformations",
+            "Identify the objects, morphisms and hypotheses in Natural transformations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Natural transformations: core result",
+          "subgoals": [
+            "Explain the central statement for Natural transformations in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Natural transformations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Natural transformations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.natural_transformation.md"
+    },
+    {
+      "id": "cat.functors.natural_iso",
+      "label": "Natural isomorphisms",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.natural_transformation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Natural isomorphisms: definitions and notation",
+        "Natural isomorphisms: core result",
+        "Natural isomorphisms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Natural isomorphisms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Natural isomorphisms",
+            "Identify the objects, morphisms and hypotheses in Natural isomorphisms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Natural isomorphisms: core result",
+          "subgoals": [
+            "Explain the central statement for Natural isomorphisms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Natural isomorphisms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Natural isomorphisms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.natural_iso.md"
+    },
+    {
+      "id": "cat.functors.functor_category",
+      "label": "Functor categories",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.natural_transformation",
+        "cat.functors.functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Functor categories: definitions and notation",
+        "Functor categories: core result",
+        "Functor categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Functor categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Functor categories",
+            "Identify the objects, morphisms and hypotheses in Functor categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Functor categories: core result",
+          "subgoals": [
+            "Explain the central statement for Functor categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Functor categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Functor categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.functor_category.md"
+    },
+    {
+      "id": "cat.functors.equivalence",
+      "label": "Equivalence of categories",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.full",
+        "cat.functors.faithful",
+        "cat.functors.essentially_surjective"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Equivalence of categories: definitions and notation",
+        "Equivalence of categories: core result",
+        "Equivalence of categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Equivalence of categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Equivalence of categories",
+            "Identify the objects, morphisms and hypotheses in Equivalence of categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Equivalence of categories: core result",
+          "subgoals": [
+            "Explain the central statement for Equivalence of categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Equivalence of categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Equivalence of categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.equivalence.md"
+    },
+    {
+      "id": "cat.functors.skeleton",
+      "label": "Skeletons of categories",
+      "domain": "category_theory",
+      "subdomain": "cat.functors",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.equivalence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Skeletons of categories: definitions and notation",
+        "Skeletons of categories: core result",
+        "Skeletons of categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Skeletons of categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Skeletons of categories",
+            "Identify the objects, morphisms and hypotheses in Skeletons of categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Skeletons of categories: core result",
+          "subgoals": [
+            "Explain the central statement for Skeletons of categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Skeletons of categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Skeletons of categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.functors.skeleton.md"
+    },
+    {
+      "id": "cat.yoneda.hom_functor",
+      "label": "Hom functors",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor",
+        "cat.basics.opposite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hom functors: definitions and notation",
+        "Hom functors: core result",
+        "Hom functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hom functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hom functors",
+            "Identify the objects, morphisms and hypotheses in Hom functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hom functors: core result",
+          "subgoals": [
+            "Explain the central statement for Hom functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hom functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hom functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.hom_functor.md"
+    },
+    {
+      "id": "cat.yoneda.representable",
+      "label": "Representable functors",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.hom_functor",
+        "cat.functors.natural_iso"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Representable functors: definitions and notation",
+        "Representable functors: core result",
+        "Representable functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Representable functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Representable functors",
+            "Identify the objects, morphisms and hypotheses in Representable functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Representable functors: core result",
+          "subgoals": [
+            "Explain the central statement for Representable functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Representable functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Representable functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.representable.md"
+    },
+    {
+      "id": "cat.yoneda.universal_element",
+      "label": "Universal elements",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.universal",
+        "cat.yoneda.representable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Universal elements: definitions and notation",
+        "Universal elements: core result",
+        "Universal elements: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Universal elements: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Universal elements",
+            "Identify the objects, morphisms and hypotheses in Universal elements",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Universal elements: core result",
+          "subgoals": [
+            "Explain the central statement for Universal elements in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Universal elements: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Universal elements",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.universal_element.md"
+    },
+    {
+      "id": "cat.yoneda.yoneda_lemma",
+      "label": "Yoneda lemma",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.representable",
+        "cat.functors.natural_transformation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Yoneda lemma: definitions and notation",
+        "Yoneda lemma: core result",
+        "Yoneda lemma: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Yoneda lemma: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Yoneda lemma",
+            "Identify the objects, morphisms and hypotheses in Yoneda lemma",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Yoneda lemma: core result",
+          "subgoals": [
+            "Explain the central statement for Yoneda lemma in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Yoneda lemma: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Yoneda lemma",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.yoneda_lemma.md"
+    },
+    {
+      "id": "cat.yoneda.yoneda_embedding",
+      "label": "Yoneda embedding",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.yoneda_lemma",
+        "cat.functors.functor_category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Yoneda embedding: definitions and notation",
+        "Yoneda embedding: core result",
+        "Yoneda embedding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Yoneda embedding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Yoneda embedding",
+            "Identify the objects, morphisms and hypotheses in Yoneda embedding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Yoneda embedding: core result",
+          "subgoals": [
+            "Explain the central statement for Yoneda embedding in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Yoneda embedding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Yoneda embedding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.yoneda_embedding.md"
+    },
+    {
+      "id": "cat.yoneda.presheaf",
+      "label": "Presheaves",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.contravariant",
+        "cat.functors.functor_category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Presheaves: definitions and notation",
+        "Presheaves: core result",
+        "Presheaves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Presheaves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Presheaves",
+            "Identify the objects, morphisms and hypotheses in Presheaves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Presheaves: core result",
+          "subgoals": [
+            "Explain the central statement for Presheaves in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Presheaves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Presheaves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.presheaf.md"
+    },
+    {
+      "id": "cat.yoneda.presheaf_category",
+      "label": "Presheaf categories",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.presheaf",
+        "cat.functors.functor_category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Presheaf categories: definitions and notation",
+        "Presheaf categories: core result",
+        "Presheaf categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Presheaf categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Presheaf categories",
+            "Identify the objects, morphisms and hypotheses in Presheaf categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Presheaf categories: core result",
+          "subgoals": [
+            "Explain the central statement for Presheaf categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Presheaf categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Presheaf categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.presheaf_category.md"
+    },
+    {
+      "id": "cat.yoneda.fully_faithful",
+      "label": "Fully faithful Yoneda embedding",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.yoneda_embedding",
+        "cat.functors.full",
+        "cat.functors.faithful"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fully faithful Yoneda embedding: definitions and notation",
+        "Fully faithful Yoneda embedding: core result",
+        "Fully faithful Yoneda embedding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fully faithful Yoneda embedding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fully faithful Yoneda embedding",
+            "Identify the objects, morphisms and hypotheses in Fully faithful Yoneda embedding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fully faithful Yoneda embedding: core result",
+          "subgoals": [
+            "Explain the central statement for Fully faithful Yoneda embedding in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fully faithful Yoneda embedding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fully faithful Yoneda embedding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.fully_faithful.md"
+    },
+    {
+      "id": "cat.yoneda.cayley",
+      "label": "Cayley embedding via Yoneda",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.yoneda_embedding",
+        "abstract.group.cayley"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cayley embedding via Yoneda: definitions and notation",
+        "Cayley embedding via Yoneda: core result",
+        "Cayley embedding via Yoneda: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cayley embedding via Yoneda: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cayley embedding via Yoneda",
+            "Identify the objects, morphisms and hypotheses in Cayley embedding via Yoneda",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cayley embedding via Yoneda: core result",
+          "subgoals": [
+            "Explain the central statement for Cayley embedding via Yoneda in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cayley embedding via Yoneda: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cayley embedding via Yoneda",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.cayley.md"
+    },
+    {
+      "id": "cat.yoneda.dedekind",
+      "label": "Dedekind-MacNeille completion via Yoneda",
+      "domain": "category_theory",
+      "subdomain": "cat.yoneda",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.yoneda.yoneda_embedding",
+        "abstract.structures.galois"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dedekind-MacNeille completion via Yoneda: definitions and notation",
+        "Dedekind-MacNeille completion via Yoneda: core result",
+        "Dedekind-MacNeille completion via Yoneda: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dedekind-MacNeille completion via Yoneda: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dedekind-MacNeille completion via Yoneda",
+            "Identify the objects, morphisms and hypotheses in Dedekind-MacNeille completion via Yoneda",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dedekind-MacNeille completion via Yoneda: core result",
+          "subgoals": [
+            "Explain the central statement for Dedekind-MacNeille completion via Yoneda in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dedekind-MacNeille completion via Yoneda: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dedekind-MacNeille completion via Yoneda",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.yoneda.dedekind.md"
+    },
+    {
+      "id": "cat.limits.initial_terminal",
+      "label": "Initial and terminal objects",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.universal",
+        "cat.basics.category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Initial and terminal objects: definitions and notation",
+        "Initial and terminal objects: core result",
+        "Initial and terminal objects: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Initial and terminal objects: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Initial and terminal objects",
+            "Identify the objects, morphisms and hypotheses in Initial and terminal objects",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Initial and terminal objects: core result",
+          "subgoals": [
+            "Explain the central statement for Initial and terminal objects in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Initial and terminal objects: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Initial and terminal objects",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.initial_terminal.md"
+    },
+    {
+      "id": "cat.limits.product",
+      "label": "Categorical products",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.basics.universal",
+        "cat.limits.initial_terminal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Categorical products: definitions and notation",
+        "Categorical products: core result",
+        "Categorical products: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Categorical products: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Categorical products",
+            "Identify the objects, morphisms and hypotheses in Categorical products",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Categorical products: core result",
+          "subgoals": [
+            "Explain the central statement for Categorical products in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Categorical products: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Categorical products",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.product.md"
+    },
+    {
+      "id": "cat.limits.coproduct",
+      "label": "Categorical coproducts",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.product",
+        "cat.basics.opposite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Categorical coproducts: definitions and notation",
+        "Categorical coproducts: core result",
+        "Categorical coproducts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Categorical coproducts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Categorical coproducts",
+            "Identify the objects, morphisms and hypotheses in Categorical coproducts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Categorical coproducts: core result",
+          "subgoals": [
+            "Explain the central statement for Categorical coproducts in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Categorical coproducts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Categorical coproducts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.coproduct.md"
+    },
+    {
+      "id": "cat.limits.equalizer",
+      "label": "Equalizers",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.product",
+        "cat.basics.morphisms"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Equalizers: definitions and notation",
+        "Equalizers: core result",
+        "Equalizers: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Equalizers: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Equalizers",
+            "Identify the objects, morphisms and hypotheses in Equalizers",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Equalizers: core result",
+          "subgoals": [
+            "Explain the central statement for Equalizers in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Equalizers: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Equalizers",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.equalizer.md"
+    },
+    {
+      "id": "cat.limits.coequalizer",
+      "label": "Coequalizers",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.equalizer",
+        "cat.basics.opposite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coequalizers: definitions and notation",
+        "Coequalizers: core result",
+        "Coequalizers: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coequalizers: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coequalizers",
+            "Identify the objects, morphisms and hypotheses in Coequalizers",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coequalizers: core result",
+          "subgoals": [
+            "Explain the central statement for Coequalizers in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coequalizers: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coequalizers",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.coequalizer.md"
+    },
+    {
+      "id": "cat.limits.pullback",
+      "label": "Pullbacks",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.product",
+        "cat.limits.equalizer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Pullbacks: definitions and notation",
+        "Pullbacks: core result",
+        "Pullbacks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Pullbacks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Pullbacks",
+            "Identify the objects, morphisms and hypotheses in Pullbacks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Pullbacks: core result",
+          "subgoals": [
+            "Explain the central statement for Pullbacks in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Pullbacks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Pullbacks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.pullback.md"
+    },
+    {
+      "id": "cat.limits.pushout",
+      "label": "Pushouts",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.pullback",
+        "cat.limits.coproduct"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Pushouts: definitions and notation",
+        "Pushouts: core result",
+        "Pushouts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Pushouts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Pushouts",
+            "Identify the objects, morphisms and hypotheses in Pushouts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Pushouts: core result",
+          "subgoals": [
+            "Explain the central statement for Pushouts in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Pushouts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Pushouts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.pushout.md"
+    },
+    {
+      "id": "cat.limits.cone",
+      "label": "Cones and categorical limits",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor",
+        "cat.limits.product",
+        "cat.limits.equalizer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cones and categorical limits: definitions and notation",
+        "Cones and categorical limits: core result",
+        "Cones and categorical limits: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cones and categorical limits: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cones and categorical limits",
+            "Identify the objects, morphisms and hypotheses in Cones and categorical limits",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cones and categorical limits: core result",
+          "subgoals": [
+            "Explain the central statement for Cones and categorical limits in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cones and categorical limits: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cones and categorical limits",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.cone.md"
+    },
+    {
+      "id": "cat.limits.colimit",
+      "label": "Cocones and colimits",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.cone",
+        "cat.limits.coproduct",
+        "cat.limits.coequalizer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cocones and colimits: definitions and notation",
+        "Cocones and colimits: core result",
+        "Cocones and colimits: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cocones and colimits: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cocones and colimits",
+            "Identify the objects, morphisms and hypotheses in Cocones and colimits",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cocones and colimits: core result",
+          "subgoals": [
+            "Explain the central statement for Cocones and colimits in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cocones and colimits: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cocones and colimits",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.colimit.md"
+    },
+    {
+      "id": "cat.limits.preserves_limits",
+      "label": "Preservation of limits",
+      "domain": "category_theory",
+      "subdomain": "cat.limits",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.limits.cone",
+        "cat.limits.colimit"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Preservation of limits: definitions and notation",
+        "Preservation of limits: core result",
+        "Preservation of limits: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Preservation of limits: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Preservation of limits",
+            "Identify the objects, morphisms and hypotheses in Preservation of limits",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Preservation of limits: core result",
+          "subgoals": [
+            "Explain the central statement for Preservation of limits in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Preservation of limits: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Preservation of limits",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.limits.preserves_limits.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.adjunction",
+      "label": "Adjoint functors",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor",
+        "cat.yoneda.universal_element"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Adjoint functors: definitions and notation",
+        "Adjoint functors: core result",
+        "Adjoint functors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Adjoint functors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Adjoint functors",
+            "Identify the objects, morphisms and hypotheses in Adjoint functors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Adjoint functors: core result",
+          "subgoals": [
+            "Explain the central statement for Adjoint functors in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Adjoint functors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Adjoint functors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.adjunction.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.unit_counit",
+      "label": "Unit and counit of an adjunction",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.functors.natural_transformation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Unit and counit of an adjunction: definitions and notation",
+        "Unit and counit of an adjunction: core result",
+        "Unit and counit of an adjunction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Unit and counit of an adjunction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Unit and counit of an adjunction",
+            "Identify the objects, morphisms and hypotheses in Unit and counit of an adjunction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Unit and counit of an adjunction: core result",
+          "subgoals": [
+            "Explain the central statement for Unit and counit of an adjunction in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Unit and counit of an adjunction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Unit and counit of an adjunction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.unit_counit.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.hom_set",
+      "label": "Hom-set definition of adjunction",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.yoneda.hom_functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hom-set definition of adjunction: definitions and notation",
+        "Hom-set definition of adjunction: core result",
+        "Hom-set definition of adjunction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hom-set definition of adjunction: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hom-set definition of adjunction",
+            "Identify the objects, morphisms and hypotheses in Hom-set definition of adjunction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hom-set definition of adjunction: core result",
+          "subgoals": [
+            "Explain the central statement for Hom-set definition of adjunction in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hom-set definition of adjunction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hom-set definition of adjunction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.hom_set.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.free_forgetful",
+      "label": "Free-forgetful adjunctions",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.basics.concrete"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Free-forgetful adjunctions: definitions and notation",
+        "Free-forgetful adjunctions: core result",
+        "Free-forgetful adjunctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Free-forgetful adjunctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Free-forgetful adjunctions",
+            "Identify the objects, morphisms and hypotheses in Free-forgetful adjunctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Free-forgetful adjunctions: core result",
+          "subgoals": [
+            "Explain the central statement for Free-forgetful adjunctions in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Free-forgetful adjunctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Free-forgetful adjunctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.free_forgetful.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.rapl_lacc",
+      "label": "Right adjoints preserve limits",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.limits.preserves_limits"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Right adjoints preserve limits: definitions and notation",
+        "Right adjoints preserve limits: core result",
+        "Right adjoints preserve limits: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Right adjoints preserve limits: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Right adjoints preserve limits",
+            "Identify the objects, morphisms and hypotheses in Right adjoints preserve limits",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Right adjoints preserve limits: core result",
+          "subgoals": [
+            "Explain the central statement for Right adjoints preserve limits in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Right adjoints preserve limits: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Right adjoints preserve limits",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.rapl_lacc.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.kan_extension",
+      "label": "Kan extensions",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.functors.functor_category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kan extensions: definitions and notation",
+        "Kan extensions: core result",
+        "Kan extensions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kan extensions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kan extensions",
+            "Identify the objects, morphisms and hypotheses in Kan extensions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kan extensions: core result",
+          "subgoals": [
+            "Explain the central statement for Kan extensions in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kan extensions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kan extensions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.kan_extension.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.monad",
+      "label": "Monads",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.functors.functor_category"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Monads: definitions and notation",
+        "Monads: core result",
+        "Monads: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Monads: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Monads",
+            "Identify the objects, morphisms and hypotheses in Monads",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Monads: core result",
+          "subgoals": [
+            "Explain the central statement for Monads in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Monads: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Monads",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.monad.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.kleisli",
+      "label": "Kleisli category of a monad",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.monad"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kleisli category of a monad: definitions and notation",
+        "Kleisli category of a monad: core result",
+        "Kleisli category of a monad: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kleisli category of a monad: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kleisli category of a monad",
+            "Identify the objects, morphisms and hypotheses in Kleisli category of a monad",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kleisli category of a monad: core result",
+          "subgoals": [
+            "Explain the central statement for Kleisli category of a monad in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kleisli category of a monad: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kleisli category of a monad",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.kleisli.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.eilenberg_moore",
+      "label": "Eilenberg-Moore category",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.adjunctions_monads.monad",
+        "cat.adjunctions_monads.kleisli"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Eilenberg-Moore category: definitions and notation",
+        "Eilenberg-Moore category: core result",
+        "Eilenberg-Moore category: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Eilenberg-Moore category: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Eilenberg-Moore category",
+            "Identify the objects, morphisms and hypotheses in Eilenberg-Moore category",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Eilenberg-Moore category: core result",
+          "subgoals": [
+            "Explain the central statement for Eilenberg-Moore category in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Eilenberg-Moore category: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Eilenberg-Moore category",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.eilenberg_moore.md"
+    },
+    {
+      "id": "cat.adjunctions_monads.abelian",
+      "label": "Additive functors and abelian categories",
+      "domain": "category_theory",
+      "subdomain": "cat.adjunctions_monads",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "cat.functors.functor",
+        "cat.limits.preserves_limits",
+        "abstract.structures.exact_functor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Additive functors and abelian categories: definitions and notation",
+        "Additive functors and abelian categories: core result",
+        "Additive functors and abelian categories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Additive functors and abelian categories: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Additive functors and abelian categories",
+            "Identify the objects, morphisms and hypotheses in Additive functors and abelian categories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Additive functors and abelian categories: core result",
+          "subgoals": [
+            "Explain the central statement for Additive functors and abelian categories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Additive functors and abelian categories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Additive functors and abelian categories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/cat.adjunctions_monads.abelian.md"
+    }
+  ]
+}

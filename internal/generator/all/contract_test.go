@@ -24,6 +24,7 @@ import (
 // Fractions" section: the files existed, but nothing compared the section to
 // the question.
 func TestConceptShippingContract(t *testing.T) {
+	seedGlobalRandPerTest(t)
 	concepts := loadConceptIDs(t)
 	lessons := loadLessonSources(t)
 	kps := loadKPShards(t)

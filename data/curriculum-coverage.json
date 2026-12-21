@@ -215,19 +215,21 @@
     {
       "code": "18",
       "label": "Category theory; homological algebra",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
-        "abstract_algebra"
-      ],
-      "existing_subdomains": [
-        "abstract_algebra.structures"
-      ],
-      "planned_waves": [
-        13
-      ],
-      "planned_domains": [
+        "abstract_algebra",
         "category_theory"
       ],
+      "existing_subdomains": [
+        "abstract_algebra.structures",
+        "cat.adjunctions_monads",
+        "cat.basics",
+        "cat.functors",
+        "cat.limits",
+        "cat.yoneda"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1266,25 +1268,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 13,
-      "domain": "category_theory",
-      "course": "cat",
-      "concepts": 50,
-      "subdomains": [
-        "cat.basics",
-        "cat.functors",
-        "cat.yoneda",
-        "cat.limits",
-        "cat.adjunctions_monads"
-      ],
-      "msc": [
-        "18"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 14,
       "domain": "algebraic_geometry",
       "course": "ag",
@@ -1654,6 +1637,25 @@
       ],
       "msc": [
         "03"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 13,
+      "domain": "category_theory",
+      "course": "cat",
+      "concepts": 50,
+      "subdomains": [
+        "cat.basics",
+        "cat.functors",
+        "cat.yoneda",
+        "cat.limits",
+        "cat.adjunctions_monads"
+      ],
+      "msc": [
+        "18"
       ],
       "physics_areas": [],
       "kind": "new_domain",

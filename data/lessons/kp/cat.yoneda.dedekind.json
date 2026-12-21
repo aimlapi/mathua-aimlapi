@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Dedekind-MacNeille completion via Yoneda: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Dedekind-MacNeille completion via Yoneda",
+      "Identify the objects, morphisms and hypotheses in Dedekind-MacNeille completion via Yoneda",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Dedekind-MacNeille completion via Yoneda: core result",
+    "subgoals": [
+      "Explain the central statement for Dedekind-MacNeille completion via Yoneda in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Dedekind-MacNeille completion via Yoneda: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Dedekind-MacNeille completion via Yoneda",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

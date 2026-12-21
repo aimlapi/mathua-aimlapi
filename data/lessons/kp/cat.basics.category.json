@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Categories and composition: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Categories and composition",
+      "Identify the objects, morphisms and hypotheses in Categories and composition",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Categories and composition: core result",
+    "subgoals": [
+      "Explain the central statement for Categories and composition in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Categories and composition: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Categories and composition",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

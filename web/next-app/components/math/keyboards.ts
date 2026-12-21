@@ -91,6 +91,7 @@ const DOMAIN_MODES: Record<string, MathKeyboardMode> = {
   real_analysis: 'arithmetic',
   optimization: 'algebra',
   logic: 'algebra',
+  category_theory: 'algebra',
 }
 
 export const DEFAULT_KEYBOARD_MODE: MathKeyboardMode = 'algebra'

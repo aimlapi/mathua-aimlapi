@@ -47,7 +47,7 @@ FOUNDATIONS = {
     "arithmetic", "fractions", "prealgebra",
 }
 PROOF = {
-    "real_analysis", "abstract_algebra", "topology", "logic",
+    "real_analysis", "abstract_algebra", "topology", "logic", "category_theory",
 }
 # Procedural concepts whose treatment is proof by nature. Kept explicit rather
 # than guessed from a title, so promoting one is a reviewable edit.
@@ -87,6 +87,7 @@ DOMAIN_GENERATOR = {
     "calc2": "calculus",
     "calc3": "calculus",
     "logic": "logic",
+    "category_theory": "categorytheory",
 }
 
 

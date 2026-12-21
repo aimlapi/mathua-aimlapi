@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3080,
-  "unit_count": 173,
+  "concept_count": 3130,
+  "unit_count": 177,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -1340,6 +1340,120 @@
         "calc.vec.riemann_tensor"
       ],
       "concept_count": 3
+    },
+    {
+      "id": "category_theory.b13",
+      "title": "Category Theory · Stage 14",
+      "domain": "category_theory",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "cat.basics",
+        "cat.functors",
+        "cat.yoneda"
+      ],
+      "concept_ids": [
+        "cat.basics.category",
+        "cat.basics.concrete",
+        "cat.basics.isomorphisms",
+        "cat.basics.morphisms",
+        "cat.basics.opposite",
+        "cat.basics.slice",
+        "cat.basics.subcategory",
+        "cat.basics.thin",
+        "cat.functors.contravariant",
+        "cat.functors.essentially_surjective",
+        "cat.functors.faithful",
+        "cat.functors.full",
+        "cat.functors.functor",
+        "cat.functors.natural_transformation",
+        "cat.yoneda.hom_functor"
+      ],
+      "concept_count": 15
+    },
+    {
+      "id": "category_theory.b14",
+      "title": "Category Theory · Stage 15",
+      "domain": "category_theory",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "cat.basics",
+        "cat.functors",
+        "cat.limits",
+        "cat.yoneda"
+      ],
+      "concept_ids": [
+        "cat.basics.groupoid",
+        "cat.basics.universal",
+        "cat.functors.equivalence",
+        "cat.functors.functor_category",
+        "cat.functors.natural_iso",
+        "cat.functors.skeleton",
+        "cat.limits.initial_terminal",
+        "cat.limits.product",
+        "cat.yoneda.presheaf",
+        "cat.yoneda.presheaf_category",
+        "cat.yoneda.representable",
+        "cat.yoneda.universal_element",
+        "cat.yoneda.yoneda_lemma"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "category_theory.b15",
+      "title": "Category Theory · Stage 16",
+      "domain": "category_theory",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "cat.adjunctions_monads",
+        "cat.limits",
+        "cat.yoneda"
+      ],
+      "concept_ids": [
+        "cat.adjunctions_monads.adjunction",
+        "cat.adjunctions_monads.free_forgetful",
+        "cat.adjunctions_monads.hom_set",
+        "cat.adjunctions_monads.kan_extension",
+        "cat.adjunctions_monads.kleisli",
+        "cat.adjunctions_monads.monad",
+        "cat.adjunctions_monads.unit_counit",
+        "cat.limits.coequalizer",
+        "cat.limits.colimit",
+        "cat.limits.cone",
+        "cat.limits.coproduct",
+        "cat.limits.equalizer",
+        "cat.limits.pullback",
+        "cat.limits.pushout",
+        "cat.yoneda.cayley",
+        "cat.yoneda.dedekind",
+        "cat.yoneda.fully_faithful",
+        "cat.yoneda.yoneda_embedding"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "category_theory.b16",
+      "title": "Category Theory · Stage 17",
+      "domain": "category_theory",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 49,
+      "subdomains": [
+        "cat.adjunctions_monads",
+        "cat.limits"
+      ],
+      "concept_ids": [
+        "cat.adjunctions_monads.abelian",
+        "cat.adjunctions_monads.eilenberg_moore",
+        "cat.adjunctions_monads.rapl_lacc",
+        "cat.limits.preserves_limits"
+      ],
+      "concept_count": 4
     },
     {
       "id": "complex_numbers.b3",

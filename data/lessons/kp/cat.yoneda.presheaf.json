@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Presheaves: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Presheaves",
+      "Identify the objects, morphisms and hypotheses in Presheaves",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Presheaves: core result",
+    "subgoals": [
+      "Explain the central statement for Presheaves in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Presheaves: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Presheaves",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

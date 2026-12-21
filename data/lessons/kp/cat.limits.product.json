@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Categorical products: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Categorical products",
+      "Identify the objects, morphisms and hypotheses in Categorical products",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Categorical products: core result",
+    "subgoals": [
+      "Explain the central statement for Categorical products in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Categorical products: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Categorical products",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

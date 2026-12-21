@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Monads: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Monads",
+      "Identify the objects, morphisms and hypotheses in Monads",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Monads: core result",
+    "subgoals": [
+      "Explain the central statement for Monads in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Monads: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Monads",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

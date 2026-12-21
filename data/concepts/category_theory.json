@@ -1,0 +1,931 @@
+[
+  {
+    "id": "cat.basics.category",
+    "label": "Categories and composition",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "abstract.structures.module_hom",
+      "topo.hom.chain_complex"
+    ],
+    "key_prerequisites": [
+      "abstract.structures.module_hom",
+      "topo.hom.chain_complex"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.morphisms",
+    "label": "Monomorphisms and epimorphisms",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.isomorphisms",
+    "label": "Isomorphisms and split morphisms",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.morphisms"
+    ],
+    "key_prerequisites": [
+      "cat.basics.morphisms"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.opposite",
+    "label": "Opposite categories",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.subcategory",
+    "label": "Subcategories and full subcategories",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.concrete",
+    "label": "Concrete categories",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.subcategory",
+      "abstract.group.def"
+    ],
+    "key_prerequisites": [
+      "cat.basics.subcategory",
+      "abstract.group.def"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.slice",
+    "label": "Slice and coslice categories",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.universal",
+    "label": "Universal properties",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.isomorphisms"
+    ],
+    "key_prerequisites": [
+      "cat.basics.isomorphisms"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.thin",
+    "label": "Thin categories and monoids",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category",
+      "discrete.sets.partial_order"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category",
+      "discrete.sets.partial_order"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.basics.groupoid",
+    "label": "Groupoids",
+    "domain": "category_theory",
+    "subdomain": "cat.basics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.isomorphisms",
+      "abstract.group.def"
+    ],
+    "key_prerequisites": [
+      "cat.basics.isomorphisms",
+      "abstract.group.def"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.functor",
+    "label": "Covariant functors",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.category",
+      "abstract.structures.exact_functor"
+    ],
+    "key_prerequisites": [
+      "cat.basics.category",
+      "abstract.structures.exact_functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.contravariant",
+    "label": "Contravariant functors",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.faithful",
+    "label": "Faithful functors",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.full",
+    "label": "Full functors",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.essentially_surjective",
+    "label": "Essentially surjective functors",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.natural_transformation",
+    "label": "Natural transformations",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.natural_iso",
+    "label": "Natural isomorphisms",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.natural_transformation"
+    ],
+    "key_prerequisites": [
+      "cat.functors.natural_transformation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.functor_category",
+    "label": "Functor categories",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.natural_transformation",
+      "cat.functors.functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.natural_transformation",
+      "cat.functors.functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.equivalence",
+    "label": "Equivalence of categories",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.full",
+      "cat.functors.faithful",
+      "cat.functors.essentially_surjective"
+    ],
+    "key_prerequisites": [
+      "cat.functors.full",
+      "cat.functors.faithful"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.functors.skeleton",
+    "label": "Skeletons of categories",
+    "domain": "category_theory",
+    "subdomain": "cat.functors",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.equivalence"
+    ],
+    "key_prerequisites": [
+      "cat.functors.equivalence"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.hom_functor",
+    "label": "Hom functors",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor",
+      "cat.basics.opposite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.representable",
+    "label": "Representable functors",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.hom_functor",
+      "cat.functors.natural_iso"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.hom_functor",
+      "cat.functors.natural_iso"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.universal_element",
+    "label": "Universal elements",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.universal",
+      "cat.yoneda.representable"
+    ],
+    "key_prerequisites": [
+      "cat.basics.universal",
+      "cat.yoneda.representable"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.yoneda_lemma",
+    "label": "Yoneda lemma",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.representable",
+      "cat.functors.natural_transformation"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.representable",
+      "cat.functors.natural_transformation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.yoneda_embedding",
+    "label": "Yoneda embedding",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.yoneda_lemma",
+      "cat.functors.functor_category"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.yoneda_lemma",
+      "cat.functors.functor_category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.presheaf",
+    "label": "Presheaves",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.contravariant",
+      "cat.functors.functor_category"
+    ],
+    "key_prerequisites": [
+      "cat.functors.contravariant",
+      "cat.functors.functor_category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.presheaf_category",
+    "label": "Presheaf categories",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.presheaf",
+      "cat.functors.functor_category"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.presheaf",
+      "cat.functors.functor_category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.fully_faithful",
+    "label": "Fully faithful Yoneda embedding",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "cat.functors.full",
+      "cat.functors.faithful"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "cat.functors.full"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.cayley",
+    "label": "Cayley embedding via Yoneda",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "abstract.group.cayley"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "abstract.group.cayley"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.yoneda.dedekind",
+    "label": "Dedekind-MacNeille completion via Yoneda",
+    "domain": "category_theory",
+    "subdomain": "cat.yoneda",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "abstract.structures.galois"
+    ],
+    "key_prerequisites": [
+      "cat.yoneda.yoneda_embedding",
+      "abstract.structures.galois"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.initial_terminal",
+    "label": "Initial and terminal objects",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.universal",
+      "cat.basics.category"
+    ],
+    "key_prerequisites": [
+      "cat.basics.universal",
+      "cat.basics.category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.product",
+    "label": "Categorical products",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.basics.universal",
+      "cat.limits.initial_terminal"
+    ],
+    "key_prerequisites": [
+      "cat.basics.universal",
+      "cat.limits.initial_terminal"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.coproduct",
+    "label": "Categorical coproducts",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.product",
+      "cat.basics.opposite"
+    ],
+    "key_prerequisites": [
+      "cat.limits.product",
+      "cat.basics.opposite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.equalizer",
+    "label": "Equalizers",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.product",
+      "cat.basics.morphisms"
+    ],
+    "key_prerequisites": [
+      "cat.limits.product",
+      "cat.basics.morphisms"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.coequalizer",
+    "label": "Coequalizers",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.equalizer",
+      "cat.basics.opposite"
+    ],
+    "key_prerequisites": [
+      "cat.limits.equalizer",
+      "cat.basics.opposite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.pullback",
+    "label": "Pullbacks",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.product",
+      "cat.limits.equalizer"
+    ],
+    "key_prerequisites": [
+      "cat.limits.product",
+      "cat.limits.equalizer"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.pushout",
+    "label": "Pushouts",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.pullback",
+      "cat.limits.coproduct"
+    ],
+    "key_prerequisites": [
+      "cat.limits.pullback",
+      "cat.limits.coproduct"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.cone",
+    "label": "Cones and categorical limits",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor",
+      "cat.limits.product",
+      "cat.limits.equalizer"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor",
+      "cat.limits.product"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.colimit",
+    "label": "Cocones and colimits",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.cone",
+      "cat.limits.coproduct",
+      "cat.limits.coequalizer"
+    ],
+    "key_prerequisites": [
+      "cat.limits.cone",
+      "cat.limits.coproduct"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.limits.preserves_limits",
+    "label": "Preservation of limits",
+    "domain": "category_theory",
+    "subdomain": "cat.limits",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.limits.cone",
+      "cat.limits.colimit"
+    ],
+    "key_prerequisites": [
+      "cat.limits.cone",
+      "cat.limits.colimit"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.adjunction",
+    "label": "Adjoint functors",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor",
+      "cat.yoneda.universal_element"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor",
+      "cat.yoneda.universal_element"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.unit_counit",
+    "label": "Unit and counit of an adjunction",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.natural_transformation"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.natural_transformation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.hom_set",
+    "label": "Hom-set definition of adjunction",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.yoneda.hom_functor"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.yoneda.hom_functor"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.free_forgetful",
+    "label": "Free-forgetful adjunctions",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.basics.concrete"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.basics.concrete"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.rapl_lacc",
+    "label": "Right adjoints preserve limits",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.limits.preserves_limits"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.limits.preserves_limits"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.kan_extension",
+    "label": "Kan extensions",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.functor_category"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.functor_category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.monad",
+    "label": "Monads",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.functor_category"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.adjunction",
+      "cat.functors.functor_category"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.kleisli",
+    "label": "Kleisli category of a monad",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.monad"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.monad"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.eilenberg_moore",
+    "label": "Eilenberg-Moore category",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.adjunctions_monads.monad",
+      "cat.adjunctions_monads.kleisli"
+    ],
+    "key_prerequisites": [
+      "cat.adjunctions_monads.monad",
+      "cat.adjunctions_monads.kleisli"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "cat.adjunctions_monads.abelian",
+    "label": "Additive functors and abelian categories",
+    "domain": "category_theory",
+    "subdomain": "cat.adjunctions_monads",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "cat.functors.functor",
+      "cat.limits.preserves_limits",
+      "abstract.structures.exact_functor"
+    ],
+    "key_prerequisites": [
+      "cat.functors.functor",
+      "cat.limits.preserves_limits"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  }
+]

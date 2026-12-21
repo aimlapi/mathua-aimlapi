@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Cocones and colimits: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Cocones and colimits",
+      "Identify the objects, morphisms and hypotheses in Cocones and colimits",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Cocones and colimits: core result",
+    "subgoals": [
+      "Explain the central statement for Cocones and colimits in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Cocones and colimits: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Cocones and colimits",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
