@@ -39,6 +39,7 @@ DOMAIN_LABELS = [
     ("statistics", "Statistics"),
     ("linear_algebra", "Linear Algebra"),
     ("discrete_math", "Discrete Math"),
+    ("logic", "Mathematical Logic"),
     ("data_structures_algorithms", "Data Structures & Algorithms"),
     ("complex_numbers", "Complex Numbers"),
     ("number_theory", "Number Theory"),

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Ordinals and well-ordering: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Ordinals and well-ordering",
+      "Identify every hypothesis and quantifier in Ordinals and well-ordering",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Ordinals and well-ordering: core result",
+    "subgoals": [
+      "Explain the central statement for Ordinals and well-ordering in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Ordinals and well-ordering: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Ordinals and well-ordering",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

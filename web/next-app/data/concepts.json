@@ -13660,7 +13660,8 @@
     "prerequisites": [
       "dsa.sets.unionfind",
       "dsa.graphs.traversal",
-      "graph.mst"
+      "graph.mst",
+      "dsa.sorting.heap"
     ],
     "subdomain": "data_structures_algorithms.graphs"
   },
@@ -24858,6 +24859,940 @@
     ],
     "subdomain": "linear_algebra.stability",
     "variants": []
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.syntax",
+    "key_prerequisites": [
+      "discrete.logic.predicates"
+    ],
+    "label": "Syntax of first-order logic",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.logic.predicates"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.structures",
+    "key_prerequisites": [
+      "logic.first_order.syntax",
+      "discrete.sets.relations"
+    ],
+    "label": "Structures and interpretations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.syntax",
+      "discrete.sets.relations"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.assignments",
+    "key_prerequisites": [
+      "logic.first_order.structures"
+    ],
+    "label": "Variable assignments",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.structures"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.satisfaction",
+    "key_prerequisites": [
+      "logic.first_order.assignments",
+      "discrete.logic.quantifiers"
+    ],
+    "label": "Tarski satisfaction and truth",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.assignments",
+      "discrete.logic.quantifiers"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.consequence",
+    "key_prerequisites": [
+      "logic.first_order.satisfaction",
+      "discrete.logic.satisfiability"
+    ],
+    "label": "Validity and semantic consequence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.satisfaction",
+      "discrete.logic.satisfiability"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.soundness",
+    "key_prerequisites": [
+      "logic.first_order.consequence",
+      "discrete.proof.cases"
+    ],
+    "label": "Soundness of proof systems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.consequence",
+      "discrete.proof.cases"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.completeness",
+    "key_prerequisites": [
+      "logic.first_order.soundness",
+      "discrete.proof.contradiction"
+    ],
+    "label": "Godel completeness theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.soundness",
+      "discrete.proof.contradiction"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.compactness",
+    "key_prerequisites": [
+      "logic.first_order.completeness",
+      "ra.order.completeness"
+    ],
+    "label": "Compactness theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.completeness",
+      "ra.order.completeness"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.lowenheim",
+    "key_prerequisites": [
+      "logic.first_order.satisfaction",
+      "ra.order.countable"
+    ],
+    "label": "Lowenheim-Skolem theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.satisfaction",
+      "ra.order.countable",
+      "discrete.proof.cases"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.first_order.ultraproduct",
+    "key_prerequisites": [
+      "logic.first_order.compactness",
+      "ra.order.zorn"
+    ],
+    "label": "Ultraproducts and Los theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.compactness",
+      "ra.order.zorn"
+    ],
+    "subdomain": "logic.first_order"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.elem_equivalence",
+    "key_prerequisites": [
+      "logic.first_order.satisfaction",
+      "logic.first_order.consequence"
+    ],
+    "label": "Elementary equivalence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.satisfaction",
+      "logic.first_order.consequence"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.embeddings",
+    "key_prerequisites": [
+      "logic.first_order.structures",
+      "logic.model_theory.elem_equivalence"
+    ],
+    "label": "Elementary embeddings and substructures",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.structures",
+      "logic.model_theory.elem_equivalence"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.quantifier_elim",
+    "key_prerequisites": [
+      "logic.first_order.consequence",
+      "logic.model_theory.elem_equivalence"
+    ],
+    "label": "Quantifier elimination",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.consequence",
+      "logic.model_theory.elem_equivalence"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.back_and_forth",
+    "key_prerequisites": [
+      "logic.model_theory.embeddings",
+      "discrete.sets.relations"
+    ],
+    "label": "Back-and-forth method",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.model_theory.embeddings",
+      "discrete.sets.relations"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.categoricity",
+    "key_prerequisites": [
+      "logic.model_theory.elem_equivalence",
+      "discrete.sets.countable"
+    ],
+    "label": "Categoricity in cardinalities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.model_theory.elem_equivalence",
+      "discrete.sets.countable"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.types",
+    "key_prerequisites": [
+      "logic.model_theory.quantifier_elim",
+      "discrete.sets.relations"
+    ],
+    "label": "Types and type spaces",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.model_theory.quantifier_elim",
+      "discrete.sets.relations"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.saturated",
+    "key_prerequisites": [
+      "logic.model_theory.types",
+      "logic.first_order.compactness"
+    ],
+    "label": "Saturated models",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.model_theory.types",
+      "logic.first_order.compactness"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.ominality",
+    "key_prerequisites": [
+      "logic.model_theory.quantifier_elim",
+      "ra.order.completeness"
+    ],
+    "label": "O-minimal structures",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.model_theory.quantifier_elim",
+      "ra.order.completeness"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.definable_sets",
+    "key_prerequisites": [
+      "logic.first_order.satisfaction",
+      "logic.model_theory.quantifier_elim"
+    ],
+    "label": "Definable sets",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.satisfaction",
+      "logic.model_theory.quantifier_elim"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.model_theory.decidable_theory",
+    "key_prerequisites": [
+      "logic.first_order.completeness",
+      "discrete.automata.decidability"
+    ],
+    "label": "Decidable and complete theories",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.first_order.completeness",
+      "discrete.automata.decidability"
+    ],
+    "subdomain": "logic.model_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.natural_deduction",
+    "key_prerequisites": [
+      "discrete.proof.cases"
+    ],
+    "label": "Natural deduction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.proof.cases"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.sequent_calculus",
+    "key_prerequisites": [
+      "logic.proof_theory.natural_deduction"
+    ],
+    "label": "Sequent calculus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.natural_deduction"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.cut_elimination",
+    "key_prerequisites": [
+      "logic.proof_theory.sequent_calculus"
+    ],
+    "label": "Cut elimination",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.sequent_calculus"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.peano_axioms",
+    "key_prerequisites": [
+      "discrete.proof.induction"
+    ],
+    "label": "Peano axioms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.proof.induction"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.representability",
+    "key_prerequisites": [
+      "logic.proof_theory.peano_axioms",
+      "discrete.automata.turing"
+    ],
+    "label": "Representability of recursive functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.peano_axioms",
+      "discrete.automata.turing"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.godel_numbering",
+    "key_prerequisites": [
+      "logic.proof_theory.representability",
+      "discrete.automata.turing"
+    ],
+    "label": "Godel numbering and diagonalization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.representability",
+      "discrete.automata.turing"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.first_incompleteness",
+    "key_prerequisites": [
+      "logic.proof_theory.godel_numbering",
+      "discrete.proof.diagonal"
+    ],
+    "label": "Godel first incompleteness theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.godel_numbering",
+      "discrete.proof.diagonal"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.second_incompleteness",
+    "key_prerequisites": [
+      "logic.proof_theory.first_incompleteness"
+    ],
+    "label": "Godel second incompleteness theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.first_incompleteness"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.tarski_undefinability",
+    "key_prerequisites": [
+      "logic.proof_theory.godel_numbering",
+      "discrete.proof.diagonal"
+    ],
+    "label": "Tarski undefinability theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.godel_numbering",
+      "discrete.proof.diagonal"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.proof_theory.lob_theorem",
+    "key_prerequisites": [
+      "logic.proof_theory.first_incompleteness"
+    ],
+    "label": "Lob theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.proof_theory.first_incompleteness"
+    ],
+    "subdomain": "logic.proof_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.zfc_axioms",
+    "key_prerequisites": [
+      "discrete.sets.operations",
+      "discrete.sets.partial_order"
+    ],
+    "label": "ZFC axioms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.sets.operations",
+      "discrete.sets.partial_order"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.ordinals",
+    "key_prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "discrete.sets.partial_order"
+    ],
+    "label": "Ordinals and well-ordering",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "discrete.sets.partial_order"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.transfinite_induction",
+    "key_prerequisites": [
+      "logic.set_theory.ordinals",
+      "discrete.proof.strong_induction"
+    ],
+    "label": "Transfinite induction and recursion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.ordinals",
+      "discrete.proof.strong_induction"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.cardinals",
+    "key_prerequisites": [
+      "logic.set_theory.ordinals",
+      "discrete.sets.cardinality"
+    ],
+    "label": "Cardinal arithmetic of sets",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.ordinals",
+      "discrete.sets.cardinality",
+      "ra.order.countable"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.cofinality",
+    "key_prerequisites": [
+      "logic.set_theory.ordinals",
+      "logic.set_theory.cardinals"
+    ],
+    "label": "Cofinality and regular cardinals",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.ordinals",
+      "logic.set_theory.cardinals"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.axiom_of_choice",
+    "key_prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "ra.order.zorn"
+    ],
+    "label": "Axiom of choice and equivalents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "ra.order.zorn"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.continuum_hypothesis",
+    "key_prerequisites": [
+      "logic.set_theory.cardinals",
+      "logic.set_theory.axiom_of_choice"
+    ],
+    "label": "Continuum hypothesis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.cardinals",
+      "logic.set_theory.axiom_of_choice"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.constructible",
+    "key_prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "logic.set_theory.ordinals"
+    ],
+    "label": "Constructible universe L",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "logic.set_theory.ordinals",
+      "discrete.proof.cases"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.forcing",
+    "key_prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "logic.set_theory.constructible"
+    ],
+    "label": "Forcing and generic extensions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.zfc_axioms",
+      "logic.set_theory.constructible",
+      "discrete.sets.relations"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.set_theory.independence_ch",
+    "key_prerequisites": [
+      "logic.set_theory.continuum_hypothesis",
+      "logic.set_theory.forcing"
+    ],
+    "label": "Independence of the continuum hypothesis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.set_theory.continuum_hypothesis",
+      "logic.set_theory.forcing"
+    ],
+    "subdomain": "logic.set_theory"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.recursive_functions",
+    "key_prerequisites": [
+      "discrete.automata.turing",
+      "discrete.proof.induction"
+    ],
+    "label": "Recursive and computable functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.automata.turing",
+      "discrete.proof.induction"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.turing_machines",
+    "key_prerequisites": [
+      "discrete.automata.turing",
+      "logic.computability_types.recursive_functions"
+    ],
+    "label": "Turing machines and computability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.automata.turing",
+      "logic.computability_types.recursive_functions"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.halting_problem",
+    "key_prerequisites": [
+      "logic.computability_types.turing_machines",
+      "discrete.proof.diagonal"
+    ],
+    "label": "Halting problem undecidability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.turing_machines",
+      "discrete.proof.diagonal"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.rice_theorem",
+    "key_prerequisites": [
+      "logic.computability_types.halting_problem"
+    ],
+    "label": "Rice theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.halting_problem"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.turing_degrees",
+    "key_prerequisites": [
+      "logic.computability_types.halting_problem",
+      "discrete.sets.countable"
+    ],
+    "label": "Turing degrees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.halting_problem",
+      "discrete.sets.countable"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.arithmetical_hierarchy",
+    "key_prerequisites": [
+      "logic.computability_types.recursive_functions",
+      "discrete.logic.predicates"
+    ],
+    "label": "Arithmetical hierarchy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.recursive_functions",
+      "discrete.logic.predicates"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.lambda_untyped",
+    "key_prerequisites": [
+      "logic.computability_types.recursive_functions"
+    ],
+    "label": "Untyped lambda calculus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.recursive_functions"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.lambda_typed",
+    "key_prerequisites": [
+      "logic.computability_types.lambda_untyped",
+      "discrete.proof.constructive"
+    ],
+    "label": "Simply typed lambda calculus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.lambda_untyped",
+      "discrete.proof.constructive"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.curry_howard",
+    "key_prerequisites": [
+      "logic.computability_types.lambda_typed",
+      "discrete.proof.constructive"
+    ],
+    "label": "Curry-Howard correspondence",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.lambda_typed",
+      "discrete.proof.constructive"
+    ],
+    "subdomain": "logic.computability_types"
+  },
+  {
+    "domain": "logic",
+    "grading_type": "numeric",
+    "id": "logic.computability_types.dependent_types",
+    "key_prerequisites": [
+      "logic.computability_types.curry_howard",
+      "logic.computability_types.lambda_typed"
+    ],
+    "label": "Dependent types and proof assistants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "logic.computability_types.curry_howard",
+      "logic.computability_types.lambda_typed"
+    ],
+    "subdomain": "logic.computability_types"
   },
   {
     "domain": "machine_learning",

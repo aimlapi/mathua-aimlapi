@@ -27,6 +27,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
 	"github.com/chuma-beep/mathua/internal/generator/graphtheory"
 	"github.com/chuma-beep/mathua/internal/generator/linalg"
+	"github.com/chuma-beep/mathua/internal/generator/logic"
 	"github.com/chuma-beep/mathua/internal/generator/machinelearning"
 	"github.com/chuma-beep/mathua/internal/generator/numerical"
 	"github.com/chuma-beep/mathua/internal/generator/numtheory"
@@ -65,6 +66,7 @@ func Register(reg *generator.Registry) {
 	abstract.Register(reg)
 	topology.Register(reg)
 	optimization.Register(reg)
+	logic.Register(reg)
 	graphtheory.Register(reg)
 	combinatorics.Register(reg)
 	probability.Register(reg)

@@ -3039,5 +3039,32 @@
       "dsa.graphs.shortest",
       "dsa.graphs.mst"
     ]
+  },
+  {
+    "id": "logic",
+    "name": "Mathematical Logic and Foundations",
+    "grade": "university",
+    "description": "First-order syntax and semantics, model theory, proof theory, set theory and computability, with dependent type theory.",
+    "targets": [
+      "logic.first_order.lowenheim",
+      "logic.first_order.ultraproduct",
+      "logic.model_theory.back_and_forth",
+      "logic.model_theory.categoricity",
+      "logic.model_theory.saturated",
+      "logic.model_theory.ominality",
+      "logic.model_theory.definable_sets",
+      "logic.model_theory.decidable_theory",
+      "logic.proof_theory.cut_elimination",
+      "logic.proof_theory.second_incompleteness",
+      "logic.proof_theory.tarski_undefinability",
+      "logic.proof_theory.lob_theorem",
+      "logic.set_theory.transfinite_induction",
+      "logic.set_theory.cofinality",
+      "logic.set_theory.independence_ch",
+      "logic.computability_types.rice_theorem",
+      "logic.computability_types.turing_degrees",
+      "logic.computability_types.arithmetical_hierarchy",
+      "logic.computability_types.dependent_types"
+    ]
   }
 ]

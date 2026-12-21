@@ -49,8 +49,7 @@ write, not by the writer's own success message.
 
 ### Result
 
-The campaign closed on 2026-12-02: **3030 concepts across 25 domains and 9090 knowledge
-points score `strong`**, with no concept left on the rubric. Verification:
+The campaign closed on 2026-12-02: **the 3030-concept corpus then held across a 25-domain structure and 9090 knowledge points then held scored `strong`**, with no concept left on the rubric. Verification:
 
 - `python3 scripts/audit_depth.py --quiet` regenerated the baseline.
 - `python3 scripts/audit_depth.py --check` confirmed the baseline was current.
@@ -329,7 +328,7 @@ tall narrow strip, and fitView shrank it further.
 Four changes, in order of the learner's path:
 
 1. **All becomes a domain overview.** With no domain, goal or focus, the page renders a grid
-   of 25 domain cards with concept counts and, when signed in, learned counts. Clicking a card
+   of 25 domain cards at the time with concept counts and, when signed in, learned counts. Clicking a card
    applies that domain filter. This is the legible answer to "show me everything": one card
    per subject, not 3030 labels.
 2. **A subset is laid out as a subset.** A domain, concept focus or goal path re-runs dagre
@@ -351,7 +350,7 @@ where the node count is bounded by the mounted set.
 
 ### Verification
 
-- `/graph` shows 25 domain cards and 0 flow nodes. Clicking Calculus I opens
+- `/graph` shows 25 domain cards at the time and 0 flow nodes. Clicking Calculus I opens
   `?domain=calc1` with 276 mounted nodes.
 - At 1440px the viewport transform is `scale(0.55)`, and 65 nodes are rendered in the DOM at
   once because React Flow virtualises the rest. Labels such as "Cauchy's convergen…" and

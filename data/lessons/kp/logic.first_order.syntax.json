@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Syntax of first-order logic: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Syntax of first-order logic",
+      "Identify every hypothesis and quantifier in Syntax of first-order logic",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Syntax of first-order logic: core result",
+    "subgoals": [
+      "Explain the central statement for Syntax of first-order logic in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Syntax of first-order logic: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Syntax of first-order logic",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

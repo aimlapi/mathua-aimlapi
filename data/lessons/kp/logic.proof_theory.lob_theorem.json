@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lob theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Lob theorem",
+      "Identify every hypothesis and quantifier in Lob theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lob theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Lob theorem in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lob theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lob theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

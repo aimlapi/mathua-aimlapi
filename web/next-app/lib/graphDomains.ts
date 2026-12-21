@@ -28,6 +28,7 @@ const DOMAIN_COLORS = {
   numerical_analysis:   '#fbbf24',
   real_analysis:        '#a78bfa',
   optimization:         '#2dd4bf',
+  logic:                '#93c5fd',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -56,6 +57,7 @@ const DOMAIN_COLORS_LIGHT = {
   numerical_analysis:   '#b07d0a',
   real_analysis:        '#6d46c9',
   optimization:         '#0f766e',
+  logic:                '#2563eb',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -84,6 +86,7 @@ export const DOMAIN_ORDER = [
   'numerical_analysis',
   'real_analysis',
   'optimization',
+  'logic',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -112,6 +115,7 @@ export const DOMAIN_LABELS = {
   numerical_analysis: 'Numerical Analysis',
   real_analysis: 'Real Analysis',
   optimization: 'Optimization',
+  logic: 'Mathematical Logic',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

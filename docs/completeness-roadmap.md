@@ -44,22 +44,22 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,030 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 25 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 31 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,030 / 3,030 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,030 entries across 3,030 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,080 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 26 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 32 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,080 / 3,080 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,080 entries across 3,080 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,030 files, 9,090 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,030 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,080 files, 9,240 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,080 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 24 of 24 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 25 of 25 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
-Several advanced fields already have real multi-concept subdomains inside the current 25 domains.
+Several advanced fields already have real multi-concept subdomains inside the corpus.
 Every wave proposal must record an explicit overlap boundary against these existing clusters:
 
 - **Differential geometry pieces** already in `calc3` (`calc.vec.christoffel`,
@@ -184,7 +184,7 @@ that every new wave inherits.
 
 All seven Stage 1 tasks are complete and the recorded structural checks pass:
 
-- `arith.place.base_five` now includes a named misconception and a related-concepts section, so all 3,030 concepts are `strong`.
+- `arith.place.base_five` now includes a named misconception and a related-concepts section, so the 3,030-concept Stage 1 snapshot was `strong`.
 - `scripts/audit_depth.py` skips `enrichment.json`; the depth baseline reports 25 domains and 3,030 concepts.
 - The 57 shared lesson sources serving 158 concepts were split into 101 new dedicated authored files. Every concept now owns one unique source, the five `stat.prob.*` lessons are distinct concept-specific files, and the three derivative rule lessons are separate focused lessons. Attribution records stay keyed by concept, and `data/expansion-baseline.json` records the intentional Stage 1 remapping.
 - All 31 orphan caption candidates were resolved by converting 29 `Solution` labels to bold headings and removing two stripped graph captions; `docs/lesson-media.md` and `data/lessons/figure-audit.json` now report 0 candidates.
@@ -240,7 +240,7 @@ Ordered by prerequisite readiness in the current DAG and unifying leverage acros
 domains. Every domain in Stage 3 uses the `proof` band in `scripts/audit_depth.py` (requiring
 definitions, theorem statements, proofs or proof sketches, worked examples and counterexamples).
 
-- [ ] **Task 3.1 — Wave 12: Mathematical Logic & Foundations (`logic`, course `logic`, +50 concepts)**
+- [x] **Task 3.1 — Wave 12: Mathematical Logic & Foundations (`logic`, course `logic`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `logic.first_order` — syntax, structures, Tarski semantics, soundness, Godel completeness,
        compactness, Lowenheim-Skolem, ultraproducts intro
@@ -258,6 +258,10 @@ definitions, theorem statements, proofs or proof sketches, worked examples and c
   - **Prerequisites:** `discrete_math.{logic,sets,proof,automata}`, `real_analysis.order`.
   - **Overlap boundary:** Do not repeat truth tables, basic quantifiers, DFA/NFA/CFG or NP
     completeness already in `discrete_math`.
+
+#### Wave 12 completion record (2026-12-21)
+
+Wave 12 is complete. It adds the `logic` domain with 50 concepts across five subdomains, the `logic` course with 19 measured targets that reach all 50 concepts, 150 numeric families in `internal/generator/logic`, 50 authored lessons and 50 KP shards. The package has independent recomputation tests, and the generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 12 as delivered and `docs/expansion-waves/wave-12-review.md` records the wave review.
 
 - [ ] **Task 3.2 — Wave 13: Category Theory (`category_theory`, course `cat`, +50 concepts)**
   - **Subdomains (10 concepts each):**

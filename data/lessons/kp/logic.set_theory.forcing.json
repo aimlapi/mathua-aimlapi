@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Forcing and generic extensions: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Forcing and generic extensions",
+      "Identify every hypothesis and quantifier in Forcing and generic extensions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Forcing and generic extensions: core result",
+    "subgoals": [
+      "Explain the central statement for Forcing and generic extensions in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Forcing and generic extensions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Forcing and generic extensions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

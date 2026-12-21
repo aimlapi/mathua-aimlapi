@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Untyped lambda calculus: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Untyped lambda calculus",
+      "Identify every hypothesis and quantifier in Untyped lambda calculus",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Untyped lambda calculus: core result",
+    "subgoals": [
+      "Explain the central statement for Untyped lambda calculus in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Untyped lambda calculus: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Untyped lambda calculus",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Elementary embeddings and substructures: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Elementary embeddings and substructures",
+      "Identify every hypothesis and quantifier in Elementary embeddings and substructures",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Elementary embeddings and substructures: core result",
+    "subgoals": [
+      "Explain the central statement for Elementary embeddings and substructures in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Elementary embeddings and substructures: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Elementary embeddings and substructures",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

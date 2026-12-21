@@ -12118,5 +12118,205 @@
   {
     "concept_id": "dsa.trees.bst",
     "source": "authored/dsa.trees.bst.md"
+  },
+  {
+    "concept_id": "logic.first_order.syntax",
+    "source": "authored/logic.first_order.syntax.md"
+  },
+  {
+    "concept_id": "logic.first_order.structures",
+    "source": "authored/logic.first_order.structures.md"
+  },
+  {
+    "concept_id": "logic.first_order.assignments",
+    "source": "authored/logic.first_order.assignments.md"
+  },
+  {
+    "concept_id": "logic.first_order.satisfaction",
+    "source": "authored/logic.first_order.satisfaction.md"
+  },
+  {
+    "concept_id": "logic.first_order.consequence",
+    "source": "authored/logic.first_order.consequence.md"
+  },
+  {
+    "concept_id": "logic.first_order.soundness",
+    "source": "authored/logic.first_order.soundness.md"
+  },
+  {
+    "concept_id": "logic.first_order.completeness",
+    "source": "authored/logic.first_order.completeness.md"
+  },
+  {
+    "concept_id": "logic.first_order.compactness",
+    "source": "authored/logic.first_order.compactness.md"
+  },
+  {
+    "concept_id": "logic.first_order.lowenheim",
+    "source": "authored/logic.first_order.lowenheim.md"
+  },
+  {
+    "concept_id": "logic.first_order.ultraproduct",
+    "source": "authored/logic.first_order.ultraproduct.md"
+  },
+  {
+    "concept_id": "logic.model_theory.elem_equivalence",
+    "source": "authored/logic.model_theory.elem_equivalence.md"
+  },
+  {
+    "concept_id": "logic.model_theory.embeddings",
+    "source": "authored/logic.model_theory.embeddings.md"
+  },
+  {
+    "concept_id": "logic.model_theory.quantifier_elim",
+    "source": "authored/logic.model_theory.quantifier_elim.md"
+  },
+  {
+    "concept_id": "logic.model_theory.back_and_forth",
+    "source": "authored/logic.model_theory.back_and_forth.md"
+  },
+  {
+    "concept_id": "logic.model_theory.categoricity",
+    "source": "authored/logic.model_theory.categoricity.md"
+  },
+  {
+    "concept_id": "logic.model_theory.types",
+    "source": "authored/logic.model_theory.types.md"
+  },
+  {
+    "concept_id": "logic.model_theory.saturated",
+    "source": "authored/logic.model_theory.saturated.md"
+  },
+  {
+    "concept_id": "logic.model_theory.ominality",
+    "source": "authored/logic.model_theory.ominality.md"
+  },
+  {
+    "concept_id": "logic.model_theory.definable_sets",
+    "source": "authored/logic.model_theory.definable_sets.md"
+  },
+  {
+    "concept_id": "logic.model_theory.decidable_theory",
+    "source": "authored/logic.model_theory.decidable_theory.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.natural_deduction",
+    "source": "authored/logic.proof_theory.natural_deduction.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.sequent_calculus",
+    "source": "authored/logic.proof_theory.sequent_calculus.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.cut_elimination",
+    "source": "authored/logic.proof_theory.cut_elimination.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.peano_axioms",
+    "source": "authored/logic.proof_theory.peano_axioms.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.representability",
+    "source": "authored/logic.proof_theory.representability.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.godel_numbering",
+    "source": "authored/logic.proof_theory.godel_numbering.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.first_incompleteness",
+    "source": "authored/logic.proof_theory.first_incompleteness.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.second_incompleteness",
+    "source": "authored/logic.proof_theory.second_incompleteness.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.tarski_undefinability",
+    "source": "authored/logic.proof_theory.tarski_undefinability.md"
+  },
+  {
+    "concept_id": "logic.proof_theory.lob_theorem",
+    "source": "authored/logic.proof_theory.lob_theorem.md"
+  },
+  {
+    "concept_id": "logic.set_theory.zfc_axioms",
+    "source": "authored/logic.set_theory.zfc_axioms.md"
+  },
+  {
+    "concept_id": "logic.set_theory.ordinals",
+    "source": "authored/logic.set_theory.ordinals.md"
+  },
+  {
+    "concept_id": "logic.set_theory.transfinite_induction",
+    "source": "authored/logic.set_theory.transfinite_induction.md"
+  },
+  {
+    "concept_id": "logic.set_theory.cardinals",
+    "source": "authored/logic.set_theory.cardinals.md"
+  },
+  {
+    "concept_id": "logic.set_theory.cofinality",
+    "source": "authored/logic.set_theory.cofinality.md"
+  },
+  {
+    "concept_id": "logic.set_theory.axiom_of_choice",
+    "source": "authored/logic.set_theory.axiom_of_choice.md"
+  },
+  {
+    "concept_id": "logic.set_theory.continuum_hypothesis",
+    "source": "authored/logic.set_theory.continuum_hypothesis.md"
+  },
+  {
+    "concept_id": "logic.set_theory.constructible",
+    "source": "authored/logic.set_theory.constructible.md"
+  },
+  {
+    "concept_id": "logic.set_theory.forcing",
+    "source": "authored/logic.set_theory.forcing.md"
+  },
+  {
+    "concept_id": "logic.set_theory.independence_ch",
+    "source": "authored/logic.set_theory.independence_ch.md"
+  },
+  {
+    "concept_id": "logic.computability_types.recursive_functions",
+    "source": "authored/logic.computability_types.recursive_functions.md"
+  },
+  {
+    "concept_id": "logic.computability_types.turing_machines",
+    "source": "authored/logic.computability_types.turing_machines.md"
+  },
+  {
+    "concept_id": "logic.computability_types.halting_problem",
+    "source": "authored/logic.computability_types.halting_problem.md"
+  },
+  {
+    "concept_id": "logic.computability_types.rice_theorem",
+    "source": "authored/logic.computability_types.rice_theorem.md"
+  },
+  {
+    "concept_id": "logic.computability_types.turing_degrees",
+    "source": "authored/logic.computability_types.turing_degrees.md"
+  },
+  {
+    "concept_id": "logic.computability_types.arithmetical_hierarchy",
+    "source": "authored/logic.computability_types.arithmetical_hierarchy.md"
+  },
+  {
+    "concept_id": "logic.computability_types.lambda_untyped",
+    "source": "authored/logic.computability_types.lambda_untyped.md"
+  },
+  {
+    "concept_id": "logic.computability_types.lambda_typed",
+    "source": "authored/logic.computability_types.lambda_typed.md"
+  },
+  {
+    "concept_id": "logic.computability_types.curry_howard",
+    "source": "authored/logic.computability_types.curry_howard.md"
+  },
+  {
+    "concept_id": "logic.computability_types.dependent_types",
+    "source": "authored/logic.computability_types.dependent_types.md"
   }
 ]

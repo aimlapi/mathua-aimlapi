@@ -1,0 +1,2503 @@
+{
+  "wave": 12,
+  "pilot_size": 10,
+  "domain_adds": {
+    "logic": 50
+  },
+  "concepts": [
+    {
+      "id": "logic.first_order.syntax",
+      "label": "Syntax of first-order logic",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.logic.predicates"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Syntax of first-order logic: definitions and notation",
+        "Syntax of first-order logic: core result",
+        "Syntax of first-order logic: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Syntax of first-order logic: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Syntax of first-order logic",
+            "Identify every hypothesis and quantifier in Syntax of first-order logic",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Syntax of first-order logic: core result",
+          "subgoals": [
+            "Explain the central statement for Syntax of first-order logic in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Syntax of first-order logic: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Syntax of first-order logic",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.syntax.md"
+    },
+    {
+      "id": "logic.first_order.structures",
+      "label": "Structures and interpretations",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.syntax",
+        "discrete.sets.relations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Structures and interpretations: definitions and notation",
+        "Structures and interpretations: core result",
+        "Structures and interpretations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Structures and interpretations: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Structures and interpretations",
+            "Identify every hypothesis and quantifier in Structures and interpretations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Structures and interpretations: core result",
+          "subgoals": [
+            "Explain the central statement for Structures and interpretations in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Structures and interpretations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Structures and interpretations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.structures.md"
+    },
+    {
+      "id": "logic.first_order.assignments",
+      "label": "Variable assignments",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.structures"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Variable assignments: definitions and notation",
+        "Variable assignments: core result",
+        "Variable assignments: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Variable assignments: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Variable assignments",
+            "Identify every hypothesis and quantifier in Variable assignments",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Variable assignments: core result",
+          "subgoals": [
+            "Explain the central statement for Variable assignments in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Variable assignments: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Variable assignments",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.assignments.md"
+    },
+    {
+      "id": "logic.first_order.satisfaction",
+      "label": "Tarski satisfaction and truth",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.assignments",
+        "discrete.logic.quantifiers"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Tarski satisfaction and truth: definitions and notation",
+        "Tarski satisfaction and truth: core result",
+        "Tarski satisfaction and truth: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Tarski satisfaction and truth: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Tarski satisfaction and truth",
+            "Identify every hypothesis and quantifier in Tarski satisfaction and truth",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Tarski satisfaction and truth: core result",
+          "subgoals": [
+            "Explain the central statement for Tarski satisfaction and truth in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Tarski satisfaction and truth: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Tarski satisfaction and truth",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.satisfaction.md"
+    },
+    {
+      "id": "logic.first_order.consequence",
+      "label": "Validity and semantic consequence",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.satisfaction",
+        "discrete.logic.satisfiability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Validity and semantic consequence: definitions and notation",
+        "Validity and semantic consequence: core result",
+        "Validity and semantic consequence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Validity and semantic consequence: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Validity and semantic consequence",
+            "Identify every hypothesis and quantifier in Validity and semantic consequence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Validity and semantic consequence: core result",
+          "subgoals": [
+            "Explain the central statement for Validity and semantic consequence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Validity and semantic consequence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Validity and semantic consequence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.consequence.md"
+    },
+    {
+      "id": "logic.first_order.soundness",
+      "label": "Soundness of proof systems",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.consequence",
+        "discrete.proof.cases"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Soundness of proof systems: definitions and notation",
+        "Soundness of proof systems: core result",
+        "Soundness of proof systems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Soundness of proof systems: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Soundness of proof systems",
+            "Identify every hypothesis and quantifier in Soundness of proof systems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Soundness of proof systems: core result",
+          "subgoals": [
+            "Explain the central statement for Soundness of proof systems in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Soundness of proof systems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Soundness of proof systems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.soundness.md"
+    },
+    {
+      "id": "logic.first_order.completeness",
+      "label": "Godel completeness theorem",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.soundness",
+        "discrete.proof.contradiction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Godel completeness theorem: definitions and notation",
+        "Godel completeness theorem: core result",
+        "Godel completeness theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Godel completeness theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Godel completeness theorem",
+            "Identify every hypothesis and quantifier in Godel completeness theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Godel completeness theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Godel completeness theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Godel completeness theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Godel completeness theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.completeness.md"
+    },
+    {
+      "id": "logic.first_order.compactness",
+      "label": "Compactness theorem",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.completeness",
+        "real_analysis.order.completeness"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Compactness theorem: definitions and notation",
+        "Compactness theorem: core result",
+        "Compactness theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Compactness theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Compactness theorem",
+            "Identify every hypothesis and quantifier in Compactness theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Compactness theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Compactness theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Compactness theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Compactness theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.compactness.md"
+    },
+    {
+      "id": "logic.first_order.lowenheim",
+      "label": "Lowenheim-Skolem theorem",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.satisfaction",
+        "real_analysis.order.countable",
+        "discrete.proof.cases"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lowenheim-Skolem theorem: definitions and notation",
+        "Lowenheim-Skolem theorem: core result",
+        "Lowenheim-Skolem theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lowenheim-Skolem theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Lowenheim-Skolem theorem",
+            "Identify every hypothesis and quantifier in Lowenheim-Skolem theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lowenheim-Skolem theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Lowenheim-Skolem theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lowenheim-Skolem theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lowenheim-Skolem theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.lowenheim.md"
+    },
+    {
+      "id": "logic.first_order.ultraproduct",
+      "label": "Ultraproducts and Los theorem",
+      "domain": "logic",
+      "subdomain": "logic.first_order",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.compactness",
+        "real_analysis.order.zorn"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ultraproducts and Los theorem: definitions and notation",
+        "Ultraproducts and Los theorem: core result",
+        "Ultraproducts and Los theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ultraproducts and Los theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Ultraproducts and Los theorem",
+            "Identify every hypothesis and quantifier in Ultraproducts and Los theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ultraproducts and Los theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Ultraproducts and Los theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ultraproducts and Los theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ultraproducts and Los theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.first_order.ultraproduct.md"
+    },
+    {
+      "id": "logic.model_theory.elem_equivalence",
+      "label": "Elementary equivalence",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.satisfaction",
+        "logic.first_order.consequence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elementary equivalence: definitions and notation",
+        "Elementary equivalence: core result",
+        "Elementary equivalence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elementary equivalence: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Elementary equivalence",
+            "Identify every hypothesis and quantifier in Elementary equivalence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elementary equivalence: core result",
+          "subgoals": [
+            "Explain the central statement for Elementary equivalence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elementary equivalence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elementary equivalence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.elem_equivalence.md"
+    },
+    {
+      "id": "logic.model_theory.embeddings",
+      "label": "Elementary embeddings and substructures",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.structures",
+        "logic.model_theory.elem_equivalence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elementary embeddings and substructures: definitions and notation",
+        "Elementary embeddings and substructures: core result",
+        "Elementary embeddings and substructures: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elementary embeddings and substructures: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Elementary embeddings and substructures",
+            "Identify every hypothesis and quantifier in Elementary embeddings and substructures",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elementary embeddings and substructures: core result",
+          "subgoals": [
+            "Explain the central statement for Elementary embeddings and substructures in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elementary embeddings and substructures: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elementary embeddings and substructures",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.embeddings.md"
+    },
+    {
+      "id": "logic.model_theory.quantifier_elim",
+      "label": "Quantifier elimination",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.consequence",
+        "logic.model_theory.elem_equivalence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quantifier elimination: definitions and notation",
+        "Quantifier elimination: core result",
+        "Quantifier elimination: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quantifier elimination: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Quantifier elimination",
+            "Identify every hypothesis and quantifier in Quantifier elimination",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quantifier elimination: core result",
+          "subgoals": [
+            "Explain the central statement for Quantifier elimination in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quantifier elimination: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quantifier elimination",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.quantifier_elim.md"
+    },
+    {
+      "id": "logic.model_theory.back_and_forth",
+      "label": "Back-and-forth method",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.model_theory.embeddings",
+        "discrete.sets.relations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Back-and-forth method: definitions and notation",
+        "Back-and-forth method: core result",
+        "Back-and-forth method: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Back-and-forth method: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Back-and-forth method",
+            "Identify every hypothesis and quantifier in Back-and-forth method",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Back-and-forth method: core result",
+          "subgoals": [
+            "Explain the central statement for Back-and-forth method in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Back-and-forth method: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Back-and-forth method",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.back_and_forth.md"
+    },
+    {
+      "id": "logic.model_theory.categoricity",
+      "label": "Categoricity in cardinalities",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.model_theory.elem_equivalence",
+        "discrete.sets.countable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Categoricity in cardinalities: definitions and notation",
+        "Categoricity in cardinalities: core result",
+        "Categoricity in cardinalities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Categoricity in cardinalities: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Categoricity in cardinalities",
+            "Identify every hypothesis and quantifier in Categoricity in cardinalities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Categoricity in cardinalities: core result",
+          "subgoals": [
+            "Explain the central statement for Categoricity in cardinalities in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Categoricity in cardinalities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Categoricity in cardinalities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.categoricity.md"
+    },
+    {
+      "id": "logic.model_theory.types",
+      "label": "Types and type spaces",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.model_theory.quantifier_elim",
+        "discrete.sets.relations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Types and type spaces: definitions and notation",
+        "Types and type spaces: core result",
+        "Types and type spaces: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Types and type spaces: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Types and type spaces",
+            "Identify every hypothesis and quantifier in Types and type spaces",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Types and type spaces: core result",
+          "subgoals": [
+            "Explain the central statement for Types and type spaces in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Types and type spaces: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Types and type spaces",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.types.md"
+    },
+    {
+      "id": "logic.model_theory.saturated",
+      "label": "Saturated models",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.model_theory.types",
+        "logic.first_order.compactness"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Saturated models: definitions and notation",
+        "Saturated models: core result",
+        "Saturated models: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Saturated models: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Saturated models",
+            "Identify every hypothesis and quantifier in Saturated models",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Saturated models: core result",
+          "subgoals": [
+            "Explain the central statement for Saturated models in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Saturated models: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Saturated models",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.saturated.md"
+    },
+    {
+      "id": "logic.model_theory.ominality",
+      "label": "O-minimal structures",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.model_theory.quantifier_elim",
+        "real_analysis.order.completeness"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "O-minimal structures: definitions and notation",
+        "O-minimal structures: core result",
+        "O-minimal structures: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "O-minimal structures: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for O-minimal structures",
+            "Identify every hypothesis and quantifier in O-minimal structures",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "O-minimal structures: core result",
+          "subgoals": [
+            "Explain the central statement for O-minimal structures in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "O-minimal structures: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for O-minimal structures",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.ominality.md"
+    },
+    {
+      "id": "logic.model_theory.definable_sets",
+      "label": "Definable sets",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.satisfaction",
+        "logic.model_theory.quantifier_elim"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Definable sets: definitions and notation",
+        "Definable sets: core result",
+        "Definable sets: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Definable sets: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Definable sets",
+            "Identify every hypothesis and quantifier in Definable sets",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Definable sets: core result",
+          "subgoals": [
+            "Explain the central statement for Definable sets in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Definable sets: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Definable sets",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.definable_sets.md"
+    },
+    {
+      "id": "logic.model_theory.decidable_theory",
+      "label": "Decidable and complete theories",
+      "domain": "logic",
+      "subdomain": "logic.model_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.first_order.completeness",
+        "discrete.automata.decidability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Decidable and complete theories: definitions and notation",
+        "Decidable and complete theories: core result",
+        "Decidable and complete theories: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Decidable and complete theories: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Decidable and complete theories",
+            "Identify every hypothesis and quantifier in Decidable and complete theories",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Decidable and complete theories: core result",
+          "subgoals": [
+            "Explain the central statement for Decidable and complete theories in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Decidable and complete theories: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Decidable and complete theories",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.model_theory.decidable_theory.md"
+    },
+    {
+      "id": "logic.proof_theory.natural_deduction",
+      "label": "Natural deduction",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.proof.cases"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Natural deduction: definitions and notation",
+        "Natural deduction: core result",
+        "Natural deduction: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Natural deduction: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Natural deduction",
+            "Identify every hypothesis and quantifier in Natural deduction",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Natural deduction: core result",
+          "subgoals": [
+            "Explain the central statement for Natural deduction in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Natural deduction: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Natural deduction",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.natural_deduction.md"
+    },
+    {
+      "id": "logic.proof_theory.sequent_calculus",
+      "label": "Sequent calculus",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.natural_deduction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Sequent calculus: definitions and notation",
+        "Sequent calculus: core result",
+        "Sequent calculus: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Sequent calculus: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Sequent calculus",
+            "Identify every hypothesis and quantifier in Sequent calculus",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Sequent calculus: core result",
+          "subgoals": [
+            "Explain the central statement for Sequent calculus in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Sequent calculus: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Sequent calculus",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.sequent_calculus.md"
+    },
+    {
+      "id": "logic.proof_theory.cut_elimination",
+      "label": "Cut elimination",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.sequent_calculus"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cut elimination: definitions and notation",
+        "Cut elimination: core result",
+        "Cut elimination: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cut elimination: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Cut elimination",
+            "Identify every hypothesis and quantifier in Cut elimination",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cut elimination: core result",
+          "subgoals": [
+            "Explain the central statement for Cut elimination in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cut elimination: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cut elimination",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.cut_elimination.md"
+    },
+    {
+      "id": "logic.proof_theory.peano_axioms",
+      "label": "Peano axioms",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.proof.induction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Peano axioms: definitions and notation",
+        "Peano axioms: core result",
+        "Peano axioms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Peano axioms: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Peano axioms",
+            "Identify every hypothesis and quantifier in Peano axioms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Peano axioms: core result",
+          "subgoals": [
+            "Explain the central statement for Peano axioms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Peano axioms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Peano axioms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.peano_axioms.md"
+    },
+    {
+      "id": "logic.proof_theory.representability",
+      "label": "Representability of recursive functions",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.peano_axioms",
+        "discrete.automata.turing"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Representability of recursive functions: definitions and notation",
+        "Representability of recursive functions: core result",
+        "Representability of recursive functions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Representability of recursive functions: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Representability of recursive functions",
+            "Identify every hypothesis and quantifier in Representability of recursive functions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Representability of recursive functions: core result",
+          "subgoals": [
+            "Explain the central statement for Representability of recursive functions in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Representability of recursive functions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Representability of recursive functions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.representability.md"
+    },
+    {
+      "id": "logic.proof_theory.godel_numbering",
+      "label": "Godel numbering and diagonalization",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.representability",
+        "discrete.automata.turing"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Godel numbering and diagonalization: definitions and notation",
+        "Godel numbering and diagonalization: core result",
+        "Godel numbering and diagonalization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Godel numbering and diagonalization: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Godel numbering and diagonalization",
+            "Identify every hypothesis and quantifier in Godel numbering and diagonalization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Godel numbering and diagonalization: core result",
+          "subgoals": [
+            "Explain the central statement for Godel numbering and diagonalization in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Godel numbering and diagonalization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Godel numbering and diagonalization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.godel_numbering.md"
+    },
+    {
+      "id": "logic.proof_theory.first_incompleteness",
+      "label": "Godel first incompleteness theorem",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.godel_numbering",
+        "discrete.proof.diagonal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Godel first incompleteness theorem: definitions and notation",
+        "Godel first incompleteness theorem: core result",
+        "Godel first incompleteness theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Godel first incompleteness theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Godel first incompleteness theorem",
+            "Identify every hypothesis and quantifier in Godel first incompleteness theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Godel first incompleteness theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Godel first incompleteness theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Godel first incompleteness theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Godel first incompleteness theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.first_incompleteness.md"
+    },
+    {
+      "id": "logic.proof_theory.second_incompleteness",
+      "label": "Godel second incompleteness theorem",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.first_incompleteness"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Godel second incompleteness theorem: definitions and notation",
+        "Godel second incompleteness theorem: core result",
+        "Godel second incompleteness theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Godel second incompleteness theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Godel second incompleteness theorem",
+            "Identify every hypothesis and quantifier in Godel second incompleteness theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Godel second incompleteness theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Godel second incompleteness theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Godel second incompleteness theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Godel second incompleteness theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.second_incompleteness.md"
+    },
+    {
+      "id": "logic.proof_theory.tarski_undefinability",
+      "label": "Tarski undefinability theorem",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.godel_numbering",
+        "discrete.proof.diagonal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Tarski undefinability theorem: definitions and notation",
+        "Tarski undefinability theorem: core result",
+        "Tarski undefinability theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Tarski undefinability theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Tarski undefinability theorem",
+            "Identify every hypothesis and quantifier in Tarski undefinability theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Tarski undefinability theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Tarski undefinability theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Tarski undefinability theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Tarski undefinability theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.tarski_undefinability.md"
+    },
+    {
+      "id": "logic.proof_theory.lob_theorem",
+      "label": "Lob theorem",
+      "domain": "logic",
+      "subdomain": "logic.proof_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.proof_theory.first_incompleteness"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lob theorem: definitions and notation",
+        "Lob theorem: core result",
+        "Lob theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lob theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Lob theorem",
+            "Identify every hypothesis and quantifier in Lob theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lob theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Lob theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lob theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lob theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.proof_theory.lob_theorem.md"
+    },
+    {
+      "id": "logic.set_theory.zfc_axioms",
+      "label": "ZFC axioms",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.sets.operations",
+        "discrete.sets.partial_order"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "ZFC axioms: definitions and notation",
+        "ZFC axioms: core result",
+        "ZFC axioms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "ZFC axioms: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for ZFC axioms",
+            "Identify every hypothesis and quantifier in ZFC axioms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "ZFC axioms: core result",
+          "subgoals": [
+            "Explain the central statement for ZFC axioms in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "ZFC axioms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for ZFC axioms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.zfc_axioms.md"
+    },
+    {
+      "id": "logic.set_theory.ordinals",
+      "label": "Ordinals and well-ordering",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.zfc_axioms",
+        "discrete.sets.partial_order"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ordinals and well-ordering: definitions and notation",
+        "Ordinals and well-ordering: core result",
+        "Ordinals and well-ordering: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ordinals and well-ordering: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Ordinals and well-ordering",
+            "Identify every hypothesis and quantifier in Ordinals and well-ordering",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ordinals and well-ordering: core result",
+          "subgoals": [
+            "Explain the central statement for Ordinals and well-ordering in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ordinals and well-ordering: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ordinals and well-ordering",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.ordinals.md"
+    },
+    {
+      "id": "logic.set_theory.transfinite_induction",
+      "label": "Transfinite induction and recursion",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.ordinals",
+        "discrete.proof.strong_induction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Transfinite induction and recursion: definitions and notation",
+        "Transfinite induction and recursion: core result",
+        "Transfinite induction and recursion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Transfinite induction and recursion: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Transfinite induction and recursion",
+            "Identify every hypothesis and quantifier in Transfinite induction and recursion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Transfinite induction and recursion: core result",
+          "subgoals": [
+            "Explain the central statement for Transfinite induction and recursion in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Transfinite induction and recursion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Transfinite induction and recursion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.transfinite_induction.md"
+    },
+    {
+      "id": "logic.set_theory.cardinals",
+      "label": "Cardinal arithmetic of sets",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.ordinals",
+        "discrete.sets.cardinality",
+        "real_analysis.order.countable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cardinal arithmetic of sets: definitions and notation",
+        "Cardinal arithmetic of sets: core result",
+        "Cardinal arithmetic of sets: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cardinal arithmetic of sets: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Cardinal arithmetic of sets",
+            "Identify every hypothesis and quantifier in Cardinal arithmetic of sets",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cardinal arithmetic of sets: core result",
+          "subgoals": [
+            "Explain the central statement for Cardinal arithmetic of sets in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cardinal arithmetic of sets: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cardinal arithmetic of sets",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.cardinals.md"
+    },
+    {
+      "id": "logic.set_theory.cofinality",
+      "label": "Cofinality and regular cardinals",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.ordinals",
+        "logic.set_theory.cardinals"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cofinality and regular cardinals: definitions and notation",
+        "Cofinality and regular cardinals: core result",
+        "Cofinality and regular cardinals: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cofinality and regular cardinals: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Cofinality and regular cardinals",
+            "Identify every hypothesis and quantifier in Cofinality and regular cardinals",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cofinality and regular cardinals: core result",
+          "subgoals": [
+            "Explain the central statement for Cofinality and regular cardinals in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cofinality and regular cardinals: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cofinality and regular cardinals",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.cofinality.md"
+    },
+    {
+      "id": "logic.set_theory.axiom_of_choice",
+      "label": "Axiom of choice and equivalents",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.zfc_axioms",
+        "real_analysis.order.zorn"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Axiom of choice and equivalents: definitions and notation",
+        "Axiom of choice and equivalents: core result",
+        "Axiom of choice and equivalents: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Axiom of choice and equivalents: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Axiom of choice and equivalents",
+            "Identify every hypothesis and quantifier in Axiom of choice and equivalents",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Axiom of choice and equivalents: core result",
+          "subgoals": [
+            "Explain the central statement for Axiom of choice and equivalents in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Axiom of choice and equivalents: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Axiom of choice and equivalents",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.axiom_of_choice.md"
+    },
+    {
+      "id": "logic.set_theory.continuum_hypothesis",
+      "label": "Continuum hypothesis",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.cardinals",
+        "logic.set_theory.axiom_of_choice"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuum hypothesis: definitions and notation",
+        "Continuum hypothesis: core result",
+        "Continuum hypothesis: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuum hypothesis: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Continuum hypothesis",
+            "Identify every hypothesis and quantifier in Continuum hypothesis",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuum hypothesis: core result",
+          "subgoals": [
+            "Explain the central statement for Continuum hypothesis in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuum hypothesis: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuum hypothesis",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.continuum_hypothesis.md"
+    },
+    {
+      "id": "logic.set_theory.constructible",
+      "label": "Constructible universe L",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.zfc_axioms",
+        "logic.set_theory.ordinals",
+        "discrete.proof.cases"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Constructible universe L: definitions and notation",
+        "Constructible universe L: core result",
+        "Constructible universe L: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Constructible universe L: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Constructible universe L",
+            "Identify every hypothesis and quantifier in Constructible universe L",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Constructible universe L: core result",
+          "subgoals": [
+            "Explain the central statement for Constructible universe L in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Constructible universe L: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Constructible universe L",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.constructible.md"
+    },
+    {
+      "id": "logic.set_theory.forcing",
+      "label": "Forcing and generic extensions",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.zfc_axioms",
+        "logic.set_theory.constructible",
+        "discrete.sets.relations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Forcing and generic extensions: definitions and notation",
+        "Forcing and generic extensions: core result",
+        "Forcing and generic extensions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Forcing and generic extensions: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Forcing and generic extensions",
+            "Identify every hypothesis and quantifier in Forcing and generic extensions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Forcing and generic extensions: core result",
+          "subgoals": [
+            "Explain the central statement for Forcing and generic extensions in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Forcing and generic extensions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Forcing and generic extensions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.forcing.md"
+    },
+    {
+      "id": "logic.set_theory.independence_ch",
+      "label": "Independence of the continuum hypothesis",
+      "domain": "logic",
+      "subdomain": "logic.set_theory",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.set_theory.continuum_hypothesis",
+        "logic.set_theory.forcing"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Independence of the continuum hypothesis: definitions and notation",
+        "Independence of the continuum hypothesis: core result",
+        "Independence of the continuum hypothesis: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Independence of the continuum hypothesis: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Independence of the continuum hypothesis",
+            "Identify every hypothesis and quantifier in Independence of the continuum hypothesis",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Independence of the continuum hypothesis: core result",
+          "subgoals": [
+            "Explain the central statement for Independence of the continuum hypothesis in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Independence of the continuum hypothesis: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Independence of the continuum hypothesis",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.set_theory.independence_ch.md"
+    },
+    {
+      "id": "logic.computability_types.recursive_functions",
+      "label": "Recursive and computable functions",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.automata.turing",
+        "discrete.proof.induction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Recursive and computable functions: definitions and notation",
+        "Recursive and computable functions: core result",
+        "Recursive and computable functions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Recursive and computable functions: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Recursive and computable functions",
+            "Identify every hypothesis and quantifier in Recursive and computable functions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Recursive and computable functions: core result",
+          "subgoals": [
+            "Explain the central statement for Recursive and computable functions in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Recursive and computable functions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Recursive and computable functions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.recursive_functions.md"
+    },
+    {
+      "id": "logic.computability_types.turing_machines",
+      "label": "Turing machines and computability",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.automata.turing",
+        "logic.computability_types.recursive_functions"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Turing machines and computability: definitions and notation",
+        "Turing machines and computability: core result",
+        "Turing machines and computability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Turing machines and computability: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Turing machines and computability",
+            "Identify every hypothesis and quantifier in Turing machines and computability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Turing machines and computability: core result",
+          "subgoals": [
+            "Explain the central statement for Turing machines and computability in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Turing machines and computability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Turing machines and computability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.turing_machines.md"
+    },
+    {
+      "id": "logic.computability_types.halting_problem",
+      "label": "Halting problem undecidability",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.turing_machines",
+        "discrete.proof.diagonal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Halting problem undecidability: definitions and notation",
+        "Halting problem undecidability: core result",
+        "Halting problem undecidability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Halting problem undecidability: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Halting problem undecidability",
+            "Identify every hypothesis and quantifier in Halting problem undecidability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Halting problem undecidability: core result",
+          "subgoals": [
+            "Explain the central statement for Halting problem undecidability in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Halting problem undecidability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Halting problem undecidability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.halting_problem.md"
+    },
+    {
+      "id": "logic.computability_types.rice_theorem",
+      "label": "Rice theorem",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.halting_problem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rice theorem: definitions and notation",
+        "Rice theorem: core result",
+        "Rice theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rice theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Rice theorem",
+            "Identify every hypothesis and quantifier in Rice theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rice theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Rice theorem in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rice theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rice theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.rice_theorem.md"
+    },
+    {
+      "id": "logic.computability_types.turing_degrees",
+      "label": "Turing degrees",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.halting_problem",
+        "discrete.sets.countable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Turing degrees: definitions and notation",
+        "Turing degrees: core result",
+        "Turing degrees: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Turing degrees: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Turing degrees",
+            "Identify every hypothesis and quantifier in Turing degrees",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Turing degrees: core result",
+          "subgoals": [
+            "Explain the central statement for Turing degrees in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Turing degrees: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Turing degrees",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.turing_degrees.md"
+    },
+    {
+      "id": "logic.computability_types.arithmetical_hierarchy",
+      "label": "Arithmetical hierarchy",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.recursive_functions",
+        "discrete.logic.predicates"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Arithmetical hierarchy: definitions and notation",
+        "Arithmetical hierarchy: core result",
+        "Arithmetical hierarchy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Arithmetical hierarchy: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Arithmetical hierarchy",
+            "Identify every hypothesis and quantifier in Arithmetical hierarchy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Arithmetical hierarchy: core result",
+          "subgoals": [
+            "Explain the central statement for Arithmetical hierarchy in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Arithmetical hierarchy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Arithmetical hierarchy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.arithmetical_hierarchy.md"
+    },
+    {
+      "id": "logic.computability_types.lambda_untyped",
+      "label": "Untyped lambda calculus",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.recursive_functions"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Untyped lambda calculus: definitions and notation",
+        "Untyped lambda calculus: core result",
+        "Untyped lambda calculus: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Untyped lambda calculus: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Untyped lambda calculus",
+            "Identify every hypothesis and quantifier in Untyped lambda calculus",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Untyped lambda calculus: core result",
+          "subgoals": [
+            "Explain the central statement for Untyped lambda calculus in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Untyped lambda calculus: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Untyped lambda calculus",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.lambda_untyped.md"
+    },
+    {
+      "id": "logic.computability_types.lambda_typed",
+      "label": "Simply typed lambda calculus",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.lambda_untyped",
+        "discrete.proof.constructive"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Simply typed lambda calculus: definitions and notation",
+        "Simply typed lambda calculus: core result",
+        "Simply typed lambda calculus: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Simply typed lambda calculus: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Simply typed lambda calculus",
+            "Identify every hypothesis and quantifier in Simply typed lambda calculus",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Simply typed lambda calculus: core result",
+          "subgoals": [
+            "Explain the central statement for Simply typed lambda calculus in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Simply typed lambda calculus: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Simply typed lambda calculus",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.lambda_typed.md"
+    },
+    {
+      "id": "logic.computability_types.curry_howard",
+      "label": "Curry-Howard correspondence",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.lambda_typed",
+        "discrete.proof.constructive"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Curry-Howard correspondence: definitions and notation",
+        "Curry-Howard correspondence: core result",
+        "Curry-Howard correspondence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Curry-Howard correspondence: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Curry-Howard correspondence",
+            "Identify every hypothesis and quantifier in Curry-Howard correspondence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Curry-Howard correspondence: core result",
+          "subgoals": [
+            "Explain the central statement for Curry-Howard correspondence in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Curry-Howard correspondence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Curry-Howard correspondence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.curry_howard.md"
+    },
+    {
+      "id": "logic.computability_types.dependent_types",
+      "label": "Dependent types and proof assistants",
+      "domain": "logic",
+      "subdomain": "logic.computability_types",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "logic.computability_types.curry_howard",
+        "logic.computability_types.lambda_typed"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dependent types and proof assistants: definitions and notation",
+        "Dependent types and proof assistants: core result",
+        "Dependent types and proof assistants: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dependent types and proof assistants: definitions and notation",
+          "subgoals": [
+            "State the definitions and domain for Dependent types and proof assistants",
+            "Identify every hypothesis and quantifier in Dependent types and proof assistants",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dependent types and proof assistants: core result",
+          "subgoals": [
+            "Explain the central statement for Dependent types and proof assistants in one sentence",
+            "Check each step of the proof or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dependent types and proof assistants: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dependent types and proof assistants",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/logic.computability_types.dependent_types.md"
+    }
+  ]
+}

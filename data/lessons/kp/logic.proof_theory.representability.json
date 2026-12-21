@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Representability of recursive functions: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Representability of recursive functions",
+      "Identify every hypothesis and quantifier in Representability of recursive functions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Representability of recursive functions: core result",
+    "subgoals": [
+      "Explain the central statement for Representability of recursive functions in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Representability of recursive functions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Representability of recursive functions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -11,8 +11,8 @@
 [![License](https://img.shields.io/badge/license-MIT-c8a96e?style=flat-square)](LICENSE)
 [![Support](https://img.shields.io/badge/support-Myhappr-c8a96e?style=flat-square)](https://selar.com/showlove/wisddom)
 [![Sponsor](https://img.shields.io/badge/sponsor-GitHub-a8a0f0?style=flat-square)](https://github.com/sponsors/chuma-beep)
-[![Concepts](https://img.shields.io/badge/concepts-3030-a8a0f0?style=flat-square)](#content)
-[![Domains](https://img.shields.io/badge/domains-25-c8a96e?style=flat-square)](#content)
+[![Concepts](https://img.shields.io/badge/concepts-3080-a8a0f0?style=flat-square)](#content)
+[![Domains](https://img.shields.io/badge/domains-26-c8a96e?style=flat-square)](#content)
 
 <br>
 
@@ -22,7 +22,7 @@
 
 ---
 
-Mathua is a local-first adaptive math learning engine inspired by the mastery-gating philosophy of Math Academy. It guides a learner from arithmetic through university math through a checked prerequisite DAG of 3030 atomic concepts and 30 courses, never advancing until the evidence says the prerequisite is mastered. Knowledge is scaffolded into 9090 worked examples (3030 KP shard files × 3 subgoals each) with subgoal labels and 183 dual-coded diagrams. It runs as a Go backend serving a React + Next.js frontend, covering leagues, parent/teacher share links and graph visualisation. Transcripts export as CSV via the API.
+Mathua is a local-first adaptive math learning engine inspired by the mastery-gating philosophy of Math Academy. It guides a learner from arithmetic through university math through a checked prerequisite DAG of 3080 atomic concepts and 32 courses, never advancing until the evidence says the prerequisite is mastered. Knowledge is scaffolded into 9240 worked examples (3080 KP shard files × 3 subgoals each) with subgoal labels and 183 dual-coded diagrams. It runs as a Go backend serving a React + Next.js frontend, covering leagues, parent/teacher share links and graph visualisation. Transcripts export as CSV via the API.
 
 ---
 
@@ -91,7 +91,7 @@ One administrator can demote nobody, including themselves. Promote a second admi
 
 All math knowledge in Mathua is a directed acyclic graph. Each node is an atomic concept, something small enough to fail independently. Each edge is a prerequisite relationship.
 
-The graph contains **3030 concepts** across **25 domains** (3030 KP shard files × 3 = 9090 KPs). It is checked at build time for cycles and orphans (`scripts/validate_graph.go`), so the prerequisite relation is a DAG by construction, not by convention. The scheduler reads your progress and the graph structure to decide what to show next, it will never surface a concept whose prerequisites you have not mastered.
+The graph contains **3080 concepts** across **26 domains** (3080 KP shard files × 3 = 9240 KPs). It is checked at build time for cycles and orphans (`scripts/validate_graph.go`), so the prerequisite relation is a DAG by construction, not by convention. The scheduler reads your progress and the graph structure to decide what to show next, it will never surface a concept whose prerequisites you have not mastered.
 
 ### Mastery gating
 
@@ -146,6 +146,7 @@ Reviews are woven into normal sessions; every 50 XP a mastery-check quiz surface
 | Statistics | 120 |
 | Linear Algebra | 120 |
 | Discrete Math | 120 |
+| Mathematical Logic | 50 |
 | Data Structures & Algorithms | 15 |
 | Complex Numbers | 121 |
 | Number Theory | 121 |
@@ -157,7 +158,7 @@ Reviews are woven into normal sessions; every 50 XP a mastery-check quiz surface
 | Probability Theory | 120 |
 | Numerical Analysis | 120 |
 | Real Analysis | 120 |
-| **Total** | **3030** |
+| **Total** | **3080** |
 
 ---
 
@@ -175,13 +176,13 @@ The five-layer architecture, UI, API, Core Engine, Grading, Storage, is fully do
 
 ## Courses and transcripts
 
-31 courses from 4th grade to university are wired through the DAG, including Calculus I/II, Linear Algebra, Discrete Math I/II, Probability & Statistics, Differential Equations, Abstract Algebra I/II, Topology and Machine Learning. Each course shows mastered/total, percent and an estimate of days remaining at your daily XP goal. Transcripts export as CSV via `GET /api/transcript?format=csv` and the read-only share link (Settings → Share) lets a parent or teacher follow along.
+32 courses from 4th grade to university are wired through the DAG, including Calculus I/II, Linear Algebra, Discrete Math I/II, Probability & Statistics, Differential Equations, Abstract Algebra I/II, Topology and Machine Learning. Each course shows mastered/total, percent and an estimate of days remaining at your daily XP goal. Transcripts export as CSV via `GET /api/transcript?format=csv` and the read-only share link (Settings → Share) lets a parent or teacher follow along.
 
 ## Contributing
 
 The most impactful contributions are new concepts and improved generators. Adding a concept requires exactly three things: a JSON entry in the concept graph, a Go generator function and a fuzz test. Adding a lesson shard requires exactly 3 KPs per concept (`data/lessons/kp/<id>.json`) with verified section refs. See **[`CONTRIBUTING.md`](CONTRIBUTING.md)** for the quick-start guide and the full **[contributing docs](/docs/contributing)** for the detailed walkthrough with code examples and field schemas.
 
-For Mathua Domains, use the **[Mathua Domains project](https://github.com/orgs/mathua-com/projects/1)** and the **[domain overhaul rubric and peer review workflow](docs/mathua-domains.md)**. Wave 1 covers the four domains `probability_theory`, `linear_algebra`, `calc1` and `real_analysis` (120 entries per domain, 480 entries total) as 960 paired lesson and problem tasks, grouped by subdomain under each domain hub. The Wave 1 board reopened on 21 December 2026: 935 task issues and all 25 domain hub issues are open for contributors, while the 25 `real_analysis` problem tasks #1451 through #1475 remain closed as completed. No task is recorded as human peer reviewed, and the automated review records for `calc.deriv.error_prop` and `calc.deriv.optimization` are marked `not reviewed`. The `reward:contributor` label marks eligible work; a maintainer awards Contributor status after substantive reviewed contributions merge.
+For Mathua Domains, use the **[Mathua Domains project](https://github.com/orgs/mathua-com/projects/1)** and the **[domain overhaul rubric and peer review workflow](docs/mathua-domains.md)**. Wave 1 covers the four domains `probability_theory`, `linear_algebra`, `calc1` and `real_analysis` (120 entries per domain, 480 entries total) as 960 paired lesson and problem tasks, grouped by subdomain under each domain hub. The Wave 1 board reopened on 21 December 2026: 935 task issues and all 25 hub issues are open for contributors, while the 25 `real_analysis` problem tasks #1451 through #1475 remain closed as completed. No task is recorded as human peer reviewed, and the automated review records for `calc.deriv.error_prop` and `calc.deriv.optimization` are marked `not reviewed`. The `reward:contributor` label marks eligible work; a maintainer awards Contributor status after substantive reviewed contributions merge.
 
 If Mathua is useful to you, a star on GitHub helps other learners find it: **[github.com/mathua-com/mathua](https://github.com/mathua-com/mathua)**.
 
@@ -195,7 +196,7 @@ go test ./...
 
 # Validate the concept graph (no cycles, no orphans)
 go run scripts/validate_graph.go
-python3 scripts/audit_lessons.py  # lessons + KP shards + diagrams + course targets (3030 files ×3 =9090 KPs)
+python3 scripts/audit_lessons.py  # lessons + KP shards + diagrams + course targets (3080 files ×3 =9240 KPs)
 python3 scripts/counts.py --check # docs counts match the data (run --write after a content wave)
 
 # Generator fuzz, 1000 local (make fuzz), 100 lightweight in CI (.github/workflows/ci.yml:27)

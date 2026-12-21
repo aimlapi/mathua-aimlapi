@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3030,
-  "unit_count": 167,
+  "concept_count": 3080,
+  "unit_count": 173,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -3158,6 +3158,152 @@
         "linalg.stab.componentwise"
       ],
       "concept_count": 1
+    },
+    {
+      "id": "logic.b6",
+      "title": "Logic · Stage 7",
+      "domain": "logic",
+      "band": 6,
+      "depth_min": 20,
+      "depth_max": 20,
+      "subdomains": [
+        "logic.first_order",
+        "logic.set_theory"
+      ],
+      "concept_ids": [
+        "logic.first_order.syntax",
+        "logic.set_theory.zfc_axioms"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "logic.b7",
+      "title": "Logic · Stage 8",
+      "domain": "logic",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "logic.first_order",
+        "logic.proof_theory",
+        "logic.set_theory"
+      ],
+      "concept_ids": [
+        "logic.first_order.assignments",
+        "logic.first_order.satisfaction",
+        "logic.first_order.structures",
+        "logic.proof_theory.cut_elimination",
+        "logic.proof_theory.natural_deduction",
+        "logic.proof_theory.sequent_calculus",
+        "logic.set_theory.constructible",
+        "logic.set_theory.forcing",
+        "logic.set_theory.ordinals"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "logic.b8",
+      "title": "Logic · Stage 9",
+      "domain": "logic",
+      "band": 8,
+      "depth_min": 24,
+      "depth_max": 26,
+      "subdomains": [
+        "logic.first_order",
+        "logic.model_theory"
+      ],
+      "concept_ids": [
+        "logic.first_order.completeness",
+        "logic.first_order.consequence",
+        "logic.first_order.soundness",
+        "logic.model_theory.categoricity",
+        "logic.model_theory.elem_equivalence",
+        "logic.model_theory.embeddings",
+        "logic.model_theory.quantifier_elim"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "logic.b9",
+      "title": "Logic · Stage 10",
+      "domain": "logic",
+      "band": 9,
+      "depth_min": 27,
+      "depth_max": 29,
+      "subdomains": [
+        "logic.computability_types",
+        "logic.model_theory",
+        "logic.proof_theory",
+        "logic.set_theory"
+      ],
+      "concept_ids": [
+        "logic.computability_types.arithmetical_hierarchy",
+        "logic.computability_types.lambda_untyped",
+        "logic.computability_types.recursive_functions",
+        "logic.computability_types.turing_machines",
+        "logic.model_theory.back_and_forth",
+        "logic.model_theory.decidable_theory",
+        "logic.model_theory.definable_sets",
+        "logic.model_theory.types",
+        "logic.proof_theory.peano_axioms",
+        "logic.proof_theory.representability",
+        "logic.set_theory.transfinite_induction"
+      ],
+      "concept_count": 11
+    },
+    {
+      "id": "logic.b10",
+      "title": "Logic · Stage 11",
+      "domain": "logic",
+      "band": 10,
+      "depth_min": 30,
+      "depth_max": 32,
+      "subdomains": [
+        "logic.computability_types",
+        "logic.first_order",
+        "logic.model_theory",
+        "logic.proof_theory",
+        "logic.set_theory"
+      ],
+      "concept_ids": [
+        "logic.computability_types.curry_howard",
+        "logic.computability_types.dependent_types",
+        "logic.computability_types.halting_problem",
+        "logic.computability_types.lambda_typed",
+        "logic.computability_types.rice_theorem",
+        "logic.computability_types.turing_degrees",
+        "logic.first_order.compactness",
+        "logic.first_order.ultraproduct",
+        "logic.model_theory.ominality",
+        "logic.model_theory.saturated",
+        "logic.proof_theory.first_incompleteness",
+        "logic.proof_theory.godel_numbering",
+        "logic.proof_theory.lob_theorem",
+        "logic.proof_theory.second_incompleteness",
+        "logic.proof_theory.tarski_undefinability",
+        "logic.set_theory.axiom_of_choice"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "logic.b11",
+      "title": "Logic · Stage 12",
+      "domain": "logic",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 35,
+      "subdomains": [
+        "logic.first_order",
+        "logic.set_theory"
+      ],
+      "concept_ids": [
+        "logic.first_order.lowenheim",
+        "logic.set_theory.cardinals",
+        "logic.set_theory.cofinality",
+        "logic.set_theory.continuum_hypothesis",
+        "logic.set_theory.independence_ch"
+      ],
+      "concept_count": 5
     },
     {
       "id": "machine_learning.b3",

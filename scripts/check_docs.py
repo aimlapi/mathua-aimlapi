@@ -1521,31 +1521,39 @@ def check_curriculum_coverage(rep: Report) -> None:
         rep.error("data/curriculum-coverage.json", "curriculum-coverage",
                   "planned_waves must be a list")
         waves = []
+    delivered = ledger.get("delivered_waves", [])
+    if not isinstance(delivered, list):
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  "delivered_waves must be a list")
+        delivered = []
     expected_waves = set(range(12, 31))
     wave_by_number: dict[int, dict] = {}
+    delivered_by_number: dict[int, dict] = {}
     code_waves: dict[str, set[int]] = {code: set() for code in expected_codes}
     area_waves: dict[str, set[int]] = {pid: set() for pid in expected_areas}
     planned_domains: set[str] = set()
     planned_total = 0
-    for index, wave in enumerate(waves):
-        where = f"data/curriculum-coverage.json:wave[{index}]"
+
+    def validate_wave(wave, where: str, bucket: dict[int, dict], is_delivered: bool) -> None:
+        nonlocal planned_total
         if not isinstance(wave, dict):
             rep.error(where, "curriculum-coverage", "wave entry is not an object")
-            continue
+            return
         number = wave.get("wave")
         where = f"data/curriculum-coverage.json:wave:{number}"
-        if not isinstance(number, int) or number in wave_by_number:
+        if not isinstance(number, int) or number in bucket:
             rep.error(where, "curriculum-coverage", "wave number must be a unique integer")
-            continue
-        wave_by_number[number] = wave
-        if not str(wave.get("domain", "")).strip():
+            return
+        bucket[number] = wave
+        domain = str(wave.get("domain", ""))
+        if not domain.strip():
             rep.error(where, "curriculum-coverage", "domain is empty")
         if not str(wave.get("course", "")).strip():
             rep.error(where, "curriculum-coverage", "course is empty")
         concepts = wave.get("concepts")
         if not isinstance(concepts, int) or concepts <= 0:
             rep.error(where, "curriculum-coverage", "concepts must be a positive integer")
-        else:
+        elif not is_delivered:
             planned_total += concepts
         kind = wave.get("kind")
         if kind not in ("new_domain", "expand_existing", "follow_up"):
@@ -1557,9 +1565,9 @@ def check_curriculum_coverage(rep: Report) -> None:
         if kind == "new_domain" and concepts != 50:
             rep.error(where, "curriculum-coverage",
                       "a new-domain initial wave must add exactly 50 concepts")
-        if kind == "expand_existing":
-            if wave.get("domain") in held and concepts is not None:
-                from_concepts = held[wave.get("domain")] + concepts
+        if kind == "expand_existing" and not is_delivered:
+            if domain in held and concepts is not None:
+                from_concepts = held[domain] + concepts
                 if from_concepts != 120:
                     rep.error(where, "curriculum-coverage",
                               f"expansion reaches {from_concepts} concepts, expected 120")
@@ -1572,8 +1580,11 @@ def check_curriculum_coverage(rep: Report) -> None:
         for code in codes:
             if code not in expected_codes:
                 rep.error(where, "curriculum-coverage", f"unknown MSC code {code!r}")
-            else:
+            elif not is_delivered:
                 code_waves[code].add(number)
+            elif code in seen_codes and domain and domain not in (seen_codes[code].get("existing_domains") or []):
+                rep.error(where, "curriculum-coverage",
+                          f"delivered wave domain {domain!r} is not registered under MSC {code}")
         areas = wave.get("physics_areas") or []
         if not isinstance(areas, list):
             rep.error(where, "curriculum-coverage", "physics_areas must be a list")
@@ -1581,19 +1592,32 @@ def check_curriculum_coverage(rep: Report) -> None:
         for area in areas:
             if area not in expected_areas:
                 rep.error(where, "curriculum-coverage", f"unknown physics area {area!r}")
-            else:
+            elif not is_delivered:
                 area_waves[area].add(number)
         if number == 29:
             for sub in wave.get("subdomains") or []:
-                if not str(sub).startswith(str(wave.get("domain", "")) + "."):
+                if not str(sub).startswith(domain + "."):
                     rep.error(where, "curriculum-coverage",
                               f"subdomain {sub!r} must start with the domain")
-        if wave.get("domain") not in held:
-            planned_domains.add(str(wave.get("domain", "")))
-    if set(wave_by_number) != expected_waves:
+        if is_delivered:
+            if domain not in held:
+                rep.error(where, "curriculum-coverage",
+                          f"delivered wave domain {domain!r} is not a live domain")
+        elif domain not in held:
+            planned_domains.add(domain)
+
+    for index, wave in enumerate(waves):
+        validate_wave(wave, f"data/curriculum-coverage.json:planned[{index}]", wave_by_number, False)
+    for index, wave in enumerate(delivered):
+        validate_wave(wave, f"data/curriculum-coverage.json:delivered[{index}]", delivered_by_number, True)
+    all_numbers = set(wave_by_number) | set(delivered_by_number)
+    if set(wave_by_number) & set(delivered_by_number):
         rep.error("data/curriculum-coverage.json", "curriculum-coverage",
-                  f"planned waves mismatch; missing={sorted(expected_waves - set(wave_by_number))} "
-                  f"extra={sorted(set(wave_by_number) - expected_waves)}")
+                  f"waves listed in both planned and delivered: {sorted(set(wave_by_number) & set(delivered_by_number))}")
+    if all_numbers != expected_waves:
+        rep.error("data/curriculum-coverage.json", "curriculum-coverage",
+                  f"wave list mismatch; missing={sorted(expected_waves - all_numbers)} "
+                  f"extra={sorted(all_numbers - expected_waves)}")
     for code, row in seen_codes.items():
         planned = set(row.get("planned_waves") or [])
         if planned != code_waves.get(code, set()):

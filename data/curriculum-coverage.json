@@ -38,21 +38,23 @@
     {
       "code": "03",
       "label": "Mathematical logic and foundations",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
-        "discrete_math"
+        "discrete_math",
+        "logic"
       ],
       "existing_subdomains": [
         "discrete_math.logic",
         "discrete_math.proof",
-        "discrete_math.sets"
+        "discrete_math.sets",
+        "logic.computability_types",
+        "logic.first_order",
+        "logic.model_theory",
+        "logic.proof_theory",
+        "logic.set_theory"
       ],
-      "planned_waves": [
-        12
-      ],
-      "planned_domains": [
-        "logic"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1264,25 +1266,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 12,
-      "domain": "logic",
-      "course": "logic",
-      "concepts": 50,
-      "subdomains": [
-        "logic.first_order",
-        "logic.model_theory",
-        "logic.proof_theory",
-        "logic.set_theory",
-        "logic.computability_types"
-      ],
-      "msc": [
-        "03"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 13,
       "domain": "category_theory",
       "course": "cat",
@@ -1652,6 +1635,27 @@
         "mathematical_physics",
         "relativity"
       ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    }
+  ],
+  "delivered_waves": [
+    {
+      "wave": 12,
+      "domain": "logic",
+      "course": "logic",
+      "concepts": 50,
+      "subdomains": [
+        "logic.first_order",
+        "logic.model_theory",
+        "logic.proof_theory",
+        "logic.set_theory",
+        "logic.computability_types"
+      ],
+      "msc": [
+        "03"
+      ],
+      "physics_areas": [],
       "kind": "new_domain",
       "pilot_concepts": 10
     }

@@ -183,6 +183,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "logic",
+      "generator": "logic",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 481,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "machine_learning",
       "generator": "machinelearning",
@@ -327,52 +340,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3030,
-    "domains": 25,
-    "knowledge_points": 9090,
-    "lessons_mapped": 3030
+    "concepts": 3080,
+    "domains": 26,
+    "knowledge_points": 9240,
+    "lessons_mapped": 3080
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "counterexamples": {
-      "adequate": 362,
+      "adequate": 412,
       "not_applicable": 2668
     },
     "definition": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "derivations": {
       "adequate": 2308,
-      "not_applicable": 722
+      "not_applicable": 772
     },
     "intuition": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "misconceptions": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "notation": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "practice": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "prerequisites": {
-      "adequate": 3030
+      "adequate": 3080
     },
     "proofs": {
-      "adequate": 362,
+      "adequate": 412,
       "not_applicable": 2668
     },
     "theorems": {
-      "adequate": 362,
+      "adequate": 412,
       "not_applicable": 2668
     },
     "worked_examples": {
-      "adequate": 3030
+      "adequate": 3080
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -388,7 +401,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3030
+    "strong": 3080
   },
   "weak_examples": []
 }

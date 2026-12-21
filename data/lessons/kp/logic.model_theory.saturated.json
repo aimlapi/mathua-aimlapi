@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Saturated models: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Saturated models",
+      "Identify every hypothesis and quantifier in Saturated models",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Saturated models: core result",
+    "subgoals": [
+      "Explain the central statement for Saturated models in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Saturated models: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Saturated models",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

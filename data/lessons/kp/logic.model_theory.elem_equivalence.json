@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Elementary equivalence: definitions and notation",
+    "subgoals": [
+      "State the definitions and domain for Elementary equivalence",
+      "Identify every hypothesis and quantifier in Elementary equivalence",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Elementary equivalence: core result",
+    "subgoals": [
+      "Explain the central statement for Elementary equivalence in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Elementary equivalence: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Elementary equivalence",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -4,7 +4,7 @@ Mathua is community-built. Someone added every concept, every generator and ever
 
 For planned domain work, start from the **[Mathua Domains project](https://github.com/orgs/mathua-com/projects/1)** and follow the **[domain overhaul rubric and peer review workflow](docs/mathua-domains.md)**. Wave 1 has four domains: `probability_theory`, `linear_algebra`, `calc1` and `real_analysis` (120 entries per domain, 480 entries total). The Wave 1 board reopened on 21 December 2026.
 
-All 935 reopened Wave 1 task issues and 25 domain hub issues are open for contributors. The 25 `real_analysis` problem tasks #1451 through #1475 stay closed as completed. No task has human mathematical peer review. The `reward:contributor` label marks eligibility only. A maintainer awards Contributor status after substantive reviewed work merges.
+All 935 reopened Wave 1 task issues and 25 hub issues are open for contributors. The 25 `real_analysis` problem tasks #1451 through #1475 stay closed as completed. No task has human mathematical peer review. The `reward:contributor` label marks eligibility only. A maintainer awards Contributor status after substantive reviewed work merges.
 
 ## Quick start
 
@@ -235,7 +235,7 @@ Every lesson is broken into exactly 3 **knowledge points** (KPs), each a subgoal
 
 - `section` names a heading **inside the lesson body** that serves as the worked example. It must match a heading exactly. Do not leave it empty. Since ADR-045, an empty `section` gives the learner a short placeholder that points at Study. It does not show the lesson body.
 - `subgoals` are short labels shown before practice (subgoal-labeling effect). Keep 3 per KP.
-- Every concept has exactly **3 KPs**. All 3030 shards in the corpus do, and `scripts/check_docs.py` fails if a shard has a different count.
+- Every concept has exactly **3 KPs**. All 3080 shards in the corpus do, and `scripts/check_docs.py` fails if a shard has a different count.
 - `scripts/gen_kp_shards.py` generates shard files from an inline spec and validates every section reference against the corpus, add your spec entries there and run `python3 scripts/gen_kp_shards.py <domain-prefix>`.
 
 ## The graph validator
@@ -253,7 +253,7 @@ A second audit guards the lesson corpus (`python3 scripts/audit_lessons.py:191`)
 - a stale `lessons.json` id
 - a lesson file that is missing on disk
 - an orphaned source
-- a KP shard section that does not resolve (all 3030 shard files × 3 = 9090 KPs)
+- a KP shard section that does not resolve (all 3080 shard files × 3 = 9240 KPs)
 - a diagram mapping that points at a missing asset or a non-existent concept (`engine.go:1276`, 183 diagrams)
 - a stale course target
 - a `grading_type` or `threshold` that fails its sanity check
