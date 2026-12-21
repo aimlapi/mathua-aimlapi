@@ -23091,5 +23091,348 @@
       "diffgeo.lie.killing_form",
       "linalg.eigen.concept"
     ]
+  },
+  {
+    "id": "mech.kin.position_velocity",
+    "encompasses": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ]
+  },
+  {
+    "id": "mech.kin.acceleration_1d",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "mech.kin.projectile_motion",
+    "encompasses": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "mech.kin.circular_motion",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ]
+  },
+  {
+    "id": "mech.kin.polar_velocity",
+    "encompasses": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ]
+  },
+  {
+    "id": "mech.kin.polar_acceleration",
+    "encompasses": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ]
+  },
+  {
+    "id": "mech.kin.relative_velocity",
+    "encompasses": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "mech.kin.intrinsic_coords",
+    "encompasses": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ]
+  },
+  {
+    "id": "mech.kin.dimensional_analysis",
+    "encompasses": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "mech.kin.kinematic_constraints",
+    "encompasses": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "mech.newt.first_law",
+    "encompasses": [
+      "mech.kin.relative_velocity"
+    ]
+  },
+  {
+    "id": "mech.newt.second_law",
+    "encompasses": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "mech.newt.third_law",
+    "encompasses": [
+      "mech.newt.second_law"
+    ]
+  },
+  {
+    "id": "mech.newt.free_body",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ]
+  },
+  {
+    "id": "mech.newt.static_kinetic_friction",
+    "encompasses": [
+      "mech.newt.free_body"
+    ]
+  },
+  {
+    "id": "mech.newt.fluid_drag",
+    "encompasses": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "mech.newt.constrained_pulleys",
+    "encompasses": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ]
+  },
+  {
+    "id": "mech.newt.center_of_mass",
+    "encompasses": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ]
+  },
+  {
+    "id": "mech.newt.particle_systems",
+    "encompasses": [
+      "mech.newt.center_of_mass"
+    ]
+  },
+  {
+    "id": "mech.newt.equilibrium_statics",
+    "encompasses": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ]
+  },
+  {
+    "id": "mech.cons.work_energy",
+    "encompasses": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ]
+  },
+  {
+    "id": "mech.cons.power_efficiency",
+    "encompasses": [
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "mech.cons.conservative_forces",
+    "encompasses": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test",
+      "calc.deriv.gradient"
+    ]
+  },
+  {
+    "id": "mech.cons.energy_conservation",
+    "encompasses": [
+      "mech.cons.conservative_forces"
+    ]
+  },
+  {
+    "id": "mech.cons.stability_equilibria",
+    "encompasses": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ]
+  },
+  {
+    "id": "mech.cons.linear_momentum",
+    "encompasses": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ]
+  },
+  {
+    "id": "mech.cons.elastic_collisions",
+    "encompasses": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "mech.cons.inelastic_collisions",
+    "encompasses": [
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "mech.cons.cm_frame_collisions",
+    "encompasses": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ]
+  },
+  {
+    "id": "mech.cons.rocket_equation",
+    "encompasses": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "mech.rot.torque_angmom",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ]
+  },
+  {
+    "id": "mech.rot.moment_of_inertia",
+    "encompasses": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "mech.rot.rolling_motion",
+    "encompasses": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "mech.rot.inertia_tensor",
+    "encompasses": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "mech.rot.euler_equations",
+    "encompasses": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ]
+  },
+  {
+    "id": "mech.rot.noninertial_frames",
+    "encompasses": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "mech.rot.coriolis_effects",
+    "encompasses": [
+      "mech.rot.noninertial_frames"
+    ]
+  },
+  {
+    "id": "mech.rot.newton_gravitation",
+    "encompasses": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "mech.rot.central_force",
+    "encompasses": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "mech.rot.kepler_orbits",
+    "encompasses": [
+      "mech.rot.central_force"
+    ]
+  },
+  {
+    "id": "mech.osc.simple_harmonic",
+    "encompasses": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ]
+  },
+  {
+    "id": "mech.osc.damped_oscillator",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ]
+  },
+  {
+    "id": "mech.osc.driven_resonance",
+    "encompasses": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ]
+  },
+  {
+    "id": "mech.osc.coupled_normal_modes",
+    "encompasses": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ]
+  },
+  {
+    "id": "mech.osc.generalized_coords",
+    "encompasses": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "mech.osc.lagrangian_mechanics",
+    "encompasses": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ]
+  },
+  {
+    "id": "mech.osc.symmetries_cyclic",
+    "encompasses": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ]
+  },
+  {
+    "id": "mech.osc.hamiltonian_phase_space",
+    "encompasses": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ]
+  },
+  {
+    "id": "mech.osc.lorentz_kinematics",
+    "encompasses": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "mech.osc.four_momentum",
+    "encompasses": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ]
   }
 ]

@@ -13118,5 +13118,205 @@
   {
     "concept_id": "diffgeo.lie.root_systems",
     "source": "authored/diffgeo.lie.root_systems.md"
+  },
+  {
+    "concept_id": "mech.kin.position_velocity",
+    "source": "authored/mech.kin.position_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.acceleration_1d",
+    "source": "authored/mech.kin.acceleration_1d.md"
+  },
+  {
+    "concept_id": "mech.kin.projectile_motion",
+    "source": "authored/mech.kin.projectile_motion.md"
+  },
+  {
+    "concept_id": "mech.kin.circular_motion",
+    "source": "authored/mech.kin.circular_motion.md"
+  },
+  {
+    "concept_id": "mech.kin.polar_velocity",
+    "source": "authored/mech.kin.polar_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.polar_acceleration",
+    "source": "authored/mech.kin.polar_acceleration.md"
+  },
+  {
+    "concept_id": "mech.kin.relative_velocity",
+    "source": "authored/mech.kin.relative_velocity.md"
+  },
+  {
+    "concept_id": "mech.kin.intrinsic_coords",
+    "source": "authored/mech.kin.intrinsic_coords.md"
+  },
+  {
+    "concept_id": "mech.kin.dimensional_analysis",
+    "source": "authored/mech.kin.dimensional_analysis.md"
+  },
+  {
+    "concept_id": "mech.kin.kinematic_constraints",
+    "source": "authored/mech.kin.kinematic_constraints.md"
+  },
+  {
+    "concept_id": "mech.newt.first_law",
+    "source": "authored/mech.newt.first_law.md"
+  },
+  {
+    "concept_id": "mech.newt.second_law",
+    "source": "authored/mech.newt.second_law.md"
+  },
+  {
+    "concept_id": "mech.newt.third_law",
+    "source": "authored/mech.newt.third_law.md"
+  },
+  {
+    "concept_id": "mech.newt.free_body",
+    "source": "authored/mech.newt.free_body.md"
+  },
+  {
+    "concept_id": "mech.newt.static_kinetic_friction",
+    "source": "authored/mech.newt.static_kinetic_friction.md"
+  },
+  {
+    "concept_id": "mech.newt.fluid_drag",
+    "source": "authored/mech.newt.fluid_drag.md"
+  },
+  {
+    "concept_id": "mech.newt.constrained_pulleys",
+    "source": "authored/mech.newt.constrained_pulleys.md"
+  },
+  {
+    "concept_id": "mech.newt.center_of_mass",
+    "source": "authored/mech.newt.center_of_mass.md"
+  },
+  {
+    "concept_id": "mech.newt.particle_systems",
+    "source": "authored/mech.newt.particle_systems.md"
+  },
+  {
+    "concept_id": "mech.newt.equilibrium_statics",
+    "source": "authored/mech.newt.equilibrium_statics.md"
+  },
+  {
+    "concept_id": "mech.cons.work_energy",
+    "source": "authored/mech.cons.work_energy.md"
+  },
+  {
+    "concept_id": "mech.cons.power_efficiency",
+    "source": "authored/mech.cons.power_efficiency.md"
+  },
+  {
+    "concept_id": "mech.cons.conservative_forces",
+    "source": "authored/mech.cons.conservative_forces.md"
+  },
+  {
+    "concept_id": "mech.cons.energy_conservation",
+    "source": "authored/mech.cons.energy_conservation.md"
+  },
+  {
+    "concept_id": "mech.cons.stability_equilibria",
+    "source": "authored/mech.cons.stability_equilibria.md"
+  },
+  {
+    "concept_id": "mech.cons.linear_momentum",
+    "source": "authored/mech.cons.linear_momentum.md"
+  },
+  {
+    "concept_id": "mech.cons.elastic_collisions",
+    "source": "authored/mech.cons.elastic_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.inelastic_collisions",
+    "source": "authored/mech.cons.inelastic_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.cm_frame_collisions",
+    "source": "authored/mech.cons.cm_frame_collisions.md"
+  },
+  {
+    "concept_id": "mech.cons.rocket_equation",
+    "source": "authored/mech.cons.rocket_equation.md"
+  },
+  {
+    "concept_id": "mech.rot.torque_angmom",
+    "source": "authored/mech.rot.torque_angmom.md"
+  },
+  {
+    "concept_id": "mech.rot.moment_of_inertia",
+    "source": "authored/mech.rot.moment_of_inertia.md"
+  },
+  {
+    "concept_id": "mech.rot.rolling_motion",
+    "source": "authored/mech.rot.rolling_motion.md"
+  },
+  {
+    "concept_id": "mech.rot.inertia_tensor",
+    "source": "authored/mech.rot.inertia_tensor.md"
+  },
+  {
+    "concept_id": "mech.rot.euler_equations",
+    "source": "authored/mech.rot.euler_equations.md"
+  },
+  {
+    "concept_id": "mech.rot.noninertial_frames",
+    "source": "authored/mech.rot.noninertial_frames.md"
+  },
+  {
+    "concept_id": "mech.rot.coriolis_effects",
+    "source": "authored/mech.rot.coriolis_effects.md"
+  },
+  {
+    "concept_id": "mech.rot.newton_gravitation",
+    "source": "authored/mech.rot.newton_gravitation.md"
+  },
+  {
+    "concept_id": "mech.rot.central_force",
+    "source": "authored/mech.rot.central_force.md"
+  },
+  {
+    "concept_id": "mech.rot.kepler_orbits",
+    "source": "authored/mech.rot.kepler_orbits.md"
+  },
+  {
+    "concept_id": "mech.osc.simple_harmonic",
+    "source": "authored/mech.osc.simple_harmonic.md"
+  },
+  {
+    "concept_id": "mech.osc.damped_oscillator",
+    "source": "authored/mech.osc.damped_oscillator.md"
+  },
+  {
+    "concept_id": "mech.osc.driven_resonance",
+    "source": "authored/mech.osc.driven_resonance.md"
+  },
+  {
+    "concept_id": "mech.osc.coupled_normal_modes",
+    "source": "authored/mech.osc.coupled_normal_modes.md"
+  },
+  {
+    "concept_id": "mech.osc.generalized_coords",
+    "source": "authored/mech.osc.generalized_coords.md"
+  },
+  {
+    "concept_id": "mech.osc.lagrangian_mechanics",
+    "source": "authored/mech.osc.lagrangian_mechanics.md"
+  },
+  {
+    "concept_id": "mech.osc.symmetries_cyclic",
+    "source": "authored/mech.osc.symmetries_cyclic.md"
+  },
+  {
+    "concept_id": "mech.osc.hamiltonian_phase_space",
+    "source": "authored/mech.osc.hamiltonian_phase_space.md"
+  },
+  {
+    "concept_id": "mech.osc.lorentz_kinematics",
+    "source": "authored/mech.osc.lorentz_kinematics.md"
+  },
+  {
+    "concept_id": "mech.osc.four_momentum",
+    "source": "authored/mech.osc.four_momentum.md"
   }
 ]

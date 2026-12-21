@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Generalized coordinates and virtual work: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Generalized coordinates and virtual work",
+      "Identify the variables, constraints and hypotheses in Generalized coordinates and virtual work",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Generalized coordinates and virtual work: core result",
+    "subgoals": [
+      "Explain the central statement for Generalized coordinates and virtual work in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Generalized coordinates and virtual work: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Generalized coordinates and virtual work",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

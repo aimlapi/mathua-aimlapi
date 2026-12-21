@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Central-force reduction and effective potential: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Central-force reduction and effective potential",
+      "Identify the variables, constraints and hypotheses in Central-force reduction and effective potential",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Central-force reduction and effective potential: core result",
+    "subgoals": [
+      "Explain the central statement for Central-force reduction and effective potential in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Central-force reduction and effective potential: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Central-force reduction and effective potential",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

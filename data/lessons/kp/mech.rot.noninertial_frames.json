@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Rotating reference frames and fictitious forces: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Rotating reference frames and fictitious forces",
+      "Identify the variables, constraints and hypotheses in Rotating reference frames and fictitious forces",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Rotating reference frames and fictitious forces: core result",
+    "subgoals": [
+      "Explain the central statement for Rotating reference frames and fictitious forces in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Rotating reference frames and fictitious forces: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Rotating reference frames and fictitious forces",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

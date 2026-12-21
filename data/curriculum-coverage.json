@@ -833,17 +833,20 @@
       "label": "Mechanics of particles and systems",
       "status": "partial_subdomain",
       "existing_domains": [
+        "classical_mechanics",
         "differential_equations"
       ],
       "existing_subdomains": [
-        "differential_equations.variational"
+        "differential_equations.variational",
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
       ],
       "planned_waves": [
-        17,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
         "mathematical_physics"
       ],
       "reason": ""
@@ -943,16 +946,18 @@
     {
       "code": "83",
       "label": "Relativity and gravitational theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "classical_mechanics"
+      ],
+      "existing_subdomains": [
+        "mech.oscillations_analytical"
+      ],
       "planned_waves": [
-        17,
         18,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
         "electromagnetism",
         "mathematical_physics"
       ],
@@ -1164,14 +1169,19 @@
       "msc": [
         "70"
       ],
-      "status": "planned",
-      "planned_waves": [
-        17
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "classical_mechanics"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
+      ]
     },
     {
       "id": "electromagnetism",
@@ -1240,18 +1250,22 @@
       "msc": [
         "83"
       ],
-      "status": "planned",
+      "status": "partial_subdomain",
       "planned_waves": [
-        17,
         18,
         30
       ],
       "planned_domains": [
-        "classical_mechanics",
         "electromagnetism",
         "mathematical_physics"
       ],
-      "reason": ""
+      "reason": "",
+      "existing_domains": [
+        "classical_mechanics"
+      ],
+      "existing_subdomains": [
+        "mech.oscillations_analytical"
+      ]
     },
     {
       "id": "mathematical_physics",
@@ -1273,29 +1287,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 17,
-      "domain": "classical_mechanics",
-      "course": "mech",
-      "concepts": 50,
-      "subdomains": [
-        "mech.kinematics",
-        "mech.newtonian",
-        "mech.conservation",
-        "mech.rotation_gravity",
-        "mech.oscillations_analytical"
-      ],
-      "msc": [
-        "70",
-        "83"
-      ],
-      "physics_areas": [
-        "classical_mechanics",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 18,
       "domain": "electromagnetism",
@@ -1665,6 +1656,29 @@
         "17"
       ],
       "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 17,
+      "domain": "classical_mechanics",
+      "course": "mech",
+      "concepts": 50,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "msc": [
+        "70",
+        "83"
+      ],
+      "physics_areas": [
+        "classical_mechanics",
+        "relativity"
+      ],
       "kind": "new_domain",
       "pilot_concepts": 10
     }

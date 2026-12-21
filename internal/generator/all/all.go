@@ -21,6 +21,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/arithmetic"
 	"github.com/chuma-beep/mathua/internal/generator/calculus"
 	"github.com/chuma-beep/mathua/internal/generator/categorytheory"
+	"github.com/chuma-beep/mathua/internal/generator/classicalmechanics"
 	"github.com/chuma-beep/mathua/internal/generator/combinatorics"
 	"github.com/chuma-beep/mathua/internal/generator/complex"
 	"github.com/chuma-beep/mathua/internal/generator/differentialgeometry"
@@ -79,6 +80,7 @@ func Register(reg *generator.Registry) {
 	combinatorics.Register(reg)
 	probability.Register(reg)
 	numerical.Register(reg)
+	classicalmechanics.Register(reg)
 	realanalysis.Register(reg)
 }
 

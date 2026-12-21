@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3280,
-  "unit_count": 191,
+  "concept_count": 3330,
+  "unit_count": 198,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -1582,6 +1582,164 @@
         "cat.limits.preserves_limits"
       ],
       "concept_count": 4
+    },
+    {
+      "id": "classical_mechanics.b10",
+      "title": "Classical Mechanics · Stage 11",
+      "domain": "classical_mechanics",
+      "band": 10,
+      "depth_min": 31,
+      "depth_max": 32,
+      "subdomains": [
+        "mech.kinematics"
+      ],
+      "concept_ids": [
+        "mech.kin.position_velocity",
+        "mech.kin.relative_velocity"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "classical_mechanics.b11",
+      "title": "Classical Mechanics · Stage 12",
+      "domain": "classical_mechanics",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 33,
+      "subdomains": [
+        "mech.newtonian",
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.newt.first_law",
+        "mech.osc.lorentz_kinematics"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "classical_mechanics.b12",
+      "title": "Classical Mechanics · Stage 13",
+      "domain": "classical_mechanics",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.work_energy",
+        "mech.kin.acceleration_1d",
+        "mech.kin.circular_motion",
+        "mech.kin.dimensional_analysis",
+        "mech.kin.intrinsic_coords",
+        "mech.kin.polar_velocity",
+        "mech.kin.projectile_motion",
+        "mech.newt.fluid_drag",
+        "mech.newt.free_body",
+        "mech.newt.second_law",
+        "mech.newt.third_law",
+        "mech.rot.torque_angmom"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "classical_mechanics.b13",
+      "title": "Classical Mechanics · Stage 14",
+      "domain": "classical_mechanics",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "mech.conservation",
+        "mech.kinematics",
+        "mech.newtonian",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.conservative_forces",
+        "mech.cons.energy_conservation",
+        "mech.cons.linear_momentum",
+        "mech.cons.power_efficiency",
+        "mech.cons.stability_equilibria",
+        "mech.kin.kinematic_constraints",
+        "mech.kin.polar_acceleration",
+        "mech.newt.center_of_mass",
+        "mech.newt.constrained_pulleys",
+        "mech.newt.equilibrium_statics",
+        "mech.newt.particle_systems",
+        "mech.newt.static_kinetic_friction",
+        "mech.osc.generalized_coords",
+        "mech.rot.central_force",
+        "mech.rot.coriolis_effects",
+        "mech.rot.euler_equations",
+        "mech.rot.inertia_tensor",
+        "mech.rot.moment_of_inertia",
+        "mech.rot.newton_gravitation",
+        "mech.rot.noninertial_frames",
+        "mech.rot.rolling_motion"
+      ],
+      "concept_count": 21
+    },
+    {
+      "id": "classical_mechanics.b14",
+      "title": "Classical Mechanics · Stage 15",
+      "domain": "classical_mechanics",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "mech.conservation",
+        "mech.oscillations_analytical",
+        "mech.rotation_gravity"
+      ],
+      "concept_ids": [
+        "mech.cons.cm_frame_collisions",
+        "mech.cons.elastic_collisions",
+        "mech.cons.inelastic_collisions",
+        "mech.cons.rocket_equation",
+        "mech.osc.coupled_normal_modes",
+        "mech.osc.damped_oscillator",
+        "mech.osc.driven_resonance",
+        "mech.osc.four_momentum",
+        "mech.osc.simple_harmonic",
+        "mech.rot.kepler_orbits"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "classical_mechanics.b15",
+      "title": "Classical Mechanics · Stage 16",
+      "domain": "classical_mechanics",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 46,
+      "subdomains": [
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.osc.lagrangian_mechanics"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "classical_mechanics.b16",
+      "title": "Classical Mechanics · Stage 17",
+      "domain": "classical_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 49,
+      "subdomains": [
+        "mech.oscillations_analytical"
+      ],
+      "concept_ids": [
+        "mech.osc.hamiltonian_phase_space",
+        "mech.osc.symmetries_cyclic"
+      ],
+      "concept_count": 2
     },
     {
       "id": "complex_numbers.b3",

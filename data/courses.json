@@ -3175,5 +3175,32 @@
       "diffgeo.lie.bch",
       "diffgeo.lie.root_systems"
     ]
+  },
+  {
+    "id": "mech",
+    "name": "Classical Mechanics",
+    "grade": "university",
+    "description": "Kinematics, Newtonian dynamics, conservation laws, rigid-body rotation, gravitation, oscillations, Lagrangian and Hamiltonian mechanics and special relativistic kinematics.",
+    "targets": [
+      "mech.kin.projectile_motion",
+      "mech.kin.intrinsic_coords",
+      "mech.kin.dimensional_analysis",
+      "mech.newt.static_kinetic_friction",
+      "mech.newt.constrained_pulleys",
+      "mech.newt.equilibrium_statics",
+      "mech.cons.power_efficiency",
+      "mech.cons.inelastic_collisions",
+      "mech.cons.cm_frame_collisions",
+      "mech.cons.rocket_equation",
+      "mech.rot.rolling_motion",
+      "mech.rot.euler_equations",
+      "mech.rot.coriolis_effects",
+      "mech.rot.kepler_orbits",
+      "mech.osc.driven_resonance",
+      "mech.osc.coupled_normal_modes",
+      "mech.osc.symmetries_cyclic",
+      "mech.osc.hamiltonian_phase_space",
+      "mech.osc.four_momentum"
+    ]
   }
 ]

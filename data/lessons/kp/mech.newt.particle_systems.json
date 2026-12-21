@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Internal forces and many-particle dynamics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Internal forces and many-particle dynamics",
+      "Identify the variables, constraints and hypotheses in Internal forces and many-particle dynamics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Internal forces and many-particle dynamics: core result",
+    "subgoals": [
+      "Explain the central statement for Internal forces and many-particle dynamics in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Internal forces and many-particle dynamics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Internal forces and many-particle dynamics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Special relativity and Lorentz transformations: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Special relativity and Lorentz transformations",
+      "Identify the variables, constraints and hypotheses in Special relativity and Lorentz transformations",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Special relativity and Lorentz transformations: core result",
+    "subgoals": [
+      "Explain the central statement for Special relativity and Lorentz transformations in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Special relativity and Lorentz transformations: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Special relativity and Lorentz transformations",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

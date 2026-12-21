@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Relativistic energy and four-momentum: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Relativistic energy and four-momentum",
+      "Identify the variables, constraints and hypotheses in Relativistic energy and four-momentum",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Relativistic energy and four-momentum: core result",
+    "subgoals": [
+      "Explain the central statement for Relativistic energy and four-momentum in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Relativistic energy and four-momentum: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Relativistic energy and four-momentum",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

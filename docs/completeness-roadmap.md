@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,280 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 30 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 36 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,280 / 3,280 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,280 entries across 3,280 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,330 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 31 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 37 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,330 / 3,330 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,330 entries across 3,330 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,280 files, 9,840 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,280 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,330 files, 9,990 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,330 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 29 of 29 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 30 of 30 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -367,7 +367,7 @@ physical models underneath it. Each Physics domain uses the `procedural` band in
 `scripts/audit_depth.py` (worked examples, derivations or laws, dimensional consistency,
 misconceptions and computed problem generators).
 
-- [ ] **Task 4.1 — Wave 17: Classical Mechanics (`classical_mechanics`, course `mech`, +50 concepts)**
+- [x] **Task 4.1 — Wave 17: Classical Mechanics (`classical_mechanics`, course `mech`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `mech.kinematics` — 1D/3D kinematics, projectile and circular motion, polar/cylindrical
        velocity and acceleration, relative motion, dimensional analysis
@@ -387,6 +387,10 @@ misconceptions and computed problem generators).
     (`ode.variational.euler_lagrange`, `hamilton_equations`, `noether`); `classical_mechanics`
     focuses on physical modeling, generalized coordinates, constraints, units and real physical
     systems.
+
+#### Wave 17 completion record (2026-12-21)
+
+Wave 17 is complete. It adds 50 concepts in `classical_mechanics`, course `mech` with 19 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/classicalmechanics` across 22 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 17 as delivered and `docs/expansion-waves/wave-17-review.md` records the wave review.
 
 - [ ] **Task 4.2 — Wave 18: Electromagnetism (`electromagnetism`, course `em`, +50 concepts)**
   - **Subdomains (10 concepts each):**

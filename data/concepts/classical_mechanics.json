@@ -1,0 +1,936 @@
+[
+  {
+    "id": "mech.kin.position_velocity",
+    "label": "Position, displacement and velocity in mechanics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ],
+    "key_prerequisites": [
+      "calc.deriv.concept",
+      "linalg.vector.concept"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.acceleration_1d",
+    "label": "Acceleration and constant-acceleration kinematics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ],
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.integral.definite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.projectile_motion",
+    "label": "Projectile motion in uniform gravity",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ],
+    "key_prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.vector.add"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.circular_motion",
+    "label": "Uniform and nonuniform circular motion",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ],
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "calc.deriv.trig"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.polar_velocity",
+    "label": "Velocity in polar and cylindrical coordinates",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ],
+    "key_prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.polar.slope"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.polar_acceleration",
+    "label": "Acceleration in polar and cylindrical coordinates",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ],
+    "key_prerequisites": [
+      "mech.kin.polar_velocity",
+      "calc.deriv.product_rule"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.relative_velocity",
+    "label": "Galilean relative velocity and frames",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ],
+    "key_prerequisites": [
+      "mech.kin.position_velocity",
+      "linalg.vector.add"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.intrinsic_coords",
+    "label": "Tangential and normal acceleration components",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ],
+    "key_prerequisites": [
+      "mech.kin.circular_motion",
+      "calc.vec.curvature"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.dimensional_analysis",
+    "label": "Dimensional analysis and physical scaling",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ],
+    "key_prerequisites": [
+      "mech.kin.acceleration_1d",
+      "linalg.systems.matrix"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.kin.kinematic_constraints",
+    "label": "Kinematic constraints and degrees of freedom",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.kinematics",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ],
+    "key_prerequisites": [
+      "mech.kin.polar_acceleration",
+      "linalg.matrix.rank"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.first_law",
+    "label": "Inertia and Newton's first law",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.relative_velocity"
+    ],
+    "key_prerequisites": [
+      "mech.kin.relative_velocity"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.second_law",
+    "label": "Newton's second law and equation of motion",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d",
+      "ode.first_order.separable"
+    ],
+    "key_prerequisites": [
+      "mech.newt.first_law",
+      "mech.kin.acceleration_1d"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.third_law",
+    "label": "Action-reaction pairs and Newton's third law",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.second_law"
+    ],
+    "key_prerequisites": [
+      "mech.newt.second_law"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.free_body",
+    "label": "Free-body diagrams and force decomposition",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ],
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.dot"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.static_kinetic_friction",
+    "label": "Static and kinetic dry friction",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.free_body"
+    ],
+    "key_prerequisites": [
+      "mech.newt.free_body"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.fluid_drag",
+    "label": "Linear and quadratic fluid drag",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ],
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "ode.first_order.linear"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.constrained_pulleys",
+    "label": "Atwood machines and constrained dynamics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ],
+    "key_prerequisites": [
+      "mech.newt.free_body",
+      "mech.kin.kinematic_constraints"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.center_of_mass",
+    "label": "Center of mass of particle systems",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ],
+    "key_prerequisites": [
+      "mech.newt.third_law",
+      "calc.integral.mass_density"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.particle_systems",
+    "label": "Internal forces and many-particle dynamics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.center_of_mass"
+    ],
+    "key_prerequisites": [
+      "mech.newt.center_of_mass"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.newt.equilibrium_statics",
+    "label": "Static equilibrium of rigid assemblies",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.newtonian",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ],
+    "key_prerequisites": [
+      "mech.newt.free_body",
+      "mech.newt.particle_systems"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.work_energy",
+    "label": "Mechanical work and the work-energy theorem",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ],
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "calc.vec.line_integral"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.power_efficiency",
+    "label": "Mechanical power and energy transfer rate",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.work_energy"
+    ],
+    "key_prerequisites": [
+      "mech.cons.work_energy"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.conservative_forces",
+    "label": "Conservative forces and potential energy",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test",
+      "calc.deriv.gradient"
+    ],
+    "key_prerequisites": [
+      "mech.cons.work_energy",
+      "calc.vec.conservative_test"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.energy_conservation",
+    "label": "Conservation of mechanical energy and turning points",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.conservative_forces"
+    ],
+    "key_prerequisites": [
+      "mech.cons.conservative_forces"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.stability_equilibria",
+    "label": "Equilibria and potential-energy stability",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ],
+    "key_prerequisites": [
+      "mech.cons.energy_conservation",
+      "calc.deriv.applications"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.linear_momentum",
+    "label": "Linear momentum and impulse",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ],
+    "key_prerequisites": [
+      "mech.newt.particle_systems",
+      "calc.integral.definite"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.elastic_collisions",
+    "label": "Elastic collisions in one and two dimensions",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ],
+    "key_prerequisites": [
+      "mech.cons.linear_momentum",
+      "mech.cons.energy_conservation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.inelastic_collisions",
+    "label": "Inelastic collisions and restitution",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.linear_momentum"
+    ],
+    "key_prerequisites": [
+      "mech.cons.linear_momentum"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.cm_frame_collisions",
+    "label": "Center-of-mass frame collision analysis",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ],
+    "key_prerequisites": [
+      "mech.cons.elastic_collisions",
+      "mech.newt.center_of_mass"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.cons.rocket_equation",
+    "label": "Variable-mass systems and the Tsiolkovsky rocket equation",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.conservation",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ],
+    "key_prerequisites": [
+      "mech.cons.linear_momentum",
+      "ode.first_order.separable"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.torque_angmom",
+    "label": "Torque and angular momentum of a particle",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ],
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.concept"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.moment_of_inertia",
+    "label": "Moment of inertia and parallel-axis theorem",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ],
+    "key_prerequisites": [
+      "mech.rot.torque_angmom",
+      "calc.multi.triple_integral_box"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.rolling_motion",
+    "label": "Rigid-body rotation and rolling without slipping",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ],
+    "key_prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "mech.cons.energy_conservation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.inertia_tensor",
+    "label": "Inertia tensor and principal axes",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ],
+    "key_prerequisites": [
+      "mech.rot.moment_of_inertia",
+      "linalg.eigen.diagonalization"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.euler_equations",
+    "label": "Euler equations for rigid-body dynamics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ],
+    "key_prerequisites": [
+      "mech.rot.inertia_tensor",
+      "ode.adv.systems"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.noninertial_frames",
+    "label": "Rotating reference frames and fictitious forces",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ],
+    "key_prerequisites": [
+      "mech.kin.polar_acceleration",
+      "mech.rot.torque_angmom"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.coriolis_effects",
+    "label": "Coriolis deflection and Foucault motion",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.noninertial_frames"
+    ],
+    "key_prerequisites": [
+      "mech.rot.noninertial_frames"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.newton_gravitation",
+    "label": "Newtonian gravitation and Gauss's law for gravity",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ],
+    "key_prerequisites": [
+      "mech.cons.conservative_forces",
+      "calc.vec.divergence_theorem"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.central_force",
+    "label": "Central-force reduction and effective potential",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ],
+    "key_prerequisites": [
+      "mech.rot.newton_gravitation",
+      "mech.rot.torque_angmom"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.rot.kepler_orbits",
+    "label": "Kepler's laws and orbital mechanics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.rotation_gravity",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.rot.central_force"
+    ],
+    "key_prerequisites": [
+      "mech.rot.central_force"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.simple_harmonic",
+    "label": "Simple harmonic oscillator dynamics",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ],
+    "key_prerequisites": [
+      "mech.cons.stability_equilibria",
+      "ode.second_order.homogeneous"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.damped_oscillator",
+    "label": "Damped harmonic oscillators",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ],
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "mech.newt.fluid_drag"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.driven_resonance",
+    "label": "Driven oscillators and resonance",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ],
+    "key_prerequisites": [
+      "mech.osc.damped_oscillator",
+      "ode.second_order.nonhomogeneous"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.coupled_normal_modes",
+    "label": "Coupled oscillators and normal modes",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ],
+    "key_prerequisites": [
+      "mech.osc.simple_harmonic",
+      "linalg.eigen.concept"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.generalized_coords",
+    "label": "Generalized coordinates and virtual work",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ],
+    "key_prerequisites": [
+      "mech.kin.kinematic_constraints",
+      "mech.cons.work_energy"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.lagrangian_mechanics",
+    "label": "Lagrangian mechanics for physical systems",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ],
+    "key_prerequisites": [
+      "mech.osc.generalized_coords",
+      "ode.variational.euler_lagrange"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.symmetries_cyclic",
+    "label": "Cyclic coordinates and physical conservation laws",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ],
+    "key_prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.noether"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.hamiltonian_phase_space",
+    "label": "Hamiltonian dynamics and phase space",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ],
+    "key_prerequisites": [
+      "mech.osc.lagrangian_mechanics",
+      "ode.variational.hamilton_equations"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.lorentz_kinematics",
+    "label": "Special relativity and Lorentz transformations",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ],
+    "key_prerequisites": [
+      "mech.kin.relative_velocity",
+      "linalg.matrix.mult"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "mech.osc.four_momentum",
+    "label": "Relativistic energy and four-momentum",
+    "domain": "classical_mechanics",
+    "subdomain": "mech.oscillations_analytical",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ],
+    "key_prerequisites": [
+      "mech.osc.lorentz_kinematics",
+      "mech.cons.linear_momentum"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  }
+]
