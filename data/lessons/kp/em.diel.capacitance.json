@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Capacitance and capacitor networks: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Capacitance and capacitor networks",
+      "Identify the variables, constraints and hypotheses in Capacitance and capacitor networks",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Capacitance and capacitor networks: core result",
+    "subgoals": [
+      "Explain the central statement for Capacitance and capacitor networks in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Capacitance and capacitor networks: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Capacitance and capacitor networks",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

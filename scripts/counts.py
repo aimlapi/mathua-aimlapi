@@ -56,6 +56,7 @@ DOMAIN_LABELS = [
     ("numerical_analysis", "Numerical Analysis"),
     ("real_analysis", "Real Analysis"),
     ("classical_mechanics", "Classical Mechanics"),
+    ("electromagnetism", "Electromagnetism"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

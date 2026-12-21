@@ -212,13 +212,13 @@ The engine is the central orchestrator. It holds references to every subsystem a
 |--------|------|----------------|
 | **DAG Loader** | `internal/concepts/` (`loader.go:13`, `dag.go`) | Loads `data/concepts/*.json` + `enrichment.json` heuristics (`Encompasses`, `InterferenceGroup`, `Variants`), validates no cycles/orphans/dup IDs, no singletons, encompass cycles, produces topological sort via Kahn's algorithm |
 | **Scheduler** | `internal/scheduler/` (`computePriority`, `NextSmart` in `internal/scheduler/`) | Selects next concept using priority `0.5×days +0.2×(1-mastery)+0.3×weakness +5 if DECAYING +2 layering −3 interference`, interleaving window (no same subdomain in last 2), top-3 dissimilar + 70/30 new/review balance; FSRS-6 decides which reviews are due |
-| **Generators** | 30 domain registries (`internal/generator/*`) | Every problem is generated on demand by a parameterized Go function via `Registry.GenerateContext(ctx{Seed,Difficulty})` `generator/registry.go:122`, no static question bank |
+| **Generators** | 31 domain registries (`internal/generator/*`) | Every problem is generated on demand by a parameterized Go function via `Registry.GenerateContext(ctx{Seed,Difficulty})` `generator/registry.go:122`, no static question bank |
 | **Mastery Machine** | `internal/mastery/` (`mastery/machine.go:41`, `sm2.go:34`) | State machine: UNSEEN → LEARNING → PRACTICING → MASTERED (with DECAYING at read time `14d` `mastery/status.go:24`), FSRS-6 review scheduling; legacy SM-2 fields seed the first interval |
 | **Scoring** | `internal/scoring/` | Two scores: lifetime topic score (permanent) and weekly score (resets Monday) + `30` daily XP goal `xp.DefaultDailyGoal` (`xp/policy.go`) |
 | **Weakness Propagation** | `Engine.PropagateWeakness` in `internal/engine/engine.go` | If a concept's weakness > 0.3, propagates `w × 0.3` to dependents |
 | **Diagnostic** | `internal/diagnostic/` (`cat.go:1`, `report.go:11`) | Compressed covering set + info-gain CAT with `±0.3` evidence propagation, per-concept `KnowledgeConfidence 0–1`, frontier at max belief drop, supplemental when `<0.7` |
-| **Planner** | `internal/planning/` | Course paths loaded from `data/courses.json` (37 courses) |
-| **Lessons** | `internal/lessons/` | Markdown lesson content from `data/lessons/` + 3330 KP shards `data/lessons/kp/*.json` ×3 `audit_lessons.py:191` |
+| **Planner** | `internal/planning/` | Course paths loaded from `data/courses.json` (38 courses) |
+| **Lessons** | `internal/lessons/` | Markdown lesson content from `data/lessons/` + 3380 KP shards `data/lessons/kp/*.json` ×3 `audit_lessons.py:191` |
 
 ### DAG (Concept Graph)
 
@@ -286,7 +286,7 @@ longer gate the ladder.
 This replaced a streak-based ladder, and the cost of the old one is worth recording because it
 was invisible for months. All three tiers were gated on the single condition
 `streak >= required AND avg time <= threshold`, so the ladder was one test repeated until the
-streak was long enough: for the 3330 concepts whose `required_streak` is 10, `MASTERED` cost 30
+streak was long enough: for the 3380 concepts whose `required_streak` is 10, `MASTERED` cost 30
 consecutive correct answers, all-or-nothing, because one miss zeroed the streak. See
 `docs/mastery-semantics.md` for the measurements and ADR-038 for the decision.
 
@@ -550,7 +550,7 @@ Total latency target: under 100ms for numeric grading, under 500ms for SymPy-bas
 
 ## 10. Computerized Adaptive Testing (CAT)
 
-Mathua implements a compressed-covering + info-gain CAT to locate a student's knowledge frontier quickly. Instead of testing all 3330 concepts, the diagnostic asks two probes per concept in the covering set, bounded above by `maxTotalQuestions=45`. A wide scope reaches `minTotalQuestions=25`; a narrow one runs out of cover first and ends below it.
+Mathua implements a compressed-covering + info-gain CAT to locate a student's knowledge frontier quickly. Instead of testing all 3380 concepts, the diagnostic asks two probes per concept in the covering set, bounded above by `maxTotalQuestions=45`. A wide scope reaches `minTotalQuestions=25`; a narrow one runs out of cover first and ends below it.
 
 ![CAT Diagnostic](diagrams/system-design-cat-diagnostic-dark.svg)
 
@@ -914,5 +914,5 @@ package and its tests are authoritative for them.
 
 ## Summary
 
-Mathua is an intentionally simple system. One language (Go), production SQLite on a Fly volume with Litestream to Cloudflare R2, plus PostgreSQL support (SQLite + PostgreSQL via `pgx/v5` `storage/postgres.go:21` / `storage/sqlite.go:1`, same `Repository` `internal/storage/store.go`), one engine core with a single delivery method through the REST API. The complexity is in the algorithms  --  FSRS-6 spaced repetition at the 0.90 target retention, CAT compressed-cover + info-gain diagnostics, 30 generator registries covering 3330 concepts across 31 domains, 11 grading types via `Router`  --  not in the infrastructure. Every component can be understood by reading its source file start to finish.
+Mathua is an intentionally simple system. One language (Go), production SQLite on a Fly volume with Litestream to Cloudflare R2, plus PostgreSQL support (SQLite + PostgreSQL via `pgx/v5` `storage/postgres.go:21` / `storage/sqlite.go:1`, same `Repository` `internal/storage/store.go`), one engine core with a single delivery method through the REST API. The complexity is in the algorithms  --  FSRS-6 spaced repetition at the 0.90 target retention, CAT compressed-cover + info-gain diagnostics, 31 generator registries covering 3380 concepts across 32 domains, 11 grading types via `Router`  --  not in the infrastructure. Every component can be understood by reading its source file start to finish.
 

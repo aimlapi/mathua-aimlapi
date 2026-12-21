@@ -27,6 +27,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/differentialgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/discrete"
 	"github.com/chuma-beep/mathua/internal/generator/dsa"
+	"github.com/chuma-beep/mathua/internal/generator/electromagnetism"
 	"github.com/chuma-beep/mathua/internal/generator/fractions"
 	"github.com/chuma-beep/mathua/internal/generator/functionalanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/geometry"
@@ -81,6 +82,7 @@ func Register(reg *generator.Registry) {
 	probability.Register(reg)
 	numerical.Register(reg)
 	classicalmechanics.Register(reg)
+	electromagnetism.Register(reg)
 	realanalysis.Register(reg)
 }
 

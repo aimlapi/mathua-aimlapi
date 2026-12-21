@@ -882,15 +882,20 @@
     {
       "code": "78",
       "label": "Optics, electromagnetic theory",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "electromagnetism"
+      ],
+      "existing_subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ],
       "planned_waves": [
-        18,
         20
       ],
       "planned_domains": [
-        "electromagnetism",
         "quantum_mechanics"
       ],
       "reason": ""
@@ -948,17 +953,17 @@
       "label": "Relativity and gravitational theory",
       "status": "partial_subdomain",
       "existing_domains": [
-        "classical_mechanics"
+        "classical_mechanics",
+        "electromagnetism"
       ],
       "existing_subdomains": [
+        "em.waves_relativity",
         "mech.oscillations_analytical"
       ],
       "planned_waves": [
-        18,
         30
       ],
       "planned_domains": [
-        "electromagnetism",
         "mathematical_physics"
       ],
       "reason": ""
@@ -1189,14 +1194,19 @@
       "msc": [
         "78"
       ],
-      "status": "planned",
-      "planned_waves": [
-        18
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "electromagnetism"
       ],
-      "reason": ""
+      "existing_subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ]
     },
     {
       "id": "thermodynamics_statmech",
@@ -1252,18 +1262,18 @@
       ],
       "status": "partial_subdomain",
       "planned_waves": [
-        18,
         30
       ],
       "planned_domains": [
-        "electromagnetism",
         "mathematical_physics"
       ],
       "reason": "",
       "existing_domains": [
-        "classical_mechanics"
+        "classical_mechanics",
+        "electromagnetism"
       ],
       "existing_subdomains": [
+        "em.waves_relativity",
         "mech.oscillations_analytical"
       ]
     },
@@ -1287,29 +1297,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 18,
-      "domain": "electromagnetism",
-      "course": "em",
-      "concepts": 50,
-      "subdomains": [
-        "em.electrostatics",
-        "em.dielectrics_circuits",
-        "em.magnetostatics",
-        "em.electrodynamics",
-        "em.waves_relativity"
-      ],
-      "msc": [
-        "78",
-        "83"
-      ],
-      "physics_areas": [
-        "electromagnetism",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 19,
       "domain": "thermodynamics_statmech",
@@ -1677,6 +1664,29 @@
       ],
       "physics_areas": [
         "classical_mechanics",
+        "relativity"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 18,
+      "domain": "electromagnetism",
+      "course": "em",
+      "concepts": 50,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "msc": [
+        "78",
+        "83"
+      ],
+      "physics_areas": [
+        "electromagnetism",
         "relativity"
       ],
       "kind": "new_domain",

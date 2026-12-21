@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Electromagnetic wave equation in vacuum: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Electromagnetic wave equation in vacuum",
+      "Identify the variables, constraints and hypotheses in Electromagnetic wave equation in vacuum",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Electromagnetic wave equation in vacuum: core result",
+    "subgoals": [
+      "Explain the central statement for Electromagnetic wave equation in vacuum in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Electromagnetic wave equation in vacuum: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Electromagnetic wave equation in vacuum",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

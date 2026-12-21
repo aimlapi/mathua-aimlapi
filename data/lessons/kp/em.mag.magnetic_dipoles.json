@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Magnetic dipole moments and far fields: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Magnetic dipole moments and far fields",
+      "Identify the variables, constraints and hypotheses in Magnetic dipole moments and far fields",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Magnetic dipole moments and far fields: core result",
+    "subgoals": [
+      "Explain the central statement for Magnetic dipole moments and far fields in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Magnetic dipole moments and far fields: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Magnetic dipole moments and far fields",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

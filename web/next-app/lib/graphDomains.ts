@@ -34,6 +34,7 @@ const DOMAIN_COLORS = {
   functional_analysis:  '#f97316',
   differential_geometry:  '#facc15',
   classical_mechanics: '#f59e0b',
+  electromagnetism: '#38bdf8',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -68,6 +69,7 @@ const DOMAIN_COLORS_LIGHT = {
   functional_analysis:  '#c2410c',
   differential_geometry:  '#a16207',
   classical_mechanics: '#b45309',
+  electromagnetism: '#0369a1',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -102,6 +104,7 @@ export const DOMAIN_ORDER = [
   'functional_analysis',
   'differential_geometry',
   'classical_mechanics',
+  'electromagnetism',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -136,6 +139,7 @@ export const DOMAIN_LABELS = {
   functional_analysis: 'Functional Analysis',
   differential_geometry: 'Differential Geometry',
   classical_mechanics: 'Classical Mechanics',
+  electromagnetism: 'Electromagnetism',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

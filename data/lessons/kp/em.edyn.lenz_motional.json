@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lenz's law and motional EMF: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lenz's law and motional EMF",
+      "Identify the variables, constraints and hypotheses in Lenz's law and motional EMF",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lenz's law and motional EMF: core result",
+    "subgoals": [
+      "Explain the central statement for Lenz's law and motional EMF in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lenz's law and motional EMF: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lenz's law and motional EMF",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

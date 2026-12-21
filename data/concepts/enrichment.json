@@ -23434,5 +23434,361 @@
       "mech.osc.lorentz_kinematics",
       "mech.cons.linear_momentum"
     ]
+  },
+  {
+    "id": "em.estat.coulomb_law",
+    "encompasses": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ]
+  },
+  {
+    "id": "em.estat.electric_field",
+    "encompasses": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ]
+  },
+  {
+    "id": "em.estat.gauss_law",
+    "encompasses": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "em.estat.electric_potential",
+    "encompasses": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral",
+      "calc.deriv.gradient"
+    ]
+  },
+  {
+    "id": "em.estat.poisson_laplace",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "em.estat.energy_electrostatic",
+    "encompasses": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "em.estat.conductors_shielding",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "em.estat.uniqueness_boundary",
+    "encompasses": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ]
+  },
+  {
+    "id": "em.estat.method_of_images",
+    "encompasses": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ]
+  },
+  {
+    "id": "em.estat.multipole_expansion",
+    "encompasses": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ]
+  },
+  {
+    "id": "em.diel.capacitance",
+    "encompasses": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ]
+  },
+  {
+    "id": "em.diel.polarization_bound",
+    "encompasses": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.diel.displacement_field",
+    "encompasses": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ]
+  },
+  {
+    "id": "em.diel.boundary_conditions",
+    "encompasses": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.diel.current_continuity",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.diel.ohms_law_resistance",
+    "encompasses": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ]
+  },
+  {
+    "id": "em.diel.kirchhoff_laws",
+    "encompasses": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "em.diel.rc_transients",
+    "encompasses": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "em.diel.rlc_oscillations",
+    "encompasses": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ]
+  },
+  {
+    "id": "em.diel.ac_impedance",
+    "encompasses": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "em.mag.lorentz_force",
+    "encompasses": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ]
+  },
+  {
+    "id": "em.mag.force_on_currents",
+    "encompasses": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "em.mag.biot_savart",
+    "encompasses": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "em.mag.ampere_law",
+    "encompasses": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.mag.vector_potential",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "em.mag.magnetic_dipoles",
+    "encompasses": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ]
+  },
+  {
+    "id": "em.mag.magnetization_bound",
+    "encompasses": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.mag.auxiliary_field_h",
+    "encompasses": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ]
+  },
+  {
+    "id": "em.mag.magnetic_boundary",
+    "encompasses": [
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.mag.ferromagnetism",
+    "encompasses": [
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.edyn.faraday_law",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "em.edyn.lenz_motional",
+    "encompasses": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ]
+  },
+  {
+    "id": "em.edyn.self_inductance",
+    "encompasses": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "em.edyn.mutual_inductance",
+    "encompasses": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ]
+  },
+  {
+    "id": "em.edyn.displacement_current",
+    "encompasses": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ]
+  },
+  {
+    "id": "em.edyn.maxwell_differential",
+    "encompasses": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law",
+      "em.edyn.displacement_current"
+    ]
+  },
+  {
+    "id": "em.edyn.maxwell_integral",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field",
+      "em.mag.auxiliary_field_h"
+    ]
+  },
+  {
+    "id": "em.edyn.poynting_theorem",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic",
+      "em.edyn.self_inductance"
+    ]
+  },
+  {
+    "id": "em.edyn.em_momentum",
+    "encompasses": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "em.edyn.gauge_potentials",
+    "encompasses": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ]
+  },
+  {
+    "id": "em.wave.wave_equation",
+    "encompasses": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "em.wave.plane_polarization",
+    "encompasses": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "em.wave.fresnel_reflection",
+    "encompasses": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions",
+      "em.mag.magnetic_boundary"
+    ]
+  },
+  {
+    "id": "em.wave.conductors_skin",
+    "encompasses": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ]
+  },
+  {
+    "id": "em.wave.waveguides",
+    "encompasses": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "em.wave.resonant_cavities",
+    "encompasses": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ]
+  },
+  {
+    "id": "em.wave.retarded_potentials",
+    "encompasses": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ]
+  },
+  {
+    "id": "em.wave.dipole_radiation",
+    "encompasses": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ]
+  },
+  {
+    "id": "em.wave.field_tensor",
+    "encompasses": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ]
+  },
+  {
+    "id": "em.wave.covariant_maxwell",
+    "encompasses": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ]
   }
 ]

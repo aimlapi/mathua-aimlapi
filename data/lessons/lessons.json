@@ -13318,5 +13318,205 @@
   {
     "concept_id": "mech.osc.four_momentum",
     "source": "authored/mech.osc.four_momentum.md"
+  },
+  {
+    "concept_id": "em.estat.coulomb_law",
+    "source": "authored/em.estat.coulomb_law.md"
+  },
+  {
+    "concept_id": "em.estat.electric_field",
+    "source": "authored/em.estat.electric_field.md"
+  },
+  {
+    "concept_id": "em.estat.gauss_law",
+    "source": "authored/em.estat.gauss_law.md"
+  },
+  {
+    "concept_id": "em.estat.electric_potential",
+    "source": "authored/em.estat.electric_potential.md"
+  },
+  {
+    "concept_id": "em.estat.poisson_laplace",
+    "source": "authored/em.estat.poisson_laplace.md"
+  },
+  {
+    "concept_id": "em.estat.energy_electrostatic",
+    "source": "authored/em.estat.energy_electrostatic.md"
+  },
+  {
+    "concept_id": "em.estat.conductors_shielding",
+    "source": "authored/em.estat.conductors_shielding.md"
+  },
+  {
+    "concept_id": "em.estat.uniqueness_boundary",
+    "source": "authored/em.estat.uniqueness_boundary.md"
+  },
+  {
+    "concept_id": "em.estat.method_of_images",
+    "source": "authored/em.estat.method_of_images.md"
+  },
+  {
+    "concept_id": "em.estat.multipole_expansion",
+    "source": "authored/em.estat.multipole_expansion.md"
+  },
+  {
+    "concept_id": "em.diel.capacitance",
+    "source": "authored/em.diel.capacitance.md"
+  },
+  {
+    "concept_id": "em.diel.polarization_bound",
+    "source": "authored/em.diel.polarization_bound.md"
+  },
+  {
+    "concept_id": "em.diel.displacement_field",
+    "source": "authored/em.diel.displacement_field.md"
+  },
+  {
+    "concept_id": "em.diel.boundary_conditions",
+    "source": "authored/em.diel.boundary_conditions.md"
+  },
+  {
+    "concept_id": "em.diel.current_continuity",
+    "source": "authored/em.diel.current_continuity.md"
+  },
+  {
+    "concept_id": "em.diel.ohms_law_resistance",
+    "source": "authored/em.diel.ohms_law_resistance.md"
+  },
+  {
+    "concept_id": "em.diel.kirchhoff_laws",
+    "source": "authored/em.diel.kirchhoff_laws.md"
+  },
+  {
+    "concept_id": "em.diel.rc_transients",
+    "source": "authored/em.diel.rc_transients.md"
+  },
+  {
+    "concept_id": "em.diel.rlc_oscillations",
+    "source": "authored/em.diel.rlc_oscillations.md"
+  },
+  {
+    "concept_id": "em.diel.ac_impedance",
+    "source": "authored/em.diel.ac_impedance.md"
+  },
+  {
+    "concept_id": "em.mag.lorentz_force",
+    "source": "authored/em.mag.lorentz_force.md"
+  },
+  {
+    "concept_id": "em.mag.force_on_currents",
+    "source": "authored/em.mag.force_on_currents.md"
+  },
+  {
+    "concept_id": "em.mag.biot_savart",
+    "source": "authored/em.mag.biot_savart.md"
+  },
+  {
+    "concept_id": "em.mag.ampere_law",
+    "source": "authored/em.mag.ampere_law.md"
+  },
+  {
+    "concept_id": "em.mag.vector_potential",
+    "source": "authored/em.mag.vector_potential.md"
+  },
+  {
+    "concept_id": "em.mag.magnetic_dipoles",
+    "source": "authored/em.mag.magnetic_dipoles.md"
+  },
+  {
+    "concept_id": "em.mag.magnetization_bound",
+    "source": "authored/em.mag.magnetization_bound.md"
+  },
+  {
+    "concept_id": "em.mag.auxiliary_field_h",
+    "source": "authored/em.mag.auxiliary_field_h.md"
+  },
+  {
+    "concept_id": "em.mag.magnetic_boundary",
+    "source": "authored/em.mag.magnetic_boundary.md"
+  },
+  {
+    "concept_id": "em.mag.ferromagnetism",
+    "source": "authored/em.mag.ferromagnetism.md"
+  },
+  {
+    "concept_id": "em.edyn.faraday_law",
+    "source": "authored/em.edyn.faraday_law.md"
+  },
+  {
+    "concept_id": "em.edyn.lenz_motional",
+    "source": "authored/em.edyn.lenz_motional.md"
+  },
+  {
+    "concept_id": "em.edyn.self_inductance",
+    "source": "authored/em.edyn.self_inductance.md"
+  },
+  {
+    "concept_id": "em.edyn.mutual_inductance",
+    "source": "authored/em.edyn.mutual_inductance.md"
+  },
+  {
+    "concept_id": "em.edyn.displacement_current",
+    "source": "authored/em.edyn.displacement_current.md"
+  },
+  {
+    "concept_id": "em.edyn.maxwell_differential",
+    "source": "authored/em.edyn.maxwell_differential.md"
+  },
+  {
+    "concept_id": "em.edyn.maxwell_integral",
+    "source": "authored/em.edyn.maxwell_integral.md"
+  },
+  {
+    "concept_id": "em.edyn.poynting_theorem",
+    "source": "authored/em.edyn.poynting_theorem.md"
+  },
+  {
+    "concept_id": "em.edyn.em_momentum",
+    "source": "authored/em.edyn.em_momentum.md"
+  },
+  {
+    "concept_id": "em.edyn.gauge_potentials",
+    "source": "authored/em.edyn.gauge_potentials.md"
+  },
+  {
+    "concept_id": "em.wave.wave_equation",
+    "source": "authored/em.wave.wave_equation.md"
+  },
+  {
+    "concept_id": "em.wave.plane_polarization",
+    "source": "authored/em.wave.plane_polarization.md"
+  },
+  {
+    "concept_id": "em.wave.fresnel_reflection",
+    "source": "authored/em.wave.fresnel_reflection.md"
+  },
+  {
+    "concept_id": "em.wave.conductors_skin",
+    "source": "authored/em.wave.conductors_skin.md"
+  },
+  {
+    "concept_id": "em.wave.waveguides",
+    "source": "authored/em.wave.waveguides.md"
+  },
+  {
+    "concept_id": "em.wave.resonant_cavities",
+    "source": "authored/em.wave.resonant_cavities.md"
+  },
+  {
+    "concept_id": "em.wave.retarded_potentials",
+    "source": "authored/em.wave.retarded_potentials.md"
+  },
+  {
+    "concept_id": "em.wave.dipole_radiation",
+    "source": "authored/em.wave.dipole_radiation.md"
+  },
+  {
+    "concept_id": "em.wave.field_tensor",
+    "source": "authored/em.wave.field_tensor.md"
+  },
+  {
+    "concept_id": "em.wave.covariant_maxwell",
+    "source": "authored/em.wave.covariant_maxwell.md"
   }
 ]

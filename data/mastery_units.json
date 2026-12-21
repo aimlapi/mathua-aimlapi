@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3330,
-  "unit_count": 198,
+  "concept_count": 3380,
+  "unit_count": 203,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -2685,6 +2685,136 @@
         "discrete.combinatorics.egf"
       ],
       "concept_count": 1
+    },
+    {
+      "id": "electromagnetism.b12",
+      "title": "Electromagnetism · Stage 13",
+      "domain": "electromagnetism",
+      "band": 12,
+      "depth_min": 38,
+      "depth_max": 38,
+      "subdomains": [
+        "em.electrostatics"
+      ],
+      "concept_ids": [
+        "em.estat.coulomb_law"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "electromagnetism.b13",
+      "title": "Electromagnetism · Stage 14",
+      "domain": "electromagnetism",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ],
+      "concept_ids": [
+        "em.diel.current_continuity",
+        "em.estat.conductors_shielding",
+        "em.estat.electric_field",
+        "em.estat.electric_potential",
+        "em.estat.energy_electrostatic",
+        "em.estat.gauss_law",
+        "em.estat.multipole_expansion",
+        "em.estat.poisson_laplace",
+        "em.mag.force_on_currents",
+        "em.mag.lorentz_force"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "electromagnetism.b14",
+      "title": "Electromagnetism · Stage 15",
+      "domain": "electromagnetism",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.electrostatics",
+        "em.magnetostatics"
+      ],
+      "concept_ids": [
+        "em.diel.boundary_conditions",
+        "em.diel.capacitance",
+        "em.diel.displacement_field",
+        "em.diel.kirchhoff_laws",
+        "em.diel.ohms_law_resistance",
+        "em.diel.polarization_bound",
+        "em.diel.rc_transients",
+        "em.edyn.displacement_current",
+        "em.edyn.faraday_law",
+        "em.estat.method_of_images",
+        "em.estat.uniqueness_boundary",
+        "em.mag.ampere_law",
+        "em.mag.biot_savart",
+        "em.mag.vector_potential"
+      ],
+      "concept_count": 14
+    },
+    {
+      "id": "electromagnetism.b15",
+      "title": "Electromagnetism · Stage 16",
+      "domain": "electromagnetism",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "em.dielectrics_circuits",
+        "em.electrodynamics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "concept_ids": [
+        "em.diel.ac_impedance",
+        "em.diel.rlc_oscillations",
+        "em.edyn.em_momentum",
+        "em.edyn.gauge_potentials",
+        "em.edyn.lenz_motional",
+        "em.edyn.maxwell_differential",
+        "em.edyn.mutual_inductance",
+        "em.edyn.poynting_theorem",
+        "em.edyn.self_inductance",
+        "em.mag.auxiliary_field_h",
+        "em.mag.magnetic_dipoles",
+        "em.mag.magnetization_bound",
+        "em.wave.field_tensor",
+        "em.wave.plane_polarization",
+        "em.wave.retarded_potentials",
+        "em.wave.wave_equation"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "electromagnetism.b16",
+      "title": "Electromagnetism · Stage 17",
+      "domain": "electromagnetism",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "em.electrodynamics",
+        "em.magnetostatics",
+        "em.waves_relativity"
+      ],
+      "concept_ids": [
+        "em.edyn.maxwell_integral",
+        "em.mag.ferromagnetism",
+        "em.mag.magnetic_boundary",
+        "em.wave.conductors_skin",
+        "em.wave.covariant_maxwell",
+        "em.wave.dipole_radiation",
+        "em.wave.fresnel_reflection",
+        "em.wave.resonant_cavities",
+        "em.wave.waveguides"
+      ],
+      "concept_count": 9
     },
     {
       "id": "fractions.b2",

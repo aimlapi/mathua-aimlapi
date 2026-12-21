@@ -3202,5 +3202,24 @@
       "mech.osc.hamiltonian_phase_space",
       "mech.osc.four_momentum"
     ]
+  },
+  {
+    "id": "em",
+    "name": "Electromagnetism",
+    "grade": "university",
+    "description": "Electrostatics, dielectrics and circuits, magnetostatics, Faraday induction, Maxwell equations, electromagnetic waves, radiation and relativistic field tensors.",
+    "targets": [
+      "em.estat.method_of_images",
+      "em.mag.force_on_currents",
+      "em.mag.ferromagnetism",
+      "em.edyn.lenz_motional",
+      "em.edyn.mutual_inductance",
+      "em.edyn.maxwell_integral",
+      "em.edyn.em_momentum",
+      "em.wave.fresnel_reflection",
+      "em.wave.resonant_cavities",
+      "em.wave.dipole_radiation",
+      "em.wave.covariant_maxwell"
+    ]
   }
 ]

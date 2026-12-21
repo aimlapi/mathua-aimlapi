@@ -183,6 +183,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "electromagnetism",
+      "generator": "electromagnetism",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 516,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "fractions",
       "generator": "fractions",
@@ -405,52 +418,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3330,
-    "domains": 31,
-    "knowledge_points": 9990,
-    "lessons_mapped": 3330
+    "concepts": 3380,
+    "domains": 32,
+    "knowledge_points": 10140,
+    "lessons_mapped": 3380
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 2718
+      "not_applicable": 2768
     },
     "definition": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "derivations": {
-      "adequate": 2358,
+      "adequate": 2408,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "misconceptions": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "notation": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "practice": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "prerequisites": {
-      "adequate": 3330
+      "adequate": 3380
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 2718
+      "not_applicable": 2768
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 2718
+      "not_applicable": 2768
     },
     "worked_examples": {
-      "adequate": 3330
+      "adequate": 3380
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -466,7 +479,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3330
+    "strong": 3380
   },
   "weak_examples": []
 }

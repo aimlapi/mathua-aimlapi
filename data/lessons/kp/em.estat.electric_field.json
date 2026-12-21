@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Electric field and field lines: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Electric field and field lines",
+      "Identify the variables, constraints and hypotheses in Electric field and field lines",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Electric field and field lines: core result",
+    "subgoals": [
+      "Explain the central statement for Electric field and field lines in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Electric field and field lines: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Electric field and field lines",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Magnetostatic boundary conditions across media: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Magnetostatic boundary conditions across media",
+      "Identify the variables, constraints and hypotheses in Magnetostatic boundary conditions across media",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Magnetostatic boundary conditions across media: core result",
+    "subgoals": [
+      "Explain the central statement for Magnetostatic boundary conditions across media in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Magnetostatic boundary conditions across media: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Magnetostatic boundary conditions across media",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

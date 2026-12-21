@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "electromagnetism": "electromagnetism",
     "classical_mechanics": "classicalmechanics",
     "real_analysis": "realanalysis",
     "abstract_algebra": "abstract",

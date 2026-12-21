@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Electrodynamic potentials and Lorenz gauge: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Electrodynamic potentials and Lorenz gauge",
+      "Identify the variables, constraints and hypotheses in Electrodynamic potentials and Lorenz gauge",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Electrodynamic potentials and Lorenz gauge: core result",
+    "subgoals": [
+      "Explain the central statement for Electrodynamic potentials and Lorenz gauge in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Electrodynamic potentials and Lorenz gauge: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Electrodynamic potentials and Lorenz gauge",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

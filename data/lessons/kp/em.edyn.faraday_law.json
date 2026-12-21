@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Faraday's law of electromagnetic induction: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Faraday's law of electromagnetic induction",
+      "Identify the variables, constraints and hypotheses in Faraday's law of electromagnetic induction",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Faraday's law of electromagnetic induction: core result",
+    "subgoals": [
+      "Explain the central statement for Faraday's law of electromagnetic induction in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Faraday's law of electromagnetic induction: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Faraday's law of electromagnetic induction",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

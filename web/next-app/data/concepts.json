@@ -21347,6 +21347,960 @@
     "variants": []
   },
   {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.coulomb_law",
+    "key_prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ],
+    "label": "Coulomb's law and superposition of point charges",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.newt.second_law",
+      "linalg.vector.add"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.electric_field",
+    "key_prerequisites": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ],
+    "label": "Electric field and field lines",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.coulomb_law",
+      "calc.multi.triple_integral_box"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.gauss_law",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ],
+    "label": "Gauss's law for electric flux",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.divergence_theorem"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.electric_potential",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral"
+    ],
+    "label": "Electric potential and conservative electrostatic fields",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "calc.vec.line_integral",
+      "calc.deriv.gradient"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.poisson_laplace",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "label": "Poisson and Laplace equations in electrostatics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential",
+      "ode.pde.laplace_eq"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.energy_electrostatic",
+    "key_prerequisites": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ],
+    "label": "Electrostatic potential energy and field energy density",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_potential",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.conductors_shielding",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "label": "Electrostatic equilibrium in conductors and shielding",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.estat.electric_potential"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.uniqueness_boundary",
+    "key_prerequisites": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ],
+    "label": "Uniqueness theorems for electrostatic potentials",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.poisson_laplace",
+      "em.estat.conductors_shielding"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.method_of_images",
+    "key_prerequisites": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ],
+    "label": "Method of images in electrostatics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.uniqueness_boundary",
+      "ode.pde.images"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.estat.multipole_expansion",
+    "key_prerequisites": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ],
+    "label": "Multipole expansion and electric dipoles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_potential",
+      "calc.series.taylor"
+    ],
+    "subdomain": "em.electrostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.capacitance",
+    "key_prerequisites": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ],
+    "label": "Capacitance and capacitor networks",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.conductors_shielding",
+      "em.estat.energy_electrostatic"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.polarization_bound",
+    "key_prerequisites": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ],
+    "label": "Dielectric polarization and bound charges",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.multipole_expansion",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.displacement_field",
+    "key_prerequisites": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ],
+    "label": "Electric displacement D and linear dielectrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.polarization_bound",
+      "em.estat.gauss_law"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.boundary_conditions",
+    "key_prerequisites": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ],
+    "label": "Electrostatic boundary conditions across dielectrics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.displacement_field",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.current_continuity",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ],
+    "label": "Electric current density and charge continuity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.ohms_law_resistance",
+    "key_prerequisites": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ],
+    "label": "Ohm's law, resistivity and Joule heating",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.current_continuity",
+      "mech.cons.power_efficiency"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.kirchhoff_laws",
+    "key_prerequisites": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ],
+    "label": "Kirchhoff's junction and loop rules",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.ohms_law_resistance",
+      "linalg.systems.matrix"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.rc_transients",
+    "key_prerequisites": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws"
+    ],
+    "label": "RC charging and discharging transients",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.capacitance",
+      "em.diel.kirchhoff_laws",
+      "ode.first_order.linear"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.rlc_oscillations",
+    "key_prerequisites": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ],
+    "label": "RLC transient response and damping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.rc_transients",
+      "mech.osc.damped_oscillator"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.diel.ac_impedance",
+    "key_prerequisites": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ],
+    "label": "Phasors and AC complex impedance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.diel.rlc_oscillations",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "em.dielectrics_circuits"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.lorentz_force",
+    "key_prerequisites": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ],
+    "label": "Magnetic Lorentz force and cyclotron motion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.electric_field",
+      "mech.kin.circular_motion"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.force_on_currents",
+    "key_prerequisites": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Magnetic force and torque on current loops",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.lorentz_force",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.biot_savart",
+    "key_prerequisites": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ],
+    "label": "Biot-Savart law for steady currents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.lorentz_force",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.ampere_law",
+    "key_prerequisites": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem"
+    ],
+    "label": "Ampere's circuital law and magnetostatic curl",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.biot_savart",
+      "calc.vec.greens_theorem",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.vector_potential",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ],
+    "label": "Magnetic vector potential and Coulomb gauge",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetic_dipoles",
+    "key_prerequisites": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ],
+    "label": "Magnetic dipole moments and far fields",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.vector_potential",
+      "em.estat.multipole_expansion"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetization_bound",
+    "key_prerequisites": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ],
+    "label": "Magnetization and bound currents",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.magnetic_dipoles",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.auxiliary_field_h",
+    "key_prerequisites": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ],
+    "label": "Auxiliary magnetic field H and linear media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.magnetization_bound",
+      "em.mag.ampere_law"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.magnetic_boundary",
+    "key_prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "label": "Magnetostatic boundary conditions across media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.mag.ferromagnetism",
+    "key_prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "label": "Paramagnetism, diamagnetism and ferromagnetism",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.magnetostatics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.faraday_law",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ],
+    "label": "Faraday's law of electromagnetic induction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "calc.vec.curl"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.lenz_motional",
+    "key_prerequisites": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ],
+    "label": "Lenz's law and motional EMF",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.faraday_law",
+      "em.mag.lorentz_force"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.self_inductance",
+    "key_prerequisites": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ],
+    "label": "Self-inductance and magnetic field energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.faraday_law",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.mutual_inductance",
+    "key_prerequisites": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ],
+    "label": "Mutual inductance and coupled transformers",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.self_inductance",
+      "em.diel.ac_impedance"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.displacement_current",
+    "key_prerequisites": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ],
+    "label": "Maxwell's displacement current",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.ampere_law",
+      "em.diel.current_continuity"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.maxwell_differential",
+    "key_prerequisites": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law"
+    ],
+    "label": "Maxwell equations in differential form",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.estat.gauss_law",
+      "em.edyn.faraday_law",
+      "em.edyn.displacement_current"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.maxwell_integral",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field"
+    ],
+    "label": "Maxwell equations in integral form and media",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.diel.displacement_field",
+      "em.mag.auxiliary_field_h"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.poynting_theorem",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic"
+    ],
+    "label": "Poynting vector and electromagnetic energy balance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "em.estat.energy_electrostatic",
+      "em.edyn.self_inductance"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.em_momentum",
+    "key_prerequisites": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ],
+    "label": "Electromagnetic momentum and Maxwell stress tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.poynting_theorem",
+      "mech.cons.linear_momentum"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.edyn.gauge_potentials",
+    "key_prerequisites": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ],
+    "label": "Electrodynamic potentials and Lorenz gauge",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.mag.vector_potential",
+      "em.edyn.maxwell_differential"
+    ],
+    "subdomain": "em.electrodynamics"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.wave_equation",
+    "key_prerequisites": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ],
+    "label": "Electromagnetic wave equation in vacuum",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.maxwell_differential",
+      "ode.pde.wave"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.plane_polarization",
+    "key_prerequisites": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ],
+    "label": "Plane electromagnetic waves and polarization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.wave_equation",
+      "complex.adv.exponential"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.fresnel_reflection",
+    "key_prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions"
+    ],
+    "label": "Reflection, refraction and Fresnel equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.boundary_conditions",
+      "em.mag.magnetic_boundary"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.conductors_skin",
+    "key_prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ],
+    "label": "Electromagnetic waves in conductors and skin depth",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.plane_polarization",
+      "em.diel.ohms_law_resistance"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.waveguides",
+    "key_prerequisites": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ],
+    "label": "Rectangular waveguides and cutoff frequencies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.conductors_skin",
+      "ode.boundary.eigenfunction"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.resonant_cavities",
+    "key_prerequisites": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ],
+    "label": "Electromagnetic resonant cavities and quality factor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.waveguides",
+      "mech.osc.driven_resonance"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.retarded_potentials",
+    "key_prerequisites": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ],
+    "label": "Retarded potentials and causal propagation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.gauge_potentials",
+      "em.wave.wave_equation"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.dipole_radiation",
+    "key_prerequisites": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ],
+    "label": "Electric dipole radiation and Larmor formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.retarded_potentials",
+      "em.edyn.poynting_theorem"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.field_tensor",
+    "key_prerequisites": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ],
+    "label": "Relativistic electromagnetic field tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.edyn.gauge_potentials",
+      "mech.osc.four_momentum"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
+    "domain": "electromagnetism",
+    "grading_type": "numeric",
+    "id": "em.wave.covariant_maxwell",
+    "key_prerequisites": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Covariant Maxwell equations and field invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "em.wave.field_tensor",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "em.waves_relativity"
+  },
+  {
     "domain": "fractions",
     "grading_type": "numeric",
     "id": "frac.basics.concept",
