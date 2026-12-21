@@ -2,9 +2,9 @@
 
 Mathua is community-built. Someone added every concept, every generator and every line of the concept graph. They wanted to help others learn math better. The most useful thing you can contribute is a new concept and it takes exactly three pieces.
 
-For planned domain work, start from the **[Mathua Domains project](https://github.com/orgs/mathua-com/projects/1)** and follow the **[domain overhaul rubric and peer review workflow](docs/mathua-domains.md)**. Wave 1 has four domains: `probability_theory`, `linear_algebra`, `calc1` and `real_analysis` (120 entries per domain, 480 entries total).
+For planned domain work, start from the **[Mathua Domains project](https://github.com/orgs/mathua-com/projects/1)** and follow the **[domain overhaul rubric and peer review workflow](docs/mathua-domains.md)**. Wave 1 has four domains: `probability_theory`, `linear_algebra`, `calc1` and `real_analysis` (120 entries per domain, 480 entries total). The Wave 1 board reopened on 21 December 2026.
 
-The Wave 1 tracker closed on 20 December 2026. It holds 25 completed tasks and 939 items closed as not planned. No human peer review is recorded for those items. The `reward:contributor` label marks eligibility only. A maintainer awards Contributor status after substantive reviewed work merges.
+All 935 reopened Wave 1 task issues and 25 domain hub issues are open for contributors. The 25 `real_analysis` problem tasks #1451 through #1475 stay closed as completed. No task has human mathematical peer review. The `reward:contributor` label marks eligibility only. A maintainer awards Contributor status after substantive reviewed work merges.
 
 ## Quick start
 

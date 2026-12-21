@@ -9,20 +9,22 @@ sign-off.
 
 Wave 1 covers `probability_theory`, `linear_algebra`, `calc1` and
 `real_analysis`: 480 concepts with paired `track:lesson` and `track:problems`
-tasks. The tracker has 964 closed Wave 1 issues: four domain hubs and 960 task
-issues.
+tasks. The Wave 1 board reopened on 2026-12-21. It has 939 open Wave 1 issues:
+four domain hubs and 935 task issues. The 25 `real_analysis` problem tasks
+#1451 through #1475 remain closed as completed.
 
-| Domain | Hub issue | Closed lesson tasks | Closed problem tasks | Closed tasks | Starter tasks | Notes |
+| Domain | Hub issue | Open lesson tasks | Open problem tasks | Open tasks | Starter tasks | Notes |
 |---|---:|---:|---:|---:|---:|---|
-| `calc1` | [#494](https://github.com/mathua-com/mathua/issues/494) | 120 | 120 | 240 | 2 | Closed not planned on 2026-12-20 |
-| `linear_algebra` | [#504](https://github.com/mathua-com/mathua/issues/504) | 120 | 120 | 240 | 8 | Closed not planned on 2026-12-20 |
-| `probability_theory` | [#511](https://github.com/mathua-com/mathua/issues/511) | 120 | 120 | 240 | 2 | Closed not planned on 2026-12-20 |
-| `real_analysis` | [#512](https://github.com/mathua-com/mathua/issues/512) | 120 | 120 | 240 | 0 | 25 problem tasks completed as #1451 through #1475 on 2026-12-19; 215 tasks closed not planned on 2026-12-20 |
+| `calc1` | [#494](https://github.com/mathua-com/mathua/issues/494) | 120 | 120 | 240 | 2 | Reopened on 2026-12-21 |
+| `linear_algebra` | [#504](https://github.com/mathua-com/mathua/issues/504) | 120 | 120 | 240 | 8 | Reopened on 2026-12-21 |
+| `probability_theory` | [#511](https://github.com/mathua-com/mathua/issues/511) | 120 | 120 | 240 | 2 | Reopened on 2026-12-21 |
+| `real_analysis` | [#512](https://github.com/mathua-com/mathua/issues/512) | 120 | 95 | 215 | 0 | 25 problem tasks completed as #1451 through #1475 on 2026-12-19; 215 tasks and the hub reopened on 2026-12-21 |
 
-Current issue state totals: 0 open issues. The tracker closed 25 task issues as
-completed and 939 issues as not planned (935 tasks and four domain hubs).
-Closing an issue is not evidence of mathematical peer review; the Project
-`Review state` field tracks that separately.
+Current issue state totals: 939 open Wave 1 issues (four domain hubs and 935
+task issues) and 25 closed task issues. Across the wider Project, all 25 domain
+hub issues are open and 960 of 985 items have status Todo. Closing an issue is
+not evidence of mathematical peer review; the Project `Review state` field
+tracks that separately.
 
 Repository changes on 2026-12-21 added explicit error-propagation lesson
 sections and distinct 3-KP sections for `calc.deriv.error_prop`, KP-aligned
@@ -34,10 +36,9 @@ concepts.
 
 ## First review batch
 
-The 12 `good first issue` tasks cover six paired concepts. All 12 are closed on
-the tracker. They remain the historical starter set if the board reopens.
-Review both tracks for a concept together so notation and difficulty stay
-aligned.
+The 12 `good first issue` tasks cover six paired concepts. All 12 are open on
+the relaunched board. Review both tracks for a concept together so notation and
+difficulty stay aligned.
 
 | Concept | Lesson task | Problems task | Domain |
 |---|---:|---:|---|
@@ -143,9 +144,8 @@ concept ID.
 
 ## Open coordination items
 
-- Decide whether Wave 1 reopens. The tracker closed all 964 issues with 25
-  completed and 939 not planned. Open a new wave only after the owner confirms
-  the scope.
+- The Wave 1 board reopened on 2026-12-21 with 939 open Wave 1 issues and 25
+  completed `real_analysis` problem tasks still closed.
 - Assign a named domain-qualified reviewer pool before advertising any queue as
   actively reviewed.
 - Decide the response expectation for PR reviews and how reviewer disagreements
