@@ -1139,3 +1139,20 @@ func TestDatabaseCapacityClassifierAndLoadShedCounter(t *testing.T) {
 		t.Fatalf("rejected = %d, db rejected = %d, want 2 and 1", rejected, LoadShedDBRejectedStats())
 	}
 }
+
+func TestNeonAutoRaiseClearsStaleErrorAfterSuccessfulEndpointRead(t *testing.T) {
+	e := newAdminEnv(t)
+	_, server := newFakeNeonServer(t)
+	now := time.Date(2026, 12, 21, 12, 0, 0, 0, time.UTC)
+	seedAutoRaiseState(t, e, storage.NeonAutoRaiseState{
+		LastError: "endpoint read failed", LastAction: "restored", BudgetMonth: "2026-12",
+	})
+	controller := testNeonAutoRaiseController(e, server.URL, &now)
+	if err := controller.RunOnce(context.Background()); err != nil {
+		t.Fatalf("run: %v", err)
+	}
+	state := loadAutoRaiseState(t, e)
+	if state.LastError != "" {
+		t.Fatalf("stale error was not cleared: %+v", state)
+	}
+}

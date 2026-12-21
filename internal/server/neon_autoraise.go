@@ -495,6 +495,8 @@ func (c *NeonAutoRaiseController) RunOnce(ctx context.Context) error {
 	state.ObservedMaxCU = endpoint.MaxCU
 	state.ObservedState = endpoint.State
 	state.ObservedAt = now.Unix()
+	// A successful provider read clears any previous endpoint or cycle error.
+	state.LastError = ""
 
 	actualNormal := matchesRange(endpoint, c.cfg.DefaultMinCU, c.cfg.DefaultMaxCU)
 	actualRaised := matchesRange(endpoint, c.cfg.RaisedMinCU, c.cfg.RaisedMaxCU)

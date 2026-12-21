@@ -29,7 +29,7 @@ func TestAdminOperationsReturnsSampledHistory(t *testing.T) {
 		}
 	}
 	if err := store.InsertOperationDatabaseSample(context.Background(), storage.OperationDatabaseSample{
-		SampledAt: now.Add(-15 * time.Second), DBOpen: 4, DBInUse: 1, DBIdle: 3,
+		SampledAt: now.Add(-20 * time.Second), DBOpen: 4, DBInUse: 1, DBIdle: 3,
 		DBMaxOpen: 8, OutboxPending: 2, OutboxRetrying: 1, JobsDead: 0,
 	}); err != nil {
 		t.Fatalf("insert database sample: %v", err)
