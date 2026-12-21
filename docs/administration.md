@@ -191,7 +191,9 @@ the endpoint returns only classified errors and allowlisted metadata. When
 `MATHUA_LIVE_NEON_ORG_ID` is set, the Neon provider also reports hourly
 `compute_unit_seconds` as average CU and utilization permille against the
 configured maximum CU. This consumption figure is delayed provider data rather
-than live CPU utilization.
+than live CPU utilization. The consumption API requires org-scoped access. Set
+optional `MATHUA_LIVE_NEON_CONSUMPTION_API_KEY` to keep that key separate from
+the project-scoped endpoint inventory key.
 
 ## What the frontend is not
 

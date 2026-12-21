@@ -265,8 +265,11 @@ shows the not-configured state instead of failing.
   configured maximum CU, utilization permille against that maximum and data
   lag seconds. This metric is provider-reported and delayed, not live CPU
   percentage. Consumption errors use the same safe codes and do not hide the
-  endpoint inventory. The response omits branch ids, project ids and raw
-  consumption payloads.
+  endpoint inventory. Set optional `MATHUA_LIVE_NEON_CONSUMPTION_API_KEY` to
+  an org-scoped key for this call. Otherwise the server uses
+  `MATHUA_LIVE_NEON_API_KEY`. A key scoped to one project is rejected by the
+  consumption API even though it can read that project's endpoints. The
+  response omits branch ids, project ids and raw consumption payloads.
 - **Upstash Redis.** Use the same `UPSTASH_EMAIL`, `UPSTASH_API_KEY` and
   `UPSTASH_DATABASE_ID` variables as the usage importer. The Developer API key
   is read-only. The server calls

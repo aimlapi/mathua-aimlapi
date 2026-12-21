@@ -18,6 +18,7 @@ func clearLiveInfrastructureEnv(t *testing.T) {
 		"MATHUA_LIVE_FLY_TOKEN",
 		"MATHUA_LIVE_FLY_APPS",
 		"MATHUA_LIVE_NEON_API_KEY",
+		"MATHUA_LIVE_NEON_CONSUMPTION_API_KEY",
 		"MATHUA_LIVE_NEON_PROJECT_ID",
 		"MATHUA_LIVE_NEON_ORG_ID",
 		"MATHUA_LIVE_NEON_BRANCHES",
@@ -850,6 +851,49 @@ func TestLiveNeonConsumptionAggregatesHourlyCompute(t *testing.T) {
 	}
 }
 
+func TestLiveNeonConsumptionUsesSeparateOrgScopedKey(t *testing.T) {
+	clearLiveInfrastructureEnv(t)
+	const (
+		endpointKey    = "neon-project-scoped-key"
+		consumptionKey = "neon-org-scoped-key"
+		neonProjectID  = "delicate-dawn-54854667"
+		neonOrgID      = "org-steep-snow-84283711"
+	)
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		switch r.URL.Path {
+		case "/projects/" + neonProjectID + "/endpoints":
+			if r.Header.Get("Authorization") != "Bearer "+endpointKey {
+				http.Error(w, "endpoint key sentinel", http.StatusUnauthorized)
+				return
+			}
+			_, _ = io.WriteString(w, `{"endpoints":[{"id":"ep-a","branch_id":"br-a","current_state":"active","autoscaling_limit_min_cu":0.25,"autoscaling_limit_max_cu":8}]}`)
+		case "/consumption_history/v2/branches":
+			if r.Header.Get("Authorization") != "Bearer "+consumptionKey {
+				http.Error(w, "consumption key sentinel", http.StatusUnauthorized)
+				return
+			}
+			_, _ = io.WriteString(w, `{"branches":[{"branch_id":"br-a","periods":[{"consumption":[{"timeframe_start":"2026-12-21T11:00:00Z","timeframe_end":"2026-12-21T12:00:00Z","metrics":[{"metric_name":"compute_unit_seconds","value":1800}]}]}]}]}`)
+		default:
+			http.NotFound(w, r)
+		}
+	}))
+	defer server.Close()
+	t.Setenv("MATHUA_LIVE_NEON_API_KEY", endpointKey)
+	t.Setenv("MATHUA_LIVE_NEON_CONSUMPTION_API_KEY", consumptionKey)
+	t.Setenv("MATHUA_LIVE_NEON_PROJECT_ID", neonProjectID)
+	t.Setenv("MATHUA_LIVE_NEON_ORG_ID", neonOrgID)
+	cfg := loadLiveInfrastructureConfig()
+	deps := liveInfrastructureDeps{
+		client:          server.Client(),
+		baseURLs:        liveInfrastructureBaseURLs{Neon: server.URL},
+		providerTimeout: time.Second,
+	}
+	out := fetchLiveNeonProvider(t.Context(), cfg, deps)
+	if !out.Available || out.Error != "" || out.Consumption == nil || !out.Consumption.Available || out.Consumption.AverageCU != 0.5 {
+		t.Fatalf("neon provider = %+v consumption=%+v", out, out.Consumption)
+	}
+}
+
 func TestLiveNeonConsumptionFailureKeepsEndpointsAvailable(t *testing.T) {
 	clearLiveInfrastructureEnv(t)
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
@@ -909,6 +953,14 @@ func TestLoadLiveInfrastructureConfigInvalidValues(t *testing.T) {
 	t.Setenv("MATHUA_LIVE_NEON_ORG_ID", "bad org id")
 	if cfg := loadLiveInfrastructureConfig(); !cfg.neonConfigured || !cfg.neonInvalid || cfg.neonOrgID != "" {
 		t.Errorf("invalid neon org config = %+v", cfg)
+	}
+
+	clearLiveInfrastructureEnv(t)
+	t.Setenv("MATHUA_LIVE_NEON_API_KEY", "neon-key")
+	t.Setenv("MATHUA_LIVE_NEON_CONSUMPTION_API_KEY", "bad\nkey")
+	t.Setenv("MATHUA_LIVE_NEON_PROJECT_ID", "project-id")
+	if cfg := loadLiveInfrastructureConfig(); !cfg.neonConfigured || !cfg.neonInvalid || cfg.neonConsumptionAPIKey != "" {
+		t.Errorf("invalid neon consumption key config = %+v", cfg)
 	}
 
 	clearLiveInfrastructureEnv(t)

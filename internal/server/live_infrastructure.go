@@ -85,21 +85,22 @@ func (d liveInfrastructureDeps) normalized() liveInfrastructureDeps {
 // process environment on each request. Secret values stay in this struct and
 // are only used to build outbound Authorization headers.
 type liveInfrastructureConfig struct {
-	flyConfigured     bool
-	flyInvalid        bool
-	flyToken          string
-	flyApps           []string
-	neonConfigured    bool
-	neonInvalid       bool
-	neonAPIKey        string
-	neonProjectID     string
-	neonOrgID         string
-	neonBranches      map[string]bool
-	upstashConfigured bool
-	upstashInvalid    bool
-	upstashEmail      string
-	upstashAPIKey     string
-	upstashDatabaseID string
+	flyConfigured         bool
+	flyInvalid            bool
+	flyToken              string
+	flyApps               []string
+	neonConfigured        bool
+	neonInvalid           bool
+	neonAPIKey            string
+	neonConsumptionAPIKey string
+	neonProjectID         string
+	neonOrgID             string
+	neonBranches          map[string]bool
+	upstashConfigured     bool
+	upstashInvalid        bool
+	upstashEmail          string
+	upstashAPIKey         string
+	upstashDatabaseID     string
 }
 
 func liveSingleLineValue(raw string) bool {
@@ -198,6 +199,14 @@ func loadLiveInfrastructureConfig() liveInfrastructureConfig {
 		if liveSingleLineValue(neonKey) && liveInfraIdentifierPattern.MatchString(neonProject) {
 			cfg.neonAPIKey = neonKey
 			cfg.neonProjectID = neonProject
+		} else {
+			cfg.neonInvalid = true
+		}
+	}
+	neonConsumptionKey := strings.TrimSpace(os.Getenv("MATHUA_LIVE_NEON_CONSUMPTION_API_KEY"))
+	if neonConsumptionKey != "" {
+		if liveSingleLineValue(neonConsumptionKey) {
+			cfg.neonConsumptionAPIKey = neonConsumptionKey
 		} else {
 			cfg.neonInvalid = true
 		}
@@ -983,7 +992,11 @@ func fetchLiveNeonConsumption(ctx context.Context, cfg liveInfrastructureConfig,
 		Granularity: "hourly",
 		Metric:      "compute_unit_seconds",
 	}
-	if cfg.neonOrgID == "" || cfg.neonAPIKey == "" || cfg.neonProjectID == "" {
+	consumptionKey := cfg.neonConsumptionAPIKey
+	if consumptionKey == "" {
+		consumptionKey = cfg.neonAPIKey
+	}
+	if cfg.neonOrgID == "" || consumptionKey == "" || cfg.neonProjectID == "" {
 		out.Error = "invalid_configuration"
 		return out
 	}
@@ -1014,7 +1027,7 @@ func fetchLiveNeonConsumption(ctx context.Context, cfg liveInfrastructureConfig,
 	query.Set("metrics", "compute_unit_seconds")
 	base := strings.TrimRight(deps.baseURLs.Neon, "/")
 	rawURL := base + "/consumption_history/v2/branches?" + query.Encode()
-	data, failure := liveProviderGET(ctx, deps.client, rawURL, cfg.neonAPIKey, "", "")
+	data, failure := liveProviderGET(ctx, deps.client, rawURL, consumptionKey, "", "")
 	if failure != "" {
 		out.Error = failure
 		return out
