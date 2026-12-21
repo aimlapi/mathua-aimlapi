@@ -3,7 +3,9 @@ package storage
 import (
 	"context"
 	"database/sql"
+	"errors"
 	"fmt"
+	"strings"
 	"time"
 )
 
@@ -12,20 +14,26 @@ import (
 // rate fields are derived from those deltas, so counter resets after a restart
 // never appear as negative or false spikes.
 type OperationProcessSample struct {
-	SampledAt         time.Time
-	ReplicaID         string
-	Role              string
-	Goroutines        int64
-	HeapAllocBytes    int64
-	HeapInuseBytes    int64
-	CacheHits         int64
-	CacheMisses       int64
-	CacheErrors       int64
-	CacheHitPermille  int64
-	RateLimitRejected int64
-	LoadShedRejected  int64
-	SymPyGraded       int64
-	SymPyUnavailable  int64
+	SampledAt                 time.Time
+	ReplicaID                 string
+	Role                      string
+	Goroutines                int64
+	HeapAllocBytes            int64
+	HeapInuseBytes            int64
+	CacheHits                 int64
+	CacheMisses               int64
+	CacheErrors               int64
+	CacheHitPermille          int64
+	RateLimitRejected         int64
+	LoadShedRejected          int64
+	SymPyGraded               int64
+	SymPyUnavailable          int64
+	DBLoadShedRejected        int64
+	DBQueryCount              int64
+	DBLatencyP50MS            float64
+	DBLatencyP95MS            float64
+	DBLatencyMaxMS            float64
+	DBPoolUtilizationPermille int64
 }
 
 // OperationDatabaseSample is the single cluster-level sample of stored
@@ -114,12 +122,16 @@ func (h *historySQL) insertOperationProcessSample(ctx context.Context, sample Op
 	_, err := h.db.ExecContext(ctx, h.rebind(`INSERT INTO operation_process_samples (
 		sampled_at, replica_id, role, goroutines, heap_alloc_bytes, heap_inuse_bytes,
 		cache_hits, cache_misses, cache_errors, cache_hit_permille,
-		rate_limit_rejected, load_shed_rejected, sympy_graded, sympy_unavailable
-	) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
+		rate_limit_rejected, load_shed_rejected, sympy_graded, sympy_unavailable,
+		db_load_shed_rejected, db_query_count, db_latency_p50_ms, db_latency_p95_ms,
+		db_latency_max_ms, db_pool_utilization_permille
+	) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`),
 		sample.SampledAt.UTC().Unix(), sample.ReplicaID, sample.Role,
 		sample.Goroutines, sample.HeapAllocBytes, sample.HeapInuseBytes,
 		sample.CacheHits, sample.CacheMisses, sample.CacheErrors, sample.CacheHitPermille,
 		sample.RateLimitRejected, sample.LoadShedRejected, sample.SymPyGraded, sample.SymPyUnavailable,
+		sample.DBLoadShedRejected, sample.DBQueryCount, sample.DBLatencyP50MS, sample.DBLatencyP95MS,
+		sample.DBLatencyMaxMS, sample.DBPoolUtilizationPermille,
 	)
 	if err != nil {
 		return fmt.Errorf("insert process operations sample: %w", err)
@@ -162,7 +174,9 @@ func (s *PostgresStore) OperationProcessSamples(ctx context.Context, since time.
 func (h *historySQL) operationProcessSamples(ctx context.Context, since time.Time) ([]OperationProcessSample, error) {
 	rows, err := h.db.QueryContext(ctx, h.rebind(`SELECT sampled_at, replica_id, role, goroutines,
 		heap_alloc_bytes, heap_inuse_bytes, cache_hits, cache_misses, cache_errors,
-		cache_hit_permille, rate_limit_rejected, load_shed_rejected, sympy_graded, sympy_unavailable
+		cache_hit_permille, rate_limit_rejected, load_shed_rejected, sympy_graded, sympy_unavailable,
+		db_load_shed_rejected, db_query_count, db_latency_p50_ms, db_latency_p95_ms,
+		db_latency_max_ms, db_pool_utilization_permille
 		FROM operation_process_samples WHERE sampled_at >= ? ORDER BY sampled_at, id`), since.UTC().Unix())
 	if err != nil {
 		return nil, fmt.Errorf("query process operations samples: %w", err)
@@ -175,7 +189,9 @@ func (h *historySQL) operationProcessSamples(ctx context.Context, since time.Tim
 		if err := rows.Scan(&sampledAt, &sample.ReplicaID, &sample.Role, &sample.Goroutines,
 			&sample.HeapAllocBytes, &sample.HeapInuseBytes, &sample.CacheHits, &sample.CacheMisses,
 			&sample.CacheErrors, &sample.CacheHitPermille, &sample.RateLimitRejected,
-			&sample.LoadShedRejected, &sample.SymPyGraded, &sample.SymPyUnavailable); err != nil {
+			&sample.LoadShedRejected, &sample.SymPyGraded, &sample.SymPyUnavailable,
+			&sample.DBLoadShedRejected, &sample.DBQueryCount, &sample.DBLatencyP50MS,
+			&sample.DBLatencyP95MS, &sample.DBLatencyMaxMS, &sample.DBPoolUtilizationPermille); err != nil {
 			return nil, fmt.Errorf("scan process operations sample: %w", err)
 		}
 		sample.SampledAt = time.Unix(sampledAt, 0).UTC()
@@ -343,20 +359,41 @@ func (h *historySQL) pruneInfraInventoryHistory(ctx context.Context, before time
 // guarded Neon auto-raise feature. RaisedSince is zero when the endpoint is at
 // its normal range.
 type NeonAutoRaiseState struct {
-	RaisedSince    int64
-	RaisedUntil    int64
-	CooldownUntil  int64
-	LastPressureAt int64
-	RaisedSeconds  int64
-	BudgetMonth    string
-	LastAction     string
-	UpdatedAt      int64
+	RaisedSince              int64
+	RaisedUntil              int64
+	CooldownUntil            int64
+	LastPressureAt           int64
+	BudgetAccruedAt          int64
+	RaisedSeconds            int64
+	BudgetMonth              string
+	LastAction               string
+	LastError                string
+	TriggerCount             int64
+	LastQualifyingRejections int64
+	RaiseAttempts            int64
+	RaiseFailures            int64
+	RestoreAttempts          int64
+	RestoreFailures          int64
+	ObservedMinCU            float64
+	ObservedMaxCU            float64
+	ObservedState            string
+	ObservedAt               int64
+	LeaseOwner               string
+	LeaseUntil               int64
+	UpdatedAt                int64
 }
+
+// ErrNeonAutoRaiseLeaseLost means another controller took over the durable
+// lease before this worker tried to write state.
+var ErrNeonAutoRaiseLeaseLost = errors.New("neon auto-raise lease lost")
 
 // NeonAutoRaiseStore persists auto-raise state across worker restarts.
 type NeonAutoRaiseStore interface {
 	GetNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error)
 	SaveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error
+	TryAcquireNeonAutoRaiseLease(ctx context.Context, owner string, now, until time.Time) (bool, error)
+	SaveNeonAutoRaiseStateLeased(ctx context.Context, owner string, now time.Time, state NeonAutoRaiseState) error
+	ReleaseNeonAutoRaiseLease(ctx context.Context, owner string) error
 }
 
 var (
@@ -375,11 +412,17 @@ func (s *PostgresStore) GetNeonAutoRaiseState(ctx context.Context) (NeonAutoRais
 func (h *historySQL) getNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error) {
 	var state NeonAutoRaiseState
 	row := h.db.QueryRowContext(ctx, h.rebind(`SELECT raised_since, raised_until, cooldown_until,
-		last_pressure_at, raised_seconds, budget_month, last_action, updated_at
+		last_pressure_at, budget_accrued_at, raised_seconds, budget_month, last_action, last_error,
+		trigger_count, last_qualifying_rejections, raise_attempts, raise_failures,
+		restore_attempts, restore_failures, observed_min_cu, observed_max_cu, observed_state,
+		observed_at, lease_owner, lease_until, updated_at
 		FROM neon_autoraise_state WHERE id = 1`))
 	err := row.Scan(&state.RaisedSince, &state.RaisedUntil, &state.CooldownUntil,
-		&state.LastPressureAt, &state.RaisedSeconds, &state.BudgetMonth,
-		&state.LastAction, &state.UpdatedAt)
+		&state.LastPressureAt, &state.BudgetAccruedAt, &state.RaisedSeconds, &state.BudgetMonth,
+		&state.LastAction, &state.LastError, &state.TriggerCount, &state.LastQualifyingRejections,
+		&state.RaiseAttempts, &state.RaiseFailures, &state.RestoreAttempts, &state.RestoreFailures,
+		&state.ObservedMinCU, &state.ObservedMaxCU, &state.ObservedState, &state.ObservedAt,
+		&state.LeaseOwner, &state.LeaseUntil, &state.UpdatedAt)
 	if err == sql.ErrNoRows {
 		return state, nil
 	}
@@ -399,22 +442,120 @@ func (s *PostgresStore) SaveNeonAutoRaiseState(ctx context.Context, state NeonAu
 
 func (h *historySQL) saveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error {
 	_, err := h.db.ExecContext(ctx, h.rebind(`INSERT INTO neon_autoraise_state (
-		id, raised_since, raised_until, cooldown_until, last_pressure_at,
-		raised_seconds, budget_month, last_action, updated_at
-	) VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?)
+		id, raised_since, raised_until, cooldown_until, last_pressure_at, budget_accrued_at,
+		raised_seconds, budget_month, last_action, last_error, trigger_count,
+		last_qualifying_rejections, raise_attempts, raise_failures, restore_attempts,
+		restore_failures, observed_min_cu, observed_max_cu, observed_state, observed_at,
+		lease_owner, lease_until, updated_at
+	) VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
 	ON CONFLICT (id) DO UPDATE SET
 		raised_since = excluded.raised_since,
 		raised_until = excluded.raised_until,
 		cooldown_until = excluded.cooldown_until,
 		last_pressure_at = excluded.last_pressure_at,
+		budget_accrued_at = excluded.budget_accrued_at,
 		raised_seconds = excluded.raised_seconds,
 		budget_month = excluded.budget_month,
 		last_action = excluded.last_action,
+		last_error = excluded.last_error,
+		trigger_count = excluded.trigger_count,
+		last_qualifying_rejections = excluded.last_qualifying_rejections,
+		raise_attempts = excluded.raise_attempts,
+		raise_failures = excluded.raise_failures,
+		restore_attempts = excluded.restore_attempts,
+		restore_failures = excluded.restore_failures,
+		observed_min_cu = excluded.observed_min_cu,
+		observed_max_cu = excluded.observed_max_cu,
+		observed_state = excluded.observed_state,
+		observed_at = excluded.observed_at,
+		lease_owner = excluded.lease_owner,
+		lease_until = excluded.lease_until,
 		updated_at = excluded.updated_at`),
 		state.RaisedSince, state.RaisedUntil, state.CooldownUntil, state.LastPressureAt,
-		state.RaisedSeconds, state.BudgetMonth, state.LastAction, state.UpdatedAt)
+		state.BudgetAccruedAt, state.RaisedSeconds, state.BudgetMonth, state.LastAction,
+		state.LastError, state.TriggerCount, state.LastQualifyingRejections, state.RaiseAttempts,
+		state.RaiseFailures, state.RestoreAttempts, state.RestoreFailures, state.ObservedMinCU,
+		state.ObservedMaxCU, state.ObservedState, state.ObservedAt, state.LeaseOwner,
+		state.LeaseUntil, state.UpdatedAt)
 	if err != nil {
 		return fmt.Errorf("save neon auto-raise state: %w", err)
+	}
+	return nil
+}
+
+func (s *SQLiteStore) TryAcquireNeonAutoRaiseLease(ctx context.Context, owner string, now, until time.Time) (bool, error) {
+	return s.operationHistory().tryAcquireNeonAutoRaiseLease(ctx, owner, now, until)
+}
+
+func (s *PostgresStore) TryAcquireNeonAutoRaiseLease(ctx context.Context, owner string, now, until time.Time) (bool, error) {
+	return s.operationHistory().tryAcquireNeonAutoRaiseLease(ctx, owner, now, until)
+}
+
+func (h *historySQL) tryAcquireNeonAutoRaiseLease(ctx context.Context, owner string, now, until time.Time) (bool, error) {
+	if strings.TrimSpace(owner) == "" {
+		return false, nil
+	}
+	if _, err := h.db.ExecContext(ctx, h.rebind(`INSERT INTO neon_autoraise_state (id) VALUES (1) ON CONFLICT (id) DO NOTHING`)); err != nil {
+		return false, fmt.Errorf("initialize neon auto-raise state: %w", err)
+	}
+	res, err := h.db.ExecContext(ctx, h.rebind(`UPDATE neon_autoraise_state
+		SET lease_owner = ?, lease_until = ?, updated_at = ?
+		WHERE id = 1 AND (lease_owner = '' OR lease_owner = ? OR lease_until <= ?)`),
+		owner, until.UTC().Unix(), now.UTC().Unix(), owner, now.UTC().Unix())
+	if err != nil {
+		return false, fmt.Errorf("acquire neon auto-raise lease: %w", err)
+	}
+	n, _ := res.RowsAffected()
+	return n == 1, nil
+}
+
+func (s *SQLiteStore) SaveNeonAutoRaiseStateLeased(ctx context.Context, owner string, now time.Time, state NeonAutoRaiseState) error {
+	return s.operationHistory().saveNeonAutoRaiseStateLeased(ctx, owner, now, state)
+}
+
+func (s *PostgresStore) SaveNeonAutoRaiseStateLeased(ctx context.Context, owner string, now time.Time, state NeonAutoRaiseState) error {
+	return s.operationHistory().saveNeonAutoRaiseStateLeased(ctx, owner, now, state)
+}
+
+func (h *historySQL) saveNeonAutoRaiseStateLeased(ctx context.Context, owner string, now time.Time, state NeonAutoRaiseState) error {
+	res, err := h.db.ExecContext(ctx, h.rebind(`UPDATE neon_autoraise_state SET
+		raised_since = ?, raised_until = ?, cooldown_until = ?, last_pressure_at = ?,
+		budget_accrued_at = ?, raised_seconds = ?, budget_month = ?, last_action = ?,
+		last_error = ?, trigger_count = ?, last_qualifying_rejections = ?,
+		raise_attempts = ?, raise_failures = ?, restore_attempts = ?, restore_failures = ?,
+		observed_min_cu = ?, observed_max_cu = ?, observed_state = ?, observed_at = ?,
+		updated_at = ?
+		WHERE id = 1 AND lease_owner = ? AND lease_until >= ?`),
+		state.RaisedSince, state.RaisedUntil, state.CooldownUntil, state.LastPressureAt,
+		state.BudgetAccruedAt, state.RaisedSeconds, state.BudgetMonth, state.LastAction,
+		state.LastError, state.TriggerCount, state.LastQualifyingRejections, state.RaiseAttempts,
+		state.RaiseFailures, state.RestoreAttempts, state.RestoreFailures, state.ObservedMinCU,
+		state.ObservedMaxCU, state.ObservedState, state.ObservedAt, state.UpdatedAt,
+		owner, now.UTC().Unix())
+	if err != nil {
+		return fmt.Errorf("save leased neon auto-raise state: %w", err)
+	}
+	n, _ := res.RowsAffected()
+	if n != 1 {
+		return ErrNeonAutoRaiseLeaseLost
+	}
+	return nil
+}
+
+func (s *SQLiteStore) ReleaseNeonAutoRaiseLease(ctx context.Context, owner string) error {
+	return s.operationHistory().releaseNeonAutoRaiseLease(ctx, owner)
+}
+
+func (s *PostgresStore) ReleaseNeonAutoRaiseLease(ctx context.Context, owner string) error {
+	return s.operationHistory().releaseNeonAutoRaiseLease(ctx, owner)
+}
+
+func (h *historySQL) releaseNeonAutoRaiseLease(ctx context.Context, owner string) error {
+	_, err := h.db.ExecContext(ctx, h.rebind(`UPDATE neon_autoraise_state
+		SET lease_owner = '', lease_until = 0
+		WHERE id = 1 AND lease_owner = ?`), owner)
+	if err != nil {
+		return fmt.Errorf("release neon auto-raise lease: %w", err)
 	}
 	return nil
 }

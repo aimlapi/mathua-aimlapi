@@ -123,3 +123,74 @@ func TestAdminLiveInfrastructureReturnsInventoryHistory(t *testing.T) {
 		t.Fatalf("inventory history point not found: %+v", out.History.Day)
 	}
 }
+
+func TestSampleOperationsProcessRecordsDatabasePressureFields(t *testing.T) {
+	e := newAdminEnv(t)
+	store, ok := e.store.(storage.OperationsHistoryStore)
+	if !ok {
+		t.Fatalf("store %T lacks OperationsHistoryStore", e.store)
+	}
+	ctx := context.Background()
+	resetLoadShedStatsForTest()
+	defer resetLoadShedStatsForTest()
+	loadShedRejected.Store(5)
+	loadShedDBRejected.Store(3)
+	e.srv.opsHistoryPrev = operationProcessCounters{}
+	e.srv.opsHistoryPrevSet = true
+	if err := e.srv.SampleOperationsProcess(ctx); err != nil {
+		t.Fatalf("sample process: %v", err)
+	}
+	samples, err := store.OperationProcessSamples(ctx, time.Now().UTC().Add(-time.Minute))
+	if err != nil || len(samples) != 1 {
+		t.Fatalf("samples = %+v, err=%v", samples, err)
+	}
+	if samples[0].LoadShedRejected != 5 || samples[0].DBLoadShedRejected != 3 {
+		t.Fatalf("load shed counters = %d / %d, want 5 / 3", samples[0].LoadShedRejected, samples[0].DBLoadShedRejected)
+	}
+	if samples[0].DBLatencyMaxMS < samples[0].DBLatencyP95MS || samples[0].DBLatencyP95MS < samples[0].DBLatencyP50MS {
+		t.Fatalf("latency percentiles are not ordered: %+v", samples[0])
+	}
+}
+
+func TestAggregateOperationsHistoryExposesDatabasePressure(t *testing.T) {
+	now := time.Now().UTC().Truncate(time.Minute)
+	samples := []storage.OperationProcessSample{
+		{
+			SampledAt: now.Add(-30 * time.Second), ReplicaID: "web-a", Role: "web",
+			LoadShedRejected: 4, DBLoadShedRejected: 3,
+			DBQueryCount: 10, DBLatencyP50MS: 20, DBLatencyP95MS: 120, DBLatencyMaxMS: 300,
+			DBPoolUtilizationPermille: 500,
+		},
+		{
+			SampledAt: now.Add(-30 * time.Second), ReplicaID: "web-b", Role: "web",
+			LoadShedRejected: 2, DBLoadShedRejected: 1,
+			DBQueryCount: 30, DBLatencyP50MS: 40, DBLatencyP95MS: 80, DBLatencyMaxMS: 200,
+			DBPoolUtilizationPermille: 750,
+		},
+	}
+	points := aggregateOperationsHistory(samples, nil, now, time.Hour, time.Minute)
+	if len(points) == 0 {
+		t.Fatal("no aggregated history points")
+	}
+	var found bool
+	for _, point := range points {
+		if point.LoadShedRejected != 6 || point.DBLoadShedRejected != 4 {
+			continue
+		}
+		found = true
+		if point.DBQueryCount != 40 {
+			t.Fatalf("db query count = %d, want 40", point.DBQueryCount)
+		}
+		wantP50 := (20*10 + 40*30) / 40.0
+		wantP95 := (120*10 + 80*30) / 40.0
+		if point.DBLatencyP50MS != wantP50 || point.DBLatencyP95MS != wantP95 {
+			t.Fatalf("weighted latency = %.2f/%.2f, want %.2f/%.2f", point.DBLatencyP50MS, point.DBLatencyP95MS, wantP50, wantP95)
+		}
+		if point.DBLatencyMaxMS != 300 || point.DBPoolUtilizationPermille != 750 {
+			t.Fatalf("max latency/pool = %.2f/%d, want 300/750", point.DBLatencyMaxMS, point.DBPoolUtilizationPermille)
+		}
+	}
+	if !found {
+		t.Fatalf("database pressure point not found: %+v", points)
+	}
+}

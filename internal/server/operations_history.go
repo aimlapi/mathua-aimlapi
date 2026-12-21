@@ -20,13 +20,14 @@ const (
 )
 
 type operationProcessCounters struct {
-	CacheHits         uint64
-	CacheMisses       uint64
-	CacheErrors       uint64
-	RateLimitRejected uint64
-	LoadShedRejected  uint64
-	SymPyGraded       uint64
-	SymPyUnavailable  uint64
+	CacheHits          uint64
+	CacheMisses        uint64
+	CacheErrors        uint64
+	RateLimitRejected  uint64
+	LoadShedRejected   uint64
+	DBLoadShedRejected uint64
+	SymPyGraded        uint64
+	SymPyUnavailable   uint64
 }
 
 type adminOperationsHistory struct {
@@ -38,31 +39,37 @@ type adminOperationsHistory struct {
 }
 
 type adminOperationsHistoryPoint struct {
-	T                 string `json:"t"`
-	Replicas          int64  `json:"replicas"`
-	Goroutines        int64  `json:"goroutines"`
-	HeapAllocBytes    int64  `json:"heap_alloc_bytes"`
-	HeapInuseBytes    int64  `json:"heap_inuse_bytes"`
-	CacheHits         int64  `json:"cache_hits"`
-	CacheMisses       int64  `json:"cache_misses"`
-	CacheErrors       int64  `json:"cache_errors"`
-	CacheHitPermille  int64  `json:"cache_hit_permille"`
-	RateLimitRejected int64  `json:"rate_limit_rejected"`
-	LoadShedRejected  int64  `json:"load_shed_rejected"`
-	SymPyGraded       int64  `json:"sympy_graded"`
-	SymPyUnavailable  int64  `json:"sympy_unavailable"`
-	DBOpen            int64  `json:"db_open"`
-	DBInUse           int64  `json:"db_in_use"`
-	DBIdle            int64  `json:"db_idle"`
-	DBMaxOpen         int64  `json:"db_max_open"`
-	DBWaitCount       int64  `json:"db_wait_count"`
-	OutboxPending     int64  `json:"outbox_pending"`
-	OutboxRetrying    int64  `json:"outbox_retrying"`
-	OutboxCompleted   int64  `json:"outbox_completed"`
-	JobsQueued        int64  `json:"jobs_queued"`
-	JobsRunning       int64  `json:"jobs_running"`
-	JobsSucceeded     int64  `json:"jobs_succeeded"`
-	JobsDead          int64  `json:"jobs_dead"`
+	T                         string  `json:"t"`
+	Replicas                  int64   `json:"replicas"`
+	Goroutines                int64   `json:"goroutines"`
+	HeapAllocBytes            int64   `json:"heap_alloc_bytes"`
+	HeapInuseBytes            int64   `json:"heap_inuse_bytes"`
+	CacheHits                 int64   `json:"cache_hits"`
+	CacheMisses               int64   `json:"cache_misses"`
+	CacheErrors               int64   `json:"cache_errors"`
+	CacheHitPermille          int64   `json:"cache_hit_permille"`
+	RateLimitRejected         int64   `json:"rate_limit_rejected"`
+	LoadShedRejected          int64   `json:"load_shed_rejected"`
+	DBLoadShedRejected        int64   `json:"db_load_shed_rejected"`
+	DBQueryCount              int64   `json:"db_query_count"`
+	DBLatencyP50MS            float64 `json:"db_latency_p50_ms"`
+	DBLatencyP95MS            float64 `json:"db_latency_p95_ms"`
+	DBLatencyMaxMS            float64 `json:"db_latency_max_ms"`
+	DBPoolUtilizationPermille int64   `json:"db_pool_utilization_permille"`
+	SymPyGraded               int64   `json:"sympy_graded"`
+	SymPyUnavailable          int64   `json:"sympy_unavailable"`
+	DBOpen                    int64   `json:"db_open"`
+	DBInUse                   int64   `json:"db_in_use"`
+	DBIdle                    int64   `json:"db_idle"`
+	DBMaxOpen                 int64   `json:"db_max_open"`
+	DBWaitCount               int64   `json:"db_wait_count"`
+	OutboxPending             int64   `json:"outbox_pending"`
+	OutboxRetrying            int64   `json:"outbox_retrying"`
+	OutboxCompleted           int64   `json:"outbox_completed"`
+	JobsQueued                int64   `json:"jobs_queued"`
+	JobsRunning               int64   `json:"jobs_running"`
+	JobsSucceeded             int64   `json:"jobs_succeeded"`
+	JobsDead                  int64   `json:"jobs_dead"`
 }
 
 type adminInfrastructureHistory struct {
@@ -152,6 +159,7 @@ func (s *Server) operationProcessCounters() operationProcessCounters {
 		}
 	}
 	_, _, out.LoadShedRejected = LoadShedStats()
+	out.DBLoadShedRejected = LoadShedDBRejectedStats()
 	sym := grader.SymPyStats()
 	out.SymPyGraded = sym.GradedTotal
 	out.SymPyUnavailable = sym.UnavailableTotal
@@ -170,6 +178,14 @@ func (s *Server) SampleOperationsProcess(ctx context.Context) error {
 	var ms runtime.MemStats
 	runtime.ReadMemStats(&ms)
 	current := s.operationProcessCounters()
+	dbStats := storage.SnapshotDBQueryStats()
+	poolUtilPermille := int64(0)
+	if provider, ok := s.repo.(operationsDBStatsProvider); ok {
+		st := provider.DBStats()
+		if st.MaxOpenConnections > 0 {
+			poolUtilPermille = int64(st.InUse) * 1000 / int64(st.MaxOpenConnections)
+		}
+	}
 
 	s.opsHistoryMu.Lock()
 	previous := s.opsHistoryPrev
@@ -178,13 +194,14 @@ func (s *Server) SampleOperationsProcess(ctx context.Context) error {
 	s.opsHistoryPrevSet = true
 	s.opsHistoryMu.Unlock()
 
-	var hits, misses, errors, rejected, shed, graded, unavailable uint64
+	var hits, misses, errors, rejected, shed, dbShed, graded, unavailable uint64
 	if hasPrevious {
 		hits = histogramDelta(current.CacheHits, previous.CacheHits)
 		misses = histogramDelta(current.CacheMisses, previous.CacheMisses)
 		errors = histogramDelta(current.CacheErrors, previous.CacheErrors)
 		rejected = histogramDelta(current.RateLimitRejected, previous.RateLimitRejected)
 		shed = histogramDelta(current.LoadShedRejected, previous.LoadShedRejected)
+		dbShed = histogramDelta(current.DBLoadShedRejected, previous.DBLoadShedRejected)
 		graded = histogramDelta(current.SymPyGraded, previous.SymPyGraded)
 		unavailable = histogramDelta(current.SymPyUnavailable, previous.SymPyUnavailable)
 	}
@@ -194,20 +211,26 @@ func (s *Server) SampleOperationsProcess(ctx context.Context) error {
 	}
 
 	if err := store.InsertOperationProcessSample(ctx, storage.OperationProcessSample{
-		SampledAt:         now,
-		ReplicaID:         s.replicaID(),
-		Role:              normalizeProcessRole(s.processRole),
-		Goroutines:        int64(runtime.NumGoroutine()),
-		HeapAllocBytes:    saturatingInt64(ms.HeapAlloc),
-		HeapInuseBytes:    saturatingInt64(ms.HeapInuse),
-		CacheHits:         saturatingInt64(hits),
-		CacheMisses:       saturatingInt64(misses),
-		CacheErrors:       saturatingInt64(errors),
-		CacheHitPermille:  hitPermille,
-		RateLimitRejected: saturatingInt64(rejected),
-		LoadShedRejected:  saturatingInt64(shed),
-		SymPyGraded:       saturatingInt64(graded),
-		SymPyUnavailable:  saturatingInt64(unavailable),
+		SampledAt:                 now,
+		ReplicaID:                 s.replicaID(),
+		Role:                      normalizeProcessRole(s.processRole),
+		Goroutines:                int64(runtime.NumGoroutine()),
+		HeapAllocBytes:            saturatingInt64(ms.HeapAlloc),
+		HeapInuseBytes:            saturatingInt64(ms.HeapInuse),
+		CacheHits:                 saturatingInt64(hits),
+		CacheMisses:               saturatingInt64(misses),
+		CacheErrors:               saturatingInt64(errors),
+		CacheHitPermille:          hitPermille,
+		RateLimitRejected:         saturatingInt64(rejected),
+		LoadShedRejected:          saturatingInt64(shed),
+		DBLoadShedRejected:        saturatingInt64(dbShed),
+		DBQueryCount:              dbStats.Count,
+		DBLatencyP50MS:            dbStats.P50MS,
+		DBLatencyP95MS:            dbStats.P95MS,
+		DBLatencyMaxMS:            dbStats.MaxMS,
+		DBPoolUtilizationPermille: poolUtilPermille,
+		SymPyGraded:               saturatingInt64(graded),
+		SymPyUnavailable:          saturatingInt64(unavailable),
 	}); err != nil {
 		return err
 	}
@@ -305,6 +328,11 @@ type operationsHistoryAccumulator struct {
 type operationHistoryProcessTotals struct {
 	cacheHits, cacheMisses, cacheErrors int64
 	rateRejected, shedRejected          int64
+	dbShedRejected                      int64
+	dbQueryCount                        int64
+	dbP50Weighted, dbP95Weighted        float64
+	dbLatencyMaxMS                      float64
+	dbPoolUtilizationPermille           int64
 	sympyGraded, sympyUnavailable       int64
 }
 
@@ -345,6 +373,16 @@ func aggregateOperationsHistory(
 		slot.process.cacheErrors += sample.CacheErrors
 		slot.process.rateRejected += sample.RateLimitRejected
 		slot.process.shedRejected += sample.LoadShedRejected
+		slot.process.dbShedRejected += sample.DBLoadShedRejected
+		slot.process.dbQueryCount += sample.DBQueryCount
+		slot.process.dbP50Weighted += sample.DBLatencyP50MS * float64(sample.DBQueryCount)
+		slot.process.dbP95Weighted += sample.DBLatencyP95MS * float64(sample.DBQueryCount)
+		if sample.DBLatencyMaxMS > slot.process.dbLatencyMaxMS {
+			slot.process.dbLatencyMaxMS = sample.DBLatencyMaxMS
+		}
+		if sample.DBPoolUtilizationPermille > slot.process.dbPoolUtilizationPermille {
+			slot.process.dbPoolUtilizationPermille = sample.DBPoolUtilizationPermille
+		}
 		slot.process.sympyGraded += sample.SymPyGraded
 		slot.process.sympyUnavailable += sample.SymPyUnavailable
 	}
@@ -362,14 +400,22 @@ func aggregateOperationsHistory(
 	out := make([]adminOperationsHistoryPoint, 0, len(slots))
 	for i, slot := range acc {
 		point := adminOperationsHistoryPoint{
-			T:                 slots[i].UTC().Format(time.RFC3339),
-			CacheHits:         slot.process.cacheHits,
-			CacheMisses:       slot.process.cacheMisses,
-			CacheErrors:       slot.process.cacheErrors,
-			RateLimitRejected: slot.process.rateRejected,
-			LoadShedRejected:  slot.process.shedRejected,
-			SymPyGraded:       slot.process.sympyGraded,
-			SymPyUnavailable:  slot.process.sympyUnavailable,
+			T:                         slots[i].UTC().Format(time.RFC3339),
+			CacheHits:                 slot.process.cacheHits,
+			CacheMisses:               slot.process.cacheMisses,
+			CacheErrors:               slot.process.cacheErrors,
+			RateLimitRejected:         slot.process.rateRejected,
+			LoadShedRejected:          slot.process.shedRejected,
+			DBLoadShedRejected:        slot.process.dbShedRejected,
+			DBQueryCount:              slot.process.dbQueryCount,
+			DBLatencyMaxMS:            slot.process.dbLatencyMaxMS,
+			DBPoolUtilizationPermille: slot.process.dbPoolUtilizationPermille,
+			SymPyGraded:               slot.process.sympyGraded,
+			SymPyUnavailable:          slot.process.sympyUnavailable,
+		}
+		if slot.process.dbQueryCount > 0 {
+			point.DBLatencyP50MS = slot.process.dbP50Weighted / float64(slot.process.dbQueryCount)
+			point.DBLatencyP95MS = slot.process.dbP95Weighted / float64(slot.process.dbQueryCount)
 		}
 		replicaIDs := make([]string, 0, len(slot.lastProcess))
 		for id := range slot.lastProcess {

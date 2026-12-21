@@ -102,10 +102,18 @@ type adminOperationsRate struct {
 }
 
 type adminOperationsLoadShed struct {
-	Source        string `json:"source"`
-	Inflight      int64  `json:"inflight"`
-	Max           int64  `json:"max"`
-	RejectedTotal uint64 `json:"rejected_total"`
+	Source                    string  `json:"source"`
+	Inflight                  int64   `json:"inflight"`
+	Max                       int64   `json:"max"`
+	RejectedTotal             uint64  `json:"rejected_total"`
+	DBRejectedTotal           uint64  `json:"db_rejected_total"`
+	DBQueryCount              int64   `json:"db_query_count"`
+	DBQueryErrors             int64   `json:"db_query_errors"`
+	DBLatencyAvgMS            float64 `json:"db_latency_avg_ms"`
+	DBLatencyP50MS            float64 `json:"db_latency_p50_ms"`
+	DBLatencyP95MS            float64 `json:"db_latency_p95_ms"`
+	DBLatencyMaxMS            float64 `json:"db_latency_max_ms"`
+	DBPoolUtilizationPermille int64   `json:"db_pool_utilization_permille"`
 }
 
 type adminOperationsMetering struct {
@@ -400,6 +408,9 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 	}
 
 	inflight, maxInflight, shedTotal := LoadShedStats()
+	dbShedTotal := LoadShedDBRejectedStats()
+	dbQueryStats := storage.PeekDBQueryStats()
+	primaryPoolUtilPermille := int64(0)
 	meterStats := s.meter.Stats()
 	metering := adminOperationsMetering{
 		Source:      "live_process",
@@ -454,7 +465,11 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 		}
 	}
 	if provider, ok := s.repo.(operationsDBStatsProvider); ok {
-		db.Pool.Primary = operationsDBPoolFromStats(provider.DBStats())
+		primaryStats := provider.DBStats()
+		db.Pool.Primary = operationsDBPoolFromStats(primaryStats)
+		if primaryStats.MaxOpenConnections > 0 {
+			primaryPoolUtilPermille = int64(primaryStats.InUse) * 1000 / int64(primaryStats.MaxOpenConnections)
+		}
 	}
 	if provider, ok := s.repo.(operationsReadDBStatsProvider); ok {
 		if st, hasRead := provider.ReadDBStats(); hasRead {
@@ -591,10 +606,18 @@ func (s *Server) handleAdminOperations(w http.ResponseWriter, r *http.Request) {
 			Limiters:      limiterRows,
 		},
 		LoadShed: adminOperationsLoadShed{
-			Source:        "live_process",
-			Inflight:      inflight,
-			Max:           maxInflight,
-			RejectedTotal: shedTotal,
+			Source:                    "live_process",
+			Inflight:                  inflight,
+			Max:                       maxInflight,
+			RejectedTotal:             shedTotal,
+			DBRejectedTotal:           dbShedTotal,
+			DBQueryCount:              dbQueryStats.Count,
+			DBQueryErrors:             dbQueryStats.ErrorCount,
+			DBLatencyAvgMS:            dbQueryStats.AvgMS,
+			DBLatencyP50MS:            dbQueryStats.P50MS,
+			DBLatencyP95MS:            dbQueryStats.P95MS,
+			DBLatencyMaxMS:            dbQueryStats.MaxMS,
+			DBPoolUtilizationPermille: primaryPoolUtilPermille,
 		},
 		Metering: metering,
 		SymPy:    sympy,

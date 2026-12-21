@@ -2,6 +2,7 @@ package storage
 
 import (
 	"context"
+	"database/sql"
 	"os"
 	"strings"
 	"testing"
@@ -20,6 +21,8 @@ func exerciseOperationsHistory(t *testing.T, store interface {
 		Goroutines: 12, HeapAllocBytes: 1024, HeapInuseBytes: 2048,
 		CacheHits: 8, CacheMisses: 2, CacheHitPermille: 800,
 		RateLimitRejected: 1, LoadShedRejected: 2, SymPyGraded: 3, SymPyUnavailable: 1,
+		DBLoadShedRejected: 1, DBQueryCount: 12, DBLatencyP50MS: 3.5, DBLatencyP95MS: 18,
+		DBLatencyMaxMS: 40, DBPoolUtilizationPermille: 250,
 	}); err != nil {
 		t.Fatalf("insert process sample: %v", err)
 	}
@@ -96,7 +99,11 @@ func exerciseNeonAutoRaiseState(t *testing.T, store interface {
 	}
 	want := NeonAutoRaiseState{
 		RaisedSince: 100, RaisedUntil: 200, CooldownUntil: 300, LastPressureAt: 90,
-		RaisedSeconds: 42, BudgetMonth: "2026-12", LastAction: "raised", UpdatedAt: 101,
+		BudgetAccruedAt: 95, RaisedSeconds: 42, BudgetMonth: "2026-12", LastAction: "raised",
+		LastError: "endpoint read failed", TriggerCount: 3, LastQualifyingRejections: 27,
+		RaiseAttempts: 4, RaiseFailures: 1, RestoreAttempts: 2, RestoreFailures: 1,
+		ObservedMinCU: 8, ObservedMaxCU: 16, ObservedState: "active", ObservedAt: 99,
+		LeaseOwner: "worker-a", LeaseUntil: 500, UpdatedAt: 101,
 	}
 	if err := store.SaveNeonAutoRaiseState(ctx, want); err != nil {
 		t.Fatalf("save state: %v", err)
@@ -115,6 +122,48 @@ func exerciseNeonAutoRaiseState(t *testing.T, store interface {
 	if err != nil || got != want {
 		t.Fatalf("updated state = %+v, want %+v, err=%v", got, want, err)
 	}
+
+	// Durable lease: one owner at a time, expiry takeover, same-owner renewal,
+	// stale writes rejected. Release allows the next owner.
+	now := time.Unix(1_000, 0).UTC()
+	acquired, err := store.TryAcquireNeonAutoRaiseLease(ctx, "worker-a", now, now.Add(30*time.Second))
+	if err != nil || !acquired {
+		t.Fatalf("first lease acquire = %v, err=%v", acquired, err)
+	}
+	acquired, err = store.TryAcquireNeonAutoRaiseLease(ctx, "worker-b", now.Add(10*time.Second), now.Add(40*time.Second))
+	if err != nil || acquired {
+		t.Fatalf("second owner acquired live lease = %v, err=%v", acquired, err)
+	}
+	acquired, err = store.TryAcquireNeonAutoRaiseLease(ctx, "worker-a", now.Add(10*time.Second), now.Add(50*time.Second))
+	if err != nil || !acquired {
+		t.Fatalf("same owner renewal = %v, err=%v", acquired, err)
+	}
+	want.LeaseOwner = "worker-a"
+	want.LeaseUntil = now.Add(50 * time.Second).Unix()
+	if err := store.SaveNeonAutoRaiseStateLeased(ctx, "worker-a", now.Add(10*time.Second), want); err != nil {
+		t.Fatalf("leased save: %v", err)
+	}
+	if err := store.SaveNeonAutoRaiseStateLeased(ctx, "worker-b", now.Add(10*time.Second), want); err != ErrNeonAutoRaiseLeaseLost {
+		t.Fatalf("stale owner save err = %v, want lease lost", err)
+	}
+	acquired, err = store.TryAcquireNeonAutoRaiseLease(ctx, "worker-b", now.Add(51*time.Second), now.Add(90*time.Second))
+	if err != nil || !acquired {
+		t.Fatalf("expired lease takeover = %v, err=%v", acquired, err)
+	}
+	if err := store.ReleaseNeonAutoRaiseLease(ctx, "worker-a"); err != nil {
+		t.Fatalf("stale release: %v", err)
+	}
+	got, err = store.GetNeonAutoRaiseState(ctx)
+	if err != nil || got.LeaseOwner != "worker-b" {
+		t.Fatalf("stale release changed owner: %+v, err=%v", got, err)
+	}
+	if err := store.ReleaseNeonAutoRaiseLease(ctx, "worker-b"); err != nil {
+		t.Fatalf("release: %v", err)
+	}
+	acquired, err = store.TryAcquireNeonAutoRaiseLease(ctx, "worker-c", now.Add(52*time.Second), now.Add(80*time.Second))
+	if err != nil || !acquired {
+		t.Fatalf("acquire after release = %v, err=%v", acquired, err)
+	}
 }
 
 func TestNeonAutoRaiseStateSQLiteRoundTrip(t *testing.T) {
@@ -132,4 +181,35 @@ func TestNeonAutoRaiseStatePostgresRoundTrip(t *testing.T) {
 	}
 	store := testPostgresMigrationStore(t)
 	exerciseNeonAutoRaiseState(t, store)
+}
+
+func TestRunOnceSQLiteIsIdempotentAfterPartialAdditiveMigration(t *testing.T) {
+	db, err := sql.Open("sqlite3", ":memory:")
+	if err != nil {
+		t.Fatalf("open sqlite: %v", err)
+	}
+	defer db.Close()
+	if _, err := db.Exec(`CREATE TABLE schema_migrations (version INTEGER PRIMARY KEY)`); err != nil {
+		t.Fatalf("create schema_migrations: %v", err)
+	}
+	if _, err := db.Exec(`CREATE TABLE sample (id INTEGER PRIMARY KEY, value BIGINT NOT NULL DEFAULT 0)`); err != nil {
+		t.Fatalf("create sample: %v", err)
+	}
+	if _, err := db.Exec(`ALTER TABLE sample ADD COLUMN value BIGINT NOT NULL DEFAULT 0`); err == nil {
+		t.Fatal("expected duplicate column on second add")
+	}
+	stmts := []string{
+		`ALTER TABLE sample ADD COLUMN value BIGINT NOT NULL DEFAULT 0`,
+		`ALTER TABLE sample ADD COLUMN extra BIGINT NOT NULL DEFAULT 0`,
+	}
+	if err := runOnceSQLite(db, 99, stmts); err != nil {
+		t.Fatalf("runOnceSQLite after partial additive migration: %v", err)
+	}
+	var marker int
+	if err := db.QueryRow(`SELECT COUNT(*) FROM schema_migrations WHERE version = 99`).Scan(&marker); err != nil || marker != 1 {
+		t.Fatalf("migration marker = %d, err=%v", marker, err)
+	}
+	if err := runOnceSQLite(db, 99, stmts); err != nil {
+		t.Fatalf("runOnceSQLite second call: %v", err)
+	}
 }
