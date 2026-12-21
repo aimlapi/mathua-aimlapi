@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Two-sided matching and Gale-Shapley deferred acceptance: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Two-sided matching and Gale-Shapley deferred acceptance",
+      "Identify the variables, constraints and hypotheses in Two-sided matching and Gale-Shapley deferred acceptance",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Two-sided matching and Gale-Shapley deferred acceptance: core result",
+    "subgoals": [
+      "Explain the central statement for Two-sided matching and Gale-Shapley deferred acceptance in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Two-sided matching and Gale-Shapley deferred acceptance: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Two-sided matching and Gale-Shapley deferred acceptance",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

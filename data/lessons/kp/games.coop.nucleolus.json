@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Excess vectors and the nucleolus: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Excess vectors and the nucleolus",
+      "Identify the variables, constraints and hypotheses in Excess vectors and the nucleolus",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Excess vectors and the nucleolus: core result",
+    "subgoals": [
+      "Explain the central statement for Excess vectors and the nucleolus in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Excess vectors and the nucleolus: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Excess vectors and the nucleolus",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

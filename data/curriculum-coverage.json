@@ -1034,18 +1034,24 @@
     {
       "code": "91",
       "label": "Game theory, economics, social and behavioral sciences",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
+      "status": "partial_subdomain",
+      "existing_domains": [
+        "game_theory"
+      ],
+      "existing_subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
       "planned_waves": [
-        21,
         24,
         25
       ],
       "planned_domains": [
         "actuarial_math",
-        "financial_math",
-        "game_theory"
+        "financial_math"
       ],
       "reason": ""
     },
@@ -1317,25 +1323,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 21,
-      "domain": "game_theory",
-      "course": "games",
-      "concepts": 50,
-      "subdomains": [
-        "games.normal_form",
-        "games.extensive_form",
-        "games.incomplete_info",
-        "games.cooperative",
-        "games.mechanisms_auctions"
-      ],
-      "msc": [
-        "91"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 22,
       "domain": "information_theory",
@@ -1709,6 +1696,25 @@
         "quantum_mechanics",
         "waves_optics"
       ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 21,
+      "domain": "game_theory",
+      "course": "games",
+      "concepts": 50,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "msc": [
+        "91"
+      ],
+      "physics_areas": [],
       "kind": "new_domain",
       "pilot_concepts": 10
     }

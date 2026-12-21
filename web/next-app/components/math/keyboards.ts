@@ -91,6 +91,7 @@ const DOMAIN_MODES: Record<string, MathKeyboardMode> = {
   real_analysis: 'arithmetic',
   optimization: 'algebra',
   logic: 'algebra',
+  game_theory: 'algebra',
   quantum_mechanics: 'algebra',
   thermodynamics_statmech: 'algebra',
   electromagnetism: 'algebra',

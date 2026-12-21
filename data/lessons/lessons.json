@@ -13918,5 +13918,205 @@
   {
     "concept_id": "qm.spin.entanglement_bell",
     "source": "authored/qm.spin.entanglement_bell.md"
+  },
+  {
+    "concept_id": "games.nf.strategic_form",
+    "source": "authored/games.nf.strategic_form.md"
+  },
+  {
+    "concept_id": "games.nf.strict_dominance",
+    "source": "authored/games.nf.strict_dominance.md"
+  },
+  {
+    "concept_id": "games.nf.weak_dominance",
+    "source": "authored/games.nf.weak_dominance.md"
+  },
+  {
+    "concept_id": "games.nf.best_response",
+    "source": "authored/games.nf.best_response.md"
+  },
+  {
+    "concept_id": "games.nf.pure_nash",
+    "source": "authored/games.nf.pure_nash.md"
+  },
+  {
+    "concept_id": "games.nf.mixed_strategies",
+    "source": "authored/games.nf.mixed_strategies.md"
+  },
+  {
+    "concept_id": "games.nf.indifference_support",
+    "source": "authored/games.nf.indifference_support.md"
+  },
+  {
+    "concept_id": "games.nf.nash_existence",
+    "source": "authored/games.nf.nash_existence.md"
+  },
+  {
+    "concept_id": "games.nf.correlated_equilibrium",
+    "source": "authored/games.nf.correlated_equilibrium.md"
+  },
+  {
+    "concept_id": "games.nf.potential_congestion",
+    "source": "authored/games.nf.potential_congestion.md"
+  },
+  {
+    "concept_id": "games.ef.game_trees",
+    "source": "authored/games.ef.game_trees.md"
+  },
+  {
+    "concept_id": "games.ef.backward_induction",
+    "source": "authored/games.ef.backward_induction.md"
+  },
+  {
+    "concept_id": "games.ef.subgame_perfect",
+    "source": "authored/games.ef.subgame_perfect.md"
+  },
+  {
+    "concept_id": "games.ef.credible_threats",
+    "source": "authored/games.ef.credible_threats.md"
+  },
+  {
+    "concept_id": "games.ef.finitely_repeated",
+    "source": "authored/games.ef.finitely_repeated.md"
+  },
+  {
+    "concept_id": "games.ef.infinitely_repeated",
+    "source": "authored/games.ef.infinitely_repeated.md"
+  },
+  {
+    "concept_id": "games.ef.grim_trigger",
+    "source": "authored/games.ef.grim_trigger.md"
+  },
+  {
+    "concept_id": "games.ef.folk_theorem",
+    "source": "authored/games.ef.folk_theorem.md"
+  },
+  {
+    "concept_id": "games.ef.rubinstein_bargaining",
+    "source": "authored/games.ef.rubinstein_bargaining.md"
+  },
+  {
+    "concept_id": "games.ef.behavioral_kuhn",
+    "source": "authored/games.ef.behavioral_kuhn.md"
+  },
+  {
+    "concept_id": "games.inc.bayesian_games",
+    "source": "authored/games.inc.bayesian_games.md"
+  },
+  {
+    "concept_id": "games.inc.bayes_nash",
+    "source": "authored/games.inc.bayes_nash.md"
+  },
+  {
+    "concept_id": "games.inc.signaling_games",
+    "source": "authored/games.inc.signaling_games.md"
+  },
+  {
+    "concept_id": "games.inc.perfect_bayesian",
+    "source": "authored/games.inc.perfect_bayesian.md"
+  },
+  {
+    "concept_id": "games.inc.separating_pooling",
+    "source": "authored/games.inc.separating_pooling.md"
+  },
+  {
+    "concept_id": "games.inc.cheap_talk",
+    "source": "authored/games.inc.cheap_talk.md"
+  },
+  {
+    "concept_id": "games.inc.screening_selection",
+    "source": "authored/games.inc.screening_selection.md"
+  },
+  {
+    "concept_id": "games.inc.moral_hazard",
+    "source": "authored/games.inc.moral_hazard.md"
+  },
+  {
+    "concept_id": "games.inc.global_games",
+    "source": "authored/games.inc.global_games.md"
+  },
+  {
+    "concept_id": "games.inc.reputation_incomplete",
+    "source": "authored/games.inc.reputation_incomplete.md"
+  },
+  {
+    "concept_id": "games.coop.tu_games",
+    "source": "authored/games.coop.tu_games.md"
+  },
+  {
+    "concept_id": "games.coop.core_imputations",
+    "source": "authored/games.coop.core_imputations.md"
+  },
+  {
+    "concept_id": "games.coop.bondareva_shapley",
+    "source": "authored/games.coop.bondareva_shapley.md"
+  },
+  {
+    "concept_id": "games.coop.shapley_value",
+    "source": "authored/games.coop.shapley_value.md"
+  },
+  {
+    "concept_id": "games.coop.banzhaf_index",
+    "source": "authored/games.coop.banzhaf_index.md"
+  },
+  {
+    "concept_id": "games.coop.nucleolus",
+    "source": "authored/games.coop.nucleolus.md"
+  },
+  {
+    "concept_id": "games.coop.convex_games",
+    "source": "authored/games.coop.convex_games.md"
+  },
+  {
+    "concept_id": "games.coop.stable_matching",
+    "source": "authored/games.coop.stable_matching.md"
+  },
+  {
+    "concept_id": "games.coop.top_trading_cycles",
+    "source": "authored/games.coop.top_trading_cycles.md"
+  },
+  {
+    "concept_id": "games.coop.coalition_formation",
+    "source": "authored/games.coop.coalition_formation.md"
+  },
+  {
+    "concept_id": "games.mech.social_choice",
+    "source": "authored/games.mech.social_choice.md"
+  },
+  {
+    "concept_id": "games.mech.arrow_impossibility",
+    "source": "authored/games.mech.arrow_impossibility.md"
+  },
+  {
+    "concept_id": "games.mech.gibbard_satterthwaite",
+    "source": "authored/games.mech.gibbard_satterthwaite.md"
+  },
+  {
+    "concept_id": "games.mech.revelation_principle",
+    "source": "authored/games.mech.revelation_principle.md"
+  },
+  {
+    "concept_id": "games.mech.vickrey_second_price",
+    "source": "authored/games.mech.vickrey_second_price.md"
+  },
+  {
+    "concept_id": "games.mech.first_price_dutch",
+    "source": "authored/games.mech.first_price_dutch.md"
+  },
+  {
+    "concept_id": "games.mech.revenue_equivalence",
+    "source": "authored/games.mech.revenue_equivalence.md"
+  },
+  {
+    "concept_id": "games.mech.myerson_optimal",
+    "source": "authored/games.mech.myerson_optimal.md"
+  },
+  {
+    "concept_id": "games.mech.vcg_mechanisms",
+    "source": "authored/games.mech.vcg_mechanisms.md"
+  },
+  {
+    "concept_id": "games.mech.budget_balance_ms",
+    "source": "authored/games.mech.budget_balance_ms.md"
   }
 ]

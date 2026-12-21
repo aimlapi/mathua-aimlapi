@@ -24927,6 +24927,892 @@
     "subdomain": "fa.distributions_sobolev"
   },
   {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.strategic_form",
+    "key_prerequisites": [
+      "optim.zero_sum_game",
+      "prob.expect.total"
+    ],
+    "label": "Normal-form games and payoff matrices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "optim.zero_sum_game",
+      "prob.expect.total"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.strict_dominance",
+    "key_prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "label": "Strict dominance and dominant-strategy equilibria",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.weak_dominance",
+    "key_prerequisites": [
+      "games.nf.strict_dominance"
+    ],
+    "label": "Weak dominance and iterated elimination",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strict_dominance"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.best_response",
+    "key_prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "label": "Best-response correspondences",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.pure_nash",
+    "key_prerequisites": [
+      "games.nf.best_response"
+    ],
+    "label": "Pure-strategy Nash equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.best_response"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.mixed_strategies",
+    "key_prerequisites": [
+      "games.nf.pure_nash",
+      "prob.expect.total"
+    ],
+    "label": "Mixed strategies and expected payoffs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.pure_nash",
+      "prob.expect.total"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.indifference_support",
+    "key_prerequisites": [
+      "games.nf.mixed_strategies"
+    ],
+    "label": "Indifference principle and support enumeration",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.mixed_strategies"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.nash_existence",
+    "key_prerequisites": [
+      "games.nf.indifference_support"
+    ],
+    "label": "Nash's existence theorem for finite games",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.indifference_support"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.correlated_equilibrium",
+    "key_prerequisites": [
+      "games.nf.nash_existence",
+      "optim.lp_standard_form"
+    ],
+    "label": "Correlated equilibrium and linear constraints",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.nash_existence",
+      "optim.lp_standard_form"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.nf.potential_congestion",
+    "key_prerequisites": [
+      "games.nf.pure_nash"
+    ],
+    "label": "Potential games and congestion equilibria",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.pure_nash"
+    ],
+    "subdomain": "games.normal_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.game_trees",
+    "key_prerequisites": [
+      "games.nf.strategic_form",
+      "discrete.graphs.trees"
+    ],
+    "label": "Extensive-form games and information sets",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strategic_form",
+      "discrete.graphs.trees"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.backward_induction",
+    "key_prerequisites": [
+      "games.ef.game_trees"
+    ],
+    "label": "Backward induction in perfect-information games",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.game_trees"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.subgame_perfect",
+    "key_prerequisites": [
+      "games.ef.backward_induction",
+      "games.nf.pure_nash"
+    ],
+    "label": "Subgame-perfect Nash equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.backward_induction",
+      "games.nf.pure_nash"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.credible_threats",
+    "key_prerequisites": [
+      "games.ef.subgame_perfect"
+    ],
+    "label": "Commitment, credible threats and Stackelberg leadership",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.subgame_perfect"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.finitely_repeated",
+    "key_prerequisites": [
+      "games.ef.subgame_perfect"
+    ],
+    "label": "Finitely repeated games and unraveling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.subgame_perfect"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.infinitely_repeated",
+    "key_prerequisites": [
+      "games.ef.finitely_repeated"
+    ],
+    "label": "Infinitely repeated games and discounted payoffs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.finitely_repeated"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.grim_trigger",
+    "key_prerequisites": [
+      "games.ef.infinitely_repeated"
+    ],
+    "label": "Trigger strategies and patience thresholds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.infinitely_repeated"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.folk_theorem",
+    "key_prerequisites": [
+      "games.ef.grim_trigger"
+    ],
+    "label": "Folk theorem for repeated games",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.grim_trigger"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.rubinstein_bargaining",
+    "key_prerequisites": [
+      "games.ef.infinitely_repeated"
+    ],
+    "label": "Alternating-offer Rubinstein bargaining",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.infinitely_repeated"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.ef.behavioral_kuhn",
+    "key_prerequisites": [
+      "games.ef.game_trees",
+      "games.nf.mixed_strategies"
+    ],
+    "label": "Perfect recall and Kuhn's equivalence theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.ef.game_trees",
+      "games.nf.mixed_strategies"
+    ],
+    "subdomain": "games.extensive_form"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.bayesian_games",
+    "key_prerequisites": [
+      "games.nf.mixed_strategies",
+      "prob.bayes.prior"
+    ],
+    "label": "Bayesian games and private types",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.mixed_strategies",
+      "prob.bayes.prior"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.bayes_nash",
+    "key_prerequisites": [
+      "games.inc.bayesian_games"
+    ],
+    "label": "Bayesian Nash equilibrium",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.bayesian_games"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.signaling_games",
+    "key_prerequisites": [
+      "games.inc.bayes_nash",
+      "games.ef.game_trees"
+    ],
+    "label": "Signaling games and Spence education",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.bayes_nash",
+      "games.ef.game_trees"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.perfect_bayesian",
+    "key_prerequisites": [
+      "games.inc.signaling_games",
+      "games.ef.subgame_perfect"
+    ],
+    "label": "Perfect Bayesian equilibrium and belief updating",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.signaling_games",
+      "games.ef.subgame_perfect"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.separating_pooling",
+    "key_prerequisites": [
+      "games.inc.perfect_bayesian"
+    ],
+    "label": "Separating, pooling and hybrid signaling equilibria",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.perfect_bayesian"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.cheap_talk",
+    "key_prerequisites": [
+      "games.inc.perfect_bayesian"
+    ],
+    "label": "Cheap talk and Crawford-Sobel partitions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.perfect_bayesian"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.screening_selection",
+    "key_prerequisites": [
+      "games.inc.bayes_nash"
+    ],
+    "label": "Screening menus and adverse selection",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.bayes_nash"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.moral_hazard",
+    "key_prerequisites": [
+      "games.inc.screening_selection"
+    ],
+    "label": "Moral hazard and hidden-action contracts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.screening_selection"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.global_games",
+    "key_prerequisites": [
+      "games.inc.bayes_nash"
+    ],
+    "label": "Global games and equilibrium selection",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.bayes_nash"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.inc.reputation_incomplete",
+    "key_prerequisites": [
+      "games.inc.perfect_bayesian",
+      "games.ef.finitely_repeated"
+    ],
+    "label": "Reputation building under incomplete information",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.perfect_bayesian",
+      "games.ef.finitely_repeated"
+    ],
+    "subdomain": "games.incomplete_info"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.tu_games",
+    "key_prerequisites": [
+      "games.nf.strategic_form",
+      "discrete.sets.powerset"
+    ],
+    "label": "Transferable-utility coalitional games",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strategic_form",
+      "discrete.sets.powerset"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.core_imputations",
+    "key_prerequisites": [
+      "games.coop.tu_games"
+    ],
+    "label": "Imputations and the core of a coalitional game",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.tu_games"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.bondareva_shapley",
+    "key_prerequisites": [
+      "games.coop.core_imputations",
+      "optim.strong_duality"
+    ],
+    "label": "Balanced collections and the Bondareva-Shapley theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.core_imputations",
+      "optim.strong_duality"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.shapley_value",
+    "key_prerequisites": [
+      "games.coop.tu_games",
+      "discrete.combinatorics.factorial"
+    ],
+    "label": "Shapley value and marginal contributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.tu_games",
+      "discrete.combinatorics.factorial"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.banzhaf_index",
+    "key_prerequisites": [
+      "games.coop.shapley_value"
+    ],
+    "label": "Weighted voting games and Banzhaf power index",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.shapley_value"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.nucleolus",
+    "key_prerequisites": [
+      "games.coop.core_imputations"
+    ],
+    "label": "Excess vectors and the nucleolus",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.core_imputations"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.convex_games",
+    "key_prerequisites": [
+      "games.coop.shapley_value",
+      "games.coop.core_imputations"
+    ],
+    "label": "Supermodular convex cooperative games",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.shapley_value",
+      "games.coop.core_imputations"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.stable_matching",
+    "key_prerequisites": [
+      "games.coop.core_imputations",
+      "graph.stable_matching"
+    ],
+    "label": "Two-sided matching and Gale-Shapley deferred acceptance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.core_imputations",
+      "graph.stable_matching"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.top_trading_cycles",
+    "key_prerequisites": [
+      "games.coop.stable_matching"
+    ],
+    "label": "House allocation and top trading cycles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.stable_matching"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.coop.coalition_formation",
+    "key_prerequisites": [
+      "games.coop.tu_games"
+    ],
+    "label": "Hedonic games and coalition structure stability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.coop.tu_games"
+    ],
+    "subdomain": "games.cooperative"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.social_choice",
+    "key_prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "label": "Social choice rules and Condorcet paradox",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.nf.strategic_form"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.arrow_impossibility",
+    "key_prerequisites": [
+      "games.mech.social_choice"
+    ],
+    "label": "Arrow's impossibility theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.social_choice"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.gibbard_satterthwaite",
+    "key_prerequisites": [
+      "games.mech.arrow_impossibility"
+    ],
+    "label": "Strategy-proofness and Gibbard-Satterthwaite",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.arrow_impossibility"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.revelation_principle",
+    "key_prerequisites": [
+      "games.inc.bayes_nash",
+      "games.mech.gibbard_satterthwaite"
+    ],
+    "label": "Direct mechanisms and the revelation principle",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.inc.bayes_nash",
+      "games.mech.gibbard_satterthwaite"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.vickrey_second_price",
+    "key_prerequisites": [
+      "games.mech.revelation_principle"
+    ],
+    "label": "Second-price Vickrey and ascending English auctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.revelation_principle"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.first_price_dutch",
+    "key_prerequisites": [
+      "games.mech.vickrey_second_price"
+    ],
+    "label": "First-price sealed-bid and Dutch auctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.vickrey_second_price"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.revenue_equivalence",
+    "key_prerequisites": [
+      "games.mech.first_price_dutch"
+    ],
+    "label": "Revenue equivalence theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.first_price_dutch"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.myerson_optimal",
+    "key_prerequisites": [
+      "games.mech.revenue_equivalence"
+    ],
+    "label": "Virtual valuations and Myerson optimal auctions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.revenue_equivalence"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.vcg_mechanisms",
+    "key_prerequisites": [
+      "games.mech.vickrey_second_price",
+      "games.coop.tu_games"
+    ],
+    "label": "Vickrey-Clarke-Groves mechanisms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.vickrey_second_price",
+      "games.coop.tu_games"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
+    "domain": "game_theory",
+    "grading_type": "numeric",
+    "id": "games.mech.budget_balance_ms",
+    "key_prerequisites": [
+      "games.mech.myerson_optimal",
+      "games.mech.vcg_mechanisms"
+    ],
+    "label": "Myerson-Satterthwaite bilateral trade impossibility",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "games.mech.myerson_optimal",
+      "games.mech.vcg_mechanisms"
+    ],
+    "subdomain": "games.mechanisms_auctions"
+  },
+  {
     "domain": "geometry",
     "grading_type": "multiple_choice",
     "id": "geo.basic.points_lines",

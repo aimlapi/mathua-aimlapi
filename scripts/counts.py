@@ -59,6 +59,7 @@ DOMAIN_LABELS = [
     ("electromagnetism", "Electromagnetism"),
     ("thermodynamics_statmech", "Thermodynamics & Statistical Mechanics"),
     ("quantum_mechanics", "Waves, Optics & Quantum Mechanics"),
+    ("game_theory", "Game Theory & Mechanism Design"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

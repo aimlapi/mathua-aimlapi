@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Screening menus and adverse selection: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Screening menus and adverse selection",
+      "Identify the variables, constraints and hypotheses in Screening menus and adverse selection",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Screening menus and adverse selection: core result",
+    "subgoals": [
+      "Explain the central statement for Screening menus and adverse selection in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Screening menus and adverse selection: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Screening menus and adverse selection",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

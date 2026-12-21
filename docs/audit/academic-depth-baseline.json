@@ -222,6 +222,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "game_theory",
+      "generator": "gametheory",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 506,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "geometry",
       "generator": "geometry",
@@ -444,52 +457,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3480,
-    "domains": 34,
-    "knowledge_points": 10440,
-    "lessons_mapped": 3480
+    "concepts": 3530,
+    "domains": 35,
+    "knowledge_points": 10590,
+    "lessons_mapped": 3530
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 2868
+      "not_applicable": 2918
     },
     "definition": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "derivations": {
-      "adequate": 2508,
+      "adequate": 2558,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "misconceptions": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "notation": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "practice": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "prerequisites": {
-      "adequate": 3480
+      "adequate": 3530
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 2868
+      "not_applicable": 2918
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 2868
+      "not_applicable": 2918
     },
     "worked_examples": {
-      "adequate": 3480
+      "adequate": 3530
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -505,7 +518,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3480
+    "strong": 3530
   },
   "weak_examples": []
 }

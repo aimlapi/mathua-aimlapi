@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "First-price sealed-bid and Dutch auctions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for First-price sealed-bid and Dutch auctions",
+      "Identify the variables, constraints and hypotheses in First-price sealed-bid and Dutch auctions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "First-price sealed-bid and Dutch auctions: core result",
+    "subgoals": [
+      "Explain the central statement for First-price sealed-bid and Dutch auctions in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "First-price sealed-bid and Dutch auctions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for First-price sealed-bid and Dutch auctions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

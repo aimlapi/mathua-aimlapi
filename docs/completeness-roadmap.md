@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,480 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 34 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 40 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,480 / 3,480 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,480 entries across 3,480 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,530 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 35 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 41 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,530 / 3,530 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,530 entries across 3,530 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,480 files, 10,440 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,480 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,530 files, 10,590 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,530 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 33 of 33 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 34 of 34 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -467,7 +467,7 @@ Wave 20 is complete. It adds 50 concepts in `quantum_mechanics`, course `qm` wit
 
 Every applied pillar below is included in the master curriculum.
 
-- [ ] **Task 5.1 — Wave 21: Game Theory & Mechanism Design (`game_theory`, course `games`, +50 concepts)**
+- [x] **Task 5.1 — Wave 21: Game Theory & Mechanism Design (`game_theory`, course `games`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `games.normal_form` — strategic form, strict and weak dominance, iterated elimination,
        pure Nash equilibrium, mixed strategies, support-enumeration and indifference principle,
@@ -485,6 +485,10 @@ Every applied pillar below is included in the master curriculum.
   - **Prerequisites:** `optimization.saddle`, `probability_theory`.
   - **Overlap boundary:** Keep zero-sum saddle optimization in `optimization.saddle`
     (`optim.zero_sum_game`, `optim.minimax`) and build general multi-player strategic theory here.
+
+#### Wave 21 completion record (2026-12-21)
+
+Wave 21 is complete. It adds 50 concepts in `game_theory`, course `games` with 19 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/gametheory` across 24 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 21 as delivered and `docs/expansion-waves/wave-21-review.md` records the wave review.
 
 - [ ] **Task 5.2 — Wave 22: Information Theory (`information_theory`, course `infotheory`, +50 concepts)**
   - **Subdomains (10 concepts each):**

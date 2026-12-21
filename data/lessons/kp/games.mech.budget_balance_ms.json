@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Myerson-Satterthwaite bilateral trade impossibility: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Myerson-Satterthwaite bilateral trade impossibility",
+      "Identify the variables, constraints and hypotheses in Myerson-Satterthwaite bilateral trade impossibility",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Myerson-Satterthwaite bilateral trade impossibility: core result",
+    "subgoals": [
+      "Explain the central statement for Myerson-Satterthwaite bilateral trade impossibility in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Myerson-Satterthwaite bilateral trade impossibility: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Myerson-Satterthwaite bilateral trade impossibility",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

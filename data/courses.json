@@ -3270,5 +3270,32 @@
       "qm.spin.fermi_golden_rule",
       "qm.spin.entanglement_bell"
     ]
+  },
+  {
+    "id": "games",
+    "name": "Game Theory and Mechanism Design",
+    "grade": "university",
+    "description": "Normal-form games, Nash and correlated equilibria, extensive-form and repeated games, Bayesian and signaling games, cooperative solutions and auction and mechanism design.",
+    "targets": [
+      "games.nf.weak_dominance",
+      "games.nf.correlated_equilibrium",
+      "games.nf.potential_congestion",
+      "games.ef.credible_threats",
+      "games.ef.folk_theorem",
+      "games.ef.rubinstein_bargaining",
+      "games.ef.behavioral_kuhn",
+      "games.inc.separating_pooling",
+      "games.inc.cheap_talk",
+      "games.inc.moral_hazard",
+      "games.inc.global_games",
+      "games.inc.reputation_incomplete",
+      "games.coop.bondareva_shapley",
+      "games.coop.banzhaf_index",
+      "games.coop.nucleolus",
+      "games.coop.convex_games",
+      "games.coop.top_trading_cycles",
+      "games.coop.coalition_formation",
+      "games.mech.budget_balance_ms"
+    ]
   }
 ]

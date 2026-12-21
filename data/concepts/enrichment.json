@@ -24467,5 +24467,323 @@
       "qm.spin.stern_gerlach",
       "qm.spin.addition_angmom"
     ]
+  },
+  {
+    "id": "games.nf.strategic_form",
+    "encompasses": [
+      "optim.zero_sum_game",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "games.nf.strict_dominance",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.nf.weak_dominance",
+    "encompasses": [
+      "games.nf.strict_dominance"
+    ]
+  },
+  {
+    "id": "games.nf.best_response",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.nf.pure_nash",
+    "encompasses": [
+      "games.nf.best_response"
+    ]
+  },
+  {
+    "id": "games.nf.mixed_strategies",
+    "encompasses": [
+      "games.nf.pure_nash",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "games.nf.indifference_support",
+    "encompasses": [
+      "games.nf.mixed_strategies"
+    ]
+  },
+  {
+    "id": "games.nf.nash_existence",
+    "encompasses": [
+      "games.nf.indifference_support"
+    ]
+  },
+  {
+    "id": "games.nf.correlated_equilibrium",
+    "encompasses": [
+      "games.nf.nash_existence",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "games.nf.potential_congestion",
+    "encompasses": [
+      "games.nf.pure_nash"
+    ]
+  },
+  {
+    "id": "games.ef.game_trees",
+    "encompasses": [
+      "games.nf.strategic_form",
+      "discrete.graphs.trees"
+    ]
+  },
+  {
+    "id": "games.ef.backward_induction",
+    "encompasses": [
+      "games.ef.game_trees"
+    ]
+  },
+  {
+    "id": "games.ef.subgame_perfect",
+    "encompasses": [
+      "games.ef.backward_induction",
+      "games.nf.pure_nash"
+    ]
+  },
+  {
+    "id": "games.ef.credible_threats",
+    "encompasses": [
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.ef.finitely_repeated",
+    "encompasses": [
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.ef.infinitely_repeated",
+    "encompasses": [
+      "games.ef.finitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.grim_trigger",
+    "encompasses": [
+      "games.ef.infinitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.folk_theorem",
+    "encompasses": [
+      "games.ef.grim_trigger"
+    ]
+  },
+  {
+    "id": "games.ef.rubinstein_bargaining",
+    "encompasses": [
+      "games.ef.infinitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.behavioral_kuhn",
+    "encompasses": [
+      "games.ef.game_trees",
+      "games.nf.mixed_strategies"
+    ]
+  },
+  {
+    "id": "games.inc.bayesian_games",
+    "encompasses": [
+      "games.nf.mixed_strategies",
+      "prob.bayes.prior"
+    ]
+  },
+  {
+    "id": "games.inc.bayes_nash",
+    "encompasses": [
+      "games.inc.bayesian_games"
+    ]
+  },
+  {
+    "id": "games.inc.signaling_games",
+    "encompasses": [
+      "games.inc.bayes_nash",
+      "games.ef.game_trees"
+    ]
+  },
+  {
+    "id": "games.inc.perfect_bayesian",
+    "encompasses": [
+      "games.inc.signaling_games",
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.inc.separating_pooling",
+    "encompasses": [
+      "games.inc.perfect_bayesian"
+    ]
+  },
+  {
+    "id": "games.inc.cheap_talk",
+    "encompasses": [
+      "games.inc.perfect_bayesian"
+    ]
+  },
+  {
+    "id": "games.inc.screening_selection",
+    "encompasses": [
+      "games.inc.bayes_nash"
+    ]
+  },
+  {
+    "id": "games.inc.moral_hazard",
+    "encompasses": [
+      "games.inc.screening_selection"
+    ]
+  },
+  {
+    "id": "games.inc.global_games",
+    "encompasses": [
+      "games.inc.bayes_nash"
+    ]
+  },
+  {
+    "id": "games.inc.reputation_incomplete",
+    "encompasses": [
+      "games.inc.perfect_bayesian",
+      "games.ef.finitely_repeated"
+    ]
+  },
+  {
+    "id": "games.coop.tu_games",
+    "encompasses": [
+      "games.nf.strategic_form",
+      "discrete.sets.powerset"
+    ]
+  },
+  {
+    "id": "games.coop.core_imputations",
+    "encompasses": [
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.coop.bondareva_shapley",
+    "encompasses": [
+      "games.coop.core_imputations",
+      "optim.strong_duality"
+    ]
+  },
+  {
+    "id": "games.coop.shapley_value",
+    "encompasses": [
+      "games.coop.tu_games",
+      "discrete.combinatorics.factorial"
+    ]
+  },
+  {
+    "id": "games.coop.banzhaf_index",
+    "encompasses": [
+      "games.coop.shapley_value"
+    ]
+  },
+  {
+    "id": "games.coop.nucleolus",
+    "encompasses": [
+      "games.coop.core_imputations"
+    ]
+  },
+  {
+    "id": "games.coop.convex_games",
+    "encompasses": [
+      "games.coop.shapley_value",
+      "games.coop.core_imputations"
+    ]
+  },
+  {
+    "id": "games.coop.stable_matching",
+    "encompasses": [
+      "games.coop.core_imputations",
+      "graph.stable_matching"
+    ]
+  },
+  {
+    "id": "games.coop.top_trading_cycles",
+    "encompasses": [
+      "games.coop.stable_matching"
+    ]
+  },
+  {
+    "id": "games.coop.coalition_formation",
+    "encompasses": [
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.mech.social_choice",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.mech.arrow_impossibility",
+    "encompasses": [
+      "games.mech.social_choice"
+    ]
+  },
+  {
+    "id": "games.mech.gibbard_satterthwaite",
+    "encompasses": [
+      "games.mech.arrow_impossibility"
+    ]
+  },
+  {
+    "id": "games.mech.revelation_principle",
+    "encompasses": [
+      "games.inc.bayes_nash",
+      "games.mech.gibbard_satterthwaite"
+    ]
+  },
+  {
+    "id": "games.mech.vickrey_second_price",
+    "encompasses": [
+      "games.mech.revelation_principle"
+    ]
+  },
+  {
+    "id": "games.mech.first_price_dutch",
+    "encompasses": [
+      "games.mech.vickrey_second_price"
+    ]
+  },
+  {
+    "id": "games.mech.revenue_equivalence",
+    "encompasses": [
+      "games.mech.first_price_dutch"
+    ]
+  },
+  {
+    "id": "games.mech.myerson_optimal",
+    "encompasses": [
+      "games.mech.revenue_equivalence"
+    ]
+  },
+  {
+    "id": "games.mech.vcg_mechanisms",
+    "encompasses": [
+      "games.mech.vickrey_second_price",
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.mech.budget_balance_ms",
+    "encompasses": [
+      "games.mech.myerson_optimal",
+      "games.mech.vcg_mechanisms"
+    ]
   }
 ]

@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3480,
-  "unit_count": 219,
+  "concept_count": 3530,
+  "unit_count": 223,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -3128,6 +3128,122 @@
         "fa.topological_vs.extreme_points"
       ],
       "concept_count": 4
+    },
+    {
+      "id": "game_theory.b14",
+      "title": "Game Theory · Stage 15",
+      "domain": "game_theory",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.coop.coalition_formation",
+        "games.coop.core_imputations",
+        "games.coop.shapley_value",
+        "games.coop.tu_games",
+        "games.ef.backward_induction",
+        "games.ef.game_trees",
+        "games.mech.arrow_impossibility",
+        "games.mech.social_choice",
+        "games.nf.best_response",
+        "games.nf.pure_nash",
+        "games.nf.strategic_form",
+        "games.nf.strict_dominance",
+        "games.nf.weak_dominance"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "game_theory.b15",
+      "title": "Game Theory · Stage 16",
+      "domain": "game_theory",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.coop.banzhaf_index",
+        "games.coop.bondareva_shapley",
+        "games.coop.convex_games",
+        "games.coop.nucleolus",
+        "games.coop.stable_matching",
+        "games.coop.top_trading_cycles",
+        "games.ef.behavioral_kuhn",
+        "games.ef.credible_threats",
+        "games.ef.finitely_repeated",
+        "games.ef.infinitely_repeated",
+        "games.ef.subgame_perfect",
+        "games.inc.bayes_nash",
+        "games.inc.bayesian_games",
+        "games.mech.gibbard_satterthwaite",
+        "games.nf.indifference_support",
+        "games.nf.mixed_strategies",
+        "games.nf.nash_existence",
+        "games.nf.potential_congestion"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "game_theory.b16",
+      "title": "Game Theory · Stage 17",
+      "domain": "game_theory",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.ef.folk_theorem",
+        "games.ef.grim_trigger",
+        "games.ef.rubinstein_bargaining",
+        "games.inc.cheap_talk",
+        "games.inc.global_games",
+        "games.inc.moral_hazard",
+        "games.inc.perfect_bayesian",
+        "games.inc.reputation_incomplete",
+        "games.inc.screening_selection",
+        "games.inc.separating_pooling",
+        "games.inc.signaling_games",
+        "games.mech.first_price_dutch",
+        "games.mech.revelation_principle",
+        "games.mech.vcg_mechanisms",
+        "games.mech.vickrey_second_price",
+        "games.nf.correlated_equilibrium"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "game_theory.b17",
+      "title": "Game Theory · Stage 18",
+      "domain": "game_theory",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "games.mechanisms_auctions"
+      ],
+      "concept_ids": [
+        "games.mech.budget_balance_ms",
+        "games.mech.myerson_optimal",
+        "games.mech.revenue_equivalence"
+      ],
+      "concept_count": 3
     },
     {
       "id": "geometry.b0",

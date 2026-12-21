@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Weighted voting games and Banzhaf power index: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Weighted voting games and Banzhaf power index",
+      "Identify the variables, constraints and hypotheses in Weighted voting games and Banzhaf power index",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Weighted voting games and Banzhaf power index: core result",
+    "subgoals": [
+      "Explain the central statement for Weighted voting games and Banzhaf power index in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Weighted voting games and Banzhaf power index: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Weighted voting games and Banzhaf power index",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
