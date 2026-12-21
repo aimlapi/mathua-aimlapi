@@ -22,6 +22,13 @@ import (
 
 const neonAutoRaiseDefaultBaseURL = "https://console.neon.tech/api/v2"
 
+// neonAutoRaiseDefaultDBLatencyThresholdMS is the starting p95 threshold for
+// database-backed learning requests. Ordinary indexed queries sit well below
+// it, so it only contributes to a raise while requests are already slowed by
+// database pressure. Operators can override it with the environment variable
+// after inspecting the p95 latency reported by the observability endpoint.
+const neonAutoRaiseDefaultDBLatencyThresholdMS = 100
+
 // NeonAutoRaiseConfig controls a guarded temporary Neon range raise. The
 // endpoint's default range stays at the configured normal values unless
 // sustained database-capacity pressure is observed.
@@ -85,7 +92,7 @@ func loadNeonAutoRaiseConfig() NeonAutoRaiseConfig {
 		PollInterval:         envDurationDefault("MATHUA_NEON_AUTORAISE_POLL_INTERVAL", time.Minute),
 		Lookback:             envDurationDefault("MATHUA_NEON_AUTORAISE_LOOKBACK", 2*time.Minute),
 		RejectionThreshold:   int64(envIntDefault("MATHUA_NEON_AUTORAISE_REJECTION_THRESHOLD", 25)),
-		DBLatencyThresholdMS: envFloat64("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", 100),
+		DBLatencyThresholdMS: envFloat64("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", neonAutoRaiseDefaultDBLatencyThresholdMS),
 		MaxRaisedDuration:    envDurationDefault("MATHUA_NEON_AUTORAISE_MAX_DURATION", 20*time.Minute),
 		MinRaisedDuration:    envDurationDefault("MATHUA_NEON_AUTORAISE_MIN_DURATION", 2*time.Minute),
 		QuietPeriod:          envDurationDefault("MATHUA_NEON_AUTORAISE_QUIET_PERIOD", 5*time.Minute),

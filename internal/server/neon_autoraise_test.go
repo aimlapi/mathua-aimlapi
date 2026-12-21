@@ -1084,6 +1084,42 @@ func TestNeonAutoRaiseObservabilityEndpoint(t *testing.T) {
 	}
 }
 
+func TestNeonAutoRaiseLatencyThresholdConfig(t *testing.T) {
+	t.Setenv("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", "")
+	if got := loadNeonAutoRaiseConfig().DBLatencyThresholdMS; got != neonAutoRaiseDefaultDBLatencyThresholdMS {
+		t.Fatalf("default threshold = %v, want %v", got, neonAutoRaiseDefaultDBLatencyThresholdMS)
+	}
+	t.Setenv("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", "250")
+	if got := loadNeonAutoRaiseConfig().DBLatencyThresholdMS; got != 250 {
+		t.Fatalf("override threshold = %v, want 250", got)
+	}
+	for _, raw := range []string{"not-a-number", "-5", "NaN", "+Inf"} {
+		t.Setenv("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", raw)
+		if got := loadNeonAutoRaiseConfig().DBLatencyThresholdMS; got != neonAutoRaiseDefaultDBLatencyThresholdMS {
+			t.Fatalf("invalid threshold %q loaded as %v, want default %v", raw, got, neonAutoRaiseDefaultDBLatencyThresholdMS)
+		}
+	}
+	t.Setenv("MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS", "0")
+	if got := loadNeonAutoRaiseConfig().DBLatencyThresholdMS; got != 0 {
+		t.Fatalf("zero threshold = %v, want 0 so validation rejects it", got)
+	}
+	valid := NeonAutoRaiseConfig{
+		APIKey: "test-key", ProjectID: "proj", EndpointID: "ep", BaseURL: "https://example.invalid",
+		DefaultMinCU: 0.25, DefaultMaxCU: 8, RaisedMinCU: 8, RaisedMaxCU: 16,
+		PollInterval: time.Minute, Lookback: 2 * time.Minute, RejectionThreshold: 25,
+		DBLatencyThresholdMS: neonAutoRaiseDefaultDBLatencyThresholdMS,
+		MaxRaisedDuration:    20 * time.Minute, MinRaisedDuration: 2 * time.Minute,
+		QuietPeriod: 5 * time.Minute, Cooldown: 10 * time.Minute, MonthlyBudget: time.Hour,
+	}
+	if !valid.valid() {
+		t.Fatal("baseline auto-raise configuration is invalid")
+	}
+	valid.DBLatencyThresholdMS = 0
+	if valid.valid() {
+		t.Fatal("zero latency threshold config passed validation")
+	}
+}
+
 func TestDatabaseCapacityClassifierAndLoadShedCounter(t *testing.T) {
 	if !isDatabaseBackedLearningPath("/api/progress/lesson") || !isDatabaseBackedLearningPath("/api/lessons") {
 		t.Fatal("learning paths not classified as database backed")

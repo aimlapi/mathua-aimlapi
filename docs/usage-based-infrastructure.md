@@ -318,7 +318,10 @@ defaulting to 25 rejections over 2 minutes. A rejection qualifies only when
 successful database query p95 latency is at least
 `MATHUA_NEON_AUTORAISE_DB_LATENCY_THRESHOLD_MS`, defaulting to 100 ms. Failed
 queries, connection pool exhaustion, application errors and unrelated HTTP
-paths do not contribute to the threshold.
+paths do not contribute to the threshold. The 100 ms default is a conservative
+starting point rather than a production-calibrated value. Inspect the p95
+latency and query count returned by the observability endpoint before overriding
+it for a deployment.
 
 The raised range has a hard maximum of 20 minutes, a minimum active period of 2
 minutes, a 5 minute quiet period before early restore, a 10 minute cooldown and
