@@ -338,3 +338,83 @@ func (h *historySQL) pruneInfraInventoryHistory(ctx context.Context, before time
 	}
 	return nil
 }
+
+// NeonAutoRaiseState is the single-row persisted controller state for the
+// guarded Neon auto-raise feature. RaisedSince is zero when the endpoint is at
+// its normal range.
+type NeonAutoRaiseState struct {
+	RaisedSince    int64
+	RaisedUntil    int64
+	CooldownUntil  int64
+	LastPressureAt int64
+	RaisedSeconds  int64
+	BudgetMonth    string
+	LastAction     string
+	UpdatedAt      int64
+}
+
+// NeonAutoRaiseStore persists auto-raise state across worker restarts.
+type NeonAutoRaiseStore interface {
+	GetNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error)
+	SaveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error
+}
+
+var (
+	_ NeonAutoRaiseStore = (*SQLiteStore)(nil)
+	_ NeonAutoRaiseStore = (*PostgresStore)(nil)
+)
+
+func (s *SQLiteStore) GetNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error) {
+	return s.operationHistory().getNeonAutoRaiseState(ctx)
+}
+
+func (s *PostgresStore) GetNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error) {
+	return s.operationHistory().getNeonAutoRaiseState(ctx)
+}
+
+func (h *historySQL) getNeonAutoRaiseState(ctx context.Context) (NeonAutoRaiseState, error) {
+	var state NeonAutoRaiseState
+	row := h.db.QueryRowContext(ctx, h.rebind(`SELECT raised_since, raised_until, cooldown_until,
+		last_pressure_at, raised_seconds, budget_month, last_action, updated_at
+		FROM neon_autoraise_state WHERE id = 1`))
+	err := row.Scan(&state.RaisedSince, &state.RaisedUntil, &state.CooldownUntil,
+		&state.LastPressureAt, &state.RaisedSeconds, &state.BudgetMonth,
+		&state.LastAction, &state.UpdatedAt)
+	if err == sql.ErrNoRows {
+		return state, nil
+	}
+	if err != nil {
+		return state, fmt.Errorf("read neon auto-raise state: %w", err)
+	}
+	return state, nil
+}
+
+func (s *SQLiteStore) SaveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error {
+	return s.operationHistory().saveNeonAutoRaiseState(ctx, state)
+}
+
+func (s *PostgresStore) SaveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error {
+	return s.operationHistory().saveNeonAutoRaiseState(ctx, state)
+}
+
+func (h *historySQL) saveNeonAutoRaiseState(ctx context.Context, state NeonAutoRaiseState) error {
+	_, err := h.db.ExecContext(ctx, h.rebind(`INSERT INTO neon_autoraise_state (
+		id, raised_since, raised_until, cooldown_until, last_pressure_at,
+		raised_seconds, budget_month, last_action, updated_at
+	) VALUES (1, ?, ?, ?, ?, ?, ?, ?, ?)
+	ON CONFLICT (id) DO UPDATE SET
+		raised_since = excluded.raised_since,
+		raised_until = excluded.raised_until,
+		cooldown_until = excluded.cooldown_until,
+		last_pressure_at = excluded.last_pressure_at,
+		raised_seconds = excluded.raised_seconds,
+		budget_month = excluded.budget_month,
+		last_action = excluded.last_action,
+		updated_at = excluded.updated_at`),
+		state.RaisedSince, state.RaisedUntil, state.CooldownUntil, state.LastPressureAt,
+		state.RaisedSeconds, state.BudgetMonth, state.LastAction, state.UpdatedAt)
+	if err != nil {
+		return fmt.Errorf("save neon auto-raise state: %w", err)
+	}
+	return nil
+}
