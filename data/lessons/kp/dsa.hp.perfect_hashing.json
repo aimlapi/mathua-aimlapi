@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Two-level FKS static perfect hashing: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Two-level FKS static perfect hashing",
+      "Identify the variables, constraints and hypotheses in Two-level FKS static perfect hashing",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Two-level FKS static perfect hashing: core result",
+    "subgoals": [
+      "Explain the central statement for Two-level FKS static perfect hashing in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Two-level FKS static perfect hashing: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Two-level FKS static perfect hashing",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

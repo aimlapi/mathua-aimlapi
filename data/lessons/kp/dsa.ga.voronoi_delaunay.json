@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Voronoi diagrams, Delaunay triangulations and duality: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Voronoi diagrams, Delaunay triangulations and duality",
+      "Identify the variables, constraints and hypotheses in Voronoi diagrams, Delaunay triangulations and duality",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Voronoi diagrams, Delaunay triangulations and duality: core result",
+    "subgoals": [
+      "Explain the central statement for Voronoi diagrams, Delaunay triangulations and duality in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Voronoi diagrams, Delaunay triangulations and duality: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Voronoi diagrams, Delaunay triangulations and duality",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

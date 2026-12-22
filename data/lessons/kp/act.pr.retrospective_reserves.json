@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Retrospective reserves and equivalence equality: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Retrospective reserves and equivalence equality",
+      "Identify the variables, constraints and hypotheses in Retrospective reserves and equivalence equality",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Retrospective reserves and equivalence equality: core result",
+    "subgoals": [
+      "Explain the central statement for Retrospective reserves and equivalence equality in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Retrospective reserves and equivalence equality: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Retrospective reserves and equivalence equality",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

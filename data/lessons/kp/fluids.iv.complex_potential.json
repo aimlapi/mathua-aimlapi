@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Complex potentials and conformal airfoil mapping: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Complex potentials and conformal airfoil mapping",
+      "Identify the variables, constraints and hypotheses in Complex potentials and conformal airfoil mapping",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Complex potentials and conformal airfoil mapping: core result",
+    "subgoals": [
+      "Explain the central statement for Complex potentials and conformal airfoil mapping in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Complex potentials and conformal airfoil mapping: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Complex potentials and conformal airfoil mapping",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

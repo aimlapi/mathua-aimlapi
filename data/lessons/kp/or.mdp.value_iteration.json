@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Value iteration and contraction error bounds: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Value iteration and contraction error bounds",
+      "Identify the variables, constraints and hypotheses in Value iteration and contraction error bounds",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Value iteration and contraction error bounds: core result",
+    "subgoals": [
+      "Explain the central statement for Value iteration and contraction error bounds in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Value iteration and contraction error bounds: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Value iteration and contraction error bounds",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

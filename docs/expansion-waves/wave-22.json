@@ -1,0 +1,2490 @@
+{
+  "wave": 22,
+  "pilot_size": 10,
+  "domain_adds": {
+    "information_theory": 50
+  },
+  "concepts": [
+    {
+      "id": "info.meas.joint_conditional",
+      "label": "Joint and conditional Shannon entropy",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.info.entropy",
+        "discrete.coding.entropy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Joint and conditional Shannon entropy: definitions and notation",
+        "Joint and conditional Shannon entropy: core result",
+        "Joint and conditional Shannon entropy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Joint and conditional Shannon entropy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Joint and conditional Shannon entropy",
+            "Identify the variables, constraints and hypotheses in Joint and conditional Shannon entropy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Joint and conditional Shannon entropy: core result",
+          "subgoals": [
+            "Explain the central statement for Joint and conditional Shannon entropy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Joint and conditional Shannon entropy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Joint and conditional Shannon entropy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.joint_conditional.md"
+    },
+    {
+      "id": "info.meas.chain_rules",
+      "label": "Chain rules for entropy and information",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.joint_conditional"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Chain rules for entropy and information: definitions and notation",
+        "Chain rules for entropy and information: core result",
+        "Chain rules for entropy and information: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Chain rules for entropy and information: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Chain rules for entropy and information",
+            "Identify the variables, constraints and hypotheses in Chain rules for entropy and information",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Chain rules for entropy and information: core result",
+          "subgoals": [
+            "Explain the central statement for Chain rules for entropy and information in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Chain rules for entropy and information: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Chain rules for entropy and information",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.chain_rules.md"
+    },
+    {
+      "id": "info.meas.mutual_information",
+      "label": "Mutual information and symmetry",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.joint_conditional"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mutual information and symmetry: definitions and notation",
+        "Mutual information and symmetry: core result",
+        "Mutual information and symmetry: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mutual information and symmetry: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mutual information and symmetry",
+            "Identify the variables, constraints and hypotheses in Mutual information and symmetry",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mutual information and symmetry: core result",
+          "subgoals": [
+            "Explain the central statement for Mutual information and symmetry in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mutual information and symmetry: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mutual information and symmetry",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.mutual_information.md"
+    },
+    {
+      "id": "info.meas.conditional_mi",
+      "label": "Conditional mutual information and chain rule",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.mutual_information",
+        "info.meas.chain_rules"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conditional mutual information and chain rule: definitions and notation",
+        "Conditional mutual information and chain rule: core result",
+        "Conditional mutual information and chain rule: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conditional mutual information and chain rule: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conditional mutual information and chain rule",
+            "Identify the variables, constraints and hypotheses in Conditional mutual information and chain rule",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conditional mutual information and chain rule: core result",
+          "subgoals": [
+            "Explain the central statement for Conditional mutual information and chain rule in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conditional mutual information and chain rule: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conditional mutual information and chain rule",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.conditional_mi.md"
+    },
+    {
+      "id": "info.meas.kl_gibbs",
+      "label": "Kullback-Leibler divergence and Gibbs' inequality",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.info.kl",
+        "info.meas.mutual_information"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kullback-Leibler divergence and Gibbs' inequality: definitions and notation",
+        "Kullback-Leibler divergence and Gibbs' inequality: core result",
+        "Kullback-Leibler divergence and Gibbs' inequality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kullback-Leibler divergence and Gibbs' inequality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kullback-Leibler divergence and Gibbs' inequality",
+            "Identify the variables, constraints and hypotheses in Kullback-Leibler divergence and Gibbs' inequality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kullback-Leibler divergence and Gibbs' inequality: core result",
+          "subgoals": [
+            "Explain the central statement for Kullback-Leibler divergence and Gibbs' inequality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kullback-Leibler divergence and Gibbs' inequality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kullback-Leibler divergence and Gibbs' inequality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.kl_gibbs.md"
+    },
+    {
+      "id": "info.meas.jensen_logsum",
+      "label": "Jensen and log-sum inequalities in information theory",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.kl_gibbs",
+        "optim.convex_set"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Jensen and log-sum inequalities in information theory: definitions and notation",
+        "Jensen and log-sum inequalities in information theory: core result",
+        "Jensen and log-sum inequalities in information theory: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Jensen and log-sum inequalities in information theory: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Jensen and log-sum inequalities in information theory",
+            "Identify the variables, constraints and hypotheses in Jensen and log-sum inequalities in information theory",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Jensen and log-sum inequalities in information theory: core result",
+          "subgoals": [
+            "Explain the central statement for Jensen and log-sum inequalities in information theory in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Jensen and log-sum inequalities in information theory: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Jensen and log-sum inequalities in information theory",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.jensen_logsum.md"
+    },
+    {
+      "id": "info.meas.conditioning_reduces",
+      "label": "Conditioning reduces entropy and subadditivity",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.jensen_logsum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Conditioning reduces entropy and subadditivity: definitions and notation",
+        "Conditioning reduces entropy and subadditivity: core result",
+        "Conditioning reduces entropy and subadditivity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Conditioning reduces entropy and subadditivity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Conditioning reduces entropy and subadditivity",
+            "Identify the variables, constraints and hypotheses in Conditioning reduces entropy and subadditivity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Conditioning reduces entropy and subadditivity: core result",
+          "subgoals": [
+            "Explain the central statement for Conditioning reduces entropy and subadditivity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Conditioning reduces entropy and subadditivity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Conditioning reduces entropy and subadditivity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.conditioning_reduces.md"
+    },
+    {
+      "id": "info.meas.data_processing",
+      "label": "Markov chains and the data-processing inequality",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.conditional_mi",
+        "prob.process.markov_chain"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Markov chains and the data-processing inequality: definitions and notation",
+        "Markov chains and the data-processing inequality: core result",
+        "Markov chains and the data-processing inequality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Markov chains and the data-processing inequality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Markov chains and the data-processing inequality",
+            "Identify the variables, constraints and hypotheses in Markov chains and the data-processing inequality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Markov chains and the data-processing inequality: core result",
+          "subgoals": [
+            "Explain the central statement for Markov chains and the data-processing inequality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Markov chains and the data-processing inequality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Markov chains and the data-processing inequality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.data_processing.md"
+    },
+    {
+      "id": "info.meas.fano_inequality",
+      "label": "Fano's inequality and error bounds",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.data_processing"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fano's inequality and error bounds: definitions and notation",
+        "Fano's inequality and error bounds: core result",
+        "Fano's inequality and error bounds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fano's inequality and error bounds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fano's inequality and error bounds",
+            "Identify the variables, constraints and hypotheses in Fano's inequality and error bounds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fano's inequality and error bounds: core result",
+          "subgoals": [
+            "Explain the central statement for Fano's inequality and error bounds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fano's inequality and error bounds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fano's inequality and error bounds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.fano_inequality.md"
+    },
+    {
+      "id": "info.meas.entropy_rate",
+      "label": "Entropy rate of stationary stochastic processes",
+      "domain": "information_theory",
+      "subdomain": "info.measures",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.chain_rules",
+        "prob.process.stationary"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Entropy rate of stationary stochastic processes: definitions and notation",
+        "Entropy rate of stationary stochastic processes: core result",
+        "Entropy rate of stationary stochastic processes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Entropy rate of stationary stochastic processes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Entropy rate of stationary stochastic processes",
+            "Identify the variables, constraints and hypotheses in Entropy rate of stationary stochastic processes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Entropy rate of stationary stochastic processes: core result",
+          "subgoals": [
+            "Explain the central statement for Entropy rate of stationary stochastic processes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Entropy rate of stationary stochastic processes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Entropy rate of stationary stochastic processes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.meas.entropy_rate.md"
+    },
+    {
+      "id": "info.src.aep",
+      "label": "Asymptotic equipartition property",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.entropy_rate",
+        "prob.conv.in_probability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Asymptotic equipartition property: definitions and notation",
+        "Asymptotic equipartition property: core result",
+        "Asymptotic equipartition property: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Asymptotic equipartition property: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Asymptotic equipartition property",
+            "Identify the variables, constraints and hypotheses in Asymptotic equipartition property",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Asymptotic equipartition property: core result",
+          "subgoals": [
+            "Explain the central statement for Asymptotic equipartition property in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Asymptotic equipartition property: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Asymptotic equipartition property",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.aep.md"
+    },
+    {
+      "id": "info.src.typical_sets",
+      "label": "Typical sets and volume bounds",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.aep"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Typical sets and volume bounds: definitions and notation",
+        "Typical sets and volume bounds: core result",
+        "Typical sets and volume bounds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Typical sets and volume bounds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Typical sets and volume bounds",
+            "Identify the variables, constraints and hypotheses in Typical sets and volume bounds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Typical sets and volume bounds: core result",
+          "subgoals": [
+            "Explain the central statement for Typical sets and volume bounds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Typical sets and volume bounds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Typical sets and volume bounds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.typical_sets.md"
+    },
+    {
+      "id": "info.src.prefix_codes",
+      "label": "Uniquely decodable and prefix-free codes",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.typical_sets",
+        "discrete.graphs.trees"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uniquely decodable and prefix-free codes: definitions and notation",
+        "Uniquely decodable and prefix-free codes: core result",
+        "Uniquely decodable and prefix-free codes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uniquely decodable and prefix-free codes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uniquely decodable and prefix-free codes",
+            "Identify the variables, constraints and hypotheses in Uniquely decodable and prefix-free codes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uniquely decodable and prefix-free codes: core result",
+          "subgoals": [
+            "Explain the central statement for Uniquely decodable and prefix-free codes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uniquely decodable and prefix-free codes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uniquely decodable and prefix-free codes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.prefix_codes.md"
+    },
+    {
+      "id": "info.src.kraft_mcmillan",
+      "label": "Kraft and McMillan codeword-length inequalities",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.prefix_codes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kraft and McMillan codeword-length inequalities: definitions and notation",
+        "Kraft and McMillan codeword-length inequalities: core result",
+        "Kraft and McMillan codeword-length inequalities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kraft and McMillan codeword-length inequalities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kraft and McMillan codeword-length inequalities",
+            "Identify the variables, constraints and hypotheses in Kraft and McMillan codeword-length inequalities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kraft and McMillan codeword-length inequalities: core result",
+          "subgoals": [
+            "Explain the central statement for Kraft and McMillan codeword-length inequalities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kraft and McMillan codeword-length inequalities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kraft and McMillan codeword-length inequalities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.kraft_mcmillan.md"
+    },
+    {
+      "id": "info.src.shannon_source",
+      "label": "Shannon's noiseless source coding theorem",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.kraft_mcmillan",
+        "info.meas.kl_gibbs"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Shannon's noiseless source coding theorem: definitions and notation",
+        "Shannon's noiseless source coding theorem: core result",
+        "Shannon's noiseless source coding theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Shannon's noiseless source coding theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Shannon's noiseless source coding theorem",
+            "Identify the variables, constraints and hypotheses in Shannon's noiseless source coding theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Shannon's noiseless source coding theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Shannon's noiseless source coding theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Shannon's noiseless source coding theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Shannon's noiseless source coding theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.shannon_source.md"
+    },
+    {
+      "id": "info.src.huffman_optimality",
+      "label": "Optimality and redundancy of Huffman coding",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source",
+        "discrete.alg.huffman"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Optimality and redundancy of Huffman coding: definitions and notation",
+        "Optimality and redundancy of Huffman coding: core result",
+        "Optimality and redundancy of Huffman coding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Optimality and redundancy of Huffman coding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Optimality and redundancy of Huffman coding",
+            "Identify the variables, constraints and hypotheses in Optimality and redundancy of Huffman coding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Optimality and redundancy of Huffman coding: core result",
+          "subgoals": [
+            "Explain the central statement for Optimality and redundancy of Huffman coding in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Optimality and redundancy of Huffman coding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Optimality and redundancy of Huffman coding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.huffman_optimality.md"
+    },
+    {
+      "id": "info.src.shannon_fano_elias",
+      "label": "Shannon-Fano-Elias and arithmetic coding",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Shannon-Fano-Elias and arithmetic coding: definitions and notation",
+        "Shannon-Fano-Elias and arithmetic coding: core result",
+        "Shannon-Fano-Elias and arithmetic coding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Shannon-Fano-Elias and arithmetic coding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Shannon-Fano-Elias and arithmetic coding",
+            "Identify the variables, constraints and hypotheses in Shannon-Fano-Elias and arithmetic coding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Shannon-Fano-Elias and arithmetic coding: core result",
+          "subgoals": [
+            "Explain the central statement for Shannon-Fano-Elias and arithmetic coding in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Shannon-Fano-Elias and arithmetic coding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Shannon-Fano-Elias and arithmetic coding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.shannon_fano_elias.md"
+    },
+    {
+      "id": "info.src.lempel_ziv",
+      "label": "Dictionary parsing and Lempel-Ziv compression",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_fano_elias",
+        "info.meas.entropy_rate"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dictionary parsing and Lempel-Ziv compression: definitions and notation",
+        "Dictionary parsing and Lempel-Ziv compression: core result",
+        "Dictionary parsing and Lempel-Ziv compression: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dictionary parsing and Lempel-Ziv compression: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dictionary parsing and Lempel-Ziv compression",
+            "Identify the variables, constraints and hypotheses in Dictionary parsing and Lempel-Ziv compression",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dictionary parsing and Lempel-Ziv compression: core result",
+          "subgoals": [
+            "Explain the central statement for Dictionary parsing and Lempel-Ziv compression in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dictionary parsing and Lempel-Ziv compression: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dictionary parsing and Lempel-Ziv compression",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.lempel_ziv.md"
+    },
+    {
+      "id": "info.src.universal_redundancy",
+      "label": "Universal source coding and minimax redundancy",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.lempel_ziv",
+        "info.meas.kl_gibbs"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Universal source coding and minimax redundancy: definitions and notation",
+        "Universal source coding and minimax redundancy: core result",
+        "Universal source coding and minimax redundancy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Universal source coding and minimax redundancy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Universal source coding and minimax redundancy",
+            "Identify the variables, constraints and hypotheses in Universal source coding and minimax redundancy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Universal source coding and minimax redundancy: core result",
+          "subgoals": [
+            "Explain the central statement for Universal source coding and minimax redundancy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Universal source coding and minimax redundancy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Universal source coding and minimax redundancy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.universal_redundancy.md"
+    },
+    {
+      "id": "info.src.shannon_source_markov",
+      "label": "Block source coding for Markov sources",
+      "domain": "information_theory",
+      "subdomain": "info.source_coding",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source",
+        "prob.process.transition_matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Block source coding for Markov sources: definitions and notation",
+        "Block source coding for Markov sources: core result",
+        "Block source coding for Markov sources: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Block source coding for Markov sources: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Block source coding for Markov sources",
+            "Identify the variables, constraints and hypotheses in Block source coding for Markov sources",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Block source coding for Markov sources: core result",
+          "subgoals": [
+            "Explain the central statement for Block source coding for Markov sources in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Block source coding for Markov sources: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Block source coding for Markov sources",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.src.shannon_source_markov.md"
+    },
+    {
+      "id": "info.chan.dmc",
+      "label": "Discrete memoryless channels and transition matrices",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.mutual_information",
+        "prob.process.transition_matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete memoryless channels and transition matrices: definitions and notation",
+        "Discrete memoryless channels and transition matrices: core result",
+        "Discrete memoryless channels and transition matrices: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete memoryless channels and transition matrices: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete memoryless channels and transition matrices",
+            "Identify the variables, constraints and hypotheses in Discrete memoryless channels and transition matrices",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete memoryless channels and transition matrices: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete memoryless channels and transition matrices in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete memoryless channels and transition matrices: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete memoryless channels and transition matrices",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.dmc.md"
+    },
+    {
+      "id": "info.chan.bsc_bec",
+      "label": "Binary symmetric and binary erasure channels",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.dmc"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Binary symmetric and binary erasure channels: definitions and notation",
+        "Binary symmetric and binary erasure channels: core result",
+        "Binary symmetric and binary erasure channels: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Binary symmetric and binary erasure channels: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Binary symmetric and binary erasure channels",
+            "Identify the variables, constraints and hypotheses in Binary symmetric and binary erasure channels",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Binary symmetric and binary erasure channels: core result",
+          "subgoals": [
+            "Explain the central statement for Binary symmetric and binary erasure channels in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Binary symmetric and binary erasure channels: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Binary symmetric and binary erasure channels",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.bsc_bec.md"
+    },
+    {
+      "id": "info.chan.capacity_def",
+      "label": "Information channel capacity optimization",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.bsc_bec",
+        "optim.convex_set"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Information channel capacity optimization: definitions and notation",
+        "Information channel capacity optimization: core result",
+        "Information channel capacity optimization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Information channel capacity optimization: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Information channel capacity optimization",
+            "Identify the variables, constraints and hypotheses in Information channel capacity optimization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Information channel capacity optimization: core result",
+          "subgoals": [
+            "Explain the central statement for Information channel capacity optimization in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Information channel capacity optimization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Information channel capacity optimization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.capacity_def.md"
+    },
+    {
+      "id": "info.chan.symmetric_channels",
+      "label": "Weakly symmetric channels and uniform capacity",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.capacity_def"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Weakly symmetric channels and uniform capacity: definitions and notation",
+        "Weakly symmetric channels and uniform capacity: core result",
+        "Weakly symmetric channels and uniform capacity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Weakly symmetric channels and uniform capacity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Weakly symmetric channels and uniform capacity",
+            "Identify the variables, constraints and hypotheses in Weakly symmetric channels and uniform capacity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Weakly symmetric channels and uniform capacity: core result",
+          "subgoals": [
+            "Explain the central statement for Weakly symmetric channels and uniform capacity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Weakly symmetric channels and uniform capacity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Weakly symmetric channels and uniform capacity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.symmetric_channels.md"
+    },
+    {
+      "id": "info.chan.joint_typicality",
+      "label": "Jointly typical sequences and packing lemma",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.typical_sets",
+        "info.chan.dmc"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Jointly typical sequences and packing lemma: definitions and notation",
+        "Jointly typical sequences and packing lemma: core result",
+        "Jointly typical sequences and packing lemma: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Jointly typical sequences and packing lemma: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Jointly typical sequences and packing lemma",
+            "Identify the variables, constraints and hypotheses in Jointly typical sequences and packing lemma",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Jointly typical sequences and packing lemma: core result",
+          "subgoals": [
+            "Explain the central statement for Jointly typical sequences and packing lemma in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Jointly typical sequences and packing lemma: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Jointly typical sequences and packing lemma",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.joint_typicality.md"
+    },
+    {
+      "id": "info.chan.coding_achievability",
+      "label": "Shannon's noisy-channel coding achievability",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.joint_typicality"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Shannon's noisy-channel coding achievability: definitions and notation",
+        "Shannon's noisy-channel coding achievability: core result",
+        "Shannon's noisy-channel coding achievability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Shannon's noisy-channel coding achievability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Shannon's noisy-channel coding achievability",
+            "Identify the variables, constraints and hypotheses in Shannon's noisy-channel coding achievability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Shannon's noisy-channel coding achievability: core result",
+          "subgoals": [
+            "Explain the central statement for Shannon's noisy-channel coding achievability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Shannon's noisy-channel coding achievability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Shannon's noisy-channel coding achievability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.coding_achievability.md"
+    },
+    {
+      "id": "info.chan.coding_converse",
+      "label": "Channel coding converse via Fano's inequality",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.coding_achievability",
+        "info.meas.fano_inequality"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Channel coding converse via Fano's inequality: definitions and notation",
+        "Channel coding converse via Fano's inequality: core result",
+        "Channel coding converse via Fano's inequality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Channel coding converse via Fano's inequality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Channel coding converse via Fano's inequality",
+            "Identify the variables, constraints and hypotheses in Channel coding converse via Fano's inequality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Channel coding converse via Fano's inequality: core result",
+          "subgoals": [
+            "Explain the central statement for Channel coding converse via Fano's inequality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Channel coding converse via Fano's inequality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Channel coding converse via Fano's inequality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.coding_converse.md"
+    },
+    {
+      "id": "info.chan.feedback_capacity",
+      "label": "Feedback invariance of memoryless channel capacity",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.coding_converse"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Feedback invariance of memoryless channel capacity: definitions and notation",
+        "Feedback invariance of memoryless channel capacity: core result",
+        "Feedback invariance of memoryless channel capacity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Feedback invariance of memoryless channel capacity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Feedback invariance of memoryless channel capacity",
+            "Identify the variables, constraints and hypotheses in Feedback invariance of memoryless channel capacity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Feedback invariance of memoryless channel capacity: core result",
+          "subgoals": [
+            "Explain the central statement for Feedback invariance of memoryless channel capacity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Feedback invariance of memoryless channel capacity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Feedback invariance of memoryless channel capacity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.feedback_capacity.md"
+    },
+    {
+      "id": "info.chan.source_channel_sep",
+      "label": "Source-channel separation theorem",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source",
+        "info.chan.coding_converse"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Source-channel separation theorem: definitions and notation",
+        "Source-channel separation theorem: core result",
+        "Source-channel separation theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Source-channel separation theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Source-channel separation theorem",
+            "Identify the variables, constraints and hypotheses in Source-channel separation theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Source-channel separation theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Source-channel separation theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Source-channel separation theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Source-channel separation theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.source_channel_sep.md"
+    },
+    {
+      "id": "info.chan.error_exponents",
+      "label": "Random-coding error exponents and reliability function",
+      "domain": "information_theory",
+      "subdomain": "info.channel_capacity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.coding_achievability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Random-coding error exponents and reliability function: definitions and notation",
+        "Random-coding error exponents and reliability function: core result",
+        "Random-coding error exponents and reliability function: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Random-coding error exponents and reliability function: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Random-coding error exponents and reliability function",
+            "Identify the variables, constraints and hypotheses in Random-coding error exponents and reliability function",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Random-coding error exponents and reliability function: core result",
+          "subgoals": [
+            "Explain the central statement for Random-coding error exponents and reliability function in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Random-coding error exponents and reliability function: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Random-coding error exponents and reliability function",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.chan.error_exponents.md"
+    },
+    {
+      "id": "info.cont.differential_entropy",
+      "label": "Differential entropy of continuous random variables",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.joint_conditional",
+        "calc.integral.improper"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Differential entropy of continuous random variables: definitions and notation",
+        "Differential entropy of continuous random variables: core result",
+        "Differential entropy of continuous random variables: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Differential entropy of continuous random variables: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Differential entropy of continuous random variables",
+            "Identify the variables, constraints and hypotheses in Differential entropy of continuous random variables",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Differential entropy of continuous random variables: core result",
+          "subgoals": [
+            "Explain the central statement for Differential entropy of continuous random variables in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Differential entropy of continuous random variables: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Differential entropy of continuous random variables",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.differential_entropy.md"
+    },
+    {
+      "id": "info.cont.gaussian_max_ent",
+      "label": "Gaussian maximizes differential entropy",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.differential_entropy",
+        "info.meas.kl_gibbs"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gaussian maximizes differential entropy: definitions and notation",
+        "Gaussian maximizes differential entropy: core result",
+        "Gaussian maximizes differential entropy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gaussian maximizes differential entropy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gaussian maximizes differential entropy",
+            "Identify the variables, constraints and hypotheses in Gaussian maximizes differential entropy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gaussian maximizes differential entropy: core result",
+          "subgoals": [
+            "Explain the central statement for Gaussian maximizes differential entropy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gaussian maximizes differential entropy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gaussian maximizes differential entropy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.gaussian_max_ent.md"
+    },
+    {
+      "id": "info.cont.quantization_ent",
+      "label": "Uniform quantization and differential entropy limit",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.differential_entropy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uniform quantization and differential entropy limit: definitions and notation",
+        "Uniform quantization and differential entropy limit: core result",
+        "Uniform quantization and differential entropy limit: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uniform quantization and differential entropy limit: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uniform quantization and differential entropy limit",
+            "Identify the variables, constraints and hypotheses in Uniform quantization and differential entropy limit",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uniform quantization and differential entropy limit: core result",
+          "subgoals": [
+            "Explain the central statement for Uniform quantization and differential entropy limit in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uniform quantization and differential entropy limit: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uniform quantization and differential entropy limit",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.quantization_ent.md"
+    },
+    {
+      "id": "info.cont.awgn_channel",
+      "label": "Additive white Gaussian noise channel",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.gaussian_max_ent",
+        "info.chan.capacity_def"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Additive white Gaussian noise channel: definitions and notation",
+        "Additive white Gaussian noise channel: core result",
+        "Additive white Gaussian noise channel: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Additive white Gaussian noise channel: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Additive white Gaussian noise channel",
+            "Identify the variables, constraints and hypotheses in Additive white Gaussian noise channel",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Additive white Gaussian noise channel: core result",
+          "subgoals": [
+            "Explain the central statement for Additive white Gaussian noise channel in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Additive white Gaussian noise channel: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Additive white Gaussian noise channel",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.awgn_channel.md"
+    },
+    {
+      "id": "info.cont.shannon_hartley",
+      "label": "Bandlimited channels and the Shannon-Hartley theorem",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.awgn_channel",
+        "ode.transforms.fourier"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bandlimited channels and the Shannon-Hartley theorem: definitions and notation",
+        "Bandlimited channels and the Shannon-Hartley theorem: core result",
+        "Bandlimited channels and the Shannon-Hartley theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bandlimited channels and the Shannon-Hartley theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bandlimited channels and the Shannon-Hartley theorem",
+            "Identify the variables, constraints and hypotheses in Bandlimited channels and the Shannon-Hartley theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bandlimited channels and the Shannon-Hartley theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Bandlimited channels and the Shannon-Hartley theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bandlimited channels and the Shannon-Hartley theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bandlimited channels and the Shannon-Hartley theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.shannon_hartley.md"
+    },
+    {
+      "id": "info.cont.power_bandwidth",
+      "label": "Power-bandwidth tradeoff and Shannon limit",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.shannon_hartley"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Power-bandwidth tradeoff and Shannon limit: definitions and notation",
+        "Power-bandwidth tradeoff and Shannon limit: core result",
+        "Power-bandwidth tradeoff and Shannon limit: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Power-bandwidth tradeoff and Shannon limit: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Power-bandwidth tradeoff and Shannon limit",
+            "Identify the variables, constraints and hypotheses in Power-bandwidth tradeoff and Shannon limit",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Power-bandwidth tradeoff and Shannon limit: core result",
+          "subgoals": [
+            "Explain the central statement for Power-bandwidth tradeoff and Shannon limit in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Power-bandwidth tradeoff and Shannon limit: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Power-bandwidth tradeoff and Shannon limit",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.power_bandwidth.md"
+    },
+    {
+      "id": "info.cont.parallel_gaussian",
+      "label": "Parallel Gaussian channels and water-filling",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.awgn_channel",
+        "optim.equality_lagrange"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Parallel Gaussian channels and water-filling: definitions and notation",
+        "Parallel Gaussian channels and water-filling: core result",
+        "Parallel Gaussian channels and water-filling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Parallel Gaussian channels and water-filling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Parallel Gaussian channels and water-filling",
+            "Identify the variables, constraints and hypotheses in Parallel Gaussian channels and water-filling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Parallel Gaussian channels and water-filling: core result",
+          "subgoals": [
+            "Explain the central statement for Parallel Gaussian channels and water-filling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Parallel Gaussian channels and water-filling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Parallel Gaussian channels and water-filling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.parallel_gaussian.md"
+    },
+    {
+      "id": "info.cont.colored_gaussian",
+      "label": "Colored Gaussian noise and spectral water-filling",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.parallel_gaussian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Colored Gaussian noise and spectral water-filling: definitions and notation",
+        "Colored Gaussian noise and spectral water-filling: core result",
+        "Colored Gaussian noise and spectral water-filling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Colored Gaussian noise and spectral water-filling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Colored Gaussian noise and spectral water-filling",
+            "Identify the variables, constraints and hypotheses in Colored Gaussian noise and spectral water-filling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Colored Gaussian noise and spectral water-filling: core result",
+          "subgoals": [
+            "Explain the central statement for Colored Gaussian noise and spectral water-filling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Colored Gaussian noise and spectral water-filling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Colored Gaussian noise and spectral water-filling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.colored_gaussian.md"
+    },
+    {
+      "id": "info.cont.mimo_capacity",
+      "label": "Multi-antenna MIMO Gaussian channels",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.parallel_gaussian",
+        "linalg.decomp.svd"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multi-antenna MIMO Gaussian channels: definitions and notation",
+        "Multi-antenna MIMO Gaussian channels: core result",
+        "Multi-antenna MIMO Gaussian channels: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multi-antenna MIMO Gaussian channels: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multi-antenna MIMO Gaussian channels",
+            "Identify the variables, constraints and hypotheses in Multi-antenna MIMO Gaussian channels",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multi-antenna MIMO Gaussian channels: core result",
+          "subgoals": [
+            "Explain the central statement for Multi-antenna MIMO Gaussian channels in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multi-antenna MIMO Gaussian channels: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multi-antenna MIMO Gaussian channels",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.mimo_capacity.md"
+    },
+    {
+      "id": "info.cont.epi",
+      "label": "Entropy power inequality",
+      "domain": "information_theory",
+      "subdomain": "info.continuous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.gaussian_max_ent"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Entropy power inequality: definitions and notation",
+        "Entropy power inequality: core result",
+        "Entropy power inequality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Entropy power inequality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Entropy power inequality",
+            "Identify the variables, constraints and hypotheses in Entropy power inequality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Entropy power inequality: core result",
+          "subgoals": [
+            "Explain the central statement for Entropy power inequality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Entropy power inequality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Entropy power inequality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.cont.epi.md"
+    },
+    {
+      "id": "info.adv.rate_distortion",
+      "label": "Lossy compression and the rate-distortion function",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source",
+        "info.chan.capacity_def"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lossy compression and the rate-distortion function: definitions and notation",
+        "Lossy compression and the rate-distortion function: core result",
+        "Lossy compression and the rate-distortion function: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lossy compression and the rate-distortion function: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lossy compression and the rate-distortion function",
+            "Identify the variables, constraints and hypotheses in Lossy compression and the rate-distortion function",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lossy compression and the rate-distortion function: core result",
+          "subgoals": [
+            "Explain the central statement for Lossy compression and the rate-distortion function in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lossy compression and the rate-distortion function: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lossy compression and the rate-distortion function",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.rate_distortion.md"
+    },
+    {
+      "id": "info.adv.rd_binary_gaussian",
+      "label": "Binary and Gaussian rate-distortion curves",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.adv.rate_distortion",
+        "info.cont.gaussian_max_ent"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Binary and Gaussian rate-distortion curves: definitions and notation",
+        "Binary and Gaussian rate-distortion curves: core result",
+        "Binary and Gaussian rate-distortion curves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Binary and Gaussian rate-distortion curves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Binary and Gaussian rate-distortion curves",
+            "Identify the variables, constraints and hypotheses in Binary and Gaussian rate-distortion curves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Binary and Gaussian rate-distortion curves: core result",
+          "subgoals": [
+            "Explain the central statement for Binary and Gaussian rate-distortion curves in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Binary and Gaussian rate-distortion curves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Binary and Gaussian rate-distortion curves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.rd_binary_gaussian.md"
+    },
+    {
+      "id": "info.adv.blahut_arimoto",
+      "label": "Blahut-Arimoto alternating optimization",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.adv.rate_distortion",
+        "optim.alternating_direction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Blahut-Arimoto alternating optimization: definitions and notation",
+        "Blahut-Arimoto alternating optimization: core result",
+        "Blahut-Arimoto alternating optimization: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Blahut-Arimoto alternating optimization: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Blahut-Arimoto alternating optimization",
+            "Identify the variables, constraints and hypotheses in Blahut-Arimoto alternating optimization",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Blahut-Arimoto alternating optimization: core result",
+          "subgoals": [
+            "Explain the central statement for Blahut-Arimoto alternating optimization in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Blahut-Arimoto alternating optimization: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Blahut-Arimoto alternating optimization",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.blahut_arimoto.md"
+    },
+    {
+      "id": "info.adv.fisher_debruijn",
+      "label": "Fisher information and de Bruijn's identity",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.cont.epi",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fisher information and de Bruijn's identity: definitions and notation",
+        "Fisher information and de Bruijn's identity: core result",
+        "Fisher information and de Bruijn's identity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fisher information and de Bruijn's identity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fisher information and de Bruijn's identity",
+            "Identify the variables, constraints and hypotheses in Fisher information and de Bruijn's identity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fisher information and de Bruijn's identity: core result",
+          "subgoals": [
+            "Explain the central statement for Fisher information and de Bruijn's identity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fisher information and de Bruijn's identity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fisher information and de Bruijn's identity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.fisher_debruijn.md"
+    },
+    {
+      "id": "info.adv.max_entropy_dist",
+      "label": "Maximum-entropy distributions under moment constraints",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.meas.kl_gibbs",
+        "optim.equality_lagrange"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Maximum-entropy distributions under moment constraints: definitions and notation",
+        "Maximum-entropy distributions under moment constraints: core result",
+        "Maximum-entropy distributions under moment constraints: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Maximum-entropy distributions under moment constraints: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Maximum-entropy distributions under moment constraints",
+            "Identify the variables, constraints and hypotheses in Maximum-entropy distributions under moment constraints",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Maximum-entropy distributions under moment constraints: core result",
+          "subgoals": [
+            "Explain the central statement for Maximum-entropy distributions under moment constraints in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Maximum-entropy distributions under moment constraints: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Maximum-entropy distributions under moment constraints",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.max_entropy_dist.md"
+    },
+    {
+      "id": "info.adv.method_of_types",
+      "label": "Method of types and empirical distributions",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.typical_sets",
+        "discrete.combinatorics.combinations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Method of types and empirical distributions: definitions and notation",
+        "Method of types and empirical distributions: core result",
+        "Method of types and empirical distributions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Method of types and empirical distributions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Method of types and empirical distributions",
+            "Identify the variables, constraints and hypotheses in Method of types and empirical distributions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Method of types and empirical distributions: core result",
+          "subgoals": [
+            "Explain the central statement for Method of types and empirical distributions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Method of types and empirical distributions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Method of types and empirical distributions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.method_of_types.md"
+    },
+    {
+      "id": "info.adv.sanov_theorem",
+      "label": "Sanov's theorem and large-deviation exponents",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.adv.method_of_types"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Sanov's theorem and large-deviation exponents: definitions and notation",
+        "Sanov's theorem and large-deviation exponents: core result",
+        "Sanov's theorem and large-deviation exponents: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Sanov's theorem and large-deviation exponents: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Sanov's theorem and large-deviation exponents",
+            "Identify the variables, constraints and hypotheses in Sanov's theorem and large-deviation exponents",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Sanov's theorem and large-deviation exponents: core result",
+          "subgoals": [
+            "Explain the central statement for Sanov's theorem and large-deviation exponents in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Sanov's theorem and large-deviation exponents: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Sanov's theorem and large-deviation exponents",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.sanov_theorem.md"
+    },
+    {
+      "id": "info.adv.mac_capacity",
+      "label": "Multiple-access channel capacity region",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.chan.coding_achievability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multiple-access channel capacity region: definitions and notation",
+        "Multiple-access channel capacity region: core result",
+        "Multiple-access channel capacity region: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multiple-access channel capacity region: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multiple-access channel capacity region",
+            "Identify the variables, constraints and hypotheses in Multiple-access channel capacity region",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multiple-access channel capacity region: core result",
+          "subgoals": [
+            "Explain the central statement for Multiple-access channel capacity region in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multiple-access channel capacity region: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multiple-access channel capacity region",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.mac_capacity.md"
+    },
+    {
+      "id": "info.adv.slepian_wolf",
+      "label": "Distributed source coding and Slepian-Wolf theorem",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.src.shannon_source",
+        "info.adv.mac_capacity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Distributed source coding and Slepian-Wolf theorem: definitions and notation",
+        "Distributed source coding and Slepian-Wolf theorem: core result",
+        "Distributed source coding and Slepian-Wolf theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Distributed source coding and Slepian-Wolf theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Distributed source coding and Slepian-Wolf theorem",
+            "Identify the variables, constraints and hypotheses in Distributed source coding and Slepian-Wolf theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Distributed source coding and Slepian-Wolf theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Distributed source coding and Slepian-Wolf theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Distributed source coding and Slepian-Wolf theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Distributed source coding and Slepian-Wolf theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.slepian_wolf.md"
+    },
+    {
+      "id": "info.adv.broadcast_degraded",
+      "label": "Degraded broadcast channels and superposition coding",
+      "domain": "information_theory",
+      "subdomain": "info.advanced",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "info.adv.mac_capacity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Degraded broadcast channels and superposition coding: definitions and notation",
+        "Degraded broadcast channels and superposition coding: core result",
+        "Degraded broadcast channels and superposition coding: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Degraded broadcast channels and superposition coding: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Degraded broadcast channels and superposition coding",
+            "Identify the variables, constraints and hypotheses in Degraded broadcast channels and superposition coding",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Degraded broadcast channels and superposition coding: core result",
+          "subgoals": [
+            "Explain the central statement for Degraded broadcast channels and superposition coding in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Degraded broadcast channels and superposition coding: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Degraded broadcast channels and superposition coding",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/info.adv.broadcast_degraded.md"
+    }
+  ]
+}

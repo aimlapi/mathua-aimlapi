@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Monthly and m-thly payable annuities and Woolhouse: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Monthly and m-thly payable annuities and Woolhouse",
+      "Identify the variables, constraints and hypotheses in Monthly and m-thly payable annuities and Woolhouse",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Monthly and m-thly payable annuities and Woolhouse: core result",
+    "subgoals": [
+      "Explain the central statement for Monthly and m-thly payable annuities and Woolhouse in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Monthly and m-thly payable annuities and Woolhouse: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Monthly and m-thly payable annuities and Woolhouse",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

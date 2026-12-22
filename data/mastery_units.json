@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3480,
-  "unit_count": 219,
+  "concept_count": 4035,
+  "unit_count": 289,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -210,6 +210,159 @@
         "abstract.structures.derived_functor"
       ],
       "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b5",
+      "title": "Actuarial Math · Stage 6",
+      "domain": "actuarial_math",
+      "band": 5,
+      "depth_min": 15,
+      "depth_max": 17,
+      "subdomains": [
+        "act.loss_models",
+        "act.survival"
+      ],
+      "concept_ids": [
+        "act.loss.deductibles",
+        "act.loss.frequency_severity",
+        "act.loss.individual_risk",
+        "act.loss.policy_limits",
+        "act.surv.curtate_lifetime",
+        "act.surv.force_mortality",
+        "act.surv.future_lifetime"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b6",
+      "title": "Actuarial Math · Stage 7",
+      "domain": "actuarial_math",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 20,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.loss_models",
+        "act.survival"
+      ],
+      "concept_ids": [
+        "act.cr.bayesian_credibility",
+        "act.cr.cramer_lundberg",
+        "act.cr.limited_fluctuation",
+        "act.cr.tvar_es",
+        "act.cr.var",
+        "act.loss.collective_risk",
+        "act.loss.compound_negbin",
+        "act.loss.compound_poisson",
+        "act.loss.reinsurance_xl",
+        "act.surv.central_death_rate",
+        "act.surv.constant_force",
+        "act.surv.de_moivre_weibull",
+        "act.surv.fractional_udd",
+        "act.surv.gompertz_makeham",
+        "act.surv.life_tables",
+        "act.surv.select_ultimate"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "actuarial_math.b7",
+      "title": "Actuarial Math · Stage 8",
+      "domain": "actuarial_math",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 22,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.loss_models"
+      ],
+      "concept_ids": [
+        "act.cr.adjustment_coeff",
+        "act.cr.buhlmann",
+        "act.cr.buhlmann_straub",
+        "act.cr.coherent_risk",
+        "act.cr.lundberg_ruin",
+        "act.loss.panjer_recursion",
+        "act.loss.stop_loss"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b12",
+      "title": "Actuarial Math · Stage 13",
+      "domain": "actuarial_math",
+      "band": 12,
+      "depth_min": 38,
+      "depth_max": 38,
+      "subdomains": [
+        "act.life_contingencies"
+      ],
+      "concept_ids": [
+        "act.lc.whole_life_ins"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "actuarial_math.b13",
+      "title": "Actuarial Math · Stage 14",
+      "domain": "actuarial_math",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "act.life_contingencies",
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.lc.annuity_insurance_rel",
+        "act.lc.ins_variance",
+        "act.lc.joint_life",
+        "act.lc.life_annuities_due",
+        "act.lc.mthly_payments",
+        "act.lc.multiple_decrement",
+        "act.lc.reversionary_contingent",
+        "act.lc.term_endowment",
+        "act.lc.varying_benefits",
+        "act.pr.equivalence_principle"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "actuarial_math.b14",
+      "title": "Actuarial Math · Stage 15",
+      "domain": "actuarial_math",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.pr.gross_premiums",
+        "act.pr.loss_at_issue",
+        "act.pr.prospective_reserves",
+        "act.pr.recursion_reserves",
+        "act.pr.retrospective_reserves"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "actuarial_math.b15",
+      "title": "Actuarial Math · Stage 16",
+      "domain": "actuarial_math",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 46,
+      "subdomains": [
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.pr.hattendorff",
+        "act.pr.markov_multistate",
+        "act.pr.profit_testing",
+        "act.pr.thiele_de"
+      ],
+      "concept_count": 4
     },
     {
       "id": "algebra.b3",
@@ -2010,6 +2163,133 @@
       "concept_count": 30
     },
     {
+      "id": "continuum_fluid_mechanics.b15",
+      "title": "Continuum Fluid Mechanics · Stage 16",
+      "domain": "continuum_fluid_mechanics",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 47,
+      "subdomains": [
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.kin.continuum_hypothesis",
+        "fluids.kin.lagrangian_eulerian"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "continuum_fluid_mechanics.b16",
+      "title": "Continuum Fluid Mechanics · Stage 17",
+      "domain": "continuum_fluid_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "fluids.conservation",
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.cons.cauchy_stress",
+        "fluids.cons.mass_continuity",
+        "fluids.cons.reynolds_transport",
+        "fluids.kin.deformation_gradient",
+        "fluids.kin.material_derivative",
+        "fluids.kin.rate_of_strain",
+        "fluids.kin.strain_tensors",
+        "fluids.kin.stream_function",
+        "fluids.kin.streamlines_pathlines"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "continuum_fluid_mechanics.b17",
+      "title": "Continuum Fluid Mechanics · Stage 18",
+      "domain": "continuum_fluid_mechanics",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.bt.compressible_isentropic",
+        "fluids.cons.angular_symmetry",
+        "fluids.cons.cauchy_momentum",
+        "fluids.cons.constitutive_objectivity",
+        "fluids.cons.energy_balance",
+        "fluids.cons.hydrostatics",
+        "fluids.cons.principal_stresses",
+        "fluids.cons.surface_tension",
+        "fluids.iv.bernoulli",
+        "fluids.iv.euler_equations",
+        "fluids.iv.kelvin_circulation",
+        "fluids.kin.circulation",
+        "fluids.kin.vorticity"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "continuum_fluid_mechanics.b18",
+      "title": "Continuum Fluid Mechanics · Stage 19",
+      "domain": "continuum_fluid_mechanics",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.elasticity",
+        "fluids.inviscid_viscous"
+      ],
+      "concept_ids": [
+        "fluids.bt.buckingham_pi",
+        "fluids.bt.hydrodynamic_stability",
+        "fluids.bt.kolmogorov_cascade",
+        "fluids.bt.normal_shocks",
+        "fluids.bt.reynolds_averaging",
+        "fluids.bt.reynolds_mach_froude",
+        "fluids.elas.euler_bernoulli_beam",
+        "fluids.elas.hookes_law",
+        "fluids.elas.lame_moduli",
+        "fluids.elas.navier_cauchy",
+        "fluids.elas.strain_energy",
+        "fluids.iv.complex_potential",
+        "fluids.iv.couette_poiseuille",
+        "fluids.iv.kutta_joukowski",
+        "fluids.iv.navier_stokes",
+        "fluids.iv.potential_flow",
+        "fluids.iv.stokes_creeping",
+        "fluids.iv.vorticity_transport"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "continuum_fluid_mechanics.b19",
+      "title": "Continuum Fluid Mechanics · Stage 20",
+      "domain": "continuum_fluid_mechanics",
+      "band": 19,
+      "depth_min": 57,
+      "depth_max": 59,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.elasticity"
+      ],
+      "concept_ids": [
+        "fluids.bt.blasius_solution",
+        "fluids.bt.prandtl_boundary_layer",
+        "fluids.bt.separation_drag",
+        "fluids.elas.airy_stress",
+        "fluids.elas.buckling_euler",
+        "fluids.elas.compatibility",
+        "fluids.elas.elastic_waves",
+        "fluids.elas.saint_venant_torsion"
+      ],
+      "concept_count": 8
+    },
+    {
       "id": "data_structures_algorithms.b9",
       "title": "Data Structures Algorithms · Stage 10",
       "domain": "data_structures_algorithms",
@@ -2018,15 +2298,22 @@
       "depth_max": 29,
       "subdomains": [
         "data_structures_algorithms.foundations",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.strings",
         "data_structures_algorithms.trees"
       ],
       "concept_ids": [
         "dsa.arrays.invariant",
         "dsa.foundations.cost",
         "dsa.foundations.recurrences",
-        "dsa.sets.unionfind"
+        "dsa.ga.bitmask_meet_middle",
+        "dsa.ga.online_competitive",
+        "dsa.ga.orientation_predicates",
+        "dsa.sets.unionfind",
+        "dsa.str.bitap_approx",
+        "dsa.str.edit_distance_dp"
       ],
-      "concept_count": 4
+      "concept_count": 9
     },
     {
       "id": "data_structures_algorithms.b10",
@@ -2036,25 +2323,178 @@
       "depth_min": 30,
       "depth_max": 32,
       "subdomains": [
+        "data_structures_algorithms.data_structures",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
         "data_structures_algorithms.graphs",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
         "data_structures_algorithms.search",
         "data_structures_algorithms.sorting",
+        "data_structures_algorithms.strings",
         "data_structures_algorithms.trees"
       ],
       "concept_ids": [
+        "dsa.ds.amortized_aggregate",
+        "dsa.ds.binomial_heaps",
+        "dsa.ds.d_ary_heaps",
+        "dsa.ds.deque_circular",
+        "dsa.ds.dsu_ackermann",
+        "dsa.ds.dynamic_arrays",
+        "dsa.ds.fibonacci_heaps",
+        "dsa.ds.pairing_heaps",
+        "dsa.ds.potential_method",
+        "dsa.ds.skip_lists",
+        "dsa.ds.splay_trees",
+        "dsa.ds.treaps",
+        "dsa.ga.approx_vertex_cover",
+        "dsa.ga.closest_pair",
+        "dsa.ga.convex_hull",
+        "dsa.ga.half_plane_inter",
+        "dsa.ga.parallel_work_span",
+        "dsa.ga.point_in_polygon",
+        "dsa.ga.randomized_algs",
+        "dsa.ga.rotating_calipers",
+        "dsa.gf.bellman_ford",
+        "dsa.gf.bridges_articulation",
+        "dsa.gf.edmonds_karp",
+        "dsa.gf.eulerian_hierholzer",
+        "dsa.gf.ford_fulkerson",
+        "dsa.gf.mst_boruvka",
+        "dsa.gf.spfa_dial",
+        "dsa.gf.tarjan_scc",
+        "dsa.gf.topo_dag_dp",
+        "dsa.gf.two_sat",
         "dsa.graphs.mst",
         "dsa.graphs.shortest",
         "dsa.graphs.traversal",
         "dsa.hashing",
+        "dsa.hp.bloom_filters",
+        "dsa.hp.consistent_hashing",
+        "dsa.hp.count_min_sketch",
+        "dsa.hp.cuckoo_hashing",
+        "dsa.hp.flajolet_martin",
+        "dsa.hp.k_independent",
+        "dsa.hp.minhash",
+        "dsa.hp.open_addressing",
+        "dsa.hp.perfect_hashing",
+        "dsa.hp.robin_hood",
+        "dsa.hp.universal_hashing",
+        "dsa.rs.binary_lifting",
+        "dsa.rs.cartesian_rmq",
+        "dsa.rs.euler_tour_trees",
+        "dsa.rs.fenwick_2d",
+        "dsa.rs.fenwick_bit",
+        "dsa.rs.kd_trees",
+        "dsa.rs.prefix_sums",
+        "dsa.rs.segment_tree",
+        "dsa.rs.sparse_table",
+        "dsa.rs.sqrt_decomp",
         "dsa.search.binary",
         "dsa.sorting.heap",
         "dsa.sorting.lower_bound",
         "dsa.sorting.merge",
         "dsa.sorting.quick",
+        "dsa.str.boyer_moore",
+        "dsa.str.bwt",
+        "dsa.str.kmp_prefix",
+        "dsa.str.lcp_kasai",
+        "dsa.str.lyndon_duval",
+        "dsa.str.manacher",
+        "dsa.str.rabin_karp",
+        "dsa.str.sa_is",
+        "dsa.str.suffix_array",
+        "dsa.str.tries",
+        "dsa.str.z_algorithm",
         "dsa.trees.balanced",
         "dsa.trees.bst"
       ],
-      "concept_count": 11
+      "concept_count": 73
+    },
+    {
+      "id": "data_structures_algorithms.b11",
+      "title": "Data Structures Algorithms · Stage 12",
+      "domain": "data_structures_algorithms",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 35,
+      "subdomains": [
+        "data_structures_algorithms.data_structures",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
+        "data_structures_algorithms.strings"
+      ],
+      "concept_ids": [
+        "dsa.ds.avl_rotations",
+        "dsa.ds.b_plus_trees",
+        "dsa.ds.b_trees",
+        "dsa.ds.dsu_rollback",
+        "dsa.ds.interval_trees",
+        "dsa.ds.link_cut_trees",
+        "dsa.ds.order_statistic_trees",
+        "dsa.ds.red_black_trees",
+        "dsa.ga.cache_oblivious",
+        "dsa.ga.karger_min_cut",
+        "dsa.ga.streaming_reservoir",
+        "dsa.ga.sweep_line",
+        "dsa.ga.voronoi_delaunay",
+        "dsa.gf.blossom_edmonds",
+        "dsa.gf.dinic_flow",
+        "dsa.gf.floyd_warshall",
+        "dsa.gf.hopcroft_karp",
+        "dsa.gf.hungarian_matching",
+        "dsa.gf.johnson_apsp",
+        "dsa.gf.min_cost_max_flow",
+        "dsa.gf.push_relabel",
+        "dsa.hp.count_sketch",
+        "dsa.hp.counting_cuckoo_filter",
+        "dsa.hp.hyperloglog",
+        "dsa.hp.lsh",
+        "dsa.rs.lazy_propagation",
+        "dsa.rs.persistent_segtree",
+        "dsa.rs.quadtrees_octrees",
+        "dsa.rs.r_trees",
+        "dsa.rs.range_trees",
+        "dsa.rs.segment_beats",
+        "dsa.rs.wavelet_trees",
+        "dsa.str.aho_corasick",
+        "dsa.str.fm_index",
+        "dsa.str.suffix_automaton",
+        "dsa.str.suffix_trees"
+      ],
+      "concept_count": 36
+    },
+    {
+      "id": "data_structures_algorithms.b13",
+      "title": "Data Structures Algorithms · Stage 14",
+      "domain": "data_structures_algorithms",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 39,
+      "subdomains": [
+        "data_structures_algorithms.geometry_advanced"
+      ],
+      "concept_ids": [
+        "dsa.ga.greedy_set_cover"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "data_structures_algorithms.b16",
+      "title": "Data Structures Algorithms · Stage 17",
+      "domain": "data_structures_algorithms",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 48,
+      "subdomains": [
+        "data_structures_algorithms.geometry_advanced"
+      ],
+      "concept_ids": [
+        "dsa.ga.fft_poly_mult"
+      ],
+      "concept_count": 1
     },
     {
       "id": "differential_equations.b11",
@@ -2817,6 +3257,162 @@
       "concept_count": 9
     },
     {
+      "id": "financial_math.b4",
+      "title": "Financial Math · Stage 5",
+      "domain": "financial_math",
+      "band": 4,
+      "depth_min": 12,
+      "depth_max": 13,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.return_risk",
+        "finmath.port.risk_parity"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "financial_math.b7",
+      "title": "Financial Math · Stage 8",
+      "domain": "financial_math",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "finmath.black_scholes"
+      ],
+      "concept_ids": [
+        "finmath.bs.gbm",
+        "finmath.bs.girsanov_numeraire"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "financial_math.b11",
+      "title": "Financial Math · Stage 12",
+      "domain": "financial_math",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 34,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.certainty_equivalent",
+        "finmath.port.kelly_criterion",
+        "finmath.port.utility_risk_aversion"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "financial_math.b12",
+      "title": "Financial Math · Stage 13",
+      "domain": "financial_math",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income"
+      ],
+      "concept_ids": [
+        "finmath.bs.feynman_kac",
+        "finmath.bs.pde_derivation",
+        "finmath.disc.forwards_futures",
+        "finmath.disc.options_payoffs",
+        "finmath.fi.bond_pricing",
+        "finmath.fi.compounding",
+        "finmath.fi.pv_cashflows"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "financial_math.b13",
+      "title": "Financial Math · Stage 14",
+      "domain": "financial_math",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.rates_risk"
+      ],
+      "concept_ids": [
+        "finmath.bs.closed_form",
+        "finmath.bs.delta_gamma",
+        "finmath.bs.implied_volatility",
+        "finmath.bs.merton_dividends",
+        "finmath.disc.ftap_first",
+        "finmath.disc.multi_step_binomial",
+        "finmath.disc.one_step_binomial",
+        "finmath.disc.put_call_parity",
+        "finmath.disc.risk_neutral",
+        "finmath.fi.convexity_immunization",
+        "finmath.fi.duration",
+        "finmath.fi.forward_rates",
+        "finmath.fi.fra_futures",
+        "finmath.fi.interest_rate_swaps",
+        "finmath.fi.spot_rates",
+        "finmath.fi.ytm",
+        "finmath.rr.asian_options",
+        "finmath.rr.credit_merton",
+        "finmath.rr.exotics_barrier",
+        "finmath.rr.hull_white",
+        "finmath.rr.vasicek_cir"
+      ],
+      "concept_count": 21
+    },
+    {
+      "id": "financial_math.b14",
+      "title": "Financial Math · Stage 15",
+      "domain": "financial_math",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.portfolio",
+        "finmath.rates_risk"
+      ],
+      "concept_ids": [
+        "finmath.bs.delta_gamma_hedging",
+        "finmath.bs.vega_theta_rho",
+        "finmath.disc.american_options",
+        "finmath.disc.discrete_dividends",
+        "finmath.disc.ftap_second",
+        "finmath.port.efficient_frontier",
+        "finmath.port.mean_variance",
+        "finmath.rr.credit_intensity",
+        "finmath.rr.hjm_framework",
+        "finmath.rr.local_vol_dupire",
+        "finmath.rr.monte_carlo_pricing",
+        "finmath.rr.stochastic_vol_heston"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "financial_math.b15",
+      "title": "Financial Math · Stage 16",
+      "domain": "financial_math",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 46,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.apt_factors",
+        "finmath.port.capm",
+        "finmath.port.sharpe_sortino"
+      ],
+      "concept_count": 3
+    },
+    {
       "id": "fractions.b2",
       "title": "Fractions · Stage 3",
       "domain": "fractions",
@@ -3128,6 +3724,122 @@
         "fa.topological_vs.extreme_points"
       ],
       "concept_count": 4
+    },
+    {
+      "id": "game_theory.b14",
+      "title": "Game Theory · Stage 15",
+      "domain": "game_theory",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.coop.coalition_formation",
+        "games.coop.core_imputations",
+        "games.coop.shapley_value",
+        "games.coop.tu_games",
+        "games.ef.backward_induction",
+        "games.ef.game_trees",
+        "games.mech.arrow_impossibility",
+        "games.mech.social_choice",
+        "games.nf.best_response",
+        "games.nf.pure_nash",
+        "games.nf.strategic_form",
+        "games.nf.strict_dominance",
+        "games.nf.weak_dominance"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "game_theory.b15",
+      "title": "Game Theory · Stage 16",
+      "domain": "game_theory",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.coop.banzhaf_index",
+        "games.coop.bondareva_shapley",
+        "games.coop.convex_games",
+        "games.coop.nucleolus",
+        "games.coop.stable_matching",
+        "games.coop.top_trading_cycles",
+        "games.ef.behavioral_kuhn",
+        "games.ef.credible_threats",
+        "games.ef.finitely_repeated",
+        "games.ef.infinitely_repeated",
+        "games.ef.subgame_perfect",
+        "games.inc.bayes_nash",
+        "games.inc.bayesian_games",
+        "games.mech.gibbard_satterthwaite",
+        "games.nf.indifference_support",
+        "games.nf.mixed_strategies",
+        "games.nf.nash_existence",
+        "games.nf.potential_congestion"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "game_theory.b16",
+      "title": "Game Theory · Stage 17",
+      "domain": "game_theory",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "concept_ids": [
+        "games.ef.folk_theorem",
+        "games.ef.grim_trigger",
+        "games.ef.rubinstein_bargaining",
+        "games.inc.cheap_talk",
+        "games.inc.global_games",
+        "games.inc.moral_hazard",
+        "games.inc.perfect_bayesian",
+        "games.inc.reputation_incomplete",
+        "games.inc.screening_selection",
+        "games.inc.separating_pooling",
+        "games.inc.signaling_games",
+        "games.mech.first_price_dutch",
+        "games.mech.revelation_principle",
+        "games.mech.vcg_mechanisms",
+        "games.mech.vickrey_second_price",
+        "games.nf.correlated_equilibrium"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "game_theory.b17",
+      "title": "Game Theory · Stage 18",
+      "domain": "game_theory",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "games.mechanisms_auctions"
+      ],
+      "concept_ids": [
+        "games.mech.budget_balance_ms",
+        "games.mech.myerson_optimal",
+        "games.mech.revenue_equivalence"
+      ],
+      "concept_count": 3
     },
     {
       "id": "geometry.b0",
@@ -3632,6 +4344,180 @@
         "graph.tutte"
       ],
       "concept_count": 21
+    },
+    {
+      "id": "information_theory.b6",
+      "title": "Information Theory · Stage 7",
+      "domain": "information_theory",
+      "band": 6,
+      "depth_min": 20,
+      "depth_max": 20,
+      "subdomains": [
+        "info.measures"
+      ],
+      "concept_ids": [
+        "info.meas.joint_conditional"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "information_theory.b7",
+      "title": "Information Theory · Stage 8",
+      "domain": "information_theory",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "info.channel_capacity",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.chan.bsc_bec",
+        "info.chan.dmc",
+        "info.meas.chain_rules",
+        "info.meas.conditional_mi",
+        "info.meas.data_processing",
+        "info.meas.entropy_rate",
+        "info.meas.kl_gibbs",
+        "info.meas.mutual_information",
+        "info.src.aep"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "information_theory.b8",
+      "title": "Information Theory · Stage 9",
+      "domain": "information_theory",
+      "band": 8,
+      "depth_min": 24,
+      "depth_max": 26,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.adv.method_of_types",
+        "info.adv.sanov_theorem",
+        "info.chan.coding_achievability",
+        "info.chan.joint_typicality",
+        "info.meas.fano_inequality",
+        "info.src.kraft_mcmillan",
+        "info.src.prefix_codes",
+        "info.src.typical_sets"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b9",
+      "title": "Information Theory · Stage 10",
+      "domain": "information_theory",
+      "band": 9,
+      "depth_min": 27,
+      "depth_max": 29,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.adv.broadcast_degraded",
+        "info.adv.mac_capacity",
+        "info.adv.slepian_wolf",
+        "info.chan.coding_converse",
+        "info.chan.error_exponents",
+        "info.chan.feedback_capacity",
+        "info.chan.source_channel_sep",
+        "info.src.huffman_optimality",
+        "info.src.lempel_ziv",
+        "info.src.shannon_fano_elias",
+        "info.src.shannon_source",
+        "info.src.shannon_source_markov"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "information_theory.b10",
+      "title": "Information Theory · Stage 11",
+      "domain": "information_theory",
+      "band": 10,
+      "depth_min": 30,
+      "depth_max": 30,
+      "subdomains": [
+        "info.source_coding"
+      ],
+      "concept_ids": [
+        "info.src.universal_redundancy"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "information_theory.b12",
+      "title": "Information Theory · Stage 13",
+      "domain": "information_theory",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures"
+      ],
+      "concept_ids": [
+        "info.adv.rate_distortion",
+        "info.chan.capacity_def",
+        "info.chan.symmetric_channels",
+        "info.cont.differential_entropy",
+        "info.cont.gaussian_max_ent",
+        "info.cont.quantization_ent",
+        "info.meas.conditioning_reduces",
+        "info.meas.jensen_logsum"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b13",
+      "title": "Information Theory · Stage 14",
+      "domain": "information_theory",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "info.advanced",
+        "info.continuous"
+      ],
+      "concept_ids": [
+        "info.adv.fisher_debruijn",
+        "info.adv.max_entropy_dist",
+        "info.adv.rd_binary_gaussian",
+        "info.cont.awgn_channel",
+        "info.cont.colored_gaussian",
+        "info.cont.epi",
+        "info.cont.mimo_capacity",
+        "info.cont.parallel_gaussian"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "information_theory.b14",
+      "title": "Information Theory · Stage 15",
+      "domain": "information_theory",
+      "band": 14,
+      "depth_min": 43,
+      "depth_max": 44,
+      "subdomains": [
+        "info.advanced",
+        "info.continuous"
+      ],
+      "concept_ids": [
+        "info.adv.blahut_arimoto",
+        "info.cont.power_bandwidth",
+        "info.cont.shannon_hartley"
+      ],
+      "concept_count": 3
     },
     {
       "id": "linear_algebra.b0",
@@ -4378,6 +5264,386 @@
       "concept_count": 28
     },
     {
+      "id": "math_biology.b4",
+      "title": "Math Biology · Stage 5",
+      "domain": "math_biology",
+      "band": 4,
+      "depth_min": 12,
+      "depth_max": 14,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.hardy_weinberg",
+        "bio.se.mutation_selection",
+        "bio.se.natural_selection"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "math_biology.b5",
+      "title": "Math Biology · Stage 6",
+      "domain": "math_biology",
+      "band": 5,
+      "depth_min": 17,
+      "depth_max": 17,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.wright_fisher"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b6",
+      "title": "Math Biology · Stage 7",
+      "domain": "math_biology",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 18,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.coalescent"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b12",
+      "title": "Math Biology · Stage 13",
+      "domain": "math_biology",
+      "band": 12,
+      "depth_min": 37,
+      "depth_max": 38,
+      "subdomains": [
+        "bio.populations"
+      ],
+      "concept_ids": [
+        "bio.pop.leslie_matrices",
+        "bio.pop.logistic",
+        "bio.pop.malthusian"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "math_biology.b13",
+      "title": "Math Biology · Stage 14",
+      "domain": "math_biology",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "bio.biochem_neuro",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.bn.mass_action",
+        "bio.int.habitat_destruction",
+        "bio.int.levins_metapop",
+        "bio.int.lv_predator_prey",
+        "bio.pop.allee_effect",
+        "bio.pop.cobweb_stability",
+        "bio.pop.discrete_maps",
+        "bio.pop.logistic_chaos",
+        "bio.pop.perron_frobenius_bio",
+        "bio.se.chemotaxis",
+        "bio.se.fisher_kpp"
+      ],
+      "concept_count": 11
+    },
+    {
+      "id": "math_biology.b14",
+      "title": "Math Biology · Stage 15",
+      "domain": "math_biology",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.epi.final_size",
+        "bio.epi.herd_immunity",
+        "bio.epi.next_generation",
+        "bio.epi.r0_threshold",
+        "bio.epi.seir_latency",
+        "bio.epi.sir_model",
+        "bio.epi.sis_endemic",
+        "bio.epi.stochastic_outbreaks",
+        "bio.epi.vital_dynamics",
+        "bio.int.chemostat",
+        "bio.int.community_matrix",
+        "bio.int.holling_responses",
+        "bio.int.lv_competition",
+        "bio.int.may_complexity",
+        "bio.int.mutualism",
+        "bio.pop.harvesting_bifurc",
+        "bio.se.turing_instability"
+      ],
+      "concept_count": 17
+    },
+    {
+      "id": "math_biology.b15",
+      "title": "Math Biology · Stage 16",
+      "domain": "math_biology",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "bio.biochem_neuro",
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.bn.michaelis_menten",
+        "bio.epi.vector_borne",
+        "bio.int.rosenzweig_macarthur",
+        "bio.pop.spruce_budworm",
+        "bio.se.ess",
+        "bio.se.replicator_dynamics"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "math_biology.b16",
+      "title": "Math Biology · Stage 17",
+      "domain": "math_biology",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.enzyme_inhibition",
+        "bio.bn.gene_toggle",
+        "bio.bn.hill_cooperativity",
+        "bio.bn.repressilator"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "math_biology.b17",
+      "title": "Math Biology · Stage 18",
+      "domain": "math_biology",
+      "band": 17,
+      "depth_min": 53,
+      "depth_max": 53,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.nernst_goldman"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b18",
+      "title": "Math Biology · Stage 19",
+      "domain": "math_biology",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.fitzhugh_nagumo",
+        "bio.bn.hodgkin_huxley",
+        "bio.bn.integrate_fire"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "mathematical_physics.b14",
+      "title": "Mathematical Physics · Stage 15",
+      "domain": "mathematical_physics",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 42,
+      "subdomains": [
+        "mathphys.relativity_gauge"
+      ],
+      "concept_ids": [
+        "mathphys.rg.lorentzian_causal"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "mathematical_physics.b15",
+      "title": "Mathematical Physics · Stage 16",
+      "domain": "mathematical_physics",
+      "band": 15,
+      "depth_min": 47,
+      "depth_max": 47,
+      "subdomains": [
+        "mathphys.relativity_gauge"
+      ],
+      "concept_ids": [
+        "mathphys.rg.timelike_geodesics"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "mathematical_physics.b16",
+      "title": "Mathematical Physics · Stage 17",
+      "domain": "mathematical_physics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "mathphys.relativity_gauge",
+        "mathphys.symplectic"
+      ],
+      "concept_ids": [
+        "mathphys.rg.einstein_equations",
+        "mathphys.rg.energy_singularities",
+        "mathphys.rg.gauge_bundles",
+        "mathphys.rg.instantons_selfdual",
+        "mathphys.rg.kerr_black_holes",
+        "mathphys.rg.schwarzschild",
+        "mathphys.rg.yang_mills",
+        "mathphys.symp.darboux_theorem",
+        "mathphys.symp.hamiltonian_vf",
+        "mathphys.symp.symplectic_manifolds"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "mathematical_physics.b17",
+      "title": "Mathematical Physics · Stage 18",
+      "domain": "mathematical_physics",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "mathphys.relativity_gauge",
+        "mathphys.symplectic"
+      ],
+      "concept_ids": [
+        "mathphys.rg.topological_charges",
+        "mathphys.symp.action_angle",
+        "mathphys.symp.canonical_transforms",
+        "mathphys.symp.lagrangian_submanifolds",
+        "mathphys.symp.liouville_integrability",
+        "mathphys.symp.marsden_weinstein",
+        "mathphys.symp.momentum_maps",
+        "mathphys.symp.poisson_brackets"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "mathematical_physics.b19",
+      "title": "Mathematical Physics · Stage 20",
+      "domain": "mathematical_physics",
+      "band": 19,
+      "depth_min": 58,
+      "depth_max": 59,
+      "subdomains": [
+        "mathphys.statmech_rigorous"
+      ],
+      "concept_ids": [
+        "mathphys.sm.dlr_equations",
+        "mathphys.sm.griffiths_fkg",
+        "mathphys.sm.lattice_gibbs",
+        "mathphys.sm.thermodynamic_limit",
+        "mathphys.sm.transfer_matrix"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "mathematical_physics.b20",
+      "title": "Mathematical Physics · Stage 21",
+      "domain": "mathematical_physics",
+      "band": 20,
+      "depth_min": 60,
+      "depth_max": 61,
+      "subdomains": [
+        "mathphys.statmech_rigorous"
+      ],
+      "concept_ids": [
+        "mathphys.sm.block_spin_rg",
+        "mathphys.sm.high_temp_cluster",
+        "mathphys.sm.lee_yang",
+        "mathphys.sm.peierls_argument",
+        "mathphys.sm.rg_universality"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "mathematical_physics.b22",
+      "title": "Mathematical Physics · Stage 23",
+      "domain": "mathematical_physics",
+      "band": 22,
+      "depth_min": 67,
+      "depth_max": 68,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.qs.deficiency_indices",
+        "mathphys.qs.hilbert_axioms",
+        "mathphys.sym.wigner_theorem"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "mathematical_physics.b23",
+      "title": "Mathematical Physics · Stage 24",
+      "domain": "mathematical_physics",
+      "band": 23,
+      "depth_min": 69,
+      "depth_max": 71,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.qs.kato_rellich",
+        "mathphys.qs.minmax_courant",
+        "mathphys.qs.moller_scattering",
+        "mathphys.qs.path_integrals",
+        "mathphys.qs.quadratic_forms",
+        "mathphys.qs.schrodinger_spectrum",
+        "mathphys.qs.stone_unitary",
+        "mathphys.qs.wiener_feynman_kac",
+        "mathphys.sym.lorentz_group",
+        "mathphys.sym.projective_reps",
+        "mathphys.sym.su2_so3_spinors",
+        "mathphys.sym.wigner_eckart"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "mathematical_physics.b24",
+      "title": "Mathematical Physics · Stage 25",
+      "domain": "mathematical_physics",
+      "band": 24,
+      "depth_min": 72,
+      "depth_max": 74,
+      "subdomains": [
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.sym.clifford_algebras",
+        "mathphys.sym.cpt_discrete",
+        "mathphys.sym.dirac_equation",
+        "mathphys.sym.poincare_algebra",
+        "mathphys.sym.wigner_classification"
+      ],
+      "concept_count": 5
+    },
+    {
       "id": "number_theory.b2",
       "title": "Number Theory · Stage 3",
       "domain": "number_theory",
@@ -4911,6 +6177,217 @@
         "numa.stochastic.gibbs"
       ],
       "concept_count": 1
+    },
+    {
+      "id": "operations_research.b5",
+      "title": "Operations Research · Stage 6",
+      "domain": "operations_research",
+      "band": 5,
+      "depth_min": 17,
+      "depth_max": 17,
+      "subdomains": [
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.rel.renewal_reward"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "operations_research.b6",
+      "title": "Operations Research · Stage 7",
+      "domain": "operations_research",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 20,
+      "subdomains": [
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.q.burke_tandem",
+        "or.q.kendall_little",
+        "or.q.mg1_pk",
+        "or.q.mm1",
+        "or.q.mmc",
+        "or.rel.block_maintenance",
+        "or.rel.coherent_systems",
+        "or.rel.k_out_of_n"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "operations_research.b7",
+      "title": "Operations Research · Stage 8",
+      "domain": "operations_research",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.q.finite_erlang_b",
+        "or.q.jackson_open",
+        "or.q.kingman_heavy_traffic",
+        "or.q.priority_queues",
+        "or.rel.birnbaum_importance"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "operations_research.b8",
+      "title": "Operations Research · Stage 9",
+      "domain": "operations_research",
+      "band": 8,
+      "depth_min": 24,
+      "depth_max": 25,
+      "subdomains": [
+        "or.network_flows",
+        "or.queueing"
+      ],
+      "concept_ids": [
+        "or.net.cpm_scheduling",
+        "or.net.pert_uncertainty",
+        "or.q.closed_gordon_newell"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "operations_research.b9",
+      "title": "Operations Research · Stage 10",
+      "domain": "operations_research",
+      "band": 9,
+      "depth_min": 28,
+      "depth_max": 29,
+      "subdomains": [
+        "or.mdp_dp"
+      ],
+      "concept_ids": [
+        "or.mdp.discounted_mdp",
+        "or.mdp.finite_dp",
+        "or.mdp.optimal_stopping"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "operations_research.b10",
+      "title": "Operations Research · Stage 11",
+      "domain": "operations_research",
+      "band": 10,
+      "depth_min": 30,
+      "depth_max": 32,
+      "subdomains": [
+        "or.mdp_dp",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.mdp.approximate_dp",
+        "or.mdp.average_reward",
+        "or.mdp.gittins_ucb",
+        "or.mdp.multi_armed_bandits",
+        "or.mdp.policy_iteration",
+        "or.mdp.value_iteration",
+        "or.rel.des_architecture",
+        "or.rel.steady_state_sim"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "operations_research.b11",
+      "title": "Operations Research · Stage 12",
+      "domain": "operations_research",
+      "band": 11,
+      "depth_min": 34,
+      "depth_max": 35,
+      "subdomains": [
+        "or.inventory_supply"
+      ],
+      "concept_ids": [
+        "or.inv.base_stock",
+        "or.inv.eoq",
+        "or.inv.eoq_discounts",
+        "or.inv.newsvendor",
+        "or.inv.qr_safety_stock",
+        "or.inv.wagner_whitin"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "operations_research.b12",
+      "title": "Operations Research · Stage 13",
+      "domain": "operations_research",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.inv.bullwhip",
+        "or.inv.multi_echelon",
+        "or.inv.risk_pooling",
+        "or.inv.s_s_policy",
+        "or.mdp.lp_mdp",
+        "or.net.min_cost_flow",
+        "or.net.time_cost_crashing"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "operations_research.b13",
+      "title": "Operations Research · Stage 14",
+      "domain": "operations_research",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 40,
+      "subdomains": [
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.net.network_simplex",
+        "or.net.transportation_assign"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "operations_research.b14",
+      "title": "Operations Research · Stage 15",
+      "domain": "operations_research",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "or.network_flows",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.net.facility_location",
+        "or.net.tsp_vrp",
+        "or.rel.control_stratified",
+        "or.rel.crn_antithetic",
+        "or.rel.inverse_transform"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "operations_research.b15",
+      "title": "Operations Research · Stage 16",
+      "domain": "operations_research",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 47,
+      "subdomains": [
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.net.multicommodity",
+        "or.net.steiner_network_design"
+      ],
+      "concept_count": 2
     },
     {
       "id": "optimization.b11",
@@ -6303,6 +7780,148 @@
         "ra.metric.weak_convergence"
       ],
       "concept_count": 18
+    },
+    {
+      "id": "signal_control.b12",
+      "title": "Signal Control · Stage 13",
+      "domain": "signal_control",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "sigctrl.lti"
+      ],
+      "concept_ids": [
+        "sigctrl.lti.impulse_step",
+        "sigctrl.lti.signals_energy",
+        "sigctrl.lti.system_properties"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "signal_control.b13",
+      "title": "Signal Control · Stage 14",
+      "domain": "signal_control",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "sigctrl.lti"
+      ],
+      "concept_ids": [
+        "sigctrl.lti.bibo_stability",
+        "sigctrl.lti.block_interconnect",
+        "sigctrl.lti.causality",
+        "sigctrl.lti.diff_equations",
+        "sigctrl.lti.discrete_convolution"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "signal_control.b14",
+      "title": "Signal Control · Stage 15",
+      "domain": "signal_control",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.feedback_sensitivity",
+        "sigctrl.cc.routh_hurwitz",
+        "sigctrl.cc.steady_state_error",
+        "sigctrl.lti.continuous_convolution",
+        "sigctrl.lti.eigenfunctions",
+        "sigctrl.ss.controllability",
+        "sigctrl.ss.realizations",
+        "sigctrl.ss.similarity_canonical",
+        "sigctrl.tr.ctft",
+        "sigctrl.tr.laplace_roc"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "signal_control.b15",
+      "title": "Signal Control · Stage 16",
+      "domain": "signal_control",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.sf.aliasing",
+        "sigctrl.sf.nyquist_shannon",
+        "sigctrl.sf.psd_wiener_khinchin",
+        "sigctrl.sf.wiener_filter",
+        "sigctrl.sf.windowing_leakage",
+        "sigctrl.ss.kalman_decomp",
+        "sigctrl.ss.luenberger_observer",
+        "sigctrl.ss.lyapunov_control",
+        "sigctrl.ss.observability",
+        "sigctrl.ss.pole_placement",
+        "sigctrl.ss.separation_principle",
+        "sigctrl.tr.dft",
+        "sigctrl.tr.dtft",
+        "sigctrl.tr.fft",
+        "sigctrl.tr.inverse_z",
+        "sigctrl.tr.parseval_energy",
+        "sigctrl.tr.poles_zeros",
+        "sigctrl.tr.z_transform"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "signal_control.b16",
+      "title": "Signal Control · Stage 17",
+      "domain": "signal_control",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.bode_plots",
+        "sigctrl.cc.gain_phase_margins",
+        "sigctrl.cc.nyquist_stability",
+        "sigctrl.cc.root_locus",
+        "sigctrl.sf.fir_design",
+        "sigctrl.sf.iir_design",
+        "sigctrl.sf.multirate",
+        "sigctrl.sf.stft_spectrogram",
+        "sigctrl.sf.wavelets",
+        "sigctrl.ss.kalman_hinf",
+        "sigctrl.tr.allpass_minphase"
+      ],
+      "concept_count": 11
+    },
+    {
+      "id": "signal_control.b17",
+      "title": "Signal Control · Stage 18",
+      "domain": "signal_control",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 51,
+      "subdomains": [
+        "sigctrl.classical_control"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.delay_nonmin",
+        "sigctrl.cc.lead_lag",
+        "sigctrl.cc.pid_control"
+      ],
+      "concept_count": 3
     },
     {
       "id": "statistics.b0",

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Stable age distribution and net reproductive rate: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Stable age distribution and net reproductive rate",
+      "Identify the variables, constraints and hypotheses in Stable age distribution and net reproductive rate",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Stable age distribution and net reproductive rate: core result",
+    "subgoals": [
+      "Explain the central statement for Stable age distribution and net reproductive rate in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Stable age distribution and net reproductive rate: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Stable age distribution and net reproductive rate",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

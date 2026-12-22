@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Linear programming formulation of discounted MDPs: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Linear programming formulation of discounted MDPs",
+      "Identify the variables, constraints and hypotheses in Linear programming formulation of discounted MDPs",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Linear programming formulation of discounted MDPs: core result",
+    "subgoals": [
+      "Explain the central statement for Linear programming formulation of discounted MDPs in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Linear programming formulation of discounted MDPs: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Linear programming formulation of discounted MDPs",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

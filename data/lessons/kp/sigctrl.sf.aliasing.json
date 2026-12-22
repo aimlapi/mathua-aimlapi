@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Spectral aliasing and anti-aliasing filters: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Spectral aliasing and anti-aliasing filters",
+      "Identify the variables, constraints and hypotheses in Spectral aliasing and anti-aliasing filters",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Spectral aliasing and anti-aliasing filters: core result",
+    "subgoals": [
+      "Explain the central statement for Spectral aliasing and anti-aliasing filters in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Spectral aliasing and anti-aliasing filters: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Spectral aliasing and anti-aliasing filters",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

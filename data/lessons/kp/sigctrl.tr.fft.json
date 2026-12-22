@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Cooley-Tukey fast Fourier transform complexity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Cooley-Tukey fast Fourier transform complexity",
+      "Identify the variables, constraints and hypotheses in Cooley-Tukey fast Fourier transform complexity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Cooley-Tukey fast Fourier transform complexity: core result",
+    "subgoals": [
+      "Explain the central statement for Cooley-Tukey fast Fourier transform complexity in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Cooley-Tukey fast Fourier transform complexity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Cooley-Tukey fast Fourier transform complexity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

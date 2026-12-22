@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Poles, zeros and geometric frequency response: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Poles, zeros and geometric frequency response",
+      "Identify the variables, constraints and hypotheses in Poles, zeros and geometric frequency response",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Poles, zeros and geometric frequency response: core result",
+    "subgoals": [
+      "Explain the central statement for Poles, zeros and geometric frequency response in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Poles, zeros and geometric frequency response: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Poles, zeros and geometric frequency response",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

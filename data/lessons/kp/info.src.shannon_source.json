@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Shannon's noiseless source coding theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Shannon's noiseless source coding theorem",
+      "Identify the variables, constraints and hypotheses in Shannon's noiseless source coding theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Shannon's noiseless source coding theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Shannon's noiseless source coding theorem in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Shannon's noiseless source coding theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Shannon's noiseless source coding theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

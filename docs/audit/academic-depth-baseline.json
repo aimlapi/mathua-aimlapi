@@ -14,6 +14,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "actuarial_math",
+      "generator": "actuarialmath",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 513,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 171,
       "domain": "algebra",
       "generator": "algebra",
@@ -131,15 +144,28 @@
       "weak_example": 0
     },
     {
-      "concepts": 15,
-      "domain": "data_structures_algorithms",
-      "generator": "dsa",
-      "kps": 45,
-      "kps_aligned": 15,
-      "median_words": 734,
+      "concepts": 50,
+      "domain": "continuum_fluid_mechanics",
+      "generator": "continuumfluids",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 511,
       "proof_gap": 0,
       "verdicts": {
-        "strong": 15
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
+      "concepts": 120,
+      "domain": "data_structures_algorithms",
+      "generator": "dsa",
+      "kps": 360,
+      "kps_aligned": 120,
+      "median_words": 517,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 120
       },
       "weak_example": 0
     },
@@ -196,6 +222,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "financial_math",
+      "generator": "financialmath",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "fractions",
       "generator": "fractions",
@@ -215,6 +254,19 @@
       "kps": 150,
       "kps_aligned": 50,
       "median_words": 487,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
+      "concepts": 50,
+      "domain": "game_theory",
+      "generator": "gametheory",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 506,
       "proof_gap": 0,
       "verdicts": {
         "strong": 50
@@ -244,6 +296,19 @@
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
+      },
+      "weak_example": 0
+    },
+    {
+      "concepts": 50,
+      "domain": "information_theory",
+      "generator": "informationtheory",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 511,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
       },
       "weak_example": 0
     },
@@ -287,6 +352,32 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "math_biology",
+      "generator": "mathbiology",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
+      "concepts": 50,
+      "domain": "mathematical_physics",
+      "generator": "mathematicalphysics",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 521,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 121,
       "domain": "number_theory",
       "generator": "numtheory",
@@ -309,6 +400,19 @@
       "proof_gap": 0,
       "verdicts": {
         "strong": 120
+      },
+      "weak_example": 0
+    },
+    {
+      "concepts": 50,
+      "domain": "operations_research",
+      "generator": "operationsresearch",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
       },
       "weak_example": 0
     },
@@ -391,6 +495,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "signal_control",
+      "generator": "signalcontrol",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 509,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "statistics",
       "generator": "statistics",
@@ -444,52 +561,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3480,
-    "domains": 34,
-    "knowledge_points": 10440,
-    "lessons_mapped": 3480
+    "concepts": 4035,
+    "domains": 43,
+    "knowledge_points": 12105,
+    "lessons_mapped": 4035
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "counterexamples": {
-      "adequate": 612,
-      "not_applicable": 2868
+      "adequate": 662,
+      "not_applicable": 3373
     },
     "definition": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "derivations": {
-      "adequate": 2508,
-      "not_applicable": 972
+      "adequate": 3013,
+      "not_applicable": 1022
     },
     "intuition": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "misconceptions": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "notation": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "practice": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "prerequisites": {
-      "adequate": 3480
+      "adequate": 4035
     },
     "proofs": {
-      "adequate": 612,
-      "not_applicable": 2868
+      "adequate": 662,
+      "not_applicable": 3373
     },
     "theorems": {
-      "adequate": 612,
-      "not_applicable": 2868
+      "adequate": 662,
+      "not_applicable": 3373
     },
     "worked_examples": {
-      "adequate": 3480
+      "adequate": 4035
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -505,7 +622,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3480
+    "strong": 4035
   },
   "weak_examples": []
 }

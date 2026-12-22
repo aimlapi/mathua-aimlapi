@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Life tables and radix survivorship counts: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Life tables and radix survivorship counts",
+      "Identify the variables, constraints and hypotheses in Life tables and radix survivorship counts",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Life tables and radix survivorship counts: core result",
+    "subgoals": [
+      "Explain the central statement for Life tables and radix survivorship counts in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Life tables and radix survivorship counts: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Life tables and radix survivorship counts",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

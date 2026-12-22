@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "d-ary heaps and meldable leftist heaps: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for d-ary heaps and meldable leftist heaps",
+      "Identify the variables, constraints and hypotheses in d-ary heaps and meldable leftist heaps",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "d-ary heaps and meldable leftist heaps: core result",
+    "subgoals": [
+      "Explain the central statement for d-ary heaps and meldable leftist heaps in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "d-ary heaps and meldable leftist heaps: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for d-ary heaps and meldable leftist heaps",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

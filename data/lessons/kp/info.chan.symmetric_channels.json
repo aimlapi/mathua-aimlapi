@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Weakly symmetric channels and uniform capacity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Weakly symmetric channels and uniform capacity",
+      "Identify the variables, constraints and hypotheses in Weakly symmetric channels and uniform capacity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Weakly symmetric channels and uniform capacity: core result",
+    "subgoals": [
+      "Explain the central statement for Weakly symmetric channels and uniform capacity in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Weakly symmetric channels and uniform capacity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Weakly symmetric channels and uniform capacity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

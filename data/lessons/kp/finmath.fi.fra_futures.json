@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Forward rate agreements and Eurodollar conventions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Forward rate agreements and Eurodollar conventions",
+      "Identify the variables, constraints and hypotheses in Forward rate agreements and Eurodollar conventions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Forward rate agreements and Eurodollar conventions: core result",
+    "subgoals": [
+      "Explain the central statement for Forward rate agreements and Eurodollar conventions in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Forward rate agreements and Eurodollar conventions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Forward rate agreements and Eurodollar conventions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

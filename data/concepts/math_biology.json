@@ -1,0 +1,905 @@
+[
+  {
+    "id": "bio.pop.malthusian",
+    "label": "Exponential population growth and doubling time",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "ode.first_order.separable"
+    ],
+    "key_prerequisites": [
+      "ode.first_order.separable"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.logistic",
+    "label": "Logistic growth and carrying capacity",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.malthusian",
+      "ode.first_order.logistic"
+    ],
+    "key_prerequisites": [
+      "bio.pop.malthusian",
+      "ode.first_order.logistic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.allee_effect",
+    "label": "Allee effect and extinction thresholds",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.harvesting_bifurc",
+    "label": "Harvesting, maximum sustainable yield and saddle-node tipping",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic",
+      "ode.nonlinear.bifurcation"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic",
+      "ode.nonlinear.bifurcation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.spruce_budworm",
+    "label": "Hysteresis and multistable ecological outbreaks",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.harvesting_bifurc"
+    ],
+    "key_prerequisites": [
+      "bio.pop.harvesting_bifurc"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.discrete_maps",
+    "label": "Discrete-time Ricker and Beverton-Holt models",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic",
+      "discrete.sequences.recurrence"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic",
+      "discrete.sequences.recurrence"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.logistic_chaos",
+    "label": "Period doubling and chaos in the discrete logistic map",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.discrete_maps"
+    ],
+    "key_prerequisites": [
+      "bio.pop.discrete_maps"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.cobweb_stability",
+    "label": "Cobweb diagrams and multiplier stability for maps",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.discrete_maps"
+    ],
+    "key_prerequisites": [
+      "bio.pop.discrete_maps"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.leslie_matrices",
+    "label": "Age-structured Leslie matrix dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "linalg.eigen.concept",
+      "bio.pop.malthusian"
+    ],
+    "key_prerequisites": [
+      "linalg.eigen.concept",
+      "bio.pop.malthusian"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.pop.perron_frobenius_bio",
+    "label": "Stable age distribution and net reproductive rate",
+    "domain": "math_biology",
+    "subdomain": "bio.populations",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.leslie_matrices"
+    ],
+    "key_prerequisites": [
+      "bio.pop.leslie_matrices"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.lv_predator_prey",
+    "label": "Lotka-Volterra predator-prey oscillations",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.malthusian",
+      "ode.systems.predator_prey"
+    ],
+    "key_prerequisites": [
+      "bio.pop.malthusian",
+      "ode.systems.predator_prey"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.lv_competition",
+    "label": "Lotka-Volterra competition and competitive exclusion",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic",
+      "ode.dynamical.nullcline"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic",
+      "ode.dynamical.nullcline"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.holling_responses",
+    "label": "Holling Type I, II and III functional responses",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.lv_predator_prey"
+    ],
+    "key_prerequisites": [
+      "bio.int.lv_predator_prey"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.rosenzweig_macarthur",
+    "label": "Rosenzweig-MacArthur limit cycles and enrichment paradox",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.holling_responses",
+      "ode.dynamical.limit_cycle",
+      "ode.nonlinear.hopf"
+    ],
+    "key_prerequisites": [
+      "bio.int.holling_responses",
+      "ode.dynamical.limit_cycle"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.mutualism",
+    "label": "Obligate and facultative mutualism dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.lv_competition"
+    ],
+    "key_prerequisites": [
+      "bio.int.lv_competition"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.chemostat",
+    "label": "Chemostat microbial growth and Monod kinetics",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.holling_responses"
+    ],
+    "key_prerequisites": [
+      "bio.int.holling_responses"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.levins_metapop",
+    "label": "Levins metapopulation patch dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.habitat_destruction",
+    "label": "Habitat loss and extinction debt in metapopulations",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.levins_metapop"
+    ],
+    "key_prerequisites": [
+      "bio.int.levins_metapop"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.community_matrix",
+    "label": "Community Jacobian matrix and local ecological stability",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.lv_competition",
+      "ode.stability"
+    ],
+    "key_prerequisites": [
+      "bio.int.lv_competition",
+      "ode.stability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.int.may_complexity",
+    "label": "Food-web complexity and May's stability bound",
+    "domain": "math_biology",
+    "subdomain": "bio.interacting",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.community_matrix"
+    ],
+    "key_prerequisites": [
+      "bio.int.community_matrix"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.sir_model",
+    "label": "Kermack-McKendrick SIR epidemic model",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.int.lv_predator_prey",
+      "ode.adv.systems"
+    ],
+    "key_prerequisites": [
+      "bio.int.lv_predator_prey",
+      "ode.adv.systems"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.r0_threshold",
+    "label": "Basic reproduction number and epidemic threshold",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.sir_model"
+    ],
+    "key_prerequisites": [
+      "bio.epi.sir_model"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.final_size",
+    "label": "Epidemic peak and final-size relation",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.r0_threshold"
+    ],
+    "key_prerequisites": [
+      "bio.epi.r0_threshold"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.herd_immunity",
+    "label": "Herd immunity and critical vaccination threshold",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.r0_threshold"
+    ],
+    "key_prerequisites": [
+      "bio.epi.r0_threshold"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.sis_endemic",
+    "label": "SIS dynamics and endemic equilibria",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.r0_threshold",
+      "bio.pop.logistic"
+    ],
+    "key_prerequisites": [
+      "bio.epi.r0_threshold",
+      "bio.pop.logistic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.seir_latency",
+    "label": "SEIR latency and serial-interval dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.sir_model"
+    ],
+    "key_prerequisites": [
+      "bio.epi.sir_model"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.vital_dynamics",
+    "label": "SIR with births, deaths and damped endemic cycles",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.sir_model",
+      "ode.systems.linear_phase"
+    ],
+    "key_prerequisites": [
+      "bio.epi.sir_model",
+      "ode.systems.linear_phase"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.next_generation",
+    "label": "Structured populations and the next-generation matrix",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.seir_latency",
+      "bio.pop.perron_frobenius_bio"
+    ],
+    "key_prerequisites": [
+      "bio.epi.seir_latency",
+      "bio.pop.perron_frobenius_bio"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.vector_borne",
+    "label": "Ross-Macdonald vector-borne disease dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.next_generation"
+    ],
+    "key_prerequisites": [
+      "bio.epi.next_generation"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.epi.stochastic_outbreaks",
+    "label": "Branching-process outbreaks and extinction probability",
+    "domain": "math_biology",
+    "subdomain": "bio.epidemiology",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.epi.r0_threshold",
+      "prob.process.branching"
+    ],
+    "key_prerequisites": [
+      "bio.epi.r0_threshold",
+      "prob.process.branching"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.mass_action",
+    "label": "Law of mass action in biochemical reaction networks",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "ode.adv.systems",
+      "linalg.matrix.mult"
+    ],
+    "key_prerequisites": [
+      "ode.adv.systems",
+      "linalg.matrix.mult"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.michaelis_menten",
+    "label": "Michaelis-Menten enzyme kinetics and QSSA",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.mass_action",
+      "ode.asymptotic.singular"
+    ],
+    "key_prerequisites": [
+      "bio.bn.mass_action",
+      "ode.asymptotic.singular"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.enzyme_inhibition",
+    "label": "Competitive and noncompetitive enzyme inhibition",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.michaelis_menten"
+    ],
+    "key_prerequisites": [
+      "bio.bn.michaelis_menten"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.hill_cooperativity",
+    "label": "Cooperative binding and the Hill function",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.michaelis_menten"
+    ],
+    "key_prerequisites": [
+      "bio.bn.michaelis_menten"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.gene_toggle",
+    "label": "Genetic toggle switch and transcriptional bistability",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.hill_cooperativity",
+      "ode.dynamical.nullcline"
+    ],
+    "key_prerequisites": [
+      "bio.bn.hill_cooperativity",
+      "ode.dynamical.nullcline"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.repressilator",
+    "label": "Feedback delays and the genetic repressilator",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.gene_toggle",
+      "ode.nonlinear.hopf"
+    ],
+    "key_prerequisites": [
+      "bio.bn.gene_toggle",
+      "ode.nonlinear.hopf"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.nernst_goldman",
+    "label": "Membrane potential, Nernst and Goldman equations",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "thermo.pot.chemical_potential",
+      "em.estat.electric_potential"
+    ],
+    "key_prerequisites": [
+      "thermo.pot.chemical_potential",
+      "em.estat.electric_potential"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.hodgkin_huxley",
+    "label": "Hodgkin-Huxley conductance model of action potentials",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.nernst_goldman",
+      "em.diel.rc_transients"
+    ],
+    "key_prerequisites": [
+      "bio.bn.nernst_goldman",
+      "em.diel.rc_transients"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.fitzhugh_nagumo",
+    "label": "FitzHugh-Nagumo phase-plane excitability",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.hodgkin_huxley",
+      "ode.dynamical.limit_cycle"
+    ],
+    "key_prerequisites": [
+      "bio.bn.hodgkin_huxley",
+      "ode.dynamical.limit_cycle"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.bn.integrate_fire",
+    "label": "Leaky integrate-and-fire neurons and firing rate",
+    "domain": "math_biology",
+    "subdomain": "bio.biochem_neuro",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.bn.fitzhugh_nagumo"
+    ],
+    "key_prerequisites": [
+      "bio.bn.fitzhugh_nagumo"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.fisher_kpp",
+    "label": "Fisher-KPP reaction-diffusion traveling waves",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.pop.logistic",
+      "ode.pde.heat"
+    ],
+    "key_prerequisites": [
+      "bio.pop.logistic",
+      "ode.pde.heat"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.chemotaxis",
+    "label": "Keller-Segel chemotaxis and cellular aggregation",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.fisher_kpp",
+      "calc.vec.divergence"
+    ],
+    "key_prerequisites": [
+      "bio.se.fisher_kpp",
+      "calc.vec.divergence"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.turing_instability",
+    "label": "Two-species reaction-diffusion and Turing patterns",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.fisher_kpp",
+      "bio.int.community_matrix"
+    ],
+    "key_prerequisites": [
+      "bio.se.fisher_kpp",
+      "bio.int.community_matrix"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.hardy_weinberg",
+    "label": "Hardy-Weinberg diploid genotype equilibrium",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "stat.prob.compound"
+    ],
+    "key_prerequisites": [
+      "stat.prob.compound"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.natural_selection",
+    "label": "Haploid and diploid selection dynamics",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.hardy_weinberg"
+    ],
+    "key_prerequisites": [
+      "bio.se.hardy_weinberg"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.mutation_selection",
+    "label": "Mutation-selection balance and quasispecies error threshold",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.natural_selection"
+    ],
+    "key_prerequisites": [
+      "bio.se.natural_selection"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.wright_fisher",
+    "label": "Wright-Fisher genetic drift and fixation probability",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.hardy_weinberg",
+      "prob.process.markov_chain"
+    ],
+    "key_prerequisites": [
+      "bio.se.hardy_weinberg",
+      "prob.process.markov_chain"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.coalescent",
+    "label": "Kingman coalescent and expected time to common ancestor",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.wright_fisher"
+    ],
+    "key_prerequisites": [
+      "bio.se.wright_fisher"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.replicator_dynamics",
+    "label": "Replicator equation for evolutionary games",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "games.nf.mixed_strategies",
+      "bio.se.natural_selection"
+    ],
+    "key_prerequisites": [
+      "games.nf.mixed_strategies",
+      "bio.se.natural_selection"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "bio.se.ess",
+    "label": "Evolutionarily stable strategies",
+    "domain": "math_biology",
+    "subdomain": "bio.spatial_evolution",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "bio.se.replicator_dynamics",
+      "games.nf.pure_nash"
+    ],
+    "key_prerequisites": [
+      "bio.se.replicator_dynamics",
+      "games.nf.pure_nash"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  }
+]

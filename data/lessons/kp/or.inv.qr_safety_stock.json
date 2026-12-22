@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Continuous-review (Q, R) policies and safety stock: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Continuous-review (Q, R) policies and safety stock",
+      "Identify the variables, constraints and hypotheses in Continuous-review (Q, R) policies and safety stock",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Continuous-review (Q, R) policies and safety stock: core result",
+    "subgoals": [
+      "Explain the central statement for Continuous-review (Q, R) policies and safety stock in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Continuous-review (Q, R) policies and safety stock: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Continuous-review (Q, R) policies and safety stock",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

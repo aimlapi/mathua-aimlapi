@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "System type and steady-state tracking errors: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for System type and steady-state tracking errors",
+      "Identify the variables, constraints and hypotheses in System type and steady-state tracking errors",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "System type and steady-state tracking errors: core result",
+    "subgoals": [
+      "Explain the central statement for System type and steady-state tracking errors in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "System type and steady-state tracking errors: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for System type and steady-state tracking errors",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

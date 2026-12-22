@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Production lot size and quantity discounts: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Production lot size and quantity discounts",
+      "Identify the variables, constraints and hypotheses in Production lot size and quantity discounts",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Production lot size and quantity discounts: core result",
+    "subgoals": [
+      "Explain the central statement for Production lot size and quantity discounts in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Production lot size and quantity discounts: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Production lot size and quantity discounts",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

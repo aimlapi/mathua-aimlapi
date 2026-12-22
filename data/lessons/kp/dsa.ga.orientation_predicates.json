@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Cross-product orientation and segment intersection: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Cross-product orientation and segment intersection",
+      "Identify the variables, constraints and hypotheses in Cross-product orientation and segment intersection",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Cross-product orientation and segment intersection: core result",
+    "subgoals": [
+      "Explain the central statement for Cross-product orientation and segment intersection in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Cross-product orientation and segment intersection: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Cross-product orientation and segment intersection",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

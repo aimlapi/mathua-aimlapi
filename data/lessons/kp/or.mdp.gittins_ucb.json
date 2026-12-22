@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Gittins index and upper confidence bound algorithms: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Gittins index and upper confidence bound algorithms",
+      "Identify the variables, constraints and hypotheses in Gittins index and upper confidence bound algorithms",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Gittins index and upper confidence bound algorithms: core result",
+    "subgoals": [
+      "Explain the central statement for Gittins index and upper confidence bound algorithms in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Gittins index and upper confidence bound algorithms: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Gittins index and upper confidence bound algorithms",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

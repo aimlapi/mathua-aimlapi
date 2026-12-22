@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Gain margin, phase margin and robustness: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Gain margin, phase margin and robustness",
+      "Identify the variables, constraints and hypotheses in Gain margin, phase margin and robustness",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Gain margin, phase margin and robustness: core result",
+    "subgoals": [
+      "Explain the central statement for Gain margin, phase margin and robustness in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Gain margin, phase margin and robustness: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Gain margin, phase margin and robustness",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

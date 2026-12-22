@@ -24467,5 +24467,3640 @@
       "qm.spin.stern_gerlach",
       "qm.spin.addition_angmom"
     ]
+  },
+  {
+    "id": "games.nf.strategic_form",
+    "encompasses": [
+      "optim.zero_sum_game",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "games.nf.strict_dominance",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.nf.weak_dominance",
+    "encompasses": [
+      "games.nf.strict_dominance"
+    ]
+  },
+  {
+    "id": "games.nf.best_response",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.nf.pure_nash",
+    "encompasses": [
+      "games.nf.best_response"
+    ]
+  },
+  {
+    "id": "games.nf.mixed_strategies",
+    "encompasses": [
+      "games.nf.pure_nash",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "games.nf.indifference_support",
+    "encompasses": [
+      "games.nf.mixed_strategies"
+    ]
+  },
+  {
+    "id": "games.nf.nash_existence",
+    "encompasses": [
+      "games.nf.indifference_support"
+    ]
+  },
+  {
+    "id": "games.nf.correlated_equilibrium",
+    "encompasses": [
+      "games.nf.nash_existence",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "games.nf.potential_congestion",
+    "encompasses": [
+      "games.nf.pure_nash"
+    ]
+  },
+  {
+    "id": "games.ef.game_trees",
+    "encompasses": [
+      "games.nf.strategic_form",
+      "discrete.graphs.trees"
+    ]
+  },
+  {
+    "id": "games.ef.backward_induction",
+    "encompasses": [
+      "games.ef.game_trees"
+    ]
+  },
+  {
+    "id": "games.ef.subgame_perfect",
+    "encompasses": [
+      "games.ef.backward_induction",
+      "games.nf.pure_nash"
+    ]
+  },
+  {
+    "id": "games.ef.credible_threats",
+    "encompasses": [
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.ef.finitely_repeated",
+    "encompasses": [
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.ef.infinitely_repeated",
+    "encompasses": [
+      "games.ef.finitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.grim_trigger",
+    "encompasses": [
+      "games.ef.infinitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.folk_theorem",
+    "encompasses": [
+      "games.ef.grim_trigger"
+    ]
+  },
+  {
+    "id": "games.ef.rubinstein_bargaining",
+    "encompasses": [
+      "games.ef.infinitely_repeated"
+    ]
+  },
+  {
+    "id": "games.ef.behavioral_kuhn",
+    "encompasses": [
+      "games.ef.game_trees",
+      "games.nf.mixed_strategies"
+    ]
+  },
+  {
+    "id": "games.inc.bayesian_games",
+    "encompasses": [
+      "games.nf.mixed_strategies",
+      "prob.bayes.prior"
+    ]
+  },
+  {
+    "id": "games.inc.bayes_nash",
+    "encompasses": [
+      "games.inc.bayesian_games"
+    ]
+  },
+  {
+    "id": "games.inc.signaling_games",
+    "encompasses": [
+      "games.inc.bayes_nash",
+      "games.ef.game_trees"
+    ]
+  },
+  {
+    "id": "games.inc.perfect_bayesian",
+    "encompasses": [
+      "games.inc.signaling_games",
+      "games.ef.subgame_perfect"
+    ]
+  },
+  {
+    "id": "games.inc.separating_pooling",
+    "encompasses": [
+      "games.inc.perfect_bayesian"
+    ]
+  },
+  {
+    "id": "games.inc.cheap_talk",
+    "encompasses": [
+      "games.inc.perfect_bayesian"
+    ]
+  },
+  {
+    "id": "games.inc.screening_selection",
+    "encompasses": [
+      "games.inc.bayes_nash"
+    ]
+  },
+  {
+    "id": "games.inc.moral_hazard",
+    "encompasses": [
+      "games.inc.screening_selection"
+    ]
+  },
+  {
+    "id": "games.inc.global_games",
+    "encompasses": [
+      "games.inc.bayes_nash"
+    ]
+  },
+  {
+    "id": "games.inc.reputation_incomplete",
+    "encompasses": [
+      "games.inc.perfect_bayesian",
+      "games.ef.finitely_repeated"
+    ]
+  },
+  {
+    "id": "games.coop.tu_games",
+    "encompasses": [
+      "games.nf.strategic_form",
+      "discrete.sets.powerset"
+    ]
+  },
+  {
+    "id": "games.coop.core_imputations",
+    "encompasses": [
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.coop.bondareva_shapley",
+    "encompasses": [
+      "games.coop.core_imputations",
+      "optim.strong_duality"
+    ]
+  },
+  {
+    "id": "games.coop.shapley_value",
+    "encompasses": [
+      "games.coop.tu_games",
+      "discrete.combinatorics.factorial"
+    ]
+  },
+  {
+    "id": "games.coop.banzhaf_index",
+    "encompasses": [
+      "games.coop.shapley_value"
+    ]
+  },
+  {
+    "id": "games.coop.nucleolus",
+    "encompasses": [
+      "games.coop.core_imputations"
+    ]
+  },
+  {
+    "id": "games.coop.convex_games",
+    "encompasses": [
+      "games.coop.shapley_value",
+      "games.coop.core_imputations"
+    ]
+  },
+  {
+    "id": "games.coop.stable_matching",
+    "encompasses": [
+      "games.coop.core_imputations",
+      "graph.stable_matching"
+    ]
+  },
+  {
+    "id": "games.coop.top_trading_cycles",
+    "encompasses": [
+      "games.coop.stable_matching"
+    ]
+  },
+  {
+    "id": "games.coop.coalition_formation",
+    "encompasses": [
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.mech.social_choice",
+    "encompasses": [
+      "games.nf.strategic_form"
+    ]
+  },
+  {
+    "id": "games.mech.arrow_impossibility",
+    "encompasses": [
+      "games.mech.social_choice"
+    ]
+  },
+  {
+    "id": "games.mech.gibbard_satterthwaite",
+    "encompasses": [
+      "games.mech.arrow_impossibility"
+    ]
+  },
+  {
+    "id": "games.mech.revelation_principle",
+    "encompasses": [
+      "games.inc.bayes_nash",
+      "games.mech.gibbard_satterthwaite"
+    ]
+  },
+  {
+    "id": "games.mech.vickrey_second_price",
+    "encompasses": [
+      "games.mech.revelation_principle"
+    ]
+  },
+  {
+    "id": "games.mech.first_price_dutch",
+    "encompasses": [
+      "games.mech.vickrey_second_price"
+    ]
+  },
+  {
+    "id": "games.mech.revenue_equivalence",
+    "encompasses": [
+      "games.mech.first_price_dutch"
+    ]
+  },
+  {
+    "id": "games.mech.myerson_optimal",
+    "encompasses": [
+      "games.mech.revenue_equivalence"
+    ]
+  },
+  {
+    "id": "games.mech.vcg_mechanisms",
+    "encompasses": [
+      "games.mech.vickrey_second_price",
+      "games.coop.tu_games"
+    ]
+  },
+  {
+    "id": "games.mech.budget_balance_ms",
+    "encompasses": [
+      "games.mech.myerson_optimal",
+      "games.mech.vcg_mechanisms"
+    ]
+  },
+  {
+    "id": "info.meas.joint_conditional",
+    "encompasses": [
+      "prob.info.entropy",
+      "discrete.coding.entropy"
+    ]
+  },
+  {
+    "id": "info.meas.chain_rules",
+    "encompasses": [
+      "info.meas.joint_conditional"
+    ]
+  },
+  {
+    "id": "info.meas.mutual_information",
+    "encompasses": [
+      "info.meas.joint_conditional"
+    ]
+  },
+  {
+    "id": "info.meas.conditional_mi",
+    "encompasses": [
+      "info.meas.mutual_information",
+      "info.meas.chain_rules"
+    ]
+  },
+  {
+    "id": "info.meas.kl_gibbs",
+    "encompasses": [
+      "prob.info.kl",
+      "info.meas.mutual_information"
+    ]
+  },
+  {
+    "id": "info.meas.jensen_logsum",
+    "encompasses": [
+      "info.meas.kl_gibbs",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "info.meas.conditioning_reduces",
+    "encompasses": [
+      "info.meas.jensen_logsum"
+    ]
+  },
+  {
+    "id": "info.meas.data_processing",
+    "encompasses": [
+      "info.meas.conditional_mi",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "info.meas.fano_inequality",
+    "encompasses": [
+      "info.meas.data_processing"
+    ]
+  },
+  {
+    "id": "info.meas.entropy_rate",
+    "encompasses": [
+      "info.meas.chain_rules",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "info.src.aep",
+    "encompasses": [
+      "info.meas.entropy_rate",
+      "prob.conv.in_probability"
+    ]
+  },
+  {
+    "id": "info.src.typical_sets",
+    "encompasses": [
+      "info.src.aep"
+    ]
+  },
+  {
+    "id": "info.src.prefix_codes",
+    "encompasses": [
+      "info.src.typical_sets",
+      "discrete.graphs.trees"
+    ]
+  },
+  {
+    "id": "info.src.kraft_mcmillan",
+    "encompasses": [
+      "info.src.prefix_codes"
+    ]
+  },
+  {
+    "id": "info.src.shannon_source",
+    "encompasses": [
+      "info.src.kraft_mcmillan",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.src.huffman_optimality",
+    "encompasses": [
+      "info.src.shannon_source",
+      "discrete.alg.huffman"
+    ]
+  },
+  {
+    "id": "info.src.shannon_fano_elias",
+    "encompasses": [
+      "info.src.shannon_source"
+    ]
+  },
+  {
+    "id": "info.src.lempel_ziv",
+    "encompasses": [
+      "info.src.shannon_fano_elias",
+      "info.meas.entropy_rate"
+    ]
+  },
+  {
+    "id": "info.src.universal_redundancy",
+    "encompasses": [
+      "info.src.lempel_ziv",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.src.shannon_source_markov",
+    "encompasses": [
+      "info.src.shannon_source",
+      "prob.process.transition_matrix"
+    ]
+  },
+  {
+    "id": "info.chan.dmc",
+    "encompasses": [
+      "info.meas.mutual_information",
+      "prob.process.transition_matrix"
+    ]
+  },
+  {
+    "id": "info.chan.bsc_bec",
+    "encompasses": [
+      "info.chan.dmc"
+    ]
+  },
+  {
+    "id": "info.chan.capacity_def",
+    "encompasses": [
+      "info.chan.bsc_bec",
+      "optim.convex_set"
+    ]
+  },
+  {
+    "id": "info.chan.symmetric_channels",
+    "encompasses": [
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.chan.joint_typicality",
+    "encompasses": [
+      "info.src.typical_sets",
+      "info.chan.dmc"
+    ]
+  },
+  {
+    "id": "info.chan.coding_achievability",
+    "encompasses": [
+      "info.chan.joint_typicality"
+    ]
+  },
+  {
+    "id": "info.chan.coding_converse",
+    "encompasses": [
+      "info.chan.coding_achievability",
+      "info.meas.fano_inequality"
+    ]
+  },
+  {
+    "id": "info.chan.feedback_capacity",
+    "encompasses": [
+      "info.chan.coding_converse"
+    ]
+  },
+  {
+    "id": "info.chan.source_channel_sep",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.chan.coding_converse"
+    ]
+  },
+  {
+    "id": "info.chan.error_exponents",
+    "encompasses": [
+      "info.chan.coding_achievability"
+    ]
+  },
+  {
+    "id": "info.cont.differential_entropy",
+    "encompasses": [
+      "info.meas.joint_conditional",
+      "calc.integral.improper"
+    ]
+  },
+  {
+    "id": "info.cont.gaussian_max_ent",
+    "encompasses": [
+      "info.cont.differential_entropy",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "info.cont.quantization_ent",
+    "encompasses": [
+      "info.cont.differential_entropy"
+    ]
+  },
+  {
+    "id": "info.cont.awgn_channel",
+    "encompasses": [
+      "info.cont.gaussian_max_ent",
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.cont.shannon_hartley",
+    "encompasses": [
+      "info.cont.awgn_channel",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "info.cont.power_bandwidth",
+    "encompasses": [
+      "info.cont.shannon_hartley"
+    ]
+  },
+  {
+    "id": "info.cont.parallel_gaussian",
+    "encompasses": [
+      "info.cont.awgn_channel",
+      "optim.equality_lagrange"
+    ]
+  },
+  {
+    "id": "info.cont.colored_gaussian",
+    "encompasses": [
+      "info.cont.parallel_gaussian"
+    ]
+  },
+  {
+    "id": "info.cont.mimo_capacity",
+    "encompasses": [
+      "info.cont.parallel_gaussian",
+      "linalg.decomp.svd"
+    ]
+  },
+  {
+    "id": "info.cont.epi",
+    "encompasses": [
+      "info.cont.gaussian_max_ent"
+    ]
+  },
+  {
+    "id": "info.adv.rate_distortion",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.chan.capacity_def"
+    ]
+  },
+  {
+    "id": "info.adv.rd_binary_gaussian",
+    "encompasses": [
+      "info.adv.rate_distortion",
+      "info.cont.gaussian_max_ent"
+    ]
+  },
+  {
+    "id": "info.adv.blahut_arimoto",
+    "encompasses": [
+      "info.adv.rate_distortion",
+      "optim.alternating_direction"
+    ]
+  },
+  {
+    "id": "info.adv.fisher_debruijn",
+    "encompasses": [
+      "info.cont.epi",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "info.adv.max_entropy_dist",
+    "encompasses": [
+      "info.meas.kl_gibbs",
+      "optim.equality_lagrange"
+    ]
+  },
+  {
+    "id": "info.adv.method_of_types",
+    "encompasses": [
+      "info.src.typical_sets",
+      "discrete.combinatorics.combinations"
+    ]
+  },
+  {
+    "id": "info.adv.sanov_theorem",
+    "encompasses": [
+      "info.adv.method_of_types"
+    ]
+  },
+  {
+    "id": "info.adv.mac_capacity",
+    "encompasses": [
+      "info.chan.coding_achievability"
+    ]
+  },
+  {
+    "id": "info.adv.slepian_wolf",
+    "encompasses": [
+      "info.src.shannon_source",
+      "info.adv.mac_capacity"
+    ]
+  },
+  {
+    "id": "info.adv.broadcast_degraded",
+    "encompasses": [
+      "info.adv.mac_capacity"
+    ]
+  },
+  {
+    "id": "fluids.kin.continuum_hypothesis",
+    "encompasses": [
+      "thermo.kin.mean_free_path",
+      "mech.kin.dimensional_analysis"
+    ]
+  },
+  {
+    "id": "fluids.kin.lagrangian_eulerian",
+    "encompasses": [
+      "fluids.kin.continuum_hypothesis",
+      "mech.kin.position_velocity"
+    ]
+  },
+  {
+    "id": "fluids.kin.material_derivative",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.chain_multi"
+    ]
+  },
+  {
+    "id": "fluids.kin.streamlines_pathlines",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "ode.basics.concept"
+    ]
+  },
+  {
+    "id": "fluids.kin.deformation_gradient",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.jacobian"
+    ]
+  },
+  {
+    "id": "fluids.kin.strain_tensors",
+    "encompasses": [
+      "fluids.kin.deformation_gradient",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "fluids.kin.rate_of_strain",
+    "encompasses": [
+      "fluids.kin.material_derivative",
+      "fluids.kin.strain_tensors"
+    ]
+  },
+  {
+    "id": "fluids.kin.vorticity",
+    "encompasses": [
+      "fluids.kin.rate_of_strain",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "fluids.kin.circulation",
+    "encompasses": [
+      "fluids.kin.vorticity",
+      "calc.vec.greens_theorem"
+    ]
+  },
+  {
+    "id": "fluids.kin.stream_function",
+    "encompasses": [
+      "fluids.kin.streamlines_pathlines",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "fluids.cons.reynolds_transport",
+    "encompasses": [
+      "fluids.kin.material_derivative",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "fluids.cons.mass_continuity",
+    "encompasses": [
+      "fluids.cons.reynolds_transport"
+    ]
+  },
+  {
+    "id": "fluids.cons.cauchy_stress",
+    "encompasses": [
+      "fluids.cons.reynolds_transport",
+      "mech.newt.free_body"
+    ]
+  },
+  {
+    "id": "fluids.cons.cauchy_momentum",
+    "encompasses": [
+      "fluids.cons.cauchy_stress",
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "fluids.cons.angular_symmetry",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "fluids.cons.principal_stresses",
+    "encompasses": [
+      "fluids.cons.angular_symmetry",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "fluids.cons.hydrostatics",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum"
+    ]
+  },
+  {
+    "id": "fluids.cons.energy_balance",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "fluids.cons.constitutive_objectivity",
+    "encompasses": [
+      "fluids.cons.angular_symmetry",
+      "fluids.kin.rate_of_strain"
+    ]
+  },
+  {
+    "id": "fluids.cons.surface_tension",
+    "encompasses": [
+      "fluids.cons.hydrostatics",
+      "calc.vec.curvature"
+    ]
+  },
+  {
+    "id": "fluids.elas.hookes_law",
+    "encompasses": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.kin.strain_tensors"
+    ]
+  },
+  {
+    "id": "fluids.elas.lame_moduli",
+    "encompasses": [
+      "fluids.elas.hookes_law"
+    ]
+  },
+  {
+    "id": "fluids.elas.navier_cauchy",
+    "encompasses": [
+      "fluids.elas.lame_moduli",
+      "fluids.cons.cauchy_momentum"
+    ]
+  },
+  {
+    "id": "fluids.elas.compatibility",
+    "encompasses": [
+      "fluids.kin.strain_tensors",
+      "fluids.elas.navier_cauchy"
+    ]
+  },
+  {
+    "id": "fluids.elas.airy_stress",
+    "encompasses": [
+      "fluids.elas.compatibility"
+    ]
+  },
+  {
+    "id": "fluids.elas.euler_bernoulli_beam",
+    "encompasses": [
+      "fluids.elas.lame_moduli",
+      "ode.boundary_value"
+    ]
+  },
+  {
+    "id": "fluids.elas.saint_venant_torsion",
+    "encompasses": [
+      "fluids.elas.airy_stress",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "fluids.elas.strain_energy",
+    "encompasses": [
+      "fluids.elas.hookes_law",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "fluids.elas.elastic_waves",
+    "encompasses": [
+      "fluids.elas.navier_cauchy",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "fluids.elas.buckling_euler",
+    "encompasses": [
+      "fluids.elas.euler_bernoulli_beam",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "fluids.iv.euler_equations",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "fluids.cons.mass_continuity"
+    ]
+  },
+  {
+    "id": "fluids.iv.bernoulli",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "fluids.iv.kelvin_circulation",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "fluids.kin.circulation"
+    ]
+  },
+  {
+    "id": "fluids.iv.potential_flow",
+    "encompasses": [
+      "fluids.iv.kelvin_circulation",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "fluids.iv.complex_potential",
+    "encompasses": [
+      "fluids.iv.potential_flow",
+      "complex.adv.conformal"
+    ]
+  },
+  {
+    "id": "fluids.iv.kutta_joukowski",
+    "encompasses": [
+      "fluids.iv.complex_potential",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "fluids.iv.navier_stokes",
+    "encompasses": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.iv.euler_equations"
+    ]
+  },
+  {
+    "id": "fluids.iv.couette_poiseuille",
+    "encompasses": [
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.iv.vorticity_transport",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "fluids.kin.vorticity"
+    ]
+  },
+  {
+    "id": "fluids.iv.stokes_creeping",
+    "encompasses": [
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.bt.buckingham_pi",
+    "encompasses": [
+      "mech.kin.dimensional_analysis",
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.bt.reynolds_mach_froude",
+    "encompasses": [
+      "fluids.bt.buckingham_pi"
+    ]
+  },
+  {
+    "id": "fluids.bt.prandtl_boundary_layer",
+    "encompasses": [
+      "fluids.bt.reynolds_mach_froude",
+      "ode.asymptotic.boundary_layer"
+    ]
+  },
+  {
+    "id": "fluids.bt.blasius_solution",
+    "encompasses": [
+      "fluids.bt.prandtl_boundary_layer"
+    ]
+  },
+  {
+    "id": "fluids.bt.separation_drag",
+    "encompasses": [
+      "fluids.bt.blasius_solution"
+    ]
+  },
+  {
+    "id": "fluids.bt.hydrodynamic_stability",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "ode.stability"
+    ]
+  },
+  {
+    "id": "fluids.bt.compressible_isentropic",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "fluids.bt.normal_shocks",
+    "encompasses": [
+      "fluids.bt.compressible_isentropic",
+      "thermo.ent.second_law"
+    ]
+  },
+  {
+    "id": "fluids.bt.reynolds_averaging",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "stat.adv.covariance"
+    ]
+  },
+  {
+    "id": "fluids.bt.kolmogorov_cascade",
+    "encompasses": [
+      "fluids.bt.reynolds_averaging",
+      "fluids.bt.buckingham_pi"
+    ]
+  },
+  {
+    "id": "finmath.fi.compounding",
+    "encompasses": [
+      "calc.deriv.exp_log",
+      "calc.seq.euler"
+    ]
+  },
+  {
+    "id": "finmath.fi.pv_cashflows",
+    "encompasses": [
+      "finmath.fi.compounding"
+    ]
+  },
+  {
+    "id": "finmath.fi.bond_pricing",
+    "encompasses": [
+      "finmath.fi.pv_cashflows"
+    ]
+  },
+  {
+    "id": "finmath.fi.ytm",
+    "encompasses": [
+      "finmath.fi.bond_pricing",
+      "numa.roots.newton"
+    ]
+  },
+  {
+    "id": "finmath.fi.duration",
+    "encompasses": [
+      "finmath.fi.ytm",
+      "calc.deriv.concept"
+    ]
+  },
+  {
+    "id": "finmath.fi.convexity_immunization",
+    "encompasses": [
+      "finmath.fi.duration"
+    ]
+  },
+  {
+    "id": "finmath.fi.spot_rates",
+    "encompasses": [
+      "finmath.fi.bond_pricing"
+    ]
+  },
+  {
+    "id": "finmath.fi.forward_rates",
+    "encompasses": [
+      "finmath.fi.spot_rates"
+    ]
+  },
+  {
+    "id": "finmath.fi.interest_rate_swaps",
+    "encompasses": [
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.fi.fra_futures",
+    "encompasses": [
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.port.return_risk",
+    "encompasses": [
+      "stat.adv.variance",
+      "stat.adv.covariance",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "finmath.port.mean_variance",
+    "encompasses": [
+      "finmath.port.return_risk",
+      "optim.portfolio_socp"
+    ]
+  },
+  {
+    "id": "finmath.port.efficient_frontier",
+    "encompasses": [
+      "finmath.port.mean_variance"
+    ]
+  },
+  {
+    "id": "finmath.port.capm",
+    "encompasses": [
+      "finmath.port.efficient_frontier"
+    ]
+  },
+  {
+    "id": "finmath.port.sharpe_sortino",
+    "encompasses": [
+      "finmath.port.capm"
+    ]
+  },
+  {
+    "id": "finmath.port.apt_factors",
+    "encompasses": [
+      "finmath.port.capm",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "finmath.port.utility_risk_aversion",
+    "encompasses": [
+      "prob.expect.total",
+      "calc.deriv.applications"
+    ]
+  },
+  {
+    "id": "finmath.port.certainty_equivalent",
+    "encompasses": [
+      "finmath.port.utility_risk_aversion",
+      "finmath.port.return_risk"
+    ]
+  },
+  {
+    "id": "finmath.port.kelly_criterion",
+    "encompasses": [
+      "finmath.port.utility_risk_aversion",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "finmath.port.risk_parity",
+    "encompasses": [
+      "finmath.port.return_risk"
+    ]
+  },
+  {
+    "id": "finmath.disc.forwards_futures",
+    "encompasses": [
+      "finmath.fi.compounding"
+    ]
+  },
+  {
+    "id": "finmath.disc.options_payoffs",
+    "encompasses": [
+      "finmath.disc.forwards_futures"
+    ]
+  },
+  {
+    "id": "finmath.disc.put_call_parity",
+    "encompasses": [
+      "finmath.disc.options_payoffs"
+    ]
+  },
+  {
+    "id": "finmath.disc.one_step_binomial",
+    "encompasses": [
+      "finmath.disc.options_payoffs",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "finmath.disc.risk_neutral",
+    "encompasses": [
+      "finmath.disc.one_step_binomial",
+      "prob.process.martingale"
+    ]
+  },
+  {
+    "id": "finmath.disc.multi_step_binomial",
+    "encompasses": [
+      "finmath.disc.risk_neutral"
+    ]
+  },
+  {
+    "id": "finmath.disc.ftap_first",
+    "encompasses": [
+      "finmath.disc.risk_neutral",
+      "optim.strong_duality"
+    ]
+  },
+  {
+    "id": "finmath.disc.ftap_second",
+    "encompasses": [
+      "finmath.disc.ftap_first"
+    ]
+  },
+  {
+    "id": "finmath.disc.american_options",
+    "encompasses": [
+      "finmath.disc.multi_step_binomial",
+      "prob.martingale.stopping"
+    ]
+  },
+  {
+    "id": "finmath.disc.discrete_dividends",
+    "encompasses": [
+      "finmath.disc.american_options"
+    ]
+  },
+  {
+    "id": "finmath.bs.gbm",
+    "encompasses": [
+      "prob.process.brownian",
+      "prob.stoch.ito_formula"
+    ]
+  },
+  {
+    "id": "finmath.bs.pde_derivation",
+    "encompasses": [
+      "finmath.bs.gbm",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "finmath.bs.closed_form",
+    "encompasses": [
+      "finmath.bs.pde_derivation",
+      "finmath.disc.put_call_parity"
+    ]
+  },
+  {
+    "id": "finmath.bs.girsanov_numeraire",
+    "encompasses": [
+      "finmath.bs.gbm",
+      "prob.stoch.girsanov"
+    ]
+  },
+  {
+    "id": "finmath.bs.delta_gamma",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.bs.vega_theta_rho",
+    "encompasses": [
+      "finmath.bs.delta_gamma"
+    ]
+  },
+  {
+    "id": "finmath.bs.delta_gamma_hedging",
+    "encompasses": [
+      "finmath.bs.vega_theta_rho"
+    ]
+  },
+  {
+    "id": "finmath.bs.implied_volatility",
+    "encompasses": [
+      "finmath.bs.closed_form",
+      "numa.roots.newton"
+    ]
+  },
+  {
+    "id": "finmath.bs.feynman_kac",
+    "encompasses": [
+      "finmath.bs.pde_derivation",
+      "finmath.bs.girsanov_numeraire"
+    ]
+  },
+  {
+    "id": "finmath.bs.merton_dividends",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.vasicek_cir",
+    "encompasses": [
+      "finmath.fi.spot_rates",
+      "prob.process.sde"
+    ]
+  },
+  {
+    "id": "finmath.rr.hull_white",
+    "encompasses": [
+      "finmath.rr.vasicek_cir"
+    ]
+  },
+  {
+    "id": "finmath.rr.hjm_framework",
+    "encompasses": [
+      "finmath.rr.hull_white",
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.rr.exotics_barrier",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.asian_options",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.local_vol_dupire",
+    "encompasses": [
+      "finmath.bs.implied_volatility"
+    ]
+  },
+  {
+    "id": "finmath.rr.stochastic_vol_heston",
+    "encompasses": [
+      "finmath.rr.local_vol_dupire",
+      "finmath.rr.vasicek_cir"
+    ]
+  },
+  {
+    "id": "finmath.rr.credit_merton",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.credit_intensity",
+    "encompasses": [
+      "finmath.rr.credit_merton",
+      "prob.dist.poisson_process"
+    ]
+  },
+  {
+    "id": "finmath.rr.monte_carlo_pricing",
+    "encompasses": [
+      "finmath.bs.feynman_kac",
+      "numa.stochastic.antithetic"
+    ]
+  },
+  {
+    "id": "act.surv.future_lifetime",
+    "encompasses": [
+      "prob.rel.survival",
+      "prob.cond.definition"
+    ]
+  },
+  {
+    "id": "act.surv.force_mortality",
+    "encompasses": [
+      "act.surv.future_lifetime",
+      "prob.rel.hazard"
+    ]
+  },
+  {
+    "id": "act.surv.curtate_lifetime",
+    "encompasses": [
+      "act.surv.future_lifetime"
+    ]
+  },
+  {
+    "id": "act.surv.life_tables",
+    "encompasses": [
+      "act.surv.curtate_lifetime"
+    ]
+  },
+  {
+    "id": "act.surv.fractional_udd",
+    "encompasses": [
+      "act.surv.life_tables"
+    ]
+  },
+  {
+    "id": "act.surv.constant_force",
+    "encompasses": [
+      "act.surv.fractional_udd",
+      "act.surv.force_mortality"
+    ]
+  },
+  {
+    "id": "act.surv.gompertz_makeham",
+    "encompasses": [
+      "act.surv.force_mortality"
+    ]
+  },
+  {
+    "id": "act.surv.select_ultimate",
+    "encompasses": [
+      "act.surv.life_tables"
+    ]
+  },
+  {
+    "id": "act.surv.central_death_rate",
+    "encompasses": [
+      "act.surv.life_tables",
+      "stat.data.mean"
+    ]
+  },
+  {
+    "id": "act.surv.de_moivre_weibull",
+    "encompasses": [
+      "act.surv.gompertz_makeham",
+      "prob.rel.weibull"
+    ]
+  },
+  {
+    "id": "act.lc.whole_life_ins",
+    "encompasses": [
+      "act.surv.force_mortality",
+      "finmath.fi.pv_cashflows"
+    ]
+  },
+  {
+    "id": "act.lc.term_endowment",
+    "encompasses": [
+      "act.lc.whole_life_ins"
+    ]
+  },
+  {
+    "id": "act.lc.ins_variance",
+    "encompasses": [
+      "act.lc.term_endowment",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.lc.life_annuities_due",
+    "encompasses": [
+      "act.lc.whole_life_ins"
+    ]
+  },
+  {
+    "id": "act.lc.annuity_insurance_rel",
+    "encompasses": [
+      "act.lc.life_annuities_due"
+    ]
+  },
+  {
+    "id": "act.lc.mthly_payments",
+    "encompasses": [
+      "act.lc.annuity_insurance_rel",
+      "act.surv.fractional_udd"
+    ]
+  },
+  {
+    "id": "act.lc.varying_benefits",
+    "encompasses": [
+      "act.lc.life_annuities_due"
+    ]
+  },
+  {
+    "id": "act.lc.joint_life",
+    "encompasses": [
+      "act.lc.whole_life_ins",
+      "prob.cond.multiplication"
+    ]
+  },
+  {
+    "id": "act.lc.reversionary_contingent",
+    "encompasses": [
+      "act.lc.joint_life"
+    ]
+  },
+  {
+    "id": "act.lc.multiple_decrement",
+    "encompasses": [
+      "act.surv.force_mortality",
+      "act.lc.term_endowment"
+    ]
+  },
+  {
+    "id": "act.pr.equivalence_principle",
+    "encompasses": [
+      "act.lc.annuity_insurance_rel"
+    ]
+  },
+  {
+    "id": "act.pr.loss_at_issue",
+    "encompasses": [
+      "act.pr.equivalence_principle",
+      "act.lc.ins_variance"
+    ]
+  },
+  {
+    "id": "act.pr.gross_premiums",
+    "encompasses": [
+      "act.pr.loss_at_issue"
+    ]
+  },
+  {
+    "id": "act.pr.prospective_reserves",
+    "encompasses": [
+      "act.pr.loss_at_issue"
+    ]
+  },
+  {
+    "id": "act.pr.retrospective_reserves",
+    "encompasses": [
+      "act.pr.prospective_reserves"
+    ]
+  },
+  {
+    "id": "act.pr.recursion_reserves",
+    "encompasses": [
+      "act.pr.prospective_reserves"
+    ]
+  },
+  {
+    "id": "act.pr.thiele_de",
+    "encompasses": [
+      "act.pr.recursion_reserves",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "act.pr.hattendorff",
+    "encompasses": [
+      "act.pr.recursion_reserves",
+      "stat.adv.covariance"
+    ]
+  },
+  {
+    "id": "act.pr.markov_multistate",
+    "encompasses": [
+      "act.pr.thiele_de",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "act.pr.profit_testing",
+    "encompasses": [
+      "act.pr.gross_premiums",
+      "act.pr.recursion_reserves"
+    ]
+  },
+  {
+    "id": "act.loss.frequency_severity",
+    "encompasses": [
+      "prob.dist.binomial",
+      "prob.dist.poisson_process"
+    ]
+  },
+  {
+    "id": "act.loss.individual_risk",
+    "encompasses": [
+      "act.loss.frequency_severity",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.loss.collective_risk",
+    "encompasses": [
+      "act.loss.frequency_severity",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "act.loss.compound_poisson",
+    "encompasses": [
+      "act.loss.collective_risk"
+    ]
+  },
+  {
+    "id": "act.loss.compound_negbin",
+    "encompasses": [
+      "act.loss.compound_poisson"
+    ]
+  },
+  {
+    "id": "act.loss.panjer_recursion",
+    "encompasses": [
+      "act.loss.compound_negbin"
+    ]
+  },
+  {
+    "id": "act.loss.deductibles",
+    "encompasses": [
+      "act.loss.frequency_severity"
+    ]
+  },
+  {
+    "id": "act.loss.policy_limits",
+    "encompasses": [
+      "act.loss.deductibles"
+    ]
+  },
+  {
+    "id": "act.loss.reinsurance_xl",
+    "encompasses": [
+      "act.loss.policy_limits",
+      "act.loss.compound_poisson"
+    ]
+  },
+  {
+    "id": "act.loss.stop_loss",
+    "encompasses": [
+      "act.loss.reinsurance_xl",
+      "act.loss.panjer_recursion"
+    ]
+  },
+  {
+    "id": "act.cr.limited_fluctuation",
+    "encompasses": [
+      "act.loss.collective_risk",
+      "prob.chf.clt"
+    ]
+  },
+  {
+    "id": "act.cr.bayesian_credibility",
+    "encompasses": [
+      "act.cr.limited_fluctuation",
+      "prob.bayes.prior"
+    ]
+  },
+  {
+    "id": "act.cr.buhlmann",
+    "encompasses": [
+      "act.cr.bayesian_credibility",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.cr.buhlmann_straub",
+    "encompasses": [
+      "act.cr.buhlmann"
+    ]
+  },
+  {
+    "id": "act.cr.cramer_lundberg",
+    "encompasses": [
+      "act.loss.compound_poisson",
+      "prob.process.renewal"
+    ]
+  },
+  {
+    "id": "act.cr.adjustment_coeff",
+    "encompasses": [
+      "act.cr.cramer_lundberg"
+    ]
+  },
+  {
+    "id": "act.cr.lundberg_ruin",
+    "encompasses": [
+      "act.cr.adjustment_coeff"
+    ]
+  },
+  {
+    "id": "act.cr.var",
+    "encompasses": [
+      "act.loss.collective_risk"
+    ]
+  },
+  {
+    "id": "act.cr.tvar_es",
+    "encompasses": [
+      "act.cr.var"
+    ]
+  },
+  {
+    "id": "act.cr.coherent_risk",
+    "encompasses": [
+      "act.cr.tvar_es"
+    ]
+  },
+  {
+    "id": "bio.pop.malthusian",
+    "encompasses": [
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "bio.pop.logistic",
+    "encompasses": [
+      "bio.pop.malthusian",
+      "ode.first_order.logistic"
+    ]
+  },
+  {
+    "id": "bio.pop.allee_effect",
+    "encompasses": [
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.pop.harvesting_bifurc",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.nonlinear.bifurcation"
+    ]
+  },
+  {
+    "id": "bio.pop.spruce_budworm",
+    "encompasses": [
+      "bio.pop.harvesting_bifurc"
+    ]
+  },
+  {
+    "id": "bio.pop.discrete_maps",
+    "encompasses": [
+      "bio.pop.logistic",
+      "discrete.sequences.recurrence"
+    ]
+  },
+  {
+    "id": "bio.pop.logistic_chaos",
+    "encompasses": [
+      "bio.pop.discrete_maps"
+    ]
+  },
+  {
+    "id": "bio.pop.cobweb_stability",
+    "encompasses": [
+      "bio.pop.discrete_maps"
+    ]
+  },
+  {
+    "id": "bio.pop.leslie_matrices",
+    "encompasses": [
+      "linalg.eigen.concept",
+      "bio.pop.malthusian"
+    ]
+  },
+  {
+    "id": "bio.pop.perron_frobenius_bio",
+    "encompasses": [
+      "bio.pop.leslie_matrices"
+    ]
+  },
+  {
+    "id": "bio.int.lv_predator_prey",
+    "encompasses": [
+      "bio.pop.malthusian",
+      "ode.systems.predator_prey"
+    ]
+  },
+  {
+    "id": "bio.int.lv_competition",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.dynamical.nullcline"
+    ]
+  },
+  {
+    "id": "bio.int.holling_responses",
+    "encompasses": [
+      "bio.int.lv_predator_prey"
+    ]
+  },
+  {
+    "id": "bio.int.rosenzweig_macarthur",
+    "encompasses": [
+      "bio.int.holling_responses",
+      "ode.dynamical.limit_cycle",
+      "ode.nonlinear.hopf"
+    ]
+  },
+  {
+    "id": "bio.int.mutualism",
+    "encompasses": [
+      "bio.int.lv_competition"
+    ]
+  },
+  {
+    "id": "bio.int.chemostat",
+    "encompasses": [
+      "bio.int.holling_responses"
+    ]
+  },
+  {
+    "id": "bio.int.levins_metapop",
+    "encompasses": [
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.int.habitat_destruction",
+    "encompasses": [
+      "bio.int.levins_metapop"
+    ]
+  },
+  {
+    "id": "bio.int.community_matrix",
+    "encompasses": [
+      "bio.int.lv_competition",
+      "ode.stability"
+    ]
+  },
+  {
+    "id": "bio.int.may_complexity",
+    "encompasses": [
+      "bio.int.community_matrix"
+    ]
+  },
+  {
+    "id": "bio.epi.sir_model",
+    "encompasses": [
+      "bio.int.lv_predator_prey",
+      "ode.adv.systems"
+    ]
+  },
+  {
+    "id": "bio.epi.r0_threshold",
+    "encompasses": [
+      "bio.epi.sir_model"
+    ]
+  },
+  {
+    "id": "bio.epi.final_size",
+    "encompasses": [
+      "bio.epi.r0_threshold"
+    ]
+  },
+  {
+    "id": "bio.epi.herd_immunity",
+    "encompasses": [
+      "bio.epi.r0_threshold"
+    ]
+  },
+  {
+    "id": "bio.epi.sis_endemic",
+    "encompasses": [
+      "bio.epi.r0_threshold",
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.epi.seir_latency",
+    "encompasses": [
+      "bio.epi.sir_model"
+    ]
+  },
+  {
+    "id": "bio.epi.vital_dynamics",
+    "encompasses": [
+      "bio.epi.sir_model",
+      "ode.systems.linear_phase"
+    ]
+  },
+  {
+    "id": "bio.epi.next_generation",
+    "encompasses": [
+      "bio.epi.seir_latency",
+      "bio.pop.perron_frobenius_bio"
+    ]
+  },
+  {
+    "id": "bio.epi.vector_borne",
+    "encompasses": [
+      "bio.epi.next_generation"
+    ]
+  },
+  {
+    "id": "bio.epi.stochastic_outbreaks",
+    "encompasses": [
+      "bio.epi.r0_threshold",
+      "prob.process.branching"
+    ]
+  },
+  {
+    "id": "bio.bn.mass_action",
+    "encompasses": [
+      "ode.adv.systems",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "bio.bn.michaelis_menten",
+    "encompasses": [
+      "bio.bn.mass_action",
+      "ode.asymptotic.singular"
+    ]
+  },
+  {
+    "id": "bio.bn.enzyme_inhibition",
+    "encompasses": [
+      "bio.bn.michaelis_menten"
+    ]
+  },
+  {
+    "id": "bio.bn.hill_cooperativity",
+    "encompasses": [
+      "bio.bn.michaelis_menten"
+    ]
+  },
+  {
+    "id": "bio.bn.gene_toggle",
+    "encompasses": [
+      "bio.bn.hill_cooperativity",
+      "ode.dynamical.nullcline"
+    ]
+  },
+  {
+    "id": "bio.bn.repressilator",
+    "encompasses": [
+      "bio.bn.gene_toggle",
+      "ode.nonlinear.hopf"
+    ]
+  },
+  {
+    "id": "bio.bn.nernst_goldman",
+    "encompasses": [
+      "thermo.pot.chemical_potential",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "bio.bn.hodgkin_huxley",
+    "encompasses": [
+      "bio.bn.nernst_goldman",
+      "em.diel.rc_transients"
+    ]
+  },
+  {
+    "id": "bio.bn.fitzhugh_nagumo",
+    "encompasses": [
+      "bio.bn.hodgkin_huxley",
+      "ode.dynamical.limit_cycle"
+    ]
+  },
+  {
+    "id": "bio.bn.integrate_fire",
+    "encompasses": [
+      "bio.bn.fitzhugh_nagumo"
+    ]
+  },
+  {
+    "id": "bio.se.fisher_kpp",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "bio.se.chemotaxis",
+    "encompasses": [
+      "bio.se.fisher_kpp",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "bio.se.turing_instability",
+    "encompasses": [
+      "bio.se.fisher_kpp",
+      "bio.int.community_matrix"
+    ]
+  },
+  {
+    "id": "bio.se.hardy_weinberg",
+    "encompasses": [
+      "stat.prob.compound"
+    ]
+  },
+  {
+    "id": "bio.se.natural_selection",
+    "encompasses": [
+      "bio.se.hardy_weinberg"
+    ]
+  },
+  {
+    "id": "bio.se.mutation_selection",
+    "encompasses": [
+      "bio.se.natural_selection"
+    ]
+  },
+  {
+    "id": "bio.se.wright_fisher",
+    "encompasses": [
+      "bio.se.hardy_weinberg",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "bio.se.coalescent",
+    "encompasses": [
+      "bio.se.wright_fisher"
+    ]
+  },
+  {
+    "id": "bio.se.replicator_dynamics",
+    "encompasses": [
+      "games.nf.mixed_strategies",
+      "bio.se.natural_selection"
+    ]
+  },
+  {
+    "id": "bio.se.ess",
+    "encompasses": [
+      "bio.se.replicator_dynamics",
+      "games.nf.pure_nash"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.signals_energy",
+    "encompasses": [
+      "calc.integral.definite",
+      "complex.ops.modulus"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.impulse_step",
+    "encompasses": [
+      "sigctrl.lti.signals_energy"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.system_properties",
+    "encompasses": [
+      "sigctrl.lti.impulse_step"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.discrete_convolution",
+    "encompasses": [
+      "sigctrl.lti.system_properties"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.continuous_convolution",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution",
+      "ode.transforms.convolution"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.causality",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.bibo_stability",
+    "encompasses": [
+      "sigctrl.lti.causality",
+      "calc.series.positive_terms"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.diff_equations",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution",
+      "discrete.sequences.linear_recurrence"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.eigenfunctions",
+    "encompasses": [
+      "sigctrl.lti.continuous_convolution",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.block_interconnect",
+    "encompasses": [
+      "sigctrl.lti.system_properties"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.ctft",
+    "encompasses": [
+      "sigctrl.lti.eigenfunctions",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.dtft",
+    "encompasses": [
+      "sigctrl.tr.ctft"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.dft",
+    "encompasses": [
+      "sigctrl.tr.dtft",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.fft",
+    "encompasses": [
+      "sigctrl.tr.dft"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.parseval_energy",
+    "encompasses": [
+      "sigctrl.tr.dft",
+      "linalg.inner_product"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.laplace_roc",
+    "encompasses": [
+      "sigctrl.lti.bibo_stability",
+      "ode.transforms.laplace"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.z_transform",
+    "encompasses": [
+      "sigctrl.tr.dtft",
+      "sigctrl.lti.diff_equations"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.inverse_z",
+    "encompasses": [
+      "sigctrl.tr.z_transform",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.poles_zeros",
+    "encompasses": [
+      "sigctrl.tr.laplace_roc",
+      "sigctrl.tr.z_transform"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.allpass_minphase",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.nyquist_shannon",
+    "encompasses": [
+      "sigctrl.tr.ctft",
+      "sigctrl.tr.dtft"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.aliasing",
+    "encompasses": [
+      "sigctrl.sf.nyquist_shannon"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.windowing_leakage",
+    "encompasses": [
+      "sigctrl.tr.dft"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.fir_design",
+    "encompasses": [
+      "sigctrl.sf.windowing_leakage",
+      "sigctrl.tr.z_transform"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.iir_design",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.psd_wiener_khinchin",
+    "encompasses": [
+      "sigctrl.tr.ctft",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.wiener_filter",
+    "encompasses": [
+      "sigctrl.sf.psd_wiener_khinchin"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.stft_spectrogram",
+    "encompasses": [
+      "sigctrl.sf.windowing_leakage"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.wavelets",
+    "encompasses": [
+      "sigctrl.sf.stft_spectrogram"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.multirate",
+    "encompasses": [
+      "sigctrl.sf.aliasing",
+      "sigctrl.sf.fir_design"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.feedback_sensitivity",
+    "encompasses": [
+      "sigctrl.lti.block_interconnect",
+      "sigctrl.tr.laplace_roc"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.steady_state_error",
+    "encompasses": [
+      "sigctrl.cc.feedback_sensitivity"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.routh_hurwitz",
+    "encompasses": [
+      "sigctrl.cc.feedback_sensitivity"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.root_locus",
+    "encompasses": [
+      "sigctrl.cc.routh_hurwitz",
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.bode_plots",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.nyquist_stability",
+    "encompasses": [
+      "sigctrl.cc.bode_plots",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.gain_phase_margins",
+    "encompasses": [
+      "sigctrl.cc.nyquist_stability"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.lead_lag",
+    "encompasses": [
+      "sigctrl.cc.gain_phase_margins"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.pid_control",
+    "encompasses": [
+      "sigctrl.cc.steady_state_error",
+      "sigctrl.cc.gain_phase_margins"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.delay_nonmin",
+    "encompasses": [
+      "sigctrl.cc.gain_phase_margins",
+      "sigctrl.tr.allpass_minphase"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.realizations",
+    "encompasses": [
+      "sigctrl.tr.laplace_roc",
+      "ode.systems.matrix_exp"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.similarity_canonical",
+    "encompasses": [
+      "sigctrl.ss.realizations",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.controllability",
+    "encompasses": [
+      "sigctrl.ss.realizations"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.observability",
+    "encompasses": [
+      "sigctrl.ss.controllability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.kalman_decomp",
+    "encompasses": [
+      "sigctrl.ss.observability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.pole_placement",
+    "encompasses": [
+      "sigctrl.ss.controllability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.luenberger_observer",
+    "encompasses": [
+      "sigctrl.ss.observability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.separation_principle",
+    "encompasses": [
+      "sigctrl.ss.pole_placement",
+      "sigctrl.ss.luenberger_observer"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.lyapunov_control",
+    "encompasses": [
+      "sigctrl.ss.realizations",
+      "ode.nonlinear.lyapunov"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.kalman_hinf",
+    "encompasses": [
+      "sigctrl.ss.separation_principle",
+      "optim.lqr",
+      "prob.process.kalman"
+    ]
+  },
+  {
+    "id": "or.net.min_cost_flow",
+    "encompasses": [
+      "graph.max_flow",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "or.net.network_simplex",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.simplex_pivot"
+    ]
+  },
+  {
+    "id": "or.net.transportation_assign",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.transportation"
+    ]
+  },
+  {
+    "id": "or.net.multicommodity",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.column_generation"
+    ]
+  },
+  {
+    "id": "or.net.cpm_scheduling",
+    "encompasses": [
+      "graph.dag_paths"
+    ]
+  },
+  {
+    "id": "or.net.pert_uncertainty",
+    "encompasses": [
+      "or.net.cpm_scheduling",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.net.time_cost_crashing",
+    "encompasses": [
+      "or.net.cpm_scheduling",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "or.net.facility_location",
+    "encompasses": [
+      "optim.facility_location",
+      "or.net.transportation_assign"
+    ]
+  },
+  {
+    "id": "or.net.tsp_vrp",
+    "encompasses": [
+      "optim.tsp_relaxation",
+      "or.net.facility_location"
+    ]
+  },
+  {
+    "id": "or.net.steiner_network_design",
+    "encompasses": [
+      "or.net.multicommodity",
+      "optim.cutting_plane"
+    ]
+  },
+  {
+    "id": "or.inv.eoq",
+    "encompasses": [
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "or.inv.eoq_discounts",
+    "encompasses": [
+      "or.inv.eoq"
+    ]
+  },
+  {
+    "id": "or.inv.wagner_whitin",
+    "encompasses": [
+      "or.inv.eoq",
+      "discrete.algorithms.dynamic_programming"
+    ]
+  },
+  {
+    "id": "or.inv.newsvendor",
+    "encompasses": [
+      "prob.expect.total",
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "or.inv.base_stock",
+    "encompasses": [
+      "or.inv.newsvendor"
+    ]
+  },
+  {
+    "id": "or.inv.s_s_policy",
+    "encompasses": [
+      "or.inv.base_stock",
+      "or.inv.wagner_whitin"
+    ]
+  },
+  {
+    "id": "or.inv.qr_safety_stock",
+    "encompasses": [
+      "or.inv.eoq",
+      "or.inv.newsvendor"
+    ]
+  },
+  {
+    "id": "or.inv.risk_pooling",
+    "encompasses": [
+      "or.inv.qr_safety_stock",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.inv.multi_echelon",
+    "encompasses": [
+      "or.inv.base_stock"
+    ]
+  },
+  {
+    "id": "or.inv.bullwhip",
+    "encompasses": [
+      "or.inv.multi_echelon"
+    ]
+  },
+  {
+    "id": "or.q.kendall_little",
+    "encompasses": [
+      "prob.process.queue",
+      "prob.process.renewal"
+    ]
+  },
+  {
+    "id": "or.q.mm1",
+    "encompasses": [
+      "or.q.kendall_little",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "or.q.mmc",
+    "encompasses": [
+      "or.q.mm1"
+    ]
+  },
+  {
+    "id": "or.q.finite_erlang_b",
+    "encompasses": [
+      "or.q.mmc"
+    ]
+  },
+  {
+    "id": "or.q.mg1_pk",
+    "encompasses": [
+      "or.q.mm1",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.q.priority_queues",
+    "encompasses": [
+      "or.q.mg1_pk"
+    ]
+  },
+  {
+    "id": "or.q.burke_tandem",
+    "encompasses": [
+      "or.q.mm1"
+    ]
+  },
+  {
+    "id": "or.q.jackson_open",
+    "encompasses": [
+      "or.q.burke_tandem",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "or.q.closed_gordon_newell",
+    "encompasses": [
+      "or.q.jackson_open"
+    ]
+  },
+  {
+    "id": "or.q.kingman_heavy_traffic",
+    "encompasses": [
+      "or.q.mg1_pk"
+    ]
+  },
+  {
+    "id": "or.mdp.finite_dp",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "or.mdp.discounted_mdp",
+    "encompasses": [
+      "or.mdp.finite_dp"
+    ]
+  },
+  {
+    "id": "or.mdp.value_iteration",
+    "encompasses": [
+      "or.mdp.discounted_mdp"
+    ]
+  },
+  {
+    "id": "or.mdp.policy_iteration",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "or.mdp.lp_mdp",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "optim.lp_dual"
+    ]
+  },
+  {
+    "id": "or.mdp.average_reward",
+    "encompasses": [
+      "or.mdp.policy_iteration",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "or.mdp.optimal_stopping",
+    "encompasses": [
+      "or.mdp.finite_dp",
+      "prob.martingale.stopping"
+    ]
+  },
+  {
+    "id": "or.mdp.multi_armed_bandits",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "or.mdp.gittins_ucb",
+    "encompasses": [
+      "or.mdp.multi_armed_bandits"
+    ]
+  },
+  {
+    "id": "or.mdp.approximate_dp",
+    "encompasses": [
+      "or.mdp.value_iteration"
+    ]
+  },
+  {
+    "id": "or.rel.coherent_systems",
+    "encompasses": [
+      "prob.rel.series",
+      "prob.rel.parallel"
+    ]
+  },
+  {
+    "id": "or.rel.k_out_of_n",
+    "encompasses": [
+      "or.rel.coherent_systems",
+      "prob.dist.binomial"
+    ]
+  },
+  {
+    "id": "or.rel.birnbaum_importance",
+    "encompasses": [
+      "or.rel.k_out_of_n"
+    ]
+  },
+  {
+    "id": "or.rel.renewal_reward",
+    "encompasses": [
+      "prob.process.renewal",
+      "prob.rel.weibull"
+    ]
+  },
+  {
+    "id": "or.rel.block_maintenance",
+    "encompasses": [
+      "or.rel.renewal_reward"
+    ]
+  },
+  {
+    "id": "or.rel.des_architecture",
+    "encompasses": [
+      "or.q.kendall_little",
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "or.rel.inverse_transform",
+    "encompasses": [
+      "numa.stochastic.rng"
+    ]
+  },
+  {
+    "id": "or.rel.crn_antithetic",
+    "encompasses": [
+      "or.rel.inverse_transform",
+      "numa.stochastic.antithetic"
+    ]
+  },
+  {
+    "id": "or.rel.control_stratified",
+    "encompasses": [
+      "or.rel.crn_antithetic",
+      "numa.stochastic.control_variates"
+    ]
+  },
+  {
+    "id": "or.rel.steady_state_sim",
+    "encompasses": [
+      "or.rel.des_architecture",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "dsa.ds.amortized_aggregate",
+    "encompasses": [
+      "dsa.foundations.cost",
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.ds.potential_method",
+    "encompasses": [
+      "dsa.ds.amortized_aggregate"
+    ]
+  },
+  {
+    "id": "dsa.ds.dynamic_arrays",
+    "encompasses": [
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.deque_circular",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.ds.skip_lists",
+    "encompasses": [
+      "dsa.search.binary",
+      "prob.dist.binomial"
+    ]
+  },
+  {
+    "id": "dsa.ds.treaps",
+    "encompasses": [
+      "dsa.trees.bst",
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.avl_rotations",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.red_black_trees",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.order_statistic_trees",
+    "encompasses": [
+      "dsa.ds.red_black_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.interval_trees",
+    "encompasses": [
+      "dsa.ds.order_statistic_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.b_trees",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.b_plus_trees",
+    "encompasses": [
+      "dsa.ds.b_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.splay_trees",
+    "encompasses": [
+      "dsa.ds.potential_method",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.ds.d_ary_heaps",
+    "encompasses": [
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.binomial_heaps",
+    "encompasses": [
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.fibonacci_heaps",
+    "encompasses": [
+      "dsa.ds.binomial_heaps",
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.pairing_heaps",
+    "encompasses": [
+      "dsa.ds.binomial_heaps"
+    ]
+  },
+  {
+    "id": "dsa.ds.dsu_ackermann",
+    "encompasses": [
+      "dsa.sets.unionfind",
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.dsu_rollback",
+    "encompasses": [
+      "dsa.ds.dsu_ackermann"
+    ]
+  },
+  {
+    "id": "dsa.ds.link_cut_trees",
+    "encompasses": [
+      "dsa.ds.splay_trees"
+    ]
+  },
+  {
+    "id": "dsa.hp.universal_hashing",
+    "encompasses": [
+      "dsa.hashing",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "dsa.hp.k_independent",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.perfect_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.open_addressing",
+    "encompasses": [
+      "dsa.hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.robin_hood",
+    "encompasses": [
+      "dsa.hp.open_addressing"
+    ]
+  },
+  {
+    "id": "dsa.hp.cuckoo_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.consistent_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.bloom_filters",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.counting_cuckoo_filter",
+    "encompasses": [
+      "dsa.hp.bloom_filters",
+      "dsa.hp.cuckoo_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.count_min_sketch",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.count_sketch",
+    "encompasses": [
+      "dsa.hp.count_min_sketch"
+    ]
+  },
+  {
+    "id": "dsa.hp.flajolet_martin",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.hyperloglog",
+    "encompasses": [
+      "dsa.hp.flajolet_martin"
+    ]
+  },
+  {
+    "id": "dsa.hp.minhash",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.lsh",
+    "encompasses": [
+      "dsa.hp.minhash"
+    ]
+  },
+  {
+    "id": "dsa.rs.prefix_sums",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.rs.fenwick_bit",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.fenwick_2d",
+    "encompasses": [
+      "dsa.rs.fenwick_bit"
+    ]
+  },
+  {
+    "id": "dsa.rs.segment_tree",
+    "encompasses": [
+      "dsa.rs.prefix_sums",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.lazy_propagation",
+    "encompasses": [
+      "dsa.rs.segment_tree"
+    ]
+  },
+  {
+    "id": "dsa.rs.segment_beats",
+    "encompasses": [
+      "dsa.rs.lazy_propagation"
+    ]
+  },
+  {
+    "id": "dsa.rs.sparse_table",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.cartesian_rmq",
+    "encompasses": [
+      "dsa.rs.sparse_table",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.sqrt_decomp",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.persistent_segtree",
+    "encompasses": [
+      "dsa.rs.segment_tree"
+    ]
+  },
+  {
+    "id": "dsa.rs.wavelet_trees",
+    "encompasses": [
+      "dsa.rs.persistent_segtree"
+    ]
+  },
+  {
+    "id": "dsa.rs.kd_trees",
+    "encompasses": [
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.quadtrees_octrees",
+    "encompasses": [
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.range_trees",
+    "encompasses": [
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.r_trees",
+    "encompasses": [
+      "dsa.ds.b_trees",
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.euler_tour_trees",
+    "encompasses": [
+      "dsa.rs.fenwick_bit",
+      "dsa.graphs.traversal"
+    ]
+  },
+  {
+    "id": "dsa.rs.binary_lifting",
+    "encompasses": [
+      "dsa.rs.sparse_table",
+      "dsa.graphs.traversal"
+    ]
+  },
+  {
+    "id": "dsa.str.tries",
+    "encompasses": [
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.str.kmp_prefix",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.str.z_algorithm",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.rabin_karp",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.str.boyer_moore",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.aho_corasick",
+    "encompasses": [
+      "dsa.str.tries",
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.manacher",
+    "encompasses": [
+      "dsa.str.z_algorithm"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_array",
+    "encompasses": [
+      "dsa.sorting.merge"
+    ]
+  },
+  {
+    "id": "dsa.str.sa_is",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.lcp_kasai",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_trees",
+    "encompasses": [
+      "dsa.str.tries",
+      "dsa.str.lcp_kasai"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_automaton",
+    "encompasses": [
+      "dsa.str.suffix_trees",
+      "discrete.automata.fsm"
+    ]
+  },
+  {
+    "id": "dsa.str.bwt",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.fm_index",
+    "encompasses": [
+      "dsa.str.bwt",
+      "dsa.rs.wavelet_trees"
+    ]
+  },
+  {
+    "id": "dsa.str.edit_distance_dp",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming"
+    ]
+  },
+  {
+    "id": "dsa.str.lyndon_duval",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.bitap_approx",
+    "encompasses": [
+      "dsa.str.edit_distance_dp"
+    ]
+  },
+  {
+    "id": "dsa.gf.bellman_ford",
+    "encompasses": [
+      "dsa.graphs.shortest",
+      "graph.bellman_ford"
+    ]
+  },
+  {
+    "id": "dsa.gf.floyd_warshall",
+    "encompasses": [
+      "dsa.gf.bellman_ford"
+    ]
+  },
+  {
+    "id": "dsa.gf.johnson_apsp",
+    "encompasses": [
+      "dsa.gf.bellman_ford",
+      "dsa.graphs.shortest"
+    ]
+  },
+  {
+    "id": "dsa.gf.topo_dag_dp",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.topological_sort"
+    ]
+  },
+  {
+    "id": "dsa.gf.tarjan_scc",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.strong_connectivity"
+    ]
+  },
+  {
+    "id": "dsa.gf.bridges_articulation",
+    "encompasses": [
+      "dsa.gf.tarjan_scc",
+      "graph.bridge"
+    ]
+  },
+  {
+    "id": "dsa.gf.two_sat",
+    "encompasses": [
+      "dsa.gf.tarjan_scc",
+      "discrete.complexity.sat"
+    ]
+  },
+  {
+    "id": "dsa.gf.mst_boruvka",
+    "encompasses": [
+      "dsa.graphs.mst"
+    ]
+  },
+  {
+    "id": "dsa.gf.ford_fulkerson",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.max_flow"
+    ]
+  },
+  {
+    "id": "dsa.gf.edmonds_karp",
+    "encompasses": [
+      "dsa.gf.ford_fulkerson"
+    ]
+  },
+  {
+    "id": "dsa.gf.dinic_flow",
+    "encompasses": [
+      "dsa.gf.edmonds_karp"
+    ]
+  },
+  {
+    "id": "dsa.gf.push_relabel",
+    "encompasses": [
+      "dsa.gf.dinic_flow"
+    ]
+  },
+  {
+    "id": "dsa.gf.min_cost_max_flow",
+    "encompasses": [
+      "dsa.gf.dinic_flow",
+      "dsa.gf.johnson_apsp"
+    ]
+  },
+  {
+    "id": "dsa.gf.hopcroft_karp",
+    "encompasses": [
+      "dsa.gf.dinic_flow",
+      "graph.matching"
+    ]
+  },
+  {
+    "id": "dsa.gf.hungarian_matching",
+    "encompasses": [
+      "dsa.gf.hopcroft_karp",
+      "graph.assignment"
+    ]
+  },
+  {
+    "id": "dsa.gf.blossom_edmonds",
+    "encompasses": [
+      "dsa.gf.hopcroft_karp"
+    ]
+  },
+  {
+    "id": "dsa.gf.eulerian_hierholzer",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "discrete.graphs.eulerian"
+    ]
+  },
+  {
+    "id": "dsa.gf.spfa_dial",
+    "encompasses": [
+      "dsa.graphs.shortest",
+      "dsa.ds.deque_circular"
+    ]
+  },
+  {
+    "id": "dsa.ga.orientation_predicates",
+    "encompasses": [
+      "linalg.det.2x2",
+      "dsa.foundations.cost"
+    ]
+  },
+  {
+    "id": "dsa.ga.convex_hull",
+    "encompasses": [
+      "dsa.ga.orientation_predicates",
+      "dsa.sorting.merge"
+    ]
+  },
+  {
+    "id": "dsa.ga.rotating_calipers",
+    "encompasses": [
+      "dsa.ga.convex_hull"
+    ]
+  },
+  {
+    "id": "dsa.ga.sweep_line",
+    "encompasses": [
+      "dsa.ga.orientation_predicates",
+      "dsa.ds.red_black_trees"
+    ]
+  },
+  {
+    "id": "dsa.ga.closest_pair",
+    "encompasses": [
+      "dsa.foundations.recurrences",
+      "dsa.ga.orientation_predicates"
+    ]
+  },
+  {
+    "id": "dsa.ga.point_in_polygon",
+    "encompasses": [
+      "dsa.ga.orientation_predicates"
+    ]
+  },
+  {
+    "id": "dsa.ga.half_plane_inter",
+    "encompasses": [
+      "dsa.ga.convex_hull"
+    ]
+  },
+  {
+    "id": "dsa.ga.voronoi_delaunay",
+    "encompasses": [
+      "dsa.ga.convex_hull",
+      "dsa.ga.sweep_line"
+    ]
+  },
+  {
+    "id": "dsa.ga.fft_poly_mult",
+    "encompasses": [
+      "sigctrl.tr.fft",
+      "dsa.foundations.recurrences"
+    ]
+  },
+  {
+    "id": "dsa.ga.randomized_algs",
+    "encompasses": [
+      "dsa.sorting.quick",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "dsa.ga.karger_min_cut",
+    "encompasses": [
+      "dsa.ga.randomized_algs",
+      "dsa.sets.unionfind"
+    ]
+  },
+  {
+    "id": "dsa.ga.approx_vertex_cover",
+    "encompasses": [
+      "discrete.complexity.np_complete",
+      "dsa.graphs.mst"
+    ]
+  },
+  {
+    "id": "dsa.ga.greedy_set_cover",
+    "encompasses": [
+      "dsa.ga.approx_vertex_cover",
+      "optim.knapsack"
+    ]
+  },
+  {
+    "id": "dsa.ga.online_competitive",
+    "encompasses": [
+      "dsa.foundations.cost"
+    ]
+  },
+  {
+    "id": "dsa.ga.streaming_reservoir",
+    "encompasses": [
+      "dsa.hp.count_min_sketch"
+    ]
+  },
+  {
+    "id": "dsa.ga.cache_oblivious",
+    "encompasses": [
+      "dsa.ds.b_trees"
+    ]
+  },
+  {
+    "id": "dsa.ga.parallel_work_span",
+    "encompasses": [
+      "dsa.foundations.recurrences"
+    ]
+  },
+  {
+    "id": "dsa.ga.bitmask_meet_middle",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming",
+      "discrete.sets.powerset"
+    ]
+  },
+  {
+    "id": "mathphys.symp.symplectic_manifolds",
+    "encompasses": [
+      "diffgeo.manifolds.tensor_forms",
+      "mech.osc.hamiltonian_phase_space"
+    ]
+  },
+  {
+    "id": "mathphys.symp.darboux_theorem",
+    "encompasses": [
+      "mathphys.symp.symplectic_manifolds",
+      "diffgeo.manifolds.lie_derivative"
+    ]
+  },
+  {
+    "id": "mathphys.symp.hamiltonian_vf",
+    "encompasses": [
+      "mathphys.symp.symplectic_manifolds"
+    ]
+  },
+  {
+    "id": "mathphys.symp.poisson_brackets",
+    "encompasses": [
+      "mathphys.symp.hamiltonian_vf",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "mathphys.symp.canonical_transforms",
+    "encompasses": [
+      "mathphys.symp.darboux_theorem",
+      "mathphys.symp.poisson_brackets"
+    ]
+  },
+  {
+    "id": "mathphys.symp.lagrangian_submanifolds",
+    "encompasses": [
+      "mathphys.symp.canonical_transforms"
+    ]
+  },
+  {
+    "id": "mathphys.symp.liouville_integrability",
+    "encompasses": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.manifolds.frobenius"
+    ]
+  },
+  {
+    "id": "mathphys.symp.action_angle",
+    "encompasses": [
+      "mathphys.symp.liouville_integrability"
+    ]
+  },
+  {
+    "id": "mathphys.symp.momentum_maps",
+    "encompasses": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.lie.adjoint"
+    ]
+  },
+  {
+    "id": "mathphys.symp.marsden_weinstein",
+    "encompasses": [
+      "mathphys.symp.momentum_maps",
+      "diffgeo.bundles.principal"
+    ]
+  },
+  {
+    "id": "mathphys.qs.hilbert_axioms",
+    "encompasses": [
+      "fa.spectral_theory.self_adjoint",
+      "qm.form.hermitian_observables"
+    ]
+  },
+  {
+    "id": "mathphys.qs.stone_unitary",
+    "encompasses": [
+      "fa.spectral_theory.stone_theorem",
+      "qm.form.time_evolution"
+    ]
+  },
+  {
+    "id": "mathphys.qs.deficiency_indices",
+    "encompasses": [
+      "fa.spectral_theory.symmetric_domain",
+      "mathphys.qs.hilbert_axioms"
+    ]
+  },
+  {
+    "id": "mathphys.qs.kato_rellich",
+    "encompasses": [
+      "mathphys.qs.deficiency_indices",
+      "fa.distributions_sobolev.sobolev_spaces"
+    ]
+  },
+  {
+    "id": "mathphys.qs.schrodinger_spectrum",
+    "encompasses": [
+      "mathphys.qs.kato_rellich",
+      "fa.compact_fredholm.essential_spectrum"
+    ]
+  },
+  {
+    "id": "mathphys.qs.minmax_courant",
+    "encompasses": [
+      "mathphys.qs.schrodinger_spectrum",
+      "qm.spin.variational_principle"
+    ]
+  },
+  {
+    "id": "mathphys.qs.quadratic_forms",
+    "encompasses": [
+      "mathphys.qs.kato_rellich",
+      "fa.distributions_sobolev.lax_milgram"
+    ]
+  },
+  {
+    "id": "mathphys.qs.moller_scattering",
+    "encompasses": [
+      "mathphys.qs.stone_unitary",
+      "qm.oned.scattering_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.qs.wiener_feynman_kac",
+    "encompasses": [
+      "mathphys.qs.stone_unitary",
+      "prob.process.brownian"
+    ]
+  },
+  {
+    "id": "mathphys.qs.path_integrals",
+    "encompasses": [
+      "mathphys.qs.wiener_feynman_kac"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_theorem",
+    "encompasses": [
+      "mathphys.qs.hilbert_axioms"
+    ]
+  },
+  {
+    "id": "mathphys.sym.projective_reps",
+    "encompasses": [
+      "mathphys.sym.wigner_theorem",
+      "diffgeo.lie.homomorphisms"
+    ]
+  },
+  {
+    "id": "mathphys.sym.su2_so3_spinors",
+    "encompasses": [
+      "mathphys.sym.projective_reps",
+      "qm.spin.spin_pauli",
+      "diffgeo.lie.matrix_groups"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_eckart",
+    "encompasses": [
+      "mathphys.sym.su2_so3_spinors",
+      "qm.spin.addition_angmom"
+    ]
+  },
+  {
+    "id": "mathphys.sym.lorentz_group",
+    "encompasses": [
+      "mathphys.sym.su2_so3_spinors",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "mathphys.sym.poincare_algebra",
+    "encompasses": [
+      "mathphys.sym.lorentz_group",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_classification",
+    "encompasses": [
+      "mathphys.sym.poincare_algebra",
+      "abstract.rep.induced"
+    ]
+  },
+  {
+    "id": "mathphys.sym.clifford_algebras",
+    "encompasses": [
+      "mathphys.sym.lorentz_group",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "mathphys.sym.dirac_equation",
+    "encompasses": [
+      "mathphys.sym.clifford_algebras",
+      "qm.found.tdse"
+    ]
+  },
+  {
+    "id": "mathphys.sym.cpt_discrete",
+    "encompasses": [
+      "mathphys.sym.dirac_equation",
+      "mathphys.sym.wigner_theorem"
+    ]
+  },
+  {
+    "id": "mathphys.sm.lattice_gibbs",
+    "encompasses": [
+      "thermo.qstat.ising_mean_field",
+      "prob.cond.definition"
+    ]
+  },
+  {
+    "id": "mathphys.sm.dlr_equations",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs"
+    ]
+  },
+  {
+    "id": "mathphys.sm.thermodynamic_limit",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs",
+      "thermo.kin.partition_function"
+    ]
+  },
+  {
+    "id": "mathphys.sm.transfer_matrix",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "mathphys.sm.peierls_argument",
+    "encompasses": [
+      "mathphys.sm.dlr_equations",
+      "mathphys.sm.transfer_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.sm.high_temp_cluster",
+    "encompasses": [
+      "mathphys.sm.dlr_equations"
+    ]
+  },
+  {
+    "id": "mathphys.sm.griffiths_fkg",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs"
+    ]
+  },
+  {
+    "id": "mathphys.sm.lee_yang",
+    "encompasses": [
+      "mathphys.sm.thermodynamic_limit",
+      "complex.adv.analytic"
+    ]
+  },
+  {
+    "id": "mathphys.sm.block_spin_rg",
+    "encompasses": [
+      "mathphys.sm.transfer_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.sm.rg_universality",
+    "encompasses": [
+      "mathphys.sm.block_spin_rg"
+    ]
+  },
+  {
+    "id": "mathphys.rg.lorentzian_causal",
+    "encompasses": [
+      "diffgeo.riemannian.metric",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "mathphys.rg.timelike_geodesics",
+    "encompasses": [
+      "mathphys.rg.lorentzian_causal",
+      "diffgeo.curvature.jacobi"
+    ]
+  },
+  {
+    "id": "mathphys.rg.einstein_equations",
+    "encompasses": [
+      "mathphys.rg.timelike_geodesics",
+      "diffgeo.curvature.bianchi",
+      "diffgeo.curvature.ricci"
+    ]
+  },
+  {
+    "id": "mathphys.rg.schwarzschild",
+    "encompasses": [
+      "mathphys.rg.einstein_equations"
+    ]
+  },
+  {
+    "id": "mathphys.rg.kerr_black_holes",
+    "encompasses": [
+      "mathphys.rg.schwarzschild"
+    ]
+  },
+  {
+    "id": "mathphys.rg.energy_singularities",
+    "encompasses": [
+      "mathphys.rg.einstein_equations",
+      "diffgeo.curvature.comparison"
+    ]
+  },
+  {
+    "id": "mathphys.rg.gauge_bundles",
+    "encompasses": [
+      "diffgeo.bundles.connection",
+      "em.wave.field_tensor"
+    ]
+  },
+  {
+    "id": "mathphys.rg.yang_mills",
+    "encompasses": [
+      "mathphys.rg.gauge_bundles",
+      "diffgeo.bundles.curvature_form",
+      "em.wave.covariant_maxwell"
+    ]
+  },
+  {
+    "id": "mathphys.rg.instantons_selfdual",
+    "encompasses": [
+      "mathphys.rg.yang_mills",
+      "diffgeo.bundles.chern_classes"
+    ]
+  },
+  {
+    "id": "mathphys.rg.topological_charges",
+    "encompasses": [
+      "mathphys.rg.instantons_selfdual",
+      "diffgeo.bundles.characteristic_classes"
+    ]
   }
 ]

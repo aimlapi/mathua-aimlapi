@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Square-root decomposition and Mo's offline algorithm: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Square-root decomposition and Mo's offline algorithm",
+      "Identify the variables, constraints and hypotheses in Square-root decomposition and Mo's offline algorithm",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Square-root decomposition and Mo's offline algorithm: core result",
+    "subgoals": [
+      "Explain the central statement for Square-root decomposition and Mo's offline algorithm in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Square-root decomposition and Mo's offline algorithm: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Square-root decomposition and Mo's offline algorithm",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

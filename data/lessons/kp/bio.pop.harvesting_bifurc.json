@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Harvesting, maximum sustainable yield and saddle-node tipping: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Harvesting, maximum sustainable yield and saddle-node tipping",
+      "Identify the variables, constraints and hypotheses in Harvesting, maximum sustainable yield and saddle-node tipping",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Harvesting, maximum sustainable yield and saddle-node tipping: core result",
+    "subgoals": [
+      "Explain the central statement for Harvesting, maximum sustainable yield and saddle-node tipping in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Harvesting, maximum sustainable yield and saddle-node tipping: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Harvesting, maximum sustainable yield and saddle-node tipping",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

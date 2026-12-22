@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Manacher's linear-time palindromic substrings: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Manacher's linear-time palindromic substrings",
+      "Identify the variables, constraints and hypotheses in Manacher's linear-time palindromic substrings",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Manacher's linear-time palindromic substrings: core result",
+    "subgoals": [
+      "Explain the central statement for Manacher's linear-time palindromic substrings in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Manacher's linear-time palindromic substrings: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Manacher's linear-time palindromic substrings",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

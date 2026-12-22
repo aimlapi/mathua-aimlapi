@@ -12,20 +12,20 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3480 |
-| Total units | 219 |
+| Total concepts | 4035 |
+| Total units | 289 |
 | Minimum unit size | 1 |
-| Median unit size | 11 |
+| Median unit size | 9 |
 | Maximum unit size | 82 |
-| Singleton units | 27 |
-| Units with <= 3 concepts | 50 |
-| Units with > 25 concepts | 53 |
-| Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 808 |
+| Singleton units | 38 |
+| Units with <= 3 concepts | 78 |
+| Units with > 25 concepts | 55 |
+| Units with > 50 concepts | 12 |
+| Cross-unit prerequisite edges (derived) | 1077 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 219 assessments cover the corpus, and the
-median is one assessment per 11 concepts. That is the frequency question this report
+If the learner is assessed once per unit, then 289 assessments cover the corpus, and the
+median is one assessment per 9 concepts. That is the frequency question this report
 exists to make concrete.
 
 ## Proposed units
@@ -37,6 +37,13 @@ exists to make concrete.
 | `abstract_algebra.b8` | abstract_algebra | 8 | 40 | 5 | 24–26 |
 | `abstract_algebra.b9` | abstract_algebra | 9 | 54 | 5 | 27–29 |
 | `abstract_algebra.b10` | abstract_algebra | 10 | 7 | 4 | 30–32 |
+| `actuarial_math.b5` | actuarial_math | 5 | 7 | 2 | 15–17 |
+| `actuarial_math.b6` | actuarial_math | 6 | 16 | 3 | 18–20 |
+| `actuarial_math.b7` | actuarial_math | 7 | 7 | 2 | 21–22 |
+| `actuarial_math.b12` | actuarial_math | 12 | 1 | 1 | 38–38 |
+| `actuarial_math.b13` | actuarial_math | 13 | 10 | 2 | 39–41 |
+| `actuarial_math.b14` | actuarial_math | 14 | 5 | 1 | 42–44 |
+| `actuarial_math.b15` | actuarial_math | 15 | 4 | 1 | 45–46 |
 | `algebra.b3` | algebra | 3 | 4 | 1 | 10–11 |
 | `algebra.b4` | algebra | 4 | 2 | 1 | 12–12 |
 | `algebra.b5` | algebra | 5 | 5 | 1 | 16–17 |
@@ -90,8 +97,16 @@ exists to make concrete.
 | `complex_numbers.b10` | complex_numbers | 10 | 2 | 2 | 32–32 |
 | `complex_numbers.b11` | complex_numbers | 11 | 26 | 4 | 33–35 |
 | `complex_numbers.b12` | complex_numbers | 12 | 30 | 5 | 36–38 |
-| `data_structures_algorithms.b9` | data_structures_algorithms | 9 | 4 | 2 | 28–29 |
-| `data_structures_algorithms.b10` | data_structures_algorithms | 10 | 11 | 4 | 30–32 |
+| `continuum_fluid_mechanics.b15` | continuum_fluid_mechanics | 15 | 2 | 1 | 46–47 |
+| `continuum_fluid_mechanics.b16` | continuum_fluid_mechanics | 16 | 9 | 2 | 48–50 |
+| `continuum_fluid_mechanics.b17` | continuum_fluid_mechanics | 17 | 13 | 4 | 51–53 |
+| `continuum_fluid_mechanics.b18` | continuum_fluid_mechanics | 18 | 18 | 3 | 54–56 |
+| `continuum_fluid_mechanics.b19` | continuum_fluid_mechanics | 19 | 8 | 2 | 57–59 |
+| `data_structures_algorithms.b9` | data_structures_algorithms | 9 | 9 | 4 | 28–29 |
+| `data_structures_algorithms.b10` | data_structures_algorithms | 10 | 73 | 10 | 30–32 |
+| `data_structures_algorithms.b11` | data_structures_algorithms | 11 | 36 | 6 | 33–35 |
+| `data_structures_algorithms.b13` | data_structures_algorithms | 13 | 1 | 1 | 39–39 |
+| `data_structures_algorithms.b16` | data_structures_algorithms | 16 | 1 | 1 | 48–48 |
 | `differential_equations.b11` | differential_equations | 11 | 6 | 2 | 33–35 |
 | `differential_equations.b12` | differential_equations | 12 | 22 | 5 | 36–38 |
 | `differential_equations.b13` | differential_equations | 13 | 30 | 8 | 39–41 |
@@ -117,6 +132,13 @@ exists to make concrete.
 | `electromagnetism.b14` | electromagnetism | 14 | 14 | 4 | 42–44 |
 | `electromagnetism.b15` | electromagnetism | 15 | 16 | 4 | 45–47 |
 | `electromagnetism.b16` | electromagnetism | 16 | 9 | 3 | 48–50 |
+| `financial_math.b4` | financial_math | 4 | 2 | 1 | 12–13 |
+| `financial_math.b7` | financial_math | 7 | 2 | 1 | 21–23 |
+| `financial_math.b11` | financial_math | 11 | 3 | 1 | 33–34 |
+| `financial_math.b12` | financial_math | 12 | 7 | 3 | 36–38 |
+| `financial_math.b13` | financial_math | 13 | 21 | 4 | 39–41 |
+| `financial_math.b14` | financial_math | 14 | 12 | 4 | 42–44 |
+| `financial_math.b15` | financial_math | 15 | 3 | 1 | 45–46 |
 | `fractions.b2` | fractions | 2 | 13 | 4 | 6–8 |
 | `fractions.b3` | fractions | 3 | 65 | 10 | 9–11 |
 | `fractions.b4` | fractions | 4 | 38 | 7 | 12–14 |
@@ -125,6 +147,10 @@ exists to make concrete.
 | `functional_analysis.b13` | functional_analysis | 13 | 13 | 5 | 39–41 |
 | `functional_analysis.b14` | functional_analysis | 14 | 32 | 5 | 42–44 |
 | `functional_analysis.b15` | functional_analysis | 15 | 4 | 4 | 45–45 |
+| `game_theory.b14` | game_theory | 14 | 13 | 4 | 42–44 |
+| `game_theory.b15` | game_theory | 15 | 18 | 5 | 45–47 |
+| `game_theory.b16` | game_theory | 16 | 16 | 4 | 48–50 |
+| `game_theory.b17` | game_theory | 17 | 3 | 1 | 51–53 |
 | `geometry.b0` | geometry | 0 | 8 | 5 | 0–2 |
 | `geometry.b1` | geometry | 1 | 28 | 7 | 3–5 |
 | `geometry.b2` | geometry | 2 | 5 | 3 | 6–8 |
@@ -141,6 +167,14 @@ exists to make concrete.
 | `graph_theory.b6` | graph_theory | 6 | 28 | 6 | 18–20 |
 | `graph_theory.b7` | graph_theory | 7 | 59 | 7 | 21–23 |
 | `graph_theory.b8` | graph_theory | 8 | 21 | 6 | 24–26 |
+| `information_theory.b6` | information_theory | 6 | 1 | 1 | 20–20 |
+| `information_theory.b7` | information_theory | 7 | 9 | 3 | 21–23 |
+| `information_theory.b8` | information_theory | 8 | 8 | 4 | 24–26 |
+| `information_theory.b9` | information_theory | 9 | 12 | 3 | 27–29 |
+| `information_theory.b10` | information_theory | 10 | 1 | 1 | 30–30 |
+| `information_theory.b12` | information_theory | 12 | 8 | 4 | 36–38 |
+| `information_theory.b13` | information_theory | 13 | 8 | 2 | 39–41 |
+| `information_theory.b14` | information_theory | 14 | 3 | 2 | 43–44 |
 | `linear_algebra.b0` | linear_algebra | 0 | 1 | 1 | 2–2 |
 | `linear_algebra.b1` | linear_algebra | 1 | 6 | 2 | 3–5 |
 | `linear_algebra.b2` | linear_algebra | 2 | 2 | 2 | 6–8 |
@@ -168,6 +202,25 @@ exists to make concrete.
 | `machine_learning.b10` | machine_learning | 10 | 6 | 2 | 30–32 |
 | `machine_learning.b11` | machine_learning | 11 | 23 | 8 | 33–35 |
 | `machine_learning.b12` | machine_learning | 12 | 28 | 8 | 36–38 |
+| `math_biology.b4` | math_biology | 4 | 3 | 1 | 12–14 |
+| `math_biology.b5` | math_biology | 5 | 1 | 1 | 17–17 |
+| `math_biology.b6` | math_biology | 6 | 1 | 1 | 18–18 |
+| `math_biology.b12` | math_biology | 12 | 3 | 1 | 37–38 |
+| `math_biology.b13` | math_biology | 13 | 11 | 4 | 39–41 |
+| `math_biology.b14` | math_biology | 14 | 17 | 4 | 42–44 |
+| `math_biology.b15` | math_biology | 15 | 6 | 5 | 45–47 |
+| `math_biology.b16` | math_biology | 16 | 4 | 1 | 48–50 |
+| `math_biology.b17` | math_biology | 17 | 1 | 1 | 53–53 |
+| `math_biology.b18` | math_biology | 18 | 3 | 1 | 54–56 |
+| `mathematical_physics.b14` | mathematical_physics | 14 | 1 | 1 | 42–42 |
+| `mathematical_physics.b15` | mathematical_physics | 15 | 1 | 1 | 47–47 |
+| `mathematical_physics.b16` | mathematical_physics | 16 | 10 | 2 | 48–50 |
+| `mathematical_physics.b17` | mathematical_physics | 17 | 8 | 2 | 51–53 |
+| `mathematical_physics.b19` | mathematical_physics | 19 | 5 | 1 | 58–59 |
+| `mathematical_physics.b20` | mathematical_physics | 20 | 5 | 1 | 60–61 |
+| `mathematical_physics.b22` | mathematical_physics | 22 | 3 | 2 | 67–68 |
+| `mathematical_physics.b23` | mathematical_physics | 23 | 12 | 2 | 69–71 |
+| `mathematical_physics.b24` | mathematical_physics | 24 | 5 | 1 | 72–74 |
 | `number_theory.b2` | number_theory | 2 | 1 | 1 | 8–8 |
 | `number_theory.b3` | number_theory | 3 | 37 | 5 | 9–11 |
 | `number_theory.b4` | number_theory | 4 | 34 | 7 | 12–14 |
@@ -186,6 +239,17 @@ exists to make concrete.
 | `numerical_analysis.b12` | numerical_analysis | 12 | 7 | 1 | 36–38 |
 | `numerical_analysis.b13` | numerical_analysis | 13 | 18 | 4 | 39–41 |
 | `numerical_analysis.b14` | numerical_analysis | 14 | 1 | 1 | 42–42 |
+| `operations_research.b5` | operations_research | 5 | 1 | 1 | 17–17 |
+| `operations_research.b6` | operations_research | 6 | 8 | 2 | 18–20 |
+| `operations_research.b7` | operations_research | 7 | 5 | 2 | 21–23 |
+| `operations_research.b8` | operations_research | 8 | 3 | 2 | 24–25 |
+| `operations_research.b9` | operations_research | 9 | 3 | 1 | 28–29 |
+| `operations_research.b10` | operations_research | 10 | 8 | 2 | 30–32 |
+| `operations_research.b11` | operations_research | 11 | 6 | 1 | 34–35 |
+| `operations_research.b12` | operations_research | 12 | 7 | 3 | 36–38 |
+| `operations_research.b13` | operations_research | 13 | 2 | 1 | 39–40 |
+| `operations_research.b14` | operations_research | 14 | 5 | 2 | 42–44 |
+| `operations_research.b15` | operations_research | 15 | 2 | 1 | 46–47 |
 | `optimization.b11` | optimization | 11 | 5 | 2 | 34–35 |
 | `optimization.b12` | optimization | 12 | 48 | 10 | 36–38 |
 | `optimization.b13` | optimization | 13 | 82 | 17 | 39–41 |
@@ -224,6 +288,12 @@ exists to make concrete.
 | `real_analysis.b11` | real_analysis | 11 | 32 | 6 | 33–35 |
 | `real_analysis.b12` | real_analysis | 12 | 23 | 3 | 36–38 |
 | `real_analysis.b13` | real_analysis | 13 | 18 | 3 | 39–41 |
+| `signal_control.b12` | signal_control | 12 | 3 | 1 | 36–38 |
+| `signal_control.b13` | signal_control | 13 | 5 | 1 | 39–41 |
+| `signal_control.b14` | signal_control | 14 | 10 | 4 | 42–44 |
+| `signal_control.b15` | signal_control | 15 | 18 | 3 | 45–47 |
+| `signal_control.b16` | signal_control | 16 | 11 | 4 | 48–50 |
+| `signal_control.b17` | signal_control | 17 | 3 | 1 | 51–51 |
 | `statistics.b0` | statistics | 0 | 5 | 2 | 1–2 |
 | `statistics.b1` | statistics | 1 | 2 | 1 | 3–4 |
 | `statistics.b2` | statistics | 2 | 1 | 1 | 8–8 |
@@ -265,19 +335,19 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 300 | 8 | 56 | 39 | 79 | 34 | 0 |
-| 3 | 219 | 11 | 82 | 27 | 50 | 53 | 0 |
-| 4 | 174 | 14 | 86 | 16 | 36 | 56 | 0 |
-| 5 | 145 | 17 | 104 | 8 | 23 | 53 | 0 |
-| 6 | 132 | 20 | 130 | 9 | 21 | 53 | 0 |
-| 8 | 108 | 23 | 117 | 9 | 19 | 52 | 0 |
-| 10 | 88 | 26 | 145 | 4 | 11 | 45 | 0 |
-| 12 | 85 | 36 | 191 | 2 | 9 | 52 | 0 |
-| 15 | 72 | 42 | 172 | 1 | 3 | 43 | 0 |
-| 20 | 61 | 48 | 145 | 1 | 6 | 41 | 0 |
-| 45 | 44 | 120 | 172 | 0 | 1 | 34 | 0 |
+| 2 | 398 | 7 | 58 | 63 | 124 | 36 | 0 |
+| 3 | 289 | 9 | 82 | 38 | 78 | 55 | 0 |
+| 4 | 231 | 11 | 86 | 23 | 53 | 59 | 0 |
+| 5 | 194 | 13 | 104 | 11 | 35 | 57 | 0 |
+| 6 | 174 | 15 | 130 | 14 | 33 | 58 | 0 |
+| 8 | 144 | 18 | 117 | 11 | 27 | 60 | 0 |
+| 10 | 119 | 20 | 145 | 5 | 14 | 52 | 0 |
+| 12 | 111 | 29 | 191 | 4 | 14 | 59 | 0 |
+| 15 | 97 | 29 | 172 | 3 | 11 | 52 | 0 |
+| 20 | 82 | 37 | 145 | 2 | 8 | 49 | 0 |
+| 45 | 61 | 47 | 172 | 2 | 5 | 44 | 0 |
 
-**No width is clean.** Small widths fragment, at 3 there are 27 singleton units, which is a
+**No width is clean.** Small widths fragment, at 3 there are 38 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
 units too large to assess: at 45 the partition is just the 17 domains themselves, whose
 largest is 128 concepts. The usable widths trade fragmentation against size rather than
@@ -292,7 +362,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**289 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**340 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -307,81 +377,101 @@ Unresolvable subdomains:
 `abstract_algebra.rings`
 
 `abstract_algebra.structures`
+`act.credibility_ruin`
+`act.life_contingencies`
+`act.loss_models`
+
+`act.premiums_reserves`
+`act.survival`
 `ag.affine`
 `ag.curves`
-`ag.local_geometry`
 
+`ag.local_geometry`
 `ag.projective`
 `ag.sheaves_schemes`
 `algebra.conics`
-`algebra.equations`
 
+`algebra.equations`
 `algebra.exponential`
 `algebra.factoring`
 `algebra.func`
-`algebra.functions`
 
+`algebra.functions`
 `algebra.inequalities`
 `algebra.linear`
 `algebra.logarithms`
-`algebra.poly`
 
+`algebra.poly`
 `algebra.polynomials`
 `algebra.quadratics`
 `algebra.radicals`
-`algebra.rational`
 
+`algebra.rational`
 `algebra.sequences`
 `algebra.systems`
 `arithmetic.addition`
-`arithmetic.decimals_intro`
 
+`arithmetic.decimals_intro`
 `arithmetic.division`
 `arithmetic.estimation`
 `arithmetic.exponents`
-`arithmetic.factors`
 
+`arithmetic.factors`
 `arithmetic.multiplication`
 `arithmetic.negatives`
 `arithmetic.order_of_operations`
-`arithmetic.place_value`
 
+`arithmetic.place_value`
 `arithmetic.subtraction`
 `arithmetic.word_problems`
+`bio.biochem_neuro`
+
+`bio.epidemiology`
+`bio.interacting`
+`bio.populations`
+`bio.spatial_evolution`
+
 `calculus.advanced`
 `calculus.derivatives`
-
 `calculus.integrals`
 `calculus.limits`
+
 `calculus.multivariable`
 `calculus.polar`
-
 `calculus.sequences`
 `calculus.series`
+
 `calculus.vector`
 `cat.adjunctions_monads`
-
 `cat.basics`
 `cat.functors`
+
 `cat.limits`
 `cat.yoneda`
-
 `complex_numbers.advanced`
 `complex_numbers.basics`
+
 `complex_numbers.gaussian`
 `complex_numbers.geometry`
-
 `complex_numbers.integral`
 `complex_numbers.methods`
+
 `complex_numbers.polynomials`
 `complex_numbers.special`
-
 `complex_numbers.topology`
-`data_structures_algorithms.foundations`
-`data_structures_algorithms.graphs`
-`data_structures_algorithms.search`
+`data_structures_algorithms.data_structures`
 
+`data_structures_algorithms.foundations`
+`data_structures_algorithms.geometry_advanced`
+`data_structures_algorithms.graph_flow`
+`data_structures_algorithms.graphs`
+
+`data_structures_algorithms.hashing_probabilistic`
+`data_structures_algorithms.range_spatial`
+`data_structures_algorithms.search`
 `data_structures_algorithms.sorting`
+
+`data_structures_algorithms.strings`
 `data_structures_algorithms.trees`
 `differential_equations.asymptotics`
 `differential_equations.basics`
@@ -436,35 +526,60 @@ Unresolvable subdomains:
 `fa.spectral_theory`
 `fa.topological_vs`
 
+`finmath.black_scholes`
+`finmath.discrete_derivatives`
+`finmath.fixed_income`
+`finmath.portfolio`
+
+`finmath.rates_risk`
+`fluids.boundary_turbulence`
+`fluids.conservation`
+`fluids.elasticity`
+
+`fluids.inviscid_viscous`
+`fluids.kinematics`
 `frac.compare`
 `frac.div`
+
 `frac.mixed`
 `frac.mult`
-
 `frac.sub`
 `fractions.addition`
+
 `fractions.concept`
 `fractions.division`
-
 `fractions.equivalence`
 `fractions.mixed`
+
 `fractions.multiplication`
 `fractions.subtraction`
+`games.cooperative`
+`games.extensive_form`
 
+`games.incomplete_info`
+`games.mechanisms_auctions`
+`games.normal_form`
 `geometry.basics`
+
 `geometry.coordinate`
 `geometry.solid`
 `geometry.transform`
-
 `graph_theory.basics`
+
 `graph_theory.coloring`
 `graph_theory.connectivity`
 `graph_theory.extremal`
-
 `graph_theory.flows`
+
 `graph_theory.matching`
 `graph_theory.planarity`
 `graph_theory.spectral`
+`info.advanced`
+
+`info.channel_capacity`
+`info.continuous`
+`info.measures`
+`info.source_coding`
 
 `linear_algebra.decompositions`
 `linear_algebra.determinants`
@@ -504,171 +619,189 @@ Unresolvable subdomains:
 `machine_learning.robustness`
 `machine_learning.trees`
 `machine_learning.unsupervised`
-`mech.conservation`
+`mathphys.quantum_spectral`
 
+`mathphys.relativity_gauge`
+`mathphys.statmech_rigorous`
+`mathphys.symmetry_reps`
+`mathphys.symplectic`
+
+`mech.conservation`
 `mech.kinematics`
 `mech.newtonian`
 `mech.oscillations_analytical`
-`mech.rotation_gravity`
 
+`mech.rotation_gravity`
 `number_theory.additive`
 `number_theory.advanced`
 `number_theory.analytic`
-`number_theory.applications`
 
+`number_theory.applications`
 `number_theory.basics`
 `number_theory.computational`
 `number_theory.diophantine`
-`numerical_analysis.errors`
 
+`numerical_analysis.errors`
 `numerical_analysis.fourier`
 `numerical_analysis.integration`
 `numerical_analysis.pde`
-`numerical_analysis.roots`
 
+`numerical_analysis.roots`
 `numerical_analysis.sparse`
 `numerical_analysis.stochastic`
 `optimization.adaptive`
-`optimization.advanced`
 
+`optimization.advanced`
 `optimization.conic_apps`
 `optimization.constrained`
 `optimization.control`
-`optimization.convex`
 
+`optimization.convex`
 `optimization.decomposition`
 `optimization.discrete`
 `optimization.foundations`
-`optimization.large_scale`
 
+`optimization.large_scale`
 `optimization.learning`
 `optimization.mip`
 `optimization.multiobjective`
-`optimization.nonsmooth`
 
+`optimization.nonsmooth`
 `optimization.numerical`
 `optimization.saddle`
 `optimization.stochastic`
-`optimization.structured`
 
+`optimization.structured`
 `optimization.unconstrained`
 `optimization.variance_reduced`
+`or.inventory_supply`
+
+`or.mdp_dp`
+`or.network_flows`
+`or.queueing`
+`or.reliability_sim`
+
 `prealgebra.decimals`
 `prealgebra.equations`
-
 `prealgebra.exponents`
 `prealgebra.inequalities`
+
 `prealgebra.measurement`
 `prealgebra.negatives`
-
 `prealgebra.percentages`
 `prealgebra.ratios`
+
 `prealgebra.variables`
 `precalculus.analytic`
-
 `precalculus.conics`
 `precalculus.discrete`
+
 `precalculus.exponential`
 `precalculus.functions`
-
 `precalculus.parametric`
 `precalculus.polar`
+
 `precalculus.polynomials`
 `precalculus.rational`
-
 `precalculus.sequences`
 `precalculus.systems`
+
 `precalculus.trig`
 `precalculus.vectors`
-
 `probability_theory.characteristic`
 `probability_theory.combinatorial`
+
 `probability_theory.concentration`
 `probability_theory.convergence`
-
 `probability_theory.distributions`
 `probability_theory.foundations`
+
 `probability_theory.information`
 `probability_theory.joint`
-
 `probability_theory.joint_distributions`
 `probability_theory.limits`
+
 `probability_theory.moments`
 `probability_theory.multivariate`
-
 `probability_theory.processes`
 `probability_theory.random_variables`
+
 `probability_theory.reliability`
 `probability_theory.statistics`
-
 `probability_theory.stochastic_calculus`
 `qm.formalism_3d`
+
 `qm.foundations`
 `qm.one_d`
-
 `qm.spin_approx`
 `qm.waves_optics`
+
 `real_analysis.deriv`
 `real_analysis.limit`
-
 `real_analysis.measure`
 `real_analysis.metric`
+
 `real_analysis.order`
 `real_analysis.seq`
+`sigctrl.classical_control`
+`sigctrl.lti`
 
+`sigctrl.sampling_filters`
+`sigctrl.state_space`
+`sigctrl.transforms`
 `statistics.advanced`
+
 `statistics.central_tendency`
 `statistics.data_collection`
 `statistics.data_representation`
-
 `statistics.distributions`
+
 `statistics.inference`
 `statistics.probability`
 `statistics.regression`
-
 `statistics.spread`
+
 `thermo.entropy_engines`
 `thermo.kinetic_ensembles`
 `thermo.laws`
-
 `thermo.potentials`
+
 `thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
-
 `topology.compact`
+
 `topology.connected`
 `topology.constructions`
 `topology.covering`
-
 `topology.differential`
+
 `topology.dimension`
 `topology.geometric`
 `topology.homological`
-
 `topology.invariants`
+
 `topology.knot`
 `topology.manifolds`
 `topology.metrization`
-
 `topology.separation`
+
 `topology.surfaces`
 `trigonometry.advanced`
 `trigonometry.equations`
-
 `trigonometry.functions`
+
 `trigonometry.graphs`
 `trigonometry.hyperbolic`
 `trigonometry.identities`
-
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3480
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 4035
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
 
-- **anomaly** `singleton_units`: 27 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
+- **anomaly** `singleton_units`: 38 unit(s) hold a single concept; the spec forbids a quiz per concept, so these need merging
 
 ## Not decided here
 

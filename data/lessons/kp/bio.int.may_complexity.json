@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Food-web complexity and May's stability bound: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Food-web complexity and May's stability bound",
+      "Identify the variables, constraints and hypotheses in Food-web complexity and May's stability bound",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Food-web complexity and May's stability bound: core result",
+    "subgoals": [
+      "Explain the central statement for Food-web complexity and May's stability bound in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Food-web complexity and May's stability bound: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Food-web complexity and May's stability bound",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

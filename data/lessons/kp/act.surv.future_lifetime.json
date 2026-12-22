@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Future lifetime random variable and survival probabilities: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Future lifetime random variable and survival probabilities",
+      "Identify the variables, constraints and hypotheses in Future lifetime random variable and survival probabilities",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Future lifetime random variable and survival probabilities: core result",
+    "subgoals": [
+      "Explain the central statement for Future lifetime random variable and survival probabilities in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Future lifetime random variable and survival probabilities: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Future lifetime random variable and survival probabilities",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

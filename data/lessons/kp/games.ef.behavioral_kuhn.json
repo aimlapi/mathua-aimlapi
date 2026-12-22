@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Perfect recall and Kuhn's equivalence theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Perfect recall and Kuhn's equivalence theorem",
+      "Identify the variables, constraints and hypotheses in Perfect recall and Kuhn's equivalence theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Perfect recall and Kuhn's equivalence theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Perfect recall and Kuhn's equivalence theorem in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Perfect recall and Kuhn's equivalence theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Perfect recall and Kuhn's equivalence theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

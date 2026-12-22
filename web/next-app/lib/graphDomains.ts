@@ -37,6 +37,15 @@ const DOMAIN_COLORS = {
   electromagnetism: '#38bdf8',
   thermodynamics_statmech: '#f97316',
   quantum_mechanics: '#a855f7',
+  game_theory: '#ec4899',
+  information_theory: '#14b8a6',
+  continuum_fluid_mechanics: '#06b6d4',
+  financial_math: '#10b981',
+  actuarial_math: '#84cc16',
+  math_biology: '#22c55e',
+  signal_control: '#eab308',
+  operations_research: '#6366f1',
+  mathematical_physics: '#e11d48',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -74,6 +83,15 @@ const DOMAIN_COLORS_LIGHT = {
   electromagnetism: '#0369a1',
   thermodynamics_statmech: '#c2410c',
   quantum_mechanics: '#7e22ce',
+  game_theory: '#be185d',
+  information_theory: '#0f766e',
+  continuum_fluid_mechanics: '#0e7490',
+  financial_math: '#047857',
+  actuarial_math: '#4d7c0f',
+  math_biology: '#15803d',
+  signal_control: '#a16207',
+  operations_research: '#4338ca',
+  mathematical_physics: '#9f1239',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -111,6 +129,15 @@ export const DOMAIN_ORDER = [
   'electromagnetism',
   'thermodynamics_statmech',
   'quantum_mechanics',
+  'game_theory',
+  'information_theory',
+  'continuum_fluid_mechanics',
+  'financial_math',
+  'actuarial_math',
+  'math_biology',
+  'signal_control',
+  'operations_research',
+  'mathematical_physics',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -148,6 +175,15 @@ export const DOMAIN_LABELS = {
   electromagnetism: 'Electromagnetism',
   thermodynamics_statmech: 'Thermodynamics & Statistical Mechanics',
   quantum_mechanics: 'Waves, Optics & Quantum Mechanics',
+  game_theory: 'Game Theory & Mechanism Design',
+  information_theory: 'Information Theory',
+  continuum_fluid_mechanics: 'Continuum Mechanics & Fluid Dynamics',
+  financial_math: 'Financial Mathematics',
+  actuarial_math: 'Actuarial Mathematics',
+  math_biology: 'Mathematical Biology',
+  signal_control: 'Signal Processing & Control',
+  operations_research: 'Operations Research',
+  mathematical_physics: 'Mathematical Physics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

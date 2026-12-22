@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Inviscid flow and the Euler equations: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Inviscid flow and the Euler equations",
+      "Identify the variables, constraints and hypotheses in Inviscid flow and the Euler equations",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Inviscid flow and the Euler equations: core result",
+    "subgoals": [
+      "Explain the central statement for Inviscid flow and the Euler equations in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Inviscid flow and the Euler equations: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Inviscid flow and the Euler equations",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -37,6 +37,7 @@ func Register(reg *generator.Registry) {
 	} {
 		reg.Register(id, &dsaGen{kind: kind})
 	}
+	registerWave29(reg)
 }
 
 type dsaGen struct{ kind string }

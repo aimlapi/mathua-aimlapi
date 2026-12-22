@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Project crashing and time-cost tradeoffs: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Project crashing and time-cost tradeoffs",
+      "Identify the variables, constraints and hypotheses in Project crashing and time-cost tradeoffs",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Project crashing and time-cost tradeoffs: core result",
+    "subgoals": [
+      "Explain the central statement for Project crashing and time-cost tradeoffs in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Project crashing and time-cost tradeoffs: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Project crashing and time-cost tradeoffs",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

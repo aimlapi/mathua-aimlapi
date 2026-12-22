@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Hysteresis and multistable ecological outbreaks: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Hysteresis and multistable ecological outbreaks",
+      "Identify the variables, constraints and hypotheses in Hysteresis and multistable ecological outbreaks",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Hysteresis and multistable ecological outbreaks: core result",
+    "subgoals": [
+      "Explain the central statement for Hysteresis and multistable ecological outbreaks in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Hysteresis and multistable ecological outbreaks: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Hysteresis and multistable ecological outbreaks",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

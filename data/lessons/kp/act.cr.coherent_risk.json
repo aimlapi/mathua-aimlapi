@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Artzner axioms and coherent risk measures: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Artzner axioms and coherent risk measures",
+      "Identify the variables, constraints and hypotheses in Artzner axioms and coherent risk measures",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Artzner axioms and coherent risk measures: core result",
+    "subgoals": [
+      "Explain the central statement for Artzner axioms and coherent risk measures in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Artzner axioms and coherent risk measures: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Artzner axioms and coherent risk measures",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

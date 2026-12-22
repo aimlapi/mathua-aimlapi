@@ -1,0 +1,2477 @@
+{
+  "wave": 21,
+  "pilot_size": 10,
+  "domain_adds": {
+    "game_theory": 50
+  },
+  "concepts": [
+    {
+      "id": "games.nf.strategic_form",
+      "label": "Normal-form games and payoff matrices",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "optim.zero_sum_game",
+        "prob.expect.total"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Normal-form games and payoff matrices: definitions and notation",
+        "Normal-form games and payoff matrices: core result",
+        "Normal-form games and payoff matrices: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Normal-form games and payoff matrices: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Normal-form games and payoff matrices",
+            "Identify the variables, constraints and hypotheses in Normal-form games and payoff matrices",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Normal-form games and payoff matrices: core result",
+          "subgoals": [
+            "Explain the central statement for Normal-form games and payoff matrices in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Normal-form games and payoff matrices: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Normal-form games and payoff matrices",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.strategic_form.md"
+    },
+    {
+      "id": "games.nf.strict_dominance",
+      "label": "Strict dominance and dominant-strategy equilibria",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strategic_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Strict dominance and dominant-strategy equilibria: definitions and notation",
+        "Strict dominance and dominant-strategy equilibria: core result",
+        "Strict dominance and dominant-strategy equilibria: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Strict dominance and dominant-strategy equilibria: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Strict dominance and dominant-strategy equilibria",
+            "Identify the variables, constraints and hypotheses in Strict dominance and dominant-strategy equilibria",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Strict dominance and dominant-strategy equilibria: core result",
+          "subgoals": [
+            "Explain the central statement for Strict dominance and dominant-strategy equilibria in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Strict dominance and dominant-strategy equilibria: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Strict dominance and dominant-strategy equilibria",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.strict_dominance.md"
+    },
+    {
+      "id": "games.nf.weak_dominance",
+      "label": "Weak dominance and iterated elimination",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strict_dominance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Weak dominance and iterated elimination: definitions and notation",
+        "Weak dominance and iterated elimination: core result",
+        "Weak dominance and iterated elimination: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Weak dominance and iterated elimination: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Weak dominance and iterated elimination",
+            "Identify the variables, constraints and hypotheses in Weak dominance and iterated elimination",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Weak dominance and iterated elimination: core result",
+          "subgoals": [
+            "Explain the central statement for Weak dominance and iterated elimination in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Weak dominance and iterated elimination: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Weak dominance and iterated elimination",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.weak_dominance.md"
+    },
+    {
+      "id": "games.nf.best_response",
+      "label": "Best-response correspondences",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strategic_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Best-response correspondences: definitions and notation",
+        "Best-response correspondences: core result",
+        "Best-response correspondences: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Best-response correspondences: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Best-response correspondences",
+            "Identify the variables, constraints and hypotheses in Best-response correspondences",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Best-response correspondences: core result",
+          "subgoals": [
+            "Explain the central statement for Best-response correspondences in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Best-response correspondences: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Best-response correspondences",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.best_response.md"
+    },
+    {
+      "id": "games.nf.pure_nash",
+      "label": "Pure-strategy Nash equilibrium",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.best_response"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Pure-strategy Nash equilibrium: definitions and notation",
+        "Pure-strategy Nash equilibrium: core result",
+        "Pure-strategy Nash equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Pure-strategy Nash equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Pure-strategy Nash equilibrium",
+            "Identify the variables, constraints and hypotheses in Pure-strategy Nash equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Pure-strategy Nash equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Pure-strategy Nash equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Pure-strategy Nash equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Pure-strategy Nash equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.pure_nash.md"
+    },
+    {
+      "id": "games.nf.mixed_strategies",
+      "label": "Mixed strategies and expected payoffs",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.pure_nash",
+        "prob.expect.total"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mixed strategies and expected payoffs: definitions and notation",
+        "Mixed strategies and expected payoffs: core result",
+        "Mixed strategies and expected payoffs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mixed strategies and expected payoffs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mixed strategies and expected payoffs",
+            "Identify the variables, constraints and hypotheses in Mixed strategies and expected payoffs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mixed strategies and expected payoffs: core result",
+          "subgoals": [
+            "Explain the central statement for Mixed strategies and expected payoffs in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mixed strategies and expected payoffs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mixed strategies and expected payoffs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.mixed_strategies.md"
+    },
+    {
+      "id": "games.nf.indifference_support",
+      "label": "Indifference principle and support enumeration",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.mixed_strategies"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Indifference principle and support enumeration: definitions and notation",
+        "Indifference principle and support enumeration: core result",
+        "Indifference principle and support enumeration: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Indifference principle and support enumeration: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Indifference principle and support enumeration",
+            "Identify the variables, constraints and hypotheses in Indifference principle and support enumeration",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Indifference principle and support enumeration: core result",
+          "subgoals": [
+            "Explain the central statement for Indifference principle and support enumeration in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Indifference principle and support enumeration: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Indifference principle and support enumeration",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.indifference_support.md"
+    },
+    {
+      "id": "games.nf.nash_existence",
+      "label": "Nash's existence theorem for finite games",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.indifference_support"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Nash's existence theorem for finite games: definitions and notation",
+        "Nash's existence theorem for finite games: core result",
+        "Nash's existence theorem for finite games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Nash's existence theorem for finite games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Nash's existence theorem for finite games",
+            "Identify the variables, constraints and hypotheses in Nash's existence theorem for finite games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Nash's existence theorem for finite games: core result",
+          "subgoals": [
+            "Explain the central statement for Nash's existence theorem for finite games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Nash's existence theorem for finite games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Nash's existence theorem for finite games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.nash_existence.md"
+    },
+    {
+      "id": "games.nf.correlated_equilibrium",
+      "label": "Correlated equilibrium and linear constraints",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.nash_existence",
+        "optim.lp_standard_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Correlated equilibrium and linear constraints: definitions and notation",
+        "Correlated equilibrium and linear constraints: core result",
+        "Correlated equilibrium and linear constraints: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Correlated equilibrium and linear constraints: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Correlated equilibrium and linear constraints",
+            "Identify the variables, constraints and hypotheses in Correlated equilibrium and linear constraints",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Correlated equilibrium and linear constraints: core result",
+          "subgoals": [
+            "Explain the central statement for Correlated equilibrium and linear constraints in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Correlated equilibrium and linear constraints: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Correlated equilibrium and linear constraints",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.correlated_equilibrium.md"
+    },
+    {
+      "id": "games.nf.potential_congestion",
+      "label": "Potential games and congestion equilibria",
+      "domain": "game_theory",
+      "subdomain": "games.normal_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.pure_nash"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Potential games and congestion equilibria: definitions and notation",
+        "Potential games and congestion equilibria: core result",
+        "Potential games and congestion equilibria: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Potential games and congestion equilibria: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Potential games and congestion equilibria",
+            "Identify the variables, constraints and hypotheses in Potential games and congestion equilibria",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Potential games and congestion equilibria: core result",
+          "subgoals": [
+            "Explain the central statement for Potential games and congestion equilibria in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Potential games and congestion equilibria: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Potential games and congestion equilibria",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.nf.potential_congestion.md"
+    },
+    {
+      "id": "games.ef.game_trees",
+      "label": "Extensive-form games and information sets",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strategic_form",
+        "discrete.graphs.trees"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Extensive-form games and information sets: definitions and notation",
+        "Extensive-form games and information sets: core result",
+        "Extensive-form games and information sets: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Extensive-form games and information sets: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Extensive-form games and information sets",
+            "Identify the variables, constraints and hypotheses in Extensive-form games and information sets",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Extensive-form games and information sets: core result",
+          "subgoals": [
+            "Explain the central statement for Extensive-form games and information sets in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Extensive-form games and information sets: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Extensive-form games and information sets",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.game_trees.md"
+    },
+    {
+      "id": "games.ef.backward_induction",
+      "label": "Backward induction in perfect-information games",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.game_trees"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Backward induction in perfect-information games: definitions and notation",
+        "Backward induction in perfect-information games: core result",
+        "Backward induction in perfect-information games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Backward induction in perfect-information games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Backward induction in perfect-information games",
+            "Identify the variables, constraints and hypotheses in Backward induction in perfect-information games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Backward induction in perfect-information games: core result",
+          "subgoals": [
+            "Explain the central statement for Backward induction in perfect-information games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Backward induction in perfect-information games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Backward induction in perfect-information games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.backward_induction.md"
+    },
+    {
+      "id": "games.ef.subgame_perfect",
+      "label": "Subgame-perfect Nash equilibrium",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.backward_induction",
+        "games.nf.pure_nash"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Subgame-perfect Nash equilibrium: definitions and notation",
+        "Subgame-perfect Nash equilibrium: core result",
+        "Subgame-perfect Nash equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Subgame-perfect Nash equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Subgame-perfect Nash equilibrium",
+            "Identify the variables, constraints and hypotheses in Subgame-perfect Nash equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Subgame-perfect Nash equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Subgame-perfect Nash equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Subgame-perfect Nash equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Subgame-perfect Nash equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.subgame_perfect.md"
+    },
+    {
+      "id": "games.ef.credible_threats",
+      "label": "Commitment, credible threats and Stackelberg leadership",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.subgame_perfect"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Commitment, credible threats and Stackelberg leadership: definitions and notation",
+        "Commitment, credible threats and Stackelberg leadership: core result",
+        "Commitment, credible threats and Stackelberg leadership: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Commitment, credible threats and Stackelberg leadership: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Commitment, credible threats and Stackelberg leadership",
+            "Identify the variables, constraints and hypotheses in Commitment, credible threats and Stackelberg leadership",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Commitment, credible threats and Stackelberg leadership: core result",
+          "subgoals": [
+            "Explain the central statement for Commitment, credible threats and Stackelberg leadership in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Commitment, credible threats and Stackelberg leadership: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Commitment, credible threats and Stackelberg leadership",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.credible_threats.md"
+    },
+    {
+      "id": "games.ef.finitely_repeated",
+      "label": "Finitely repeated games and unraveling",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.subgame_perfect"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finitely repeated games and unraveling: definitions and notation",
+        "Finitely repeated games and unraveling: core result",
+        "Finitely repeated games and unraveling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finitely repeated games and unraveling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finitely repeated games and unraveling",
+            "Identify the variables, constraints and hypotheses in Finitely repeated games and unraveling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finitely repeated games and unraveling: core result",
+          "subgoals": [
+            "Explain the central statement for Finitely repeated games and unraveling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finitely repeated games and unraveling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finitely repeated games and unraveling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.finitely_repeated.md"
+    },
+    {
+      "id": "games.ef.infinitely_repeated",
+      "label": "Infinitely repeated games and discounted payoffs",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.finitely_repeated"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Infinitely repeated games and discounted payoffs: definitions and notation",
+        "Infinitely repeated games and discounted payoffs: core result",
+        "Infinitely repeated games and discounted payoffs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Infinitely repeated games and discounted payoffs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Infinitely repeated games and discounted payoffs",
+            "Identify the variables, constraints and hypotheses in Infinitely repeated games and discounted payoffs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Infinitely repeated games and discounted payoffs: core result",
+          "subgoals": [
+            "Explain the central statement for Infinitely repeated games and discounted payoffs in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Infinitely repeated games and discounted payoffs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Infinitely repeated games and discounted payoffs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.infinitely_repeated.md"
+    },
+    {
+      "id": "games.ef.grim_trigger",
+      "label": "Trigger strategies and patience thresholds",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.infinitely_repeated"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Trigger strategies and patience thresholds: definitions and notation",
+        "Trigger strategies and patience thresholds: core result",
+        "Trigger strategies and patience thresholds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Trigger strategies and patience thresholds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Trigger strategies and patience thresholds",
+            "Identify the variables, constraints and hypotheses in Trigger strategies and patience thresholds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Trigger strategies and patience thresholds: core result",
+          "subgoals": [
+            "Explain the central statement for Trigger strategies and patience thresholds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Trigger strategies and patience thresholds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Trigger strategies and patience thresholds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.grim_trigger.md"
+    },
+    {
+      "id": "games.ef.folk_theorem",
+      "label": "Folk theorem for repeated games",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.grim_trigger"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Folk theorem for repeated games: definitions and notation",
+        "Folk theorem for repeated games: core result",
+        "Folk theorem for repeated games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Folk theorem for repeated games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Folk theorem for repeated games",
+            "Identify the variables, constraints and hypotheses in Folk theorem for repeated games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Folk theorem for repeated games: core result",
+          "subgoals": [
+            "Explain the central statement for Folk theorem for repeated games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Folk theorem for repeated games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Folk theorem for repeated games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.folk_theorem.md"
+    },
+    {
+      "id": "games.ef.rubinstein_bargaining",
+      "label": "Alternating-offer Rubinstein bargaining",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.infinitely_repeated"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Alternating-offer Rubinstein bargaining: definitions and notation",
+        "Alternating-offer Rubinstein bargaining: core result",
+        "Alternating-offer Rubinstein bargaining: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Alternating-offer Rubinstein bargaining: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Alternating-offer Rubinstein bargaining",
+            "Identify the variables, constraints and hypotheses in Alternating-offer Rubinstein bargaining",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Alternating-offer Rubinstein bargaining: core result",
+          "subgoals": [
+            "Explain the central statement for Alternating-offer Rubinstein bargaining in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Alternating-offer Rubinstein bargaining: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Alternating-offer Rubinstein bargaining",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.rubinstein_bargaining.md"
+    },
+    {
+      "id": "games.ef.behavioral_kuhn",
+      "label": "Perfect recall and Kuhn's equivalence theorem",
+      "domain": "game_theory",
+      "subdomain": "games.extensive_form",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.ef.game_trees",
+        "games.nf.mixed_strategies"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Perfect recall and Kuhn's equivalence theorem: definitions and notation",
+        "Perfect recall and Kuhn's equivalence theorem: core result",
+        "Perfect recall and Kuhn's equivalence theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Perfect recall and Kuhn's equivalence theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Perfect recall and Kuhn's equivalence theorem",
+            "Identify the variables, constraints and hypotheses in Perfect recall and Kuhn's equivalence theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Perfect recall and Kuhn's equivalence theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Perfect recall and Kuhn's equivalence theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Perfect recall and Kuhn's equivalence theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Perfect recall and Kuhn's equivalence theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.ef.behavioral_kuhn.md"
+    },
+    {
+      "id": "games.inc.bayesian_games",
+      "label": "Bayesian games and private types",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.mixed_strategies",
+        "prob.bayes.prior"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bayesian games and private types: definitions and notation",
+        "Bayesian games and private types: core result",
+        "Bayesian games and private types: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bayesian games and private types: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bayesian games and private types",
+            "Identify the variables, constraints and hypotheses in Bayesian games and private types",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bayesian games and private types: core result",
+          "subgoals": [
+            "Explain the central statement for Bayesian games and private types in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bayesian games and private types: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bayesian games and private types",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.bayesian_games.md"
+    },
+    {
+      "id": "games.inc.bayes_nash",
+      "label": "Bayesian Nash equilibrium",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.bayesian_games"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bayesian Nash equilibrium: definitions and notation",
+        "Bayesian Nash equilibrium: core result",
+        "Bayesian Nash equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bayesian Nash equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bayesian Nash equilibrium",
+            "Identify the variables, constraints and hypotheses in Bayesian Nash equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bayesian Nash equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Bayesian Nash equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bayesian Nash equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bayesian Nash equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.bayes_nash.md"
+    },
+    {
+      "id": "games.inc.signaling_games",
+      "label": "Signaling games and Spence education",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.bayes_nash",
+        "games.ef.game_trees"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Signaling games and Spence education: definitions and notation",
+        "Signaling games and Spence education: core result",
+        "Signaling games and Spence education: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Signaling games and Spence education: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Signaling games and Spence education",
+            "Identify the variables, constraints and hypotheses in Signaling games and Spence education",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Signaling games and Spence education: core result",
+          "subgoals": [
+            "Explain the central statement for Signaling games and Spence education in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Signaling games and Spence education: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Signaling games and Spence education",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.signaling_games.md"
+    },
+    {
+      "id": "games.inc.perfect_bayesian",
+      "label": "Perfect Bayesian equilibrium and belief updating",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.signaling_games",
+        "games.ef.subgame_perfect"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Perfect Bayesian equilibrium and belief updating: definitions and notation",
+        "Perfect Bayesian equilibrium and belief updating: core result",
+        "Perfect Bayesian equilibrium and belief updating: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Perfect Bayesian equilibrium and belief updating: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Perfect Bayesian equilibrium and belief updating",
+            "Identify the variables, constraints and hypotheses in Perfect Bayesian equilibrium and belief updating",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Perfect Bayesian equilibrium and belief updating: core result",
+          "subgoals": [
+            "Explain the central statement for Perfect Bayesian equilibrium and belief updating in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Perfect Bayesian equilibrium and belief updating: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Perfect Bayesian equilibrium and belief updating",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.perfect_bayesian.md"
+    },
+    {
+      "id": "games.inc.separating_pooling",
+      "label": "Separating, pooling and hybrid signaling equilibria",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.perfect_bayesian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Separating, pooling and hybrid signaling equilibria: definitions and notation",
+        "Separating, pooling and hybrid signaling equilibria: core result",
+        "Separating, pooling and hybrid signaling equilibria: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Separating, pooling and hybrid signaling equilibria: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Separating, pooling and hybrid signaling equilibria",
+            "Identify the variables, constraints and hypotheses in Separating, pooling and hybrid signaling equilibria",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Separating, pooling and hybrid signaling equilibria: core result",
+          "subgoals": [
+            "Explain the central statement for Separating, pooling and hybrid signaling equilibria in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Separating, pooling and hybrid signaling equilibria: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Separating, pooling and hybrid signaling equilibria",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.separating_pooling.md"
+    },
+    {
+      "id": "games.inc.cheap_talk",
+      "label": "Cheap talk and Crawford-Sobel partitions",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.perfect_bayesian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cheap talk and Crawford-Sobel partitions: definitions and notation",
+        "Cheap talk and Crawford-Sobel partitions: core result",
+        "Cheap talk and Crawford-Sobel partitions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cheap talk and Crawford-Sobel partitions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cheap talk and Crawford-Sobel partitions",
+            "Identify the variables, constraints and hypotheses in Cheap talk and Crawford-Sobel partitions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cheap talk and Crawford-Sobel partitions: core result",
+          "subgoals": [
+            "Explain the central statement for Cheap talk and Crawford-Sobel partitions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cheap talk and Crawford-Sobel partitions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cheap talk and Crawford-Sobel partitions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.cheap_talk.md"
+    },
+    {
+      "id": "games.inc.screening_selection",
+      "label": "Screening menus and adverse selection",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.bayes_nash"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Screening menus and adverse selection: definitions and notation",
+        "Screening menus and adverse selection: core result",
+        "Screening menus and adverse selection: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Screening menus and adverse selection: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Screening menus and adverse selection",
+            "Identify the variables, constraints and hypotheses in Screening menus and adverse selection",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Screening menus and adverse selection: core result",
+          "subgoals": [
+            "Explain the central statement for Screening menus and adverse selection in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Screening menus and adverse selection: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Screening menus and adverse selection",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.screening_selection.md"
+    },
+    {
+      "id": "games.inc.moral_hazard",
+      "label": "Moral hazard and hidden-action contracts",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.screening_selection"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Moral hazard and hidden-action contracts: definitions and notation",
+        "Moral hazard and hidden-action contracts: core result",
+        "Moral hazard and hidden-action contracts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Moral hazard and hidden-action contracts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Moral hazard and hidden-action contracts",
+            "Identify the variables, constraints and hypotheses in Moral hazard and hidden-action contracts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Moral hazard and hidden-action contracts: core result",
+          "subgoals": [
+            "Explain the central statement for Moral hazard and hidden-action contracts in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Moral hazard and hidden-action contracts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Moral hazard and hidden-action contracts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.moral_hazard.md"
+    },
+    {
+      "id": "games.inc.global_games",
+      "label": "Global games and equilibrium selection",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.bayes_nash"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Global games and equilibrium selection: definitions and notation",
+        "Global games and equilibrium selection: core result",
+        "Global games and equilibrium selection: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Global games and equilibrium selection: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Global games and equilibrium selection",
+            "Identify the variables, constraints and hypotheses in Global games and equilibrium selection",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Global games and equilibrium selection: core result",
+          "subgoals": [
+            "Explain the central statement for Global games and equilibrium selection in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Global games and equilibrium selection: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Global games and equilibrium selection",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.global_games.md"
+    },
+    {
+      "id": "games.inc.reputation_incomplete",
+      "label": "Reputation building under incomplete information",
+      "domain": "game_theory",
+      "subdomain": "games.incomplete_info",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.perfect_bayesian",
+        "games.ef.finitely_repeated"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reputation building under incomplete information: definitions and notation",
+        "Reputation building under incomplete information: core result",
+        "Reputation building under incomplete information: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reputation building under incomplete information: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reputation building under incomplete information",
+            "Identify the variables, constraints and hypotheses in Reputation building under incomplete information",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reputation building under incomplete information: core result",
+          "subgoals": [
+            "Explain the central statement for Reputation building under incomplete information in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reputation building under incomplete information: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reputation building under incomplete information",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.inc.reputation_incomplete.md"
+    },
+    {
+      "id": "games.coop.tu_games",
+      "label": "Transferable-utility coalitional games",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strategic_form",
+        "discrete.sets.powerset"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Transferable-utility coalitional games: definitions and notation",
+        "Transferable-utility coalitional games: core result",
+        "Transferable-utility coalitional games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Transferable-utility coalitional games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Transferable-utility coalitional games",
+            "Identify the variables, constraints and hypotheses in Transferable-utility coalitional games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Transferable-utility coalitional games: core result",
+          "subgoals": [
+            "Explain the central statement for Transferable-utility coalitional games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Transferable-utility coalitional games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Transferable-utility coalitional games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.tu_games.md"
+    },
+    {
+      "id": "games.coop.core_imputations",
+      "label": "Imputations and the core of a coalitional game",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.tu_games"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Imputations and the core of a coalitional game: definitions and notation",
+        "Imputations and the core of a coalitional game: core result",
+        "Imputations and the core of a coalitional game: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Imputations and the core of a coalitional game: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Imputations and the core of a coalitional game",
+            "Identify the variables, constraints and hypotheses in Imputations and the core of a coalitional game",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Imputations and the core of a coalitional game: core result",
+          "subgoals": [
+            "Explain the central statement for Imputations and the core of a coalitional game in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Imputations and the core of a coalitional game: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Imputations and the core of a coalitional game",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.core_imputations.md"
+    },
+    {
+      "id": "games.coop.bondareva_shapley",
+      "label": "Balanced collections and the Bondareva-Shapley theorem",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.core_imputations",
+        "optim.strong_duality"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Balanced collections and the Bondareva-Shapley theorem: definitions and notation",
+        "Balanced collections and the Bondareva-Shapley theorem: core result",
+        "Balanced collections and the Bondareva-Shapley theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Balanced collections and the Bondareva-Shapley theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Balanced collections and the Bondareva-Shapley theorem",
+            "Identify the variables, constraints and hypotheses in Balanced collections and the Bondareva-Shapley theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Balanced collections and the Bondareva-Shapley theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Balanced collections and the Bondareva-Shapley theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Balanced collections and the Bondareva-Shapley theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Balanced collections and the Bondareva-Shapley theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.bondareva_shapley.md"
+    },
+    {
+      "id": "games.coop.shapley_value",
+      "label": "Shapley value and marginal contributions",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.tu_games",
+        "discrete.combinatorics.factorial"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Shapley value and marginal contributions: definitions and notation",
+        "Shapley value and marginal contributions: core result",
+        "Shapley value and marginal contributions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Shapley value and marginal contributions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Shapley value and marginal contributions",
+            "Identify the variables, constraints and hypotheses in Shapley value and marginal contributions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Shapley value and marginal contributions: core result",
+          "subgoals": [
+            "Explain the central statement for Shapley value and marginal contributions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Shapley value and marginal contributions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Shapley value and marginal contributions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.shapley_value.md"
+    },
+    {
+      "id": "games.coop.banzhaf_index",
+      "label": "Weighted voting games and Banzhaf power index",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.shapley_value"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Weighted voting games and Banzhaf power index: definitions and notation",
+        "Weighted voting games and Banzhaf power index: core result",
+        "Weighted voting games and Banzhaf power index: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Weighted voting games and Banzhaf power index: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Weighted voting games and Banzhaf power index",
+            "Identify the variables, constraints and hypotheses in Weighted voting games and Banzhaf power index",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Weighted voting games and Banzhaf power index: core result",
+          "subgoals": [
+            "Explain the central statement for Weighted voting games and Banzhaf power index in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Weighted voting games and Banzhaf power index: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Weighted voting games and Banzhaf power index",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.banzhaf_index.md"
+    },
+    {
+      "id": "games.coop.nucleolus",
+      "label": "Excess vectors and the nucleolus",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.core_imputations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Excess vectors and the nucleolus: definitions and notation",
+        "Excess vectors and the nucleolus: core result",
+        "Excess vectors and the nucleolus: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Excess vectors and the nucleolus: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Excess vectors and the nucleolus",
+            "Identify the variables, constraints and hypotheses in Excess vectors and the nucleolus",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Excess vectors and the nucleolus: core result",
+          "subgoals": [
+            "Explain the central statement for Excess vectors and the nucleolus in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Excess vectors and the nucleolus: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Excess vectors and the nucleolus",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.nucleolus.md"
+    },
+    {
+      "id": "games.coop.convex_games",
+      "label": "Supermodular convex cooperative games",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.shapley_value",
+        "games.coop.core_imputations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Supermodular convex cooperative games: definitions and notation",
+        "Supermodular convex cooperative games: core result",
+        "Supermodular convex cooperative games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Supermodular convex cooperative games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Supermodular convex cooperative games",
+            "Identify the variables, constraints and hypotheses in Supermodular convex cooperative games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Supermodular convex cooperative games: core result",
+          "subgoals": [
+            "Explain the central statement for Supermodular convex cooperative games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Supermodular convex cooperative games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Supermodular convex cooperative games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.convex_games.md"
+    },
+    {
+      "id": "games.coop.stable_matching",
+      "label": "Two-sided matching and Gale-Shapley deferred acceptance",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.core_imputations",
+        "graph.stable_matching"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Two-sided matching and Gale-Shapley deferred acceptance: definitions and notation",
+        "Two-sided matching and Gale-Shapley deferred acceptance: core result",
+        "Two-sided matching and Gale-Shapley deferred acceptance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Two-sided matching and Gale-Shapley deferred acceptance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Two-sided matching and Gale-Shapley deferred acceptance",
+            "Identify the variables, constraints and hypotheses in Two-sided matching and Gale-Shapley deferred acceptance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Two-sided matching and Gale-Shapley deferred acceptance: core result",
+          "subgoals": [
+            "Explain the central statement for Two-sided matching and Gale-Shapley deferred acceptance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Two-sided matching and Gale-Shapley deferred acceptance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Two-sided matching and Gale-Shapley deferred acceptance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.stable_matching.md"
+    },
+    {
+      "id": "games.coop.top_trading_cycles",
+      "label": "House allocation and top trading cycles",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.stable_matching"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "House allocation and top trading cycles: definitions and notation",
+        "House allocation and top trading cycles: core result",
+        "House allocation and top trading cycles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "House allocation and top trading cycles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for House allocation and top trading cycles",
+            "Identify the variables, constraints and hypotheses in House allocation and top trading cycles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "House allocation and top trading cycles: core result",
+          "subgoals": [
+            "Explain the central statement for House allocation and top trading cycles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "House allocation and top trading cycles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for House allocation and top trading cycles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.top_trading_cycles.md"
+    },
+    {
+      "id": "games.coop.coalition_formation",
+      "label": "Hedonic games and coalition structure stability",
+      "domain": "game_theory",
+      "subdomain": "games.cooperative",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.coop.tu_games"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hedonic games and coalition structure stability: definitions and notation",
+        "Hedonic games and coalition structure stability: core result",
+        "Hedonic games and coalition structure stability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hedonic games and coalition structure stability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hedonic games and coalition structure stability",
+            "Identify the variables, constraints and hypotheses in Hedonic games and coalition structure stability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hedonic games and coalition structure stability: core result",
+          "subgoals": [
+            "Explain the central statement for Hedonic games and coalition structure stability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hedonic games and coalition structure stability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hedonic games and coalition structure stability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.coop.coalition_formation.md"
+    },
+    {
+      "id": "games.mech.social_choice",
+      "label": "Social choice rules and Condorcet paradox",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.strategic_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Social choice rules and Condorcet paradox: definitions and notation",
+        "Social choice rules and Condorcet paradox: core result",
+        "Social choice rules and Condorcet paradox: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Social choice rules and Condorcet paradox: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Social choice rules and Condorcet paradox",
+            "Identify the variables, constraints and hypotheses in Social choice rules and Condorcet paradox",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Social choice rules and Condorcet paradox: core result",
+          "subgoals": [
+            "Explain the central statement for Social choice rules and Condorcet paradox in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Social choice rules and Condorcet paradox: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Social choice rules and Condorcet paradox",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.social_choice.md"
+    },
+    {
+      "id": "games.mech.arrow_impossibility",
+      "label": "Arrow's impossibility theorem",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.social_choice"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Arrow's impossibility theorem: definitions and notation",
+        "Arrow's impossibility theorem: core result",
+        "Arrow's impossibility theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Arrow's impossibility theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Arrow's impossibility theorem",
+            "Identify the variables, constraints and hypotheses in Arrow's impossibility theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Arrow's impossibility theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Arrow's impossibility theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Arrow's impossibility theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Arrow's impossibility theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.arrow_impossibility.md"
+    },
+    {
+      "id": "games.mech.gibbard_satterthwaite",
+      "label": "Strategy-proofness and Gibbard-Satterthwaite",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.arrow_impossibility"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Strategy-proofness and Gibbard-Satterthwaite: definitions and notation",
+        "Strategy-proofness and Gibbard-Satterthwaite: core result",
+        "Strategy-proofness and Gibbard-Satterthwaite: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Strategy-proofness and Gibbard-Satterthwaite: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Strategy-proofness and Gibbard-Satterthwaite",
+            "Identify the variables, constraints and hypotheses in Strategy-proofness and Gibbard-Satterthwaite",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Strategy-proofness and Gibbard-Satterthwaite: core result",
+          "subgoals": [
+            "Explain the central statement for Strategy-proofness and Gibbard-Satterthwaite in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Strategy-proofness and Gibbard-Satterthwaite: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Strategy-proofness and Gibbard-Satterthwaite",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.gibbard_satterthwaite.md"
+    },
+    {
+      "id": "games.mech.revelation_principle",
+      "label": "Direct mechanisms and the revelation principle",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.inc.bayes_nash",
+        "games.mech.gibbard_satterthwaite"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Direct mechanisms and the revelation principle: definitions and notation",
+        "Direct mechanisms and the revelation principle: core result",
+        "Direct mechanisms and the revelation principle: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Direct mechanisms and the revelation principle: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Direct mechanisms and the revelation principle",
+            "Identify the variables, constraints and hypotheses in Direct mechanisms and the revelation principle",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Direct mechanisms and the revelation principle: core result",
+          "subgoals": [
+            "Explain the central statement for Direct mechanisms and the revelation principle in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Direct mechanisms and the revelation principle: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Direct mechanisms and the revelation principle",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.revelation_principle.md"
+    },
+    {
+      "id": "games.mech.vickrey_second_price",
+      "label": "Second-price Vickrey and ascending English auctions",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.revelation_principle"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Second-price Vickrey and ascending English auctions: definitions and notation",
+        "Second-price Vickrey and ascending English auctions: core result",
+        "Second-price Vickrey and ascending English auctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Second-price Vickrey and ascending English auctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Second-price Vickrey and ascending English auctions",
+            "Identify the variables, constraints and hypotheses in Second-price Vickrey and ascending English auctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Second-price Vickrey and ascending English auctions: core result",
+          "subgoals": [
+            "Explain the central statement for Second-price Vickrey and ascending English auctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Second-price Vickrey and ascending English auctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Second-price Vickrey and ascending English auctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.vickrey_second_price.md"
+    },
+    {
+      "id": "games.mech.first_price_dutch",
+      "label": "First-price sealed-bid and Dutch auctions",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.vickrey_second_price"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "First-price sealed-bid and Dutch auctions: definitions and notation",
+        "First-price sealed-bid and Dutch auctions: core result",
+        "First-price sealed-bid and Dutch auctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "First-price sealed-bid and Dutch auctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for First-price sealed-bid and Dutch auctions",
+            "Identify the variables, constraints and hypotheses in First-price sealed-bid and Dutch auctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "First-price sealed-bid and Dutch auctions: core result",
+          "subgoals": [
+            "Explain the central statement for First-price sealed-bid and Dutch auctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "First-price sealed-bid and Dutch auctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for First-price sealed-bid and Dutch auctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.first_price_dutch.md"
+    },
+    {
+      "id": "games.mech.revenue_equivalence",
+      "label": "Revenue equivalence theorem",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.first_price_dutch"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Revenue equivalence theorem: definitions and notation",
+        "Revenue equivalence theorem: core result",
+        "Revenue equivalence theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Revenue equivalence theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Revenue equivalence theorem",
+            "Identify the variables, constraints and hypotheses in Revenue equivalence theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Revenue equivalence theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Revenue equivalence theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Revenue equivalence theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Revenue equivalence theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.revenue_equivalence.md"
+    },
+    {
+      "id": "games.mech.myerson_optimal",
+      "label": "Virtual valuations and Myerson optimal auctions",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.revenue_equivalence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Virtual valuations and Myerson optimal auctions: definitions and notation",
+        "Virtual valuations and Myerson optimal auctions: core result",
+        "Virtual valuations and Myerson optimal auctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Virtual valuations and Myerson optimal auctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Virtual valuations and Myerson optimal auctions",
+            "Identify the variables, constraints and hypotheses in Virtual valuations and Myerson optimal auctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Virtual valuations and Myerson optimal auctions: core result",
+          "subgoals": [
+            "Explain the central statement for Virtual valuations and Myerson optimal auctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Virtual valuations and Myerson optimal auctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Virtual valuations and Myerson optimal auctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.myerson_optimal.md"
+    },
+    {
+      "id": "games.mech.vcg_mechanisms",
+      "label": "Vickrey-Clarke-Groves mechanisms",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.vickrey_second_price",
+        "games.coop.tu_games"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Vickrey-Clarke-Groves mechanisms: definitions and notation",
+        "Vickrey-Clarke-Groves mechanisms: core result",
+        "Vickrey-Clarke-Groves mechanisms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Vickrey-Clarke-Groves mechanisms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Vickrey-Clarke-Groves mechanisms",
+            "Identify the variables, constraints and hypotheses in Vickrey-Clarke-Groves mechanisms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Vickrey-Clarke-Groves mechanisms: core result",
+          "subgoals": [
+            "Explain the central statement for Vickrey-Clarke-Groves mechanisms in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Vickrey-Clarke-Groves mechanisms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Vickrey-Clarke-Groves mechanisms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.vcg_mechanisms.md"
+    },
+    {
+      "id": "games.mech.budget_balance_ms",
+      "label": "Myerson-Satterthwaite bilateral trade impossibility",
+      "domain": "game_theory",
+      "subdomain": "games.mechanisms_auctions",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.mech.myerson_optimal",
+        "games.mech.vcg_mechanisms"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Myerson-Satterthwaite bilateral trade impossibility: definitions and notation",
+        "Myerson-Satterthwaite bilateral trade impossibility: core result",
+        "Myerson-Satterthwaite bilateral trade impossibility: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Myerson-Satterthwaite bilateral trade impossibility: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Myerson-Satterthwaite bilateral trade impossibility",
+            "Identify the variables, constraints and hypotheses in Myerson-Satterthwaite bilateral trade impossibility",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Myerson-Satterthwaite bilateral trade impossibility: core result",
+          "subgoals": [
+            "Explain the central statement for Myerson-Satterthwaite bilateral trade impossibility in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Myerson-Satterthwaite bilateral trade impossibility: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Myerson-Satterthwaite bilateral trade impossibility",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/games.mech.budget_balance_ms.md"
+    }
+  ]
+}

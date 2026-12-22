@@ -686,22 +686,23 @@
     {
       "code": "58",
       "label": "Global analysis, analysis on manifolds",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "mathematical_physics"
       ],
+      "existing_subdomains": [
+        "mathphys.symplectic"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "60",
       "label": "Probability theory and stochastic processes",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "financial_math",
         "probability_theory"
       ],
       "existing_subdomains": [
@@ -721,19 +722,16 @@
         "probability_theory.reliability",
         "probability_theory.stochastic_calculus"
       ],
-      "planned_waves": [
-        24
-      ],
-      "planned_domains": [
-        "financial_math"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "62",
       "label": "Statistics",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "actuarial_math",
         "probability_theory",
         "statistics"
       ],
@@ -749,12 +747,8 @@
         "statistics.regression",
         "statistics.spread"
       ],
-      "planned_waves": [
-        25
-      ],
-      "planned_domains": [
-        "actuarial_math"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -790,17 +784,23 @@
     {
       "code": "68",
       "label": "Computer science",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "data_structures_algorithms",
         "discrete_math",
         "machine_learning"
       ],
       "existing_subdomains": [
+        "data_structures_algorithms.data_structures",
         "data_structures_algorithms.foundations",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
         "data_structures_algorithms.graphs",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
         "data_structures_algorithms.search",
         "data_structures_algorithms.sorting",
+        "data_structures_algorithms.strings",
         "data_structures_algorithms.trees",
         "discrete_math.algorithms",
         "discrete_math.automata",
@@ -820,63 +820,60 @@
         "machine_learning.trees",
         "machine_learning.unsupervised"
       ],
-      "planned_waves": [
-        29
-      ],
-      "planned_domains": [
-        "data_structures_algorithms"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "70",
       "label": "Mechanics of particles and systems",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "classical_mechanics",
-        "differential_equations"
+        "differential_equations",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "differential_equations.variational",
+        "mathphys.symmetry_reps",
         "mech.conservation",
         "mech.kinematics",
         "mech.newtonian",
         "mech.rotation_gravity"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "74",
       "label": "Mechanics of deformable solids",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        23
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "continuum_fluid_mechanics"
       ],
+      "existing_subdomains": [
+        "fluids.elasticity"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "76",
       "label": "Fluid mechanics",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        23
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "continuum_fluid_mechanics"
       ],
+      "existing_subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -918,61 +915,55 @@
     {
       "code": "81",
       "label": "Quantum theory",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "mathematical_physics",
         "quantum_mechanics"
       ],
       "existing_subdomains": [
+        "mathphys.quantum_spectral",
         "qm.formalism_3d",
         "qm.foundations",
         "qm.one_d",
         "qm.spin_approx"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "82",
       "label": "Statistical mechanics, structure of matter",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "mathematical_physics",
         "quantum_mechanics",
         "thermodynamics_statmech"
       ],
       "existing_subdomains": [
+        "mathphys.statmech_rigorous",
         "thermo.quantum_stat"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "83",
       "label": "Relativity and gravitational theory",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "classical_mechanics",
-        "electromagnetism"
+        "electromagnetism",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "em.waves_relativity",
+        "mathphys.relativity_gauge",
         "mech.oscillations_analytical"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -998,8 +989,9 @@
     {
       "code": "90",
       "label": "Operations research, mathematical programming",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "operations_research",
         "optimization"
       ],
       "existing_subdomains": [
@@ -1021,82 +1013,104 @@
         "optimization.stochastic",
         "optimization.structured",
         "optimization.unconstrained",
-        "optimization.variance_reduced"
+        "optimization.variance_reduced",
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows",
+        "or.queueing",
+        "or.reliability_sim"
       ],
-      "planned_waves": [
-        28
-      ],
-      "planned_domains": [
-        "operations_research"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "91",
       "label": "Game theory, economics, social and behavioral sciences",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        21,
-        24,
-        25
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "actuarial_math",
         "financial_math",
         "game_theory"
       ],
+      "existing_subdomains": [
+        "act.credibility_ruin",
+        "act.life_contingencies",
+        "act.loss_models",
+        "act.premiums_reserves",
+        "act.survival",
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.portfolio",
+        "finmath.rates_risk",
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "92",
       "label": "Biology and other natural sciences",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        26
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "math_biology"
       ],
+      "existing_subdomains": [
+        "bio.biochem_neuro",
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "93",
       "label": "Systems theory; control",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        27
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "signal_control"
       ],
+      "existing_subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "94",
       "label": "Information and communication, circuits",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "discrete_math",
-        "probability_theory"
+        "information_theory",
+        "probability_theory",
+        "signal_control"
       ],
       "existing_subdomains": [
         "discrete_math.coding",
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures",
+        "info.source_coding",
         "probability_theory.information"
       ],
-      "planned_waves": [
-        22,
-        27
-      ],
-      "planned_domains": [
-        "information_theory",
-        "signal_control"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1280,20 +1294,18 @@
       "msc": [
         "83"
       ],
-      "status": "partial_subdomain",
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": "",
       "existing_domains": [
         "classical_mechanics",
-        "electromagnetism"
+        "electromagnetism",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "em.waves_relativity",
+        "mathphys.relativity_gauge",
         "mech.oscillations_analytical"
       ]
     },
@@ -1306,220 +1318,22 @@
         "82",
         "83"
       ],
-      "status": "planned",
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "mathematical_physics"
       ],
-      "reason": ""
-    }
-  ],
-  "planned_waves": [
-    {
-      "wave": 21,
-      "domain": "game_theory",
-      "course": "games",
-      "concepts": 50,
-      "subdomains": [
-        "games.normal_form",
-        "games.extensive_form",
-        "games.incomplete_info",
-        "games.cooperative",
-        "games.mechanisms_auctions"
-      ],
-      "msc": [
-        "91"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 22,
-      "domain": "information_theory",
-      "course": "infotheory",
-      "concepts": 50,
-      "subdomains": [
-        "info.measures",
-        "info.source_coding",
-        "info.channel_capacity",
-        "info.continuous",
-        "info.advanced"
-      ],
-      "msc": [
-        "94"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 23,
-      "domain": "continuum_fluid_mechanics",
-      "course": "fluids",
-      "concepts": 50,
-      "subdomains": [
-        "fluids.kinematics",
-        "fluids.conservation",
-        "fluids.elasticity",
-        "fluids.inviscid_viscous",
-        "fluids.boundary_turbulence"
-      ],
-      "msc": [
-        "74",
-        "76"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 24,
-      "domain": "financial_math",
-      "course": "finmath",
-      "concepts": 50,
-      "subdomains": [
-        "finmath.fixed_income",
-        "finmath.portfolio",
-        "finmath.discrete_derivatives",
-        "finmath.black_scholes",
-        "finmath.rates_risk"
-      ],
-      "msc": [
-        "91",
-        "60"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 25,
-      "domain": "actuarial_math",
-      "course": "actuarial",
-      "concepts": 50,
-      "subdomains": [
-        "act.survival",
-        "act.life_contingencies",
-        "act.premiums_reserves",
-        "act.loss_models",
-        "act.credibility_ruin"
-      ],
-      "msc": [
-        "91",
-        "62"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 26,
-      "domain": "math_biology",
-      "course": "mathbio",
-      "concepts": 50,
-      "subdomains": [
-        "bio.populations",
-        "bio.interacting",
-        "bio.epidemiology",
-        "bio.biochem_neuro",
-        "bio.spatial_evolution"
-      ],
-      "msc": [
-        "92"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 27,
-      "domain": "signal_control",
-      "course": "sigctrl",
-      "concepts": 50,
-      "subdomains": [
-        "sigctrl.lti",
-        "sigctrl.transforms",
-        "sigctrl.sampling_filters",
-        "sigctrl.classical_control",
-        "sigctrl.state_space"
-      ],
-      "msc": [
-        "93",
-        "94"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 28,
-      "domain": "operations_research",
-      "course": "or",
-      "concepts": 50,
-      "subdomains": [
-        "or.network_flows",
-        "or.inventory_supply",
-        "or.queueing",
-        "or.mdp_dp",
-        "or.reliability_sim"
-      ],
-      "msc": [
-        "90"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 29,
-      "domain": "data_structures_algorithms",
-      "course": "dsa1+dsa2",
-      "concepts": 105,
-      "subdomains": [
-        "data_structures_algorithms.data_structures",
-        "data_structures_algorithms.hashing_probabilistic",
-        "data_structures_algorithms.range_spatial",
-        "data_structures_algorithms.strings",
-        "data_structures_algorithms.graph_flow",
-        "data_structures_algorithms.geometry_advanced"
-      ],
-      "msc": [
-        "68"
-      ],
-      "physics_areas": [],
-      "kind": "expand_existing",
-      "pilot_concepts": 10
-    },
-    {
-      "wave": 30,
-      "domain": "mathematical_physics",
-      "course": "mathphys",
-      "concepts": 50,
-      "subdomains": [
-        "mathphys.symplectic",
+      "existing_subdomains": [
         "mathphys.quantum_spectral",
-        "mathphys.symmetry_reps",
+        "mathphys.relativity_gauge",
         "mathphys.statmech_rigorous",
-        "mathphys.relativity_gauge"
-      ],
-      "msc": [
-        "58",
-        "70",
-        "81",
-        "82",
-        "83"
-      ],
-      "physics_areas": [
-        "mathematical_physics",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
+        "mathphys.symplectic"
+      ]
     }
   ],
+  "planned_waves": [],
   "delivered_waves": [
     {
       "wave": 12,
@@ -1708,6 +1522,208 @@
       "physics_areas": [
         "quantum_mechanics",
         "waves_optics"
+      ],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 21,
+      "domain": "game_theory",
+      "course": "games",
+      "concepts": 50,
+      "subdomains": [
+        "games.cooperative",
+        "games.extensive_form",
+        "games.incomplete_info",
+        "games.mechanisms_auctions",
+        "games.normal_form"
+      ],
+      "msc": [
+        "91"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 22,
+      "domain": "information_theory",
+      "course": "infotheory",
+      "concepts": 50,
+      "subdomains": [
+        "info.advanced",
+        "info.channel_capacity",
+        "info.continuous",
+        "info.measures",
+        "info.source_coding"
+      ],
+      "msc": [
+        "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 23,
+      "domain": "continuum_fluid_mechanics",
+      "course": "fluids",
+      "concepts": 50,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.elasticity",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "msc": [
+        "74",
+        "76"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 24,
+      "domain": "financial_math",
+      "course": "finmath",
+      "concepts": 50,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.portfolio",
+        "finmath.rates_risk"
+      ],
+      "msc": [
+        "91",
+        "60"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 25,
+      "domain": "actuarial_math",
+      "course": "actuarial",
+      "concepts": 50,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.life_contingencies",
+        "act.loss_models",
+        "act.premiums_reserves",
+        "act.survival"
+      ],
+      "msc": [
+        "91",
+        "62"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 26,
+      "domain": "math_biology",
+      "course": "mathbio",
+      "concepts": 50,
+      "subdomains": [
+        "bio.biochem_neuro",
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "msc": [
+        "92"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 27,
+      "domain": "signal_control",
+      "course": "sigctrl",
+      "concepts": 50,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "msc": [
+        "93",
+        "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 28,
+      "domain": "operations_research",
+      "course": "or",
+      "concepts": 50,
+      "subdomains": [
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows",
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "msc": [
+        "90"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 29,
+      "domain": "data_structures_algorithms",
+      "course": "dsa1+dsa2",
+      "concepts": 105,
+      "subdomains": [
+        "data_structures_algorithms.data_structures",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
+        "data_structures_algorithms.strings"
+      ],
+      "msc": [
+        "68"
+      ],
+      "physics_areas": [],
+      "kind": "expand_existing",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 30,
+      "domain": "mathematical_physics",
+      "course": "mathphys",
+      "concepts": 50,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.relativity_gauge",
+        "mathphys.statmech_rigorous",
+        "mathphys.symmetry_reps",
+        "mathphys.symplectic"
+      ],
+      "msc": [
+        "58",
+        "70",
+        "81",
+        "82",
+        "83"
+      ],
+      "physics_areas": [
+        "mathematical_physics",
+        "relativity"
       ],
       "kind": "new_domain",
       "pilot_concepts": 10

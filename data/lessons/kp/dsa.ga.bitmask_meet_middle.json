@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Meet-in-the-middle and bitmask dynamic programming: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Meet-in-the-middle and bitmask dynamic programming",
+      "Identify the variables, constraints and hypotheses in Meet-in-the-middle and bitmask dynamic programming",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Meet-in-the-middle and bitmask dynamic programming: core result",
+    "subgoals": [
+      "Explain the central statement for Meet-in-the-middle and bitmask dynamic programming in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Meet-in-the-middle and bitmask dynamic programming: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Meet-in-the-middle and bitmask dynamic programming",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

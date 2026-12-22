@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Hopcroft-Karp bipartite matching in O(E sqrt(V)): definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Hopcroft-Karp bipartite matching in O(E sqrt(V))",
+      "Identify the variables, constraints and hypotheses in Hopcroft-Karp bipartite matching in O(E sqrt(V))",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Hopcroft-Karp bipartite matching in O(E sqrt(V)): core result",
+    "subgoals": [
+      "Explain the central statement for Hopcroft-Karp bipartite matching in O(E sqrt(V)) in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Hopcroft-Karp bipartite matching in O(E sqrt(V)): worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Hopcroft-Karp bipartite matching in O(E sqrt(V))",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

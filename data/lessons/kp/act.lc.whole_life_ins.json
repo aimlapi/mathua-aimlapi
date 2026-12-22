@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Whole-life insurance present value: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Whole-life insurance present value",
+      "Identify the variables, constraints and hypotheses in Whole-life insurance present value",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Whole-life insurance present value: core result",
+    "subgoals": [
+      "Explain the central statement for Whole-life insurance present value in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Whole-life insurance present value: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Whole-life insurance present value",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

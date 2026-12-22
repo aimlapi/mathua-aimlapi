@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Raychaudhuri equation, energy conditions and singularities: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Raychaudhuri equation, energy conditions and singularities",
+      "Identify the variables, constraints and hypotheses in Raychaudhuri equation, energy conditions and singularities",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Raychaudhuri equation, energy conditions and singularities: core result",
+    "subgoals": [
+      "Explain the central statement for Raychaudhuri equation, energy conditions and singularities in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Raychaudhuri equation, energy conditions and singularities: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Raychaudhuri equation, energy conditions and singularities",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

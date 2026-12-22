@@ -32,10 +32,11 @@ var allConceptIDs = []string{
 func TestRegisterCoversThePilot(t *testing.T) {
 	reg := generator.NewRegistry()
 	Register(reg)
-	if reg.Count() != len(allConceptIDs) {
-		t.Fatalf("registered %d generators, want %d", reg.Count(), len(allConceptIDs))
+	expected := append(append([]string{}, allConceptIDs...), w29IDs...)
+	if reg.Count() != len(expected) {
+		t.Fatalf("registered %d generators, want %d", reg.Count(), len(expected))
 	}
-	for _, id := range allConceptIDs {
+	for _, id := range expected {
 		if !reg.Has(id) {
 			t.Errorf("concept %q has no generator", id)
 		}
@@ -216,8 +217,9 @@ func TestPilotFilesAreAligned(t *testing.T) {
 	if err := json.Unmarshal(raw, &concepts); err != nil {
 		t.Fatal(err)
 	}
-	if len(concepts) != 15 {
-		t.Fatalf("concept file has %d concepts, want 15", len(concepts))
+	expected := append(append([]string{}, allConceptIDs...), w29IDs...)
+	if len(concepts) != len(expected) {
+		t.Fatalf("concept file has %d concepts, want %d", len(concepts), len(expected))
 	}
 	seen := map[string]bool{}
 	for _, c := range concepts {
@@ -226,7 +228,7 @@ func TestPilotFilesAreAligned(t *testing.T) {
 			t.Errorf("%s has no prerequisites", c.ID)
 		}
 	}
-	for _, id := range allConceptIDs {
+	for _, id := range expected {
 		if !seen[id] {
 			t.Errorf("concept %q missing from the concept file", id)
 		}

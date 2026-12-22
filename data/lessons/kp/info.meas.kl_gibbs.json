@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Kullback-Leibler divergence and Gibbs' inequality: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Kullback-Leibler divergence and Gibbs' inequality",
+      "Identify the variables, constraints and hypotheses in Kullback-Leibler divergence and Gibbs' inequality",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Kullback-Leibler divergence and Gibbs' inequality: core result",
+    "subgoals": [
+      "Explain the central statement for Kullback-Leibler divergence and Gibbs' inequality in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Kullback-Leibler divergence and Gibbs' inequality: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Kullback-Leibler divergence and Gibbs' inequality",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

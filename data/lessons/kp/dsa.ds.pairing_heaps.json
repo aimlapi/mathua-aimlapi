@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Pairing heaps and multi-pass merging: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Pairing heaps and multi-pass merging",
+      "Identify the variables, constraints and hypotheses in Pairing heaps and multi-pass merging",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Pairing heaps and multi-pass merging: core result",
+    "subgoals": [
+      "Explain the central statement for Pairing heaps and multi-pass merging in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Pairing heaps and multi-pass merging: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Pairing heaps and multi-pass merging",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

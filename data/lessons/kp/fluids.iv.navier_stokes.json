@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Newtonian fluids and the Navier-Stokes equations: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Newtonian fluids and the Navier-Stokes equations",
+      "Identify the variables, constraints and hypotheses in Newtonian fluids and the Navier-Stokes equations",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Newtonian fluids and the Navier-Stokes equations: core result",
+    "subgoals": [
+      "Explain the central statement for Newtonian fluids and the Navier-Stokes equations in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Newtonian fluids and the Navier-Stokes equations: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Newtonian fluids and the Navier-Stokes equations",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -47,7 +47,7 @@ FOUNDATIONS = {
     "arithmetic", "fractions", "prealgebra",
 }
 PROOF = {
-    "real_analysis", "abstract_algebra", "topology", "logic", "category_theory", "functional_analysis", "algebraic_geometry", "differential_geometry",
+    "real_analysis", "abstract_algebra", "topology", "logic", "category_theory", "functional_analysis", "algebraic_geometry", "differential_geometry", "mathematical_physics",
 }
 # Procedural concepts whose treatment is proof by nature. Kept explicit rather
 # than guessed from a title, so promoting one is a reviewable edit.
@@ -71,6 +71,15 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "mathematical_physics": "mathematicalphysics",
+    "operations_research": "operationsresearch",
+    "signal_control": "signalcontrol",
+    "math_biology": "mathbiology",
+    "actuarial_math": "actuarialmath",
+    "financial_math": "financialmath",
+    "continuum_fluid_mechanics": "continuumfluids",
+    "information_theory": "informationtheory",
+    "game_theory": "gametheory",
     "quantum_mechanics": "quantummechanics",
     "thermodynamics_statmech": "thermostatmech",
     "electromagnetism": "electromagnetism",

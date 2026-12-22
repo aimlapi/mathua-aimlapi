@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Successive shortest paths for min-cost max-flow: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Successive shortest paths for min-cost max-flow",
+      "Identify the variables, constraints and hypotheses in Successive shortest paths for min-cost max-flow",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Successive shortest paths for min-cost max-flow: core result",
+    "subgoals": [
+      "Explain the central statement for Successive shortest paths for min-cost max-flow in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Successive shortest paths for min-cost max-flow: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Successive shortest paths for min-cost max-flow",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
