@@ -406,7 +406,7 @@ var realAnalysisCatalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: true, ConclusionHold: true},
 		},
 		Explanation: "The powers converge pointwise to 0 below 1 and to 1 at 1, which is discontinuous. The scaled identity converges uniformly, and the other options either fail continuity of the terms or give a continuous limit.",
