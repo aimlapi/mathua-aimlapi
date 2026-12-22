@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lundberg inequality and exact exponential ruin: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lundberg inequality and exact exponential ruin",
+      "Identify the variables, constraints and hypotheses in Lundberg inequality and exact exponential ruin",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lundberg inequality and exact exponential ruin: core result",
+    "subgoals": [
+      "Explain the central statement for Lundberg inequality and exact exponential ruin in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lundberg inequality and exact exponential ruin: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lundberg inequality and exact exponential ruin",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

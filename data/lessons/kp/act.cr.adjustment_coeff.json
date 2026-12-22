@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Net profit condition and Lundberg adjustment coefficient: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Net profit condition and Lundberg adjustment coefficient",
+      "Identify the variables, constraints and hypotheses in Net profit condition and Lundberg adjustment coefficient",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Net profit condition and Lundberg adjustment coefficient: core result",
+    "subgoals": [
+      "Explain the central statement for Net profit condition and Lundberg adjustment coefficient in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Net profit condition and Lundberg adjustment coefficient: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Net profit condition and Lundberg adjustment coefficient",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

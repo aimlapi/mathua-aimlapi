@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Cramer-Lundberg classical surplus process: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Cramer-Lundberg classical surplus process",
+      "Identify the variables, constraints and hypotheses in Cramer-Lundberg classical surplus process",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Cramer-Lundberg classical surplus process: core result",
+    "subgoals": [
+      "Explain the central statement for Cramer-Lundberg classical surplus process in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Cramer-Lundberg classical surplus process: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Cramer-Lundberg classical surplus process",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

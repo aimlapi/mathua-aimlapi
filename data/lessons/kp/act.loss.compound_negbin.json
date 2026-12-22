@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Poisson-gamma mixing and compound negative binomial: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Poisson-gamma mixing and compound negative binomial",
+      "Identify the variables, constraints and hypotheses in Poisson-gamma mixing and compound negative binomial",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Poisson-gamma mixing and compound negative binomial: core result",
+    "subgoals": [
+      "Explain the central statement for Poisson-gamma mixing and compound negative binomial in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Poisson-gamma mixing and compound negative binomial: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Poisson-gamma mixing and compound negative binomial",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

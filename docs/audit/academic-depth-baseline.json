@@ -14,6 +14,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "actuarial_math",
+      "generator": "actuarialmath",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 513,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 171,
       "domain": "algebra",
       "generator": "algebra",
@@ -496,52 +509,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3680,
-    "domains": 38,
-    "knowledge_points": 11040,
-    "lessons_mapped": 3680
+    "concepts": 3730,
+    "domains": 39,
+    "knowledge_points": 11190,
+    "lessons_mapped": 3730
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 3068
+      "not_applicable": 3118
     },
     "definition": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "derivations": {
-      "adequate": 2708,
+      "adequate": 2758,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "misconceptions": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "notation": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "practice": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "prerequisites": {
-      "adequate": 3680
+      "adequate": 3730
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 3068
+      "not_applicable": 3118
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 3068
+      "not_applicable": 3118
     },
     "worked_examples": {
-      "adequate": 3680
+      "adequate": 3730
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -557,7 +570,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3680
+    "strong": 3730
   },
   "weak_examples": []
 }

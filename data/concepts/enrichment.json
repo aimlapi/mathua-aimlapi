@@ -25782,5 +25782,329 @@
       "finmath.bs.feynman_kac",
       "numa.stochastic.antithetic"
     ]
+  },
+  {
+    "id": "act.surv.future_lifetime",
+    "encompasses": [
+      "prob.rel.survival",
+      "prob.cond.definition"
+    ]
+  },
+  {
+    "id": "act.surv.force_mortality",
+    "encompasses": [
+      "act.surv.future_lifetime",
+      "prob.rel.hazard"
+    ]
+  },
+  {
+    "id": "act.surv.curtate_lifetime",
+    "encompasses": [
+      "act.surv.future_lifetime"
+    ]
+  },
+  {
+    "id": "act.surv.life_tables",
+    "encompasses": [
+      "act.surv.curtate_lifetime"
+    ]
+  },
+  {
+    "id": "act.surv.fractional_udd",
+    "encompasses": [
+      "act.surv.life_tables"
+    ]
+  },
+  {
+    "id": "act.surv.constant_force",
+    "encompasses": [
+      "act.surv.fractional_udd",
+      "act.surv.force_mortality"
+    ]
+  },
+  {
+    "id": "act.surv.gompertz_makeham",
+    "encompasses": [
+      "act.surv.force_mortality"
+    ]
+  },
+  {
+    "id": "act.surv.select_ultimate",
+    "encompasses": [
+      "act.surv.life_tables"
+    ]
+  },
+  {
+    "id": "act.surv.central_death_rate",
+    "encompasses": [
+      "act.surv.life_tables",
+      "stat.data.mean"
+    ]
+  },
+  {
+    "id": "act.surv.de_moivre_weibull",
+    "encompasses": [
+      "act.surv.gompertz_makeham",
+      "prob.rel.weibull"
+    ]
+  },
+  {
+    "id": "act.lc.whole_life_ins",
+    "encompasses": [
+      "act.surv.force_mortality",
+      "finmath.fi.pv_cashflows"
+    ]
+  },
+  {
+    "id": "act.lc.term_endowment",
+    "encompasses": [
+      "act.lc.whole_life_ins"
+    ]
+  },
+  {
+    "id": "act.lc.ins_variance",
+    "encompasses": [
+      "act.lc.term_endowment",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.lc.life_annuities_due",
+    "encompasses": [
+      "act.lc.whole_life_ins"
+    ]
+  },
+  {
+    "id": "act.lc.annuity_insurance_rel",
+    "encompasses": [
+      "act.lc.life_annuities_due"
+    ]
+  },
+  {
+    "id": "act.lc.mthly_payments",
+    "encompasses": [
+      "act.lc.annuity_insurance_rel",
+      "act.surv.fractional_udd"
+    ]
+  },
+  {
+    "id": "act.lc.varying_benefits",
+    "encompasses": [
+      "act.lc.life_annuities_due"
+    ]
+  },
+  {
+    "id": "act.lc.joint_life",
+    "encompasses": [
+      "act.lc.whole_life_ins",
+      "prob.cond.multiplication"
+    ]
+  },
+  {
+    "id": "act.lc.reversionary_contingent",
+    "encompasses": [
+      "act.lc.joint_life"
+    ]
+  },
+  {
+    "id": "act.lc.multiple_decrement",
+    "encompasses": [
+      "act.surv.force_mortality",
+      "act.lc.term_endowment"
+    ]
+  },
+  {
+    "id": "act.pr.equivalence_principle",
+    "encompasses": [
+      "act.lc.annuity_insurance_rel"
+    ]
+  },
+  {
+    "id": "act.pr.loss_at_issue",
+    "encompasses": [
+      "act.pr.equivalence_principle",
+      "act.lc.ins_variance"
+    ]
+  },
+  {
+    "id": "act.pr.gross_premiums",
+    "encompasses": [
+      "act.pr.loss_at_issue"
+    ]
+  },
+  {
+    "id": "act.pr.prospective_reserves",
+    "encompasses": [
+      "act.pr.loss_at_issue"
+    ]
+  },
+  {
+    "id": "act.pr.retrospective_reserves",
+    "encompasses": [
+      "act.pr.prospective_reserves"
+    ]
+  },
+  {
+    "id": "act.pr.recursion_reserves",
+    "encompasses": [
+      "act.pr.prospective_reserves"
+    ]
+  },
+  {
+    "id": "act.pr.thiele_de",
+    "encompasses": [
+      "act.pr.recursion_reserves",
+      "ode.first_order.linear"
+    ]
+  },
+  {
+    "id": "act.pr.hattendorff",
+    "encompasses": [
+      "act.pr.recursion_reserves",
+      "stat.adv.covariance"
+    ]
+  },
+  {
+    "id": "act.pr.markov_multistate",
+    "encompasses": [
+      "act.pr.thiele_de",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "act.pr.profit_testing",
+    "encompasses": [
+      "act.pr.gross_premiums",
+      "act.pr.recursion_reserves"
+    ]
+  },
+  {
+    "id": "act.loss.frequency_severity",
+    "encompasses": [
+      "prob.dist.binomial",
+      "prob.dist.poisson_process"
+    ]
+  },
+  {
+    "id": "act.loss.individual_risk",
+    "encompasses": [
+      "act.loss.frequency_severity",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.loss.collective_risk",
+    "encompasses": [
+      "act.loss.frequency_severity",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "act.loss.compound_poisson",
+    "encompasses": [
+      "act.loss.collective_risk"
+    ]
+  },
+  {
+    "id": "act.loss.compound_negbin",
+    "encompasses": [
+      "act.loss.compound_poisson"
+    ]
+  },
+  {
+    "id": "act.loss.panjer_recursion",
+    "encompasses": [
+      "act.loss.compound_negbin"
+    ]
+  },
+  {
+    "id": "act.loss.deductibles",
+    "encompasses": [
+      "act.loss.frequency_severity"
+    ]
+  },
+  {
+    "id": "act.loss.policy_limits",
+    "encompasses": [
+      "act.loss.deductibles"
+    ]
+  },
+  {
+    "id": "act.loss.reinsurance_xl",
+    "encompasses": [
+      "act.loss.policy_limits",
+      "act.loss.compound_poisson"
+    ]
+  },
+  {
+    "id": "act.loss.stop_loss",
+    "encompasses": [
+      "act.loss.reinsurance_xl",
+      "act.loss.panjer_recursion"
+    ]
+  },
+  {
+    "id": "act.cr.limited_fluctuation",
+    "encompasses": [
+      "act.loss.collective_risk",
+      "prob.chf.clt"
+    ]
+  },
+  {
+    "id": "act.cr.bayesian_credibility",
+    "encompasses": [
+      "act.cr.limited_fluctuation",
+      "prob.bayes.prior"
+    ]
+  },
+  {
+    "id": "act.cr.buhlmann",
+    "encompasses": [
+      "act.cr.bayesian_credibility",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "act.cr.buhlmann_straub",
+    "encompasses": [
+      "act.cr.buhlmann"
+    ]
+  },
+  {
+    "id": "act.cr.cramer_lundberg",
+    "encompasses": [
+      "act.loss.compound_poisson",
+      "prob.process.renewal"
+    ]
+  },
+  {
+    "id": "act.cr.adjustment_coeff",
+    "encompasses": [
+      "act.cr.cramer_lundberg"
+    ]
+  },
+  {
+    "id": "act.cr.lundberg_ruin",
+    "encompasses": [
+      "act.cr.adjustment_coeff"
+    ]
+  },
+  {
+    "id": "act.cr.var",
+    "encompasses": [
+      "act.loss.collective_risk"
+    ]
+  },
+  {
+    "id": "act.cr.tvar_es",
+    "encompasses": [
+      "act.cr.var"
+    ]
+  },
+  {
+    "id": "act.cr.coherent_risk",
+    "encompasses": [
+      "act.cr.tvar_es"
+    ]
   }
 ]

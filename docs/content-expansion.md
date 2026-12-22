@@ -25,8 +25,8 @@ and the artifact it describes are one fact (AGENTS.md section 7).
 | Courses | `data/courses.json` | named target sets |
 | Destinations | `data/destinations.json` | named bundles of courses |
 
-Two numbers are useful to hold together. There are 3680 concepts, and there are 3680 KP shard files
-holding 11040 knowledge points, three per concept.
+Two numbers are useful to hold together. There are 3730 concepts, and there are 3730 KP shard files
+holding 11190 knowledge points, three per concept.
 
 ## 2. The pipeline
 
@@ -69,11 +69,11 @@ means a new thin concept cannot be added quietly.
 
 ## 4. Where the corpus is thin
 
-### 4.1 The course catalog reaches 3680 of the 3680 concepts
+### 4.1 The course catalog reaches 3730 of the 3730 concepts
 
 Courses carry target sets, and a target expands to its transitive prerequisite closure in
-`internal/planning/planner.go:64` (`collectChain`). Across the 44 courses those closures reach
-3680 of the 3680 concepts: 0 of them have a node, a generator, a lesson and three KP shards and
+`internal/planning/planner.go:64` (`collectChain`). Across the 45 courses those closures reach
+3730 of the 3730 concepts: 0 of them have a node, a generator, a lesson and three KP shards and
 still sit outside every named course path. The wiring batch of 2026-10-19 moved the 149 that used
 to sit there into the courses that teach their subject, and the table stays as the measurement on
 the number, because a concept that no course targets is unreachable whatever the diagnostic
@@ -121,6 +121,7 @@ The count of unreachable concepts by domain:
 | information_theory | 50 | 0 |
 | continuum_fluid_mechanics | 50 | 0 |
 | financial_math | 50 | 0 |
+| actuarial_math | 50 | 0 |
 
 Two structural facts sit behind that table. First, a course is a *sampled* path, not a domain
 cover: `calc1` targets 57 of the 84 in its domain, `calc2` targets 54 of the 71 in its domain and
@@ -339,7 +340,7 @@ uses:
 
 Three things follow, and together they decide the first two policies.
 
-- **A makes the catalog exhaustive.** The union of the 44 closures goes from 247 to **666**: every
+- **A makes the catalog exhaustive.** The union of the 45 closures goes from 247 to **666**: every
   concept in the corpus becomes reachable. That is the end of a sampled path, the catalog and the
   corpus become the same set and it leaves the diagnostic and a free-choice goal nothing to do.
 - **Both policies collapse the staged pairs.** `calc1` and `calc2` are 67 and 70 concepts now and 342
@@ -421,7 +422,7 @@ because the change this section prepares for is the one that would have tripped 
 
 ### 5.5 The concept target, and where it goes
 
-The catalog holds 3680 concepts. The remaining per-domain targets add up to 0, and this is the
+The catalog holds 3730 concepts. The remaining per-domain targets add up to 0, and this is the
 table that says where: the 2,150-concept target agreed on 2026-11-12. `Now` is read from the corpus;
 `Target` is the decision. The rows keep the order step 6 of section 6 used, largest deficit first.
 
@@ -465,6 +466,7 @@ table that says where: the 2,150-concept target agreed on 2026-11-12. `Now` is r
 | information_theory | university | 50 | 50 | +0 |
 | continuum_fluid_mechanics | university | 50 | 50 | +0 |
 | financial_math | university | 50 | 50 | +0 |
+| actuarial_math | university | 50 | 50 | +0 |
 
 **The 2,150-concept target.** The 650 new concepts split by tier as school 482 to 602 (+120,
 24.9%), bridge 357 to 487 (+130, 36.4%) and university 661 to 1,061 (+400, 60.5%). University

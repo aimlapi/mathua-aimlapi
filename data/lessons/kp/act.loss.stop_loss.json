@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Aggregate stop-loss reinsurance and heavy tails: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Aggregate stop-loss reinsurance and heavy tails",
+      "Identify the variables, constraints and hypotheses in Aggregate stop-loss reinsurance and heavy tails",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Aggregate stop-loss reinsurance and heavy tails: core result",
+    "subgoals": [
+      "Explain the central statement for Aggregate stop-loss reinsurance and heavy tails in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Aggregate stop-loss reinsurance and heavy tails: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Aggregate stop-loss reinsurance and heavy tails",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

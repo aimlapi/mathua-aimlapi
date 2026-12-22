@@ -729,8 +729,9 @@
     {
       "code": "62",
       "label": "Statistics",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "actuarial_math",
         "probability_theory",
         "statistics"
       ],
@@ -746,12 +747,8 @@
         "statistics.regression",
         "statistics.spread"
       ],
-      "planned_waves": [
-        25
-      ],
-      "planned_domains": [
-        "actuarial_math"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1034,12 +1031,18 @@
     {
       "code": "91",
       "label": "Game theory, economics, social and behavioral sciences",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "actuarial_math",
         "financial_math",
         "game_theory"
       ],
       "existing_subdomains": [
+        "act.credibility_ruin",
+        "act.life_contingencies",
+        "act.loss_models",
+        "act.premiums_reserves",
+        "act.survival",
         "finmath.black_scholes",
         "finmath.discrete_derivatives",
         "finmath.fixed_income",
@@ -1051,12 +1054,8 @@
         "games.mechanisms_auctions",
         "games.normal_form"
       ],
-      "planned_waves": [
-        25
-      ],
-      "planned_domains": [
-        "actuarial_math"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1331,26 +1330,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 25,
-      "domain": "actuarial_math",
-      "course": "actuarial",
-      "concepts": 50,
-      "subdomains": [
-        "act.survival",
-        "act.life_contingencies",
-        "act.premiums_reserves",
-        "act.loss_models",
-        "act.credibility_ruin"
-      ],
-      "msc": [
-        "91",
-        "62"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 26,
       "domain": "math_biology",
@@ -1721,6 +1700,26 @@
       "msc": [
         "91",
         "60"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 25,
+      "domain": "actuarial_math",
+      "course": "actuarial",
+      "concepts": 50,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.life_contingencies",
+        "act.loss_models",
+        "act.premiums_reserves",
+        "act.survival"
+      ],
+      "msc": [
+        "91",
+        "62"
       ],
       "physics_areas": [],
       "kind": "new_domain",

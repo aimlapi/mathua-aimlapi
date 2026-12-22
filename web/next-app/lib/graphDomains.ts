@@ -41,6 +41,7 @@ const DOMAIN_COLORS = {
   information_theory: '#14b8a6',
   continuum_fluid_mechanics: '#06b6d4',
   financial_math: '#10b981',
+  actuarial_math: '#84cc16',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -82,6 +83,7 @@ const DOMAIN_COLORS_LIGHT = {
   information_theory: '#0f766e',
   continuum_fluid_mechanics: '#0e7490',
   financial_math: '#047857',
+  actuarial_math: '#4d7c0f',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -123,6 +125,7 @@ export const DOMAIN_ORDER = [
   'information_theory',
   'continuum_fluid_mechanics',
   'financial_math',
+  'actuarial_math',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -164,6 +167,7 @@ export const DOMAIN_LABELS = {
   information_theory: 'Information Theory',
   continuum_fluid_mechanics: 'Continuum Mechanics & Fluid Dynamics',
   financial_math: 'Financial Mathematics',
+  actuarial_math: 'Actuarial Mathematics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

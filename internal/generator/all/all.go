@@ -16,6 +16,7 @@ package all
 import (
 	"github.com/chuma-beep/mathua/internal/generator"
 	"github.com/chuma-beep/mathua/internal/generator/abstract"
+	"github.com/chuma-beep/mathua/internal/generator/actuarialmath"
 	"github.com/chuma-beep/mathua/internal/generator/algebra"
 	"github.com/chuma-beep/mathua/internal/generator/algebraicgeometry"
 	"github.com/chuma-beep/mathua/internal/generator/arithmetic"
@@ -95,6 +96,7 @@ func Register(reg *generator.Registry) {
 	informationtheory.Register(reg)
 	continuumfluids.Register(reg)
 	financialmath.Register(reg)
+	actuarialmath.Register(reg)
 	realanalysis.Register(reg)
 }
 

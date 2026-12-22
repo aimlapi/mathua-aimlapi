@@ -3375,5 +3375,30 @@
       "finmath.rr.credit_intensity",
       "finmath.rr.monte_carlo_pricing"
     ]
+  },
+  {
+    "id": "actuarial",
+    "name": "Actuarial Mathematics and Risk Theory",
+    "grade": "university",
+    "description": "Survival models and life tables, life insurances and annuities, net and gross premiums, reserves and Thiele equations, aggregate loss models, credibility theory, ruin theory and risk measures.",
+    "targets": [
+      "act.surv.constant_force",
+      "act.surv.select_ultimate",
+      "act.surv.central_death_rate",
+      "act.surv.de_moivre_weibull",
+      "act.lc.mthly_payments",
+      "act.lc.varying_benefits",
+      "act.lc.reversionary_contingent",
+      "act.lc.multiple_decrement",
+      "act.pr.retrospective_reserves",
+      "act.pr.hattendorff",
+      "act.pr.markov_multistate",
+      "act.pr.profit_testing",
+      "act.loss.individual_risk",
+      "act.loss.stop_loss",
+      "act.cr.buhlmann_straub",
+      "act.cr.lundberg_ruin",
+      "act.cr.coherent_risk"
+    ]
   }
 ]

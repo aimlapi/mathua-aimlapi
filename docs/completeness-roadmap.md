@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,680 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 38 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 44 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,680 / 3,680 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,680 entries across 3,680 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,730 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 39 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 45 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,730 / 3,730 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,730 entries across 3,730 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,680 files, 11,040 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,680 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,730 files, 11,190 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,730 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 37 of 37 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 38 of 38 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -565,7 +565,7 @@ Wave 23 is complete. It adds 50 concepts in `continuum_fluid_mechanics`, course 
 
 Wave 24 is complete. It adds 50 concepts in `financial_math`, course `finmath` with 18 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/financialmath` across 19 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 24 as delivered and `docs/expansion-waves/wave-24-review.md` records the wave review.
 
-- [ ] **Task 5.5 — Wave 25: Actuarial Mathematics & Risk Theory (`actuarial_math`, course `actuarial`, +50 concepts)**
+- [x] **Task 5.5 — Wave 25: Actuarial Mathematics & Risk Theory (`actuarial_math`, course `actuarial`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `act.survival` — future lifetime random variables, survival and hazard functions (force of
        mortality), curtate future lifetime, life tables and fractional-age assumptions (UDD,
@@ -583,6 +583,10 @@ Wave 24 is complete. It adds 50 concepts in `financial_math`, course `finmath` w
        credibility, classical Cramer-Lundberg surplus process, adjustment coefficient, Lundberg
        inequality and ruin probabilities, Value-at-Risk (VaR), Tail-VaR and coherent risk measures
   - **Prerequisites:** `probability_theory`, `statistics`, `financial_math`.
+
+#### Wave 25 completion record (2026-12-21)
+
+Wave 25 is complete. It adds 50 concepts in `actuarial_math`, course `actuarial` with 17 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/actuarialmath` across 18 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 25 as delivered and `docs/expansion-waves/wave-25-review.md` records the wave review.
 
 - [ ] **Task 5.6 — Wave 26: Mathematical Biology & Epidemiology (`math_biology`, course `mathbio`, +50 concepts)**
   - **Subdomains (10 concepts each):**

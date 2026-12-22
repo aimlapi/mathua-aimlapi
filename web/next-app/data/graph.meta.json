@@ -1,10 +1,11 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3680,
-  "connectionCount": 5231,
-  "domainCount": 38,
+  "conceptCount": 3730,
+  "connectionCount": 5305,
+  "domainCount": 39,
   "domainCounts": {
     "abstract_algebra": 120,
+    "actuarial_math": 50,
     "algebra": 171,
     "algebraic_geometry": 50,
     "arithmetic": 120,

@@ -1950,6 +1950,904 @@
     "variants": []
   },
   {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.future_lifetime",
+    "key_prerequisites": [
+      "prob.rel.survival",
+      "prob.cond.definition"
+    ],
+    "label": "Future lifetime random variable and survival probabilities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.rel.survival",
+      "prob.cond.definition"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.force_mortality",
+    "key_prerequisites": [
+      "act.surv.future_lifetime",
+      "prob.rel.hazard"
+    ],
+    "label": "Force of mortality and hazard integration",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.future_lifetime",
+      "prob.rel.hazard"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.curtate_lifetime",
+    "key_prerequisites": [
+      "act.surv.future_lifetime"
+    ],
+    "label": "Curtate future lifetime and life expectancy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.future_lifetime"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.life_tables",
+    "key_prerequisites": [
+      "act.surv.curtate_lifetime"
+    ],
+    "label": "Life tables and radix survivorship counts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.curtate_lifetime"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.fractional_udd",
+    "key_prerequisites": [
+      "act.surv.life_tables"
+    ],
+    "label": "Uniform distribution of deaths fractional-age assumption",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.life_tables"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.constant_force",
+    "key_prerequisites": [
+      "act.surv.fractional_udd",
+      "act.surv.force_mortality"
+    ],
+    "label": "Constant force and Balducci fractional-age assumptions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.fractional_udd",
+      "act.surv.force_mortality"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.gompertz_makeham",
+    "key_prerequisites": [
+      "act.surv.force_mortality"
+    ],
+    "label": "Gompertz and Makeham mortality laws",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.force_mortality"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.select_ultimate",
+    "key_prerequisites": [
+      "act.surv.life_tables"
+    ],
+    "label": "Select-and-ultimate mortality tables",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.life_tables"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.central_death_rate",
+    "key_prerequisites": [
+      "act.surv.life_tables",
+      "stat.data.mean"
+    ],
+    "label": "Central death rate and exposure estimation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.life_tables",
+      "stat.data.mean"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.surv.de_moivre_weibull",
+    "key_prerequisites": [
+      "act.surv.gompertz_makeham",
+      "prob.rel.weibull"
+    ],
+    "label": "De Moivre and Weibull survival models",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.gompertz_makeham",
+      "prob.rel.weibull"
+    ],
+    "subdomain": "act.survival"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.whole_life_ins",
+    "key_prerequisites": [
+      "act.surv.force_mortality",
+      "finmath.fi.pv_cashflows"
+    ],
+    "label": "Whole-life insurance present value",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.force_mortality",
+      "finmath.fi.pv_cashflows"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.term_endowment",
+    "key_prerequisites": [
+      "act.lc.whole_life_ins"
+    ],
+    "label": "Term, pure endowment and endowment insurances",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.whole_life_ins"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.ins_variance",
+    "key_prerequisites": [
+      "act.lc.term_endowment",
+      "stat.adv.variance"
+    ],
+    "label": "Variance of insurance present value and rule of moments",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.term_endowment",
+      "stat.adv.variance"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.life_annuities_due",
+    "key_prerequisites": [
+      "act.lc.whole_life_ins"
+    ],
+    "label": "Life annuities-due and annuities-immediate",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.whole_life_ins"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.annuity_insurance_rel",
+    "key_prerequisites": [
+      "act.lc.life_annuities_due"
+    ],
+    "label": "Annuity-insurance identity and continuous annuities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.life_annuities_due"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.mthly_payments",
+    "key_prerequisites": [
+      "act.lc.annuity_insurance_rel",
+      "act.surv.fractional_udd"
+    ],
+    "label": "Monthly and m-thly payable annuities and Woolhouse",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.annuity_insurance_rel",
+      "act.surv.fractional_udd"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.varying_benefits",
+    "key_prerequisites": [
+      "act.lc.life_annuities_due"
+    ],
+    "label": "Increasing and decreasing insurances and annuities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.life_annuities_due"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.joint_life",
+    "key_prerequisites": [
+      "act.lc.whole_life_ins",
+      "prob.cond.multiplication"
+    ],
+    "label": "Joint-life and last-survivor statuses",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.whole_life_ins",
+      "prob.cond.multiplication"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.reversionary_contingent",
+    "key_prerequisites": [
+      "act.lc.joint_life"
+    ],
+    "label": "Reversionary annuities and contingent insurances",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.joint_life"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.lc.multiple_decrement",
+    "key_prerequisites": [
+      "act.surv.force_mortality",
+      "act.lc.term_endowment"
+    ],
+    "label": "Multiple-decrement models and associated single decrements",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.surv.force_mortality",
+      "act.lc.term_endowment"
+    ],
+    "subdomain": "act.life_contingencies"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.equivalence_principle",
+    "key_prerequisites": [
+      "act.lc.annuity_insurance_rel"
+    ],
+    "label": "Equivalence principle and net level premiums",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.lc.annuity_insurance_rel"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.loss_at_issue",
+    "key_prerequisites": [
+      "act.pr.equivalence_principle",
+      "act.lc.ins_variance"
+    ],
+    "label": "Future loss-at-issue random variable",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.equivalence_principle",
+      "act.lc.ins_variance"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.gross_premiums",
+    "key_prerequisites": [
+      "act.pr.loss_at_issue"
+    ],
+    "label": "Gross premiums, expenses and profit loading",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.loss_at_issue"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.prospective_reserves",
+    "key_prerequisites": [
+      "act.pr.loss_at_issue"
+    ],
+    "label": "Prospective policy values and net premium reserves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.loss_at_issue"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.retrospective_reserves",
+    "key_prerequisites": [
+      "act.pr.prospective_reserves"
+    ],
+    "label": "Retrospective reserves and equivalence equality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.prospective_reserves"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.recursion_reserves",
+    "key_prerequisites": [
+      "act.pr.prospective_reserves"
+    ],
+    "label": "Recursive reserve relations and net amount at risk",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.prospective_reserves"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.thiele_de",
+    "key_prerequisites": [
+      "act.pr.recursion_reserves",
+      "ode.first_order.linear"
+    ],
+    "label": "Thiele's differential equation for continuous reserves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.recursion_reserves",
+      "ode.first_order.linear"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.hattendorff",
+    "key_prerequisites": [
+      "act.pr.recursion_reserves",
+      "stat.adv.covariance"
+    ],
+    "label": "Hattendorff's theorem and annual loss orthogonality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.recursion_reserves",
+      "stat.adv.covariance"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.markov_multistate",
+    "key_prerequisites": [
+      "act.pr.thiele_de",
+      "prob.process.markov_chain"
+    ],
+    "label": "Markov multi-state insurance models",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.thiele_de",
+      "prob.process.markov_chain"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.pr.profit_testing",
+    "key_prerequisites": [
+      "act.pr.gross_premiums",
+      "act.pr.recursion_reserves"
+    ],
+    "label": "Cash-flow profit testing and asset shares",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.pr.gross_premiums",
+      "act.pr.recursion_reserves"
+    ],
+    "subdomain": "act.premiums_reserves"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.frequency_severity",
+    "key_prerequisites": [
+      "prob.dist.binomial",
+      "prob.dist.poisson_process"
+    ],
+    "label": "Claim frequency and severity distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.dist.binomial",
+      "prob.dist.poisson_process"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.individual_risk",
+    "key_prerequisites": [
+      "act.loss.frequency_severity",
+      "stat.adv.variance"
+    ],
+    "label": "Individual risk model for fixed portfolios",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.frequency_severity",
+      "stat.adv.variance"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.collective_risk",
+    "key_prerequisites": [
+      "act.loss.frequency_severity",
+      "prob.expect.total"
+    ],
+    "label": "Collective risk model and compound distributions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.frequency_severity",
+      "prob.expect.total"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.compound_poisson",
+    "key_prerequisites": [
+      "act.loss.collective_risk"
+    ],
+    "label": "Compound Poisson additivity and thinning",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.collective_risk"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.compound_negbin",
+    "key_prerequisites": [
+      "act.loss.compound_poisson"
+    ],
+    "label": "Poisson-gamma mixing and compound negative binomial",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.compound_poisson"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.panjer_recursion",
+    "key_prerequisites": [
+      "act.loss.compound_negbin"
+    ],
+    "label": "Ab0 class and Panjer recursion for aggregate claims",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.compound_negbin"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.deductibles",
+    "key_prerequisites": [
+      "act.loss.frequency_severity"
+    ],
+    "label": "Ordinary and franchise deductibles and loss elimination",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.frequency_severity"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.policy_limits",
+    "key_prerequisites": [
+      "act.loss.deductibles"
+    ],
+    "label": "Policy limits, coinsurance and limited expected value",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.deductibles"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.reinsurance_xl",
+    "key_prerequisites": [
+      "act.loss.policy_limits",
+      "act.loss.compound_poisson"
+    ],
+    "label": "Quota-share and excess-of-loss reinsurance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.policy_limits",
+      "act.loss.compound_poisson"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.loss.stop_loss",
+    "key_prerequisites": [
+      "act.loss.reinsurance_xl",
+      "act.loss.panjer_recursion"
+    ],
+    "label": "Aggregate stop-loss reinsurance and heavy tails",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.reinsurance_xl",
+      "act.loss.panjer_recursion"
+    ],
+    "subdomain": "act.loss_models"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.limited_fluctuation",
+    "key_prerequisites": [
+      "act.loss.collective_risk",
+      "prob.chf.clt"
+    ],
+    "label": "Limited fluctuation classical credibility",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.collective_risk",
+      "prob.chf.clt"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.bayesian_credibility",
+    "key_prerequisites": [
+      "act.cr.limited_fluctuation",
+      "prob.bayes.prior"
+    ],
+    "label": "Exact Bayesian credibility and conjugate priors",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.limited_fluctuation",
+      "prob.bayes.prior"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.buhlmann",
+    "key_prerequisites": [
+      "act.cr.bayesian_credibility",
+      "stat.adv.variance"
+    ],
+    "label": "Buhlmann linear empirical Bayes credibility",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.bayesian_credibility",
+      "stat.adv.variance"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.buhlmann_straub",
+    "key_prerequisites": [
+      "act.cr.buhlmann"
+    ],
+    "label": "Buhlmann-Straub exposure-weighted credibility",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.buhlmann"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.cramer_lundberg",
+    "key_prerequisites": [
+      "act.loss.compound_poisson",
+      "prob.process.renewal"
+    ],
+    "label": "Cramer-Lundberg classical surplus process",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.compound_poisson",
+      "prob.process.renewal"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.adjustment_coeff",
+    "key_prerequisites": [
+      "act.cr.cramer_lundberg"
+    ],
+    "label": "Net profit condition and Lundberg adjustment coefficient",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.cramer_lundberg"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.lundberg_ruin",
+    "key_prerequisites": [
+      "act.cr.adjustment_coeff"
+    ],
+    "label": "Lundberg inequality and exact exponential ruin",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.adjustment_coeff"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.var",
+    "key_prerequisites": [
+      "act.loss.collective_risk"
+    ],
+    "label": "Value-at-Risk quantile capital measure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.loss.collective_risk"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.tvar_es",
+    "key_prerequisites": [
+      "act.cr.var"
+    ],
+    "label": "Tail Value-at-Risk and expected shortfall",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.var"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
+    "domain": "actuarial_math",
+    "grading_type": "numeric",
+    "id": "act.cr.coherent_risk",
+    "key_prerequisites": [
+      "act.cr.tvar_es"
+    ],
+    "label": "Artzner axioms and coherent risk measures",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "act.cr.tvar_es"
+    ],
+    "subdomain": "act.credibility_ruin"
+  },
+  {
     "domain": "algebra",
     "grading_type": "numeric",
     "id": "alg.linear.slope",

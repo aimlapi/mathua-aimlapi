@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3680,
-  "unit_count": 243,
+  "concept_count": 3730,
+  "unit_count": 250,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -210,6 +210,159 @@
         "abstract.structures.derived_functor"
       ],
       "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b5",
+      "title": "Actuarial Math · Stage 6",
+      "domain": "actuarial_math",
+      "band": 5,
+      "depth_min": 15,
+      "depth_max": 17,
+      "subdomains": [
+        "act.loss_models",
+        "act.survival"
+      ],
+      "concept_ids": [
+        "act.loss.deductibles",
+        "act.loss.frequency_severity",
+        "act.loss.individual_risk",
+        "act.loss.policy_limits",
+        "act.surv.curtate_lifetime",
+        "act.surv.force_mortality",
+        "act.surv.future_lifetime"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b6",
+      "title": "Actuarial Math · Stage 7",
+      "domain": "actuarial_math",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 20,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.loss_models",
+        "act.survival"
+      ],
+      "concept_ids": [
+        "act.cr.bayesian_credibility",
+        "act.cr.cramer_lundberg",
+        "act.cr.limited_fluctuation",
+        "act.cr.tvar_es",
+        "act.cr.var",
+        "act.loss.collective_risk",
+        "act.loss.compound_negbin",
+        "act.loss.compound_poisson",
+        "act.loss.reinsurance_xl",
+        "act.surv.central_death_rate",
+        "act.surv.constant_force",
+        "act.surv.de_moivre_weibull",
+        "act.surv.fractional_udd",
+        "act.surv.gompertz_makeham",
+        "act.surv.life_tables",
+        "act.surv.select_ultimate"
+      ],
+      "concept_count": 16
+    },
+    {
+      "id": "actuarial_math.b7",
+      "title": "Actuarial Math · Stage 8",
+      "domain": "actuarial_math",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 22,
+      "subdomains": [
+        "act.credibility_ruin",
+        "act.loss_models"
+      ],
+      "concept_ids": [
+        "act.cr.adjustment_coeff",
+        "act.cr.buhlmann",
+        "act.cr.buhlmann_straub",
+        "act.cr.coherent_risk",
+        "act.cr.lundberg_ruin",
+        "act.loss.panjer_recursion",
+        "act.loss.stop_loss"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "actuarial_math.b12",
+      "title": "Actuarial Math · Stage 13",
+      "domain": "actuarial_math",
+      "band": 12,
+      "depth_min": 38,
+      "depth_max": 38,
+      "subdomains": [
+        "act.life_contingencies"
+      ],
+      "concept_ids": [
+        "act.lc.whole_life_ins"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "actuarial_math.b13",
+      "title": "Actuarial Math · Stage 14",
+      "domain": "actuarial_math",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "act.life_contingencies",
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.lc.annuity_insurance_rel",
+        "act.lc.ins_variance",
+        "act.lc.joint_life",
+        "act.lc.life_annuities_due",
+        "act.lc.mthly_payments",
+        "act.lc.multiple_decrement",
+        "act.lc.reversionary_contingent",
+        "act.lc.term_endowment",
+        "act.lc.varying_benefits",
+        "act.pr.equivalence_principle"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "actuarial_math.b14",
+      "title": "Actuarial Math · Stage 15",
+      "domain": "actuarial_math",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.pr.gross_premiums",
+        "act.pr.loss_at_issue",
+        "act.pr.prospective_reserves",
+        "act.pr.recursion_reserves",
+        "act.pr.retrospective_reserves"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "actuarial_math.b15",
+      "title": "Actuarial Math · Stage 16",
+      "domain": "actuarial_math",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 46,
+      "subdomains": [
+        "act.premiums_reserves"
+      ],
+      "concept_ids": [
+        "act.pr.hattendorff",
+        "act.pr.markov_multistate",
+        "act.pr.profit_testing",
+        "act.pr.thiele_de"
+      ],
+      "concept_count": 4
     },
     {
       "id": "algebra.b3",

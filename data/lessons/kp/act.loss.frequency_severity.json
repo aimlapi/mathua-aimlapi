@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Claim frequency and severity distributions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Claim frequency and severity distributions",
+      "Identify the variables, constraints and hypotheses in Claim frequency and severity distributions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Claim frequency and severity distributions: core result",
+    "subgoals": [
+      "Explain the central statement for Claim frequency and severity distributions in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Claim frequency and severity distributions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Claim frequency and severity distributions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
