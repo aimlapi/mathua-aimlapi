@@ -56,7 +56,7 @@ var calc1Catalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: true},
 			"o2": {HypothesesHold: true, ConclusionHold: false},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: false, ConclusionHold: false},
 		},
 		Explanation: "The second function takes negative values at 0, positive values at 1, and has a zero at 1/4, so every hypothesis holds. The jump at 1/4 makes it discontinuous, so the conclusion fails. The last function has no zero at all, and x squared fails the sign hypothesis at 0.",
@@ -216,13 +216,13 @@ var calc1Catalogue = []Exercise{
 		KPOrdinal:    3,
 		KPLabel:      "Proof",
 		Kind:         KindCounterexample,
-		Prompt:       "A claim: if f(0) = f(1), then there is a point c in (0, 1) with f'(c) = 0. Choose one example that satisfies the hypothesis and breaks the conclusion.",
+		Prompt:       "A claim: if f(a) = f(b) on [a, b], then there is a point c in (a, b) with f'(c) = 0. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
 			SourceTitle: "Stewart, Calculus, Rolle's theorem",
 			Note:        "The statement and the distractors were written for this exercise.",
 		},
 		Options: []Option{
-			{ID: "o1", Text: "$f(x) = x$ for $x < 1$ and $f(1) = 0$."},
+			{ID: "o1", Text: "$f(x) = x$ on $[0, 1)$ and $f(1) = 0$ on $[0, 1]$."},
 			{ID: "o2", Text: "$f(x) = x^2$ on $[-1, 1]$."},
 			{ID: "o3", Text: "$f(x) = x^2$ on $[0, 1]$."},
 			{ID: "o4", Text: "$f(x) = x^3$ on $[-1, 1]$."},

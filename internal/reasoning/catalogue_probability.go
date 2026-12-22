@@ -58,7 +58,7 @@ var probabilityCatalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: true, ConclusionHold: true},
 		},
 		Explanation: "Disjoint events with positive probability have joint probability zero, which is not the product, so the first option breaks the claim. The empty event is the edge case where the product rule still holds, independent flips are not disjoint, and a probability-zero event with its complement is independent because both sides of the product are zero, so that pair holds as well.",
@@ -406,7 +406,7 @@ var probabilityCatalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: true, ConclusionHold: true},
 		},
 		Explanation: "The three point variable has mean 0 and variance 1, and its probability at distance 2 is 1/4, which exceeds 1/8. Chebyshev guarantees only 1/4. The normal and the two point variable stay within the bound, and the constant has the wrong variance.",

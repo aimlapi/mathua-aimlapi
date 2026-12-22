@@ -147,10 +147,10 @@ var linearAlgebraCatalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: true, ConclusionHold: true},
 		},
-		Explanation: "A diagonal matrix is diagonalizable by definition, and a zero diagonal entry makes its determinant zero. The second option is diagonal and nonsingular, and the triangular matrix is not diagonalizable.",
+		Explanation: "A diagonal matrix is diagonalizable by definition, and a zero diagonal entry makes its determinant zero. The second option is diagonal and nonsingular, and the triangular shear matrix is invertible but not diagonalizable.",
 	},
 	{
 		ID:           "reason.proof.invertible_independence",

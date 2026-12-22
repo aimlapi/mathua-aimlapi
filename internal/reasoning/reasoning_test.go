@@ -1083,3 +1083,52 @@ func TestPhase1EditorialCleanup(t *testing.T) {
 		t.Fatalf("prime_ideal legacy replay = %+v, want 90/false valid option set", piLegacy)
 	}
 }
+
+func TestPhase2FormalAuditCatalogueFixes(t *testing.T) {
+	checkVerdict := func(id, opt string, wantHyp, wantConcl bool) {
+		t.Helper()
+		e, ok := Lookup(id)
+		if !ok {
+			t.Fatalf("missing %s", id)
+		}
+		v, ok := e.CounterexampleVerdicts[opt]
+		if !ok {
+			t.Fatalf("%s missing verdict %s", id, opt)
+		}
+		if v.HypothesesHold != wantHyp || v.ConclusionHold != wantConcl {
+			t.Fatalf("%s[%s] = %+v, want Hyp=%v Concl=%v", id, opt, v, wantHyp, wantConcl)
+		}
+	}
+
+	checkVerdict("reason.counterexample.pigeonhole_twelve", "o2", false, true)
+	checkVerdict("reason.counterexample.pigeonhole_twelve", "o3", false, true)
+	checkVerdict("reason.counterexample.pigeonhole_twelve", "o4", true, true)
+	checkVerdict("reason.counterexample.symmetric_transitive", "o3", false, true)
+	checkVerdict("reason.counterexample.injective_not_surjective", "o4", false, true)
+	checkVerdict("reason.counterexample.n_minus_one_edges", "o4", true, true)
+	checkVerdict("reason.counterexample.diagonalizable_singular", "o3", false, true)
+	checkVerdict("reason.counterexample.disjoint_independent", "o3", false, true)
+	checkVerdict("reason.counterexample.chebyshev_bound", "o3", false, true)
+	checkVerdict("reason.counterexample.ivt_converse", "o3", false, true)
+	checkVerdict("reason.counterexample.ratio_one", "o4", false, true)
+
+	eq, ok := Lookup("reason.assumption.equivalence_relation")
+	if !ok {
+		t.Fatal("missing reason.assumption.equivalence_relation")
+	}
+	if eq.AssumptionRoles["o5"] != RoleSufficient {
+		t.Fatalf("equivalence_relation o5 role = %q, want sufficient", eq.AssumptionRoles["o5"])
+	}
+	replayed := Replay(eq, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2", "o3", "o5"}})
+	if replayed.Correct || replayed.Score != 95 {
+		t.Fatalf("equivalence_relation replay with o5 = %+v, want 95/false", replayed)
+	}
+
+	rolle, ok := Lookup("reason.counterexample.rolle_without_continuity")
+	if !ok {
+		t.Fatal("missing reason.counterexample.rolle_without_continuity")
+	}
+	if !strings.Contains(rolle.Prompt, "f(a) = f(b)") {
+		t.Fatalf("rolle_without_continuity prompt = %q, want general [a, b]", rolle.Prompt)
+	}
+}

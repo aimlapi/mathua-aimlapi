@@ -231,7 +231,7 @@ var calc2Catalogue = []Exercise{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
 			"o3": {HypothesesHold: false, ConclusionHold: false},
-			"o4": {HypothesesHold: false, ConclusionHold: false},
+			"o4": {HypothesesHold: false, ConclusionHold: true},
 		},
 		Explanation: "The harmonic ratio tends to 1 and the series diverges, while the squared ratio also tends to 1 and the series converges. A ratio of one is exactly the inconclusive case, so it cannot decide convergence either way.",
 	},
