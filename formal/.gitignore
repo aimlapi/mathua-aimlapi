@@ -1,4 +1,3 @@
 .lake/
 mathlib/.lake/
-lake-manifest.json
-mathlib/lake-manifest.json
+/lake-manifest.json

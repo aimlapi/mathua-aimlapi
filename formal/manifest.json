@@ -52,6 +52,533 @@
         "MathuaCore.Smoke.Reasoning.sum_formula_step_s4",
         "MathuaCore.Smoke.Reasoning.sum_formula_step_s5"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.supremum",
+      "concept_id": "ra.order.supremum",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o3_sufficient",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o3_unnecessary",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o4_irrelevant",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.rational_supremum",
+      "concept_id": "ra.order.supremum",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.rational_supremum_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_supremum_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_supremum_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_supremum_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.supremum_approximation",
+      "concept_id": "ra.order.supremum",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_approx_s1",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_approx_s2_s3",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_approx_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.supremum_approx_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.monotone_convergence",
+      "concept_id": "ra.seq.monotone",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o3_irrelevant",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o4_irrelevant",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o5_sufficient",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_conv_o5_unnecessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bounded_divergent",
+      "concept_id": "ra.seq.monotone",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_divergent_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_divergent_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_divergent_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_divergent_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.monotone_supremum",
+      "concept_id": "ra.seq.monotone",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_sup_s1",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_sup_s2",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_sup_s3",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_sup_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.monotone_sup_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.bolzano_weierstrass",
+      "concept_id": "ra.seq.bolzano_weierstrass",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.bw_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_o3_o4_not_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_o5_not_necessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bw_limit_not_term",
+      "concept_id": "ra.seq.bolzano_weierstrass",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.bw_limit_not_term_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_limit_not_term_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_limit_not_term_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_limit_not_term_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.bw_bisection",
+      "concept_id": "ra.seq.bolzano_weierstrass",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.bw_bisection_s1",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_bisection_s2",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_bisection_s3",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_bisection_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.bw_bisection_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.cauchy_complete",
+      "concept_id": "ra.seq.cauchy",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_o3_irrelevant",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_o4_sufficient",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_complete_o5_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.rational_cauchy",
+      "concept_id": "ra.seq.cauchy",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.rational_cauchy_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_cauchy_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_cauchy_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.rational_cauchy_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.cauchy_converges",
+      "concept_id": "ra.seq.cauchy",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_conv_s1",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_conv_s2",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_conv_s3",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_conv_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.cauchy_conv_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.uniform_limit",
+      "concept_id": "ra.deriv.uniform_conv",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_limit_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_limit_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_limit_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_limit_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.pointwise_limit",
+      "concept_id": "ra.deriv.uniform_conv",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.pointwise_limit_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.pointwise_limit_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.pointwise_limit_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.pointwise_limit_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.uniform_continuity_limit",
+      "concept_id": "ra.deriv.uniform_conv",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_cont_s1_s2",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_cont_s3",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_cont_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.uniform_cont_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.heine_borel",
+      "concept_id": "ra.limit.compact",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_sound",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o1_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o2_necessary",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o3_sufficient",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o3_unnecessary",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o4_irrelevant",
+        "MathuaFormal.Reasoning.RealAnalysis.heine_borel_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bounded_not_compact",
+      "concept_id": "ra.limit.compact",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_not_compact_o1_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_not_compact_o2_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_not_compact_o3_verdict",
+        "MathuaFormal.Reasoning.RealAnalysis.bounded_not_compact_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.closed_bounded_compact",
+      "concept_id": "ra.limit.compact",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.RealAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.RealAnalysis.closed_bounded_s1_s2",
+        "MathuaFormal.Reasoning.RealAnalysis.closed_bounded_s3_s4",
+        "MathuaFormal.Reasoning.RealAnalysis.closed_bounded_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.subgroup_test",
+      "concept_id": "abstract.group.subgroup",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_sound",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_o1_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_o2_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_o3_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_o4_irrelevant",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_test_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.subgroup_naturals",
+      "concept_id": "abstract.group.subgroup",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_naturals_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_naturals_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_naturals_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_naturals_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.subgroup_identity",
+      "concept_id": "abstract.group.subgroup",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_id_s1",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_id_s2",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_id_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_id_s4",
+        "MathuaFormal.Reasoning.AbstractAlgebra.subgroup_id_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.lagrange",
+      "concept_id": "abstract.group.lagrange",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_sound",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_o1_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_o2_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.lagrange_converse",
+      "concept_id": "abstract.group.lagrange",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_converse_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_converse_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_converse_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.lagrange_converse_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.index_two_normal",
+      "concept_id": "abstract.group.lagrange",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.index_two_s1",
+        "MathuaFormal.Reasoning.AbstractAlgebra.index_two_s2_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.index_two_s4",
+        "MathuaFormal.Reasoning.AbstractAlgebra.index_two_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.quotient_group",
+      "concept_id": "abstract.group.quotient_group",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.quotient_group_sound",
+        "MathuaFormal.Reasoning.AbstractAlgebra.quotient_group_o1_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.quotient_group_o2_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.quotient_group_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.nonnormal_quotient",
+      "concept_id": "abstract.group.quotient_group",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.nonnormal_quotient_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.nonnormal_quotient_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.nonnormal_quotient_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.nonnormal_quotient_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.first_isomorphism",
+      "concept_id": "abstract.group.quotient_group",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.first_iso_s1_s2",
+        "MathuaFormal.Reasoning.AbstractAlgebra.first_iso_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.first_iso_s4",
+        "MathuaFormal.Reasoning.AbstractAlgebra.first_iso_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.integral_domain",
+      "concept_id": "abstract.rings.integral_domain",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_sound",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o1_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o2_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o3_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o4_sufficient",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o4_unnecessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_domain_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.integral_not_field",
+      "concept_id": "abstract.rings.integral_domain",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_not_field_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_not_field_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_not_field_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.integral_not_field_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.finite_domain_field",
+      "concept_id": "abstract.rings.integral_domain",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.finite_domain_s1_s2_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.finite_domain_s4",
+        "MathuaFormal.Reasoning.AbstractAlgebra.finite_domain_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.prime_ideal",
+      "concept_id": "abstract.rings.prime_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_sound",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_o1_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_o2_necessary",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_o3_equiv",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_o4_sufficient",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_ideal_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.prime_not_maximal",
+      "concept_id": "abstract.rings.prime_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_not_maximal_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_not_maximal_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_not_maximal_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.prime_not_maximal_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.eisenstein",
+      "concept_id": "abstract.poly.eisenstein",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.eisenstein_s1_s2_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.eisenstein_s4_s5_const_div",
+        "MathuaFormal.Reasoning.AbstractAlgebra.eisenstein_s5_irreducible"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.normal_conditions",
+      "concept_id": "abstract.group.normal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o1_equiv",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o2_equiv",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o3_equiv",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o4_irrelevant",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o5_sufficient",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_o5_unnecessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.normal_not_abelian",
+      "concept_id": "abstract.group.normal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_not_abelian_o1_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_not_abelian_o2_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_not_abelian_o3_verdict",
+        "MathuaFormal.Reasoning.AbstractAlgebra.normal_not_abelian_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.kernel_normal",
+      "concept_id": "abstract.group.normal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AbstractAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s1",
+        "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s2",
+        "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s3",
+        "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s4",
+        "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s5"
+      ]
     }
   ]
 }

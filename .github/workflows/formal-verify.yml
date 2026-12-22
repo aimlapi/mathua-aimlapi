@@ -78,7 +78,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
           path: formal/mathlib/.lake
-          key: ${{ runner.os }}-mathlib-${{ hashFiles('formal/mathlib/lean-toolchain', 'formal/mathlib/lakefile.toml') }}
+          key: ${{ runner.os }}-mathlib-${{ hashFiles('formal/mathlib/lean-toolchain', 'formal/mathlib/lakefile.toml', 'formal/mathlib/lake-manifest.json') }}
 
       - name: Fetch prebuilt Mathlib olean cache (only when MathuaFormal targets exist)
         if: steps.mathlib_flag.outputs.needed == 'true'

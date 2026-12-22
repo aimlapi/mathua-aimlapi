@@ -352,6 +352,7 @@ def validate_manifest(
     referenced_files: set[Path] = set()
     target_by_id: dict[str, dict] = {}
     mathua_core_imports: set[str] = set()
+    mathua_formal_imports: set[str] = set()
 
     core_root = formal_dir / "MathuaCore.lean"
     if core_root.exists():
@@ -359,6 +360,13 @@ def validate_manifest(
         mathua_core_imports = set(root_imports)
     else:
         errors.append(f"missing root library file: {core_root}")
+
+    formal_root = formal_dir / "mathlib" / "MathuaFormal.lean"
+    if formal_root.exists():
+        _, formal_root_imports, _ = extract_lean_declarations(formal_root.read_text(encoding="utf-8"))
+        mathua_formal_imports = set(formal_root_imports)
+    else:
+        errors.append(f"missing root library file: {formal_root}")
 
     # 3. Validate each registered target
     for idx, entry in enumerate(targets):
@@ -437,6 +445,8 @@ def validate_manifest(
 
         if lib == "MathuaCore" and mod not in mathua_core_imports:
             errors.append(f"target {tid!r}: module {mod!r} is not imported by formal/MathuaCore.lean")
+        if lib == "MathuaFormal" and mod not in mathua_formal_imports:
+            errors.append(f"target {tid!r}: module {mod!r} is not imported by formal/mathlib/MathuaFormal.lean")
 
         if mod_path not in parsed_modules:
             parsed_modules[mod_path] = extract_lean_declarations(mod_path.read_text(encoding="utf-8"))
