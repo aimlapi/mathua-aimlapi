@@ -497,3 +497,80 @@ func TestSupremumAssumptionServerAndStoredReplay(t *testing.T) {
 		t.Fatalf("legacy replay = %+v, want 95/false", legacyReplay)
 	}
 }
+
+func TestSubgroupTestAssumptionServerAndStoredReplay(t *testing.T) {
+	s, mux, a, _ := reasoningAuthMux(t)
+	token, studentID := splitToken(t, a)
+
+	code, listRes, raw := muxJSON(t, mux, "GET", "/api/reasoning/exercises?domain=abstract_algebra&kind=assumption_identification", token, nil)
+	if code != 200 {
+		t.Fatalf("list: %d %s", code, raw)
+	}
+	var prompt, pubO1, pubO2, pubO3 string
+	for _, item := range listRes["exercises"].([]any) {
+		ex := item.(map[string]any)
+		if ex["id"] != "reason.assumption.subgroup_test" {
+			continue
+		}
+		prompt, _ = ex["prompt"].(string)
+		for _, rawOpt := range ex["options"].([]any) {
+			opt := rawOpt.(map[string]any)
+			switch opt["text"].(string) {
+			case "H is closed under the group operation.":
+				pubO1 = opt["id"].(string)
+			case "H is closed under taking inverses.":
+				pubO2 = opt["id"].(string)
+			case "H is nonempty.":
+				pubO3 = opt["id"].(string)
+			}
+		}
+	}
+	if strings.Contains(strings.ToLower(prompt), "nonempty") {
+		t.Fatalf("GET prompt leaks nonempty: %q", prompt)
+	}
+	if pubO1 == "" || pubO2 == "" || pubO3 == "" {
+		t.Fatalf("missing subgroup_test options in GET response: o1=%q o2=%q o3=%q", pubO1, pubO2, pubO3)
+	}
+
+	code, postRes, raw := muxJSON(t, mux, "POST", "/api/reasoning/attempts", token, map[string]any{
+		"exercise_id": "reason.assumption.subgroup_test",
+		"attempt_key": "subgroup-fixed-1",
+		"submission":  map[string]any{"kind": "assumption_identification", "selected": []string{pubO1, pubO2, pubO3}},
+	})
+	if code != 200 || postRes["correct"] != true || postRes["score"] != float64(100) {
+		t.Fatalf("post o1+o2+o3: %d %s", code, raw)
+	}
+
+	store := s.repo.(storage.ReasoningStore)
+	saved, ok, err := store.GetReasoningAttempt(studentID, "subgroup-fixed-1")
+	if err != nil || !ok || !saved.Correct || saved.Score != 100 {
+		t.Fatalf("stored attempt = (%+v, ok=%v, err=%v), want (true, 100)", saved, ok, err)
+	}
+
+	ex, _ := reasoning.Lookup("reason.assumption.subgroup_test")
+	rawStored, err := json.Marshal(reasoning.Translate(ex, reasoning.Submission{
+		Kind:     reasoning.KindAssumption,
+		Selected: []string{pubO1, pubO2, pubO3},
+	}))
+	if err != nil {
+		t.Fatalf("marshal translated submission: %v", err)
+	}
+	var storedSub reasoning.Submission
+	if err := json.Unmarshal(rawStored, &storedSub); err != nil {
+		t.Fatalf("unmarshal stored submission: %v", err)
+	}
+	replayed := reasoning.Replay(ex, storedSub)
+	if !replayed.Correct || replayed.Score != 100 {
+		t.Fatalf("stored replay = %+v, want 100/true", replayed)
+	}
+
+	// Idempotent retry on a pre-existing stored attempt preserves the stored row.
+	code, retryRes, raw := muxJSON(t, mux, "POST", "/api/reasoning/attempts", token, map[string]any{
+		"exercise_id": "reason.assumption.subgroup_test",
+		"attempt_key": "subgroup-fixed-1",
+		"submission":  map[string]any{"kind": "assumption_identification", "selected": []string{pubO1, pubO2}},
+	})
+	if code != 200 || retryRes["correct"] != true || retryRes["score"] != float64(100) {
+		t.Fatalf("idempotent retry: %d %s", code, raw)
+	}
+}

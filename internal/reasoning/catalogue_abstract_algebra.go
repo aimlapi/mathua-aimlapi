@@ -14,7 +14,7 @@ var abstractAlgebraCatalogue = []Exercise{
 		KPOrdinal:    1,
 		KPLabel:      "Definition",
 		Kind:         KindAssumption,
-		Prompt:       "Select every condition needed for a nonempty subset H of a group G to be a subgroup.",
+		Prompt:       "Select every condition needed for a subset H of a group G to be a subgroup.",
 		Origin: Provenance{
 			SourceTitle: "Dummit and Foote, Abstract Algebra, subgroups",
 			Note:        "The statement and the distractors were written for this exercise.",

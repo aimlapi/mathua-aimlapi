@@ -946,3 +946,35 @@ func TestSupremumAssumptionGradingAndReplay(t *testing.T) {
 		t.Fatalf("legacy replay o1+o2+o3 = %+v, want 95/false valid option set", legacyReplay)
 	}
 }
+
+func TestSubgroupTestAssumptionGradingAndReplay(t *testing.T) {
+	e, ok := Lookup("reason.assumption.subgroup_test")
+	if !ok {
+		t.Fatal("missing reason.assumption.subgroup_test")
+	}
+	if strings.Contains(strings.ToLower(e.Prompt), "nonempty") {
+		t.Fatalf("prompt leaks necessary condition o3: %q", e.Prompt)
+	}
+	pubO1 := publicOptionForText(t, e, "H is closed under the group operation.")
+	pubO2 := publicOptionForText(t, e, "H is closed under taking inverses.")
+	pubO3 := publicOptionForText(t, e, "H is nonempty.")
+	pubO4 := publicOptionForText(t, e, "G is abelian.")
+
+	exact := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1, pubO2, pubO3}})
+	if !exact.Correct || exact.Score != 100 || exact.Explanation != e.Explanation {
+		t.Fatalf("o1+o2+o3 grade = %+v, want 100/correct with explanation", exact)
+	}
+	missingNonempty := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1, pubO2}})
+	if missingNonempty.Correct || missingNonempty.Score != 50 || !strings.Contains(missingNonempty.Feedback, "H is nonempty.") {
+		t.Fatalf("o1+o2 grade = %+v, want 50/missing nonempty", missingNonempty)
+	}
+	withIrrelevant := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1, pubO2, pubO3, pubO4}})
+	if withIrrelevant.Correct || withIrrelevant.Score != 90 {
+		t.Fatalf("o1+o2+o3+o4 grade = %+v, want 90/false", withIrrelevant)
+	}
+
+	replayed := Replay(e, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2", "o3"}})
+	if !replayed.Correct || replayed.Score != 100 {
+		t.Fatalf("replay o1+o2+o3 = %+v, want 100/true", replayed)
+	}
+}
