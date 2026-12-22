@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Chern-Simons forms, monopoles and topological invariants: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Chern-Simons forms, monopoles and topological invariants",
+      "Identify the variables, constraints and hypotheses in Chern-Simons forms, monopoles and topological invariants",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Chern-Simons forms, monopoles and topological invariants: core result",
+    "subgoals": [
+      "Explain the central statement for Chern-Simons forms, monopoles and topological invariants in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Chern-Simons forms, monopoles and topological invariants: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Chern-Simons forms, monopoles and topological invariants",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

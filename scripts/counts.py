@@ -67,6 +67,7 @@ DOMAIN_LABELS = [
     ("math_biology", "Mathematical Biology"),
     ("signal_control", "Signal Processing & Control"),
     ("operations_research", "Operations Research"),
+    ("mathematical_physics", "Mathematical Physics"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

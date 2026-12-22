@@ -40620,6 +40620,935 @@
     "subdomain": "bio.spatial_evolution"
   },
   {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.symplectic_manifolds",
+    "key_prerequisites": [
+      "diffgeo.manifolds.tensor_forms",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "label": "Symplectic manifolds and nondegenerate two-forms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.manifolds.tensor_forms",
+      "mech.osc.hamiltonian_phase_space"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.darboux_theorem",
+    "key_prerequisites": [
+      "mathphys.symp.symplectic_manifolds",
+      "diffgeo.manifolds.lie_derivative"
+    ],
+    "label": "Darboux's theorem and local canonical coordinates",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.symplectic_manifolds",
+      "diffgeo.manifolds.lie_derivative"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.hamiltonian_vf",
+    "key_prerequisites": [
+      "mathphys.symp.symplectic_manifolds"
+    ],
+    "label": "Hamiltonian vector fields and Liouville volume",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.symplectic_manifolds"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.poisson_brackets",
+    "key_prerequisites": [
+      "mathphys.symp.hamiltonian_vf",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Poisson brackets and Poisson manifolds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.hamiltonian_vf",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.canonical_transforms",
+    "key_prerequisites": [
+      "mathphys.symp.darboux_theorem",
+      "mathphys.symp.poisson_brackets"
+    ],
+    "label": "Symplectomorphisms and generating functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.darboux_theorem",
+      "mathphys.symp.poisson_brackets"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.lagrangian_submanifolds",
+    "key_prerequisites": [
+      "mathphys.symp.canonical_transforms"
+    ],
+    "label": "Lagrangian submanifolds and Hamilton-Jacobi geometry",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.canonical_transforms"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.liouville_integrability",
+    "key_prerequisites": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.manifolds.frobenius"
+    ],
+    "label": "Liouville-Arnold integrability and invariant tori",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.manifolds.frobenius"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.action_angle",
+    "key_prerequisites": [
+      "mathphys.symp.liouville_integrability"
+    ],
+    "label": "Action-angle coordinates and adiabatic invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.liouville_integrability"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.momentum_maps",
+    "key_prerequisites": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.lie.adjoint"
+    ],
+    "label": "Hamiltonian group actions and equivariant momentum maps",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.lie.adjoint"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.symp.marsden_weinstein",
+    "key_prerequisites": [
+      "mathphys.symp.momentum_maps",
+      "diffgeo.bundles.principal"
+    ],
+    "label": "Marsden-Weinstein symplectic reduction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.symp.momentum_maps",
+      "diffgeo.bundles.principal"
+    ],
+    "subdomain": "mathphys.symplectic"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.hilbert_axioms",
+    "key_prerequisites": [
+      "fa.spectral_theory.self_adjoint",
+      "qm.form.hermitian_observables"
+    ],
+    "label": "Dirac-von Neumann Hilbert-space axioms of quantum mechanics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.self_adjoint",
+      "qm.form.hermitian_observables"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.stone_unitary",
+    "key_prerequisites": [
+      "fa.spectral_theory.stone_theorem",
+      "qm.form.time_evolution"
+    ],
+    "label": "Stone's theorem and strongly continuous unitary groups",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.stone_theorem",
+      "qm.form.time_evolution"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.deficiency_indices",
+    "key_prerequisites": [
+      "fa.spectral_theory.symmetric_domain",
+      "mathphys.qs.hilbert_axioms"
+    ],
+    "label": "Symmetric extensions and von Neumann deficiency indices",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fa.spectral_theory.symmetric_domain",
+      "mathphys.qs.hilbert_axioms"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.kato_rellich",
+    "key_prerequisites": [
+      "mathphys.qs.deficiency_indices",
+      "fa.distributions_sobolev.sobolev_spaces"
+    ],
+    "label": "Relative boundedness and the Kato-Rellich theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.deficiency_indices",
+      "fa.distributions_sobolev.sobolev_spaces"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.schrodinger_spectrum",
+    "key_prerequisites": [
+      "mathphys.qs.kato_rellich",
+      "fa.compact_fredholm.essential_spectrum"
+    ],
+    "label": "Discrete and essential spectrum of Schrodinger operators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.kato_rellich",
+      "fa.compact_fredholm.essential_spectrum"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.minmax_courant",
+    "key_prerequisites": [
+      "mathphys.qs.schrodinger_spectrum",
+      "qm.spin.variational_principle"
+    ],
+    "label": "Courant-Fischer min-max principle for eigenvalues",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.schrodinger_spectrum",
+      "qm.spin.variational_principle"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.quadratic_forms",
+    "key_prerequisites": [
+      "mathphys.qs.kato_rellich",
+      "fa.distributions_sobolev.lax_milgram"
+    ],
+    "label": "Friedrichs extension and semibounded quadratic forms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.kato_rellich",
+      "fa.distributions_sobolev.lax_milgram"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.moller_scattering",
+    "key_prerequisites": [
+      "mathphys.qs.stone_unitary",
+      "qm.oned.scattering_matrix"
+    ],
+    "label": "Scattering theory, Moller wave operators and S-matrix",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.stone_unitary",
+      "qm.oned.scattering_matrix"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.wiener_feynman_kac",
+    "key_prerequisites": [
+      "mathphys.qs.stone_unitary",
+      "prob.process.brownian"
+    ],
+    "label": "Wiener measure and the Feynman-Kac formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.stone_unitary",
+      "prob.process.brownian"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.qs.path_integrals",
+    "key_prerequisites": [
+      "mathphys.qs.wiener_feynman_kac"
+    ],
+    "label": "Trotter product formula and Feynman path integrals",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.wiener_feynman_kac"
+    ],
+    "subdomain": "mathphys.quantum_spectral"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.wigner_theorem",
+    "key_prerequisites": [
+      "mathphys.qs.hilbert_axioms"
+    ],
+    "label": "Wigner's theorem on symmetry transformations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.qs.hilbert_axioms"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.projective_reps",
+    "key_prerequisites": [
+      "mathphys.sym.wigner_theorem",
+      "diffgeo.lie.homomorphisms"
+    ],
+    "label": "Projective representations and central extensions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.wigner_theorem",
+      "diffgeo.lie.homomorphisms"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.su2_so3_spinors",
+    "key_prerequisites": [
+      "mathphys.sym.projective_reps",
+      "qm.spin.spin_pauli"
+    ],
+    "label": "SU(2) double cover of SO(3) and spinor representations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.projective_reps",
+      "qm.spin.spin_pauli",
+      "diffgeo.lie.matrix_groups"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.wigner_eckart",
+    "key_prerequisites": [
+      "mathphys.sym.su2_so3_spinors",
+      "qm.spin.addition_angmom"
+    ],
+    "label": "Spherical tensor operators and the Wigner-Eckart theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.su2_so3_spinors",
+      "qm.spin.addition_angmom"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.lorentz_group",
+    "key_prerequisites": [
+      "mathphys.sym.su2_so3_spinors",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Lorentz group structure and SL(2,C) cover",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.su2_so3_spinors",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.poincare_algebra",
+    "key_prerequisites": [
+      "mathphys.sym.lorentz_group",
+      "diffgeo.lie.algebras"
+    ],
+    "label": "Poincare group, Casimir invariants and Lie algebra",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.lorentz_group",
+      "diffgeo.lie.algebras"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.wigner_classification",
+    "key_prerequisites": [
+      "mathphys.sym.poincare_algebra",
+      "abstract.rep.induced"
+    ],
+    "label": "Induced representations and Wigner's particle classification",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.poincare_algebra",
+      "abstract.rep.induced"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.clifford_algebras",
+    "key_prerequisites": [
+      "mathphys.sym.lorentz_group",
+      "linalg.matrix.mult"
+    ],
+    "label": "Clifford algebras and gamma-matrix representations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.lorentz_group",
+      "linalg.matrix.mult"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.dirac_equation",
+    "key_prerequisites": [
+      "mathphys.sym.clifford_algebras",
+      "qm.found.tdse"
+    ],
+    "label": "Dirac equation, spinors and antiparticles",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.clifford_algebras",
+      "qm.found.tdse"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sym.cpt_discrete",
+    "key_prerequisites": [
+      "mathphys.sym.dirac_equation",
+      "mathphys.sym.wigner_theorem"
+    ],
+    "label": "Parity, charge conjugation and time-reversal symmetries",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sym.dirac_equation",
+      "mathphys.sym.wigner_theorem"
+    ],
+    "subdomain": "mathphys.symmetry_reps"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.lattice_gibbs",
+    "key_prerequisites": [
+      "thermo.qstat.ising_mean_field",
+      "prob.cond.definition"
+    ],
+    "label": "Lattice spin models and finite-volume Gibbs measures",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.qstat.ising_mean_field",
+      "prob.cond.definition"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.dlr_equations",
+    "key_prerequisites": [
+      "mathphys.sm.lattice_gibbs"
+    ],
+    "label": "Infinite-volume Gibbs states and DLR equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.lattice_gibbs"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.thermodynamic_limit",
+    "key_prerequisites": [
+      "mathphys.sm.lattice_gibbs",
+      "thermo.kin.partition_function"
+    ],
+    "label": "Existence of the thermodynamic limit for free energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.lattice_gibbs",
+      "thermo.kin.partition_function"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.transfer_matrix",
+    "key_prerequisites": [
+      "mathphys.sm.lattice_gibbs",
+      "linalg.eigen.diagonalization"
+    ],
+    "label": "Transfer-matrix solution of the one-dimensional Ising model",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.lattice_gibbs",
+      "linalg.eigen.diagonalization"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.peierls_argument",
+    "key_prerequisites": [
+      "mathphys.sm.dlr_equations",
+      "mathphys.sm.transfer_matrix"
+    ],
+    "label": "Peierls contour argument for 2D Ising phase transition",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.dlr_equations",
+      "mathphys.sm.transfer_matrix"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.high_temp_cluster",
+    "key_prerequisites": [
+      "mathphys.sm.dlr_equations"
+    ],
+    "label": "High-temperature and cluster expansions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.dlr_equations"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.griffiths_fkg",
+    "key_prerequisites": [
+      "mathphys.sm.lattice_gibbs"
+    ],
+    "label": "Correlation inequalities: Griffiths and FKG",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.lattice_gibbs"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.lee_yang",
+    "key_prerequisites": [
+      "mathphys.sm.thermodynamic_limit",
+      "complex.adv.analytic"
+    ],
+    "label": "Lee-Yang circle theorem and analyticity of free energy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.thermodynamic_limit",
+      "complex.adv.analytic"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.block_spin_rg",
+    "key_prerequisites": [
+      "mathphys.sm.transfer_matrix"
+    ],
+    "label": "Real-space renormalization group and coarse graining",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.transfer_matrix"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.sm.rg_universality",
+    "key_prerequisites": [
+      "mathphys.sm.block_spin_rg"
+    ],
+    "label": "RG fixed points, scaling dimensions and universality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.sm.block_spin_rg"
+    ],
+    "subdomain": "mathphys.statmech_rigorous"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.lorentzian_causal",
+    "key_prerequisites": [
+      "diffgeo.riemannian.metric",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "label": "Lorentzian manifolds, light cones and causal structure",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.riemannian.metric",
+      "mech.osc.lorentz_kinematics"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.timelike_geodesics",
+    "key_prerequisites": [
+      "mathphys.rg.lorentzian_causal",
+      "diffgeo.curvature.jacobi"
+    ],
+    "label": "Spacetime geodesics, proper time and geodesic deviation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.lorentzian_causal",
+      "diffgeo.curvature.jacobi"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.einstein_equations",
+    "key_prerequisites": [
+      "mathphys.rg.timelike_geodesics",
+      "diffgeo.curvature.bianchi"
+    ],
+    "label": "Stress-energy conservation and Einstein field equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.timelike_geodesics",
+      "diffgeo.curvature.bianchi",
+      "diffgeo.curvature.ricci"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.schwarzschild",
+    "key_prerequisites": [
+      "mathphys.rg.einstein_equations"
+    ],
+    "label": "Schwarzschild spacetime, event horizon and Birkhoff theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.einstein_equations"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.kerr_black_holes",
+    "key_prerequisites": [
+      "mathphys.rg.schwarzschild"
+    ],
+    "label": "Rotating Kerr metric, ergosphere and frame dragging",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.schwarzschild"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.energy_singularities",
+    "key_prerequisites": [
+      "mathphys.rg.einstein_equations",
+      "diffgeo.curvature.comparison"
+    ],
+    "label": "Raychaudhuri equation, energy conditions and singularities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.einstein_equations",
+      "diffgeo.curvature.comparison"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.gauge_bundles",
+    "key_prerequisites": [
+      "diffgeo.bundles.connection",
+      "em.wave.field_tensor"
+    ],
+    "label": "Principal bundles, gauge potentials and covariant derivatives",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "diffgeo.bundles.connection",
+      "em.wave.field_tensor"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.yang_mills",
+    "key_prerequisites": [
+      "mathphys.rg.gauge_bundles",
+      "diffgeo.bundles.curvature_form"
+    ],
+    "label": "Yang-Mills curvature, action and field equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.gauge_bundles",
+      "diffgeo.bundles.curvature_form",
+      "em.wave.covariant_maxwell"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.instantons_selfdual",
+    "key_prerequisites": [
+      "mathphys.rg.yang_mills",
+      "diffgeo.bundles.chern_classes"
+    ],
+    "label": "Self-dual Yang-Mills fields and BPST instantons",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.yang_mills",
+      "diffgeo.bundles.chern_classes"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
+    "domain": "mathematical_physics",
+    "grading_type": "numeric",
+    "id": "mathphys.rg.topological_charges",
+    "key_prerequisites": [
+      "mathphys.rg.instantons_selfdual",
+      "diffgeo.bundles.characteristic_classes"
+    ],
+    "label": "Chern-Simons forms, monopoles and topological invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mathphys.rg.instantons_selfdual",
+      "diffgeo.bundles.characteristic_classes"
+    ],
+    "subdomain": "mathphys.relativity_gauge"
+  },
+  {
     "domain": "number_theory",
     "grading_type": "numeric",
     "id": "nt.basics.divisibility",

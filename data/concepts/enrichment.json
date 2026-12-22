@@ -27761,5 +27761,346 @@
       "discrete.algorithms.dynamic_programming",
       "discrete.sets.powerset"
     ]
+  },
+  {
+    "id": "mathphys.symp.symplectic_manifolds",
+    "encompasses": [
+      "diffgeo.manifolds.tensor_forms",
+      "mech.osc.hamiltonian_phase_space"
+    ]
+  },
+  {
+    "id": "mathphys.symp.darboux_theorem",
+    "encompasses": [
+      "mathphys.symp.symplectic_manifolds",
+      "diffgeo.manifolds.lie_derivative"
+    ]
+  },
+  {
+    "id": "mathphys.symp.hamiltonian_vf",
+    "encompasses": [
+      "mathphys.symp.symplectic_manifolds"
+    ]
+  },
+  {
+    "id": "mathphys.symp.poisson_brackets",
+    "encompasses": [
+      "mathphys.symp.hamiltonian_vf",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "mathphys.symp.canonical_transforms",
+    "encompasses": [
+      "mathphys.symp.darboux_theorem",
+      "mathphys.symp.poisson_brackets"
+    ]
+  },
+  {
+    "id": "mathphys.symp.lagrangian_submanifolds",
+    "encompasses": [
+      "mathphys.symp.canonical_transforms"
+    ]
+  },
+  {
+    "id": "mathphys.symp.liouville_integrability",
+    "encompasses": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.manifolds.frobenius"
+    ]
+  },
+  {
+    "id": "mathphys.symp.action_angle",
+    "encompasses": [
+      "mathphys.symp.liouville_integrability"
+    ]
+  },
+  {
+    "id": "mathphys.symp.momentum_maps",
+    "encompasses": [
+      "mathphys.symp.poisson_brackets",
+      "diffgeo.lie.adjoint"
+    ]
+  },
+  {
+    "id": "mathphys.symp.marsden_weinstein",
+    "encompasses": [
+      "mathphys.symp.momentum_maps",
+      "diffgeo.bundles.principal"
+    ]
+  },
+  {
+    "id": "mathphys.qs.hilbert_axioms",
+    "encompasses": [
+      "fa.spectral_theory.self_adjoint",
+      "qm.form.hermitian_observables"
+    ]
+  },
+  {
+    "id": "mathphys.qs.stone_unitary",
+    "encompasses": [
+      "fa.spectral_theory.stone_theorem",
+      "qm.form.time_evolution"
+    ]
+  },
+  {
+    "id": "mathphys.qs.deficiency_indices",
+    "encompasses": [
+      "fa.spectral_theory.symmetric_domain",
+      "mathphys.qs.hilbert_axioms"
+    ]
+  },
+  {
+    "id": "mathphys.qs.kato_rellich",
+    "encompasses": [
+      "mathphys.qs.deficiency_indices",
+      "fa.distributions_sobolev.sobolev_spaces"
+    ]
+  },
+  {
+    "id": "mathphys.qs.schrodinger_spectrum",
+    "encompasses": [
+      "mathphys.qs.kato_rellich",
+      "fa.compact_fredholm.essential_spectrum"
+    ]
+  },
+  {
+    "id": "mathphys.qs.minmax_courant",
+    "encompasses": [
+      "mathphys.qs.schrodinger_spectrum",
+      "qm.spin.variational_principle"
+    ]
+  },
+  {
+    "id": "mathphys.qs.quadratic_forms",
+    "encompasses": [
+      "mathphys.qs.kato_rellich",
+      "fa.distributions_sobolev.lax_milgram"
+    ]
+  },
+  {
+    "id": "mathphys.qs.moller_scattering",
+    "encompasses": [
+      "mathphys.qs.stone_unitary",
+      "qm.oned.scattering_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.qs.wiener_feynman_kac",
+    "encompasses": [
+      "mathphys.qs.stone_unitary",
+      "prob.process.brownian"
+    ]
+  },
+  {
+    "id": "mathphys.qs.path_integrals",
+    "encompasses": [
+      "mathphys.qs.wiener_feynman_kac"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_theorem",
+    "encompasses": [
+      "mathphys.qs.hilbert_axioms"
+    ]
+  },
+  {
+    "id": "mathphys.sym.projective_reps",
+    "encompasses": [
+      "mathphys.sym.wigner_theorem",
+      "diffgeo.lie.homomorphisms"
+    ]
+  },
+  {
+    "id": "mathphys.sym.su2_so3_spinors",
+    "encompasses": [
+      "mathphys.sym.projective_reps",
+      "qm.spin.spin_pauli",
+      "diffgeo.lie.matrix_groups"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_eckart",
+    "encompasses": [
+      "mathphys.sym.su2_so3_spinors",
+      "qm.spin.addition_angmom"
+    ]
+  },
+  {
+    "id": "mathphys.sym.lorentz_group",
+    "encompasses": [
+      "mathphys.sym.su2_so3_spinors",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "mathphys.sym.poincare_algebra",
+    "encompasses": [
+      "mathphys.sym.lorentz_group",
+      "diffgeo.lie.algebras"
+    ]
+  },
+  {
+    "id": "mathphys.sym.wigner_classification",
+    "encompasses": [
+      "mathphys.sym.poincare_algebra",
+      "abstract.rep.induced"
+    ]
+  },
+  {
+    "id": "mathphys.sym.clifford_algebras",
+    "encompasses": [
+      "mathphys.sym.lorentz_group",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "mathphys.sym.dirac_equation",
+    "encompasses": [
+      "mathphys.sym.clifford_algebras",
+      "qm.found.tdse"
+    ]
+  },
+  {
+    "id": "mathphys.sym.cpt_discrete",
+    "encompasses": [
+      "mathphys.sym.dirac_equation",
+      "mathphys.sym.wigner_theorem"
+    ]
+  },
+  {
+    "id": "mathphys.sm.lattice_gibbs",
+    "encompasses": [
+      "thermo.qstat.ising_mean_field",
+      "prob.cond.definition"
+    ]
+  },
+  {
+    "id": "mathphys.sm.dlr_equations",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs"
+    ]
+  },
+  {
+    "id": "mathphys.sm.thermodynamic_limit",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs",
+      "thermo.kin.partition_function"
+    ]
+  },
+  {
+    "id": "mathphys.sm.transfer_matrix",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "mathphys.sm.peierls_argument",
+    "encompasses": [
+      "mathphys.sm.dlr_equations",
+      "mathphys.sm.transfer_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.sm.high_temp_cluster",
+    "encompasses": [
+      "mathphys.sm.dlr_equations"
+    ]
+  },
+  {
+    "id": "mathphys.sm.griffiths_fkg",
+    "encompasses": [
+      "mathphys.sm.lattice_gibbs"
+    ]
+  },
+  {
+    "id": "mathphys.sm.lee_yang",
+    "encompasses": [
+      "mathphys.sm.thermodynamic_limit",
+      "complex.adv.analytic"
+    ]
+  },
+  {
+    "id": "mathphys.sm.block_spin_rg",
+    "encompasses": [
+      "mathphys.sm.transfer_matrix"
+    ]
+  },
+  {
+    "id": "mathphys.sm.rg_universality",
+    "encompasses": [
+      "mathphys.sm.block_spin_rg"
+    ]
+  },
+  {
+    "id": "mathphys.rg.lorentzian_causal",
+    "encompasses": [
+      "diffgeo.riemannian.metric",
+      "mech.osc.lorentz_kinematics"
+    ]
+  },
+  {
+    "id": "mathphys.rg.timelike_geodesics",
+    "encompasses": [
+      "mathphys.rg.lorentzian_causal",
+      "diffgeo.curvature.jacobi"
+    ]
+  },
+  {
+    "id": "mathphys.rg.einstein_equations",
+    "encompasses": [
+      "mathphys.rg.timelike_geodesics",
+      "diffgeo.curvature.bianchi",
+      "diffgeo.curvature.ricci"
+    ]
+  },
+  {
+    "id": "mathphys.rg.schwarzschild",
+    "encompasses": [
+      "mathphys.rg.einstein_equations"
+    ]
+  },
+  {
+    "id": "mathphys.rg.kerr_black_holes",
+    "encompasses": [
+      "mathphys.rg.schwarzschild"
+    ]
+  },
+  {
+    "id": "mathphys.rg.energy_singularities",
+    "encompasses": [
+      "mathphys.rg.einstein_equations",
+      "diffgeo.curvature.comparison"
+    ]
+  },
+  {
+    "id": "mathphys.rg.gauge_bundles",
+    "encompasses": [
+      "diffgeo.bundles.connection",
+      "em.wave.field_tensor"
+    ]
+  },
+  {
+    "id": "mathphys.rg.yang_mills",
+    "encompasses": [
+      "mathphys.rg.gauge_bundles",
+      "diffgeo.bundles.curvature_form",
+      "em.wave.covariant_maxwell"
+    ]
+  },
+  {
+    "id": "mathphys.rg.instantons_selfdual",
+    "encompasses": [
+      "mathphys.rg.yang_mills",
+      "diffgeo.bundles.chern_classes"
+    ]
+  },
+  {
+    "id": "mathphys.rg.topological_charges",
+    "encompasses": [
+      "mathphys.rg.instantons_selfdual",
+      "diffgeo.bundles.characteristic_classes"
+    ]
   }
 ]

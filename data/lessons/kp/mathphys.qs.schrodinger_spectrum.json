@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Discrete and essential spectrum of Schrodinger operators: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Discrete and essential spectrum of Schrodinger operators",
+      "Identify the variables, constraints and hypotheses in Discrete and essential spectrum of Schrodinger operators",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Discrete and essential spectrum of Schrodinger operators: core result",
+    "subgoals": [
+      "Explain the central statement for Discrete and essential spectrum of Schrodinger operators in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Discrete and essential spectrum of Schrodinger operators: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Discrete and essential spectrum of Schrodinger operators",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

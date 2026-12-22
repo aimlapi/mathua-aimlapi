@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Schwarzschild spacetime, event horizon and Birkhoff theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Schwarzschild spacetime, event horizon and Birkhoff theorem",
+      "Identify the variables, constraints and hypotheses in Schwarzschild spacetime, event horizon and Birkhoff theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Schwarzschild spacetime, event horizon and Birkhoff theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Schwarzschild spacetime, event horizon and Birkhoff theorem in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Schwarzschild spacetime, event horizon and Birkhoff theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Schwarzschild spacetime, event horizon and Birkhoff theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

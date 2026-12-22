@@ -3553,5 +3553,31 @@
       "dsa.ga.parallel_work_span",
       "dsa.ga.bitmask_meet_middle"
     ]
+  },
+  {
+    "id": "mathphys",
+    "name": "Mathematical Physics",
+    "grade": "university",
+    "description": "Symplectic geometry and integrable mechanics, rigorous Hilbert-space quantum spectral theory, symmetry representations and Dirac spinors, rigorous statistical mechanics and Lorentzian relativity and gauge field theory.",
+    "targets": [
+      "mathphys.symp.lagrangian_submanifolds",
+      "mathphys.symp.action_angle",
+      "mathphys.symp.marsden_weinstein",
+      "mathphys.qs.minmax_courant",
+      "mathphys.qs.quadratic_forms",
+      "mathphys.qs.moller_scattering",
+      "mathphys.qs.path_integrals",
+      "mathphys.sym.wigner_eckart",
+      "mathphys.sym.wigner_classification",
+      "mathphys.sym.cpt_discrete",
+      "mathphys.sm.peierls_argument",
+      "mathphys.sm.high_temp_cluster",
+      "mathphys.sm.griffiths_fkg",
+      "mathphys.sm.lee_yang",
+      "mathphys.sm.rg_universality",
+      "mathphys.rg.kerr_black_holes",
+      "mathphys.rg.energy_singularities",
+      "mathphys.rg.topological_charges"
+    ]
   }
 ]

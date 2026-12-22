@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "High-temperature and cluster expansions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for High-temperature and cluster expansions",
+      "Identify the variables, constraints and hypotheses in High-temperature and cluster expansions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "High-temperature and cluster expansions: core result",
+    "subgoals": [
+      "Explain the central statement for High-temperature and cluster expansions in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "High-temperature and cluster expansions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for High-temperature and cluster expansions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

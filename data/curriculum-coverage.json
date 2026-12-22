@@ -686,15 +686,15 @@
     {
       "code": "58",
       "label": "Global analysis, analysis on manifolds",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "mathematical_physics"
       ],
+      "existing_subdomains": [
+        "mathphys.symplectic"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -827,24 +827,22 @@
     {
       "code": "70",
       "label": "Mechanics of particles and systems",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "classical_mechanics",
-        "differential_equations"
+        "differential_equations",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "differential_equations.variational",
+        "mathphys.symmetry_reps",
         "mech.conservation",
         "mech.kinematics",
         "mech.newtonian",
         "mech.rotation_gravity"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -917,61 +915,55 @@
     {
       "code": "81",
       "label": "Quantum theory",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "mathematical_physics",
         "quantum_mechanics"
       ],
       "existing_subdomains": [
+        "mathphys.quantum_spectral",
         "qm.formalism_3d",
         "qm.foundations",
         "qm.one_d",
         "qm.spin_approx"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "82",
       "label": "Statistical mechanics, structure of matter",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "mathematical_physics",
         "quantum_mechanics",
         "thermodynamics_statmech"
       ],
       "existing_subdomains": [
+        "mathphys.statmech_rigorous",
         "thermo.quantum_stat"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "83",
       "label": "Relativity and gravitational theory",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "classical_mechanics",
-        "electromagnetism"
+        "electromagnetism",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "em.waves_relativity",
+        "mathphys.relativity_gauge",
         "mech.oscillations_analytical"
       ],
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1302,20 +1294,18 @@
       "msc": [
         "83"
       ],
-      "status": "partial_subdomain",
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
-        "mathematical_physics"
-      ],
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": "",
       "existing_domains": [
         "classical_mechanics",
-        "electromagnetism"
+        "electromagnetism",
+        "mathematical_physics"
       ],
       "existing_subdomains": [
         "em.waves_relativity",
+        "mathphys.relativity_gauge",
         "mech.oscillations_analytical"
       ]
     },
@@ -1328,44 +1318,22 @@
         "82",
         "83"
       ],
-      "status": "planned",
-      "planned_waves": [
-        30
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "planned_waves": [],
+      "planned_domains": [],
+      "reason": "",
+      "existing_domains": [
         "mathematical_physics"
       ],
-      "reason": ""
-    }
-  ],
-  "planned_waves": [
-    {
-      "wave": 30,
-      "domain": "mathematical_physics",
-      "course": "mathphys",
-      "concepts": 50,
-      "subdomains": [
-        "mathphys.symplectic",
+      "existing_subdomains": [
         "mathphys.quantum_spectral",
-        "mathphys.symmetry_reps",
+        "mathphys.relativity_gauge",
         "mathphys.statmech_rigorous",
-        "mathphys.relativity_gauge"
-      ],
-      "msc": [
-        "58",
-        "70",
-        "81",
-        "82",
-        "83"
-      ],
-      "physics_areas": [
-        "mathematical_physics",
-        "relativity"
-      ],
-      "kind": "new_domain",
-      "pilot_concepts": 10
+        "mathphys.symplectic"
+      ]
     }
   ],
+  "planned_waves": [],
   "delivered_waves": [
     {
       "wave": 12,
@@ -1732,6 +1700,32 @@
       ],
       "physics_areas": [],
       "kind": "expand_existing",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 30,
+      "domain": "mathematical_physics",
+      "course": "mathphys",
+      "concepts": 50,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.relativity_gauge",
+        "mathphys.statmech_rigorous",
+        "mathphys.symmetry_reps",
+        "mathphys.symplectic"
+      ],
+      "msc": [
+        "58",
+        "70",
+        "81",
+        "82",
+        "83"
+      ],
+      "physics_areas": [
+        "mathematical_physics",
+        "relativity"
+      ],
+      "kind": "new_domain",
       "pilot_concepts": 10
     }
   ]
