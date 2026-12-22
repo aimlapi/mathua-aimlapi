@@ -142,11 +142,13 @@ manual webhook adapter remains for tests and operator-simulated state.
 5. Owner confirmation on whether paid features may use any NC content. The
    current boundary is that they do not.
 
-Resolved earlier on 2026-12-19: the unlicensed footer artwork and its test
-contract were removed, and the footer now uses the theme-token panel with only
-licensed DiceBear shape avatars. The public upgrade page now states that scanned
-documents are detected and reported and OCR is not yet supported, so it matches
-the implemented and packaged behavior.
+On 2026-12-19 the unlicensed footer artwork and its test contract were removed
+and the footer used a theme-token panel. On 2026-12-22 the owner restored the
+footer artwork and its test contract, so the unlicensed images remain a live
+commercial-readiness caveat until properly licensed replacements are supplied.
+The public upgrade page states that scanned documents are detected and reported
+and OCR is not yet supported, so it matches the implemented and packaged
+behavior.
 
 ## Security findings
 

@@ -119,25 +119,22 @@ Profile avatars are served by [DiceBear](https://www.dicebear.com). Individual a
 styles carry their own licences; see their
 [license overview](https://www.dicebear.com/licenses/).
 
-### Footer artwork, removed on 2026-11-28
+### Footer artwork, restored on 2026-12-22
 
-Nine prints were previously shipped in `web/next-app/public/footer/`: three desktop
-landscapes and six phone portraits. Their provenance and licence were never
-established. The harbour print and the six portraits came from image search with no
-recorded source, author or licence. The two coastal engravings added on 2026-10-18 had
-a recorded Pinterest source but no author and no licence. Nothing in the repository
-established a right to redistribute any of them, and `public/` is served to every
-visitor.
+Nine prints are shipped in `web/next-app/public/footer/`: three desktop landscapes and
+six phone portraits. Their provenance and licence were never established. The harbour
+print and the six portraits came from image search with no recorded source, author or
+licence. The two coastal engravings added on 2026-10-18 had a recorded Pinterest source
+but no author and no licence. Nothing in the repository establishes a right to
+redistribute any of them, and `public/` is served to every visitor.
 
-They have been removed from the repository and the footer no longer references them.
-The footer is now a theme-token panel in `components/Footer.tsx`; it ships no
-photograph. Its only remote image requests are the three licensed DiceBear shape
-avatars. The old `test/footerArt.test.tsx` contract was deleted with the images
-because it guarded dimensions of files that no longer exist.
+The owner restored the files and the rotating footer artwork on 2026-12-22. The footer
+renders them through `components/Footer.tsx`, and `test/footerArt.test.tsx` guards
+their dimensions, tones and desktop/mobile pairing. The footer also keeps its three
+licensed DiceBear shape avatars.
 
-If the owner later supplies artwork with a recorded author/source/licence, it may be
-added back, but that is a new provenance decision, not a restoration of this set. The
-owner has a copy of the removed files outside the repository for recovery.
+If the owner later supplies artwork with a recorded author, source and licence, it can
+replace this set without changing the footer contract.
 
 ### OpenStax, CC BY-NC-SA 4.0
 
