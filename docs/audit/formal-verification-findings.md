@@ -81,3 +81,65 @@ option ID (`o1`–`o5`) for stored-attempt replay:
    (`"The convergence is pointwise."`, entailed by `o2`) with
    `"Every function in the sequence is monotone."` (`RoleIrrelevant`), verified by
    `uniform_limit_o4_irrelevant`.
+
+---
+
+## 3. Phase 2 formal audit findings (150/150 Reasoning Lab + generators + proof-band lessons)
+
+Extending Lean 4 formalization across the remaining six Reasoning Lab catalogues
+(`DiscreteMath`, `DSA`, `LinearAlgebra`, `Probability`, `Calc1` and `Calc2`) uncovered 11
+additional verdict, role and prompt defects, all fixed in local commit `440a23f9` with
+regression tests (`TestPhase2FormalAuditCatalogueFixes`):
+
+1. **`reason.counterexample.pigeonhole_twelve`** (`catalogue_discrete_math.go`):
+   - `o2` (`"Thirteen people."`): fixed `HypothesesHold` from `true` to `false` (13 does not
+     match the 12-person hypothesis; `ConclusionHold` stays `true`).
+   - `o3` (`"Five people born in the same month."`): fixed `ConclusionHold` from `false` to
+     `true` (two people do share a birth month).
+   - `o4` (`"Twelve people, two of whom share a month."`): fixed from `{false, false}` to
+     `{true, true}`.
+2. **`reason.assumption.equivalence_relation`** (`catalogue_discrete_math.go`):
+   - Promoted `o5` (`"Every pair of elements is related."`) from `RoleIrrelevant` to
+     `RoleSufficient` (the universal relation is reflexive, symmetric and transitive, matching
+     the exercise's own explanation).
+3. **`reason.counterexample.symmetric_transitive`** (`catalogue_discrete_math.go`):
+   - `o3` (`"The relation less than or equal to on the real numbers."`): fixed `ConclusionHold`
+     from `false` to `true` (`<=` is reflexive on `R`).
+4. **`reason.counterexample.injective_not_surjective`** (`catalogue_discrete_math.go`):
+   - `o4` (`"f(1) = 1 and f(n) = n - 1 for n at least 2."`): fixed `ConclusionHold` from `false`
+     to `true` (the map is surjective on the positive integers).
+5. **`reason.counterexample.n_minus_one_edges`** (`catalogue_discrete_math.go`):
+   - `o4` (`"A star with three leaves."`): fixed from `{false, false}` to `{true, true}` and
+     corrected the explanation ($K_{1,3}$ has 4 vertices, 3 edges and is a tree).
+6. **`reason.counterexample.diagonalizable_singular`** (`catalogue_linear_algebra.go`):
+   - `o3` (`"The matrix with rows (1,1) and (0,1)."`): fixed `ConclusionHold` from `false` to
+     `true` (the shear matrix has determinant 1 and is invertible).
+7. **`reason.counterexample.disjoint_independent`** (`catalogue_probability.go`):
+   - `o3` (`"Two independent coin flips, each asking for heads."`): fixed `ConclusionHold` from
+     `false` to `true` (independent flips satisfy the conclusion).
+8. **`reason.counterexample.chebyshev_bound`** (`catalogue_probability.go`):
+   - `o3` (`"The constant 0."`): fixed `ConclusionHold` from `false` to `true` ($P(|0| \ge 2) = 0
+     \le 1/8$).
+9. **`reason.counterexample.ivt_converse`** (`catalogue_calc1.go`):
+   - `o3` (`"f(x) = x^2 on [0, 1]."`): fixed `ConclusionHold` from `false` to `true` ($x^2$ is
+     continuous on $[0, 1]$).
+10. **`reason.counterexample.rolle_without_continuity`** (`catalogue_calc1.go`):
+    - Generalized the prompt interval from `[0, 1]` to `[a, b]` so options on both `[0, 1]` and
+      `[-1, 1]` are well-typed against their stored verdicts.
+11. **`reason.counterexample.ratio_one`** (`catalogue_calc2.go`):
+    - `o4` (`"a_n = 1/2^n."`): fixed `ConclusionHold` from `false` to `true` (the geometric
+      series converges).
+
+### Phase 2 verified inventory
+
+- **Reasoning Lab:** 150 / 150 exercises registered and kernel-verified (3 `MathuaCore` smoke +
+  147 `MathuaFormal` across all 8 domains).
+- **Generator invariants (`MathuaCore.Generators.Invariants`, `Init`/`Std` only):** 6 families
+  covering quadratic integer-root constructors (`alg.quad.solve_factor`), Euclidean GCD steps
+  (`nt.basics.gcd_euclidean`), modular congruence and CRT uniqueness (`nt.basics.modular`),
+  unimodular 2x2 matrices (`linalg.det.2x2`), strictly convex quadratic minimization
+  (`optim.local_global`) and box projection clamping (`optim.convex_set`).
+- **Proof-band lessons (`MathuaFormal.Lessons.ProofBand`):** 6 foundational theorem suites
+  across `real_analysis`, `abstract_algebra` and `topology` (`ra.order.archimedean`,
+  `ra.order.density`, `abstract.group.def`, `abstract.rings.def`, `topo.compact` and
+  `topo.hausdorff`).

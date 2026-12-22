@@ -581,6 +581,1517 @@
         "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s4",
         "MathuaFormal.Reasoning.AbstractAlgebra.kernel_normal_s5"
       ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.algebra.quad_solve_factor",
+      "concept_id": "alg.quad.solve_factor",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.quad_factored_roots_expand",
+        "MathuaCore.Generators.Invariants.quad_factored_distinct_discriminant",
+        "MathuaCore.Generators.Invariants.quad_factored_root_characterization"
+      ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.numtheory.gcd_euclidean",
+      "concept_id": "nt.basics.gcd_euclidean",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.gcd_step_invariant",
+        "MathuaCore.Generators.Invariants.gcd_common_divisor_mod"
+      ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.numtheory.modular_crt",
+      "concept_id": "nt.basics.modular",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.mod_add_compat",
+        "MathuaCore.Generators.Invariants.mod_mul_compat",
+        "MathuaCore.Generators.Invariants.crt_uniqueness"
+      ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.linalg.unimodular_2x2",
+      "concept_id": "linalg.det.2x2",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.unimodular_2x2_det_one",
+        "MathuaCore.Generators.Invariants.unimodular_2x2_exact_inverse"
+      ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.optimization.convex_quad",
+      "concept_id": "optim.local_global",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.convex_quad_global_min",
+        "MathuaCore.Generators.Invariants.convex_quad_unique_minimizer"
+      ]
+    },
+    {
+      "kind": "generator_invariant",
+      "target_id": "gen.optimization.box_projection",
+      "concept_id": "optim.convex_set",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Generators.Invariants",
+      "declarations": [
+        "MathuaCore.Generators.Invariants.clampBox_feasible",
+        "MathuaCore.Generators.Invariants.clampBox_idempotent"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.strong_induction",
+      "concept_id": "discrete.proof.strong_induction",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.strong_induction_sound",
+        "MathuaFormal.Reasoning.DiscreteMath.strong_induction_o1_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.strong_induction_o2_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.strong_induction_o3_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.strong_induction_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.infinitely_often",
+      "concept_id": "discrete.proof.strong_induction",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.infinitely_often_o1_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.infinitely_often_o2_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.infinitely_often_o3_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.infinitely_often_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.prime_factorization",
+      "concept_id": "discrete.proof.strong_induction",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.prime_fact_s1",
+        "MathuaFormal.Reasoning.DiscreteMath.prime_fact_s2_s3",
+        "MathuaFormal.Reasoning.DiscreteMath.prime_fact_s4",
+        "MathuaFormal.Reasoning.DiscreteMath.prime_fact_s5",
+        "MathuaFormal.Reasoning.DiscreteMath.prime_fact_s6"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.pigeonhole",
+      "concept_id": "discrete.combinatorics.pigeonhole",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_sound",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_o1_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_o2_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.pigeonhole_twelve",
+      "concept_id": "discrete.combinatorics.pigeonhole",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_twelve_o1_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_twelve_o2_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_twelve_o3_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_twelve_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.pigeonhole_count",
+      "concept_id": "discrete.combinatorics.pigeonhole",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_count_s1_s2_s3",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_count_s4",
+        "MathuaFormal.Reasoning.DiscreteMath.pigeonhole_count_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.equivalence_relation",
+      "concept_id": "discrete.sets.equivalence_classes",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_sound",
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_o1_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_o2_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_o3_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_o4_irrelevant",
+        "MathuaFormal.Reasoning.DiscreteMath.equiv_rel_o5_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.symmetric_transitive",
+      "concept_id": "discrete.sets.equivalence_classes",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.symm_trans_o1_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.symm_trans_o2_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.symm_trans_o3_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.symm_trans_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.classes_partition",
+      "concept_id": "discrete.sets.equivalence_classes",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.classes_part_s1",
+        "MathuaFormal.Reasoning.DiscreteMath.classes_part_s2",
+        "MathuaFormal.Reasoning.DiscreteMath.classes_part_s3",
+        "MathuaFormal.Reasoning.DiscreteMath.classes_part_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.bijection",
+      "concept_id": "discrete.combinatorics.surjections",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_sound",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o1_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o2_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o3_necessary",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o4_sufficient",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o4_unnecessary",
+        "MathuaFormal.Reasoning.DiscreteMath.bijection_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.injective_not_surjective",
+      "concept_id": "discrete.combinatorics.surjections",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.inj_not_surj_o1_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.inj_not_surj_o2_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.inj_not_surj_o3_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.inj_not_surj_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.finite_injective",
+      "concept_id": "discrete.combinatorics.surjections",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.finite_inj_s1_s2",
+        "MathuaFormal.Reasoning.DiscreteMath.finite_inj_s3_s4",
+        "MathuaFormal.Reasoning.DiscreteMath.finite_inj_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.tree_conditions",
+      "concept_id": "discrete.graphs.trees",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.tree_cond_o1_equiv",
+        "MathuaFormal.Reasoning.DiscreteMath.tree_cond_o2_equiv",
+        "MathuaFormal.Reasoning.DiscreteMath.tree_cond_o3_equiv",
+        "MathuaFormal.Reasoning.DiscreteMath.tree_cond_o4_irrelevant",
+        "MathuaFormal.Reasoning.DiscreteMath.tree_cond_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.n_minus_one_edges",
+      "concept_id": "discrete.graphs.trees",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.n_minus_one_o1_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.n_minus_one_o2_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.n_minus_one_o3_verdict",
+        "MathuaFormal.Reasoning.DiscreteMath.n_minus_one_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.tree_edges",
+      "concept_id": "discrete.graphs.trees",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DiscreteMath",
+      "declarations": [
+        "MathuaFormal.Reasoning.DiscreteMath.tree_edges_s1",
+        "MathuaFormal.Reasoning.DiscreteMath.tree_edges_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.binary_search",
+      "concept_id": "dsa.search.binary",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.binary_search_halving_bound",
+        "MathuaFormal.Reasoning.DSA.binary_search_o1_necessary",
+        "MathuaFormal.Reasoning.DSA.binary_search_o2_o4_irrelevant",
+        "MathuaFormal.Reasoning.DSA.binary_search_o3_o5_steps"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.merge_recurrence",
+      "concept_id": "dsa.sorting.merge",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.merge_rec_o1_sufficient",
+        "MathuaFormal.Reasoning.DSA.merge_rec_o2_necessary",
+        "MathuaFormal.Reasoning.DSA.merge_rec_o4_necessary",
+        "MathuaFormal.Reasoning.DSA.merge_rec_o3_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.union_find",
+      "concept_id": "dsa.sets.unionfind",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.union_find_rank_size_bound",
+        "MathuaFormal.Reasoning.DSA.union_find_o1_o2_o3_o4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.dijkstra",
+      "concept_id": "dsa.graphs.shortest",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.dijkstra_o1_sound",
+        "MathuaFormal.Reasoning.DSA.dijkstra_o1_necessary",
+        "MathuaFormal.Reasoning.DSA.dijkstra_o2_sufficient",
+        "MathuaFormal.Reasoning.DSA.dijkstra_o2_unnecessary",
+        "MathuaFormal.Reasoning.DSA.dijkstra_o3_o4_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.avl_height",
+      "concept_id": "dsa.trees.balanced",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.avl_o1_fib_lower",
+        "MathuaFormal.Reasoning.DSA.avl_o1_exp_lower",
+        "MathuaFormal.Reasoning.DSA.avl_o2_sufficient",
+        "MathuaFormal.Reasoning.DSA.avl_o2_unnecessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.kruskal",
+      "concept_id": "dsa.graphs.mst",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.kruskal_o1_cut_exchange",
+        "MathuaFormal.Reasoning.DSA.kruskal_o1_necessary",
+        "MathuaFormal.Reasoning.DSA.kruskal_o2_irrelevant",
+        "MathuaFormal.Reasoning.DSA.kruskal_o3_o4_necessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.stable_sort",
+      "concept_id": "dsa.sorting.heap",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.stable_sort_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.stable_sort_c2_verdict",
+        "MathuaFormal.Reasoning.DSA.stable_sort_c3_verdict",
+        "MathuaFormal.Reasoning.DSA.stable_sort_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bfs_vs_dfs",
+      "concept_id": "dsa.graphs.traversal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bfs_vs_dfs_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.bfs_vs_dfs_c2_verdict",
+        "MathuaFormal.Reasoning.DSA.bfs_vs_dfs_c3_verdict",
+        "MathuaFormal.Reasoning.DSA.bfs_vs_dfs_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.asymptotic_constants",
+      "concept_id": "dsa.foundations.cost",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.asymp_const_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.asymp_const_c2_verdict",
+        "MathuaFormal.Reasoning.DSA.asymp_const_c3_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bst_height",
+      "concept_id": "dsa.trees.bst",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bst_height_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.bst_height_c2_c3_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.hash_worst_case",
+      "concept_id": "dsa.hashing",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.hash_worst_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.hash_worst_c2_c3_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.bfs_weighted",
+      "concept_id": "dsa.graphs.shortest",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bfs_weighted_c1_verdict",
+        "MathuaFormal.Reasoning.DSA.bfs_weighted_c2_c3_c4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.binary_search",
+      "concept_id": "dsa.search.binary",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bs_proof_s1_s2",
+        "MathuaFormal.Reasoning.DSA.bs_proof_s3_s4",
+        "MathuaFormal.Reasoning.DSA.bs_proof_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.merge_sort",
+      "concept_id": "dsa.sorting.merge",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.merge_sort_s1",
+        "MathuaFormal.Reasoning.DSA.merge_sort_s2_s3_s4_s5",
+        "MathuaFormal.Reasoning.DSA.merge_sort_s6"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.quick_sort",
+      "concept_id": "dsa.sorting.quick",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.quick_sort_s1",
+        "MathuaFormal.Reasoning.DSA.quick_sort_s2_s3_s4_s5_s6"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.heap_order",
+      "concept_id": "dsa.sorting.heap",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.heap_order_s1_s2",
+        "MathuaFormal.Reasoning.DSA.heap_order_s3_s4",
+        "MathuaFormal.Reasoning.DSA.heap_order_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.comparison_lower_bound",
+      "concept_id": "dsa.sorting.lower_bound",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.comp_lb_s1_s2",
+        "MathuaFormal.Reasoning.DSA.comp_lb_s3_s4",
+        "MathuaFormal.Reasoning.DSA.comp_lb_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.hash_lookup",
+      "concept_id": "dsa.hashing",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.hash_lookup_s1_s2_s3",
+        "MathuaFormal.Reasoning.DSA.hash_lookup_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.bst_search",
+      "concept_id": "dsa.trees.bst",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bst_search_s1_s2_s3_s4",
+        "MathuaFormal.Reasoning.DSA.bst_search_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.avl_height",
+      "concept_id": "dsa.trees.balanced",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.avl_proof_s1_s2_s3",
+        "MathuaFormal.Reasoning.DSA.avl_proof_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.union_find_rank",
+      "concept_id": "dsa.sets.unionfind",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.uf_proof_s1_s2_s3_s4",
+        "MathuaFormal.Reasoning.DSA.uf_proof_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.bfs_distance",
+      "concept_id": "dsa.graphs.traversal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.bfs_dist_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.dijkstra",
+      "concept_id": "dsa.graphs.shortest",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.dijkstra_proof_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.kruskal",
+      "concept_id": "dsa.graphs.mst",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DSA",
+      "declarations": [
+        "MathuaFormal.Reasoning.DSA.kruskal_proof_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.basis_conditions",
+      "concept_id": "linalg.vec.span",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.basis_o1_o2_o3_sound",
+        "MathuaFormal.Reasoning.LinearAlgebra.basis_o1_necessary",
+        "MathuaFormal.Reasoning.LinearAlgebra.basis_o2_necessary",
+        "MathuaFormal.Reasoning.LinearAlgebra.basis_o4_sufficient",
+        "MathuaFormal.Reasoning.LinearAlgebra.basis_o4_o5_irrelevant_unnecessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.dependent_span",
+      "concept_id": "linalg.vec.span",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.dependent_span_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.dependent_span_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.dependent_span_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.dependent_span_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.rank_nullity",
+      "concept_id": "linalg.rank.nullity",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.rank_nullity_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.invertible_conditions",
+      "concept_id": "linalg.invertible.theorem",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.invertible_o1_equiv",
+        "MathuaFormal.Reasoning.LinearAlgebra.invertible_o2_equiv",
+        "MathuaFormal.Reasoning.LinearAlgebra.invertible_o3_sufficient",
+        "MathuaFormal.Reasoning.LinearAlgebra.invertible_o3_o4_o5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.diagonalizable_singular",
+      "concept_id": "linalg.invertible.theorem",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_singular_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_singular_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_singular_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_singular_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.invertible_independence",
+      "concept_id": "linalg.invertible.theorem",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_indep_s1_s2_s3",
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_indep_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.diagonalizable_conditions",
+      "concept_id": "linalg.eigen.diagonalization",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_cond_o1_o2_necessary",
+        "MathuaFormal.Reasoning.LinearAlgebra.diag_cond_o3_o4_o5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.repeated_eigenvalue",
+      "concept_id": "linalg.eigen.diagonalization",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.rep_eig_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.rep_eig_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.rep_eig_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.rep_eig_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.distinct_eigenvectors",
+      "concept_id": "linalg.eigen.diagonalization",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.distinct_eig_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.gram_schmidt",
+      "concept_id": "linalg.orth.gram_schmidt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_residual_nonzero"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.gram_schmidt_dependent",
+      "concept_id": "linalg.orth.gram_schmidt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_dependent_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_dependent_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_dependent_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_dependent_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.gram_schmidt_steps",
+      "concept_id": "linalg.orth.gram_schmidt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.gs_residual_orth"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.spectral_hypotheses",
+      "concept_id": "linalg.symmetric.spectral",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.spectral_o1_o3_o4_o5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.real_eigenvalues",
+      "concept_id": "linalg.symmetric.spectral",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.real_eig_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.real_eig_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.real_eig_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.real_eig_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.symmetric_real",
+      "concept_id": "linalg.symmetric.spectral",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.symm_real_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.positive_definite",
+      "concept_id": "linalg.inner_product",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.pos_def_o2_eig_pos",
+        "MathuaFormal.Reasoning.LinearAlgebra.pos_def_o3_diag_pos",
+        "MathuaFormal.Reasoning.LinearAlgebra.pos_def_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.invertible_not_positive",
+      "concept_id": "linalg.inner_product",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_not_pos_o1_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_not_pos_o2_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_not_pos_o3_verdict",
+        "MathuaFormal.Reasoning.LinearAlgebra.inv_not_pos_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.positive_eigenvalues",
+      "concept_id": "linalg.inner_product",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.LinearAlgebra",
+      "declarations": [
+        "MathuaFormal.Reasoning.LinearAlgebra.pos_eig_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.independence",
+      "concept_id": "prob.joint.rv_independence",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.indep_o1_equiv"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.disjoint_independent",
+      "concept_id": "prob.joint.rv_independence",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.disjoint_indep_o1_verdict",
+        "MathuaFormal.Reasoning.Probability.disjoint_indep_o2_verdict",
+        "MathuaFormal.Reasoning.Probability.disjoint_indep_o3_verdict",
+        "MathuaFormal.Reasoning.Probability.disjoint_indep_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.complement_independence",
+      "concept_id": "prob.joint.rv_independence",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.comp_indep_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.linearity_expectation",
+      "concept_id": "prob.rv.expectation",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.linearity_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.uncorrelated_dependent",
+      "concept_id": "prob.rv.expectation",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.uncorr_dep_o1_verdict",
+        "MathuaFormal.Reasoning.Probability.uncorr_dep_o2_verdict",
+        "MathuaFormal.Reasoning.Probability.uncorr_dep_o3_verdict",
+        "MathuaFormal.Reasoning.Probability.uncorr_dep_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.linearity_expansion",
+      "concept_id": "prob.rv.expectation",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.linearity_expect_sound"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.variance_sum",
+      "concept_id": "prob.rv.variance",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.var_sum_o2_equiv"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.covariance_zero_dependent",
+      "concept_id": "prob.rv.variance",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.cov_zero_dep_o1_verdict",
+        "MathuaFormal.Reasoning.Probability.cov_zero_dep_o3_verdict",
+        "MathuaFormal.Reasoning.Probability.cov_zero_dep_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.variance_sum",
+      "concept_id": "prob.rv.variance",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.var_second_moment",
+        "MathuaFormal.Reasoning.Probability.var_sum_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.markov",
+      "concept_id": "prob.limit.markov",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.markov_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.markov_negative",
+      "concept_id": "prob.limit.markov",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.markov_neg_o1_verdict",
+        "MathuaFormal.Reasoning.Probability.markov_neg_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.markov_indicator",
+      "concept_id": "prob.limit.markov",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.markov_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.chebyshev",
+      "concept_id": "prob.limit.chebyshev",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.chebyshev_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.chebyshev_bound",
+      "concept_id": "prob.limit.chebyshev",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.chebyshev_bound_o1_verdict",
+        "MathuaFormal.Reasoning.Probability.chebyshev_bound_o3_verdict",
+        "MathuaFormal.Reasoning.Probability.chebyshev_bound_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.chebyshev_square",
+      "concept_id": "prob.limit.chebyshev",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.chebyshev_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.clt",
+      "concept_id": "prob.limit.clt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.clt_standardize_mean_var"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.clt_infinite_variance",
+      "concept_id": "prob.limit.clt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.clt_bernoulli_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.clt_characteristic",
+      "concept_id": "prob.limit.clt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Probability",
+      "declarations": [
+        "MathuaFormal.Reasoning.Probability.clt_char_s4_s5_quad_term"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.ivt_hypotheses",
+      "concept_id": "calc.limit.intermediate_value",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ivt_o1_sound",
+        "MathuaFormal.Reasoning.Calc1.ivt_o1_necessary",
+        "MathuaFormal.Reasoning.Calc1.ivt_o2_sufficient",
+        "MathuaFormal.Reasoning.Calc1.ivt_o2_o3_o4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.ivt_converse",
+      "concept_id": "calc.limit.intermediate_value",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ivt_converse_o1_verdict",
+        "MathuaFormal.Reasoning.Calc1.ivt_converse_o2_verdict",
+        "MathuaFormal.Reasoning.Calc1.ivt_converse_o3_verdict",
+        "MathuaFormal.Reasoning.Calc1.ivt_converse_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.ivt_supremum",
+      "concept_id": "calc.limit.intermediate_value",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ivt_sup_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.mvt_hypotheses",
+      "concept_id": "calc.deriv.mvt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.mvt_o1_o2_sound",
+        "MathuaFormal.Reasoning.Calc1.mvt_o1_o2_necessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.fermat_converse",
+      "concept_id": "calc.deriv.mvt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.fermat_converse_o1_verdict",
+        "MathuaFormal.Reasoning.Calc1.fermat_converse_o2_verdict",
+        "MathuaFormal.Reasoning.Calc1.fermat_converse_o3_verdict",
+        "MathuaFormal.Reasoning.Calc1.fermat_converse_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.rolle_from_evt",
+      "concept_id": "calc.deriv.rolle",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.rolle_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.rolle_hypotheses",
+      "concept_id": "calc.deriv.rolle",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.rolle_o1_o2_o3_o4_o5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.rolle_without_continuity",
+      "concept_id": "calc.deriv.rolle",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.rolle_without_cont_o1_verdict",
+        "MathuaFormal.Reasoning.Calc1.rolle_without_cont_o2_verdict",
+        "MathuaFormal.Reasoning.Calc1.rolle_without_cont_o3_verdict",
+        "MathuaFormal.Reasoning.Calc1.rolle_without_cont_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.mvt_from_rolle",
+      "concept_id": "calc.deriv.mvt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.mvt_from_rolle_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.diff_implies_cont",
+      "concept_id": "calc.deriv.diff_continuity",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.diff_implies_cont_sound"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.diff_implies_cont",
+      "concept_id": "calc.deriv.diff_continuity",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.diff_implies_cont_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.cont_not_diff",
+      "concept_id": "calc.deriv.diff_continuity",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.cont_not_diff_o1_verdict",
+        "MathuaFormal.Reasoning.Calc1.cont_not_diff_o2_verdict",
+        "MathuaFormal.Reasoning.Calc1.cont_not_diff_o3_verdict",
+        "MathuaFormal.Reasoning.Calc1.cont_not_diff_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.lhopital_hypotheses",
+      "concept_id": "calc.limit.lhopital",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.lhopital_o1_o2_o3_necessary"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.lhopital_failure",
+      "concept_id": "calc.limit.lhopital",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.lhopital_o2_o3_verdicts",
+        "MathuaFormal.Reasoning.Calc1.lhopital_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.lhopital_cauchy",
+      "concept_id": "calc.limit.lhopital",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.lhopital_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.ftc_hypotheses",
+      "concept_id": "calc.integral.ftc",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ftc_o3_o4_o5_irrelevant_suff"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.ftc_without_continuity",
+      "concept_id": "calc.integral.ftc",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ftc_o2_o4_verdicts",
+        "MathuaFormal.Reasoning.Calc1.ftc_o1_step_kink"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.ftc_average",
+      "concept_id": "calc.integral.ftc",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc1",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc1.ftc_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.nth_term_test",
+      "concept_id": "calc.series.nth_term",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.nth_term_test_sound"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.terms_to_zero",
+      "concept_id": "calc.series.nth_term",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.terms_to_zero_o1_verdict",
+        "MathuaFormal.Reasoning.Calc2.terms_to_zero_o2_verdict",
+        "MathuaFormal.Reasoning.Calc2.terms_to_zero_o3_verdict",
+        "MathuaFormal.Reasoning.Calc2.terms_to_zero_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.nth_term_test",
+      "concept_id": "calc.series.nth_term",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.nth_term_s1_s2_s3_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.leibniz_hypotheses",
+      "concept_id": "calc.series.alternating",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.leibniz_o4_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.alternating_without_monotone",
+      "concept_id": "calc.series.alternating",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.alt_no_mono_o1_verdict",
+        "MathuaFormal.Reasoning.Calc2.alt_no_mono_o2_o4_verdicts"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.leibniz_pairs",
+      "concept_id": "calc.series.alternating",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.leibniz_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.ratio_test_hypotheses",
+      "concept_id": "calc.series.ratio_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.ratio_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.ratio_one",
+      "concept_id": "calc.series.ratio_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.ratio_one_o1_verdict",
+        "MathuaFormal.Reasoning.Calc2.ratio_one_o2_verdict",
+        "MathuaFormal.Reasoning.Calc2.ratio_one_o3_verdict",
+        "MathuaFormal.Reasoning.Calc2.ratio_one_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.ratio_geometric_bound",
+      "concept_id": "calc.series.ratio_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.ratio_geom_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.absolute_convergence",
+      "concept_id": "calc.series.absolute",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.abs_conv_rearrange_sound"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.riemann_rearrangement",
+      "concept_id": "calc.series.absolute",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.riemann_rearr_o2_o4_verdicts"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.absolute_cauchy",
+      "concept_id": "calc.series.absolute",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.abs_cauchy_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.integral_test_hypotheses",
+      "concept_id": "calc.series.integral_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.integral_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.integral_without_monotone",
+      "concept_id": "calc.series.integral_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.integral_no_mono_o1_model"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.integral_squeeze",
+      "concept_id": "calc.series.integral_test",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.integral_squeeze_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.taylor_remainder_hypotheses",
+      "concept_id": "calc.series.taylor_error",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.taylor_o3_o4_suff_irrel"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.flat_function",
+      "concept_id": "calc.series.taylor_error",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.flat_func_o3_o4_verdicts"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.lagrange_remainder",
+      "concept_id": "calc.series.taylor_error",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Calc2",
+      "declarations": [
+        "MathuaFormal.Reasoning.Calc2.taylor_lagrange_s1_s2_s3_s4_s5"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "ra.order.archimedean",
+      "concept_id": "ra.order.archimedean",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.archimedean_nat_gt",
+        "MathuaFormal.Lessons.ProofBand.archimedean_inv_small"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "ra.order.density",
+      "concept_id": "ra.order.density",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.rationals_dense_in_reals"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "abstract.group.def",
+      "concept_id": "abstract.group.def",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.group_identity_unique",
+        "MathuaFormal.Lessons.ProofBand.group_inverse_unique",
+        "MathuaFormal.Lessons.ProofBand.group_left_cancel"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "abstract.rings.def",
+      "concept_id": "abstract.rings.def",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.ring_zero_mul_and_neg_mul",
+        "MathuaFormal.Lessons.ProofBand.ring_trivial_iff_one_eq_zero"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "topo.compact",
+      "concept_id": "topo.compact",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.compact_continuous_image",
+        "MathuaFormal.Lessons.ProofBand.compact_closed_subset"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "topo.hausdorff",
+      "concept_id": "topo.hausdorff",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.ProofBand",
+      "declarations": [
+        "MathuaFormal.Lessons.ProofBand.hausdorff_compact_is_closed",
+        "MathuaFormal.Lessons.ProofBand.hausdorff_limit_unique"
+      ]
     }
   ]
 }
