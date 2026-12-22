@@ -6,22 +6,23 @@ import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import AppShell from '../../components/app-shell'
 import dynamic from 'next/dynamic'
-import SectionHeader from '../../components/SectionHeader'
 import ProgressSummary from '../../components/ProgressSummary'
 import Footer from '../../components/Footer'
 import GoalPicker from '../../components/GoalPicker'
-import { concepts as conceptsData } from '../../lib/conceptData'
+import GraphToolbar, { type GraphDomainStat, type GraphSearchConcept } from '../../components/GraphToolbar'
+import { ChevronDown, ChevronUp } from '../../components/icons'
 import { getScores, getGraph, getProgress, getWeaknesses, getGoal as fetchGoal, setGoal as saveGoal, clearGoal as deleteGoal, healthCheck, type ConceptProgress, type GraphRes, type Scores } from '../../lib/api'
 import { ensureGuestId } from '../../lib/auth'
 import { useAuthState } from '../../hooks/useAuthState'
 import { deriveStatuses } from '../../lib/graphStatus'
-import { DOMAIN_ORDER, domainLabel } from '../../lib/graphDomains'
+import { DOMAIN_ORDER, domainColor, domainLabel } from '../../lib/graphDomains'
 import { goalProgress as computeGoalProgress, goalScope, nextGoalStep } from '../../lib/goalScope'
 import { createInflightCache, createSessionCache } from '../../lib/requestCache'
 import Loading from '../../components/Loading'
+import type { GraphConcept } from '../../components/ConceptGraphFlow'
 
 const graphLoadingStyle: React.CSSProperties = {
-  height: 'clamp(480px, calc(100dvh - 360px), 1400px)',
+  height: 'clamp(520px, calc(100dvh - 180px), 1060px)',
   background: 'var(--surface)',
   borderRadius: '0',
   border: '0.5px solid var(--border)',
@@ -46,9 +47,40 @@ const ConceptGraphFlow = dynamic(
   }
 )
 
-const fallbackConcepts = conceptsData.map((c) => ({
-  id: c.id, label: c.label, domain: c.domain, prerequisites: c.prerequisites,
-}))
+// Load the lean build-time graph payload (367 KB vs 1.6 MB concepts.json) so
+// /graph renders in milliseconds without statically bundling the entire corpus.
+async function loadStaticGraphFallback(): Promise<GraphConcept[]> {
+  try {
+    const res = await fetch('/data/concepts.graph.json')
+    if (res.ok) {
+      const payload = (await res.json()) as {
+        nodes?: [string, string, string, number][]
+        edges?: [number, number][]
+      }
+      if (Array.isArray(payload.nodes) && payload.nodes.length > 0) {
+        const list: GraphConcept[] = payload.nodes.map(([id, label, domain]) => ({
+          id,
+          label,
+          domain,
+          prerequisites: [],
+        }))
+        for (const [src, dst] of payload.edges ?? []) {
+          if (list[src] && list[dst]) list[dst].prerequisites.push(list[src].id)
+        }
+        return list
+      }
+    }
+  } catch {
+    // Fall through to dynamic chunk fallback below.
+  }
+  const mod = await import('../../lib/conceptData')
+  return mod.concepts.map(c => ({
+    id: c.id,
+    label: c.label,
+    domain: c.domain,
+    prerequisites: c.prerequisites ?? [],
+  }))
+}
 
 
 // Two caches, because the two kinds of data on this page have opposite lifetimes. See
@@ -87,6 +119,7 @@ function GraphContent() {
   const goalParam = searchParams.get('goal')
   const focusParam = searchParams.get('focus')
   const [graphData, setGraphData] = useState<GraphRes | null>(null)
+  const [staticConcepts, setStaticConcepts] = useState<GraphConcept[]>([])
   const [rawProgress, setRawProgress] = useState<Record<string, ConceptProgress>>({})
   const [weakByDomain, setWeakByDomain] = useState<Record<string, { id: string; label: string }[]> | undefined>(undefined)
   const [connected, setConnected] = useState(false)
@@ -99,28 +132,48 @@ function GraphContent() {
   // A goal trims the map to its prerequisite cone by default. Mounting all
   // 3030 nodes was the old behaviour and it was unreadable.
   const [goalPathOnly, setGoalPathOnly] = useState(true)
-  const [mobilePanel, setMobilePanel] = useState<'browse' | 'goal'>('browse')
+  const [statsOpen, setStatsOpen] = useState(false)
+  const statsContainerRef = useRef<HTMLDivElement>(null)
+  const statsToggleRef = useRef<HTMLButtonElement>(null)
   const [goalPickerOpen, setGoalPickerOpen] = useState(false)
+
+  useEffect(() => {
+    if (!statsOpen) return
+    function handleOutside(e: PointerEvent) {
+      const target = e.target as globalThis.Node
+      if (statsContainerRef.current?.contains(target)) return
+      if (statsToggleRef.current?.contains(target)) return
+      setStatsOpen(false)
+    }
+    document.addEventListener('pointerdown', handleOutside, true)
+    return () => document.removeEventListener('pointerdown', handleOutside, true)
+  }, [statsOpen])
   const [pendingLocalGoal, setPendingLocalGoal] = useState<string | null>(null)
   // Seeded from ?domain= so a deep link lands already filtered. The reset effect below
   // still runs: if the URL names a domain that does not exist, the graph shows nothing
   // filtered rather than silently ignoring the parameter.
   const [activeDomain, setActiveDomain] = useState<string | null>(domainParam)
 
-  // Chip clicks write the filter into the URL so the view is shareable and survives a reload.
+  // Domain selection writes the filter into the URL so the view is shareable and survives a reload.
   // replace(), not push(): filtering is not navigation, and pushing would make Back walk through
   // every domain the learner glanced at.
-  const setDomainFilter = (next: string | null) => {
-    // A domain chip is a request to browse that part of the catalogue, so it
-    // takes precedence over a goal-path trim.
+  const setDomainFilter = useCallback((next: string | null) => {
+    // Switching domains takes precedence over focus mode or a goal-path trim.
     setGoalPathOnly(false)
+    setFocusId(null)
     setActiveDomain(next)
+    if (!next) setSelectedId(null)
     const q = new URLSearchParams(searchParams.toString())
-    if (next) q.set('domain', next)
-    else q.delete('domain')
+    q.delete('focus')
+    if (next) {
+      q.set('domain', next)
+    } else {
+      q.delete('domain')
+      q.delete('concept')
+    }
     const qs = q.toString()
     replace(qs ? `/graph?${qs}` : '/graph', { scroll: false })
-  }
+  }, [replace, searchParams])
 
   const replaceGraphQuery = useCallback((mutate: (q: URLSearchParams) => void) => {
     const q = new URLSearchParams(searchParams.toString())
@@ -142,8 +195,16 @@ function GraphContent() {
 
   const loadGraph = useCallback(() => {
     setGraphError(false)
+    oncePerSession('staticGraph', loadStaticGraphFallback)
+      .then(list => setStaticConcepts(list))
+      .catch(() => {})
     oncePerSession('health', healthCheck).then(setConnected).catch(() => setConnected(false))
-    oncePerSession('graph', getGraph).then(data => { setGraphData(data); setGraphError(false) }).catch(() => setGraphError(true))
+    oncePerSession('graph', getGraph)
+      .then(data => {
+        setGraphData(data)
+        setGraphError(false)
+      })
+      .catch(() => setGraphError(true))
   }, [])
 
   useEffect(() => {
@@ -237,18 +298,23 @@ function GraphContent() {
     }
   }, [domainParam])
 
-  const concepts = useMemo(() => graphData
-    ? graphData.nodes.map((n) => ({
+  // Keep a single stable concept array across renders: if the live API returns
+  // the exact same count as the already-loaded static payload, reuse the static
+  // array so we never double-mount all 4,035 nodes on page load.
+  const concepts = useMemo<GraphConcept[]>(() => {
+    if (graphData && graphData.nodes.length > 0) {
+      if (staticConcepts.length === graphData.nodes.length) return staticConcepts
+      return graphData.nodes.map(n => ({
         id: n.id,
         label: n.label,
         domain: n.domain,
         prerequisites: n.prerequisites,
       }))
-    : [], [graphData])
+    }
+    return staticConcepts
+  }, [graphData, staticConcepts])
 
-  const statusSource = useMemo(() => (
-    concepts.length > 0 ? concepts : fallbackConcepts
-  ), [concepts])
+  const statusSource = concepts
 
   const conceptStatuses = useMemo(
     () => deriveStatuses(statusSource, rawProgress),
@@ -280,7 +346,7 @@ function GraphContent() {
   }, [rawProgress, conceptStatuses])
 
   const handleSelectionChange = useCallback((id: string | null) => {
-    if (id && goalPathOnly && goalId && !goalScope(goalId, concepts).includes(id)) {
+    if (id && goalPathOnly && goalId && !goalScope(goalId, statusSource).includes(id)) {
       setGoalPathOnly(false)
     }
     setSelectedId(id)
@@ -288,7 +354,27 @@ function GraphContent() {
       if (id) q.set('concept', id)
       else q.delete('concept')
     })
-  }, [concepts, goalId, goalPathOnly, replaceGraphQuery])
+  }, [statusSource, goalId, goalPathOnly, replaceGraphQuery])
+
+  const handleJumpToConcept = useCallback((concept: GraphSearchConcept) => {
+    // When browsing the full 4,035-concept graph (All), fly the camera straight
+    // to the chosen concept on that same canvas without switching modes. If the
+    // learner is currently isolated inside another domain, switch to the
+    // concept's domain so it is mounted and framed.
+    if (goalPathOnly && goalId && !goalScope(goalId, statusSource).includes(concept.id)) {
+      setGoalPathOnly(false)
+    }
+    setFocusId(null)
+    setSelectedId(concept.id)
+    const nextDomain = activeDomain && activeDomain !== concept.domain ? concept.domain : activeDomain
+    if (nextDomain !== activeDomain) setActiveDomain(nextDomain)
+    const q = new URLSearchParams(searchParams.toString())
+    q.delete('focus')
+    if (nextDomain) q.set('domain', nextDomain)
+    else q.delete('domain')
+    q.set('concept', concept.id)
+    replace(`/graph?${q.toString()}`, { scroll: false })
+  }, [activeDomain, statusSource, goalId, goalPathOnly, replace, searchParams])
 
   const handleSetGoal = useCallback(async (id: string) => {
     setGoalId(id)
@@ -365,18 +451,46 @@ function GraphContent() {
   // goalPathOnly only decides how much of a goal is mounted. It must not keep
   // the overview alive: with no goal it is the initial true value, and including
   // it here hid the overview and mounted the whole 3030-node map instead.
-  const showDomainOverview = !activeDomain && !focusId && !goalId
-  const domainCards = useMemo(() => domains.map(d => {
+  const domainCards = useMemo<GraphDomainStat[]>(() => domains.map(d => {
     let total = 0
     let learned = 0
+    let due = 0
+    let inProgress = 0
     for (const c of statusSource) {
       if (c.domain !== d) continue
       total++
       const status = conceptStatuses[c.id]
-      if (status === 'mastered' || status === 'decaying') learned++
+      if (status === 'mastered') learned++
+      else if (status === 'decaying') {
+        learned++
+        due++
+      } else if (status === 'learning' || status === 'practicing') {
+        inProgress++
+      }
     }
-    return { id: d, total, learned }
+    const pct = total === 0 ? 0 : Math.round((learned / total) * 100)
+    return { id: d, total, learned, due, inProgress, pct }
   }), [domains, statusSource, conceptStatuses])
+
+  const domainCardById = useMemo(
+    () => new Map(domainCards.map(d => [d.id, d] as const)),
+    [domainCards],
+  )
+
+  const hasAnyProgress = useMemo(
+    () => domainCards.some(d => d.learned > 0 || d.inProgress > 0 || d.due > 0),
+    [domainCards],
+  )
+
+  const totalDueCount = useMemo(
+    () =>
+      weakByDomain
+        ? Object.values(weakByDomain).reduce((sum, list) => sum + list.length, 0)
+        : 0,
+    [weakByDomain],
+  )
+
+  const activeDomainCard = activeDomain ? domainCardById.get(activeDomain) ?? null : null
 
   const onPathNodes = useMemo(() => {
     if (!activeDomain) return undefined
@@ -389,10 +503,10 @@ function GraphContent() {
   }, [activeDomain, concepts])
 
   // O(1) node lookup for onNodeSelect (replaces find).
-  const conceptById = useMemo(() => {
-    const source = concepts.length > 0 ? concepts : fallbackConcepts
-    return new Map(source.map(c => [c.id, c] as const))
-  }, [concepts])
+  const conceptById = useMemo(
+    () => new Map(statusSource.map(c => [c.id, c] as const)),
+    [statusSource],
+  )
 
   // A deep link (?concept=) wins over the persisted/default domain filter, but
   // only once: afterwards the user's chip choice is authoritative.
@@ -418,7 +532,7 @@ function GraphContent() {
     if (c && c.domain !== activeDomain) setActiveDomain(null)
   }, [conceptParam, domainParam, activeDomain, conceptById, concepts.length])
 
-  const goalSource = concepts.length > 0 ? concepts : fallbackConcepts
+  const goalSource = statusSource
   const goalConcept = goalId ? conceptById.get(goalId) ?? null : null
   const focusConcept = focusId ? conceptById.get(focusId) ?? null : null
   const goalSummary = useMemo(
@@ -453,257 +567,280 @@ function GraphContent() {
     )
   }
 
-  const goalPanelClass = !focusId && mobilePanel !== 'goal' ? 'hidden sm:flex' : 'flex'
-  const browsePanelClass = !focusId && mobilePanel !== 'browse' ? 'hidden sm:flex' : 'flex'
-  const goalBannerClass = !focusId && mobilePanel !== 'goal' ? 'hidden sm:block' : ''
-
   return (
     <AppShell>
-      <div className="w-full max-w-none px-4 sm:px-6 pb-[calc(80px+env(safe-area-inset-bottom))] lg:pb-0 overflow-x-hidden min-w-0">
-      <section className="pt-8 min-w-0 overflow-hidden">
-        <span className="flex justify-between mb-4">
-          <button type="button" onClick={() => { if (window.history.length > 1) window.history.back() }} className="text-mathua-secondary text-sm hover:text-mathua-blue">
+      <div className="w-full max-w-none px-3 sm:px-5 pb-[calc(92px+env(safe-area-inset-bottom))] lg:pb-6 overflow-x-hidden min-w-0">
+      {/* Compact graph-first header preserving Mathua's heading copy */}
+      <header className="pt-1 sm:pt-3 pb-2 flex items-center justify-between gap-2 min-w-0">
+        <div className="flex items-baseline gap-x-2 min-w-0 flex-1">
+          <button
+            type="button"
+            onClick={() => { if (window.history.length > 1) window.history.back() }}
+            className="text-mathua-secondary text-xs font-mono hover:text-mathua-blue cursor-pointer shrink-0 min-h-[36px] inline-flex items-center"
+          >
             ← Back
           </button>
-        </span>
-        <SectionHeader label="Your knowledge graph" title="Explore the concept map" />
-        {connected && loggedIn && scores ? (
-          <ProgressSummary scores={scores} weakByDomain={weakByDomain} />
-        ) : connected && !loggedIn ? (
-          <p className="text-mathua-secondary text-sm text-center max-w-[600px] mx-auto mt-4 mb-8">
-            Sign in or{' '}
-            <Link href="/learn" className="text-mathua-blue hover:underline">start learning</Link>
-            {' '}to track your progress across the concept map.
-          </p>
-        ) : (
-          <p className="text-mathua-secondary text-sm text-center max-w-[600px] mx-auto mt-4 mb-8">
-            <Link href="/learn" className="text-mathua-blue hover:underline">Start learning</Link>
-            {' '}to track your progress across the concept map.
-          </p>
-        )}
-      </section>
-
-      {!focusId && (
-        <div
-          role="group"
-          aria-label="Graph controls"
-          className="sm:hidden grid grid-cols-2 gap-2 mb-4"
-        >
-          <button
-            type="button"
-            aria-pressed={mobilePanel === 'browse'}
-            onClick={() => setMobilePanel('browse')}
-            className={`w-full font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[40px] border transition-colors ${
-              mobilePanel === 'browse'
-                ? 'bg-mathua-blue text-white border-mathua-blue'
-                : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
-            }`}
-          >
-            All concepts
-          </button>
-          <button
-            type="button"
-            aria-pressed={mobilePanel === 'goal'}
-            onClick={() => setMobilePanel('goal')}
-            className={`w-full font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[40px] border transition-colors ${
-              mobilePanel === 'goal'
-                ? 'bg-mathua-blue text-white border-mathua-blue'
-                : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
-            }`}
-          >
-            Goal
-          </button>
+          <span className="text-mathua-border shrink-0" aria-hidden="true">/</span>
+          <span className="hidden md:inline font-mono text-[10px] uppercase tracking-[0.15em] text-mathua-muted shrink-0">
+            Your knowledge graph
+          </span>
+          <h1 className="text-sm sm:text-base font-medium text-mathua-primary truncate min-w-0">
+            Explore the concept map
+          </h1>
         </div>
-      )}
 
-      <div className={`${goalPanelClass} flex-col items-center gap-2 mb-6`}>
-        <button
-          type="button"
-          onClick={() => setGoalPickerOpen(true)}
-          className="w-full max-w-[320px] sm:w-auto font-mono text-[10px] uppercase tracking-wider px-4 min-h-[40px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors"
-        >
-          {goalId ? 'Change goal' : 'Set a goal'}
-        </button>
-        {!goalId && (
-          <p className="max-w-[420px] px-2 text-center text-[11px] text-mathua-secondary">
-            Pick any concept to set a goal. The map trims to its prerequisite path.
-          </p>
-        )}
-      </div>
-
-      {!focusId && domains.length > 0 && (
-        <div className={`${browsePanelClass} flex-wrap gap-1.5 sm:gap-2 justify-center mb-6 min-w-0`}>
-          <button
-            type="button"
-            onClick={() => setDomainFilter(null)}
-            className={`font-mono text-[10px] uppercase px-3 min-h-[36px] py-1.5 border transition-colors min-w-0 truncate ${
-              activeDomain === null
-                ? 'bg-mathua-blue text-white border-mathua-blue'
-                : 'border-mathua-border text-mathua-muted hover:text-mathua-blue hover:border-mathua-secondary'
-            }`}
-          >
-            All
-          </button>
-          {domains.map(d => (
+        <div className="flex items-center gap-2 shrink-0 font-mono">
+          {connected && loggedIn && scores ? (
             <button
+              ref={statsToggleRef}
               type="button"
-              key={d}
-              onClick={() => setDomainFilter(activeDomain === d ? null : d)}
-              className={`font-mono text-[10px] uppercase px-3 min-h-[36px] py-1.5 border transition-colors min-w-0 truncate ${
-                activeDomain === d
-                  ? 'bg-mathua-blue text-white border-mathua-blue'
-                  : 'border-mathua-border text-mathua-muted hover:text-mathua-blue hover:border-mathua-secondary'
-              }`}
+              onClick={() => setStatsOpen(o => !o)}
+              aria-expanded={statsOpen}
+              className="inline-flex items-center gap-1.5 sm:gap-2 border border-mathua-border bg-mathua-surface px-2.5 min-h-[36px] text-[10px] uppercase tracking-wider text-mathua-secondary hover:border-mathua-blue hover:text-mathua-primary transition-colors cursor-pointer"
             >
-              {domainLabel(d)}
+              <span className="text-mathua-blue">{scores.concepts_mastered} mastered</span>
+              <span className="hidden sm:inline text-mathua-border" aria-hidden="true">·</span>
+              <span className="hidden sm:inline">{scores.current_streak}d streak</span>
+              {totalDueCount > 0 && (
+                <>
+                  <span className="text-mathua-border" aria-hidden="true">·</span>
+                  <span className="text-mathua-red">{totalDueCount} need review</span>
+                </>
+              )}
+              {statsOpen ? (
+                <ChevronUp size={12} isAnimated={false} />
+              ) : (
+                <ChevronDown size={12} isAnimated={false} />
+              )}
             </button>
-          ))}
+          ) : (
+            <Link
+              href="/learn"
+              className="inline-flex items-center border border-mathua-border bg-mathua-surface px-2.5 min-h-[36px] text-[10px] uppercase tracking-wider text-mathua-blue hover:border-mathua-blue transition-colors whitespace-nowrap"
+            >
+              Start learning →
+            </Link>
+          )}
+        </div>
+      </header>
+
+      {statsOpen && connected && loggedIn && scores && (
+        <div ref={statsContainerRef} className="mb-2.5">
+          <ProgressSummary
+            scores={scores}
+            weakByDomain={weakByDomain}
+            onSelectDomain={d => {
+              setDomainFilter(d)
+              setStatsOpen(false)
+            }}
+            theme={theme}
+            compact
+          />
         </div>
       )}
 
-      <div className="my-6 sm:my-8 w-full max-w-full min-w-0 overflow-hidden">
+      <GraphToolbar
+        domains={domainCards}
+        concepts={statusSource}
+        conceptStatuses={conceptStatuses}
+        activeDomain={activeDomain}
+        goalId={goalId}
+        goalLabel={goalConcept?.label ?? null}
+        hasProgress={hasAnyProgress}
+        theme={theme}
+        onSelectDomain={setDomainFilter}
+        onSelectConcept={handleJumpToConcept}
+        onOpenGoalPicker={() => setGoalPickerOpen(true)}
+      />
+
+      <div className="w-full max-w-full min-w-0 overflow-hidden">
         {pendingLocalGoal && !goalId && (
-          <div className="mb-6 border border-mathua-border bg-mathua-surface px-4 py-3">
-            <p className="text-sm text-mathua-primary">
+          <div className="mb-2.5 border border-mathua-border bg-mathua-surface px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2">
+            <p className="text-xs text-mathua-primary">
               This device has a saved goal: {conceptById.get(pendingLocalGoal)?.label ?? pendingLocalGoal}.
             </p>
-            <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-              <button type="button" onClick={handleUseLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors">Use this goal</button>
-              <button type="button" onClick={handleDismissLocalGoal} className="w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-3 min-h-[36px] border border-mathua-border text-mathua-muted hover:text-mathua-primary transition-colors">Not now</button>
+            <div className="flex items-center gap-2">
+              <button type="button" onClick={handleUseLocalGoal} className="font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[32px] border border-mathua-blue text-mathua-blue hover:bg-mathua-blue hover:text-white transition-colors cursor-pointer">Use this goal</button>
+              <button type="button" onClick={handleDismissLocalGoal} className="font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[32px] border border-mathua-border text-mathua-muted hover:text-mathua-primary transition-colors cursor-pointer">Not now</button>
             </div>
           </div>
         )}
 
         {goalId && goalConcept && goalSummary && (
-          <div className={goalBannerClass}>
-            <div className="mb-6 border border-mathua-blue bg-mathua-surface px-4 py-3">
-            <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
-              <div className="min-w-0">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Goal</p>
-                <p className="text-sm text-mathua-primary break-words">{goalConcept.label}</p>
+          <div className="mb-2.5 border border-mathua-blue bg-mathua-surface px-3.5 py-2.5">
+            <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+              <div className="min-w-0 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Goal</span>
+                <span className="text-sm text-mathua-primary break-words">{goalConcept.label}</span>
+                <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+                  {goalSummary.learned} of {goalSummary.total} learned ({goalSummary.pct}%)
+                </span>
               </div>
-              <button type="button" onClick={handleClearGoal} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-red transition-colors sm:self-auto">Clear goal</button>
-            </div>
-            <div className="mt-3 h-1.5 w-full bg-mathua-border" aria-hidden="true">
-              <div className="h-full bg-mathua-blue" style={{ width: `${goalSummary.pct}%` }} />
-            </div>
-            <p className="mt-2 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-              {goalSummary.learned} of {goalSummary.total} concepts learned
-            </p>
-            <div className="mt-3">
-              <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">View</p>
-              <div className="mt-1 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
-                <button
-                  type="button"
-                  aria-pressed={!goalPathOnly}
-                  onClick={() => setGoalPathOnly(false)}
-                  className={`w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[36px] border transition-colors ${
-                    !goalPathOnly
-                      ? 'bg-mathua-blue text-white border-mathua-blue'
-                      : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
-                  }`}
-                >
-                  Full graph
-                </button>
-                <button
-                  type="button"
-                  aria-pressed={goalPathOnly}
-                  onClick={() => setGoalPathOnly(true)}
-                  className={`w-full sm:w-auto font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[36px] border transition-colors ${
-                    goalPathOnly
-                      ? 'bg-mathua-blue text-white border-mathua-blue'
-                      : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
-                  }`}
-                >
-                  Goal path
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <div className="inline-flex" role="group" aria-label="Goal view mode">
+                  <button
+                    type="button"
+                    aria-pressed={!goalPathOnly}
+                    onClick={() => setGoalPathOnly(false)}
+                    className={`font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[30px] border transition-colors cursor-pointer ${
+                      !goalPathOnly
+                        ? 'bg-mathua-blue text-white border-mathua-blue'
+                        : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
+                    }`}
+                  >
+                    Full graph
+                  </button>
+                  <button
+                    type="button"
+                    aria-pressed={goalPathOnly}
+                    onClick={() => setGoalPathOnly(true)}
+                    className={`font-mono text-[10px] uppercase tracking-wider px-2.5 min-h-[30px] border border-l-0 transition-colors cursor-pointer ${
+                      goalPathOnly
+                        ? 'bg-mathua-blue text-white border-mathua-blue'
+                        : 'border-mathua-border text-mathua-muted hover:text-mathua-blue'
+                    }`}
+                  >
+                    Goal path
+                  </button>
+                </div>
+                <button type="button" onClick={handleClearGoal} className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-red transition-colors px-1.5 cursor-pointer">
+                  Clear goal
                 </button>
               </div>
-              <p className="mt-2 text-[11px] leading-snug text-mathua-secondary">
+            </div>
+            <div className="mt-2 h-1 w-full bg-mathua-border" aria-hidden="true">
+              <div className="h-full bg-mathua-blue transition-all" style={{ width: `${goalSummary.pct}%` }} />
+            </div>
+            <div className="mt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">
+              {nextStepConcept ? (
+                <Link href={`/learn?concept=${encodeURIComponent(nextStepConcept.id)}`} className="inline-flex max-w-full items-start gap-1 break-words text-left font-mono text-[11px] uppercase tracking-wider text-mathua-blue leading-snug hover:text-mathua-blue-hover">
+                  Next step: {nextStepConcept.label} &#8594;
+                </Link>
+              ) : (
+                <p className="text-xs text-mathua-secondary">No ready step yet. Review a prerequisite to unlock the next one.</p>
+              )}
+              <span className="text-[11px] text-mathua-muted">
                 {goalPathOnly
                   ? 'Showing the goal and its prerequisites.'
-                  : 'Showing all concepts. Pinch to zoom, or choose Goal path to read the route.'}
-              </p>
-            </div>
-            {nextStepConcept ? (
-              <Link href={`/learn?concept=${encodeURIComponent(nextStepConcept.id)}`} className="mt-3 inline-flex max-w-full items-start gap-1 break-words text-left font-mono text-xs uppercase tracking-wider text-mathua-blue leading-snug hover:text-mathua-blue-hover">
-                Next step: {nextStepConcept.label} &#8594;
-              </Link>
-            ) : (
-              <p className="mt-3 text-sm text-mathua-secondary">No ready step yet. Review a prerequisite to unlock the next one.</p>
-            )}
+                  : 'Showing full graph context.'}
+              </span>
             </div>
           </div>
         )}
 
         {focusId && focusConcept && (
-          <div className="mb-6 border border-mathua-border bg-mathua-surface px-4 py-3">
-            <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
-              <div className="min-w-0">
-                <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Focus</p>
-                <p className="text-sm text-mathua-primary break-words">{focusConcept.label}</p>
-              </div>
-              <button type="button" onClick={handleClearFocus} className="self-start shrink-0 font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary transition-colors sm:self-auto">Exit focus</button>
+          <div className="mb-2.5 border border-mathua-border bg-mathua-surface px-3.5 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div className="min-w-0 flex flex-wrap items-baseline gap-x-2.5 gap-y-1">
+              <button
+                type="button"
+                onClick={handleClearFocus}
+                className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-blue transition-colors cursor-pointer"
+              >
+                ← All
+              </button>
+              <span className="text-mathua-border" aria-hidden="true">/</span>
+              <span className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">Focus</span>
+              <span className="text-xs sm:text-sm text-mathua-primary break-words">{focusConcept.label}</span>
             </div>
-            <p className="mt-2 text-sm text-mathua-secondary">Showing this concept, its prerequisite path and its direct unlocks.</p>
+            <div className="flex items-center gap-3 shrink-0 font-mono">
+              <button
+                type="button"
+                onClick={() => setDomainFilter(focusConcept.domain)}
+                className="text-[10px] uppercase tracking-wider text-mathua-blue hover:text-mathua-blue-hover transition-colors cursor-pointer"
+              >
+                Open {domainLabel(focusConcept.domain)} →
+              </button>
+              <button type="button" onClick={handleClearFocus} className="text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary transition-colors cursor-pointer">
+                Exit focus
+              </button>
+            </div>
+          </div>
+        )}
+
+        {activeDomain && activeDomainCard && !focusId && (
+          <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2 border border-mathua-border bg-mathua-surface px-3.5 py-2 font-mono">
+            <div className="flex items-center gap-2.5 min-w-0">
+              <button
+                type="button"
+                onClick={() => setDomainFilter(null)}
+                className="shrink-0 text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-blue transition-colors cursor-pointer"
+              >
+                ← All
+              </button>
+              <span className="text-mathua-border" aria-hidden="true">/</span>
+              <span
+                className="w-[3px] h-4 shrink-0"
+                style={{ background: domainColor(activeDomain, theme) }}
+                aria-hidden="true"
+              />
+              <span className="text-xs sm:text-sm text-mathua-primary truncate">
+                {domainLabel(activeDomain)}
+              </span>
+            </div>
+            <div className="flex items-center gap-3 text-[10px] uppercase tracking-wider text-mathua-muted shrink-0">
+              <span>{activeDomainCard.learned}/{activeDomainCard.total} learned</span>
+              {activeDomainCard.inProgress > 0 && (
+                <span className="text-mathua-blue">{activeDomainCard.inProgress} in progress</span>
+              )}
+              {activeDomainCard.due > 0 && (
+                <span style={{ color: '#f59e0b' }}>{activeDomainCard.due} due for review</span>
+              )}
+              {hasAnyProgress && (
+                <div className="hidden sm:block w-24 h-1.5 bg-mathua-border" aria-hidden="true">
+                  <div
+                    className="h-full transition-all"
+                    style={{
+                      width: `${activeDomainCard.pct}%`,
+                      background: activeDomainCard.pct === 100 ? 'var(--accent-green)' : 'var(--accent-blue)',
+                    }}
+                  />
+                </div>
+              )}
+            </div>
           </div>
         )}
 
         {graphError && (
-          <div role="alert" className="mb-4 flex flex-wrap items-center gap-3 border border-mathua-red bg-mathua-surface px-4 py-3">
+          <div role="alert" className="mb-2.5 flex flex-wrap items-center gap-3 border border-mathua-red bg-mathua-surface px-3.5 py-2.5">
             <span className="font-mono text-xs text-mathua-red">Couldn&apos;t load the live graph: showing the bundled fallback.</span>
             <button
               type="button"
               onClick={loadGraph}
-              className="font-mono text-xs text-mathua-blue hover:text-mathua-blue-hover uppercase tracking-wider"
+              className="font-mono text-xs text-mathua-blue hover:text-mathua-blue-hover uppercase tracking-wider cursor-pointer"
             >
               Retry →
             </button>
           </div>
         )}
-        {showDomainOverview ? (
-          <div>
-            <p className="mb-3 text-sm text-mathua-secondary">
-              Choose a domain to open its concept map.
-            </p>
-            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-              {domainCards.map(d => (
-                <button
-                  key={d.id}
-                  type="button"
-                  onClick={() => setDomainFilter(d.id)}
-                  className="border border-mathua-border bg-mathua-surface px-4 py-4 text-left transition-colors hover:border-mathua-blue"
-                >
-                  <span className="block font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                    {d.total} concepts
-                  </span>
-                  <span className="mt-1 block text-base text-mathua-primary">{domainLabel(d.id)}</span>
-                  {loggedIn && (
-                    <span className="mt-2 block font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                      {d.learned} learned
-                    </span>
-                  )}
-                </button>
-              ))}
-            </div>
+
+        {/* The real React Flow concept graph is always the main show: All mounts
+            all 4,035 concepts with precomputed positions, viewport culling and
+            Contextual Zoom; selecting a domain, focus concept or goal path
+            re-lays out that subset cleanly. */}
+        {statusSource.length === 0 ? (
+          <div style={graphLoadingStyle}>
+            <Loading label="LOADING GRAPH" />
           </div>
         ) : (
-        <ConceptGraphFlow
-          concepts={concepts.length > 0 ? concepts : fallbackConcepts}
-          conceptStatuses={conceptStatuses}
-          conceptProgress={conceptProgress}
-          theme={theme}
-          onPathNodes={onPathNodes}
-          selectedId={selectedId}
-          onSelectionChange={handleSelectionChange}
-          focusDomain={activeDomain}
-          goalId={goalId}
-          trimToGoal={goalPathOnly}
-          focusId={focusId}
-          onSetGoal={handleSetGoal}
-          onClearGoal={handleClearGoal}
-          onFocus={handleFocus}
-          onClearFocus={handleClearFocus}
-        />
+          <ConceptGraphFlow
+            concepts={statusSource}
+            conceptStatuses={conceptStatuses}
+            conceptProgress={conceptProgress}
+            theme={theme}
+            onPathNodes={onPathNodes}
+            selectedId={selectedId}
+            onSelectionChange={handleSelectionChange}
+            focusDomain={activeDomain}
+            goalId={goalId}
+            trimToGoal={goalPathOnly}
+            focusId={focusId}
+            onSetGoal={handleSetGoal}
+            onClearGoal={handleClearGoal}
+            onFocus={handleFocus}
+            onClearFocus={handleClearFocus}
+            onSelectDomain={setDomainFilter}
+            hideSearch
+          />
         )}
       </div>
 
@@ -714,6 +851,7 @@ function GraphContent() {
       <GoalPicker
         concepts={goalSource}
         currentGoalId={goalId}
+        theme={theme}
         onSelect={id => {
           setGoalPickerOpen(false)
           void handleSetGoal(id)

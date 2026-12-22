@@ -450,4 +450,83 @@ describe('ConceptGraphFlow goal and focus', () => {
     expect(headers[0]?.textContent).toContain('Unit 1: Polynomial Equations')
     expect(headers[1]?.textContent).toContain('Unit 2: Laplace Transforms')
   })
+
+  it('toggles the mastery status legend and closes it on Escape before clearing selection', () => {
+    const onSelectionChange = vi.fn()
+    render(<ConceptGraphFlow concepts={concepts} selectedId="mul" onSelectionChange={onSelectionChange} />)
+    fireEvent.mouseEnter(screen.getByTestId('graph-wrapper'))
+
+    fireEvent.click(screen.getByRole('button', { name: 'Show mastery legend' }))
+    const legend = screen.getByRole('region', { name: 'Mastery status legend' })
+    expect(within(legend).getByText('Mastered')).toBeInTheDocument()
+    expect(within(legend).getByText('Due for review')).toBeInTheDocument()
+    expect(within(legend).getByText('Locked')).toBeInTheDocument()
+
+    onSelectionChange.mockClear()
+    fireEvent.keyDown(window, { key: 'Escape' })
+    expect(screen.queryByRole('region', { name: 'Mastery status legend' })).not.toBeInTheDocument()
+    expect(onSelectionChange).not.toHaveBeenCalledWith(null)
+  })
+
+  it('marks one-hop external domain nodes and offers a direct jump to their domain map', () => {
+    const onSelectDomain = vi.fn()
+    const cross = [
+      { id: 'c1', label: 'Limits', domain: 'calc1', prerequisites: [] },
+      { id: 'c2', label: 'Taylor Series', domain: 'calc2', prerequisites: ['c1'] },
+    ]
+    const { container } = render(
+      <ConceptGraphFlow
+        concepts={cross}
+        focusDomain="calc1"
+        selectedId="c2"
+        onSelectDomain={onSelectDomain}
+      />,
+    )
+    const externalNode = container.querySelector('.concept-node[data-external="true"]')
+    expect(externalNode).not.toBeNull()
+    expect(externalNode?.getAttribute('aria-label')).toContain('neighboring domain')
+
+    fireEvent.click(screen.getByRole('button', { name: /Open Calculus II map/i }))
+    expect(onSelectDomain).toHaveBeenCalledWith('calc2')
+  })
+
+  it('hides the internal SearchOverlay when hideSearch is set and fits the entire large full map on load', () => {
+    reactFlowMocks.fitView.mockClear()
+    const big = Array.from({ length: 210 }, (_, idx) => ({
+      id: `n-${idx}`,
+      label: `Node ${idx}`,
+      domain: 'arithmetic',
+      prerequisites: idx > 0 ? [`n-${idx - 1}`] : [],
+    }))
+    render(
+      <ConceptGraphFlow
+        concepts={big}
+        conceptStatuses={{ 'n-5': 'learning' }}
+        hideSearch
+      />,
+    )
+    expect(screen.queryByPlaceholderText('Search concepts…')).not.toBeInTheDocument()
+    fireEvent.mouseEnter(screen.getByTestId('graph-wrapper'))
+    fireEvent.keyDown(screen.getByTestId('graph-wrapper'), { key: '0' })
+    expect(reactFlowMocks.fitView).toHaveBeenCalledWith({
+      padding: 0.05,
+      minZoom: 0.02,
+      maxZoom: 1,
+      duration: 300,
+    })
+  })
+
+  it('closes Legend and List overlays when tapping outside via pointerdown', () => {
+    render(<ConceptGraphFlow concepts={concepts} />)
+
+    fireEvent.click(screen.getByRole('button', { name: 'Show mastery legend' }))
+    expect(screen.getByRole('region', { name: 'Mastery status legend' })).toBeInTheDocument()
+    fireEvent.pointerDown(document.body)
+    expect(screen.queryByRole('region', { name: 'Mastery status legend' })).not.toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: 'Open concept list' }))
+    expect(screen.getByRole('dialog', { name: 'Concept list' })).toBeInTheDocument()
+    fireEvent.pointerDown(document.body)
+    expect(screen.queryByRole('dialog', { name: 'Concept list' })).not.toBeInTheDocument()
+  })
 })

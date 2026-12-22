@@ -1,9 +1,10 @@
 'use client'
 
 import { useMemo, useState, useEffect, useCallback, useRef, memo, type MouseEvent as ReactMouseEvent } from 'react'
-import { PlayIcon } from '@animateicons/react/lucide'
+import { Close, Play } from './icons'
 import { countsAsMastered } from '../lib/progress'
 import { goalScope } from '../lib/goalScope'
+import { domainColor, domainLabel } from '../lib/graphDomains'
 import {
   ReactFlow,
   ReactFlowProvider,
@@ -17,6 +18,8 @@ import {
   BaseEdge,
   getSmoothStepPath,
   useReactFlow,
+  useStore,
+  type ReactFlowState,
   type Node,
   type Edge,
   type NodeProps,
@@ -83,6 +86,10 @@ interface ConceptGraphFlowProps {
   onClearGoal?: () => void
   onFocus?: (id: string) => void
   onClearFocus?: () => void
+  /** Jump directly to a domain's map from a selected node or cross-domain link. */
+  onSelectDomain?: (domain: string) => void
+  /** Hide the internal SearchOverlay when the host page provides its own search bar. */
+  hideSearch?: boolean
 }
 
 const STATUS_COLORS: Record<GraphStatus, string> = {
@@ -110,23 +117,43 @@ const STATUS_LABELS: Record<GraphStatus, string> = {
   locked: 'Locked',
 }
 
+const STATUS_LEGEND_ORDER: readonly GraphStatus[] = [
+  'mastered',
+  'practicing',
+  'learning',
+  'decaying',
+  'placed',
+  'unseen',
+  'locked',
+]
+
 const AMBIENT_KEY = 'mathua_graph_flow'
 
-function domainColor(domain: string): string {
-  let hash = 0
-  for (let i = 0; i < domain.length; i++) hash = (hash * 31 + domain.charCodeAt(i)) | 0
-  const hue = Math.abs(hash) % 360
-  return `hsl(${hue} 55% 55%)`
+// Three-tier Contextual Zoom selector: returns one of three discrete strings
+// so nodes only re-render when crossing 0.20 or 0.45 zoom, never per frame.
+//   'overview' (< 0.20): 1 lightweight colored block per node so all 4,035
+//                        concepts fit cleanly on screen and stay fast.
+//   'compact'  (0.20..0.45): crisp domain stripe + status dot + larger label.
+//   'detail'   (>= 0.45): full card with mastery bar, Goal badge and tooltip.
+type ZoomTier = 'overview' | 'compact' | 'detail'
+const selectZoomTier = (s: ReactFlowState): ZoomTier => {
+  const z = s.transform[2]
+  if (z < 0.2) return 'overview'
+  if (z < 0.45) return 'compact'
+  return 'detail'
 }
 
 type ConceptNodeData = {
   label: string
   domain: string
+  theme: 'dark' | 'light'
   status: GraphStatus
   progress?: number
   onPath: boolean
   /** Prerequisite context rather than a concept named by the syllabus. */
   context: boolean
+  /** One-hop neighbor outside the currently focused domain. */
+  external: boolean
   dimmed: boolean
   selected: boolean
   isGoal: boolean
@@ -137,16 +164,51 @@ type ConceptNodeData = {
 type ConceptFlowNode = Node<ConceptNodeData, 'concept'>
 
 const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlowNode>) {
+  const zoomTier = useStore(selectZoomTier)
+  const showDetail = zoomTier === 'detail'
   const statusColor = STATUS_COLORS[data.status] ?? STATUS_COLORS.unseen
-  const pulseClass =
-    data.status === 'mastered'
+  const domColor = domainColor(data.domain, data.theme)
+  const progressPct =
+    typeof data.progress === 'number' ? Math.round(data.progress * 100) : null
+  const ariaLabel = `${data.label}, ${domainLabel(data.domain)} domain, ${STATUS_LABELS[data.status] ?? data.status}${data.context ? ', prerequisite context' : ''}${data.external ? ', neighboring domain' : ''}${data.isGoal ? ', your goal' : ''}${progressPct !== null ? `, ${progressPct}% toward mastery` : ''}`
+
+  if (zoomTier === 'overview') {
+    const overviewFill =
+      data.status === 'mastered' || data.status === 'decaying' || data.status === 'learning' || data.status === 'practicing'
+        ? statusColor
+        : domColor
+    return (
+      <div
+        className="concept-node"
+        role="button"
+        tabIndex={0}
+        aria-label={ariaLabel}
+        aria-pressed={data.selected}
+        data-context={data.context ? 'true' : undefined}
+        data-external={data.external ? 'true' : undefined}
+        style={{
+          width: 180,
+          height: 40,
+          position: 'relative' as const,
+          background: overviewFill,
+          opacity: data.dimmed ? 0.14 : data.status === 'locked' ? 0.45 : 0.9,
+          outline: data.selected || data.isGoal ? '6px solid var(--accent-blue)' : undefined,
+          cursor: 'pointer',
+        }}
+      >
+        <Handle type="target" position={Position.Left} style={{ opacity: 0, pointerEvents: 'none' }} />
+        <Handle type="source" position={Position.Right} style={{ opacity: 0, pointerEvents: 'none' }} />
+      </div>
+    )
+  }
+
+  const pulseClass = showDetail
+    ? data.status === 'mastered'
       ? ' node-pulse-mastered'
       : data.status === 'learning'
         ? ' node-breathe-learning'
         : ''
-  const progressPct =
-    typeof data.progress === 'number' ? Math.round(data.progress * 100) : null
-  const ariaLabel = `${data.label}, ${data.domain.replace(/_/g, ' ')} domain, ${STATUS_LABELS[data.status] ?? data.status}${data.context ? ', prerequisite context' : ''}${data.isGoal ? ', your goal' : ''}${progressPct !== null ? `, ${progressPct}% toward mastery` : ''}`
+    : ''
   return (
     <div
       className={`concept-node${pulseClass}`}
@@ -155,6 +217,7 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
       aria-label={ariaLabel}
       aria-pressed={data.selected}
       data-context={data.context ? 'true' : undefined}
+      data-external={data.external ? 'true' : undefined}
       onKeyDown={e => {
         if (e.key === 'Enter' || e.key === ' ') {
           e.preventDefault()
@@ -166,10 +229,10 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
         width: 180,
         height: 40,
         position: 'relative' as const,
-        opacity: data.dimmed ? 0.22 : data.context ? 0.85 : 1,
+        opacity: data.dimmed ? 0.22 : data.context || data.external ? 0.85 : 1,
         transition: 'opacity 150ms ease',
         fontFamily: "var(--font-jetbrains-mono), 'JetBrains Mono', monospace",
-        fontSize: 11,
+        fontSize: showDetail ? 11 : 13,
         color: 'var(--text-primary)',
         cursor: 'pointer',
       }}
@@ -190,7 +253,7 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
               ? `1.5px solid ${statusColor}`
               : data.onPath
                 ? '1px solid var(--accent-teal)'
-                : data.context
+                : data.context || data.external
                   ? '1px dashed var(--border-strong)'
                   : '1px solid var(--border)',
           boxShadow: data.isFocus ? `0 0 0 1px ${statusColor}` : undefined,
@@ -198,10 +261,10 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
         }}
       >
         <Handle type="target" position={Position.Left} style={{ opacity: 0, pointerEvents: 'none' }} />
-        <span style={{ width: 3, height: 22, flexShrink: 0, background: domainColor(data.domain) }} />
+        <span style={{ width: showDetail ? 3 : 5, height: 22, flexShrink: 0, background: domColor }} />
         <span style={{ width: 8, height: 8, borderRadius: '50%', flexShrink: 0, background: statusColor }} />
         <span style={{ whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', flex: 1, minWidth: 0 }}>{data.label}</span>
-        {data.isGoal && (
+        {showDetail && data.isGoal && (
           <span
             style={{
               flexShrink: 0,
@@ -218,52 +281,56 @@ const ConceptNode = memo(function ConceptNode({ id, data }: NodeProps<ConceptFlo
           </span>
         )}
         <Handle type="source" position={Position.Right} style={{ opacity: 0, pointerEvents: 'none' }} />
+        {showDetail && (
+          <div
+            data-progress={progressPct ?? 0}
+            aria-hidden
+            style={{
+              position: 'absolute',
+              left: 8,
+              right: 8,
+              bottom: 3,
+              height: 4,
+              background: 'var(--border)',
+            }}
+          >
+            <div
+              style={{
+                height: '100%',
+                width: `${progressPct ?? 0}%`,
+                background: statusColor,
+                transition: 'width 300ms ease',
+              }}
+            />
+          </div>
+        )}
+      </div>
+      {showDetail && (
         <div
-          data-progress={progressPct ?? 0}
+          className="node-progress-tip"
           aria-hidden
           style={{
             position: 'absolute',
-            left: 8,
-            right: 8,
-            bottom: 3,
-            height: 4,
-            background: 'var(--border)',
+            top: '100%',
+            left: '50%',
+            transform: 'translateX(-50%)',
+            marginTop: 4,
+            zIndex: 10,
+            whiteSpace: 'nowrap' as const,
+            pointerEvents: 'none' as const,
+            color: 'var(--text-secondary)',
+            background: 'var(--surface-elevated)',
+            border: '0.5px solid var(--border-strong)',
+            padding: '3px 8px',
           }}
         >
-          <div
-            style={{
-              height: '100%',
-              width: `${progressPct ?? 0}%`,
-              background: statusColor,
-              transition: 'width 300ms ease',
-            }}
-          />
+          {data.status === 'decaying'
+            ? 'Due for review'
+            : progressPct !== null
+              ? `${progressPct}% toward mastery`
+              : 'Not started'}
         </div>
-      </div>
-      <div
-        className="node-progress-tip"
-        aria-hidden
-        style={{
-          position: 'absolute',
-          top: '100%',
-          left: '50%',
-          transform: 'translateX(-50%)',
-          marginTop: 4,
-          zIndex: 10,
-          whiteSpace: 'nowrap' as const,
-          pointerEvents: 'none' as const,
-          color: 'var(--text-secondary)',
-          background: 'var(--surface-elevated)',
-          border: '0.5px solid var(--border-strong)',
-          padding: '3px 8px',
-        }}
-      >
-        {data.status === 'decaying'
-          ? 'Due for review'
-          : progressPct !== null
-            ? `${progressPct}% toward mastery`
-            : 'Not started'}
-      </div>
+      )}
     </div>
   )
 })
@@ -355,6 +422,7 @@ const DEFAULT_EDGE_OPTIONS = { type: 'flowedge' as const }
 // dashes; at 0.55 the learner sees legible nodes and pans. Manual zoom-out to
 // the canvas minZoom (0.03) is still available.
 const FIT_VIEW_OPTIONS = { padding: 0.15, minZoom: 0.55, maxZoom: 1 }
+const FULL_FIT_VIEW_OPTIONS = { padding: 0.05, minZoom: 0.02, maxZoom: 1 }
 const COMPACT_FIT_VIEW_OPTIONS = { padding: 0.12, minZoom: 0.35, maxZoom: 1 }
 const MINIMAP_STYLE = { background: 'var(--surface-elevated)' }
 const CONTROLS_STYLE = {
@@ -616,28 +684,44 @@ interface SearchResult {
 
 function SearchOverlay({
   concepts,
+  theme,
   onSelect,
 }: {
   concepts: GraphConcept[]
+  theme: 'dark' | 'light'
   onSelect: (id: string) => void
 }) {
   const [query, setQuery] = useState('')
   const [open, setOpen] = useState(false)
   const boxRef = useRef<HTMLDivElement>(null)
 
+  const searchable = useMemo(
+    () =>
+      open
+        ? concepts.map(c => ({
+            id: c.id,
+            label: c.label,
+            domain: c.domain,
+            domainText: domainLabel(c.domain),
+          }))
+        : [],
+    [concepts, open]
+  )
+
   const fuse = useMemo(
     () =>
       open
-        ? new Fuse(concepts, {
+        ? new Fuse(searchable, {
             keys: [
               { name: 'label', weight: 2 },
-              { name: 'domain', weight: 1 },
+              { name: 'domainText', weight: 1 },
+              { name: 'domain', weight: 0.8 },
             ],
             threshold: 0.4,
             minMatchCharLength: 2,
           })
         : null,
-    [concepts, open]
+    [searchable, open]
   )
 
   const results = useMemo<SearchResult[]>(() => {
@@ -649,17 +733,17 @@ function SearchOverlay({
   }, [query, fuse])
 
   useEffect(() => {
-    function handleClick(e: MouseEvent) {
+    function handleOutside(e: PointerEvent) {
       if (boxRef.current && !boxRef.current.contains(e.target as globalThis.Node)) setOpen(false)
     }
-    document.addEventListener('mousedown', handleClick)
-    return () => document.removeEventListener('mousedown', handleClick)
+    document.addEventListener('pointerdown', handleOutside, true)
+    return () => document.removeEventListener('pointerdown', handleOutside, true)
   }, [])
 
   return (
     <div
       ref={boxRef}
-      className="absolute top-2.5 left-[64px] right-[86px] sm:right-auto sm:left-16 sm:w-[240px] z-[5] font-mono"
+      className="absolute top-2.5 left-[64px] right-[88px] sm:right-auto sm:left-16 sm:w-[240px] z-[5] font-mono"
     >
       <input
         value={query}
@@ -677,7 +761,7 @@ function SearchOverlay({
           if (e.key === 'Escape') setOpen(false)
         }}
         placeholder="Search concepts…"
-        className="w-full min-h-[44px] sm:min-h-[36px] sm:h-9 px-2.5 text-sm sm:text-[11px] font-mono text-mathua-primary bg-mathua-surface-elevated border-[0.5px] border-mathua-border-strong outline-none"
+        className="w-full min-h-[44px] sm:min-h-[36px] sm:h-9 px-2.5 text-sm sm:text-[11px] font-mono text-mathua-primary bg-mathua-surface-elevated border-[0.5px] border-mathua-border-strong outline-none focus:border-mathua-blue"
       />
       {open && results.length > 0 && (
         <div className="mt-1 bg-mathua-surface-elevated border-[0.5px] border-mathua-border overflow-hidden max-h-[min(50dvh,240px)] overflow-y-auto">
@@ -690,10 +774,13 @@ function SearchOverlay({
                 setOpen(false)
                 setQuery('')
               }}
-              className="flex items-center gap-1.5 w-full text-left px-2.5 py-2 min-h-[36px] text-[11px] font-mono text-mathua-secondary bg-transparent border-none border-b-[0.5px] border-mathua-border last:border-b-0 cursor-pointer hover:bg-mathua-code"
+              className="flex items-center gap-2 w-full text-left px-2.5 py-2 min-h-[36px] text-[11px] font-mono text-mathua-secondary bg-transparent border-none border-b-[0.5px] border-mathua-border last:border-b-0 cursor-pointer hover:bg-mathua-code"
             >
-              <span className="w-[3px] h-3.5 shrink-0" style={{ background: domainColor(r.domain) }} />
-              <span className="truncate flex-1 min-w-0">{r.label}</span>
+              <span className="w-[3px] h-3.5 shrink-0" style={{ background: domainColor(r.domain, theme) }} />
+              <span className="truncate flex-1 min-w-0 text-mathua-primary">{r.label}</span>
+              <span className="shrink-0 text-[9px] uppercase tracking-wider text-mathua-muted max-w-[96px] truncate">
+                {domainLabel(r.domain)}
+              </span>
             </button>
           ))}
         </div>
@@ -715,23 +802,98 @@ function AmbientToggle({
       onClick={onToggle}
       title="Toggle edge flow animation"
       aria-label="Toggle edge flow animation"
-      className={`absolute top-2.5 right-2.5 z-[5] inline-flex min-h-[44px] sm:min-h-0 sm:h-9 items-center px-2.5 font-mono text-[10px] uppercase tracking-[0.05em] border-[0.5px] border-mathua-border-strong cursor-pointer transition-colors ${
+      className={`inline-flex min-h-[44px] sm:min-h-0 sm:h-9 items-center px-2.5 font-mono text-[10px] uppercase tracking-[0.05em] border-[0.5px] border-mathua-border-strong cursor-pointer transition-colors ${
         enabled
           ? 'bg-mathua-blue text-white'
           : 'bg-mathua-surface-elevated text-mathua-muted hover:text-mathua-primary'
       }`}
     >
-      {/* An icon rather than the play glyph (U+23F5) this replaced, which sat at an
-          unpredictable baseline next to the word below. */}
-      <PlayIcon
+      <Play
         size={12}
         duration={1}
-        color="currentColor"
         className="inline-block align-[-1px]"
-        aria-hidden="true"
       />
       <span className="ml-1">Flow</span>
     </button>
+  )
+}
+
+function LegendToggle({
+  open,
+  onToggle,
+  onClose,
+  showExternalNote,
+}: {
+  open: boolean
+  onToggle: () => void
+  onClose: () => void
+  showExternalNote: boolean
+}) {
+  const boxRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    function handleOutside(e: PointerEvent) {
+      if (boxRef.current && !boxRef.current.contains(e.target as globalThis.Node)) onClose()
+    }
+    document.addEventListener('pointerdown', handleOutside, true)
+    return () => document.removeEventListener('pointerdown', handleOutside, true)
+  }, [open, onClose])
+
+  return (
+    <div ref={boxRef} className="relative">
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={open}
+        aria-label={open ? 'Hide mastery legend' : 'Show mastery legend'}
+        className={`inline-flex min-h-[44px] sm:min-h-0 sm:h-9 items-center px-2.5 font-mono text-[10px] uppercase tracking-[0.05em] border-[0.5px] border-mathua-border-strong cursor-pointer transition-colors ${
+          open
+            ? 'bg-mathua-blue text-white'
+            : 'bg-mathua-surface-elevated text-mathua-muted hover:text-mathua-primary'
+        }`}
+      >
+        Legend
+      </button>
+      {open && (
+        <div
+          role="region"
+          aria-label="Mastery status legend"
+          className="absolute right-0 top-full mt-1.5 w-[min(224px,calc(100vw-40px))] border-[0.5px] border-mathua-border-strong bg-mathua-surface-elevated p-3 font-mono z-[7]"
+        >
+          <div className="text-[9px] uppercase tracking-[0.08em] text-mathua-muted mb-2">
+            Status
+          </div>
+          <ul className="m-0 list-none p-0 space-y-1.5">
+            {STATUS_LEGEND_ORDER.map(status => (
+              <li key={status} className="flex items-center gap-2 text-[11px] text-mathua-secondary">
+                <span
+                  style={{
+                    width: 8,
+                    height: 8,
+                    borderRadius: '50%',
+                    flexShrink: 0,
+                    background: STATUS_COLORS[status],
+                  }}
+                  aria-hidden="true"
+                />
+                <span>{STATUS_LABELS[status]}</span>
+              </li>
+            ))}
+          </ul>
+          {showExternalNote && (
+            <div className="mt-2.5 pt-2 border-t-[0.5px] border-mathua-border flex items-center gap-2 text-[10px] text-mathua-muted">
+              <span
+                className="w-3.5 h-2.5 shrink-0"
+                style={{ border: '1px dashed var(--border-strong)' }}
+                aria-hidden="true"
+              />
+              <span>Neighboring domain</span>
+            </div>
+          )}
+        </div>
+      )}
+    </div>
   )
 }
 
@@ -740,12 +902,15 @@ const LIST_TOGGLE_LABEL = 'List'
 function ListToggleButton({
   open,
   onToggle,
+  buttonRef,
 }: {
   open: boolean
   onToggle: () => void
+  buttonRef?: React.RefObject<HTMLButtonElement | null>
 }) {
   return (
     <button
+      ref={buttonRef}
       type="button"
       onClick={onToggle}
       title="Browse concepts as a keyboard-accessible list"
@@ -762,21 +927,45 @@ function ListView({
   concepts,
   conceptStatuses,
   selectedId,
+  theme,
+  toggleRef,
   onSelect,
   onClose,
 }: {
   concepts: GraphConcept[]
   conceptStatuses?: Record<string, GraphStatus>
   selectedId: string | null
+  theme: 'dark' | 'light'
+  toggleRef?: React.RefObject<HTMLButtonElement | null>
   onSelect: (id: string) => void
   onClose: () => void
 }) {
   const [query, setQuery] = useState('')
+  const [expandedDomains, setExpandedDomains] = useState<Set<string>>(() => {
+    const selectedDomain = selectedId ? concepts.find(c => c.id === selectedId)?.domain : undefined
+    return selectedDomain ? new Set([selectedDomain]) : new Set()
+  })
   const inputRef = useRef<HTMLInputElement>(null)
+  const panelRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    inputRef.current?.focus()
+    // Only auto-focus on desktop; on phones auto-focus pops up the software
+    // keyboard immediately and hides the list before the learner can browse.
+    if (typeof window !== 'undefined' && window.innerWidth >= 640) {
+      inputRef.current?.focus()
+    }
   }, [])
+
+  useEffect(() => {
+    function handleOutside(e: PointerEvent) {
+      const target = e.target as globalThis.Node
+      if (panelRef.current?.contains(target)) return
+      if (toggleRef?.current?.contains(target)) return
+      onClose()
+    }
+    document.addEventListener('pointerdown', handleOutside, true)
+    return () => document.removeEventListener('pointerdown', handleOutside, true)
+  }, [onClose, toggleRef])
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -785,7 +974,8 @@ function ListView({
       c =>
         c.label.toLowerCase().includes(q) ||
         c.id.toLowerCase().includes(q) ||
-        c.domain.toLowerCase().includes(q)
+        c.domain.toLowerCase().includes(q) ||
+        domainLabel(c.domain).toLowerCase().includes(q)
     )
   }, [concepts, query])
 
@@ -802,121 +992,160 @@ function ListView({
     return order.map(d => ({ domain: d, items: byDomain.get(d)! }))
   }, [filtered])
 
+  const collapseByDefault = !query.trim() && groups.length > 3
+
+  function toggleDomain(domain: string) {
+    setExpandedDomains(prev => {
+      const next = new Set(prev)
+      if (next.has(domain)) next.delete(domain)
+      else next.add(domain)
+      return next
+    })
+  }
+
   return (
-    <div
-      role="dialog"
-      aria-label="Concept list"
-      className="absolute inset-x-2 bottom-2 top-[60px] sm:top-12 z-[6] flex flex-col overflow-hidden border-[0.5px] border-mathua-border bg-mathua-surface-elevated"
-    >
-      <div className="p-2">
-        <input
-          ref={inputRef}
-          value={query}
-          onChange={e => setQuery(e.target.value)}
-          onKeyDown={e => {
-            if (e.key === 'Escape') {
-              e.preventDefault()
-              onClose()
-            }
-          }}
-          placeholder="Filter concepts…"
-          aria-label="Filter concepts"
-          className="min-h-[44px] sm:min-h-0 sm:h-9 w-full border-[0.5px] border-mathua-border-strong bg-mathua-surface-elevated px-2.5 font-mono text-base sm:text-[11px] text-mathua-primary outline-none focus:border-mathua-blue"
-        />
-      </div>
-      <div style={{ flex: 1, overflowY: 'auto', padding: '0 8px 8px' }}>
-        {groups.map(g => (
-          <div key={g.domain}>
-            <div
-              style={{
-                margin: '8px 0 4px',
-                fontSize: 9,
-                textTransform: 'uppercase',
-                letterSpacing: '0.08em',
-                color: 'var(--text-muted)',
-                fontFamily: "var(--font-jetbrains-mono), 'JetBrains Mono', monospace",
-              }}
-            >
-              {g.domain.replace(/_/g, ' ')} · {g.items.length}
-            </div>
-            {g.items.map(c => {
-              const status = conceptStatuses?.[c.id]
-              return (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => {
-                    onSelect(c.id)
-                    onClose()
-                  }}
-                  aria-current={c.id === selectedId ? 'true' : undefined}
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 8,
-                    width: '100%',
-                    textAlign: 'left',
-                    padding: '5px 8px',
-                    fontSize: 11,
-                    fontFamily: 'inherit',
-                    color:
-                      c.id === selectedId
-                        ? 'var(--text-primary)'
-                        : 'var(--text-secondary)',
-                    background:
-                      c.id === selectedId
-                        ? 'var(--surface-elevated)'
-                        : 'transparent',
-                    border: 'none',
-                    borderBottom: '0.5px solid var(--border)',
-                    cursor: 'pointer',
-                  }}
-                >
-                  <span
-                    style={{
-                      width: 7,
-                      height: 7,
-                      borderRadius: '50%',
-                      flexShrink: 0,
-                      background:
-                        status != null ? STATUS_COLORS[status] : STATUS_COLORS.unseen,
-                    }}
-                    aria-hidden
-                  />
-                  <span
-                    style={{
-                      whiteSpace: 'nowrap',
-                      overflow: 'hidden',
-                      textOverflow: 'ellipsis',
-                      flex: 1,
-                    }}
-                  >
-                    {c.label}
-                  </span>
-                  {status && (
-                    <span style={{ color: 'var(--text-muted)', fontSize: 9 }}>
-                      {STATUS_LABELS[status]}
-                    </span>
-                  )}
-                </button>
-              )
-            })}
+    <>
+      <div
+        aria-hidden="true"
+        onClick={onClose}
+        className="fixed inset-0 z-40 bg-black/35 sm:hidden"
+      />
+      <div
+        ref={panelRef}
+        role="dialog"
+        aria-label="Concept list"
+        className="fixed inset-x-3 bottom-[calc(76px+env(safe-area-inset-bottom))] max-h-[54dvh] z-50 sm:absolute sm:inset-x-2 sm:bottom-2 sm:top-12 sm:max-h-none sm:z-[6] flex flex-col overflow-hidden border border-mathua-border-strong sm:border-[0.5px] sm:border-mathua-border bg-mathua-bg sm:bg-mathua-surface-elevated font-mono"
+      >
+        <div className="flex items-center justify-between gap-2 px-3 pt-3 pb-2 border-b-[0.5px] border-mathua-border sm:hidden">
+          <div className="flex items-baseline gap-2 min-w-0">
+            <span className="text-xs uppercase tracking-wider text-mathua-primary">Concepts</span>
+            <span className="text-[10px] uppercase tracking-wider text-mathua-muted">
+              {filtered.length.toLocaleString()}
+            </span>
           </div>
-        ))}
-        {groups.length === 0 && (
-          <div
-            style={{
-              padding: 12,
-              fontSize: 11,
-              color: 'var(--text-muted)',
-              fontFamily: "var(--font-jetbrains-mono), 'JetBrains Mono', monospace",
-            }}
+          <button
+            type="button"
+            onClick={onClose}
+            aria-label="Close list"
+            className="shrink-0 inline-flex min-h-[36px] items-center px-2 text-[10px] uppercase tracking-wider text-mathua-muted hover:text-mathua-primary cursor-pointer"
           >
-            No matching concepts
+            Close
+          </button>
+        </div>
+
+        <div className="p-2.5 sm:p-2 border-b-[0.5px] border-mathua-border">
+          <div className="relative flex items-center">
+            <input
+              ref={inputRef}
+              value={query}
+              onChange={e => setQuery(e.target.value)}
+              onKeyDown={e => {
+                if (e.key === 'Escape') {
+                  e.preventDefault()
+                  onClose()
+                }
+              }}
+              placeholder="Filter concepts…"
+              aria-label="Filter concepts"
+              className="min-h-[44px] sm:min-h-0 sm:h-9 w-full border-[0.5px] border-mathua-border-strong bg-mathua-surface-elevated pl-2.5 pr-10 font-mono text-base sm:text-[11px] text-mathua-primary outline-none focus:border-mathua-blue"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery('')}
+                aria-label="Clear filter"
+                className="absolute right-0.5 inline-flex h-10 w-10 sm:h-8 sm:w-8 items-center justify-center text-mathua-muted hover:text-mathua-primary cursor-pointer"
+              >
+                <Close size={14} isAnimated={false} />
+              </button>
+            )}
           </div>
-        )}
+        </div>
+
+        <div className="flex-1 min-h-0 overflow-y-auto overflow-x-hidden overscroll-contain px-2.5 pb-3 sm:px-2 sm:pb-2">
+          {groups.map(g => {
+            const isOpen = !collapseByDefault || expandedDomains.has(g.domain)
+            return (
+              <div key={g.domain} className="min-w-0">
+                {collapseByDefault ? (
+                  <button
+                    type="button"
+                    onClick={() => toggleDomain(g.domain)}
+                    aria-expanded={isOpen}
+                    className="flex w-full items-center gap-2.5 py-2.5 min-h-[44px] sm:min-h-0 sm:py-2 px-1 text-left font-mono text-[11px] sm:text-[10px] uppercase tracking-[0.06em] text-mathua-secondary border-none border-b-[0.5px] border-mathua-border bg-transparent hover:text-mathua-primary cursor-pointer"
+                  >
+                    <span
+                      className="w-[3px] h-3.5 shrink-0"
+                      style={{ background: domainColor(g.domain, theme) }}
+                      aria-hidden="true"
+                    />
+                    <span className="flex-1 min-w-0 truncate">{domainLabel(g.domain)}</span>
+                    <span className="shrink-0 text-mathua-muted">{g.items.length}</span>
+                    <span className="shrink-0 w-4 text-center text-mathua-muted">{isOpen ? '−' : '+'}</span>
+                  </button>
+                ) : (
+                  <div className="flex items-center gap-1.5 mt-2.5 mb-1 px-1 text-[10px] sm:text-[9px] uppercase tracking-[0.08em] text-mathua-muted">
+                    <span
+                      className="w-[3px] h-3 shrink-0"
+                      style={{ background: domainColor(g.domain, theme) }}
+                      aria-hidden="true"
+                    />
+                    <span className="truncate">{domainLabel(g.domain)} · {g.items.length}</span>
+                  </div>
+                )}
+                {isOpen && g.items.map(c => {
+                  const status = conceptStatuses?.[c.id]
+                  const isCurrent = c.id === selectedId
+                  return (
+                    <button
+                      key={c.id}
+                      type="button"
+                      onClick={() => {
+                        onSelect(c.id)
+                        onClose()
+                      }}
+                      aria-current={isCurrent ? 'true' : undefined}
+                      className={`flex w-full items-start sm:items-center gap-2.5 text-left px-2 py-2.5 min-h-[44px] sm:min-h-[34px] sm:py-1.5 border-none border-b-[0.5px] border-mathua-border cursor-pointer transition-colors ${
+                        isCurrent
+                          ? 'bg-mathua-surface-elevated text-mathua-primary'
+                          : 'bg-transparent text-mathua-secondary hover:bg-mathua-code hover:text-mathua-primary'
+                      }`}
+                    >
+                      <span
+                        className="mt-1.5 sm:mt-0 shrink-0"
+                        style={{
+                          width: 7,
+                          height: 7,
+                          borderRadius: '50%',
+                          background:
+                            status != null ? STATUS_COLORS[status] : STATUS_COLORS.unseen,
+                        }}
+                        aria-hidden="true"
+                      />
+                      <span className="flex flex-1 min-w-0 flex-col sm:flex-row sm:items-center sm:justify-between gap-0.5 sm:gap-2">
+                        <span className="text-xs sm:text-[11px] leading-snug break-words sm:truncate text-mathua-primary">
+                          {c.label}
+                        </span>
+                        {status && (
+                          <span className="shrink-0 text-[10px] sm:text-[9px] uppercase tracking-wider text-mathua-muted">
+                            {STATUS_LABELS[status]}
+                          </span>
+                        )}
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            )
+          })}
+          {groups.length === 0 && (
+            <div className="px-2 py-4 text-xs sm:text-[11px] text-mathua-muted">
+              No matching concepts
+            </div>
+          )}
+        </div>
       </div>
-    </div>
+    </>
   )
 }
 
@@ -942,14 +1171,19 @@ function GraphInner({
   onClearGoal,
   onFocus,
   onClearFocus,
+  onSelectDomain,
+  hideSearch = false,
 }: ConceptGraphFlowProps) {
   const [isMobile, setIsMobile] = useState(false)
   const [internalSelected, setInternalSelected] = useState<string | null>(selectedId ?? null)
   const [ambientOn, setAmbientOn] = useState(false)
   const [listOpen, setListOpen] = useState(false)
+  const [legendOpen, setLegendOpen] = useState(false)
   const [inView, setInView] = useState(true)
   const [tabVisible, setTabVisible] = useState(true)
   const wrapperRef = useRef<HTMLDivElement>(null)
+  const inspectorRef = useRef<HTMLElement>(null)
+  const listToggleRef = useRef<HTMLButtonElement>(null)
   const hoverRef = useRef(false)
   const { setCenter, zoomIn, zoomOut, fitView, getViewport, setViewport } = useReactFlow()
 
@@ -999,6 +1233,13 @@ function GraphInner({
     listOpenRef.current = listOpen
   }, [listOpen])
 
+  const legendOpenRef = useRef(legendOpen)
+  useEffect(() => {
+    legendOpenRef.current = legendOpen
+  }, [legendOpen])
+
+  const fitOptionsRef = useRef(FIT_VIEW_OPTIONS)
+
   // Keyboard viewport controls. Active while focus is inside the graph or the
   // pointer hovers it, and never while typing in an input.
   useEffect(() => {
@@ -1033,7 +1274,7 @@ function GraphInner({
           break
         case '0':
           e.preventDefault()
-          fitView({ ...(compact ? COMPACT_FIT_VIEW_OPTIONS : FIT_VIEW_OPTIONS), duration: 300 })
+          fitView({ ...fitOptionsRef.current, duration: 300 })
           break
         case 'ArrowLeft':
         case 'ArrowRight':
@@ -1054,6 +1295,8 @@ function GraphInner({
           e.preventDefault()
           if (listOpenRef.current) {
             setListOpen(false)
+          } else if (legendOpenRef.current) {
+            setLegendOpen(false)
           } else {
             select(null)
           }
@@ -1147,6 +1390,8 @@ function GraphInner({
   // precomputed coordinates; the All view now renders the domain overview
   // rather than this component.
   const subsetLayout = Boolean(compact || focusDomain || focusId || (goalIds && trimToGoal))
+  const isLargeFullMap = !subsetLayout && concepts.length > 200
+  const effectiveAmbientActive = ambientActive && !isLargeFullMap
 
   // Mounted set: a goal mounts only its prerequisite cone, a concept focus mounts
   // its prerequisite cone plus its direct unlocks, and a domain focus mounts that
@@ -1234,31 +1479,41 @@ function GraphInner({
         neighborhood.upstream.has(c.id) ||
         neighborhood.downstream.has(c.id)
       const position = layout.get(c.id) ?? { x: 0, y: 0 }
+      const external = Boolean(focusDomain && c.domain !== focusDomain)
       const data: ConceptNodeData = {
         label: c.label,
         domain: c.domain,
+        theme,
         status: conceptStatuses?.[c.id] ?? 'unseen',
         progress: conceptProgress?.[c.id],
         onPath: onPathSet?.has(c.id) ?? false,
         context: contextSet?.has(c.id) ?? false,
+        external,
         dimmed: dimUnrelated ? !inNeighborhood : false,
         selected: c.id === effectiveSelected,
         isGoal: c.id === goalId,
         isFocus: c.id === focusId,
         onSelect: select,
       }
-      const key = `${position.x},${position.y}|${data.status}|${data.progress ?? ''}|${data.onPath ? 1 : 0}|${data.context ? 1 : 0}|${data.dimmed ? 1 : 0}|${data.selected ? 1 : 0}|${data.isGoal ? 1 : 0}|${data.isFocus ? 1 : 0}`
+      const key = `${position.x},${position.y}|${theme}|${data.status}|${data.progress ?? ''}|${data.onPath ? 1 : 0}|${data.context ? 1 : 0}|${data.external ? 1 : 0}|${data.dimmed ? 1 : 0}|${data.selected ? 1 : 0}|${data.isGoal ? 1 : 0}|${data.isFocus ? 1 : 0}`
       const prev = cache.get(c.id)
       const node: ConceptFlowNode =
         prev && prev.key === key
           ? prev.node
-          : { id: c.id, type: 'concept' as const, position, data }
+          : {
+              id: c.id,
+              type: 'concept' as const,
+              position,
+              initialWidth: 180,
+              initialHeight: 40,
+              data,
+            }
       out.push(node)
       next.set(c.id, { key, node })
     }
     prevNodesRef.current = next
     return out
-  }, [concepts, conceptStatuses, conceptProgress, mountedIds, onPathSet, contextSet, dimUnrelated, neighborhood, effectiveSelected, layout, unitHeaders, select, goalId, focusId])
+  }, [concepts, conceptStatuses, conceptProgress, mountedIds, onPathSet, contextSet, dimUnrelated, neighborhood, effectiveSelected, layout, unitHeaders, select, goalId, focusId, focusDomain, theme])
 
   const knownIds = useMemo(() => new Set(concepts.map(c => c.id)), [concepts])
 
@@ -1300,7 +1555,7 @@ function GraphInner({
       const highlighted = !!effectiveSelected && (source === effectiveSelected || target === effectiveSelected)
       const variant: FlowEdgeData['variant'] = highlighted
         ? 'flow'
-        : ambientActive
+        : effectiveAmbientActive
           ? 'ambient'
           : 'plain'
       const id = `${source}->${target}`
@@ -1323,23 +1578,32 @@ function GraphInner({
     }
     prevEdgesRef.current = next
     return out
-  }, [allEdgesList, mountedIds, effectiveSelected, ambientActive])
+  }, [allEdgesList, mountedIds, effectiveSelected, effectiveAmbientActive])
 
-  const activeFitViewOptions = compact ? COMPACT_FIT_VIEW_OPTIONS : FIT_VIEW_OPTIONS
+  const activeFitViewOptions = compact
+    ? COMPACT_FIT_VIEW_OPTIONS
+    : isLargeFullMap
+      ? FULL_FIT_VIEW_OPTIONS
+      : FIT_VIEW_OPTIONS
 
-  // In compact mode (Course Mapper overview), keep the whole course framed on
-  // first paint and whenever the mounted concept set changes; only pan to a
-  // single node when the learner actively picks a different concept.
-  const prevSelectedRef = useRef<string | null | undefined>(effectiveSelected)
   useEffect(() => {
-    const prevSelected = prevSelectedRef.current
-    prevSelectedRef.current = effectiveSelected
-    if (!effectiveSelected || isMobile) return
-    if (compact && prevSelected === effectiveSelected) return
-    const pos = layout.get(effectiveSelected)
-    if (!pos) return
-    setCenter(pos.x + 90, pos.y + 20, { zoom: 0.85, duration: 500 })
-  }, [effectiveSelected, layout, setCenter, isMobile, compact])
+    fitOptionsRef.current = activeFitViewOptions
+  }, [activeFitViewOptions])
+
+  // Dismiss the floating mobile concept sheet when tapping anywhere outside it
+  // (except when tapping another graph node or the zoom controls).
+  useEffect(() => {
+    if (!isMobile || compact || !effectiveSelected) return
+    function handleOutside(e: PointerEvent) {
+      const target = e.target as Element | null
+      if (!target) return
+      if (inspectorRef.current?.contains(target)) return
+      if (target.closest('.react-flow__node') || target.closest('.react-flow__controls')) return
+      select(null)
+    }
+    document.addEventListener('pointerdown', handleOutside, true)
+    return () => document.removeEventListener('pointerdown', handleOutside, true)
+  }, [isMobile, compact, effectiveSelected, select])
 
   const handlePaneClick = useCallback(() => {
     select(null)
@@ -1363,18 +1627,137 @@ function GraphInner({
     [flowNodes, unitHeaders]
   )
 
-  // Re-fit when the mounted set changes (domain focus, course switch,
-  // prerequisite toggle or async graph arrival after URL import).
-  const firstFocusRef = useRef(true)
+  // Single unified camera framing effect so selection-panning and subset-fitting
+  // never race and cancel each other out.
+  //
+  // Rules:
+  // 1. When the mounted graph changes (All, domain, goal path, focus cone,
+  //    compact course): frame the whole mounted graph if it fits at readable
+  //    zoom, or frame the beginning (leftmost prerequisite rank) of a wide
+  //    focused/domain/goal subgraph so the learner starts from the beginning
+  //    and follows edges forward. On the full 4,035-concept map (All), fit
+  //    everything into view.
+  // 2. When only the selected concept changes within the same mounted graph:
+  //    smoothly pan to that concept (offset slightly upward on mobile so it
+  //    stays visible above the bottom sheet).
+  const prevMountedRef = useRef<{
+    layoutSignature: string
+    focusDomain: string | null
+    goalId: string | null
+    focusId: string | null
+    trimToGoal: boolean
+  } | null>(null)
+  const prevSelectedRef = useRef<string | null | undefined>(effectiveSelected)
+
   useEffect(() => {
     if (!layoutSignature) return
-    if (firstFocusRef.current) {
-      firstFocusRef.current = false
-      if (!compact) return
+    const prevMounted = prevMountedRef.current
+    const isFirstMount = prevMounted === null
+    const mountedChanged =
+      isFirstMount ||
+      prevMounted.layoutSignature !== layoutSignature ||
+      prevMounted.focusDomain !== focusDomain ||
+      prevMounted.goalId !== goalId ||
+      prevMounted.focusId !== focusId ||
+      prevMounted.trimToGoal !== trimToGoal
+    prevMountedRef.current = { layoutSignature, focusDomain, goalId, focusId, trimToGoal }
+
+    const prevSelected = prevSelectedRef.current
+    prevSelectedRef.current = effectiveSelected
+
+    if (mountedChanged) {
+      if (isFirstMount) {
+        // Deep link (?concept=) on initial load without a subset: pan to it.
+        if (effectiveSelected && !compact && !focusDomain && !focusId && !(goalId && trimToGoal)) {
+          const pos = layout.get(effectiveSelected)
+          if (pos) {
+            setCenter(pos.x + 90, pos.y + (isMobile ? 90 : 20), {
+              zoom: isMobile ? 0.72 : 0.85,
+              duration: 360,
+            })
+            return
+          }
+        }
+        if (!compact && !isLargeFullMap && !focusId && !focusDomain && !(goalId && trimToGoal)) {
+          return
+        }
+      }
+
+      const raf = requestAnimationFrame(() => {
+        if (isLargeFullMap || compact) {
+          fitView({ ...activeFitViewOptions, duration: isFirstMount ? 0 : 220 })
+          return
+        }
+
+        // For a focused concept cone, goal path or domain subset: check whether
+        // the entire subset fits cleanly at readable zoom (>= 0.42). If not,
+        // start at the beginning (leftmost prerequisite column) at readable
+        // zoom instead of landing in the random middle of a wide DAG.
+        const wrapper = wrapperRef.current
+        const vw = wrapper?.clientWidth ?? 0
+        const vh = wrapper?.clientHeight ?? 0
+        if (vw > 0 && vh > 0 && layout.size > 0) {
+          let minX = Infinity
+          let maxX = -Infinity
+          let minY = Infinity
+          let maxY = -Infinity
+          for (const pt of layout.values()) {
+            if (pt.x < minX) minX = pt.x
+            if (pt.x + 180 > maxX) maxX = pt.x + 180
+            if (pt.y < minY) minY = pt.y
+            if (pt.y + 40 > maxY) maxY = pt.y + 40
+          }
+          const spanW = Math.max(1, maxX - minX)
+          const spanH = Math.max(1, maxY - minY)
+          const naturalZoom = Math.min((vw * 0.86) / spanW, (vh * 0.86) / spanH)
+          if (naturalZoom < 0.42) {
+            // Find the leftmost column (beginning of the prerequisite chain).
+            const leftYs: number[] = []
+            for (const pt of layout.values()) {
+              if (pt.x <= minX + 20) leftYs.push(pt.y)
+            }
+            leftYs.sort((a, b) => a - b)
+            const midLeftY = leftYs[Math.floor(leftYs.length / 2)] ?? minY
+            const zoom = isMobile ? 0.68 : 0.78
+            // Place the leftmost column cleanly near the left edge of the viewport.
+            const centerX = minX + (vw / zoom) * 0.36
+            const centerY = midLeftY + 20
+            setCenter(centerX, centerY, { zoom, duration: isFirstMount ? 0 : 280 })
+            return
+          }
+        }
+
+        fitView({ ...activeFitViewOptions, duration: isFirstMount ? 0 : 250 })
+      })
+      return () => cancelAnimationFrame(raf)
     }
-    const raf = requestAnimationFrame(() => fitView({ ...activeFitViewOptions, duration: 250 }))
-    return () => cancelAnimationFrame(raf)
-  }, [focusDomain, goalId, focusId, trimToGoal, layoutSignature, fitView, compact, activeFitViewOptions])
+
+    // Same mounted graph; only the selection changed -> center on selected node.
+    if (!effectiveSelected || effectiveSelected === prevSelected) return
+    const pos = layout.get(effectiveSelected)
+    if (!pos) return
+    if (isMobile) {
+      if (!compact) {
+        setCenter(pos.x + 90, pos.y + 90, { zoom: 0.72, duration: 360 })
+      }
+      return
+    }
+    setCenter(pos.x + 90, pos.y + 20, { zoom: 0.85, duration: 420 })
+  }, [
+    layoutSignature,
+    focusDomain,
+    goalId,
+    focusId,
+    trimToGoal,
+    effectiveSelected,
+    layout,
+    setCenter,
+    fitView,
+    compact,
+    activeFitViewOptions,
+    isLargeFullMap,
+    isMobile,
+  ])
 
   const toggleAmbient = useCallback(() => {
     setAmbientOn(prev => {
@@ -1407,104 +1790,397 @@ function GraphInner({
     if (!selected) return []
     return selected.prerequisites
       .filter(p => conceptById.has(p))
-      .map(p => ({ id: p, label: conceptById.get(p)!.label }))
+      .map(p => {
+        const c = conceptById.get(p)!
+        return { id: p, label: c.label, domain: c.domain }
+      })
   }, [selected, conceptById])
 
   const unlocksList = useMemo(() => {
     if (!selected) return []
-    return (dependentsMap.get(selected.id) ?? []).map(d => ({
-      id: d,
-      label: conceptById.get(d)?.label ?? d,
-    }))
+    return (dependentsMap.get(selected.id) ?? []).map(d => {
+      const c = conceptById.get(d)
+      return {
+        id: d,
+        label: c?.label ?? d,
+        domain: c?.domain ?? selected.domain,
+      }
+    })
   }, [selected, dependentsMap, conceptById])
+
+  const canvasHeight = isMobile
+    ? 'clamp(360px, calc(100dvh - 300px), 560px)'
+    : compact
+      ? 'clamp(440px, calc(100dvh - 360px), 1000px)'
+      : 'clamp(520px, calc(100dvh - 180px), 1060px)'
 
   if (concepts.length === 0) {
     return (
       <div
         className="flex items-center justify-center border-[0.5px] border-mathua-border bg-mathua-graph-surface text-mathua-muted font-mono text-sm w-full max-w-full"
-        style={{
-          height: isMobile ? 'clamp(320px,60dvh,520px)' : 'clamp(480px, calc(100dvh - 360px), 1400px)',
-        }}
+        style={{ height: canvasHeight }}
       >
         No concepts to display
       </div>
     )
   }
 
+  const selectedProgressPct =
+    selected && typeof conceptProgress?.[selected.id] === 'number'
+      ? Math.round(conceptProgress[selected.id] * 100)
+      : null
+
+  const dockInspector = !compact && Boolean(selected)
+
+  const inspectorPanel = selected ? (
+    <aside
+      ref={inspectorRef}
+      aria-label="Selected concept details"
+      className={
+        dockInspector
+          ? 'fixed inset-x-3 bottom-[calc(76px+env(safe-area-inset-bottom))] z-30 max-h-[46dvh] overflow-y-auto p-3.5 border border-mathua-border-strong bg-mathua-bg font-mono min-w-0 flex flex-col gap-3 lg:static lg:inset-auto lg:z-auto lg:bg-mathua-surface lg:border-[0.5px] lg:border-mathua-border lg:w-[320px] lg:shrink-0 lg:max-h-none'
+          : 'mt-2.5 p-3 sm:p-3.5 border-[0.5px] border-mathua-border bg-mathua-surface font-mono w-full max-w-full min-w-0 overflow-hidden'
+      }
+      style={dockInspector && !isMobile ? { maxHeight: canvasHeight } : undefined}
+    >
+      <div className="flex items-start justify-between gap-2 min-w-0">
+        <div className="min-w-0 flex-1">
+          <div className="text-[14px] font-semibold text-mathua-primary break-words leading-snug">
+            {selected.label}
+          </div>
+          <div className="mt-1.5 flex flex-wrap items-center gap-2">
+            <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.05em] px-2 py-0.5 border-[0.5px] border-mathua-border bg-mathua-surface-elevated text-mathua-secondary max-w-full">
+              <span
+                className="w-2 h-2 shrink-0"
+                style={{ background: domainColor(selected.domain, theme) }}
+                aria-hidden="true"
+              />
+              <span className="truncate">{domainLabel(selected.domain)}</span>
+            </span>
+            {selectedStatus && (
+              <span className="text-[11px] shrink-0" style={{ color: STATUS_COLORS[selectedStatus] }}>
+                ● {STATUS_LABELS[selectedStatus]}
+              </span>
+            )}
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => select(null)}
+          aria-label="Close concept details"
+          className="shrink-0 inline-flex h-11 w-11 sm:h-8 sm:w-8 items-center justify-center text-mathua-muted hover:text-mathua-primary border-[0.5px] border-transparent hover:border-mathua-border transition-colors cursor-pointer"
+        >
+          <Close size={15} />
+        </button>
+      </div>
+
+      {selectedProgressPct !== null && (
+        <div>
+          <div className="flex items-center justify-between text-[10px] text-mathua-muted mb-1">
+            <span>{selectedStatus === 'decaying' ? 'Due for review' : 'Mastery progress'}</span>
+            <span>{selectedProgressPct}%</span>
+          </div>
+          <div className="h-1.5 w-full bg-mathua-border" aria-hidden="true">
+            <div
+              className="h-full transition-all"
+              style={{
+                width: `${selectedProgressPct}%`,
+                background: selectedStatus ? STATUS_COLORS[selectedStatus] : 'var(--accent-blue)',
+              }}
+            />
+          </div>
+        </div>
+      )}
+
+      <div className="flex flex-wrap items-center gap-2">
+        {onLearn ? (
+          <button
+            type="button"
+            onClick={() => onLearn(selected.id)}
+            className="text-[12px] font-mono text-mathua-blue bg-transparent border border-mathua-blue rounded-none px-3 py-2 min-h-[44px] sm:min-h-[36px] flex-1 inline-flex items-center justify-center hover:bg-mathua-blue-faint transition-colors cursor-pointer"
+          >
+            {selectedLearned ? 'Review here →' : 'Learn here →'}
+          </button>
+        ) : (
+          <a
+            href={selectedLearned ? '/review' : `/learn?concept=${encodeURIComponent(selected.id)}`}
+            className="text-[12px] font-mono text-mathua-blue bg-transparent border border-mathua-blue rounded-none px-3 py-2 min-h-[44px] sm:min-h-[36px] flex-1 inline-flex items-center justify-center hover:bg-mathua-blue-faint transition-colors no-underline"
+          >
+            {selectedLearned ? 'Check this →' : 'Learn this →'}
+          </a>
+        )}
+      </div>
+
+      {onSelectDomain && focusDomain !== selected.domain && (
+        <button
+          type="button"
+          onClick={() => {
+            onSelectDomain(selected.domain)
+            if (isMobile) select(null)
+          }}
+          className="w-full text-left text-[11px] font-mono text-mathua-secondary bg-mathua-surface-elevated border-[0.5px] border-mathua-border px-2.5 py-2 min-h-[44px] sm:min-h-[36px] hover:border-mathua-blue hover:text-mathua-blue transition-colors cursor-pointer"
+        >
+          Open {domainLabel(selected.domain)} map →
+        </button>
+      )}
+
+      {(onSetGoal || onFocus) && (
+        <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
+          {onSetGoal && (
+            goalId === selected.id ? (
+              <button
+                type="button"
+                onClick={() => {
+                  onClearGoal?.()
+                  if (isMobile) select(null)
+                }}
+                className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-2 min-h-[44px] sm:min-h-[36px] hover:text-mathua-red hover:border-mathua-red transition-colors cursor-pointer"
+              >
+                Goal set · Clear goal
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  onSetGoal(selected.id)
+                  if (isMobile) select(null)
+                }}
+                className="text-[11px] font-mono text-mathua-blue bg-transparent border-[0.5px] border-mathua-blue rounded-none px-2.5 py-2 min-h-[44px] sm:min-h-[36px] hover:bg-mathua-blue-faint transition-colors cursor-pointer"
+              >
+                Set as goal
+              </button>
+            )
+          )}
+          {onFocus && (
+            focusId === selected.id ? (
+              <button
+                type="button"
+                onClick={() => {
+                  onClearFocus?.()
+                  if (isMobile) select(null)
+                }}
+                className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-2 min-h-[44px] sm:min-h-[36px] hover:text-mathua-primary transition-colors cursor-pointer"
+              >
+                Exit focus
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={() => {
+                  onFocus(selected.id)
+                  if (isMobile) select(null)
+                }}
+                className="text-[11px] font-mono text-mathua-secondary bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-2 min-h-[44px] sm:min-h-[36px] hover:text-mathua-blue hover:border-mathua-blue transition-colors cursor-pointer"
+              >
+                Focus on this concept
+              </button>
+            )
+          )}
+        </div>
+      )}
+
+      {(prereqList.length > 0 || unlocksList.length > 0) && (
+        <div className={dockInspector ? 'flex flex-col gap-3 min-w-0' : 'flex gap-4 sm:gap-6 flex-wrap min-w-0'}>
+          {prereqList.length > 0 && (
+            <div className="min-w-0">
+              <div className="text-mathua-muted text-[10px] uppercase tracking-wider mb-1.5">
+                requires · {prereqList.length}
+              </div>
+              <div className="flex gap-1.5 flex-wrap">
+                {prereqList.map(p => {
+                  const pStatus = conceptStatuses?.[p.id] ?? 'unseen'
+                  const crossDomain = p.domain !== selected.domain
+                  return (
+                    <button
+                      key={p.id}
+                      type="button"
+                      onClick={() => select(p.id)}
+                      className="inline-flex items-center gap-1.5 text-left text-[11px] font-mono text-mathua-secondary bg-mathua-surface-elevated border-[0.5px] border-mathua-border px-2.5 py-1.5 min-h-[34px] max-w-full cursor-pointer hover:border-mathua-blue hover:text-mathua-blue transition-colors"
+                    >
+                      <span
+                        className="w-[3px] h-3 shrink-0"
+                        style={{ background: domainColor(p.domain, theme) }}
+                        aria-hidden="true"
+                      />
+                      <span
+                        style={{
+                          width: 6,
+                          height: 6,
+                          borderRadius: '50%',
+                          flexShrink: 0,
+                          background: STATUS_COLORS[pStatus],
+                        }}
+                        aria-hidden="true"
+                      />
+                      <span className="truncate">{p.label}</span>
+                      {crossDomain && (
+                        <span className="shrink-0 text-[9px] uppercase text-mathua-muted">
+                          {domainLabel(p.domain)}
+                        </span>
+                      )}
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
+          )}
+          {unlocksList.length > 0 && (
+            <div className="min-w-0">
+              <div className="text-mathua-muted text-[10px] uppercase tracking-wider mb-1.5">
+                unlocks · {unlocksList.length}
+              </div>
+              <div className="flex gap-1.5 flex-wrap">
+                {unlocksList.map(u => {
+                  const uStatus = conceptStatuses?.[u.id] ?? 'unseen'
+                  const crossDomain = u.domain !== selected.domain
+                  return (
+                    <button
+                      key={u.id}
+                      type="button"
+                      onClick={() => select(u.id)}
+                      className="inline-flex items-center gap-1.5 text-left text-[11px] font-mono text-mathua-secondary bg-mathua-surface-elevated border-[0.5px] border-mathua-border px-2.5 py-1.5 min-h-[34px] max-w-full cursor-pointer hover:border-mathua-blue hover:text-mathua-blue transition-colors"
+                    >
+                      <span
+                        className="w-[3px] h-3 shrink-0"
+                        style={{ background: domainColor(u.domain, theme) }}
+                        aria-hidden="true"
+                      />
+                      <span
+                        style={{
+                          width: 6,
+                          height: 6,
+                          borderRadius: '50%',
+                          flexShrink: 0,
+                          background: STATUS_COLORS[uStatus],
+                        }}
+                        aria-hidden="true"
+                      />
+                      <span className="truncate">{u.label}</span>
+                      {crossDomain && (
+                        <span className="shrink-0 text-[9px] uppercase text-mathua-muted">
+                          {domainLabel(u.domain)}
+                        </span>
+                      )}
+                    </button>
+                  )
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+      )}
+    </aside>
+  ) : null
+
   return (
     <div className="w-full max-w-full min-w-0 overflow-hidden">
-      <div
-        ref={wrapperRef}
-        data-testid="graph-wrapper"
-        className={`${!ambientActive && ambientOn && !isMobile ? 'graph-flow-paused' : ''} relative w-full max-w-full min-w-0 overflow-hidden border-[0.5px] border-mathua-border bg-mathua-graph-surface`.trim()}
-        onMouseEnter={() => {
-          hoverRef.current = true
-        }}
-        onMouseLeave={() => {
-          hoverRef.current = false
-        }}
-        aria-keyshortcuts="plus minus 0 ArrowLeft ArrowRight ArrowUp ArrowDown Escape"
-        style={{
-          height: isMobile ? 'clamp(320px,60dvh,520px)' : 'clamp(480px, calc(100dvh - 360px), 1400px)',
-          paddingBottom: 'env(safe-area-inset-bottom)',
-        }}
-      >
-        <style>{`.react-flow__controls-button{width:44px!important;height:44px!important;min-height:44px!important;min-width:44px!important} .react-flow__minimap{width:80px!important;height:50px!important} @media(min-width:640px){.react-flow__controls-button{width:28px!important;height:28px!important;min-height:28px!important;min-width:28px!important} .react-flow__minimap{width:160px!important;height:100px!important}}`}</style>
-        {/* MIT-licensed library; hiding the attribution badge is permitted.
-            The LICENSE copyright notice remains in node_modules untouched. */}
-        <ReactFlow
-          nodes={flowNodes}
-          edges={flowEdges}
-          nodeTypes={nodeTypes}
-          edgeTypes={edgeTypes}
-          onNodeClick={handleNodeClick}
-          onPaneClick={handlePaneClick}
-          onSelectionChange={handleRFSelectionChange}
-          defaultEdgeOptions={DEFAULT_EDGE_OPTIONS}
-          fitView
-          fitViewOptions={activeFitViewOptions}
-          minZoom={0.03}
-          maxZoom={2.5}
-          onlyRenderVisibleElements
-          nodesDraggable={false}
-          nodesConnectable={false}
-          elementsSelectable
-          proOptions={{ hideAttribution: true }}
+      <div className={dockInspector ? 'flex flex-col lg:flex-row lg:items-stretch gap-2.5 min-w-0' : 'min-w-0'}>
+        <div
+          ref={wrapperRef}
+          data-testid="graph-wrapper"
+          className={`${!ambientActive && ambientOn && !isMobile ? 'graph-flow-paused' : ''} relative flex-1 w-full max-w-full min-w-0 overflow-hidden border-[0.5px] border-mathua-border bg-mathua-graph-surface`.trim()}
+          onMouseEnter={() => {
+            hoverRef.current = true
+          }}
+          onMouseLeave={() => {
+            hoverRef.current = false
+          }}
+          aria-keyshortcuts="plus minus 0 ArrowLeft ArrowRight ArrowUp ArrowDown Escape"
+          style={{
+            height: canvasHeight,
+            paddingBottom: 'env(safe-area-inset-bottom)',
+          }}
         >
-          <Background
-            variant={BackgroundVariant.Dots}
-            gap={24}
-            size={1}
-            color={theme === 'dark' ? '#2a2a30' : '#d4d4d8'}
+          <style>{`.react-flow__controls-button{width:44px!important;height:44px!important;min-height:44px!important;min-width:44px!important} .react-flow__minimap{width:80px!important;height:50px!important} @media(min-width:640px){.react-flow__controls-button{width:28px!important;height:28px!important;min-height:28px!important;min-width:28px!important} .react-flow__minimap{width:160px!important;height:100px!important}}`}</style>
+          {/* MIT-licensed library; hiding the attribution badge is permitted.
+              The LICENSE copyright notice remains in node_modules untouched. */}
+          <ReactFlow
+            nodes={flowNodes}
+            edges={flowEdges}
+            nodeTypes={nodeTypes}
+            edgeTypes={edgeTypes}
+            onNodeClick={handleNodeClick}
+            onPaneClick={handlePaneClick}
+            onSelectionChange={handleRFSelectionChange}
+            defaultEdgeOptions={DEFAULT_EDGE_OPTIONS}
+            fitView
+            fitViewOptions={activeFitViewOptions}
+            minZoom={0.02}
+            maxZoom={2.5}
+            onlyRenderVisibleElements
+            nodesDraggable={false}
+            nodesConnectable={false}
+            elementsSelectable
+            proOptions={{ hideAttribution: true }}
+          >
+            <Background
+              variant={BackgroundVariant.Dots}
+              gap={24}
+              size={1}
+              color={theme === 'dark' ? '#2a2a30' : '#d4d4d8'}
+            />
+            <Controls
+              showInteractive={false}
+              style={CONTROLS_STYLE}
+              fitViewOptions={activeFitViewOptions}
+            />
+            <MiniMap
+              pannable
+              zoomable
+              maskColor={theme === 'dark' ? 'rgba(0,0,0,0.6)' : 'rgba(255,255,255,0.6)'}
+              style={MINIMAP_STYLE}
+              nodeColor={minimapNodeColor}
+            />
+          </ReactFlow>
+          {!hideSearch && <SearchOverlay concepts={browseConcepts} theme={theme} onSelect={select} />}
+          <ListToggleButton
+            buttonRef={listToggleRef}
+            open={listOpen}
+            onToggle={() => {
+              setListOpen(o => {
+                if (!o) setLegendOpen(false)
+                return !o
+              })
+            }}
           />
-          <Controls showInteractive={false} style={CONTROLS_STYLE} fitViewOptions={activeFitViewOptions} />
-          <MiniMap
-            pannable
-            zoomable
-            maskColor={theme === 'dark' ? 'rgba(0,0,0,0.6)' : 'rgba(255,255,255,0.6)'}
-            style={MINIMAP_STYLE}
-            nodeColor={minimapNodeColor}
-          />
-        </ReactFlow>
-        <SearchOverlay concepts={browseConcepts} onSelect={select} />
-        <ListToggleButton open={listOpen} onToggle={() => setListOpen(o => !o)} />
-        {listOpen && (
-          <ListView
-            concepts={browseConcepts}
-            conceptStatuses={conceptStatuses}
-            selectedId={effectiveSelected}
-            onSelect={select}
-            onClose={() => setListOpen(false)}
-          />
-        )}
-        {!isMobile && <AmbientToggle enabled={ambientOn} onToggle={toggleAmbient} />}
+          {listOpen && (
+            <ListView
+              concepts={browseConcepts}
+              conceptStatuses={conceptStatuses}
+              selectedId={effectiveSelected}
+              theme={theme}
+              toggleRef={listToggleRef}
+              onSelect={select}
+              onClose={() => setListOpen(false)}
+            />
+          )}
+          <div className="absolute top-2.5 right-2.5 z-[6] flex items-center gap-1.5">
+            <LegendToggle
+              open={legendOpen}
+              onToggle={() => {
+                setLegendOpen(o => {
+                  if (!o) setListOpen(false)
+                  return !o
+                })
+              }}
+              onClose={() => setLegendOpen(false)}
+              showExternalNote={Boolean(focusDomain)}
+            />
+            {!isMobile && !isLargeFullMap && <AmbientToggle enabled={ambientOn} onToggle={toggleAmbient} />}
+          </div>
+        </div>
+
+        {dockInspector && inspectorPanel}
       </div>
 
       {!isMobile && (
         <div
           style={{
             marginTop: 4,
-            textAlign: 'right',
+            display: 'flex',
+            justifyContent: 'space-between',
+            alignItems: 'center',
+            gap: 12,
             fontSize: 10,
             letterSpacing: '0.05em',
             color: 'var(--text-muted)',
@@ -1512,126 +2188,12 @@ function GraphInner({
             userSelect: 'none' as const,
           }}
         >
-          + − zoom · 0 fit · ← → ↑ ↓ pan · Esc clear
+          <span>{selected ? '' : 'Click any node to inspect prerequisites and actions'}</span>
+          <span>+ − zoom · 0 fit · ← → ↑ ↓ pan · Esc clear</span>
         </div>
       )}
 
-      {selected && (
-        <div className="mt-2.5 p-3 sm:p-3.5 border-[0.5px] border-mathua-border bg-mathua-surface font-mono w-full max-w-full min-w-0 overflow-hidden">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-2.5 flex-wrap min-w-0">
-            <span className="text-[14px] font-semibold text-mathua-primary truncate min-w-0">{selected.label}</span>
-            <span
-              className="text-[10px] uppercase tracking-[0.05em] px-2 py-0.5 rounded-[3px] text-white shrink-0"
-              style={{ background: domainColor(selected.domain) }}
-            >
-              {selected.domain.replace(/_/g, ' ')}
-            </span>
-            {selectedStatus && (
-              <span className="text-[11px] shrink-0" style={{ color: STATUS_COLORS[selectedStatus] }}>● {STATUS_LABELS[selectedStatus]}</span>
-            )}
-            {onLearn ? (
-              <button
-                type="button"
-                onClick={() => onLearn(selected.id)}
-                className="text-[12px] font-mono text-[#60a5fa] bg-transparent border border-mathua-blue rounded-none px-3 py-1.5 min-h-[36px] sm:min-h-[36px] w-full sm:w-auto sm:ml-auto shrink-0 inline-flex items-center justify-center hover:bg-mathua-blue-faint transition-colors"
-              >
-                {selectedLearned ? 'Review here →' : 'Learn here →'}
-              </button>
-            ) : (
-              <a
-                href={selectedLearned ? '/review' : `/learn?concept=${encodeURIComponent(selected.id)}`}
-                className="text-[12px] font-mono text-[#60a5fa] bg-transparent border border-mathua-blue rounded-none px-3 py-1.5 min-h-[36px] sm:min-h-[36px] w-full sm:w-auto sm:ml-auto shrink-0 inline-flex items-center justify-center hover:bg-mathua-blue-faint transition-colors no-underline"
-              >
-                {selectedLearned ? 'Check this →' : 'Learn this →'}
-              </a>
-            )}
-          </div>
-          {(onSetGoal || onFocus) && (
-            <div className="flex flex-wrap gap-2 mt-2.5">
-              {onSetGoal && (
-                goalId === selected.id ? (
-                  <button
-                    type="button"
-                    onClick={onClearGoal}
-                    className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-red hover:border-mathua-red transition-colors"
-                  >
-                    Goal set · Clear goal
-                  </button>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => onSetGoal(selected.id)}
-                    className="text-[11px] font-mono text-mathua-blue bg-transparent border-[0.5px] border-mathua-blue rounded-none px-2.5 py-1.5 min-h-[36px] hover:bg-mathua-blue-faint transition-colors"
-                  >
-                    Set as goal
-                  </button>
-                )
-              )}
-              {onFocus && (
-                focusId === selected.id ? (
-                  <button
-                    type="button"
-                    onClick={onClearFocus}
-                    className="text-[11px] font-mono text-mathua-muted bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-primary transition-colors"
-                  >
-                    Exit focus
-                  </button>
-                ) : (
-                  <button
-                    type="button"
-                    onClick={() => onFocus(selected.id)}
-                    className="text-[11px] font-mono text-mathua-secondary bg-transparent border-[0.5px] border-mathua-border rounded-none px-2.5 py-1.5 min-h-[36px] hover:text-mathua-blue hover:border-mathua-blue transition-colors"
-                  >
-                    Focus on this concept
-                  </button>
-                )
-              )}
-            </div>
-          )}
-          {(prereqList.length > 0 || unlocksList.length > 0) && (
-            <div className="flex gap-4 sm:gap-6 mt-2.5 flex-wrap min-w-0">
-              {prereqList.length > 0 && (
-                <div className="min-w-0 flex-1 sm:flex-none">
-                  <div className="text-mathua-muted text-[11px] uppercase mb-1">
-                    requires
-                  </div>
-                  <div className="flex gap-1.5 flex-wrap">
-                    {prereqList.map(p => (
-                      <button
-                        key={p.id}
-                        type="button"
-                        onClick={() => select(p.id)}
-                        className="text-[11px] font-mono text-mathua-secondary bg-mathua-surface-elevated border-[0.5px] border-mathua-border px-2.5 py-1.5 min-h-[36px] cursor-pointer hover:border-mathua-blue hover:text-mathua-blue transition-colors"
-                      >
-                        {p.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-              {unlocksList.length > 0 && (
-                <div className="min-w-0 flex-1 sm:flex-none">
-                  <div className="text-mathua-muted text-[11px] uppercase mb-1">
-                    unlocks
-                  </div>
-                  <div className="flex gap-1.5 flex-wrap">
-                    {unlocksList.map(u => (
-                      <button
-                        key={u.id}
-                        type="button"
-                        onClick={() => select(u.id)}
-                        className="text-[11px] font-mono text-mathua-secondary bg-mathua-surface-elevated border-[0.5px] border-mathua-border px-2.5 py-1.5 min-h-[36px] cursor-pointer hover:border-mathua-blue hover:text-mathua-blue transition-colors"
-                      >
-                        {u.label}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-      )}
+      {!dockInspector && inspectorPanel}
     </div>
   )
 }
