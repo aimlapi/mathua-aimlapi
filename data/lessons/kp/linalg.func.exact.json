@@ -3,27 +3,27 @@
     "label": "Exactness",
     "section": "Exactness",
     "subgoals": [
-      "Check image equals kernel",
-      "Read injectivity at the left",
-      "Read surjectivity at the right"
+      "Check ker(i) = {0} at a left zero and im(π) = W at a right zero",
+      "Prove both inclusions im(i) ⊆ ker(π) and ker(π) ⊆ im(i)",
+      "Check that the alternating dimension sum dim U - dim V + dim W = 0"
     ]
   },
   {
     "label": "Dimension",
     "section": "Dimension",
     "subgoals": [
-      "Write the alternating sum",
-      "Apply rank-nullity",
-      "Compute the Euler characteristic"
+      "Confirm finite-dimensional spaces and flanking zero spaces at both ends",
+      "Compute dim V = dim U + dim W for a short exact sequence",
+      "Telescope rank-nullity to compute the alternating sum (Euler characteristic)"
     ]
   },
   {
     "label": "Splitting",
     "section": "Splitting",
     "subgoals": [
-      "Find a section",
-      "Split a short sequence",
-      "Identify a direct summand"
+      "Build a linear section s : W → V with π(s(w)) = w by lifting a basis of W",
+      "Decompose V = im(i) ⊕ im(s) and form the paired retraction r : V → U",
+      "Check non-uniqueness of sections and distinguish π ∘ s = id from s ∘ π"
     ]
   }
 ]
