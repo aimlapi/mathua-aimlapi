@@ -680,3 +680,58 @@ func TestAdminInfrastructureBudgetTrackingConfiguredAndUnconfigured(t *testing.T
 		t.Errorf("over amounts = %+v", over.BudgetTracking)
 	}
 }
+
+func TestCourseUploadsQuotaExemptsStaffAndAppliesToURLImports(t *testing.T) {
+	store, _ := storage.NewSQLiteStore(":memory:")
+	t.Cleanup(func() { store.Close() })
+	m := metering.New(store, metering.Options{FlushInterval: time.Hour})
+	q := metering.NewQuota(store)
+	s, _, repo, _ := meteringTestServer(t, store, m, q, WithResourcePolicy(func(ent entitlements.Entitlement) entitlements.ResourceLimits {
+		if ent.Premium {
+			return entitlements.ResourceLimits{CourseUploadsDaily: 1}
+		}
+		return entitlements.ResourceLimits{CourseUploadsDaily: 0}
+	}))
+
+	// Admin account bypasses the daily course upload cap.
+	admin, err := repo.CreateUser("Admin", "admin-cm-quota-"+time.Now().Format("150405.000000"), "hash")
+	if err != nil {
+		t.Fatalf("create admin: %v", err)
+	}
+	if err := repo.SetStudentRole(admin.ID, storage.RoleAdmin); err != nil {
+		t.Fatalf("set role: %v", err)
+	}
+	for i := 0; i < 3; i++ {
+		req := httptest.NewRequest(http.MethodPost, "/api/course-mapper/documents", nil)
+		ctx := context.WithValue(req.Context(), authStudentKey{}, admin.ID)
+		ctx = context.WithValue(ctx, authGuestKey{}, false)
+		rec := httptest.NewRecorder()
+		if !s.reserveQuota(rec, req.WithContext(ctx), metering.MetricCourseUploads) {
+			t.Fatalf("admin course upload %d was denied: %d %s", i+1, rec.Code, rec.Body.String())
+		}
+	}
+
+	// Regular Plus learner is capped consistently across upload and URL import.
+	plusUser, err := repo.CreateUser("Plus", "plus-cm-quota-"+time.Now().Format("150405.000000"), "hash")
+	if err != nil {
+		t.Fatalf("create plus user: %v", err)
+	}
+	if _, err := repo.(storage.EntitlementStore).SetEntitlement(storage.EntitlementRecord{
+		StudentID: plusUser.ID, Plan: "premium", Status: "active", ValidUntil: time.Now().UTC().Add(24 * time.Hour),
+	}); err != nil {
+		t.Fatalf("set entitlement: %v", err)
+	}
+	req1 := httptest.NewRequest(http.MethodPost, "/api/course-mapper/documents", nil)
+	ctx := context.WithValue(req1.Context(), authStudentKey{}, plusUser.ID)
+	ctx = context.WithValue(ctx, authGuestKey{}, false)
+	rec1 := httptest.NewRecorder()
+	if !s.reserveQuota(rec1, req1.WithContext(ctx), metering.MetricCourseUploads) {
+		t.Fatalf("first Plus upload should pass: %d %s", rec1.Code, rec1.Body.String())
+	}
+	req2 := httptest.NewRequest(http.MethodPost, "/api/course-mapper/documents/from-url", strings.NewReader(`{"url":"https://example.com/syllabus.pdf"}`))
+	rec2 := httptest.NewRecorder()
+	s.handleCourseMapperFromURL(rec2, req2.WithContext(ctx), plusUser.ID)
+	if rec2.Code != http.StatusTooManyRequests {
+		t.Fatalf("second Plus import via URL status = %d, want 429; body=%s", rec2.Code, rec2.Body.String())
+	}
+}

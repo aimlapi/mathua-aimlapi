@@ -223,9 +223,13 @@ func (s *Server) handleCourseMapperUpload(w http.ResponseWriter, r *http.Request
 	}
 	maxBytes := courseMapperMaxBytes()
 	r.Body = http.MaxBytesReader(w, r.Body, maxBytes+(1<<20))
-	if err := r.ParseMultipartForm(maxBytes + (1 << 20)); err != nil {
+	const multipartMemoryBytes = 4 << 20
+	if err := r.ParseMultipartForm(multipartMemoryBytes); err != nil {
 		writeError(w, "the upload is too large or malformed", http.StatusBadRequest)
 		return
+	}
+	if r.MultipartForm != nil {
+		defer func() { _ = r.MultipartForm.RemoveAll() }()
 	}
 	file, header, err := r.FormFile("document")
 	if err != nil {

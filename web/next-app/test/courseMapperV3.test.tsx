@@ -6,6 +6,7 @@ import TopicRow from '../components/course-mapper/TopicRow'
 import { buildCourseStudyBrief } from '../components/course-mapper/studyBrief'
 import CourseMapperPage from '../app/course-mapper/page'
 import type { CourseMap, CourseMeta, CourseTopic } from '../lib/api'
+import { resolveInitialTab } from '../lib/settingsIndex'
 
 const api = vi.hoisted(() => ({
   getConfig: vi.fn(),
@@ -1175,5 +1176,78 @@ describe('CourseMapperPage v3 flows', () => {
     fireEvent.click(within(aiBar).getByRole('button', { name: 'Re-analyze syllabus with AI' }))
     await waitFor(() => expect(api.reanalyzeCourseMap).toHaveBeenCalledWith('m-ai-bal', true))
     expect(await within(aiBar).findByText(/Re-analyzed syllabus with deepseek \(deepseek-chat\): 3 topics ready for review \(1 confirmed kept\)/)).toBeTruthy()
+  })
+
+  it('surfaces safe provider error detail and links Configure AI models to Connections & AI', async () => {
+    window.history.replaceState({}, '', '/course-mapper?map=m-ai-err')
+    const baseMap: CourseMap = {
+      id: 'm-ai-err',
+      document_id: 'd-ai-err',
+      status: 'draft',
+      origin: 'outline',
+      meta: {
+        ...baseMeta,
+        title: { value: 'MATH 101 Calculus', status: 'explicit', source: 'p.1' },
+      },
+      diagnostics: ['ai_extract=fallback:provider'],
+      created_at: '2026-12-16T00:00:00Z',
+      updated_at: '2026-12-16T00:00:00Z',
+      topics: [
+        {
+          id: 'm-ai-err:t1',
+          original_name: 'Limits',
+          name: 'Limits',
+          source_location: 'p.1',
+          concept_id: '',
+          concept_label: '',
+          confidence: 'unmatched',
+          rationale: '',
+          status: 'unmatched',
+          student_confirmed: false,
+        },
+      ],
+    }
+    api.listCourseMapper.mockResolvedValue({
+      documents: [{ id: 'd-ai-err', filename: 'calc.pdf', format: 'pdf', status: 'extracted', page_count: 5, warnings: [], created_at: '2026-12-16T00:00:00Z', updated_at: '2026-12-16T00:00:00Z' }],
+      maps: [{ id: 'm-ai-err', document_id: 'd-ai-err', title: 'MATH 101 Calculus', status: 'draft', origin: 'outline', topic_count: 1, matched_count: 0, unmatched_count: 1, daily_minutes: 30, updated_at: '2026-12-16T00:00:00Z' }],
+      limits: { max_bytes: 12 << 20, max_pages: 200 },
+    })
+    api.getCourseMap.mockResolvedValue(baseMap)
+    api.getCourseMapperDashboard.mockResolvedValue({
+      map: baseMap,
+      readiness: { percent: 0, mastered_targets: 0, total_targets: 0, mastered_prerequisites: 0, total_prerequisites: 0, target_count: 0, prerequisite_count: 0 },
+      unmatched: baseMap.topics,
+      weak_prerequisites: [],
+      due_reviews: 0,
+    })
+    api.auditCourseMapWithAI.mockResolvedValue({
+      map: baseMap,
+      used_ai: false,
+      attempted_count: 1,
+      removed_count: 0,
+      mapped_count: 0,
+      split_count: 0,
+      split_created_count: 0,
+      out_of_curriculum_count: 0,
+      kept_count: 0,
+      reason: 'provider',
+      error_detail: 'deepseek returned 400: Model Not Exist',
+    })
+
+    render(<CourseMapperPage />)
+    expect(await screen.findByRole('heading', { name: 'MATH 101 Calculus' })).toBeTruthy()
+
+    const topicsTabs = await screen.findAllByRole('button', { name: /^Topics/ })
+    fireEvent.click(topicsTabs[0])
+    const aiBar = await screen.findByTestId('topics-ai-bar')
+    fireEvent.click(within(aiBar).getByRole('button', { name: 'Clean up syllabus with AI' }))
+
+    expect(await within(aiBar).findByText(/deepseek returned 400: Model Not Exist/)).toBeTruthy()
+    const settingsLink = within(aiBar).getByRole('link', { name: 'Configure AI models' })
+    expect(settingsLink.getAttribute('href')).toBe('/settings?tab=connections#setting-ai-providers')
+    expect(resolveInitialTab('?section=ai', '')).toEqual({
+      tab: 'connections',
+      targetId: 'setting-ai-providers',
+    })
   })
 })

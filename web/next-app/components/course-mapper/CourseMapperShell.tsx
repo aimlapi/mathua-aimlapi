@@ -188,6 +188,13 @@ export default function CourseMapperShell({
                     ? 'course_map_structure'
                     : 'course_map_extract'
               }
+              linkedTaskKeys={
+                activeTab === 'tutor'
+                  ? undefined
+                  : activeTab === 'review'
+                    ? ['course_map_extract']
+                    : ['course_map_structure']
+              }
               taskLabel={
                 activeTab === 'tutor'
                   ? 'Socratic Tutor'

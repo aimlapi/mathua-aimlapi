@@ -287,4 +287,59 @@ describe('Global AI Provider Ecosystem UI', () => {
     fireEvent.click(usageToggle)
     expect(await screen.findByText(/openrouter → google/i)).toBeTruthy()
   })
+
+  it('updates linkedTaskKeys together when switching model from AIModelButton', async () => {
+    vi.mocked(api.listAIConnections).mockResolvedValue({
+      enabled: true,
+      connections: [SAMPLE_CONN_OR, SAMPLE_CONN_DS],
+      routing: {
+        default_connection_id: 'aic_or1',
+        default_model: 'google/gemini-2.5-flash',
+        task_routes: {},
+        explicit_fallback_enabled: false,
+        fallback_connection_ids: [],
+      },
+      usage: [],
+    })
+    vi.mocked(api.discoverAIConnectionModels).mockResolvedValue({
+      provider_id: 'openrouter',
+      source: 'live_discovery',
+      verified_at: '2026-12-07',
+      models: SAMPLE_REGISTRY.providers[0].curated_models,
+    })
+    vi.mocked(api.updateAIRouting).mockResolvedValue({
+      default_connection_id: 'aic_or1',
+      default_model: 'google/gemini-2.5-flash',
+      task_routes: {
+        course_map_structure: { connection_id: 'aic_ds1', model: 'deepseek-chat' },
+        course_map_extract: { connection_id: 'aic_ds1', model: 'deepseek-chat' },
+      },
+      explicit_fallback_enabled: false,
+      fallback_connection_ids: [],
+    })
+
+    render(
+      <AIModelButton
+        taskKey="course_map_structure"
+        linkedTaskKeys={['course_map_extract']}
+        taskLabel="Course Map Alignment"
+      />,
+    )
+
+    const pill = await screen.findByRole('button', { name: /OpenRouter \(Personal\)/i })
+    fireEvent.click(pill)
+    const dsChoice = await screen.findByRole('button', { name: /DeepSeek Direct/i })
+    fireEvent.click(dsChoice)
+
+    await waitFor(() => {
+      expect(api.updateAIRouting).toHaveBeenCalledWith(
+        expect.objectContaining({
+          task_routes: expect.objectContaining({
+            course_map_structure: { connection_id: 'aic_ds1', model: 'deepseek-chat' },
+            course_map_extract: { connection_id: 'aic_ds1', model: 'deepseek-chat' },
+          }),
+        }),
+      )
+    })
+  })
 })

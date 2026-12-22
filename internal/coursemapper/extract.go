@@ -135,9 +135,17 @@ func extractPDF(data []byte, maxPages int) (*ExtractedDocument, error) {
 	textSeen := false
 	// Avoid walking hundreds of scanned image streams in pure Go when poppler
 	// is installed and already confirmed there is no readable text layer.
+	// Also cap the pure-Go layout scan when poppler already extracted clean
+	// text: pure-Go glyph decoding is only needed for front-matter/syllabus
+	// layout blocks, while long textbooks take tens of seconds per 200 pages.
+	const maxPureGoPDFPagesWithPoppler = 12
 	shouldScanPureGo := reader != nil && (len(textPages) > 0 || !hasPoppler)
 	if shouldScanPureGo {
-		for page := 1; page <= scanPages; page++ {
+		pureGoLimit := scanPages
+		if len(textPages) > 0 && pureGoLimit > maxPureGoPDFPagesWithPoppler {
+			pureGoLimit = maxPureGoPDFPagesWithPoppler
+		}
+		for page := 1; page <= pureGoLimit; page++ {
 			content := reader.Page(page).Content()
 			pageBlocks := blocksFromPDFPieces(content.Text, page)
 			if len(pageBlocks) > 0 {
@@ -622,31 +630,52 @@ func attachSectionSnippets(topics []ExtractedTopic, pages []PageText) {
 	if len(topics) == 0 || len(pages) == 0 {
 		return
 	}
+	needsAny := false
+	for i := range topics {
+		if topics[i].Level >= 1 && topics[i].Name != "" && topics[i].Snippet == "" {
+			needsAny = true
+			break
+		}
+	}
+	if !needsAny {
+		return
+	}
 	type bodyLine struct {
 		text string
 		page int
 	}
 	var lines []bodyLine
+	byHeading := map[string][]int{}
 	for _, page := range pages {
 		for _, raw := range strings.Split(page.Text, "\n") {
 			t := strings.TrimSpace(raw)
 			if t == "" {
 				continue
 			}
+			idx := len(lines)
 			lines = append(lines, bodyLine{text: t, page: page.Page})
+			norm := normalizedSectionHeading(t)
+			if norm == "" {
+				continue
+			}
+			byHeading[norm] = append(byHeading[norm], idx)
+			if trimmed := strings.TrimSuffix(norm, "-"); trimmed != "" && trimmed != norm {
+				byHeading[trimmed] = append(byHeading[trimmed], idx)
+			}
 		}
 	}
 	for i := range topics {
 		topic := &topics[i]
-		if topic.Level < 1 || topic.Name == "" {
+		if topic.Level < 1 || topic.Name == "" || topic.Snippet != "" {
+			continue
+		}
+		matches := byHeading[strings.ToLower(topic.Name)]
+		if len(matches) == 0 {
 			continue
 		}
 		startPage := pageFromLocation(topic.SourceLocation)
 		found, second := -1, -1
-		for j := range lines {
-			if !sectionHeadingMatches(lines[j].text, topic.Name) {
-				continue
-			}
+		for _, j := range matches {
 			if lines[j].page > startPage {
 				found = j
 				break
@@ -691,17 +720,26 @@ func pageFromLocation(location string) int {
 	return page
 }
 
-func sectionHeadingMatches(line, name string) bool {
+func normalizedSectionHeading(line string) string {
 	line = strings.TrimSpace(headingNumberRE.ReplaceAllString(strings.TrimSpace(line), ""))
 	line = cleanTopicName(line)
 	if line == "" {
+		return ""
+	}
+	return strings.ToLower(line)
+}
+
+func sectionHeadingMatches(line, name string) bool {
+	norm := normalizedSectionHeading(line)
+	if norm == "" {
 		return false
 	}
-	if strings.EqualFold(line, name) {
+	lowerName := strings.ToLower(name)
+	if norm == lowerName {
 		return true
 	}
 	// A wrapped heading ends with a hyphen on the first line.
-	return strings.EqualFold(strings.TrimSuffix(line, "-"), name)
+	return strings.TrimSuffix(norm, "-") == lowerName
 }
 
 func isSectionBoundary(line string) bool {
@@ -740,10 +778,12 @@ func replaceTopicCount(diags []string, n int) []string {
 	return out
 }
 
+var outlineTrailingPageNumRE = regexp.MustCompile(`\s+\d{1,3}$`)
+
 func cleanOutlineTitle(title string) string {
 	title = strings.TrimSpace(title)
 	title = trailingPageRE.ReplaceAllString(title, "")
-	title = regexp.MustCompile(`\s+\d{1,3}$`).ReplaceAllString(title, "")
+	title = outlineTrailingPageNumRE.ReplaceAllString(title, "")
 	title = strings.Trim(title, ".-–— ")
 	title = strings.ReplaceAll(title, "- ", "-")
 	title = softHyphenRE.ReplaceAllString(title, "$1$2")
@@ -865,10 +905,12 @@ func descriptionFromPoppler(text string) string {
 }
 
 var (
-	objectivesHeadingRE = regexp.MustCompile(`(?i)^\d+(?:\.\d+)*\s*(?:course\s+|learning\s+)?objectives?$`)
-	objectivesEndRE     = regexp.MustCompile(`(?i)^(?:\d+(?:\.\d+)*\s*)?(?:main content|main contents|contents|conclusion|summary|exercises?|references?|further reading)\b`)
-	romanObjectiveRE    = regexp.MustCompile(`(?i)^(?:\(?[ivxlcdm]{1,6}\)?)[.)]?\s+(.+)$`)
-	numberedObjectiveRE = regexp.MustCompile(`^\d+[.)]\s+(.+)$`)
+	objectivesHeadingRE     = regexp.MustCompile(`(?i)^\d+(?:\.\d+)*\s*(?:course\s+|learning\s+)?objectives?$`)
+	objectivesEndRE         = regexp.MustCompile(`(?i)^(?:\d+(?:\.\d+)*\s*)?(?:main content|main contents|contents|conclusion|summary|exercises?|references?|further reading)\b`)
+	objectivesUnitStopRE    = regexp.MustCompile(`(?i)^unit\s+\d+\b`)
+	objectivesSectionStopRE = regexp.MustCompile(`(?i)^\d+(?:\.\d+)+\s+\S`)
+	romanObjectiveRE        = regexp.MustCompile(`(?i)^(?:\(?[ivxlcdm]{1,6}\)?)[.)]?\s+(.+)$`)
+	numberedObjectiveRE     = regexp.MustCompile(`^\d+[.)]\s+(.+)$`)
 )
 
 // objectivesFromPoppler reads the objectives list from the clean text. The
@@ -892,8 +934,8 @@ func objectivesFromPoppler(text string) []Field {
 		if !inSection {
 			continue
 		}
-		if objectivesEndRE.MatchString(low) || regexp.MustCompile(`(?i)^unit\s+\d+\b`).MatchString(t) ||
-			regexp.MustCompile(`(?i)^\d+(?:\.\d+)+\s+\S`).MatchString(t) {
+		if objectivesEndRE.MatchString(low) || objectivesUnitStopRE.MatchString(t) ||
+			objectivesSectionStopRE.MatchString(t) {
 			break
 		}
 		t = strings.TrimLeft(t, "•·-*–— \t")
@@ -2192,13 +2234,13 @@ func isNoiseTopic(s string) bool {
 	) {
 		return true
 	}
-	if regexp.MustCompile(`^\d+$`).MatchString(s) || regexp.MustCompile(`^\d{1,2}/\d{1,2}/\d{2,4}$`).MatchString(s) {
+	if noiseDigitsRE.MatchString(s) || noiseSlashDateRE.MatchString(s) {
 		return true
 	}
-	if regexp.MustCompile(`^\d{1,2}:\d{2}`).MatchString(s) || regexp.MustCompile(`^[a-f][+-]?\s*\d`).MatchString(low) {
+	if noiseClockRE.MatchString(s) || noiseGradeTokenRE.MatchString(low) {
 		return true
 	}
-	if regexp.MustCompile(`^\d{1,3}(?:\.\d+)?\s*%$`).MatchString(s) {
+	if noisePercentRE.MatchString(s) {
 		return true
 	}
 	if dateRE.FindString(s) == s || monthDateOnly.MatchString(s) || timestampRE.MatchString(s) {
@@ -2276,22 +2318,32 @@ var moduleLevelRE = regexp.MustCompile(`(?i)^module\s+level\b`)
 var monthDateOnly = regexp.MustCompile(`(?i)^(january|february|march|april|may|june|july|august|september|october|november|december)\s+\d{1,2}(?:st|nd|rd|th)?(?:,?\s+20\d{2})?$`)
 var timestampRE = regexp.MustCompile(`(?i)^\d{1,2}/\d{1,2}/\d{2},\s+\d{1,2}:\d{2}\s*(am|pm)$`)
 
+var (
+	noiseDigitsRE      = regexp.MustCompile(`^\d+$`)
+	noiseSlashDateRE   = regexp.MustCompile(`^\d{1,2}/\d{1,2}/\d{2,4}$`)
+	noiseClockRE       = regexp.MustCompile(`^\d{1,2}:\d{2}`)
+	noiseGradeTokenRE  = regexp.MustCompile(`^[a-f][+-]?\s*\d`)
+	noisePercentRE     = regexp.MustCompile(`^\d{1,3}(?:\.\d+)?\s*%$`)
+	cleanTopicPrefixRE = []*regexp.Regexp{
+		regexp.MustCompile(`(?i)^(week|lecture|class|session|unit|topic|chapter|part)\s*\d+\s*[:.\-–]\s*`),
+		regexp.MustCompile(`(?i)^(week|lecture|class|session|unit|topic|chapter|part)\s+\d+\s+`),
+		regexp.MustCompile(`^\d+(\.\d+)*[.)]?\s+`),
+		regexp.MustCompile(`^\(\d+\)\s*`),
+	}
+	cleanTopicLeaderRE = regexp.MustCompile(`\s*(?:\.\s*){2,}\d{1,3}\s*$`)
+)
+
 func cleanTopicName(s string) string {
 	s = normaliseUnicode(strings.TrimSpace(s))
 	s = strings.Trim(s, "-*•· \t")
 	s = strings.TrimSuffix(strings.TrimSpace(s), ":")
 	s = strings.TrimSpace(s)
 	// Strip common syllabus prefixes while keeping the mathematical topic.
-	for _, re := range []*regexp.Regexp{
-		regexp.MustCompile(`(?i)^(week|lecture|class|session|unit|topic|chapter|part)\s*\d+\s*[:.\-–]\s*`),
-		regexp.MustCompile(`(?i)^(week|lecture|class|session|unit|topic|chapter|part)\s+\d+\s+`),
-		regexp.MustCompile(`^\d+(\.\d+)*[.)]?\s+`),
-		regexp.MustCompile(`^\(\d+\)\s*`),
-	} {
+	for _, re := range cleanTopicPrefixRE {
 		s = re.ReplaceAllString(s, "")
 	}
 	// Drop a table-of-contents page number and its dot leaders.
-	s = regexp.MustCompile(`\s*(?:\.\s*){2,}\d{1,3}\s*$`).ReplaceAllString(s, "")
+	s = cleanTopicLeaderRE.ReplaceAllString(s, "")
 	s = strings.TrimSpace(strings.Trim(s, "-–—:."))
 	s = softHyphenRE.ReplaceAllString(s, "$1$2")
 	s = ordinalRE.ReplaceAllString(s, "$1$2")

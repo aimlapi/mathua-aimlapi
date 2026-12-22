@@ -9,6 +9,7 @@ import (
 	"strings"
 
 	"github.com/chuma-beep/mathua/internal/coursemapper"
+	"github.com/chuma-beep/mathua/internal/metering"
 )
 
 const maxCourseURLRequestBody = 4 << 10
@@ -19,6 +20,9 @@ const maxCourseURLRequestBody = 4 << 10
 func (s *Server) handleCourseMapperFromURL(w http.ResponseWriter, r *http.Request, studentID string) {
 	if r.Method != http.MethodPost {
 		writeError(w, "method not allowed", http.StatusMethodNotAllowed)
+		return
+	}
+	if !s.reserveQuota(w, r, metering.MetricCourseUploads) {
 		return
 	}
 	var req struct {

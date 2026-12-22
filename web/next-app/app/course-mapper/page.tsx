@@ -923,14 +923,16 @@ export default function CourseMapperPage() {
       const res = await auditCourseMapWithAI(activeMap.id, onlyUnplaced)
       if (!res.used_ai) {
         const reasonMap: Record<string, string> = {
-          disabled: 'No cloud AI model is connected yet. Connect a provider in the top bar or Settings -> AI Models.',
+          disabled: 'No cloud AI model is connected yet. Connect a provider in the top bar or Settings -> Connections & AI.',
           no_unplaced: 'There are no unplaced topics left to resolve.',
           no_unconfirmed: 'Every active topic is already confirmed.',
           timeout: 'The AI model timed out while auditing the syllabus. Try again or switch to a faster model.',
           provider: 'The AI provider returned an error during the audit. Check your key or model in Settings.',
           daily_cap: 'Daily built-in AI allowance reached. Connect your own API key to continue.',
         }
-        setAiBatchError(reasonMap[res.reason ?? 'provider'] ?? reasonMap.provider)
+        const baseMsg = reasonMap[res.reason ?? 'provider'] ?? reasonMap.provider
+        const detail = res.error_detail?.trim()
+        setAiBatchError(detail && (res.reason === 'provider' || !res.reason) ? `${baseMsg} (${detail})` : baseMsg)
         return
       }
       const unitsAssigned = res.units_assigned_count ?? 0
@@ -1020,12 +1022,14 @@ export default function CourseMapperPage() {
       const res = await reanalyzeCourseMap(activeMap.id, preserveConfirmed)
       if (!res.used_ai) {
         const reasonMap: Record<string, string> = {
-          disabled: 'No cloud AI model is connected yet. Connect a provider in the top bar or Settings -> AI Models.',
+          disabled: 'No cloud AI model is connected yet. Connect a provider in the top bar or Settings -> Connections & AI.',
           timeout: 'The AI model timed out while re-analyzing the syllabus. Try again or pick a faster model.',
           provider: 'The AI provider returned an error while re-analyzing the syllabus. Check your key or model in Settings.',
           daily_cap: 'Daily built-in AI allowance reached. Connect your own API key to continue.',
         }
-        setAiBatchError(reasonMap[res.reason ?? 'provider'] ?? reasonMap.provider)
+        const baseMsg = reasonMap[res.reason ?? 'provider'] ?? reasonMap.provider
+        const detail = res.error_detail?.trim()
+        setAiBatchError(detail && (res.reason === 'provider' || !res.reason) ? `${baseMsg} (${detail})` : baseMsg)
         return
       }
       setAiUndoTopics(priorTopics)

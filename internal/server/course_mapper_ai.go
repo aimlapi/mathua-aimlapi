@@ -428,6 +428,7 @@ func (s *Server) handleCourseMapperResolveUnplaced(w http.ResponseWriter, r *htt
 			"resolved_count":  0,
 			"attempted_count": res.Attempted,
 			"reason":          reason,
+			"error_detail":    courseMapperSafeErrorDetail(err),
 		})
 		return
 	}
@@ -583,6 +584,7 @@ func (s *Server) handleCourseMapperReanalyze(w http.ResponseWriter, r *http.Requ
 			"preserved_count": 0,
 			"topic_count":     len(cmap.Topics),
 			"reason":          reason,
+			"error_detail":    courseMapperSafeErrorDetail(err),
 		})
 		return
 	}
@@ -798,6 +800,7 @@ func (s *Server) handleCourseMapperAuditAI(w http.ResponseWriter, r *http.Reques
 			"meta_updated":            false,
 			"kept_count":              0,
 			"reason":                  reason,
+			"error_detail":            courseMapperSafeErrorDetail(err),
 		})
 		return
 	}
@@ -862,4 +865,44 @@ func upsertDiagnostic(diags []string, prefix, val string) []string {
 		out = append(out, prefix+val)
 	}
 	return out
+}
+
+// courseMapperSafeErrorDetail extracts a short, sanitized upstream reason
+// (such as an unknown model ID or auth rejection) so the learner can fix a
+// misconfigured provider without guessing. It strips control characters and
+// never surfaces raw credentials.
+func courseMapperSafeErrorDetail(err error) string {
+	if err == nil {
+		return ""
+	}
+	msg := strings.TrimSpace(err.Error())
+	if msg == "" {
+		return ""
+	}
+	// Strip internal pipeline prefixes so only the actionable provider error remains.
+	for _, prefix := range []string{
+		"ai audit triage failed: ",
+		"ai audit mapping failed: ",
+		"ai extract failed: ",
+		"ai mapping failed: ",
+		"ai: ",
+	} {
+		msg = strings.TrimPrefix(msg, prefix)
+	}
+	// Collapse control chars and whitespace.
+	msg = strings.Map(func(r rune) rune {
+		if r == '\n' || r == '\r' || r == '\t' {
+			return ' '
+		}
+		if r < 0x20 || r == 0x7f {
+			return -1
+		}
+		return r
+	}, msg)
+	msg = strings.Join(strings.Fields(msg), " ")
+	lower := strings.ToLower(msg)
+	if strings.Contains(lower, "sk-") || strings.Contains(lower, "bearer ") || strings.Contains(lower, "aiza") {
+		return ""
+	}
+	return truncateRunes(msg, 180)
 }

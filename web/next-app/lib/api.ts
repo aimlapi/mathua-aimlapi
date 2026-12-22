@@ -5640,7 +5640,7 @@ export async function uploadCourseDocument(file: File): Promise<{ document: Cour
   const res = await authedFetch(`${API_BASE}/api/course-mapper/documents`, {
     method: 'POST',
     body: form,
-    timeoutMs: 60000,
+    timeoutMs: 120000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not upload the course document')
   return res.json()
@@ -5651,7 +5651,7 @@ export async function importCourseDocumentFromUrl(url: string): Promise<{ docume
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({ url }),
-    timeoutMs: 60000,
+    timeoutMs: 120000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not import the linked course document')
   return res.json()
@@ -5790,6 +5790,7 @@ export interface CourseResolveUnplacedResponse {
   provider?: string
   model?: string
   reason?: string
+  error_detail?: string
 }
 
 export async function resolveCourseMapUnplaced(mapId: string): Promise<CourseResolveUnplacedResponse> {
@@ -5797,6 +5798,7 @@ export async function resolveCourseMapUnplaced(mapId: string): Promise<CourseRes
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({}),
+    timeoutMs: 90000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not resolve unplaced topics with AI')
   return res.json()
@@ -5817,6 +5819,7 @@ export interface CourseAuditAIResponse {
   meta_updated?: boolean
   kept_count: number
   reason?: string
+  error_detail?: string
 }
 
 export async function auditCourseMapWithAI(
@@ -5827,6 +5830,7 @@ export async function auditCourseMapWithAI(
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({ only_unplaced: onlyUnplaced }),
+    timeoutMs: 90000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not audit syllabus with AI')
   return res.json()
@@ -5841,6 +5845,7 @@ export interface CourseReanalyzeResponse {
   topic_count: number
   mapped_count?: number
   reason?: string
+  error_detail?: string
 }
 
 export async function reanalyzeCourseMap(
@@ -5851,6 +5856,7 @@ export async function reanalyzeCourseMap(
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({ preserve_confirmed: preserveConfirmed }),
+    timeoutMs: 90000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not re-analyze syllabus with AI')
   return res.json()

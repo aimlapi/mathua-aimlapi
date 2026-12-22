@@ -1,8 +1,10 @@
 package coursemapper
 
 import (
+	"fmt"
 	"strings"
 	"testing"
+	"time"
 )
 
 // These tests pin the artefact handling that the Stage 2 work package
@@ -168,5 +170,44 @@ func TestNormaliseUnicodeFoldsLigaturesAndDashes(t *testing.T) {
 		if got := normaliseUnicode(in); got != want {
 			t.Errorf("normaliseUnicode(%q) = %q, want %q", in, got, want)
 		}
+	}
+}
+
+func TestAttachSectionSnippetsFastAndAccurateOnLargeDoc(t *testing.T) {
+	pages := make([]PageText, 200)
+	for i := range pages {
+		var b strings.Builder
+		fmt.Fprintf(&b, "Chapter %d Overview\n", i+1)
+		for line := 0; line < 40; line++ {
+			fmt.Fprintf(&b, "Body text line %d on page %d covering matrices and vectors.\n", line, i+1)
+		}
+		if i >= 10 && i < 90 {
+			idx := i - 9
+			fmt.Fprintf(&b, "2.%d Eigenvalues Part %d\n", idx, idx)
+			fmt.Fprintf(&b, "Characteristic polynomial discussion for topic %d.\n", idx)
+		}
+		pages[i] = PageText{Page: i + 1, Text: b.String()}
+	}
+	topics := make([]ExtractedTopic, 80)
+	for i := range topics {
+		topics[i] = ExtractedTopic{
+			ID:             fmt.Sprintf("t%d", i+1),
+			Name:           fmt.Sprintf("Eigenvalues Part %d", i+1),
+			Level:          1,
+			SourceLocation: "p.3",
+		}
+	}
+
+	start := time.Now()
+	attachSectionSnippets(topics, pages)
+	elapsed := time.Since(start)
+	if elapsed > 2*time.Second {
+		t.Fatalf("attachSectionSnippets on 200 pages x 80 topics took %v, want < 2s", elapsed)
+	}
+	if !strings.Contains(topics[0].Snippet, "Characteristic polynomial discussion for topic 1.") {
+		t.Fatalf("topic 0 snippet = %q, want body excerpt", topics[0].Snippet)
+	}
+	if !strings.Contains(topics[79].Snippet, "Characteristic polynomial discussion for topic 80.") {
+		t.Fatalf("topic 79 snippet = %q, want body excerpt", topics[79].Snippet)
 	}
 }

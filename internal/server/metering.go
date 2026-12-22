@@ -166,6 +166,10 @@ func (s *Server) reserveQuota(w http.ResponseWriter, r *http.Request, metric str
 		return true
 	}
 	subject, ent := s.meteringIdentity(r)
+	if metric == metering.MetricCourseUploads &&
+		(ent.Status == entitlements.StatusOwner || ent.Status == entitlements.StatusAdmin) {
+		return true
+	}
 	daily, monthly := s.quotaLimits(ent, metric)
 	global := int64(0)
 	if metric == metering.MetricAIRequests && s.aiQuota != nil {

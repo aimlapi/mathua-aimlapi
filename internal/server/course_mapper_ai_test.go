@@ -3,6 +3,7 @@ package server
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"net/http"
 	"net/http/httptest"
 	"strings"
@@ -696,5 +697,17 @@ func TestCourseMapperReanalyzeUsesExtractedJSONWhenOriginalOmitted(t *testing.T)
 	}
 	if !res.UsedAI || res.TopicCount == 0 {
 		t.Fatalf("expected reanalyze to succeed using cached ExtractedJSON, got %+v", res)
+	}
+}
+
+func TestCourseMapperSafeErrorDetail(t *testing.T) {
+	if got := courseMapperSafeErrorDetail(errors.New("ai audit triage failed: deepseek returned 400: Model Not Exist")); got != "deepseek returned 400: Model Not Exist" {
+		t.Fatalf("safe error detail = %q, want provider message", got)
+	}
+	if got := courseMapperSafeErrorDetail(errors.New("invalid api key sk-secret1234567890")); got != "" {
+		t.Fatalf("secret-bearing error was not redacted: %q", got)
+	}
+	if got := courseMapperSafeErrorDetail(errors.New("Authorization: Bearer tok123 failed")); got != "" {
+		t.Fatalf("bearer error was not redacted: %q", got)
 	}
 }

@@ -527,7 +527,7 @@ export default function TopicsWorkspace({
         {aiBatchError ? (
           <p className="mt-2 border-t border-mathua-border pt-2 text-xs text-mathua-red" role="alert">
             {aiBatchError}{' '}
-            <Link href="/settings?section=ai" className="underline underline-offset-2 text-mathua-blue">
+            <Link href="/settings?tab=connections#setting-ai-providers" className="underline underline-offset-2 text-mathua-blue">
               Configure AI models
             </Link>
           </p>

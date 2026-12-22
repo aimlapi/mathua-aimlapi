@@ -313,6 +313,7 @@ export function resolveInitialTab(search: string, hash: string): {
 } {
   const params = new URLSearchParams(search)
   const rawTab = params.get('tab')?.trim().toLowerCase()
+  const rawSection = params.get('section')?.trim().toLowerCase()
   const rawHash = hash.replace(/^#/, '').trim().toLowerCase()
 
   if (rawHash) {
@@ -325,8 +326,16 @@ export function resolveInitialTab(search: string, hash: string): {
     }
   }
 
+  if (rawTab === 'ai' || rawSection === 'ai') {
+    return { tab: 'connections', targetId: 'setting-ai-providers' }
+  }
+
   if (rawTab && TAB_ALIASES[rawTab]) {
     return { tab: TAB_ALIASES[rawTab] }
+  }
+
+  if (rawSection && TAB_ALIASES[rawSection]) {
+    return { tab: TAB_ALIASES[rawSection] }
   }
 
   return { tab: 'learning' }

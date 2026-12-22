@@ -32,6 +32,12 @@ export interface AIModelButtonProps {
     | 'concept_explain'
     | 'study_feedback'
     | 'assistant'
+  /**
+   * Optional sibling task keys updated in lockstep when the user picks a
+   * connection or model from this button (e.g. Course Mapper's two-pass audit
+   * runs `course_map_extract` then `course_map_structure`).
+   */
+  linkedTaskKeys?: Array<AIModelButtonProps['taskKey']>
   taskLabel?: string
   compact?: boolean
   className?: string
@@ -40,6 +46,7 @@ export interface AIModelButtonProps {
 
 export default function AIModelButton({
   taskKey,
+  linkedTaskKeys,
   taskLabel,
   compact = false,
   className = '',
@@ -182,9 +189,13 @@ export default function AIModelButton({
     setError(null)
     try {
       const nextRoutes = { ...(routing.task_routes || {}) }
-      nextRoutes[taskKey] = {
+      const routeEntry = {
         connection_id: conn.id,
         model: modelId || conn.default_model,
+      }
+      nextRoutes[taskKey] = routeEntry
+      for (const linked of linkedTaskKeys ?? []) {
+        nextRoutes[linked] = routeEntry
       }
       const updated = await api.updateAIRouting({
         default_connection_id: routing.default_connection_id || conn.id,
