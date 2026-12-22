@@ -493,7 +493,7 @@ var abstractAlgebraCatalogue = []Exercise{
 		CounterexampleVerdicts: map[string]Verdict{
 			"o1": {HypothesesHold: true, ConclusionHold: false},
 			"o2": {HypothesesHold: true, ConclusionHold: true},
-			"o3": {HypothesesHold: false, ConclusionHold: false},
+			"o3": {HypothesesHold: false, ConclusionHold: true},
 			"o4": {HypothesesHold: true, ConclusionHold: true},
 		},
 		Explanation: "The alternating group on four letters has index two, so it is normal in the symmetric group, and it is not abelian. The alternating group on three letters and the center are abelian, and the transposition subgroup is not normal.",
