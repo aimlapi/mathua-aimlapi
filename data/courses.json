@@ -3454,5 +3454,35 @@
       "sigctrl.ss.lyapunov_control",
       "sigctrl.ss.kalman_hinf"
     ]
+  },
+  {
+    "id": "or",
+    "name": "Operations Research and Stochastic Modeling",
+    "grade": "university",
+    "description": "Network flows and scheduling, inventory and supply chain optimization, queueing theory and networks, Markov decision processes and bandits, system reliability and discrete-event simulation.",
+    "targets": [
+      "or.net.network_simplex",
+      "or.net.pert_uncertainty",
+      "or.net.time_cost_crashing",
+      "or.net.tsp_vrp",
+      "or.net.steiner_network_design",
+      "or.inv.eoq_discounts",
+      "or.inv.s_s_policy",
+      "or.inv.risk_pooling",
+      "or.inv.bullwhip",
+      "or.q.finite_erlang_b",
+      "or.q.priority_queues",
+      "or.q.closed_gordon_newell",
+      "or.q.kingman_heavy_traffic",
+      "or.mdp.lp_mdp",
+      "or.mdp.average_reward",
+      "or.mdp.optimal_stopping",
+      "or.mdp.gittins_ucb",
+      "or.mdp.approximate_dp",
+      "or.rel.birnbaum_importance",
+      "or.rel.block_maintenance",
+      "or.rel.control_stratified",
+      "or.rel.steady_state_sim"
+    ]
   }
 ]

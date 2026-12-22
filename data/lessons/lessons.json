@@ -15318,5 +15318,205 @@
   {
     "concept_id": "sigctrl.ss.kalman_hinf",
     "source": "authored/sigctrl.ss.kalman_hinf.md"
+  },
+  {
+    "concept_id": "or.net.min_cost_flow",
+    "source": "authored/or.net.min_cost_flow.md"
+  },
+  {
+    "concept_id": "or.net.network_simplex",
+    "source": "authored/or.net.network_simplex.md"
+  },
+  {
+    "concept_id": "or.net.transportation_assign",
+    "source": "authored/or.net.transportation_assign.md"
+  },
+  {
+    "concept_id": "or.net.multicommodity",
+    "source": "authored/or.net.multicommodity.md"
+  },
+  {
+    "concept_id": "or.net.cpm_scheduling",
+    "source": "authored/or.net.cpm_scheduling.md"
+  },
+  {
+    "concept_id": "or.net.pert_uncertainty",
+    "source": "authored/or.net.pert_uncertainty.md"
+  },
+  {
+    "concept_id": "or.net.time_cost_crashing",
+    "source": "authored/or.net.time_cost_crashing.md"
+  },
+  {
+    "concept_id": "or.net.facility_location",
+    "source": "authored/or.net.facility_location.md"
+  },
+  {
+    "concept_id": "or.net.tsp_vrp",
+    "source": "authored/or.net.tsp_vrp.md"
+  },
+  {
+    "concept_id": "or.net.steiner_network_design",
+    "source": "authored/or.net.steiner_network_design.md"
+  },
+  {
+    "concept_id": "or.inv.eoq",
+    "source": "authored/or.inv.eoq.md"
+  },
+  {
+    "concept_id": "or.inv.eoq_discounts",
+    "source": "authored/or.inv.eoq_discounts.md"
+  },
+  {
+    "concept_id": "or.inv.wagner_whitin",
+    "source": "authored/or.inv.wagner_whitin.md"
+  },
+  {
+    "concept_id": "or.inv.newsvendor",
+    "source": "authored/or.inv.newsvendor.md"
+  },
+  {
+    "concept_id": "or.inv.base_stock",
+    "source": "authored/or.inv.base_stock.md"
+  },
+  {
+    "concept_id": "or.inv.s_s_policy",
+    "source": "authored/or.inv.s_s_policy.md"
+  },
+  {
+    "concept_id": "or.inv.qr_safety_stock",
+    "source": "authored/or.inv.qr_safety_stock.md"
+  },
+  {
+    "concept_id": "or.inv.risk_pooling",
+    "source": "authored/or.inv.risk_pooling.md"
+  },
+  {
+    "concept_id": "or.inv.multi_echelon",
+    "source": "authored/or.inv.multi_echelon.md"
+  },
+  {
+    "concept_id": "or.inv.bullwhip",
+    "source": "authored/or.inv.bullwhip.md"
+  },
+  {
+    "concept_id": "or.q.kendall_little",
+    "source": "authored/or.q.kendall_little.md"
+  },
+  {
+    "concept_id": "or.q.mm1",
+    "source": "authored/or.q.mm1.md"
+  },
+  {
+    "concept_id": "or.q.mmc",
+    "source": "authored/or.q.mmc.md"
+  },
+  {
+    "concept_id": "or.q.finite_erlang_b",
+    "source": "authored/or.q.finite_erlang_b.md"
+  },
+  {
+    "concept_id": "or.q.mg1_pk",
+    "source": "authored/or.q.mg1_pk.md"
+  },
+  {
+    "concept_id": "or.q.priority_queues",
+    "source": "authored/or.q.priority_queues.md"
+  },
+  {
+    "concept_id": "or.q.burke_tandem",
+    "source": "authored/or.q.burke_tandem.md"
+  },
+  {
+    "concept_id": "or.q.jackson_open",
+    "source": "authored/or.q.jackson_open.md"
+  },
+  {
+    "concept_id": "or.q.closed_gordon_newell",
+    "source": "authored/or.q.closed_gordon_newell.md"
+  },
+  {
+    "concept_id": "or.q.kingman_heavy_traffic",
+    "source": "authored/or.q.kingman_heavy_traffic.md"
+  },
+  {
+    "concept_id": "or.mdp.finite_dp",
+    "source": "authored/or.mdp.finite_dp.md"
+  },
+  {
+    "concept_id": "or.mdp.discounted_mdp",
+    "source": "authored/or.mdp.discounted_mdp.md"
+  },
+  {
+    "concept_id": "or.mdp.value_iteration",
+    "source": "authored/or.mdp.value_iteration.md"
+  },
+  {
+    "concept_id": "or.mdp.policy_iteration",
+    "source": "authored/or.mdp.policy_iteration.md"
+  },
+  {
+    "concept_id": "or.mdp.lp_mdp",
+    "source": "authored/or.mdp.lp_mdp.md"
+  },
+  {
+    "concept_id": "or.mdp.average_reward",
+    "source": "authored/or.mdp.average_reward.md"
+  },
+  {
+    "concept_id": "or.mdp.optimal_stopping",
+    "source": "authored/or.mdp.optimal_stopping.md"
+  },
+  {
+    "concept_id": "or.mdp.multi_armed_bandits",
+    "source": "authored/or.mdp.multi_armed_bandits.md"
+  },
+  {
+    "concept_id": "or.mdp.gittins_ucb",
+    "source": "authored/or.mdp.gittins_ucb.md"
+  },
+  {
+    "concept_id": "or.mdp.approximate_dp",
+    "source": "authored/or.mdp.approximate_dp.md"
+  },
+  {
+    "concept_id": "or.rel.coherent_systems",
+    "source": "authored/or.rel.coherent_systems.md"
+  },
+  {
+    "concept_id": "or.rel.k_out_of_n",
+    "source": "authored/or.rel.k_out_of_n.md"
+  },
+  {
+    "concept_id": "or.rel.birnbaum_importance",
+    "source": "authored/or.rel.birnbaum_importance.md"
+  },
+  {
+    "concept_id": "or.rel.renewal_reward",
+    "source": "authored/or.rel.renewal_reward.md"
+  },
+  {
+    "concept_id": "or.rel.block_maintenance",
+    "source": "authored/or.rel.block_maintenance.md"
+  },
+  {
+    "concept_id": "or.rel.des_architecture",
+    "source": "authored/or.rel.des_architecture.md"
+  },
+  {
+    "concept_id": "or.rel.inverse_transform",
+    "source": "authored/or.rel.inverse_transform.md"
+  },
+  {
+    "concept_id": "or.rel.crn_antithetic",
+    "source": "authored/or.rel.crn_antithetic.md"
+  },
+  {
+    "concept_id": "or.rel.control_stratified",
+    "source": "authored/or.rel.control_stratified.md"
+  },
+  {
+    "concept_id": "or.rel.steady_state_sim",
+    "source": "authored/or.rel.steady_state_sim.md"
   }
 ]

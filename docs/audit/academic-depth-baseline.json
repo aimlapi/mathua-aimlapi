@@ -391,6 +391,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "operations_research",
+      "generator": "operationsresearch",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 200,
       "domain": "optimization",
       "generator": "optimization",
@@ -535,52 +548,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3830,
-    "domains": 41,
-    "knowledge_points": 11490,
-    "lessons_mapped": 3830
+    "concepts": 3880,
+    "domains": 42,
+    "knowledge_points": 11640,
+    "lessons_mapped": 3880
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 3218
+      "not_applicable": 3268
     },
     "definition": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "derivations": {
-      "adequate": 2858,
+      "adequate": 2908,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "misconceptions": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "notation": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "practice": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "prerequisites": {
-      "adequate": 3830
+      "adequate": 3880
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 3218
+      "not_applicable": 3268
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 3218
+      "not_applicable": 3268
     },
     "worked_examples": {
-      "adequate": 3830
+      "adequate": 3880
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -596,7 +609,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3830
+    "strong": 3880
   },
   "weak_examples": []
 }

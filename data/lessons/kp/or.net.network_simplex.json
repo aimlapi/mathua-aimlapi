@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Spanning-tree bases and network simplex: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Spanning-tree bases and network simplex",
+      "Identify the variables, constraints and hypotheses in Spanning-tree bases and network simplex",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Spanning-tree bases and network simplex: core result",
+    "subgoals": [
+      "Explain the central statement for Spanning-tree bases and network simplex in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Spanning-tree bases and network simplex: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Spanning-tree bases and network simplex",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

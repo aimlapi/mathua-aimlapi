@@ -26760,5 +26760,336 @@
       "optim.lqr",
       "prob.process.kalman"
     ]
+  },
+  {
+    "id": "or.net.min_cost_flow",
+    "encompasses": [
+      "graph.max_flow",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "or.net.network_simplex",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.simplex_pivot"
+    ]
+  },
+  {
+    "id": "or.net.transportation_assign",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.transportation"
+    ]
+  },
+  {
+    "id": "or.net.multicommodity",
+    "encompasses": [
+      "or.net.min_cost_flow",
+      "optim.column_generation"
+    ]
+  },
+  {
+    "id": "or.net.cpm_scheduling",
+    "encompasses": [
+      "graph.dag_paths"
+    ]
+  },
+  {
+    "id": "or.net.pert_uncertainty",
+    "encompasses": [
+      "or.net.cpm_scheduling",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.net.time_cost_crashing",
+    "encompasses": [
+      "or.net.cpm_scheduling",
+      "optim.lp_standard_form"
+    ]
+  },
+  {
+    "id": "or.net.facility_location",
+    "encompasses": [
+      "optim.facility_location",
+      "or.net.transportation_assign"
+    ]
+  },
+  {
+    "id": "or.net.tsp_vrp",
+    "encompasses": [
+      "optim.tsp_relaxation",
+      "or.net.facility_location"
+    ]
+  },
+  {
+    "id": "or.net.steiner_network_design",
+    "encompasses": [
+      "or.net.multicommodity",
+      "optim.cutting_plane"
+    ]
+  },
+  {
+    "id": "or.inv.eoq",
+    "encompasses": [
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "or.inv.eoq_discounts",
+    "encompasses": [
+      "or.inv.eoq"
+    ]
+  },
+  {
+    "id": "or.inv.wagner_whitin",
+    "encompasses": [
+      "or.inv.eoq",
+      "discrete.algorithms.dynamic_programming"
+    ]
+  },
+  {
+    "id": "or.inv.newsvendor",
+    "encompasses": [
+      "prob.expect.total",
+      "calc.deriv.optimization"
+    ]
+  },
+  {
+    "id": "or.inv.base_stock",
+    "encompasses": [
+      "or.inv.newsvendor"
+    ]
+  },
+  {
+    "id": "or.inv.s_s_policy",
+    "encompasses": [
+      "or.inv.base_stock",
+      "or.inv.wagner_whitin"
+    ]
+  },
+  {
+    "id": "or.inv.qr_safety_stock",
+    "encompasses": [
+      "or.inv.eoq",
+      "or.inv.newsvendor"
+    ]
+  },
+  {
+    "id": "or.inv.risk_pooling",
+    "encompasses": [
+      "or.inv.qr_safety_stock",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.inv.multi_echelon",
+    "encompasses": [
+      "or.inv.base_stock"
+    ]
+  },
+  {
+    "id": "or.inv.bullwhip",
+    "encompasses": [
+      "or.inv.multi_echelon"
+    ]
+  },
+  {
+    "id": "or.q.kendall_little",
+    "encompasses": [
+      "prob.process.queue",
+      "prob.process.renewal"
+    ]
+  },
+  {
+    "id": "or.q.mm1",
+    "encompasses": [
+      "or.q.kendall_little",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "or.q.mmc",
+    "encompasses": [
+      "or.q.mm1"
+    ]
+  },
+  {
+    "id": "or.q.finite_erlang_b",
+    "encompasses": [
+      "or.q.mmc"
+    ]
+  },
+  {
+    "id": "or.q.mg1_pk",
+    "encompasses": [
+      "or.q.mm1",
+      "stat.adv.variance"
+    ]
+  },
+  {
+    "id": "or.q.priority_queues",
+    "encompasses": [
+      "or.q.mg1_pk"
+    ]
+  },
+  {
+    "id": "or.q.burke_tandem",
+    "encompasses": [
+      "or.q.mm1"
+    ]
+  },
+  {
+    "id": "or.q.jackson_open",
+    "encompasses": [
+      "or.q.burke_tandem",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "or.q.closed_gordon_newell",
+    "encompasses": [
+      "or.q.jackson_open"
+    ]
+  },
+  {
+    "id": "or.q.kingman_heavy_traffic",
+    "encompasses": [
+      "or.q.mg1_pk"
+    ]
+  },
+  {
+    "id": "or.mdp.finite_dp",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "or.mdp.discounted_mdp",
+    "encompasses": [
+      "or.mdp.finite_dp"
+    ]
+  },
+  {
+    "id": "or.mdp.value_iteration",
+    "encompasses": [
+      "or.mdp.discounted_mdp"
+    ]
+  },
+  {
+    "id": "or.mdp.policy_iteration",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "or.mdp.lp_mdp",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "optim.lp_dual"
+    ]
+  },
+  {
+    "id": "or.mdp.average_reward",
+    "encompasses": [
+      "or.mdp.policy_iteration",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "or.mdp.optimal_stopping",
+    "encompasses": [
+      "or.mdp.finite_dp",
+      "prob.martingale.stopping"
+    ]
+  },
+  {
+    "id": "or.mdp.multi_armed_bandits",
+    "encompasses": [
+      "or.mdp.discounted_mdp",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "or.mdp.gittins_ucb",
+    "encompasses": [
+      "or.mdp.multi_armed_bandits"
+    ]
+  },
+  {
+    "id": "or.mdp.approximate_dp",
+    "encompasses": [
+      "or.mdp.value_iteration"
+    ]
+  },
+  {
+    "id": "or.rel.coherent_systems",
+    "encompasses": [
+      "prob.rel.series",
+      "prob.rel.parallel"
+    ]
+  },
+  {
+    "id": "or.rel.k_out_of_n",
+    "encompasses": [
+      "or.rel.coherent_systems",
+      "prob.dist.binomial"
+    ]
+  },
+  {
+    "id": "or.rel.birnbaum_importance",
+    "encompasses": [
+      "or.rel.k_out_of_n"
+    ]
+  },
+  {
+    "id": "or.rel.renewal_reward",
+    "encompasses": [
+      "prob.process.renewal",
+      "prob.rel.weibull"
+    ]
+  },
+  {
+    "id": "or.rel.block_maintenance",
+    "encompasses": [
+      "or.rel.renewal_reward"
+    ]
+  },
+  {
+    "id": "or.rel.des_architecture",
+    "encompasses": [
+      "or.q.kendall_little",
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "or.rel.inverse_transform",
+    "encompasses": [
+      "numa.stochastic.rng"
+    ]
+  },
+  {
+    "id": "or.rel.crn_antithetic",
+    "encompasses": [
+      "or.rel.inverse_transform",
+      "numa.stochastic.antithetic"
+    ]
+  },
+  {
+    "id": "or.rel.control_stratified",
+    "encompasses": [
+      "or.rel.crn_antithetic",
+      "numa.stochastic.control_variates"
+    ]
+  },
+  {
+    "id": "or.rel.steady_state_sim",
+    "encompasses": [
+      "or.rel.des_architecture",
+      "stat.adv.variance"
+    ]
   }
 ]

@@ -44,6 +44,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/numerical"
 	"github.com/chuma-beep/mathua/internal/generator/numtheory"
 	"github.com/chuma-beep/mathua/internal/generator/odes"
+	"github.com/chuma-beep/mathua/internal/generator/operationsresearch"
 	"github.com/chuma-beep/mathua/internal/generator/optimization"
 	"github.com/chuma-beep/mathua/internal/generator/prealgebra"
 	"github.com/chuma-beep/mathua/internal/generator/precalculus"
@@ -101,6 +102,7 @@ func Register(reg *generator.Registry) {
 	actuarialmath.Register(reg)
 	mathbiology.Register(reg)
 	signalcontrol.Register(reg)
+	operationsresearch.Register(reg)
 	realanalysis.Register(reg)
 }
 

@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3830,
-  "unit_count": 266,
+  "concept_count": 3880,
+  "unit_count": 277,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -5837,6 +5837,217 @@
         "numa.stochastic.gibbs"
       ],
       "concept_count": 1
+    },
+    {
+      "id": "operations_research.b5",
+      "title": "Operations Research · Stage 6",
+      "domain": "operations_research",
+      "band": 5,
+      "depth_min": 17,
+      "depth_max": 17,
+      "subdomains": [
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.rel.renewal_reward"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "operations_research.b6",
+      "title": "Operations Research · Stage 7",
+      "domain": "operations_research",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 20,
+      "subdomains": [
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.q.burke_tandem",
+        "or.q.kendall_little",
+        "or.q.mg1_pk",
+        "or.q.mm1",
+        "or.q.mmc",
+        "or.rel.block_maintenance",
+        "or.rel.coherent_systems",
+        "or.rel.k_out_of_n"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "operations_research.b7",
+      "title": "Operations Research · Stage 8",
+      "domain": "operations_research",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.q.finite_erlang_b",
+        "or.q.jackson_open",
+        "or.q.kingman_heavy_traffic",
+        "or.q.priority_queues",
+        "or.rel.birnbaum_importance"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "operations_research.b8",
+      "title": "Operations Research · Stage 9",
+      "domain": "operations_research",
+      "band": 8,
+      "depth_min": 24,
+      "depth_max": 25,
+      "subdomains": [
+        "or.network_flows",
+        "or.queueing"
+      ],
+      "concept_ids": [
+        "or.net.cpm_scheduling",
+        "or.net.pert_uncertainty",
+        "or.q.closed_gordon_newell"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "operations_research.b9",
+      "title": "Operations Research · Stage 10",
+      "domain": "operations_research",
+      "band": 9,
+      "depth_min": 28,
+      "depth_max": 29,
+      "subdomains": [
+        "or.mdp_dp"
+      ],
+      "concept_ids": [
+        "or.mdp.discounted_mdp",
+        "or.mdp.finite_dp",
+        "or.mdp.optimal_stopping"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "operations_research.b10",
+      "title": "Operations Research · Stage 11",
+      "domain": "operations_research",
+      "band": 10,
+      "depth_min": 30,
+      "depth_max": 32,
+      "subdomains": [
+        "or.mdp_dp",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.mdp.approximate_dp",
+        "or.mdp.average_reward",
+        "or.mdp.gittins_ucb",
+        "or.mdp.multi_armed_bandits",
+        "or.mdp.policy_iteration",
+        "or.mdp.value_iteration",
+        "or.rel.des_architecture",
+        "or.rel.steady_state_sim"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "operations_research.b11",
+      "title": "Operations Research · Stage 12",
+      "domain": "operations_research",
+      "band": 11,
+      "depth_min": 34,
+      "depth_max": 35,
+      "subdomains": [
+        "or.inventory_supply"
+      ],
+      "concept_ids": [
+        "or.inv.base_stock",
+        "or.inv.eoq",
+        "or.inv.eoq_discounts",
+        "or.inv.newsvendor",
+        "or.inv.qr_safety_stock",
+        "or.inv.wagner_whitin"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "operations_research.b12",
+      "title": "Operations Research · Stage 13",
+      "domain": "operations_research",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.inv.bullwhip",
+        "or.inv.multi_echelon",
+        "or.inv.risk_pooling",
+        "or.inv.s_s_policy",
+        "or.mdp.lp_mdp",
+        "or.net.min_cost_flow",
+        "or.net.time_cost_crashing"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "operations_research.b13",
+      "title": "Operations Research · Stage 14",
+      "domain": "operations_research",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 40,
+      "subdomains": [
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.net.network_simplex",
+        "or.net.transportation_assign"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "operations_research.b14",
+      "title": "Operations Research · Stage 15",
+      "domain": "operations_research",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "or.network_flows",
+        "or.reliability_sim"
+      ],
+      "concept_ids": [
+        "or.net.facility_location",
+        "or.net.tsp_vrp",
+        "or.rel.control_stratified",
+        "or.rel.crn_antithetic",
+        "or.rel.inverse_transform"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "operations_research.b15",
+      "title": "Operations Research · Stage 16",
+      "domain": "operations_research",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 47,
+      "subdomains": [
+        "or.network_flows"
+      ],
+      "concept_ids": [
+        "or.net.multicommodity",
+        "or.net.steiner_network_design"
+      ],
+      "concept_count": 2
     },
     {
       "id": "optimization.b11",

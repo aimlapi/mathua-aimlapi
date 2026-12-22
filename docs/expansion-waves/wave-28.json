@@ -1,0 +1,2490 @@
+{
+  "wave": 28,
+  "pilot_size": 10,
+  "domain_adds": {
+    "operations_research": 50
+  },
+  "concepts": [
+    {
+      "id": "or.net.min_cost_flow",
+      "label": "Minimum-cost network flow and total unimodularity",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "graph.max_flow",
+        "optim.lp_standard_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Minimum-cost network flow and total unimodularity: definitions and notation",
+        "Minimum-cost network flow and total unimodularity: core result",
+        "Minimum-cost network flow and total unimodularity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Minimum-cost network flow and total unimodularity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Minimum-cost network flow and total unimodularity",
+            "Identify the variables, constraints and hypotheses in Minimum-cost network flow and total unimodularity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Minimum-cost network flow and total unimodularity: core result",
+          "subgoals": [
+            "Explain the central statement for Minimum-cost network flow and total unimodularity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Minimum-cost network flow and total unimodularity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Minimum-cost network flow and total unimodularity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.min_cost_flow.md"
+    },
+    {
+      "id": "or.net.network_simplex",
+      "label": "Spanning-tree bases and network simplex",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.min_cost_flow",
+        "optim.simplex_pivot"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Spanning-tree bases and network simplex: definitions and notation",
+        "Spanning-tree bases and network simplex: core result",
+        "Spanning-tree bases and network simplex: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Spanning-tree bases and network simplex: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Spanning-tree bases and network simplex",
+            "Identify the variables, constraints and hypotheses in Spanning-tree bases and network simplex",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Spanning-tree bases and network simplex: core result",
+          "subgoals": [
+            "Explain the central statement for Spanning-tree bases and network simplex in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Spanning-tree bases and network simplex: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Spanning-tree bases and network simplex",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.network_simplex.md"
+    },
+    {
+      "id": "or.net.transportation_assign",
+      "label": "Transportation and assignment problems",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.min_cost_flow",
+        "optim.transportation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Transportation and assignment problems: definitions and notation",
+        "Transportation and assignment problems: core result",
+        "Transportation and assignment problems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Transportation and assignment problems: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Transportation and assignment problems",
+            "Identify the variables, constraints and hypotheses in Transportation and assignment problems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Transportation and assignment problems: core result",
+          "subgoals": [
+            "Explain the central statement for Transportation and assignment problems in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Transportation and assignment problems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Transportation and assignment problems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.transportation_assign.md"
+    },
+    {
+      "id": "or.net.multicommodity",
+      "label": "Multi-commodity flow and LP relaxations",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.min_cost_flow",
+        "optim.column_generation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multi-commodity flow and LP relaxations: definitions and notation",
+        "Multi-commodity flow and LP relaxations: core result",
+        "Multi-commodity flow and LP relaxations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multi-commodity flow and LP relaxations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multi-commodity flow and LP relaxations",
+            "Identify the variables, constraints and hypotheses in Multi-commodity flow and LP relaxations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multi-commodity flow and LP relaxations: core result",
+          "subgoals": [
+            "Explain the central statement for Multi-commodity flow and LP relaxations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multi-commodity flow and LP relaxations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multi-commodity flow and LP relaxations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.multicommodity.md"
+    },
+    {
+      "id": "or.net.cpm_scheduling",
+      "label": "Critical path method and activity slack",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "graph.dag_paths"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Critical path method and activity slack: definitions and notation",
+        "Critical path method and activity slack: core result",
+        "Critical path method and activity slack: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Critical path method and activity slack: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Critical path method and activity slack",
+            "Identify the variables, constraints and hypotheses in Critical path method and activity slack",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Critical path method and activity slack: core result",
+          "subgoals": [
+            "Explain the central statement for Critical path method and activity slack in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Critical path method and activity slack: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Critical path method and activity slack",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.cpm_scheduling.md"
+    },
+    {
+      "id": "or.net.pert_uncertainty",
+      "label": "PERT stochastic project scheduling",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.cpm_scheduling",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "PERT stochastic project scheduling: definitions and notation",
+        "PERT stochastic project scheduling: core result",
+        "PERT stochastic project scheduling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "PERT stochastic project scheduling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for PERT stochastic project scheduling",
+            "Identify the variables, constraints and hypotheses in PERT stochastic project scheduling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "PERT stochastic project scheduling: core result",
+          "subgoals": [
+            "Explain the central statement for PERT stochastic project scheduling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "PERT stochastic project scheduling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for PERT stochastic project scheduling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.pert_uncertainty.md"
+    },
+    {
+      "id": "or.net.time_cost_crashing",
+      "label": "Project crashing and time-cost tradeoffs",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.cpm_scheduling",
+        "optim.lp_standard_form"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Project crashing and time-cost tradeoffs: definitions and notation",
+        "Project crashing and time-cost tradeoffs: core result",
+        "Project crashing and time-cost tradeoffs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Project crashing and time-cost tradeoffs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Project crashing and time-cost tradeoffs",
+            "Identify the variables, constraints and hypotheses in Project crashing and time-cost tradeoffs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Project crashing and time-cost tradeoffs: core result",
+          "subgoals": [
+            "Explain the central statement for Project crashing and time-cost tradeoffs in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Project crashing and time-cost tradeoffs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Project crashing and time-cost tradeoffs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.time_cost_crashing.md"
+    },
+    {
+      "id": "or.net.facility_location",
+      "label": "Uncapacitated and capacitated facility location",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "optim.facility_location",
+        "or.net.transportation_assign"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uncapacitated and capacitated facility location: definitions and notation",
+        "Uncapacitated and capacitated facility location: core result",
+        "Uncapacitated and capacitated facility location: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uncapacitated and capacitated facility location: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uncapacitated and capacitated facility location",
+            "Identify the variables, constraints and hypotheses in Uncapacitated and capacitated facility location",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uncapacitated and capacitated facility location: core result",
+          "subgoals": [
+            "Explain the central statement for Uncapacitated and capacitated facility location in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uncapacitated and capacitated facility location: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uncapacitated and capacitated facility location",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.facility_location.md"
+    },
+    {
+      "id": "or.net.tsp_vrp",
+      "label": "Traveling salesman and vehicle routing formulations",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "optim.tsp_relaxation",
+        "or.net.facility_location"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Traveling salesman and vehicle routing formulations: definitions and notation",
+        "Traveling salesman and vehicle routing formulations: core result",
+        "Traveling salesman and vehicle routing formulations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Traveling salesman and vehicle routing formulations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Traveling salesman and vehicle routing formulations",
+            "Identify the variables, constraints and hypotheses in Traveling salesman and vehicle routing formulations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Traveling salesman and vehicle routing formulations: core result",
+          "subgoals": [
+            "Explain the central statement for Traveling salesman and vehicle routing formulations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Traveling salesman and vehicle routing formulations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Traveling salesman and vehicle routing formulations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.tsp_vrp.md"
+    },
+    {
+      "id": "or.net.steiner_network_design",
+      "label": "Fixed-charge network design and cut inequalities",
+      "domain": "operations_research",
+      "subdomain": "or.network_flows",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.net.multicommodity",
+        "optim.cutting_plane"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fixed-charge network design and cut inequalities: definitions and notation",
+        "Fixed-charge network design and cut inequalities: core result",
+        "Fixed-charge network design and cut inequalities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fixed-charge network design and cut inequalities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fixed-charge network design and cut inequalities",
+            "Identify the variables, constraints and hypotheses in Fixed-charge network design and cut inequalities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fixed-charge network design and cut inequalities: core result",
+          "subgoals": [
+            "Explain the central statement for Fixed-charge network design and cut inequalities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fixed-charge network design and cut inequalities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fixed-charge network design and cut inequalities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.net.steiner_network_design.md"
+    },
+    {
+      "id": "or.inv.eoq",
+      "label": "Economic order quantity and square-root law",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "calc.deriv.optimization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Economic order quantity and square-root law: definitions and notation",
+        "Economic order quantity and square-root law: core result",
+        "Economic order quantity and square-root law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Economic order quantity and square-root law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Economic order quantity and square-root law",
+            "Identify the variables, constraints and hypotheses in Economic order quantity and square-root law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Economic order quantity and square-root law: core result",
+          "subgoals": [
+            "Explain the central statement for Economic order quantity and square-root law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Economic order quantity and square-root law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Economic order quantity and square-root law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.eoq.md"
+    },
+    {
+      "id": "or.inv.eoq_discounts",
+      "label": "Production lot size and quantity discounts",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.eoq"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Production lot size and quantity discounts: definitions and notation",
+        "Production lot size and quantity discounts: core result",
+        "Production lot size and quantity discounts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Production lot size and quantity discounts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Production lot size and quantity discounts",
+            "Identify the variables, constraints and hypotheses in Production lot size and quantity discounts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Production lot size and quantity discounts: core result",
+          "subgoals": [
+            "Explain the central statement for Production lot size and quantity discounts in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Production lot size and quantity discounts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Production lot size and quantity discounts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.eoq_discounts.md"
+    },
+    {
+      "id": "or.inv.wagner_whitin",
+      "label": "Dynamic lot sizing and Wagner-Whitin property",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.eoq",
+        "discrete.algorithms.dynamic_programming"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dynamic lot sizing and Wagner-Whitin property: definitions and notation",
+        "Dynamic lot sizing and Wagner-Whitin property: core result",
+        "Dynamic lot sizing and Wagner-Whitin property: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dynamic lot sizing and Wagner-Whitin property: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dynamic lot sizing and Wagner-Whitin property",
+            "Identify the variables, constraints and hypotheses in Dynamic lot sizing and Wagner-Whitin property",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dynamic lot sizing and Wagner-Whitin property: core result",
+          "subgoals": [
+            "Explain the central statement for Dynamic lot sizing and Wagner-Whitin property in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dynamic lot sizing and Wagner-Whitin property: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dynamic lot sizing and Wagner-Whitin property",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.wagner_whitin.md"
+    },
+    {
+      "id": "or.inv.newsvendor",
+      "label": "Single-period newsvendor model and critical fractile",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.expect.total",
+        "calc.deriv.optimization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Single-period newsvendor model and critical fractile: definitions and notation",
+        "Single-period newsvendor model and critical fractile: core result",
+        "Single-period newsvendor model and critical fractile: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Single-period newsvendor model and critical fractile: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Single-period newsvendor model and critical fractile",
+            "Identify the variables, constraints and hypotheses in Single-period newsvendor model and critical fractile",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Single-period newsvendor model and critical fractile: core result",
+          "subgoals": [
+            "Explain the central statement for Single-period newsvendor model and critical fractile in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Single-period newsvendor model and critical fractile: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Single-period newsvendor model and critical fractile",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.newsvendor.md"
+    },
+    {
+      "id": "or.inv.base_stock",
+      "label": "Periodic-review base-stock policies",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.newsvendor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Periodic-review base-stock policies: definitions and notation",
+        "Periodic-review base-stock policies: core result",
+        "Periodic-review base-stock policies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Periodic-review base-stock policies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Periodic-review base-stock policies",
+            "Identify the variables, constraints and hypotheses in Periodic-review base-stock policies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Periodic-review base-stock policies: core result",
+          "subgoals": [
+            "Explain the central statement for Periodic-review base-stock policies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Periodic-review base-stock policies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Periodic-review base-stock policies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.base_stock.md"
+    },
+    {
+      "id": "or.inv.s_s_policy",
+      "label": "Fixed ordering costs and (s, S) inventory policies",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.base_stock",
+        "or.inv.wagner_whitin"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fixed ordering costs and (s, S) inventory policies: definitions and notation",
+        "Fixed ordering costs and (s, S) inventory policies: core result",
+        "Fixed ordering costs and (s, S) inventory policies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fixed ordering costs and (s, S) inventory policies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fixed ordering costs and (s, S) inventory policies",
+            "Identify the variables, constraints and hypotheses in Fixed ordering costs and (s, S) inventory policies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fixed ordering costs and (s, S) inventory policies: core result",
+          "subgoals": [
+            "Explain the central statement for Fixed ordering costs and (s, S) inventory policies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fixed ordering costs and (s, S) inventory policies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fixed ordering costs and (s, S) inventory policies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.s_s_policy.md"
+    },
+    {
+      "id": "or.inv.qr_safety_stock",
+      "label": "Continuous-review (Q, R) policies and safety stock",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.eoq",
+        "or.inv.newsvendor"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuous-review (Q, R) policies and safety stock: definitions and notation",
+        "Continuous-review (Q, R) policies and safety stock: core result",
+        "Continuous-review (Q, R) policies and safety stock: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuous-review (Q, R) policies and safety stock: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuous-review (Q, R) policies and safety stock",
+            "Identify the variables, constraints and hypotheses in Continuous-review (Q, R) policies and safety stock",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuous-review (Q, R) policies and safety stock: core result",
+          "subgoals": [
+            "Explain the central statement for Continuous-review (Q, R) policies and safety stock in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuous-review (Q, R) policies and safety stock: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuous-review (Q, R) policies and safety stock",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.qr_safety_stock.md"
+    },
+    {
+      "id": "or.inv.risk_pooling",
+      "label": "Inventory risk pooling and square-root consolidation",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.qr_safety_stock",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inventory risk pooling and square-root consolidation: definitions and notation",
+        "Inventory risk pooling and square-root consolidation: core result",
+        "Inventory risk pooling and square-root consolidation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inventory risk pooling and square-root consolidation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inventory risk pooling and square-root consolidation",
+            "Identify the variables, constraints and hypotheses in Inventory risk pooling and square-root consolidation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inventory risk pooling and square-root consolidation: core result",
+          "subgoals": [
+            "Explain the central statement for Inventory risk pooling and square-root consolidation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inventory risk pooling and square-root consolidation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inventory risk pooling and square-root consolidation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.risk_pooling.md"
+    },
+    {
+      "id": "or.inv.multi_echelon",
+      "label": "Multi-echelon serial supply chains and Clark-Scarf",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.base_stock"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multi-echelon serial supply chains and Clark-Scarf: definitions and notation",
+        "Multi-echelon serial supply chains and Clark-Scarf: core result",
+        "Multi-echelon serial supply chains and Clark-Scarf: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multi-echelon serial supply chains and Clark-Scarf: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multi-echelon serial supply chains and Clark-Scarf",
+            "Identify the variables, constraints and hypotheses in Multi-echelon serial supply chains and Clark-Scarf",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multi-echelon serial supply chains and Clark-Scarf: core result",
+          "subgoals": [
+            "Explain the central statement for Multi-echelon serial supply chains and Clark-Scarf in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multi-echelon serial supply chains and Clark-Scarf: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multi-echelon serial supply chains and Clark-Scarf",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.multi_echelon.md"
+    },
+    {
+      "id": "or.inv.bullwhip",
+      "label": "Information distortion and the bullwhip effect",
+      "domain": "operations_research",
+      "subdomain": "or.inventory_supply",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.inv.multi_echelon"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Information distortion and the bullwhip effect: definitions and notation",
+        "Information distortion and the bullwhip effect: core result",
+        "Information distortion and the bullwhip effect: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Information distortion and the bullwhip effect: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Information distortion and the bullwhip effect",
+            "Identify the variables, constraints and hypotheses in Information distortion and the bullwhip effect",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Information distortion and the bullwhip effect: core result",
+          "subgoals": [
+            "Explain the central statement for Information distortion and the bullwhip effect in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Information distortion and the bullwhip effect: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Information distortion and the bullwhip effect",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.inv.bullwhip.md"
+    },
+    {
+      "id": "or.q.kendall_little",
+      "label": "Kendall notation and Little's law",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.process.queue",
+        "prob.process.renewal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kendall notation and Little's law: definitions and notation",
+        "Kendall notation and Little's law: core result",
+        "Kendall notation and Little's law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kendall notation and Little's law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kendall notation and Little's law",
+            "Identify the variables, constraints and hypotheses in Kendall notation and Little's law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kendall notation and Little's law: core result",
+          "subgoals": [
+            "Explain the central statement for Kendall notation and Little's law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kendall notation and Little's law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kendall notation and Little's law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.kendall_little.md"
+    },
+    {
+      "id": "or.q.mm1",
+      "label": "M/M/1 birth-death queue and stability",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.kendall_little",
+        "prob.process.stationary"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "M/M/1 birth-death queue and stability: definitions and notation",
+        "M/M/1 birth-death queue and stability: core result",
+        "M/M/1 birth-death queue and stability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "M/M/1 birth-death queue and stability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for M/M/1 birth-death queue and stability",
+            "Identify the variables, constraints and hypotheses in M/M/1 birth-death queue and stability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "M/M/1 birth-death queue and stability: core result",
+          "subgoals": [
+            "Explain the central statement for M/M/1 birth-death queue and stability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "M/M/1 birth-death queue and stability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for M/M/1 birth-death queue and stability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.mm1.md"
+    },
+    {
+      "id": "or.q.mmc",
+      "label": "Multi-server M/M/c queues and Erlang C formula",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mm1"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multi-server M/M/c queues and Erlang C formula: definitions and notation",
+        "Multi-server M/M/c queues and Erlang C formula: core result",
+        "Multi-server M/M/c queues and Erlang C formula: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multi-server M/M/c queues and Erlang C formula: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multi-server M/M/c queues and Erlang C formula",
+            "Identify the variables, constraints and hypotheses in Multi-server M/M/c queues and Erlang C formula",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multi-server M/M/c queues and Erlang C formula: core result",
+          "subgoals": [
+            "Explain the central statement for Multi-server M/M/c queues and Erlang C formula in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multi-server M/M/c queues and Erlang C formula: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multi-server M/M/c queues and Erlang C formula",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.mmc.md"
+    },
+    {
+      "id": "or.q.finite_erlang_b",
+      "label": "Finite-buffer M/M/c/K and Erlang B loss systems",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mmc"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finite-buffer M/M/c/K and Erlang B loss systems: definitions and notation",
+        "Finite-buffer M/M/c/K and Erlang B loss systems: core result",
+        "Finite-buffer M/M/c/K and Erlang B loss systems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finite-buffer M/M/c/K and Erlang B loss systems: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finite-buffer M/M/c/K and Erlang B loss systems",
+            "Identify the variables, constraints and hypotheses in Finite-buffer M/M/c/K and Erlang B loss systems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finite-buffer M/M/c/K and Erlang B loss systems: core result",
+          "subgoals": [
+            "Explain the central statement for Finite-buffer M/M/c/K and Erlang B loss systems in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finite-buffer M/M/c/K and Erlang B loss systems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finite-buffer M/M/c/K and Erlang B loss systems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.finite_erlang_b.md"
+    },
+    {
+      "id": "or.q.mg1_pk",
+      "label": "M/G/1 queue and Pollaczek-Khinchine formula",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mm1",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "M/G/1 queue and Pollaczek-Khinchine formula: definitions and notation",
+        "M/G/1 queue and Pollaczek-Khinchine formula: core result",
+        "M/G/1 queue and Pollaczek-Khinchine formula: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "M/G/1 queue and Pollaczek-Khinchine formula: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for M/G/1 queue and Pollaczek-Khinchine formula",
+            "Identify the variables, constraints and hypotheses in M/G/1 queue and Pollaczek-Khinchine formula",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "M/G/1 queue and Pollaczek-Khinchine formula: core result",
+          "subgoals": [
+            "Explain the central statement for M/G/1 queue and Pollaczek-Khinchine formula in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "M/G/1 queue and Pollaczek-Khinchine formula: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for M/G/1 queue and Pollaczek-Khinchine formula",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.mg1_pk.md"
+    },
+    {
+      "id": "or.q.priority_queues",
+      "label": "Nonpreemptive priority queues and c-mu rule",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mg1_pk"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Nonpreemptive priority queues and c-mu rule: definitions and notation",
+        "Nonpreemptive priority queues and c-mu rule: core result",
+        "Nonpreemptive priority queues and c-mu rule: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Nonpreemptive priority queues and c-mu rule: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Nonpreemptive priority queues and c-mu rule",
+            "Identify the variables, constraints and hypotheses in Nonpreemptive priority queues and c-mu rule",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Nonpreemptive priority queues and c-mu rule: core result",
+          "subgoals": [
+            "Explain the central statement for Nonpreemptive priority queues and c-mu rule in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Nonpreemptive priority queues and c-mu rule: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Nonpreemptive priority queues and c-mu rule",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.priority_queues.md"
+    },
+    {
+      "id": "or.q.burke_tandem",
+      "label": "Burke's theorem and tandem exponential queues",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mm1"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Burke's theorem and tandem exponential queues: definitions and notation",
+        "Burke's theorem and tandem exponential queues: core result",
+        "Burke's theorem and tandem exponential queues: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Burke's theorem and tandem exponential queues: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Burke's theorem and tandem exponential queues",
+            "Identify the variables, constraints and hypotheses in Burke's theorem and tandem exponential queues",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Burke's theorem and tandem exponential queues: core result",
+          "subgoals": [
+            "Explain the central statement for Burke's theorem and tandem exponential queues in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Burke's theorem and tandem exponential queues: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Burke's theorem and tandem exponential queues",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.burke_tandem.md"
+    },
+    {
+      "id": "or.q.jackson_open",
+      "label": "Open Jackson queueing networks",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.burke_tandem",
+        "linalg.systems.matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Open Jackson queueing networks: definitions and notation",
+        "Open Jackson queueing networks: core result",
+        "Open Jackson queueing networks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Open Jackson queueing networks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Open Jackson queueing networks",
+            "Identify the variables, constraints and hypotheses in Open Jackson queueing networks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Open Jackson queueing networks: core result",
+          "subgoals": [
+            "Explain the central statement for Open Jackson queueing networks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Open Jackson queueing networks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Open Jackson queueing networks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.jackson_open.md"
+    },
+    {
+      "id": "or.q.closed_gordon_newell",
+      "label": "Closed queueing networks and mean-value analysis",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.jackson_open"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Closed queueing networks and mean-value analysis: definitions and notation",
+        "Closed queueing networks and mean-value analysis: core result",
+        "Closed queueing networks and mean-value analysis: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Closed queueing networks and mean-value analysis: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Closed queueing networks and mean-value analysis",
+            "Identify the variables, constraints and hypotheses in Closed queueing networks and mean-value analysis",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Closed queueing networks and mean-value analysis: core result",
+          "subgoals": [
+            "Explain the central statement for Closed queueing networks and mean-value analysis in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Closed queueing networks and mean-value analysis: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Closed queueing networks and mean-value analysis",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.closed_gordon_newell.md"
+    },
+    {
+      "id": "or.q.kingman_heavy_traffic",
+      "label": "G/G/1 Kingman approximation and heavy traffic",
+      "domain": "operations_research",
+      "subdomain": "or.queueing",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.mg1_pk"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "G/G/1 Kingman approximation and heavy traffic: definitions and notation",
+        "G/G/1 Kingman approximation and heavy traffic: core result",
+        "G/G/1 Kingman approximation and heavy traffic: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "G/G/1 Kingman approximation and heavy traffic: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for G/G/1 Kingman approximation and heavy traffic",
+            "Identify the variables, constraints and hypotheses in G/G/1 Kingman approximation and heavy traffic",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "G/G/1 Kingman approximation and heavy traffic: core result",
+          "subgoals": [
+            "Explain the central statement for G/G/1 Kingman approximation and heavy traffic in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "G/G/1 Kingman approximation and heavy traffic: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for G/G/1 Kingman approximation and heavy traffic",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.q.kingman_heavy_traffic.md"
+    },
+    {
+      "id": "or.mdp.finite_dp",
+      "label": "Finite-horizon dynamic programming and Bellman recursion",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "discrete.algorithms.dynamic_programming",
+        "prob.process.markov_chain"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finite-horizon dynamic programming and Bellman recursion: definitions and notation",
+        "Finite-horizon dynamic programming and Bellman recursion: core result",
+        "Finite-horizon dynamic programming and Bellman recursion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finite-horizon dynamic programming and Bellman recursion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finite-horizon dynamic programming and Bellman recursion",
+            "Identify the variables, constraints and hypotheses in Finite-horizon dynamic programming and Bellman recursion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finite-horizon dynamic programming and Bellman recursion: core result",
+          "subgoals": [
+            "Explain the central statement for Finite-horizon dynamic programming and Bellman recursion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finite-horizon dynamic programming and Bellman recursion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finite-horizon dynamic programming and Bellman recursion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.finite_dp.md"
+    },
+    {
+      "id": "or.mdp.discounted_mdp",
+      "label": "Infinite-horizon discounted Markov decision processes",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.finite_dp"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Infinite-horizon discounted Markov decision processes: definitions and notation",
+        "Infinite-horizon discounted Markov decision processes: core result",
+        "Infinite-horizon discounted Markov decision processes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Infinite-horizon discounted Markov decision processes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Infinite-horizon discounted Markov decision processes",
+            "Identify the variables, constraints and hypotheses in Infinite-horizon discounted Markov decision processes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Infinite-horizon discounted Markov decision processes: core result",
+          "subgoals": [
+            "Explain the central statement for Infinite-horizon discounted Markov decision processes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Infinite-horizon discounted Markov decision processes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Infinite-horizon discounted Markov decision processes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.discounted_mdp.md"
+    },
+    {
+      "id": "or.mdp.value_iteration",
+      "label": "Value iteration and contraction error bounds",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.discounted_mdp"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Value iteration and contraction error bounds: definitions and notation",
+        "Value iteration and contraction error bounds: core result",
+        "Value iteration and contraction error bounds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Value iteration and contraction error bounds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Value iteration and contraction error bounds",
+            "Identify the variables, constraints and hypotheses in Value iteration and contraction error bounds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Value iteration and contraction error bounds: core result",
+          "subgoals": [
+            "Explain the central statement for Value iteration and contraction error bounds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Value iteration and contraction error bounds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Value iteration and contraction error bounds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.value_iteration.md"
+    },
+    {
+      "id": "or.mdp.policy_iteration",
+      "label": "Policy evaluation and Howard policy iteration",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.discounted_mdp",
+        "linalg.systems.matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Policy evaluation and Howard policy iteration: definitions and notation",
+        "Policy evaluation and Howard policy iteration: core result",
+        "Policy evaluation and Howard policy iteration: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Policy evaluation and Howard policy iteration: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Policy evaluation and Howard policy iteration",
+            "Identify the variables, constraints and hypotheses in Policy evaluation and Howard policy iteration",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Policy evaluation and Howard policy iteration: core result",
+          "subgoals": [
+            "Explain the central statement for Policy evaluation and Howard policy iteration in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Policy evaluation and Howard policy iteration: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Policy evaluation and Howard policy iteration",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.policy_iteration.md"
+    },
+    {
+      "id": "or.mdp.lp_mdp",
+      "label": "Linear programming formulation of discounted MDPs",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.discounted_mdp",
+        "optim.lp_dual"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear programming formulation of discounted MDPs: definitions and notation",
+        "Linear programming formulation of discounted MDPs: core result",
+        "Linear programming formulation of discounted MDPs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear programming formulation of discounted MDPs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear programming formulation of discounted MDPs",
+            "Identify the variables, constraints and hypotheses in Linear programming formulation of discounted MDPs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear programming formulation of discounted MDPs: core result",
+          "subgoals": [
+            "Explain the central statement for Linear programming formulation of discounted MDPs in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear programming formulation of discounted MDPs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear programming formulation of discounted MDPs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.lp_mdp.md"
+    },
+    {
+      "id": "or.mdp.average_reward",
+      "label": "Average-reward MDPs and relative value iteration",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.policy_iteration",
+        "prob.process.stationary"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Average-reward MDPs and relative value iteration: definitions and notation",
+        "Average-reward MDPs and relative value iteration: core result",
+        "Average-reward MDPs and relative value iteration: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Average-reward MDPs and relative value iteration: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Average-reward MDPs and relative value iteration",
+            "Identify the variables, constraints and hypotheses in Average-reward MDPs and relative value iteration",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Average-reward MDPs and relative value iteration: core result",
+          "subgoals": [
+            "Explain the central statement for Average-reward MDPs and relative value iteration in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Average-reward MDPs and relative value iteration: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Average-reward MDPs and relative value iteration",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.average_reward.md"
+    },
+    {
+      "id": "or.mdp.optimal_stopping",
+      "label": "Optimal stopping and the secretary problem",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.finite_dp",
+        "prob.martingale.stopping"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Optimal stopping and the secretary problem: definitions and notation",
+        "Optimal stopping and the secretary problem: core result",
+        "Optimal stopping and the secretary problem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Optimal stopping and the secretary problem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Optimal stopping and the secretary problem",
+            "Identify the variables, constraints and hypotheses in Optimal stopping and the secretary problem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Optimal stopping and the secretary problem: core result",
+          "subgoals": [
+            "Explain the central statement for Optimal stopping and the secretary problem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Optimal stopping and the secretary problem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Optimal stopping and the secretary problem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.optimal_stopping.md"
+    },
+    {
+      "id": "or.mdp.multi_armed_bandits",
+      "label": "Multi-armed bandits and regret lower bounds",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.discounted_mdp",
+        "info.meas.kl_gibbs"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multi-armed bandits and regret lower bounds: definitions and notation",
+        "Multi-armed bandits and regret lower bounds: core result",
+        "Multi-armed bandits and regret lower bounds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multi-armed bandits and regret lower bounds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multi-armed bandits and regret lower bounds",
+            "Identify the variables, constraints and hypotheses in Multi-armed bandits and regret lower bounds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multi-armed bandits and regret lower bounds: core result",
+          "subgoals": [
+            "Explain the central statement for Multi-armed bandits and regret lower bounds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multi-armed bandits and regret lower bounds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multi-armed bandits and regret lower bounds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.multi_armed_bandits.md"
+    },
+    {
+      "id": "or.mdp.gittins_ucb",
+      "label": "Gittins index and upper confidence bound algorithms",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.multi_armed_bandits"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gittins index and upper confidence bound algorithms: definitions and notation",
+        "Gittins index and upper confidence bound algorithms: core result",
+        "Gittins index and upper confidence bound algorithms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gittins index and upper confidence bound algorithms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gittins index and upper confidence bound algorithms",
+            "Identify the variables, constraints and hypotheses in Gittins index and upper confidence bound algorithms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gittins index and upper confidence bound algorithms: core result",
+          "subgoals": [
+            "Explain the central statement for Gittins index and upper confidence bound algorithms in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gittins index and upper confidence bound algorithms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gittins index and upper confidence bound algorithms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.gittins_ucb.md"
+    },
+    {
+      "id": "or.mdp.approximate_dp",
+      "label": "Approximate dynamic programming and curse of dimensionality",
+      "domain": "operations_research",
+      "subdomain": "or.mdp_dp",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.mdp.value_iteration"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Approximate dynamic programming and curse of dimensionality: definitions and notation",
+        "Approximate dynamic programming and curse of dimensionality: core result",
+        "Approximate dynamic programming and curse of dimensionality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Approximate dynamic programming and curse of dimensionality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Approximate dynamic programming and curse of dimensionality",
+            "Identify the variables, constraints and hypotheses in Approximate dynamic programming and curse of dimensionality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Approximate dynamic programming and curse of dimensionality: core result",
+          "subgoals": [
+            "Explain the central statement for Approximate dynamic programming and curse of dimensionality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Approximate dynamic programming and curse of dimensionality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Approximate dynamic programming and curse of dimensionality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.mdp.approximate_dp.md"
+    },
+    {
+      "id": "or.rel.coherent_systems",
+      "label": "Coherent reliability systems and structure functions",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.rel.series",
+        "prob.rel.parallel"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Coherent reliability systems and structure functions: definitions and notation",
+        "Coherent reliability systems and structure functions: core result",
+        "Coherent reliability systems and structure functions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Coherent reliability systems and structure functions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Coherent reliability systems and structure functions",
+            "Identify the variables, constraints and hypotheses in Coherent reliability systems and structure functions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Coherent reliability systems and structure functions: core result",
+          "subgoals": [
+            "Explain the central statement for Coherent reliability systems and structure functions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Coherent reliability systems and structure functions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Coherent reliability systems and structure functions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.coherent_systems.md"
+    },
+    {
+      "id": "or.rel.k_out_of_n",
+      "label": "Series, parallel and k-out-of-n system reliability",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.coherent_systems",
+        "prob.dist.binomial"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Series, parallel and k-out-of-n system reliability: definitions and notation",
+        "Series, parallel and k-out-of-n system reliability: core result",
+        "Series, parallel and k-out-of-n system reliability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Series, parallel and k-out-of-n system reliability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Series, parallel and k-out-of-n system reliability",
+            "Identify the variables, constraints and hypotheses in Series, parallel and k-out-of-n system reliability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Series, parallel and k-out-of-n system reliability: core result",
+          "subgoals": [
+            "Explain the central statement for Series, parallel and k-out-of-n system reliability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Series, parallel and k-out-of-n system reliability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Series, parallel and k-out-of-n system reliability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.k_out_of_n.md"
+    },
+    {
+      "id": "or.rel.birnbaum_importance",
+      "label": "Birnbaum importance and fault-tree analysis",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.k_out_of_n"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Birnbaum importance and fault-tree analysis: definitions and notation",
+        "Birnbaum importance and fault-tree analysis: core result",
+        "Birnbaum importance and fault-tree analysis: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Birnbaum importance and fault-tree analysis: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Birnbaum importance and fault-tree analysis",
+            "Identify the variables, constraints and hypotheses in Birnbaum importance and fault-tree analysis",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Birnbaum importance and fault-tree analysis: core result",
+          "subgoals": [
+            "Explain the central statement for Birnbaum importance and fault-tree analysis in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Birnbaum importance and fault-tree analysis: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Birnbaum importance and fault-tree analysis",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.birnbaum_importance.md"
+    },
+    {
+      "id": "or.rel.renewal_reward",
+      "label": "Renewal-reward theorem and age replacement",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.process.renewal",
+        "prob.rel.weibull"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Renewal-reward theorem and age replacement: definitions and notation",
+        "Renewal-reward theorem and age replacement: core result",
+        "Renewal-reward theorem and age replacement: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Renewal-reward theorem and age replacement: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Renewal-reward theorem and age replacement",
+            "Identify the variables, constraints and hypotheses in Renewal-reward theorem and age replacement",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Renewal-reward theorem and age replacement: core result",
+          "subgoals": [
+            "Explain the central statement for Renewal-reward theorem and age replacement in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Renewal-reward theorem and age replacement: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Renewal-reward theorem and age replacement",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.renewal_reward.md"
+    },
+    {
+      "id": "or.rel.block_maintenance",
+      "label": "Block replacement and inspection policies",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.renewal_reward"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Block replacement and inspection policies: definitions and notation",
+        "Block replacement and inspection policies: core result",
+        "Block replacement and inspection policies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Block replacement and inspection policies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Block replacement and inspection policies",
+            "Identify the variables, constraints and hypotheses in Block replacement and inspection policies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Block replacement and inspection policies: core result",
+          "subgoals": [
+            "Explain the central statement for Block replacement and inspection policies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Block replacement and inspection policies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Block replacement and inspection policies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.block_maintenance.md"
+    },
+    {
+      "id": "or.rel.des_architecture",
+      "label": "Discrete-event simulation and event-calendar scheduling",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.q.kendall_little",
+        "dsa.sorting.heap"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete-event simulation and event-calendar scheduling: definitions and notation",
+        "Discrete-event simulation and event-calendar scheduling: core result",
+        "Discrete-event simulation and event-calendar scheduling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete-event simulation and event-calendar scheduling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete-event simulation and event-calendar scheduling",
+            "Identify the variables, constraints and hypotheses in Discrete-event simulation and event-calendar scheduling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete-event simulation and event-calendar scheduling: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete-event simulation and event-calendar scheduling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete-event simulation and event-calendar scheduling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete-event simulation and event-calendar scheduling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.des_architecture.md"
+    },
+    {
+      "id": "or.rel.inverse_transform",
+      "label": "Inverse-transform and acceptance-rejection sampling",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "numa.stochastic.rng"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inverse-transform and acceptance-rejection sampling: definitions and notation",
+        "Inverse-transform and acceptance-rejection sampling: core result",
+        "Inverse-transform and acceptance-rejection sampling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inverse-transform and acceptance-rejection sampling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inverse-transform and acceptance-rejection sampling",
+            "Identify the variables, constraints and hypotheses in Inverse-transform and acceptance-rejection sampling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inverse-transform and acceptance-rejection sampling: core result",
+          "subgoals": [
+            "Explain the central statement for Inverse-transform and acceptance-rejection sampling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inverse-transform and acceptance-rejection sampling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inverse-transform and acceptance-rejection sampling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.inverse_transform.md"
+    },
+    {
+      "id": "or.rel.crn_antithetic",
+      "label": "Common random numbers and antithetic variates",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.inverse_transform",
+        "numa.stochastic.antithetic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Common random numbers and antithetic variates: definitions and notation",
+        "Common random numbers and antithetic variates: core result",
+        "Common random numbers and antithetic variates: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Common random numbers and antithetic variates: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Common random numbers and antithetic variates",
+            "Identify the variables, constraints and hypotheses in Common random numbers and antithetic variates",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Common random numbers and antithetic variates: core result",
+          "subgoals": [
+            "Explain the central statement for Common random numbers and antithetic variates in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Common random numbers and antithetic variates: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Common random numbers and antithetic variates",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.crn_antithetic.md"
+    },
+    {
+      "id": "or.rel.control_stratified",
+      "label": "Control variates and stratified simulation sampling",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.crn_antithetic",
+        "numa.stochastic.control_variates"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Control variates and stratified simulation sampling: definitions and notation",
+        "Control variates and stratified simulation sampling: core result",
+        "Control variates and stratified simulation sampling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Control variates and stratified simulation sampling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Control variates and stratified simulation sampling",
+            "Identify the variables, constraints and hypotheses in Control variates and stratified simulation sampling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Control variates and stratified simulation sampling: core result",
+          "subgoals": [
+            "Explain the central statement for Control variates and stratified simulation sampling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Control variates and stratified simulation sampling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Control variates and stratified simulation sampling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.control_stratified.md"
+    },
+    {
+      "id": "or.rel.steady_state_sim",
+      "label": "Warm-up bias, batch means and output confidence intervals",
+      "domain": "operations_research",
+      "subdomain": "or.reliability_sim",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "or.rel.des_architecture",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Warm-up bias, batch means and output confidence intervals: definitions and notation",
+        "Warm-up bias, batch means and output confidence intervals: core result",
+        "Warm-up bias, batch means and output confidence intervals: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Warm-up bias, batch means and output confidence intervals: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Warm-up bias, batch means and output confidence intervals",
+            "Identify the variables, constraints and hypotheses in Warm-up bias, batch means and output confidence intervals",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Warm-up bias, batch means and output confidence intervals: core result",
+          "subgoals": [
+            "Explain the central statement for Warm-up bias, batch means and output confidence intervals in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Warm-up bias, batch means and output confidence intervals: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Warm-up bias, batch means and output confidence intervals",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/or.rel.steady_state_sim.md"
+    }
+  ]
+}

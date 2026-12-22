@@ -1,8 +1,8 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3830,
-  "connectionCount": 5459,
-  "domainCount": 41,
+  "conceptCount": 3880,
+  "connectionCount": 5540,
+  "domainCount": 42,
   "domainCounts": {
     "abstract_algebra": 120,
     "actuarial_math": 50,
@@ -34,6 +34,7 @@
     "math_biology": 50,
     "number_theory": 121,
     "numerical_analysis": 120,
+    "operations_research": 50,
     "optimization": 200,
     "prealgebra": 120,
     "precalculus": 120,

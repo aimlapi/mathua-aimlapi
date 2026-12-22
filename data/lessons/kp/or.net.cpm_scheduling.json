@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Critical path method and activity slack: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Critical path method and activity slack",
+      "Identify the variables, constraints and hypotheses in Critical path method and activity slack",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Critical path method and activity slack: core result",
+    "subgoals": [
+      "Explain the central statement for Critical path method and activity slack in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Critical path method and activity slack: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Critical path method and activity slack",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

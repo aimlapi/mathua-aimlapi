@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Periodic-review base-stock policies: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Periodic-review base-stock policies",
+      "Identify the variables, constraints and hypotheses in Periodic-review base-stock policies",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Periodic-review base-stock policies: core result",
+    "subgoals": [
+      "Explain the central statement for Periodic-review base-stock policies in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Periodic-review base-stock policies: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Periodic-review base-stock policies",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

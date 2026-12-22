@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Approximate dynamic programming and curse of dimensionality: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Approximate dynamic programming and curse of dimensionality",
+      "Identify the variables, constraints and hypotheses in Approximate dynamic programming and curse of dimensionality",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Approximate dynamic programming and curse of dimensionality: core result",
+    "subgoals": [
+      "Explain the central statement for Approximate dynamic programming and curse of dimensionality in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Approximate dynamic programming and curse of dimensionality: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Approximate dynamic programming and curse of dimensionality",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

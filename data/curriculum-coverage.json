@@ -995,8 +995,9 @@
     {
       "code": "90",
       "label": "Operations research, mathematical programming",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "operations_research",
         "optimization"
       ],
       "existing_subdomains": [
@@ -1018,14 +1019,15 @@
         "optimization.stochastic",
         "optimization.structured",
         "optimization.unconstrained",
-        "optimization.variance_reduced"
+        "optimization.variance_reduced",
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows",
+        "or.queueing",
+        "or.reliability_sim"
       ],
-      "planned_waves": [
-        28
-      ],
-      "planned_domains": [
-        "operations_research"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1335,25 +1337,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 28,
-      "domain": "operations_research",
-      "course": "or",
-      "concepts": 50,
-      "subdomains": [
-        "or.network_flows",
-        "or.inventory_supply",
-        "or.queueing",
-        "or.mdp_dp",
-        "or.reliability_sim"
-      ],
-      "msc": [
-        "90"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 29,
       "domain": "data_structures_algorithms",
@@ -1725,6 +1708,25 @@
       "msc": [
         "93",
         "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 28,
+      "domain": "operations_research",
+      "course": "or",
+      "concepts": 50,
+      "subdomains": [
+        "or.inventory_supply",
+        "or.mdp_dp",
+        "or.network_flows",
+        "or.queueing",
+        "or.reliability_sim"
+      ],
+      "msc": [
+        "90"
       ],
       "physics_areas": [],
       "kind": "new_domain",

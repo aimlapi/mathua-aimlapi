@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Renewal-reward theorem and age replacement: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Renewal-reward theorem and age replacement",
+      "Identify the variables, constraints and hypotheses in Renewal-reward theorem and age replacement",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Renewal-reward theorem and age replacement: core result",
+    "subgoals": [
+      "Explain the central statement for Renewal-reward theorem and age replacement in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Renewal-reward theorem and age replacement: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Renewal-reward theorem and age replacement",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

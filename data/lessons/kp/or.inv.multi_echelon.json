@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Multi-echelon serial supply chains and Clark-Scarf: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Multi-echelon serial supply chains and Clark-Scarf",
+      "Identify the variables, constraints and hypotheses in Multi-echelon serial supply chains and Clark-Scarf",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Multi-echelon serial supply chains and Clark-Scarf: core result",
+    "subgoals": [
+      "Explain the central statement for Multi-echelon serial supply chains and Clark-Scarf in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Multi-echelon serial supply chains and Clark-Scarf: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Multi-echelon serial supply chains and Clark-Scarf",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

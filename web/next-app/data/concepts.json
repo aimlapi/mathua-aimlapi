@@ -42430,6 +42430,918 @@
     "variants": []
   },
   {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.min_cost_flow",
+    "key_prerequisites": [
+      "graph.max_flow",
+      "optim.lp_standard_form"
+    ],
+    "label": "Minimum-cost network flow and total unimodularity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "graph.max_flow",
+      "optim.lp_standard_form"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.network_simplex",
+    "key_prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.simplex_pivot"
+    ],
+    "label": "Spanning-tree bases and network simplex",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.simplex_pivot"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.transportation_assign",
+    "key_prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.transportation"
+    ],
+    "label": "Transportation and assignment problems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.transportation"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.multicommodity",
+    "key_prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.column_generation"
+    ],
+    "label": "Multi-commodity flow and LP relaxations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.min_cost_flow",
+      "optim.column_generation"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.cpm_scheduling",
+    "key_prerequisites": [
+      "graph.dag_paths"
+    ],
+    "label": "Critical path method and activity slack",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "graph.dag_paths"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.pert_uncertainty",
+    "key_prerequisites": [
+      "or.net.cpm_scheduling",
+      "stat.adv.variance"
+    ],
+    "label": "PERT stochastic project scheduling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.cpm_scheduling",
+      "stat.adv.variance"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.time_cost_crashing",
+    "key_prerequisites": [
+      "or.net.cpm_scheduling",
+      "optim.lp_standard_form"
+    ],
+    "label": "Project crashing and time-cost tradeoffs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.cpm_scheduling",
+      "optim.lp_standard_form"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.facility_location",
+    "key_prerequisites": [
+      "optim.facility_location",
+      "or.net.transportation_assign"
+    ],
+    "label": "Uncapacitated and capacitated facility location",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "optim.facility_location",
+      "or.net.transportation_assign"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.tsp_vrp",
+    "key_prerequisites": [
+      "optim.tsp_relaxation",
+      "or.net.facility_location"
+    ],
+    "label": "Traveling salesman and vehicle routing formulations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "optim.tsp_relaxation",
+      "or.net.facility_location"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.net.steiner_network_design",
+    "key_prerequisites": [
+      "or.net.multicommodity",
+      "optim.cutting_plane"
+    ],
+    "label": "Fixed-charge network design and cut inequalities",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.net.multicommodity",
+      "optim.cutting_plane"
+    ],
+    "subdomain": "or.network_flows"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.eoq",
+    "key_prerequisites": [
+      "calc.deriv.optimization"
+    ],
+    "label": "Economic order quantity and square-root law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "calc.deriv.optimization"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.eoq_discounts",
+    "key_prerequisites": [
+      "or.inv.eoq"
+    ],
+    "label": "Production lot size and quantity discounts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.eoq"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.wagner_whitin",
+    "key_prerequisites": [
+      "or.inv.eoq",
+      "discrete.algorithms.dynamic_programming"
+    ],
+    "label": "Dynamic lot sizing and Wagner-Whitin property",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.eoq",
+      "discrete.algorithms.dynamic_programming"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.newsvendor",
+    "key_prerequisites": [
+      "prob.expect.total",
+      "calc.deriv.optimization"
+    ],
+    "label": "Single-period newsvendor model and critical fractile",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.expect.total",
+      "calc.deriv.optimization"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.base_stock",
+    "key_prerequisites": [
+      "or.inv.newsvendor"
+    ],
+    "label": "Periodic-review base-stock policies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.newsvendor"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.s_s_policy",
+    "key_prerequisites": [
+      "or.inv.base_stock",
+      "or.inv.wagner_whitin"
+    ],
+    "label": "Fixed ordering costs and (s, S) inventory policies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.base_stock",
+      "or.inv.wagner_whitin"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.qr_safety_stock",
+    "key_prerequisites": [
+      "or.inv.eoq",
+      "or.inv.newsvendor"
+    ],
+    "label": "Continuous-review (Q, R) policies and safety stock",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.eoq",
+      "or.inv.newsvendor"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.risk_pooling",
+    "key_prerequisites": [
+      "or.inv.qr_safety_stock",
+      "stat.adv.variance"
+    ],
+    "label": "Inventory risk pooling and square-root consolidation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.qr_safety_stock",
+      "stat.adv.variance"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.multi_echelon",
+    "key_prerequisites": [
+      "or.inv.base_stock"
+    ],
+    "label": "Multi-echelon serial supply chains and Clark-Scarf",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.base_stock"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.inv.bullwhip",
+    "key_prerequisites": [
+      "or.inv.multi_echelon"
+    ],
+    "label": "Information distortion and the bullwhip effect",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.inv.multi_echelon"
+    ],
+    "subdomain": "or.inventory_supply"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.kendall_little",
+    "key_prerequisites": [
+      "prob.process.queue",
+      "prob.process.renewal"
+    ],
+    "label": "Kendall notation and Little's law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.process.queue",
+      "prob.process.renewal"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.mm1",
+    "key_prerequisites": [
+      "or.q.kendall_little",
+      "prob.process.stationary"
+    ],
+    "label": "M/M/1 birth-death queue and stability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.kendall_little",
+      "prob.process.stationary"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.mmc",
+    "key_prerequisites": [
+      "or.q.mm1"
+    ],
+    "label": "Multi-server M/M/c queues and Erlang C formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mm1"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.finite_erlang_b",
+    "key_prerequisites": [
+      "or.q.mmc"
+    ],
+    "label": "Finite-buffer M/M/c/K and Erlang B loss systems",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mmc"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.mg1_pk",
+    "key_prerequisites": [
+      "or.q.mm1",
+      "stat.adv.variance"
+    ],
+    "label": "M/G/1 queue and Pollaczek-Khinchine formula",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mm1",
+      "stat.adv.variance"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.priority_queues",
+    "key_prerequisites": [
+      "or.q.mg1_pk"
+    ],
+    "label": "Nonpreemptive priority queues and c-mu rule",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mg1_pk"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.burke_tandem",
+    "key_prerequisites": [
+      "or.q.mm1"
+    ],
+    "label": "Burke's theorem and tandem exponential queues",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mm1"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.jackson_open",
+    "key_prerequisites": [
+      "or.q.burke_tandem",
+      "linalg.systems.matrix"
+    ],
+    "label": "Open Jackson queueing networks",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.burke_tandem",
+      "linalg.systems.matrix"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.closed_gordon_newell",
+    "key_prerequisites": [
+      "or.q.jackson_open"
+    ],
+    "label": "Closed queueing networks and mean-value analysis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.jackson_open"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.q.kingman_heavy_traffic",
+    "key_prerequisites": [
+      "or.q.mg1_pk"
+    ],
+    "label": "G/G/1 Kingman approximation and heavy traffic",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.mg1_pk"
+    ],
+    "subdomain": "or.queueing"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.finite_dp",
+    "key_prerequisites": [
+      "discrete.algorithms.dynamic_programming",
+      "prob.process.markov_chain"
+    ],
+    "label": "Finite-horizon dynamic programming and Bellman recursion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.algorithms.dynamic_programming",
+      "prob.process.markov_chain"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.discounted_mdp",
+    "key_prerequisites": [
+      "or.mdp.finite_dp"
+    ],
+    "label": "Infinite-horizon discounted Markov decision processes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.finite_dp"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.value_iteration",
+    "key_prerequisites": [
+      "or.mdp.discounted_mdp"
+    ],
+    "label": "Value iteration and contraction error bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.discounted_mdp"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.policy_iteration",
+    "key_prerequisites": [
+      "or.mdp.discounted_mdp",
+      "linalg.systems.matrix"
+    ],
+    "label": "Policy evaluation and Howard policy iteration",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.discounted_mdp",
+      "linalg.systems.matrix"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.lp_mdp",
+    "key_prerequisites": [
+      "or.mdp.discounted_mdp",
+      "optim.lp_dual"
+    ],
+    "label": "Linear programming formulation of discounted MDPs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.discounted_mdp",
+      "optim.lp_dual"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.average_reward",
+    "key_prerequisites": [
+      "or.mdp.policy_iteration",
+      "prob.process.stationary"
+    ],
+    "label": "Average-reward MDPs and relative value iteration",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.policy_iteration",
+      "prob.process.stationary"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.optimal_stopping",
+    "key_prerequisites": [
+      "or.mdp.finite_dp",
+      "prob.martingale.stopping"
+    ],
+    "label": "Optimal stopping and the secretary problem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.finite_dp",
+      "prob.martingale.stopping"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.multi_armed_bandits",
+    "key_prerequisites": [
+      "or.mdp.discounted_mdp",
+      "info.meas.kl_gibbs"
+    ],
+    "label": "Multi-armed bandits and regret lower bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.discounted_mdp",
+      "info.meas.kl_gibbs"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.gittins_ucb",
+    "key_prerequisites": [
+      "or.mdp.multi_armed_bandits"
+    ],
+    "label": "Gittins index and upper confidence bound algorithms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.multi_armed_bandits"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.mdp.approximate_dp",
+    "key_prerequisites": [
+      "or.mdp.value_iteration"
+    ],
+    "label": "Approximate dynamic programming and curse of dimensionality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.mdp.value_iteration"
+    ],
+    "subdomain": "or.mdp_dp"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.coherent_systems",
+    "key_prerequisites": [
+      "prob.rel.series",
+      "prob.rel.parallel"
+    ],
+    "label": "Coherent reliability systems and structure functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.rel.series",
+      "prob.rel.parallel"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.k_out_of_n",
+    "key_prerequisites": [
+      "or.rel.coherent_systems",
+      "prob.dist.binomial"
+    ],
+    "label": "Series, parallel and k-out-of-n system reliability",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.coherent_systems",
+      "prob.dist.binomial"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.birnbaum_importance",
+    "key_prerequisites": [
+      "or.rel.k_out_of_n"
+    ],
+    "label": "Birnbaum importance and fault-tree analysis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.k_out_of_n"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.renewal_reward",
+    "key_prerequisites": [
+      "prob.process.renewal",
+      "prob.rel.weibull"
+    ],
+    "label": "Renewal-reward theorem and age replacement",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "prob.process.renewal",
+      "prob.rel.weibull"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.block_maintenance",
+    "key_prerequisites": [
+      "or.rel.renewal_reward"
+    ],
+    "label": "Block replacement and inspection policies",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.renewal_reward"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.des_architecture",
+    "key_prerequisites": [
+      "or.q.kendall_little",
+      "dsa.sorting.heap"
+    ],
+    "label": "Discrete-event simulation and event-calendar scheduling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.q.kendall_little",
+      "dsa.sorting.heap"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.inverse_transform",
+    "key_prerequisites": [
+      "numa.stochastic.rng"
+    ],
+    "label": "Inverse-transform and acceptance-rejection sampling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "numa.stochastic.rng"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.crn_antithetic",
+    "key_prerequisites": [
+      "or.rel.inverse_transform",
+      "numa.stochastic.antithetic"
+    ],
+    "label": "Common random numbers and antithetic variates",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.inverse_transform",
+      "numa.stochastic.antithetic"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.control_stratified",
+    "key_prerequisites": [
+      "or.rel.crn_antithetic",
+      "numa.stochastic.control_variates"
+    ],
+    "label": "Control variates and stratified simulation sampling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.crn_antithetic",
+      "numa.stochastic.control_variates"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
+    "domain": "operations_research",
+    "grading_type": "numeric",
+    "id": "or.rel.steady_state_sim",
+    "key_prerequisites": [
+      "or.rel.des_architecture",
+      "stat.adv.variance"
+    ],
+    "label": "Warm-up bias, batch means and output confidence intervals",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "or.rel.des_architecture",
+      "stat.adv.variance"
+    ],
+    "subdomain": "or.reliability_sim"
+  },
+  {
     "domain": "optimization",
     "grading_type": "numeric",
     "id": "optim.problem.anatomy",
