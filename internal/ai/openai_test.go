@@ -332,3 +332,82 @@ func TestOpenAIChatSendsReasoningEffort(t *testing.T) {
 		})
 	}
 }
+
+func TestOpenAIChatPerRequestReasoningEffortAndThinkingToggle(t *testing.T) {
+	cases := []struct {
+		name               string
+		cfgEffort          string
+		supportsEffort     bool
+		supportsThinking   bool
+		reqEffort          string
+		wantEffort         string
+		wantThinkingStatus string
+	}{
+		{
+			name:               "deepseek disables thinking on none",
+			supportsEffort:     true,
+			supportsThinking:   true,
+			reqEffort:          "none",
+			wantEffort:         "none",
+			wantThinkingStatus: "disabled",
+		},
+		{
+			name:           "gemini maps none to low",
+			supportsEffort: true,
+			reqEffort:      "none",
+			wantEffort:     "low",
+		},
+		{
+			name:       "groq keeps configured low effort",
+			cfgEffort:  "low",
+			reqEffort:  "none",
+			wantEffort: "low",
+		},
+		{
+			name:      "unverified provider omits reasoning fields",
+			reqEffort: "none",
+		},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			var body map[string]any
+			srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+				_ = json.NewDecoder(r.Body).Decode(&body)
+				_ = json.NewEncoder(w).Encode(map[string]any{
+					"choices": []map[string]any{
+						{"message": map[string]any{"content": "ok"}, "finish_reason": "stop"},
+					},
+				})
+			}))
+			t.Cleanup(srv.Close)
+			p, err := NewOpenAIProvider(OpenAIConfig{
+				ID:                      "test",
+				BaseURL:                 srv.URL,
+				APIKey:                  "k",
+				Model:                   "deepseek-flash",
+				Policy:                  Policy{MaxClass: DataPublic},
+				ReasoningEffort:         tc.cfgEffort,
+				SupportsReasoningEffort: tc.supportsEffort,
+				SupportsThinkingToggle:  tc.supportsThinking,
+			})
+			if err != nil {
+				t.Fatal(err)
+			}
+			if _, err := p.Chat(context.Background(), Request{
+				Messages:        []Message{{Role: RoleUser, Content: "x"}},
+				ReasoningEffort: tc.reqEffort,
+			}); err != nil {
+				t.Fatal(err)
+			}
+			gotEffort, _ := body["reasoning_effort"].(string)
+			if gotEffort != tc.wantEffort {
+				t.Fatalf("reasoning_effort = %q, want %q (body=%v)", gotEffort, tc.wantEffort, body)
+			}
+			thinkingObj, _ := body["thinking"].(map[string]any)
+			gotThinking, _ := thinkingObj["type"].(string)
+			if gotThinking != tc.wantThinkingStatus {
+				t.Fatalf("thinking.type = %q, want %q (body=%v)", gotThinking, tc.wantThinkingStatus, body)
+			}
+		})
+	}
+}

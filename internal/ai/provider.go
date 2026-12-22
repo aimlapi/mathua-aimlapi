@@ -32,6 +32,12 @@ type Request struct {
 	// JSON asks for a structured (JSON-object) response where the adapter
 	// supports it.
 	JSON bool
+	// ReasoningEffort optionally overrides reasoning/thinking effort for this
+	// single call ("none", "low", "medium", "high") on providers that support
+	// it. Structured JSON extraction tasks pass "none" so thinking-by-default
+	// models (such as deepseek-flash) respond directly instead of burning the
+	// token and timeout budget on hidden chain-of-thought.
+	ReasoningEffort string
 }
 
 // Response is a completion.

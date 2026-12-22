@@ -130,9 +130,10 @@ func (s *Server) handleCourseMapperSuggest(w http.ResponseWriter, r *http.Reques
 	}
 
 	res, err, handled := s.completeAI(w, r, completer, isBYOK, ai.Request{
-		Messages:  courseSuggestMessages(cmap, *topic, candidates),
-		MaxTokens: s.aiGoalMaxTokens,
-		JSON:      true,
+		Messages:        courseSuggestMessages(cmap, *topic, candidates),
+		MaxTokens:       s.aiGoalMaxTokens,
+		JSON:            true,
+		ReasoningEffort: "none",
 	})
 	if handled {
 		return

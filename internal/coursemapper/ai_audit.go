@@ -408,9 +408,10 @@ func AIAuditCourseTopics(
 			chunkValidIDs[item.TopicID] = true
 		}
 		res1, err := completeCourseMapperAI(ctx, triageCompleter, AIExtractTimeout, ai.Request{
-			Messages:  AIAuditTriageMessagesWithContext(courseTitle, courseCode, institution, opts.DocumentFilename, confirmedContext, chunk, opts.OnlyUnplaced),
-			MaxTokens: aiAuditTriageMaxTok,
-			JSON:      true,
+			Messages:        AIAuditTriageMessagesWithContext(courseTitle, courseCode, institution, opts.DocumentFilename, confirmedContext, chunk, opts.OnlyUnplaced),
+			MaxTokens:       aiAuditTriageMaxTok,
+			JSON:            true,
+			ReasoningEffort: "none",
 		})
 		if err != nil {
 			return out, fmt.Errorf("ai_audit_triage: %w", err)
@@ -524,9 +525,10 @@ func AIAuditCourseTopics(
 				continue
 			}
 			res2, err := completeCourseMapperAI(ctx, mapCompleter, AIMapTimeout, ai.Request{
-				Messages:  AIMappingMessages(courseTitle, requests),
-				MaxTokens: aiMappingMaxTok,
-				JSON:      true,
+				Messages:        AIMappingMessages(courseTitle, requests),
+				MaxTokens:       aiMappingMaxTok,
+				JSON:            true,
+				ReasoningEffort: "none",
 			})
 			if err != nil {
 				return out, fmt.Errorf("ai_audit_map: %w", err)

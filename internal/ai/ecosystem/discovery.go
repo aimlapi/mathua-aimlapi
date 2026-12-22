@@ -218,15 +218,19 @@ func BuildProvider(m ProviderManifest, baseURL, apiKey, model string, httpClient
 			HTTPClient:   httpClient,
 		})
 	default:
+		supportsReasoningEffort := m.ID == "deepseek" || m.ID == "gemini"
+		supportsThinkingToggle := m.ID == "deepseek"
 		return ai.NewOpenAIProvider(ai.OpenAIConfig{
-			ID:           "ai-" + m.ID,
-			BaseURL:      baseURL,
-			APIKey:       apiKey,
-			Model:        model,
-			Policy:       pol,
-			Capabilities: caps,
-			ExtraHeaders: m.ExtraHeaders,
-			HTTPClient:   httpClient,
+			ID:                      "ai-" + m.ID,
+			BaseURL:                 baseURL,
+			APIKey:                  apiKey,
+			Model:                   model,
+			Policy:                  pol,
+			Capabilities:            caps,
+			ExtraHeaders:            m.ExtraHeaders,
+			HTTPClient:              httpClient,
+			SupportsReasoningEffort: supportsReasoningEffort,
+			SupportsThinkingToggle:  supportsThinkingToggle,
 		})
 	}
 }

@@ -427,9 +427,10 @@ func AIMapDocumentWithCompleters(ctx context.Context, extractCompleter, mapCompl
 		digest = string([]rune(digest)[:AIMaxDigestChars])
 	}
 	res1, err := completeCourseMapperAI(ctx, extractCompleter, AIExtractTimeout, ai.Request{
-		Messages:  AIExtractionMessages(digest),
-		MaxTokens: aiExtractionMaxTok,
-		JSON:      true,
+		Messages:        AIExtractionMessages(digest),
+		MaxTokens:       aiExtractionMaxTok,
+		JSON:            true,
+		ReasoningEffort: "none",
 	})
 	if err != nil {
 		return AIMapResult{}, fmt.Errorf("ai_extract: %w", err)
@@ -543,9 +544,10 @@ func AIMapDocumentWithCompleters(ctx context.Context, extractCompleter, mapCompl
 			})
 		}
 		res, err := completeCourseMapperAI(ctx, mapCompleter, AIMapTimeout, ai.Request{
-			Messages:  AIMappingMessages(extraction.CourseTitle, requests),
-			MaxTokens: aiMappingMaxTok,
-			JSON:      true,
+			Messages:        AIMappingMessages(extraction.CourseTitle, requests),
+			MaxTokens:       aiMappingMaxTok,
+			JSON:            true,
+			ReasoningEffort: "none",
 		})
 		if err != nil {
 			return AIMapResult{}, fmt.Errorf("ai_mapping: %w", err)
@@ -684,9 +686,10 @@ func AIResolveUnplacedTopics(ctx context.Context, completer AICompleter, dag *co
 	}
 
 	res, err := completeCourseMapperAI(ctx, completer, AIMapTimeout, ai.Request{
-		Messages:  AIMappingMessages(courseTitle, requests),
-		MaxTokens: aiMappingMaxTok,
-		JSON:      true,
+		Messages:        AIMappingMessages(courseTitle, requests),
+		MaxTokens:       aiMappingMaxTok,
+		JSON:            true,
+		ReasoningEffort: "none",
 	})
 	if err != nil {
 		return out, fmt.Errorf("ai_resolve: %w", err)

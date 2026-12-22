@@ -26,15 +26,17 @@ const maxSuccessBody = 4 << 20
 // subclasses, so one transport serves the whole production chain and there is
 // one place to get timeouts and error classification right.
 type OpenAIProvider struct {
-	id           string
-	baseURL      string
-	apiKey       string
-	model        string
-	effort       string
-	extraHeaders map[string]string
-	pol          Policy
-	caps         Capabilities
-	client       *http.Client
+	id                      string
+	baseURL                 string
+	apiKey                  string
+	model                   string
+	effort                  string
+	supportsReasoningEffort bool
+	supportsThinkingToggle  bool
+	extraHeaders            map[string]string
+	pol                     Policy
+	caps                    Capabilities
+	client                  *http.Client
 }
 
 // OpenAIConfig builds an OpenAIProvider.
@@ -56,6 +58,13 @@ type OpenAIConfig struct {
 	// for providers whose acceptance of the field Mathua has not verified,
 	// rather than assumed.
 	ReasoningEffort string
+	// SupportsReasoningEffort allows per-request Request.ReasoningEffort
+	// overrides on providers verified to accept the field.
+	SupportsReasoningEffort bool
+	// SupportsThinkingToggle emits {"thinking":{"type":"disabled"}} alongside
+	// reasoning_effort="none" on providers (such as DeepSeek) where thinking is
+	// enabled at high effort by default and the thinking object takes precedence.
+	SupportsThinkingToggle bool
 	// Timeout bounds one attempt. The failover layer supplies a whole-request
 	// deadline on top; this is the per-provider cap.
 	Timeout time.Duration
@@ -93,15 +102,17 @@ func NewOpenAIProvider(cfg OpenAIConfig) (*OpenAIProvider, error) {
 		}
 	}
 	return &OpenAIProvider{
-		id:           cfg.ID,
-		baseURL:      strings.TrimRight(cfg.BaseURL, "/"),
-		apiKey:       cfg.APIKey,
-		model:        cfg.Model,
-		effort:       strings.TrimSpace(cfg.ReasoningEffort),
-		extraHeaders: headers,
-		pol:          cfg.Policy,
-		caps:         cfg.Capabilities,
-		client:       client,
+		id:                      cfg.ID,
+		baseURL:                 strings.TrimRight(cfg.BaseURL, "/"),
+		apiKey:                  cfg.APIKey,
+		model:                   cfg.Model,
+		effort:                  strings.TrimSpace(cfg.ReasoningEffort),
+		supportsReasoningEffort: cfg.SupportsReasoningEffort,
+		supportsThinkingToggle:  cfg.SupportsThinkingToggle,
+		extraHeaders:            headers,
+		pol:                     cfg.Policy,
+		caps:                    cfg.Capabilities,
+		client:                  client,
 	}, nil
 }
 
@@ -114,12 +125,17 @@ type chatMessage struct {
 	Content string `json:"content"`
 }
 
+type thinkingConfig struct {
+	Type string `json:"type"`
+}
+
 type chatBody struct {
 	Model           string          `json:"model"`
 	Messages        []chatMessage   `json:"messages"`
 	MaxTokens       int             `json:"max_tokens,omitempty"`
 	ResponseFormat  *responseFormat `json:"response_format,omitempty"`
 	ReasoningEffort string          `json:"reasoning_effort,omitempty"`
+	Thinking        *thinkingConfig `json:"thinking,omitempty"`
 }
 
 type responseFormat struct {
@@ -149,7 +165,24 @@ func (p *OpenAIProvider) Chat(ctx context.Context, req Request) (Response, error
 	if model == "" {
 		model = p.model
 	}
-	body := chatBody{Model: model, MaxTokens: req.MaxTokens, ReasoningEffort: p.effort}
+	body := chatBody{Model: model, MaxTokens: req.MaxTokens}
+	effort := p.effort
+	reqEffort := strings.TrimSpace(req.ReasoningEffort)
+	if reqEffort != "" && (p.supportsReasoningEffort || p.effort != "") {
+		effort = reqEffort
+	}
+	if effort == "none" {
+		if p.supportsThinkingToggle {
+			body.ReasoningEffort = "none"
+			body.Thinking = &thinkingConfig{Type: "disabled"}
+		} else if p.effort != "" {
+			body.ReasoningEffort = p.effort
+		} else if p.supportsReasoningEffort {
+			body.ReasoningEffort = "low"
+		}
+	} else if effort != "" {
+		body.ReasoningEffort = effort
+	}
 	body.Messages = make([]chatMessage, 0, len(req.Messages))
 	for _, m := range req.Messages {
 		body.Messages = append(body.Messages, chatMessage{Role: string(m.Role), Content: m.Content})
