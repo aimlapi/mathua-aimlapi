@@ -22,18 +22,18 @@ var realAnalysisCatalogue = []Exercise{
 		Options: []Option{
 			{ID: "o1", Text: "s is an upper bound of S."},
 			{ID: "o2", Text: "Every number below s is exceeded by some element of S."},
-			{ID: "o3", Text: "S is bounded above."},
+			{ID: "o3", Text: "s is the maximum element of S."},
 			{ID: "o4", Text: "s belongs to S."},
 			{ID: "o5", Text: "S is finite."},
 		},
 		AssumptionRoles: map[string]Role{
 			"o1": RoleNecessary,
 			"o2": RoleNecessary,
-			"o3": RoleNecessary,
+			"o3": RoleSufficient,
 			"o4": RoleIrrelevant,
 			"o5": RoleIrrelevant,
 		},
-		Explanation: "The supremum is the least upper bound, so it must bound the set and no smaller number may bound it. It need not be an element of the set, and the set need not be finite, but it must be bounded for a real supremum to exist.",
+		Explanation: "A real number s is the supremum of a nonempty set S exactly when s is an upper bound of S and no smaller number bounds S. Being the maximum of S implies both conditions and is therefore sufficient but unnecessary, because an open interval has a supremum outside the set; membership alone and finiteness are neither necessary nor sufficient.",
 	},
 	{
 		ID:           "reason.counterexample.rational_supremum",

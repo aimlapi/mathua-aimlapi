@@ -913,3 +913,36 @@ func TestEveryCounterexampleHasExactlyOneBreak(t *testing.T) {
 		}
 	}
 }
+
+func TestSupremumAssumptionGradingAndReplay(t *testing.T) {
+	e, ok := Lookup("reason.assumption.supremum")
+	if !ok {
+		t.Fatal("missing reason.assumption.supremum")
+	}
+	pubO1 := publicOptionForText(t, e, "s is an upper bound of S.")
+	pubO2 := publicOptionForText(t, e, "Every number below s is exceeded by some element of S.")
+	pubO3 := publicOptionForText(t, e, "s is the maximum element of S.")
+
+	exact := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1, pubO2}})
+	if !exact.Correct || exact.Score != 100 || exact.Explanation != e.Explanation {
+		t.Fatalf("o1+o2 grade = %+v, want 100/correct with explanation", exact)
+	}
+	overstrong := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1, pubO2, pubO3}})
+	if overstrong.Correct || overstrong.Score != 95 || !strings.Contains(overstrong.Feedback, "Sufficient but not necessary") {
+		t.Fatalf("o1+o2+o3 grade = %+v, want 95/overstrong", overstrong)
+	}
+	incomplete := Grade(e, Submission{Kind: KindAssumption, Selected: []string{pubO1}})
+	if incomplete.Correct || incomplete.Score != 50 {
+		t.Fatalf("o1 only grade = %+v, want 50/false", incomplete)
+	}
+
+	replayed := Replay(e, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2"}})
+	if !replayed.Correct || replayed.Score != 100 {
+		t.Fatalf("replay o1+o2 = %+v, want 100/true", replayed)
+	}
+	// Historical stored submissions that included o3 still replay cleanly without unknown-option errors.
+	legacyReplay := Replay(e, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2", "o3"}})
+	if legacyReplay.Correct || legacyReplay.Score != 95 || strings.Contains(legacyReplay.Feedback, "not part of this exercise") {
+		t.Fatalf("legacy replay o1+o2+o3 = %+v, want 95/false valid option set", legacyReplay)
+	}
+}

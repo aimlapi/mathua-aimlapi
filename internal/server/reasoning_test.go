@@ -396,3 +396,104 @@ func TestReasoningRouteIsRateLimited(t *testing.T) {
 		t.Fatalf("third request code %d, want 429", code)
 	}
 }
+
+func TestSupremumAssumptionServerAndStoredReplay(t *testing.T) {
+	s, mux, a, _ := reasoningAuthMux(t)
+	token, studentID := splitToken(t, a)
+
+	code, listRes, raw := muxJSON(t, mux, "GET", "/api/reasoning/exercises?domain=real_analysis&kind=assumption_identification", token, nil)
+	if code != 200 {
+		t.Fatalf("list: %d %s", code, raw)
+	}
+	var pubO1, pubO2, pubO3 string
+	for _, item := range listRes["exercises"].([]any) {
+		ex := item.(map[string]any)
+		if ex["id"] != "reason.assumption.supremum" {
+			continue
+		}
+		for _, rawOpt := range ex["options"].([]any) {
+			opt := rawOpt.(map[string]any)
+			switch opt["text"].(string) {
+			case "s is an upper bound of S.":
+				pubO1 = opt["id"].(string)
+			case "Every number below s is exceeded by some element of S.":
+				pubO2 = opt["id"].(string)
+			case "s is the maximum element of S.":
+				pubO3 = opt["id"].(string)
+			}
+		}
+	}
+	if pubO1 == "" || pubO2 == "" || pubO3 == "" {
+		t.Fatalf("missing updated supremum options in GET response: o1=%q o2=%q o3=%q", pubO1, pubO2, pubO3)
+	}
+
+	code, postRes, raw := muxJSON(t, mux, "POST", "/api/reasoning/attempts", token, map[string]any{
+		"exercise_id": "reason.assumption.supremum",
+		"attempt_key": "supremum-fixed-1",
+		"submission":  map[string]any{"kind": "assumption_identification", "selected": []string{pubO1, pubO2}},
+	})
+	if code != 200 || postRes["correct"] != true || postRes["score"] != float64(100) {
+		t.Fatalf("post o1+o2: %d %s", code, raw)
+	}
+
+	store := s.repo.(storage.ReasoningStore)
+	saved, ok, err := store.GetReasoningAttempt(studentID, "supremum-fixed-1")
+	if err != nil || !ok {
+		t.Fatalf("stored attempt lookup: ok=%v err=%v", ok, err)
+	}
+	if !saved.Correct || saved.Score != 100 {
+		t.Fatalf("stored attempt = (%v, %d), want (true, 100)", saved.Correct, saved.Score)
+	}
+
+	// Verify the exact private-id JSON persisted by handleReasoningAttempts replays identically.
+	ex, _ := reasoning.Lookup("reason.assumption.supremum")
+	rawStored, err := json.Marshal(reasoning.Translate(ex, reasoning.Submission{
+		Kind:     reasoning.KindAssumption,
+		Selected: []string{pubO1, pubO2},
+	}))
+	if err != nil {
+		t.Fatalf("marshal translated submission: %v", err)
+	}
+	var storedSub reasoning.Submission
+	if err := json.Unmarshal(rawStored, &storedSub); err != nil {
+		t.Fatalf("unmarshal stored submission %q: %v", string(rawStored), err)
+	}
+	replayed := reasoning.Replay(ex, storedSub)
+	if replayed.Correct != saved.Correct || replayed.Score != saved.Score {
+		t.Fatalf("stored replay = %+v, want stored (%v, %d)", replayed, saved.Correct, saved.Score)
+	}
+
+	// Verify a legacy stored row with o1+o2+o3 preserves its stored verdict on idempotent retry
+	// and replays cleanly under the updated catalogue without unknown-option errors.
+	legacyJSON := `{"kind":"assumption_identification","selected":["o1","o2","o3"]}`
+	_, _, err = store.RecordReasoningAttempt(storage.ReasoningAttempt{
+		StudentID:  studentID,
+		ExerciseID: "reason.assumption.supremum",
+		Kind:       string(reasoning.KindAssumption),
+		ConceptID:  "ra.order.supremum",
+		Submission: legacyJSON,
+		AttemptKey: "supremum-legacy-1",
+		Score:      100,
+		Correct:    true,
+		Feedback:   "You selected 3 of 3 necessary assumptions. That is the complete classification.",
+	})
+	if err != nil {
+		t.Fatalf("seed legacy attempt: %v", err)
+	}
+	code, retryRes, raw := muxJSON(t, mux, "POST", "/api/reasoning/attempts", token, map[string]any{
+		"exercise_id": "reason.assumption.supremum",
+		"attempt_key": "supremum-legacy-1",
+		"submission":  map[string]any{"kind": "assumption_identification", "selected": []string{pubO1, pubO2, pubO3}},
+	})
+	if code != 200 || retryRes["correct"] != true || retryRes["score"] != float64(100) {
+		t.Fatalf("legacy idempotent retry: %d %s", code, raw)
+	}
+	var legacySub reasoning.Submission
+	if err := json.Unmarshal([]byte(legacyJSON), &legacySub); err != nil {
+		t.Fatalf("unmarshal legacy submission: %v", err)
+	}
+	legacyReplay := reasoning.Replay(ex, legacySub)
+	if legacyReplay.Score != 95 || legacyReplay.Correct {
+		t.Fatalf("legacy replay = %+v, want 95/false", legacyReplay)
+	}
+}
