@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Dynamic arrays and geometric table doubling: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Dynamic arrays and geometric table doubling",
+      "Identify the variables, constraints and hypotheses in Dynamic arrays and geometric table doubling",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Dynamic arrays and geometric table doubling: core result",
+    "subgoals": [
+      "Explain the central statement for Dynamic arrays and geometric table doubling in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Dynamic arrays and geometric table doubling: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Dynamic arrays and geometric table doubling",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

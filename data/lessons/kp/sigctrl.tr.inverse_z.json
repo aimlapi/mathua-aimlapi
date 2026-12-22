@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Inverse Z-transform via partial fractions and residues: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Inverse Z-transform via partial fractions and residues",
+      "Identify the variables, constraints and hypotheses in Inverse Z-transform via partial fractions and residues",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Inverse Z-transform via partial fractions and residues: core result",
+    "subgoals": [
+      "Explain the central statement for Inverse Z-transform via partial fractions and residues in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Inverse Z-transform via partial fractions and residues: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Inverse Z-transform via partial fractions and residues",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

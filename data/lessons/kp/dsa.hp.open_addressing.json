@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Linear, quadratic and double-hashing probes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Linear, quadratic and double-hashing probes",
+      "Identify the variables, constraints and hypotheses in Linear, quadratic and double-hashing probes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Linear, quadratic and double-hashing probes: core result",
+    "subgoals": [
+      "Explain the central statement for Linear, quadratic and double-hashing probes in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Linear, quadratic and double-hashing probes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Linear, quadratic and double-hashing probes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

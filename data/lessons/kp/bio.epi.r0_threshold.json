@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Basic reproduction number and epidemic threshold: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Basic reproduction number and epidemic threshold",
+      "Identify the variables, constraints and hypotheses in Basic reproduction number and epidemic threshold",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Basic reproduction number and epidemic threshold: core result",
+    "subgoals": [
+      "Explain the central statement for Basic reproduction number and epidemic threshold in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Basic reproduction number and epidemic threshold: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Basic reproduction number and epidemic threshold",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

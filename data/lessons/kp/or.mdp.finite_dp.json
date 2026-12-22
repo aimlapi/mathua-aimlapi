@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Finite-horizon dynamic programming and Bellman recursion: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Finite-horizon dynamic programming and Bellman recursion",
+      "Identify the variables, constraints and hypotheses in Finite-horizon dynamic programming and Bellman recursion",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Finite-horizon dynamic programming and Bellman recursion: core result",
+    "subgoals": [
+      "Explain the central statement for Finite-horizon dynamic programming and Bellman recursion in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Finite-horizon dynamic programming and Bellman recursion: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Finite-horizon dynamic programming and Bellman recursion",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

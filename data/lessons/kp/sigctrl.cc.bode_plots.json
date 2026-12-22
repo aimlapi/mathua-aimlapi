@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Bode magnitude and phase asymptotes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Bode magnitude and phase asymptotes",
+      "Identify the variables, constraints and hypotheses in Bode magnitude and phase asymptotes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Bode magnitude and phase asymptotes: core result",
+    "subgoals": [
+      "Explain the central statement for Bode magnitude and phase asymptotes in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Bode magnitude and phase asymptotes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Bode magnitude and phase asymptotes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

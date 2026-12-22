@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Set cover harmonic approximation and PTAS knapsack: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Set cover harmonic approximation and PTAS knapsack",
+      "Identify the variables, constraints and hypotheses in Set cover harmonic approximation and PTAS knapsack",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Set cover harmonic approximation and PTAS knapsack: core result",
+    "subgoals": [
+      "Explain the central statement for Set cover harmonic approximation and PTAS knapsack in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Set cover harmonic approximation and PTAS knapsack: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Set cover harmonic approximation and PTAS knapsack",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

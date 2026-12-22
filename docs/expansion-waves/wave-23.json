@@ -1,0 +1,2500 @@
+{
+  "wave": 23,
+  "pilot_size": 10,
+  "domain_adds": {
+    "continuum_fluid_mechanics": 50
+  },
+  "concepts": [
+    {
+      "id": "fluids.kin.continuum_hypothesis",
+      "label": "Continuum hypothesis and Knudsen number",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.kin.mean_free_path",
+        "mech.kin.dimensional_analysis"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuum hypothesis and Knudsen number: definitions and notation",
+        "Continuum hypothesis and Knudsen number: core result",
+        "Continuum hypothesis and Knudsen number: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuum hypothesis and Knudsen number: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuum hypothesis and Knudsen number",
+            "Identify the variables, constraints and hypotheses in Continuum hypothesis and Knudsen number",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuum hypothesis and Knudsen number: core result",
+          "subgoals": [
+            "Explain the central statement for Continuum hypothesis and Knudsen number in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuum hypothesis and Knudsen number: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuum hypothesis and Knudsen number",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.continuum_hypothesis.md"
+    },
+    {
+      "id": "fluids.kin.lagrangian_eulerian",
+      "label": "Lagrangian and Eulerian flow descriptions",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.continuum_hypothesis",
+        "mech.kin.position_velocity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lagrangian and Eulerian flow descriptions: definitions and notation",
+        "Lagrangian and Eulerian flow descriptions: core result",
+        "Lagrangian and Eulerian flow descriptions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lagrangian and Eulerian flow descriptions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lagrangian and Eulerian flow descriptions",
+            "Identify the variables, constraints and hypotheses in Lagrangian and Eulerian flow descriptions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lagrangian and Eulerian flow descriptions: core result",
+          "subgoals": [
+            "Explain the central statement for Lagrangian and Eulerian flow descriptions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lagrangian and Eulerian flow descriptions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lagrangian and Eulerian flow descriptions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.lagrangian_eulerian.md"
+    },
+    {
+      "id": "fluids.kin.material_derivative",
+      "label": "Material derivative and convective acceleration",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.lagrangian_eulerian",
+        "calc.deriv.chain_multi"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Material derivative and convective acceleration: definitions and notation",
+        "Material derivative and convective acceleration: core result",
+        "Material derivative and convective acceleration: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Material derivative and convective acceleration: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Material derivative and convective acceleration",
+            "Identify the variables, constraints and hypotheses in Material derivative and convective acceleration",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Material derivative and convective acceleration: core result",
+          "subgoals": [
+            "Explain the central statement for Material derivative and convective acceleration in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Material derivative and convective acceleration: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Material derivative and convective acceleration",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.material_derivative.md"
+    },
+    {
+      "id": "fluids.kin.streamlines_pathlines",
+      "label": "Streamlines, pathlines and streaklines",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.lagrangian_eulerian",
+        "ode.basics.concept"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Streamlines, pathlines and streaklines: definitions and notation",
+        "Streamlines, pathlines and streaklines: core result",
+        "Streamlines, pathlines and streaklines: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Streamlines, pathlines and streaklines: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Streamlines, pathlines and streaklines",
+            "Identify the variables, constraints and hypotheses in Streamlines, pathlines and streaklines",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Streamlines, pathlines and streaklines: core result",
+          "subgoals": [
+            "Explain the central statement for Streamlines, pathlines and streaklines in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Streamlines, pathlines and streaklines: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Streamlines, pathlines and streaklines",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.streamlines_pathlines.md"
+    },
+    {
+      "id": "fluids.kin.deformation_gradient",
+      "label": "Deformation gradient and Jacobian volume change",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.lagrangian_eulerian",
+        "calc.deriv.jacobian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Deformation gradient and Jacobian volume change: definitions and notation",
+        "Deformation gradient and Jacobian volume change: core result",
+        "Deformation gradient and Jacobian volume change: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Deformation gradient and Jacobian volume change: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Deformation gradient and Jacobian volume change",
+            "Identify the variables, constraints and hypotheses in Deformation gradient and Jacobian volume change",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Deformation gradient and Jacobian volume change: core result",
+          "subgoals": [
+            "Explain the central statement for Deformation gradient and Jacobian volume change in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Deformation gradient and Jacobian volume change: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Deformation gradient and Jacobian volume change",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.deformation_gradient.md"
+    },
+    {
+      "id": "fluids.kin.strain_tensors",
+      "label": "Finite and infinitesimal strain tensors",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.deformation_gradient",
+        "linalg.matrix.mult"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finite and infinitesimal strain tensors: definitions and notation",
+        "Finite and infinitesimal strain tensors: core result",
+        "Finite and infinitesimal strain tensors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finite and infinitesimal strain tensors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finite and infinitesimal strain tensors",
+            "Identify the variables, constraints and hypotheses in Finite and infinitesimal strain tensors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finite and infinitesimal strain tensors: core result",
+          "subgoals": [
+            "Explain the central statement for Finite and infinitesimal strain tensors in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finite and infinitesimal strain tensors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finite and infinitesimal strain tensors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.strain_tensors.md"
+    },
+    {
+      "id": "fluids.kin.rate_of_strain",
+      "label": "Velocity gradient, rate of strain and spin tensor",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.material_derivative",
+        "fluids.kin.strain_tensors"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Velocity gradient, rate of strain and spin tensor: definitions and notation",
+        "Velocity gradient, rate of strain and spin tensor: core result",
+        "Velocity gradient, rate of strain and spin tensor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Velocity gradient, rate of strain and spin tensor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Velocity gradient, rate of strain and spin tensor",
+            "Identify the variables, constraints and hypotheses in Velocity gradient, rate of strain and spin tensor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Velocity gradient, rate of strain and spin tensor: core result",
+          "subgoals": [
+            "Explain the central statement for Velocity gradient, rate of strain and spin tensor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Velocity gradient, rate of strain and spin tensor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Velocity gradient, rate of strain and spin tensor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.rate_of_strain.md"
+    },
+    {
+      "id": "fluids.kin.vorticity",
+      "label": "Vorticity field and irrotational flow",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.rate_of_strain",
+        "calc.vec.curl"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Vorticity field and irrotational flow: definitions and notation",
+        "Vorticity field and irrotational flow: core result",
+        "Vorticity field and irrotational flow: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Vorticity field and irrotational flow: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Vorticity field and irrotational flow",
+            "Identify the variables, constraints and hypotheses in Vorticity field and irrotational flow",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Vorticity field and irrotational flow: core result",
+          "subgoals": [
+            "Explain the central statement for Vorticity field and irrotational flow in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Vorticity field and irrotational flow: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Vorticity field and irrotational flow",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.vorticity.md"
+    },
+    {
+      "id": "fluids.kin.circulation",
+      "label": "Fluid circulation and Stokes' theorem",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.vorticity",
+        "calc.vec.greens_theorem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fluid circulation and Stokes' theorem: definitions and notation",
+        "Fluid circulation and Stokes' theorem: core result",
+        "Fluid circulation and Stokes' theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fluid circulation and Stokes' theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fluid circulation and Stokes' theorem",
+            "Identify the variables, constraints and hypotheses in Fluid circulation and Stokes' theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fluid circulation and Stokes' theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Fluid circulation and Stokes' theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fluid circulation and Stokes' theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fluid circulation and Stokes' theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.circulation.md"
+    },
+    {
+      "id": "fluids.kin.stream_function",
+      "label": "Incompressible stream function in two dimensions",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.kinematics",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.streamlines_pathlines",
+        "calc.vec.divergence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Incompressible stream function in two dimensions: definitions and notation",
+        "Incompressible stream function in two dimensions: core result",
+        "Incompressible stream function in two dimensions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Incompressible stream function in two dimensions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Incompressible stream function in two dimensions",
+            "Identify the variables, constraints and hypotheses in Incompressible stream function in two dimensions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Incompressible stream function in two dimensions: core result",
+          "subgoals": [
+            "Explain the central statement for Incompressible stream function in two dimensions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Incompressible stream function in two dimensions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Incompressible stream function in two dimensions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.kin.stream_function.md"
+    },
+    {
+      "id": "fluids.cons.reynolds_transport",
+      "label": "Reynolds transport theorem",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.material_derivative",
+        "calc.vec.divergence_theorem"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reynolds transport theorem: definitions and notation",
+        "Reynolds transport theorem: core result",
+        "Reynolds transport theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reynolds transport theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reynolds transport theorem",
+            "Identify the variables, constraints and hypotheses in Reynolds transport theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reynolds transport theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Reynolds transport theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reynolds transport theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reynolds transport theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.reynolds_transport.md"
+    },
+    {
+      "id": "fluids.cons.mass_continuity",
+      "label": "Continuity equation for mass conservation",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.reynolds_transport"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuity equation for mass conservation: definitions and notation",
+        "Continuity equation for mass conservation: core result",
+        "Continuity equation for mass conservation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuity equation for mass conservation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuity equation for mass conservation",
+            "Identify the variables, constraints and hypotheses in Continuity equation for mass conservation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuity equation for mass conservation: core result",
+          "subgoals": [
+            "Explain the central statement for Continuity equation for mass conservation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuity equation for mass conservation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuity equation for mass conservation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.mass_continuity.md"
+    },
+    {
+      "id": "fluids.cons.cauchy_stress",
+      "label": "Traction vector and Cauchy stress tensor",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.reynolds_transport",
+        "mech.newt.free_body"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Traction vector and Cauchy stress tensor: definitions and notation",
+        "Traction vector and Cauchy stress tensor: core result",
+        "Traction vector and Cauchy stress tensor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Traction vector and Cauchy stress tensor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Traction vector and Cauchy stress tensor",
+            "Identify the variables, constraints and hypotheses in Traction vector and Cauchy stress tensor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Traction vector and Cauchy stress tensor: core result",
+          "subgoals": [
+            "Explain the central statement for Traction vector and Cauchy stress tensor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Traction vector and Cauchy stress tensor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Traction vector and Cauchy stress tensor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.cauchy_stress.md"
+    },
+    {
+      "id": "fluids.cons.cauchy_momentum",
+      "label": "Cauchy momentum equation",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.cauchy_stress",
+        "mech.cons.linear_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cauchy momentum equation: definitions and notation",
+        "Cauchy momentum equation: core result",
+        "Cauchy momentum equation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cauchy momentum equation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cauchy momentum equation",
+            "Identify the variables, constraints and hypotheses in Cauchy momentum equation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cauchy momentum equation: core result",
+          "subgoals": [
+            "Explain the central statement for Cauchy momentum equation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cauchy momentum equation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cauchy momentum equation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.cauchy_momentum.md"
+    },
+    {
+      "id": "fluids.cons.angular_symmetry",
+      "label": "Angular momentum balance and stress symmetry",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.cauchy_momentum",
+        "mech.rot.torque_angmom"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Angular momentum balance and stress symmetry: definitions and notation",
+        "Angular momentum balance and stress symmetry: core result",
+        "Angular momentum balance and stress symmetry: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Angular momentum balance and stress symmetry: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Angular momentum balance and stress symmetry",
+            "Identify the variables, constraints and hypotheses in Angular momentum balance and stress symmetry",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Angular momentum balance and stress symmetry: core result",
+          "subgoals": [
+            "Explain the central statement for Angular momentum balance and stress symmetry in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Angular momentum balance and stress symmetry: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Angular momentum balance and stress symmetry",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.angular_symmetry.md"
+    },
+    {
+      "id": "fluids.cons.principal_stresses",
+      "label": "Principal stresses and stress invariants",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.angular_symmetry",
+        "linalg.eigen.diagonalization"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Principal stresses and stress invariants: definitions and notation",
+        "Principal stresses and stress invariants: core result",
+        "Principal stresses and stress invariants: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Principal stresses and stress invariants: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Principal stresses and stress invariants",
+            "Identify the variables, constraints and hypotheses in Principal stresses and stress invariants",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Principal stresses and stress invariants: core result",
+          "subgoals": [
+            "Explain the central statement for Principal stresses and stress invariants in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Principal stresses and stress invariants: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Principal stresses and stress invariants",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.principal_stresses.md"
+    },
+    {
+      "id": "fluids.cons.hydrostatics",
+      "label": "Hydrostatic equilibrium and buoyancy",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.cauchy_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hydrostatic equilibrium and buoyancy: definitions and notation",
+        "Hydrostatic equilibrium and buoyancy: core result",
+        "Hydrostatic equilibrium and buoyancy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hydrostatic equilibrium and buoyancy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hydrostatic equilibrium and buoyancy",
+            "Identify the variables, constraints and hypotheses in Hydrostatic equilibrium and buoyancy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hydrostatic equilibrium and buoyancy: core result",
+          "subgoals": [
+            "Explain the central statement for Hydrostatic equilibrium and buoyancy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hydrostatic equilibrium and buoyancy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hydrostatic equilibrium and buoyancy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.hydrostatics.md"
+    },
+    {
+      "id": "fluids.cons.energy_balance",
+      "label": "Continuum internal energy and viscous dissipation",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.cauchy_momentum",
+        "thermo.laws.heat_first_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuum internal energy and viscous dissipation: definitions and notation",
+        "Continuum internal energy and viscous dissipation: core result",
+        "Continuum internal energy and viscous dissipation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuum internal energy and viscous dissipation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuum internal energy and viscous dissipation",
+            "Identify the variables, constraints and hypotheses in Continuum internal energy and viscous dissipation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuum internal energy and viscous dissipation: core result",
+          "subgoals": [
+            "Explain the central statement for Continuum internal energy and viscous dissipation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuum internal energy and viscous dissipation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuum internal energy and viscous dissipation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.energy_balance.md"
+    },
+    {
+      "id": "fluids.cons.constitutive_objectivity",
+      "label": "Constitutive modeling and frame indifference",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.angular_symmetry",
+        "fluids.kin.rate_of_strain"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Constitutive modeling and frame indifference: definitions and notation",
+        "Constitutive modeling and frame indifference: core result",
+        "Constitutive modeling and frame indifference: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Constitutive modeling and frame indifference: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Constitutive modeling and frame indifference",
+            "Identify the variables, constraints and hypotheses in Constitutive modeling and frame indifference",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Constitutive modeling and frame indifference: core result",
+          "subgoals": [
+            "Explain the central statement for Constitutive modeling and frame indifference in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Constitutive modeling and frame indifference: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Constitutive modeling and frame indifference",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.constitutive_objectivity.md"
+    },
+    {
+      "id": "fluids.cons.surface_tension",
+      "label": "Surface tension and Young-Laplace jump",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.conservation",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.hydrostatics",
+        "calc.vec.curvature"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Surface tension and Young-Laplace jump: definitions and notation",
+        "Surface tension and Young-Laplace jump: core result",
+        "Surface tension and Young-Laplace jump: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Surface tension and Young-Laplace jump: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Surface tension and Young-Laplace jump",
+            "Identify the variables, constraints and hypotheses in Surface tension and Young-Laplace jump",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Surface tension and Young-Laplace jump: core result",
+          "subgoals": [
+            "Explain the central statement for Surface tension and Young-Laplace jump in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Surface tension and Young-Laplace jump: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Surface tension and Young-Laplace jump",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.cons.surface_tension.md"
+    },
+    {
+      "id": "fluids.elas.hookes_law",
+      "label": "Isotropic linear elasticity and Hooke's law",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.constitutive_objectivity",
+        "fluids.kin.strain_tensors"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Isotropic linear elasticity and Hooke's law: definitions and notation",
+        "Isotropic linear elasticity and Hooke's law: core result",
+        "Isotropic linear elasticity and Hooke's law: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Isotropic linear elasticity and Hooke's law: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Isotropic linear elasticity and Hooke's law",
+            "Identify the variables, constraints and hypotheses in Isotropic linear elasticity and Hooke's law",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Isotropic linear elasticity and Hooke's law: core result",
+          "subgoals": [
+            "Explain the central statement for Isotropic linear elasticity and Hooke's law in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Isotropic linear elasticity and Hooke's law: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Isotropic linear elasticity and Hooke's law",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.hookes_law.md"
+    },
+    {
+      "id": "fluids.elas.lame_moduli",
+      "label": "Lame parameters, Young's modulus and Poisson's ratio",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.hookes_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lame parameters, Young's modulus and Poisson's ratio: definitions and notation",
+        "Lame parameters, Young's modulus and Poisson's ratio: core result",
+        "Lame parameters, Young's modulus and Poisson's ratio: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lame parameters, Young's modulus and Poisson's ratio: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lame parameters, Young's modulus and Poisson's ratio",
+            "Identify the variables, constraints and hypotheses in Lame parameters, Young's modulus and Poisson's ratio",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lame parameters, Young's modulus and Poisson's ratio: core result",
+          "subgoals": [
+            "Explain the central statement for Lame parameters, Young's modulus and Poisson's ratio in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lame parameters, Young's modulus and Poisson's ratio: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lame parameters, Young's modulus and Poisson's ratio",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.lame_moduli.md"
+    },
+    {
+      "id": "fluids.elas.navier_cauchy",
+      "label": "Navier-Cauchy equations of elastodynamics",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.lame_moduli",
+        "fluids.cons.cauchy_momentum"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Navier-Cauchy equations of elastodynamics: definitions and notation",
+        "Navier-Cauchy equations of elastodynamics: core result",
+        "Navier-Cauchy equations of elastodynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Navier-Cauchy equations of elastodynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Navier-Cauchy equations of elastodynamics",
+            "Identify the variables, constraints and hypotheses in Navier-Cauchy equations of elastodynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Navier-Cauchy equations of elastodynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Navier-Cauchy equations of elastodynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Navier-Cauchy equations of elastodynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Navier-Cauchy equations of elastodynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.navier_cauchy.md"
+    },
+    {
+      "id": "fluids.elas.compatibility",
+      "label": "Saint-Venant strain compatibility conditions",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.kin.strain_tensors",
+        "fluids.elas.navier_cauchy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Saint-Venant strain compatibility conditions: definitions and notation",
+        "Saint-Venant strain compatibility conditions: core result",
+        "Saint-Venant strain compatibility conditions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Saint-Venant strain compatibility conditions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Saint-Venant strain compatibility conditions",
+            "Identify the variables, constraints and hypotheses in Saint-Venant strain compatibility conditions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Saint-Venant strain compatibility conditions: core result",
+          "subgoals": [
+            "Explain the central statement for Saint-Venant strain compatibility conditions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Saint-Venant strain compatibility conditions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Saint-Venant strain compatibility conditions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.compatibility.md"
+    },
+    {
+      "id": "fluids.elas.airy_stress",
+      "label": "Plane stress, plane strain and Airy stress function",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.compatibility"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Plane stress, plane strain and Airy stress function: definitions and notation",
+        "Plane stress, plane strain and Airy stress function: core result",
+        "Plane stress, plane strain and Airy stress function: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Plane stress, plane strain and Airy stress function: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Plane stress, plane strain and Airy stress function",
+            "Identify the variables, constraints and hypotheses in Plane stress, plane strain and Airy stress function",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Plane stress, plane strain and Airy stress function: core result",
+          "subgoals": [
+            "Explain the central statement for Plane stress, plane strain and Airy stress function in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Plane stress, plane strain and Airy stress function: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Plane stress, plane strain and Airy stress function",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.airy_stress.md"
+    },
+    {
+      "id": "fluids.elas.euler_bernoulli_beam",
+      "label": "Euler-Bernoulli beam bending",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.lame_moduli",
+        "ode.boundary_value"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Euler-Bernoulli beam bending: definitions and notation",
+        "Euler-Bernoulli beam bending: core result",
+        "Euler-Bernoulli beam bending: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Euler-Bernoulli beam bending: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Euler-Bernoulli beam bending",
+            "Identify the variables, constraints and hypotheses in Euler-Bernoulli beam bending",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Euler-Bernoulli beam bending: core result",
+          "subgoals": [
+            "Explain the central statement for Euler-Bernoulli beam bending in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Euler-Bernoulli beam bending: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Euler-Bernoulli beam bending",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.euler_bernoulli_beam.md"
+    },
+    {
+      "id": "fluids.elas.saint_venant_torsion",
+      "label": "Elastic torsion of shafts and Prandtl stress function",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.airy_stress",
+        "ode.pde.laplace_eq"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elastic torsion of shafts and Prandtl stress function: definitions and notation",
+        "Elastic torsion of shafts and Prandtl stress function: core result",
+        "Elastic torsion of shafts and Prandtl stress function: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elastic torsion of shafts and Prandtl stress function: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Elastic torsion of shafts and Prandtl stress function",
+            "Identify the variables, constraints and hypotheses in Elastic torsion of shafts and Prandtl stress function",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elastic torsion of shafts and Prandtl stress function: core result",
+          "subgoals": [
+            "Explain the central statement for Elastic torsion of shafts and Prandtl stress function in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elastic torsion of shafts and Prandtl stress function: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elastic torsion of shafts and Prandtl stress function",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.saint_venant_torsion.md"
+    },
+    {
+      "id": "fluids.elas.strain_energy",
+      "label": "Elastic strain energy and Betti reciprocity",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.hookes_law",
+        "mech.cons.work_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elastic strain energy and Betti reciprocity: definitions and notation",
+        "Elastic strain energy and Betti reciprocity: core result",
+        "Elastic strain energy and Betti reciprocity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elastic strain energy and Betti reciprocity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Elastic strain energy and Betti reciprocity",
+            "Identify the variables, constraints and hypotheses in Elastic strain energy and Betti reciprocity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elastic strain energy and Betti reciprocity: core result",
+          "subgoals": [
+            "Explain the central statement for Elastic strain energy and Betti reciprocity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elastic strain energy and Betti reciprocity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elastic strain energy and Betti reciprocity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.strain_energy.md"
+    },
+    {
+      "id": "fluids.elas.elastic_waves",
+      "label": "Longitudinal P-waves and transverse S-waves",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.navier_cauchy",
+        "ode.pde.wave"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Longitudinal P-waves and transverse S-waves: definitions and notation",
+        "Longitudinal P-waves and transverse S-waves: core result",
+        "Longitudinal P-waves and transverse S-waves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Longitudinal P-waves and transverse S-waves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Longitudinal P-waves and transverse S-waves",
+            "Identify the variables, constraints and hypotheses in Longitudinal P-waves and transverse S-waves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Longitudinal P-waves and transverse S-waves: core result",
+          "subgoals": [
+            "Explain the central statement for Longitudinal P-waves and transverse S-waves in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Longitudinal P-waves and transverse S-waves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Longitudinal P-waves and transverse S-waves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.elastic_waves.md"
+    },
+    {
+      "id": "fluids.elas.buckling_euler",
+      "label": "Elastic instability and Euler column buckling",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.elasticity",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.elas.euler_bernoulli_beam",
+        "ode.boundary.eigenfunction"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Elastic instability and Euler column buckling: definitions and notation",
+        "Elastic instability and Euler column buckling: core result",
+        "Elastic instability and Euler column buckling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Elastic instability and Euler column buckling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Elastic instability and Euler column buckling",
+            "Identify the variables, constraints and hypotheses in Elastic instability and Euler column buckling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Elastic instability and Euler column buckling: core result",
+          "subgoals": [
+            "Explain the central statement for Elastic instability and Euler column buckling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Elastic instability and Euler column buckling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Elastic instability and Euler column buckling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.elas.buckling_euler.md"
+    },
+    {
+      "id": "fluids.iv.euler_equations",
+      "label": "Inviscid flow and the Euler equations",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.cauchy_momentum",
+        "fluids.cons.mass_continuity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inviscid flow and the Euler equations: definitions and notation",
+        "Inviscid flow and the Euler equations: core result",
+        "Inviscid flow and the Euler equations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inviscid flow and the Euler equations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inviscid flow and the Euler equations",
+            "Identify the variables, constraints and hypotheses in Inviscid flow and the Euler equations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inviscid flow and the Euler equations: core result",
+          "subgoals": [
+            "Explain the central statement for Inviscid flow and the Euler equations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inviscid flow and the Euler equations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inviscid flow and the Euler equations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.euler_equations.md"
+    },
+    {
+      "id": "fluids.iv.bernoulli",
+      "label": "Bernoulli's equation along streamlines",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.euler_equations",
+        "mech.cons.energy_conservation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bernoulli's equation along streamlines: definitions and notation",
+        "Bernoulli's equation along streamlines: core result",
+        "Bernoulli's equation along streamlines: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bernoulli's equation along streamlines: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bernoulli's equation along streamlines",
+            "Identify the variables, constraints and hypotheses in Bernoulli's equation along streamlines",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bernoulli's equation along streamlines: core result",
+          "subgoals": [
+            "Explain the central statement for Bernoulli's equation along streamlines in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bernoulli's equation along streamlines: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bernoulli's equation along streamlines",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.bernoulli.md"
+    },
+    {
+      "id": "fluids.iv.kelvin_circulation",
+      "label": "Kelvin's circulation theorem and Helmholtz vorticity",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.euler_equations",
+        "fluids.kin.circulation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kelvin's circulation theorem and Helmholtz vorticity: definitions and notation",
+        "Kelvin's circulation theorem and Helmholtz vorticity: core result",
+        "Kelvin's circulation theorem and Helmholtz vorticity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kelvin's circulation theorem and Helmholtz vorticity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kelvin's circulation theorem and Helmholtz vorticity",
+            "Identify the variables, constraints and hypotheses in Kelvin's circulation theorem and Helmholtz vorticity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kelvin's circulation theorem and Helmholtz vorticity: core result",
+          "subgoals": [
+            "Explain the central statement for Kelvin's circulation theorem and Helmholtz vorticity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kelvin's circulation theorem and Helmholtz vorticity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kelvin's circulation theorem and Helmholtz vorticity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.kelvin_circulation.md"
+    },
+    {
+      "id": "fluids.iv.potential_flow",
+      "label": "Velocity potentials and Laplace flow",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.kelvin_circulation",
+        "ode.pde.laplace_eq"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Velocity potentials and Laplace flow: definitions and notation",
+        "Velocity potentials and Laplace flow: core result",
+        "Velocity potentials and Laplace flow: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Velocity potentials and Laplace flow: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Velocity potentials and Laplace flow",
+            "Identify the variables, constraints and hypotheses in Velocity potentials and Laplace flow",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Velocity potentials and Laplace flow: core result",
+          "subgoals": [
+            "Explain the central statement for Velocity potentials and Laplace flow in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Velocity potentials and Laplace flow: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Velocity potentials and Laplace flow",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.potential_flow.md"
+    },
+    {
+      "id": "fluids.iv.complex_potential",
+      "label": "Complex potentials and conformal airfoil mapping",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.potential_flow",
+        "complex.adv.conformal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Complex potentials and conformal airfoil mapping: definitions and notation",
+        "Complex potentials and conformal airfoil mapping: core result",
+        "Complex potentials and conformal airfoil mapping: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Complex potentials and conformal airfoil mapping: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Complex potentials and conformal airfoil mapping",
+            "Identify the variables, constraints and hypotheses in Complex potentials and conformal airfoil mapping",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Complex potentials and conformal airfoil mapping: core result",
+          "subgoals": [
+            "Explain the central statement for Complex potentials and conformal airfoil mapping in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Complex potentials and conformal airfoil mapping: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Complex potentials and conformal airfoil mapping",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.complex_potential.md"
+    },
+    {
+      "id": "fluids.iv.kutta_joukowski",
+      "label": "Circulation and the Kutta-Joukowski lift theorem",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.complex_potential",
+        "complex.adv.residue"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Circulation and the Kutta-Joukowski lift theorem: definitions and notation",
+        "Circulation and the Kutta-Joukowski lift theorem: core result",
+        "Circulation and the Kutta-Joukowski lift theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Circulation and the Kutta-Joukowski lift theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Circulation and the Kutta-Joukowski lift theorem",
+            "Identify the variables, constraints and hypotheses in Circulation and the Kutta-Joukowski lift theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Circulation and the Kutta-Joukowski lift theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Circulation and the Kutta-Joukowski lift theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Circulation and the Kutta-Joukowski lift theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Circulation and the Kutta-Joukowski lift theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.kutta_joukowski.md"
+    },
+    {
+      "id": "fluids.iv.navier_stokes",
+      "label": "Newtonian fluids and the Navier-Stokes equations",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.cons.constitutive_objectivity",
+        "fluids.iv.euler_equations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Newtonian fluids and the Navier-Stokes equations: definitions and notation",
+        "Newtonian fluids and the Navier-Stokes equations: core result",
+        "Newtonian fluids and the Navier-Stokes equations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Newtonian fluids and the Navier-Stokes equations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Newtonian fluids and the Navier-Stokes equations",
+            "Identify the variables, constraints and hypotheses in Newtonian fluids and the Navier-Stokes equations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Newtonian fluids and the Navier-Stokes equations: core result",
+          "subgoals": [
+            "Explain the central statement for Newtonian fluids and the Navier-Stokes equations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Newtonian fluids and the Navier-Stokes equations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Newtonian fluids and the Navier-Stokes equations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.navier_stokes.md"
+    },
+    {
+      "id": "fluids.iv.couette_poiseuille",
+      "label": "Exact viscous solutions: Couette and Poiseuille flows",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.navier_stokes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Exact viscous solutions: Couette and Poiseuille flows: definitions and notation",
+        "Exact viscous solutions: Couette and Poiseuille flows: core result",
+        "Exact viscous solutions: Couette and Poiseuille flows: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Exact viscous solutions: Couette and Poiseuille flows: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Exact viscous solutions: Couette and Poiseuille flows",
+            "Identify the variables, constraints and hypotheses in Exact viscous solutions: Couette and Poiseuille flows",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Exact viscous solutions: Couette and Poiseuille flows: core result",
+          "subgoals": [
+            "Explain the central statement for Exact viscous solutions: Couette and Poiseuille flows in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Exact viscous solutions: Couette and Poiseuille flows: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Exact viscous solutions: Couette and Poiseuille flows",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.couette_poiseuille.md"
+    },
+    {
+      "id": "fluids.iv.vorticity_transport",
+      "label": "Vorticity transport, stretching and viscous diffusion",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.navier_stokes",
+        "fluids.kin.vorticity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Vorticity transport, stretching and viscous diffusion: definitions and notation",
+        "Vorticity transport, stretching and viscous diffusion: core result",
+        "Vorticity transport, stretching and viscous diffusion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Vorticity transport, stretching and viscous diffusion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Vorticity transport, stretching and viscous diffusion",
+            "Identify the variables, constraints and hypotheses in Vorticity transport, stretching and viscous diffusion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Vorticity transport, stretching and viscous diffusion: core result",
+          "subgoals": [
+            "Explain the central statement for Vorticity transport, stretching and viscous diffusion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Vorticity transport, stretching and viscous diffusion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Vorticity transport, stretching and viscous diffusion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.vorticity_transport.md"
+    },
+    {
+      "id": "fluids.iv.stokes_creeping",
+      "label": "Low-Reynolds Stokes flow and Stokes drag",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.inviscid_viscous",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.navier_stokes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Low-Reynolds Stokes flow and Stokes drag: definitions and notation",
+        "Low-Reynolds Stokes flow and Stokes drag: core result",
+        "Low-Reynolds Stokes flow and Stokes drag: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Low-Reynolds Stokes flow and Stokes drag: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Low-Reynolds Stokes flow and Stokes drag",
+            "Identify the variables, constraints and hypotheses in Low-Reynolds Stokes flow and Stokes drag",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Low-Reynolds Stokes flow and Stokes drag: core result",
+          "subgoals": [
+            "Explain the central statement for Low-Reynolds Stokes flow and Stokes drag in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Low-Reynolds Stokes flow and Stokes drag: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Low-Reynolds Stokes flow and Stokes drag",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.iv.stokes_creeping.md"
+    },
+    {
+      "id": "fluids.bt.buckingham_pi",
+      "label": "Dimensional analysis and Buckingham Pi theorem",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "mech.kin.dimensional_analysis",
+        "fluids.iv.navier_stokes"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Dimensional analysis and Buckingham Pi theorem: definitions and notation",
+        "Dimensional analysis and Buckingham Pi theorem: core result",
+        "Dimensional analysis and Buckingham Pi theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Dimensional analysis and Buckingham Pi theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Dimensional analysis and Buckingham Pi theorem",
+            "Identify the variables, constraints and hypotheses in Dimensional analysis and Buckingham Pi theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Dimensional analysis and Buckingham Pi theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Dimensional analysis and Buckingham Pi theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Dimensional analysis and Buckingham Pi theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Dimensional analysis and Buckingham Pi theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.buckingham_pi.md"
+    },
+    {
+      "id": "fluids.bt.reynolds_mach_froude",
+      "label": "Reynolds, Mach and Froude similarity numbers",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.buckingham_pi"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reynolds, Mach and Froude similarity numbers: definitions and notation",
+        "Reynolds, Mach and Froude similarity numbers: core result",
+        "Reynolds, Mach and Froude similarity numbers: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reynolds, Mach and Froude similarity numbers: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reynolds, Mach and Froude similarity numbers",
+            "Identify the variables, constraints and hypotheses in Reynolds, Mach and Froude similarity numbers",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reynolds, Mach and Froude similarity numbers: core result",
+          "subgoals": [
+            "Explain the central statement for Reynolds, Mach and Froude similarity numbers in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reynolds, Mach and Froude similarity numbers: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reynolds, Mach and Froude similarity numbers",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.reynolds_mach_froude.md"
+    },
+    {
+      "id": "fluids.bt.prandtl_boundary_layer",
+      "label": "Prandtl boundary-layer approximation",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.reynolds_mach_froude",
+        "ode.asymptotic.boundary_layer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Prandtl boundary-layer approximation: definitions and notation",
+        "Prandtl boundary-layer approximation: core result",
+        "Prandtl boundary-layer approximation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Prandtl boundary-layer approximation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Prandtl boundary-layer approximation",
+            "Identify the variables, constraints and hypotheses in Prandtl boundary-layer approximation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Prandtl boundary-layer approximation: core result",
+          "subgoals": [
+            "Explain the central statement for Prandtl boundary-layer approximation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Prandtl boundary-layer approximation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Prandtl boundary-layer approximation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.prandtl_boundary_layer.md"
+    },
+    {
+      "id": "fluids.bt.blasius_solution",
+      "label": "Blasius flat-plate similarity solution",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.prandtl_boundary_layer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Blasius flat-plate similarity solution: definitions and notation",
+        "Blasius flat-plate similarity solution: core result",
+        "Blasius flat-plate similarity solution: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Blasius flat-plate similarity solution: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Blasius flat-plate similarity solution",
+            "Identify the variables, constraints and hypotheses in Blasius flat-plate similarity solution",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Blasius flat-plate similarity solution: core result",
+          "subgoals": [
+            "Explain the central statement for Blasius flat-plate similarity solution in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Blasius flat-plate similarity solution: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Blasius flat-plate similarity solution",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.blasius_solution.md"
+    },
+    {
+      "id": "fluids.bt.separation_drag",
+      "label": "Adverse pressure gradients and flow separation",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.blasius_solution"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Adverse pressure gradients and flow separation: definitions and notation",
+        "Adverse pressure gradients and flow separation: core result",
+        "Adverse pressure gradients and flow separation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Adverse pressure gradients and flow separation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Adverse pressure gradients and flow separation",
+            "Identify the variables, constraints and hypotheses in Adverse pressure gradients and flow separation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Adverse pressure gradients and flow separation: core result",
+          "subgoals": [
+            "Explain the central statement for Adverse pressure gradients and flow separation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Adverse pressure gradients and flow separation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Adverse pressure gradients and flow separation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.separation_drag.md"
+    },
+    {
+      "id": "fluids.bt.hydrodynamic_stability",
+      "label": "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.navier_stokes",
+        "ode.stability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: definitions and notation",
+        "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: core result",
+        "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld",
+            "Identify the variables, constraints and hypotheses in Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: core result",
+          "subgoals": [
+            "Explain the central statement for Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.hydrodynamic_stability.md"
+    },
+    {
+      "id": "fluids.bt.compressible_isentropic",
+      "label": "Compressible gas dynamics and sound speed",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.euler_equations",
+        "thermo.laws.adiabatic_process"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Compressible gas dynamics and sound speed: definitions and notation",
+        "Compressible gas dynamics and sound speed: core result",
+        "Compressible gas dynamics and sound speed: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Compressible gas dynamics and sound speed: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Compressible gas dynamics and sound speed",
+            "Identify the variables, constraints and hypotheses in Compressible gas dynamics and sound speed",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Compressible gas dynamics and sound speed: core result",
+          "subgoals": [
+            "Explain the central statement for Compressible gas dynamics and sound speed in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Compressible gas dynamics and sound speed: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Compressible gas dynamics and sound speed",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.compressible_isentropic.md"
+    },
+    {
+      "id": "fluids.bt.normal_shocks",
+      "label": "Rankine-Hugoniot jump relations and normal shocks",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.compressible_isentropic",
+        "thermo.ent.second_law"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rankine-Hugoniot jump relations and normal shocks: definitions and notation",
+        "Rankine-Hugoniot jump relations and normal shocks: core result",
+        "Rankine-Hugoniot jump relations and normal shocks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rankine-Hugoniot jump relations and normal shocks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rankine-Hugoniot jump relations and normal shocks",
+            "Identify the variables, constraints and hypotheses in Rankine-Hugoniot jump relations and normal shocks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rankine-Hugoniot jump relations and normal shocks: core result",
+          "subgoals": [
+            "Explain the central statement for Rankine-Hugoniot jump relations and normal shocks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rankine-Hugoniot jump relations and normal shocks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rankine-Hugoniot jump relations and normal shocks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.normal_shocks.md"
+    },
+    {
+      "id": "fluids.bt.reynolds_averaging",
+      "label": "Reynolds decomposition and Reynolds stress",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.iv.navier_stokes",
+        "stat.adv.covariance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reynolds decomposition and Reynolds stress: definitions and notation",
+        "Reynolds decomposition and Reynolds stress: core result",
+        "Reynolds decomposition and Reynolds stress: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reynolds decomposition and Reynolds stress: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reynolds decomposition and Reynolds stress",
+            "Identify the variables, constraints and hypotheses in Reynolds decomposition and Reynolds stress",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reynolds decomposition and Reynolds stress: core result",
+          "subgoals": [
+            "Explain the central statement for Reynolds decomposition and Reynolds stress in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reynolds decomposition and Reynolds stress: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reynolds decomposition and Reynolds stress",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.reynolds_averaging.md"
+    },
+    {
+      "id": "fluids.bt.kolmogorov_cascade",
+      "label": "Energy cascade and Kolmogorov scaling",
+      "domain": "continuum_fluid_mechanics",
+      "subdomain": "fluids.boundary_turbulence",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "fluids.bt.reynolds_averaging",
+        "fluids.bt.buckingham_pi"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Energy cascade and Kolmogorov scaling: definitions and notation",
+        "Energy cascade and Kolmogorov scaling: core result",
+        "Energy cascade and Kolmogorov scaling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Energy cascade and Kolmogorov scaling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Energy cascade and Kolmogorov scaling",
+            "Identify the variables, constraints and hypotheses in Energy cascade and Kolmogorov scaling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Energy cascade and Kolmogorov scaling: core result",
+          "subgoals": [
+            "Explain the central statement for Energy cascade and Kolmogorov scaling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Energy cascade and Kolmogorov scaling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Energy cascade and Kolmogorov scaling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/fluids.bt.kolmogorov_cascade.md"
+    }
+  ]
+}

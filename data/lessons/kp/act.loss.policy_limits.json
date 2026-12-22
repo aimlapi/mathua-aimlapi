@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Policy limits, coinsurance and limited expected value: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Policy limits, coinsurance and limited expected value",
+      "Identify the variables, constraints and hypotheses in Policy limits, coinsurance and limited expected value",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Policy limits, coinsurance and limited expected value: core result",
+    "subgoals": [
+      "Explain the central statement for Policy limits, coinsurance and limited expected value in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Policy limits, coinsurance and limited expected value: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Policy limits, coinsurance and limited expected value",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

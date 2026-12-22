@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Prospective policy values and net premium reserves: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Prospective policy values and net premium reserves",
+      "Identify the variables, constraints and hypotheses in Prospective policy values and net premium reserves",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Prospective policy values and net premium reserves: core result",
+    "subgoals": [
+      "Explain the central statement for Prospective policy values and net premium reserves in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Prospective policy values and net premium reserves: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Prospective policy values and net premium reserves",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

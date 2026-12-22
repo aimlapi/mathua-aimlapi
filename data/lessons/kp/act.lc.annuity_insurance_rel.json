@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Annuity-insurance identity and continuous annuities: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Annuity-insurance identity and continuous annuities",
+      "Identify the variables, constraints and hypotheses in Annuity-insurance identity and continuous annuities",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Annuity-insurance identity and continuous annuities: core result",
+    "subgoals": [
+      "Explain the central statement for Annuity-insurance identity and continuous annuities in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Annuity-insurance identity and continuous annuities: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Annuity-insurance identity and continuous annuities",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

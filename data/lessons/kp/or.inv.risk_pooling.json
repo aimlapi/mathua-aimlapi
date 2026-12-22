@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Inventory risk pooling and square-root consolidation: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Inventory risk pooling and square-root consolidation",
+      "Identify the variables, constraints and hypotheses in Inventory risk pooling and square-root consolidation",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Inventory risk pooling and square-root consolidation: core result",
+    "subgoals": [
+      "Explain the central statement for Inventory risk pooling and square-root consolidation in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Inventory risk pooling and square-root consolidation: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Inventory risk pooling and square-root consolidation",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

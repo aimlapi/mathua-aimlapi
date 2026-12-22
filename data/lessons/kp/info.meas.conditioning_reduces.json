@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Conditioning reduces entropy and subadditivity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Conditioning reduces entropy and subadditivity",
+      "Identify the variables, constraints and hypotheses in Conditioning reduces entropy and subadditivity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Conditioning reduces entropy and subadditivity: core result",
+    "subgoals": [
+      "Explain the central statement for Conditioning reduces entropy and subadditivity in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Conditioning reduces entropy and subadditivity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Conditioning reduces entropy and subadditivity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

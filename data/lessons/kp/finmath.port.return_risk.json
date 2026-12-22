@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Expected return, variance and covariance of portfolios: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Expected return, variance and covariance of portfolios",
+      "Identify the variables, constraints and hypotheses in Expected return, variance and covariance of portfolios",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Expected return, variance and covariance of portfolios: core result",
+    "subgoals": [
+      "Explain the central statement for Expected return, variance and covariance of portfolios in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Expected return, variance and covariance of portfolios: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Expected return, variance and covariance of portfolios",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

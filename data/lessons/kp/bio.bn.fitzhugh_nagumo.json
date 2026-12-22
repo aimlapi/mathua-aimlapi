@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "FitzHugh-Nagumo phase-plane excitability: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for FitzHugh-Nagumo phase-plane excitability",
+      "Identify the variables, constraints and hypotheses in FitzHugh-Nagumo phase-plane excitability",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "FitzHugh-Nagumo phase-plane excitability: core result",
+    "subgoals": [
+      "Explain the central statement for FitzHugh-Nagumo phase-plane excitability in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "FitzHugh-Nagumo phase-plane excitability: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for FitzHugh-Nagumo phase-plane excitability",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

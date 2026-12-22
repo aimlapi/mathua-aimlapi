@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lyndon words and Duval's factorization: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lyndon words and Duval's factorization",
+      "Identify the variables, constraints and hypotheses in Lyndon words and Duval's factorization",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lyndon words and Duval's factorization: core result",
+    "subgoals": [
+      "Explain the central statement for Lyndon words and Duval's factorization in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lyndon words and Duval's factorization: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lyndon words and Duval's factorization",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

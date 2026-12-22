@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Chemostat microbial growth and Monod kinetics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Chemostat microbial growth and Monod kinetics",
+      "Identify the variables, constraints and hypotheses in Chemostat microbial growth and Monod kinetics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Chemostat microbial growth and Monod kinetics: core result",
+    "subgoals": [
+      "Explain the central statement for Chemostat microbial growth and Monod kinetics in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Chemostat microbial growth and Monod kinetics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Chemostat microbial growth and Monod kinetics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

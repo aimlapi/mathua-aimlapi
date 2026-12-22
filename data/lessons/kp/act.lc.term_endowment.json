@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Term, pure endowment and endowment insurances: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Term, pure endowment and endowment insurances",
+      "Identify the variables, constraints and hypotheses in Term, pure endowment and endowment insurances",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Term, pure endowment and endowment insurances: core result",
+    "subgoals": [
+      "Explain the central statement for Term, pure endowment and endowment insurances in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Term, pure endowment and endowment insurances: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Term, pure endowment and endowment insurances",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

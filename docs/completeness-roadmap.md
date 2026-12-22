@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,480 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 34 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 40 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,480 / 3,480 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,480 entries across 3,480 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,985 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 42 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 49 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,985 / 3,985 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,985 entries across 3,985 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,480 files, 10,440 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,480 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,985 files, 11,955 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,985 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 33 of 33 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 41 of 41 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -467,7 +467,7 @@ Wave 20 is complete. It adds 50 concepts in `quantum_mechanics`, course `qm` wit
 
 Every applied pillar below is included in the master curriculum.
 
-- [ ] **Task 5.1 — Wave 21: Game Theory & Mechanism Design (`game_theory`, course `games`, +50 concepts)**
+- [x] **Task 5.1 — Wave 21: Game Theory & Mechanism Design (`game_theory`, course `games`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `games.normal_form` — strategic form, strict and weak dominance, iterated elimination,
        pure Nash equilibrium, mixed strategies, support-enumeration and indifference principle,
@@ -486,7 +486,11 @@ Every applied pillar below is included in the master curriculum.
   - **Overlap boundary:** Keep zero-sum saddle optimization in `optimization.saddle`
     (`optim.zero_sum_game`, `optim.minimax`) and build general multi-player strategic theory here.
 
-- [ ] **Task 5.2 — Wave 22: Information Theory (`information_theory`, course `infotheory`, +50 concepts)**
+#### Wave 21 completion record (2026-12-21)
+
+Wave 21 is complete. It adds 50 concepts in `game_theory`, course `games` with 19 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/gametheory` across 24 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 21 as delivered and `docs/expansion-waves/wave-21-review.md` records the wave review.
+
+- [x] **Task 5.2 — Wave 22: Information Theory (`information_theory`, course `infotheory`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `info.measures` — joint and conditional entropy, chain rules, mutual information and
        conditional mutual information, KL divergence, Gibbs' inequality, Jensen and log-sum
@@ -508,7 +512,11 @@ Every applied pillar below is included in the master curriculum.
     `discrete_math.coding`; `information_theory` owns fundamental limits, asymptotics and
     channel/source theorems.
 
-- [ ] **Task 5.3 — Wave 23: Continuum Mechanics & Fluid Dynamics (`continuum_fluid_mechanics`, course `fluids`, +50 concepts)**
+#### Wave 22 completion record (2026-12-21)
+
+Wave 22 is complete. It adds 50 concepts in `information_theory`, course `infotheory` with 19 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/informationtheory` across 23 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 22 as delivered and `docs/expansion-waves/wave-22-review.md` records the wave review.
+
+- [x] **Task 5.3 — Wave 23: Continuum Mechanics & Fluid Dynamics (`continuum_fluid_mechanics`, course `fluids`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `fluids.kinematics` — Lagrangian vs Eulerian descriptions, material derivative, deformation
        gradient, strain and rate-of-strain tensors, vorticity and circulation, streamlines and
@@ -528,7 +536,11 @@ Every applied pillar below is included in the master curriculum.
   - **Prerequisites:** `calc3`, `complex_numbers`, `differential_equations.{pde,pde_theory}`,
     `classical_mechanics`.
 
-- [ ] **Task 5.4 — Wave 24: Financial Mathematics & Quantitative Finance (`financial_math`, course `finmath`, +50 concepts)**
+#### Wave 23 completion record (2026-12-21)
+
+Wave 23 is complete. It adds 50 concepts in `continuum_fluid_mechanics`, course `fluids` with 17 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/continuumfluids` across 19 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 23 as delivered and `docs/expansion-waves/wave-23-review.md` records the wave review.
+
+- [x] **Task 5.4 — Wave 24: Financial Mathematics & Quantitative Finance (`financial_math`, course `finmath`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `finmath.fixed_income` — compounding conventions, present value and cash flows, bond
        pricing, yield to maturity, duration and convexity, term structure, spot and forward rates,
@@ -549,7 +561,11 @@ Every applied pillar below is included in the master curriculum.
   - **Prerequisites:** `probability_theory.{processes,stochastic_calculus}`,
     `optimization.conic_apps`, `differential_equations.pde`, `numerical_analysis`.
 
-- [ ] **Task 5.5 — Wave 25: Actuarial Mathematics & Risk Theory (`actuarial_math`, course `actuarial`, +50 concepts)**
+#### Wave 24 completion record (2026-12-21)
+
+Wave 24 is complete. It adds 50 concepts in `financial_math`, course `finmath` with 18 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/financialmath` across 19 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 24 as delivered and `docs/expansion-waves/wave-24-review.md` records the wave review.
+
+- [x] **Task 5.5 — Wave 25: Actuarial Mathematics & Risk Theory (`actuarial_math`, course `actuarial`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `act.survival` — future lifetime random variables, survival and hazard functions (force of
        mortality), curtate future lifetime, life tables and fractional-age assumptions (UDD,
@@ -568,7 +584,11 @@ Every applied pillar below is included in the master curriculum.
        inequality and ruin probabilities, Value-at-Risk (VaR), Tail-VaR and coherent risk measures
   - **Prerequisites:** `probability_theory`, `statistics`, `financial_math`.
 
-- [ ] **Task 5.6 — Wave 26: Mathematical Biology & Epidemiology (`math_biology`, course `mathbio`, +50 concepts)**
+#### Wave 25 completion record (2026-12-21)
+
+Wave 25 is complete. It adds 50 concepts in `actuarial_math`, course `actuarial` with 17 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/actuarialmath` across 18 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 25 as delivered and `docs/expansion-waves/wave-25-review.md` records the wave review.
+
+- [x] **Task 5.6 — Wave 26: Mathematical Biology & Epidemiology (`math_biology`, course `mathbio`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `bio.populations` — exponential and logistic growth, Allee effect, harvesting and
        bifurcations, discrete maps (Ricker, Beverton-Holt, logistic chaos), age- and
@@ -589,7 +609,11 @@ Every applied pillar below is included in the master curriculum.
   - **Prerequisites:** `differential_equations.{dynamical,pde}`, `probability_theory`,
     `linear_algebra`, `game_theory`.
 
-- [ ] **Task 5.7 — Wave 27: Signal Processing & Control Theory (`signal_control`, course `sigctrl`, +50 concepts)**
+#### Wave 26 completion record (2026-12-21)
+
+Wave 26 is complete. It adds 50 concepts in `math_biology`, course `mathbio` with 23 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/mathbiology` across 20 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 26 as delivered and `docs/expansion-waves/wave-26-review.md` records the wave review.
+
+- [x] **Task 5.7 — Wave 27: Signal Processing & Control Theory (`signal_control`, course `sigctrl`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `sigctrl.lti` — continuous and discrete signals, LTI systems, impulse response and
        convolution, causality and BIBO stability, difference and differential system equations
@@ -610,7 +634,11 @@ Every applied pillar below is included in the master curriculum.
     `collocation`, `bang_bang`) in `optimization.control`; `signal_control` owns transforms,
     filtering, classical frequency-domain design and state-space estimation/feedback theory.
 
-- [ ] **Task 5.8 — Wave 28: Operations Research & Stochastic Modeling (`operations_research`, course `or`, +50 concepts)**
+#### Wave 27 completion record (2026-12-21)
+
+Wave 27 is complete. It adds 50 concepts in `signal_control`, course `sigctrl` with 15 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/signalcontrol` across 20 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 27 as delivered and `docs/expansion-waves/wave-27-review.md` records the wave review.
+
+- [x] **Task 5.8 — Wave 28: Operations Research & Stochastic Modeling (`operations_research`, course `or`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `or.network_flows` — minimum-cost flow, multi-commodity flow, project scheduling
        (CPM/PERT), vehicle routing and traveling-salesman formulations, facility location
@@ -628,7 +656,11 @@ Every applied pillar below is included in the master curriculum.
        generation, common random numbers and antithetic/stratified variance reduction
   - **Prerequisites:** `optimization`, `graph_theory`, `probability_theory.processes`.
 
-- [ ] **Task 5.9 — Wave 29: Expand Data Structures & Algorithms (`data_structures_algorithms`, course `dsa1` + `dsa2`, +105 concepts, 15 -> 120)**
+#### Wave 28 completion record (2026-12-21)
+
+Wave 28 is complete. It adds 50 concepts in `operations_research`, course `or` with 22 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/operationsresearch` across 22 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 28 as delivered and `docs/expansion-waves/wave-28-review.md` records the wave review.
+
+- [x] **Task 5.9 — Wave 29: Expand Data Structures & Algorithms (`data_structures_algorithms`, course `dsa1` + `dsa2`, +105 concepts, 15 -> 120)**
   - Brings the one undersized existing domain from 15 concepts up to the 120-concept standard
     floor, organized into clean subdomains (with a second course `dsa2` for advanced algorithms):
     1. Amortized analysis and classic structures (dynamic arrays, deque, skip lists, treaps,
@@ -651,6 +683,10 @@ Every applied pillar below is included in the master curriculum.
     `graph_theory`.
   - **Overlap boundary:** Do not duplicate the 9 concepts in `discrete_math.algorithms`; link to
     them as prerequisites or specialize into data-structure/implementation analysis.
+
+#### Wave 29 completion record (2026-12-21)
+
+Wave 29 is complete. It adds 105 concepts in `data_structures_algorithms` (bringing the domain from 15 to 120), course `dsa2` with 61 measured targets covering the expansion, 315 numeric families in `internal/generator/dsa` using 21 reusable kinds, 105 authored lessons and 105 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 105 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 29 as delivered and `docs/expansion-waves/wave-29-review.md` records the wave review.
 
 ---
 

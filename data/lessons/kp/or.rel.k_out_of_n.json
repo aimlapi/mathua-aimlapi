@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Series, parallel and k-out-of-n system reliability: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Series, parallel and k-out-of-n system reliability",
+      "Identify the variables, constraints and hypotheses in Series, parallel and k-out-of-n system reliability",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Series, parallel and k-out-of-n system reliability: core result",
+    "subgoals": [
+      "Explain the central statement for Series, parallel and k-out-of-n system reliability in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Series, parallel and k-out-of-n system reliability: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Series, parallel and k-out-of-n system reliability",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

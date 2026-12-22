@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Single-period newsvendor model and critical fractile: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Single-period newsvendor model and critical fractile",
+      "Identify the variables, constraints and hypotheses in Single-period newsvendor model and critical fractile",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Single-period newsvendor model and critical fractile: core result",
+    "subgoals": [
+      "Explain the central statement for Single-period newsvendor model and critical fractile in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Single-period newsvendor model and critical fractile: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Single-period newsvendor model and critical fractile",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

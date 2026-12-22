@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Haar and multiresolution wavelet filter banks: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Haar and multiresolution wavelet filter banks",
+      "Identify the variables, constraints and hypotheses in Haar and multiresolution wavelet filter banks",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Haar and multiresolution wavelet filter banks: core result",
+    "subgoals": [
+      "Explain the central statement for Haar and multiresolution wavelet filter banks in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Haar and multiresolution wavelet filter banks: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Haar and multiresolution wavelet filter banks",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

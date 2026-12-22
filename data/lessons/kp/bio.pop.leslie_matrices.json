@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Age-structured Leslie matrix dynamics: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Age-structured Leslie matrix dynamics",
+      "Identify the variables, constraints and hypotheses in Age-structured Leslie matrix dynamics",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Age-structured Leslie matrix dynamics: core result",
+    "subgoals": [
+      "Explain the central statement for Age-structured Leslie matrix dynamics in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Age-structured Leslie matrix dynamics: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Age-structured Leslie matrix dynamics",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

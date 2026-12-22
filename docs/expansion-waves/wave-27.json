@@ -1,0 +1,2486 @@
+{
+  "wave": 27,
+  "pilot_size": 10,
+  "domain_adds": {
+    "signal_control": 50
+  },
+  "concepts": [
+    {
+      "id": "sigctrl.lti.signals_energy",
+      "label": "Continuous and discrete signals, energy and power",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "calc.integral.definite",
+        "complex.ops.modulus"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuous and discrete signals, energy and power: definitions and notation",
+        "Continuous and discrete signals, energy and power: core result",
+        "Continuous and discrete signals, energy and power: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuous and discrete signals, energy and power: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuous and discrete signals, energy and power",
+            "Identify the variables, constraints and hypotheses in Continuous and discrete signals, energy and power",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuous and discrete signals, energy and power: core result",
+          "subgoals": [
+            "Explain the central statement for Continuous and discrete signals, energy and power in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuous and discrete signals, energy and power: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuous and discrete signals, energy and power",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.signals_energy.md"
+    },
+    {
+      "id": "sigctrl.lti.impulse_step",
+      "label": "Unit impulse, unit step and sifting property",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.signals_energy"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Unit impulse, unit step and sifting property: definitions and notation",
+        "Unit impulse, unit step and sifting property: core result",
+        "Unit impulse, unit step and sifting property: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Unit impulse, unit step and sifting property: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Unit impulse, unit step and sifting property",
+            "Identify the variables, constraints and hypotheses in Unit impulse, unit step and sifting property",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Unit impulse, unit step and sifting property: core result",
+          "subgoals": [
+            "Explain the central statement for Unit impulse, unit step and sifting property in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Unit impulse, unit step and sifting property: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Unit impulse, unit step and sifting property",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.impulse_step.md"
+    },
+    {
+      "id": "sigctrl.lti.system_properties",
+      "label": "Linearity, time invariance and memory",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.impulse_step"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linearity, time invariance and memory: definitions and notation",
+        "Linearity, time invariance and memory: core result",
+        "Linearity, time invariance and memory: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linearity, time invariance and memory: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linearity, time invariance and memory",
+            "Identify the variables, constraints and hypotheses in Linearity, time invariance and memory",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linearity, time invariance and memory: core result",
+          "subgoals": [
+            "Explain the central statement for Linearity, time invariance and memory in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linearity, time invariance and memory: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linearity, time invariance and memory",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.system_properties.md"
+    },
+    {
+      "id": "sigctrl.lti.discrete_convolution",
+      "label": "Discrete-time convolution sums",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.system_properties"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete-time convolution sums: definitions and notation",
+        "Discrete-time convolution sums: core result",
+        "Discrete-time convolution sums: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete-time convolution sums: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete-time convolution sums",
+            "Identify the variables, constraints and hypotheses in Discrete-time convolution sums",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete-time convolution sums: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete-time convolution sums in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete-time convolution sums: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete-time convolution sums",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.discrete_convolution.md"
+    },
+    {
+      "id": "sigctrl.lti.continuous_convolution",
+      "label": "Continuous-time convolution integrals",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.discrete_convolution",
+        "ode.transforms.convolution"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuous-time convolution integrals: definitions and notation",
+        "Continuous-time convolution integrals: core result",
+        "Continuous-time convolution integrals: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuous-time convolution integrals: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuous-time convolution integrals",
+            "Identify the variables, constraints and hypotheses in Continuous-time convolution integrals",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuous-time convolution integrals: core result",
+          "subgoals": [
+            "Explain the central statement for Continuous-time convolution integrals in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuous-time convolution integrals: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuous-time convolution integrals",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.continuous_convolution.md"
+    },
+    {
+      "id": "sigctrl.lti.causality",
+      "label": "Causality and impulse-response support",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.discrete_convolution"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Causality and impulse-response support: definitions and notation",
+        "Causality and impulse-response support: core result",
+        "Causality and impulse-response support: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Causality and impulse-response support: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Causality and impulse-response support",
+            "Identify the variables, constraints and hypotheses in Causality and impulse-response support",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Causality and impulse-response support: core result",
+          "subgoals": [
+            "Explain the central statement for Causality and impulse-response support in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Causality and impulse-response support: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Causality and impulse-response support",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.causality.md"
+    },
+    {
+      "id": "sigctrl.lti.bibo_stability",
+      "label": "BIBO stability and absolute summability",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.causality",
+        "calc.series.positive_terms"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "BIBO stability and absolute summability: definitions and notation",
+        "BIBO stability and absolute summability: core result",
+        "BIBO stability and absolute summability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "BIBO stability and absolute summability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for BIBO stability and absolute summability",
+            "Identify the variables, constraints and hypotheses in BIBO stability and absolute summability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "BIBO stability and absolute summability: core result",
+          "subgoals": [
+            "Explain the central statement for BIBO stability and absolute summability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "BIBO stability and absolute summability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for BIBO stability and absolute summability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.bibo_stability.md"
+    },
+    {
+      "id": "sigctrl.lti.diff_equations",
+      "label": "Linear constant-coefficient difference equations",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.discrete_convolution",
+        "discrete.sequences.linear_recurrence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear constant-coefficient difference equations: definitions and notation",
+        "Linear constant-coefficient difference equations: core result",
+        "Linear constant-coefficient difference equations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear constant-coefficient difference equations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear constant-coefficient difference equations",
+            "Identify the variables, constraints and hypotheses in Linear constant-coefficient difference equations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear constant-coefficient difference equations: core result",
+          "subgoals": [
+            "Explain the central statement for Linear constant-coefficient difference equations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear constant-coefficient difference equations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear constant-coefficient difference equations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.diff_equations.md"
+    },
+    {
+      "id": "sigctrl.lti.eigenfunctions",
+      "label": "Complex exponentials as LTI eigenfunctions",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.continuous_convolution",
+        "complex.adv.exponential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Complex exponentials as LTI eigenfunctions: definitions and notation",
+        "Complex exponentials as LTI eigenfunctions: core result",
+        "Complex exponentials as LTI eigenfunctions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Complex exponentials as LTI eigenfunctions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Complex exponentials as LTI eigenfunctions",
+            "Identify the variables, constraints and hypotheses in Complex exponentials as LTI eigenfunctions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Complex exponentials as LTI eigenfunctions: core result",
+          "subgoals": [
+            "Explain the central statement for Complex exponentials as LTI eigenfunctions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Complex exponentials as LTI eigenfunctions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Complex exponentials as LTI eigenfunctions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.eigenfunctions.md"
+    },
+    {
+      "id": "sigctrl.lti.block_interconnect",
+      "label": "Series, parallel and feedback LTI interconnections",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.lti",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.system_properties"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Series, parallel and feedback LTI interconnections: definitions and notation",
+        "Series, parallel and feedback LTI interconnections: core result",
+        "Series, parallel and feedback LTI interconnections: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Series, parallel and feedback LTI interconnections: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Series, parallel and feedback LTI interconnections",
+            "Identify the variables, constraints and hypotheses in Series, parallel and feedback LTI interconnections",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Series, parallel and feedback LTI interconnections: core result",
+          "subgoals": [
+            "Explain the central statement for Series, parallel and feedback LTI interconnections in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Series, parallel and feedback LTI interconnections: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Series, parallel and feedback LTI interconnections",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.lti.block_interconnect.md"
+    },
+    {
+      "id": "sigctrl.tr.ctft",
+      "label": "Continuous-time Fourier transform and duality",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.eigenfunctions",
+        "ode.transforms.fourier"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Continuous-time Fourier transform and duality: definitions and notation",
+        "Continuous-time Fourier transform and duality: core result",
+        "Continuous-time Fourier transform and duality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Continuous-time Fourier transform and duality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Continuous-time Fourier transform and duality",
+            "Identify the variables, constraints and hypotheses in Continuous-time Fourier transform and duality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Continuous-time Fourier transform and duality: core result",
+          "subgoals": [
+            "Explain the central statement for Continuous-time Fourier transform and duality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Continuous-time Fourier transform and duality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Continuous-time Fourier transform and duality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.ctft.md"
+    },
+    {
+      "id": "sigctrl.tr.dtft",
+      "label": "Discrete-time Fourier transform and spectral periodicity",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.ctft"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete-time Fourier transform and spectral periodicity: definitions and notation",
+        "Discrete-time Fourier transform and spectral periodicity: core result",
+        "Discrete-time Fourier transform and spectral periodicity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete-time Fourier transform and spectral periodicity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete-time Fourier transform and spectral periodicity",
+            "Identify the variables, constraints and hypotheses in Discrete-time Fourier transform and spectral periodicity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete-time Fourier transform and spectral periodicity: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete-time Fourier transform and spectral periodicity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete-time Fourier transform and spectral periodicity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete-time Fourier transform and spectral periodicity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.dtft.md"
+    },
+    {
+      "id": "sigctrl.tr.dft",
+      "label": "Discrete Fourier transform and circular convolution",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.dtft",
+        "linalg.matrix.mult"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete Fourier transform and circular convolution: definitions and notation",
+        "Discrete Fourier transform and circular convolution: core result",
+        "Discrete Fourier transform and circular convolution: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete Fourier transform and circular convolution: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete Fourier transform and circular convolution",
+            "Identify the variables, constraints and hypotheses in Discrete Fourier transform and circular convolution",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete Fourier transform and circular convolution: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete Fourier transform and circular convolution in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete Fourier transform and circular convolution: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete Fourier transform and circular convolution",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.dft.md"
+    },
+    {
+      "id": "sigctrl.tr.fft",
+      "label": "Cooley-Tukey fast Fourier transform complexity",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.dft"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cooley-Tukey fast Fourier transform complexity: definitions and notation",
+        "Cooley-Tukey fast Fourier transform complexity: core result",
+        "Cooley-Tukey fast Fourier transform complexity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cooley-Tukey fast Fourier transform complexity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cooley-Tukey fast Fourier transform complexity",
+            "Identify the variables, constraints and hypotheses in Cooley-Tukey fast Fourier transform complexity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cooley-Tukey fast Fourier transform complexity: core result",
+          "subgoals": [
+            "Explain the central statement for Cooley-Tukey fast Fourier transform complexity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cooley-Tukey fast Fourier transform complexity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cooley-Tukey fast Fourier transform complexity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.fft.md"
+    },
+    {
+      "id": "sigctrl.tr.parseval_energy",
+      "label": "Parseval and Plancherel energy conservation",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.dft",
+        "linalg.inner_product"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Parseval and Plancherel energy conservation: definitions and notation",
+        "Parseval and Plancherel energy conservation: core result",
+        "Parseval and Plancherel energy conservation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Parseval and Plancherel energy conservation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Parseval and Plancherel energy conservation",
+            "Identify the variables, constraints and hypotheses in Parseval and Plancherel energy conservation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Parseval and Plancherel energy conservation: core result",
+          "subgoals": [
+            "Explain the central statement for Parseval and Plancherel energy conservation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Parseval and Plancherel energy conservation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Parseval and Plancherel energy conservation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.parseval_energy.md"
+    },
+    {
+      "id": "sigctrl.tr.laplace_roc",
+      "label": "Bilateral Laplace transform and regions of convergence",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.bibo_stability",
+        "ode.transforms.laplace"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bilateral Laplace transform and regions of convergence: definitions and notation",
+        "Bilateral Laplace transform and regions of convergence: core result",
+        "Bilateral Laplace transform and regions of convergence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bilateral Laplace transform and regions of convergence: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bilateral Laplace transform and regions of convergence",
+            "Identify the variables, constraints and hypotheses in Bilateral Laplace transform and regions of convergence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bilateral Laplace transform and regions of convergence: core result",
+          "subgoals": [
+            "Explain the central statement for Bilateral Laplace transform and regions of convergence in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bilateral Laplace transform and regions of convergence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bilateral Laplace transform and regions of convergence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.laplace_roc.md"
+    },
+    {
+      "id": "sigctrl.tr.z_transform",
+      "label": "Z-transform and discrete regions of convergence",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.dtft",
+        "sigctrl.lti.diff_equations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Z-transform and discrete regions of convergence: definitions and notation",
+        "Z-transform and discrete regions of convergence: core result",
+        "Z-transform and discrete regions of convergence: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Z-transform and discrete regions of convergence: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Z-transform and discrete regions of convergence",
+            "Identify the variables, constraints and hypotheses in Z-transform and discrete regions of convergence",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Z-transform and discrete regions of convergence: core result",
+          "subgoals": [
+            "Explain the central statement for Z-transform and discrete regions of convergence in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Z-transform and discrete regions of convergence: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Z-transform and discrete regions of convergence",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.z_transform.md"
+    },
+    {
+      "id": "sigctrl.tr.inverse_z",
+      "label": "Inverse Z-transform via partial fractions and residues",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.z_transform",
+        "complex.adv.residue"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Inverse Z-transform via partial fractions and residues: definitions and notation",
+        "Inverse Z-transform via partial fractions and residues: core result",
+        "Inverse Z-transform via partial fractions and residues: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Inverse Z-transform via partial fractions and residues: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Inverse Z-transform via partial fractions and residues",
+            "Identify the variables, constraints and hypotheses in Inverse Z-transform via partial fractions and residues",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Inverse Z-transform via partial fractions and residues: core result",
+          "subgoals": [
+            "Explain the central statement for Inverse Z-transform via partial fractions and residues in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Inverse Z-transform via partial fractions and residues: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Inverse Z-transform via partial fractions and residues",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.inverse_z.md"
+    },
+    {
+      "id": "sigctrl.tr.poles_zeros",
+      "label": "Poles, zeros and geometric frequency response",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.laplace_roc",
+        "sigctrl.tr.z_transform"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Poles, zeros and geometric frequency response: definitions and notation",
+        "Poles, zeros and geometric frequency response: core result",
+        "Poles, zeros and geometric frequency response: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Poles, zeros and geometric frequency response: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Poles, zeros and geometric frequency response",
+            "Identify the variables, constraints and hypotheses in Poles, zeros and geometric frequency response",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Poles, zeros and geometric frequency response: core result",
+          "subgoals": [
+            "Explain the central statement for Poles, zeros and geometric frequency response in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Poles, zeros and geometric frequency response: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Poles, zeros and geometric frequency response",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.poles_zeros.md"
+    },
+    {
+      "id": "sigctrl.tr.allpass_minphase",
+      "label": "Minimum-phase and all-pass systems",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.transforms",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.poles_zeros"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Minimum-phase and all-pass systems: definitions and notation",
+        "Minimum-phase and all-pass systems: core result",
+        "Minimum-phase and all-pass systems: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Minimum-phase and all-pass systems: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Minimum-phase and all-pass systems",
+            "Identify the variables, constraints and hypotheses in Minimum-phase and all-pass systems",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Minimum-phase and all-pass systems: core result",
+          "subgoals": [
+            "Explain the central statement for Minimum-phase and all-pass systems in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Minimum-phase and all-pass systems: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Minimum-phase and all-pass systems",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.tr.allpass_minphase.md"
+    },
+    {
+      "id": "sigctrl.sf.nyquist_shannon",
+      "label": "Nyquist-Shannon sampling theorem",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.ctft",
+        "sigctrl.tr.dtft"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Nyquist-Shannon sampling theorem: definitions and notation",
+        "Nyquist-Shannon sampling theorem: core result",
+        "Nyquist-Shannon sampling theorem: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Nyquist-Shannon sampling theorem: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Nyquist-Shannon sampling theorem",
+            "Identify the variables, constraints and hypotheses in Nyquist-Shannon sampling theorem",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Nyquist-Shannon sampling theorem: core result",
+          "subgoals": [
+            "Explain the central statement for Nyquist-Shannon sampling theorem in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Nyquist-Shannon sampling theorem: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Nyquist-Shannon sampling theorem",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.nyquist_shannon.md"
+    },
+    {
+      "id": "sigctrl.sf.aliasing",
+      "label": "Spectral aliasing and anti-aliasing filters",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.nyquist_shannon"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Spectral aliasing and anti-aliasing filters: definitions and notation",
+        "Spectral aliasing and anti-aliasing filters: core result",
+        "Spectral aliasing and anti-aliasing filters: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Spectral aliasing and anti-aliasing filters: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Spectral aliasing and anti-aliasing filters",
+            "Identify the variables, constraints and hypotheses in Spectral aliasing and anti-aliasing filters",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Spectral aliasing and anti-aliasing filters: core result",
+          "subgoals": [
+            "Explain the central statement for Spectral aliasing and anti-aliasing filters in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Spectral aliasing and anti-aliasing filters: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Spectral aliasing and anti-aliasing filters",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.aliasing.md"
+    },
+    {
+      "id": "sigctrl.sf.windowing_leakage",
+      "label": "Finite windowing and spectral leakage",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.dft"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Finite windowing and spectral leakage: definitions and notation",
+        "Finite windowing and spectral leakage: core result",
+        "Finite windowing and spectral leakage: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Finite windowing and spectral leakage: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Finite windowing and spectral leakage",
+            "Identify the variables, constraints and hypotheses in Finite windowing and spectral leakage",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Finite windowing and spectral leakage: core result",
+          "subgoals": [
+            "Explain the central statement for Finite windowing and spectral leakage in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Finite windowing and spectral leakage: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Finite windowing and spectral leakage",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.windowing_leakage.md"
+    },
+    {
+      "id": "sigctrl.sf.fir_design",
+      "label": "Linear-phase FIR digital filters",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.windowing_leakage",
+        "sigctrl.tr.z_transform"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Linear-phase FIR digital filters: definitions and notation",
+        "Linear-phase FIR digital filters: core result",
+        "Linear-phase FIR digital filters: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Linear-phase FIR digital filters: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Linear-phase FIR digital filters",
+            "Identify the variables, constraints and hypotheses in Linear-phase FIR digital filters",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Linear-phase FIR digital filters: core result",
+          "subgoals": [
+            "Explain the central statement for Linear-phase FIR digital filters in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Linear-phase FIR digital filters: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Linear-phase FIR digital filters",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.fir_design.md"
+    },
+    {
+      "id": "sigctrl.sf.iir_design",
+      "label": "IIR filters: Butterworth, Chebyshev and bilinear transform",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.poles_zeros"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "IIR filters: Butterworth, Chebyshev and bilinear transform: definitions and notation",
+        "IIR filters: Butterworth, Chebyshev and bilinear transform: core result",
+        "IIR filters: Butterworth, Chebyshev and bilinear transform: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "IIR filters: Butterworth, Chebyshev and bilinear transform: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for IIR filters: Butterworth, Chebyshev and bilinear transform",
+            "Identify the variables, constraints and hypotheses in IIR filters: Butterworth, Chebyshev and bilinear transform",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "IIR filters: Butterworth, Chebyshev and bilinear transform: core result",
+          "subgoals": [
+            "Explain the central statement for IIR filters: Butterworth, Chebyshev and bilinear transform in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "IIR filters: Butterworth, Chebyshev and bilinear transform: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for IIR filters: Butterworth, Chebyshev and bilinear transform",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.iir_design.md"
+    },
+    {
+      "id": "sigctrl.sf.psd_wiener_khinchin",
+      "label": "Autocorrelation and Wiener-Khinchin power spectral density",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.ctft",
+        "prob.process.stationary"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Autocorrelation and Wiener-Khinchin power spectral density: definitions and notation",
+        "Autocorrelation and Wiener-Khinchin power spectral density: core result",
+        "Autocorrelation and Wiener-Khinchin power spectral density: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Autocorrelation and Wiener-Khinchin power spectral density: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Autocorrelation and Wiener-Khinchin power spectral density",
+            "Identify the variables, constraints and hypotheses in Autocorrelation and Wiener-Khinchin power spectral density",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Autocorrelation and Wiener-Khinchin power spectral density: core result",
+          "subgoals": [
+            "Explain the central statement for Autocorrelation and Wiener-Khinchin power spectral density in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Autocorrelation and Wiener-Khinchin power spectral density: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Autocorrelation and Wiener-Khinchin power spectral density",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.psd_wiener_khinchin.md"
+    },
+    {
+      "id": "sigctrl.sf.wiener_filter",
+      "label": "Optimal Wiener filtering for noisy signals",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.psd_wiener_khinchin"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Optimal Wiener filtering for noisy signals: definitions and notation",
+        "Optimal Wiener filtering for noisy signals: core result",
+        "Optimal Wiener filtering for noisy signals: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Optimal Wiener filtering for noisy signals: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Optimal Wiener filtering for noisy signals",
+            "Identify the variables, constraints and hypotheses in Optimal Wiener filtering for noisy signals",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Optimal Wiener filtering for noisy signals: core result",
+          "subgoals": [
+            "Explain the central statement for Optimal Wiener filtering for noisy signals in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Optimal Wiener filtering for noisy signals: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Optimal Wiener filtering for noisy signals",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.wiener_filter.md"
+    },
+    {
+      "id": "sigctrl.sf.stft_spectrogram",
+      "label": "Short-time Fourier transform and time-frequency resolution",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.windowing_leakage"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Short-time Fourier transform and time-frequency resolution: definitions and notation",
+        "Short-time Fourier transform and time-frequency resolution: core result",
+        "Short-time Fourier transform and time-frequency resolution: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Short-time Fourier transform and time-frequency resolution: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Short-time Fourier transform and time-frequency resolution",
+            "Identify the variables, constraints and hypotheses in Short-time Fourier transform and time-frequency resolution",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Short-time Fourier transform and time-frequency resolution: core result",
+          "subgoals": [
+            "Explain the central statement for Short-time Fourier transform and time-frequency resolution in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Short-time Fourier transform and time-frequency resolution: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Short-time Fourier transform and time-frequency resolution",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.stft_spectrogram.md"
+    },
+    {
+      "id": "sigctrl.sf.wavelets",
+      "label": "Haar and multiresolution wavelet filter banks",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.stft_spectrogram"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Haar and multiresolution wavelet filter banks: definitions and notation",
+        "Haar and multiresolution wavelet filter banks: core result",
+        "Haar and multiresolution wavelet filter banks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Haar and multiresolution wavelet filter banks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Haar and multiresolution wavelet filter banks",
+            "Identify the variables, constraints and hypotheses in Haar and multiresolution wavelet filter banks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Haar and multiresolution wavelet filter banks: core result",
+          "subgoals": [
+            "Explain the central statement for Haar and multiresolution wavelet filter banks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Haar and multiresolution wavelet filter banks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Haar and multiresolution wavelet filter banks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.wavelets.md"
+    },
+    {
+      "id": "sigctrl.sf.multirate",
+      "label": "Decimation, interpolation and polyphase resampling",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.sampling_filters",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.sf.aliasing",
+        "sigctrl.sf.fir_design"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Decimation, interpolation and polyphase resampling: definitions and notation",
+        "Decimation, interpolation and polyphase resampling: core result",
+        "Decimation, interpolation and polyphase resampling: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Decimation, interpolation and polyphase resampling: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Decimation, interpolation and polyphase resampling",
+            "Identify the variables, constraints and hypotheses in Decimation, interpolation and polyphase resampling",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Decimation, interpolation and polyphase resampling: core result",
+          "subgoals": [
+            "Explain the central statement for Decimation, interpolation and polyphase resampling in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Decimation, interpolation and polyphase resampling: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Decimation, interpolation and polyphase resampling",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.sf.multirate.md"
+    },
+    {
+      "id": "sigctrl.cc.feedback_sensitivity",
+      "label": "Closed-loop feedback, sensitivity and disturbance rejection",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.lti.block_interconnect",
+        "sigctrl.tr.laplace_roc"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Closed-loop feedback, sensitivity and disturbance rejection: definitions and notation",
+        "Closed-loop feedback, sensitivity and disturbance rejection: core result",
+        "Closed-loop feedback, sensitivity and disturbance rejection: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Closed-loop feedback, sensitivity and disturbance rejection: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Closed-loop feedback, sensitivity and disturbance rejection",
+            "Identify the variables, constraints and hypotheses in Closed-loop feedback, sensitivity and disturbance rejection",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Closed-loop feedback, sensitivity and disturbance rejection: core result",
+          "subgoals": [
+            "Explain the central statement for Closed-loop feedback, sensitivity and disturbance rejection in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Closed-loop feedback, sensitivity and disturbance rejection: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Closed-loop feedback, sensitivity and disturbance rejection",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.feedback_sensitivity.md"
+    },
+    {
+      "id": "sigctrl.cc.steady_state_error",
+      "label": "System type and steady-state tracking errors",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.feedback_sensitivity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "System type and steady-state tracking errors: definitions and notation",
+        "System type and steady-state tracking errors: core result",
+        "System type and steady-state tracking errors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "System type and steady-state tracking errors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for System type and steady-state tracking errors",
+            "Identify the variables, constraints and hypotheses in System type and steady-state tracking errors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "System type and steady-state tracking errors: core result",
+          "subgoals": [
+            "Explain the central statement for System type and steady-state tracking errors in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "System type and steady-state tracking errors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for System type and steady-state tracking errors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.steady_state_error.md"
+    },
+    {
+      "id": "sigctrl.cc.routh_hurwitz",
+      "label": "Routh-Hurwitz algebraic stability criterion",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.feedback_sensitivity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Routh-Hurwitz algebraic stability criterion: definitions and notation",
+        "Routh-Hurwitz algebraic stability criterion: core result",
+        "Routh-Hurwitz algebraic stability criterion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Routh-Hurwitz algebraic stability criterion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Routh-Hurwitz algebraic stability criterion",
+            "Identify the variables, constraints and hypotheses in Routh-Hurwitz algebraic stability criterion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Routh-Hurwitz algebraic stability criterion: core result",
+          "subgoals": [
+            "Explain the central statement for Routh-Hurwitz algebraic stability criterion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Routh-Hurwitz algebraic stability criterion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Routh-Hurwitz algebraic stability criterion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.routh_hurwitz.md"
+    },
+    {
+      "id": "sigctrl.cc.root_locus",
+      "label": "Evans root-locus rules and asymptotes",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.routh_hurwitz",
+        "sigctrl.tr.poles_zeros"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Evans root-locus rules and asymptotes: definitions and notation",
+        "Evans root-locus rules and asymptotes: core result",
+        "Evans root-locus rules and asymptotes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Evans root-locus rules and asymptotes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Evans root-locus rules and asymptotes",
+            "Identify the variables, constraints and hypotheses in Evans root-locus rules and asymptotes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Evans root-locus rules and asymptotes: core result",
+          "subgoals": [
+            "Explain the central statement for Evans root-locus rules and asymptotes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Evans root-locus rules and asymptotes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Evans root-locus rules and asymptotes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.root_locus.md"
+    },
+    {
+      "id": "sigctrl.cc.bode_plots",
+      "label": "Bode magnitude and phase asymptotes",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.poles_zeros"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Bode magnitude and phase asymptotes: definitions and notation",
+        "Bode magnitude and phase asymptotes: core result",
+        "Bode magnitude and phase asymptotes: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Bode magnitude and phase asymptotes: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Bode magnitude and phase asymptotes",
+            "Identify the variables, constraints and hypotheses in Bode magnitude and phase asymptotes",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Bode magnitude and phase asymptotes: core result",
+          "subgoals": [
+            "Explain the central statement for Bode magnitude and phase asymptotes in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Bode magnitude and phase asymptotes: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Bode magnitude and phase asymptotes",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.bode_plots.md"
+    },
+    {
+      "id": "sigctrl.cc.nyquist_stability",
+      "label": "Argument principle and Nyquist stability criterion",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.bode_plots",
+        "complex.adv.residue"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Argument principle and Nyquist stability criterion: definitions and notation",
+        "Argument principle and Nyquist stability criterion: core result",
+        "Argument principle and Nyquist stability criterion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Argument principle and Nyquist stability criterion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Argument principle and Nyquist stability criterion",
+            "Identify the variables, constraints and hypotheses in Argument principle and Nyquist stability criterion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Argument principle and Nyquist stability criterion: core result",
+          "subgoals": [
+            "Explain the central statement for Argument principle and Nyquist stability criterion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Argument principle and Nyquist stability criterion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Argument principle and Nyquist stability criterion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.nyquist_stability.md"
+    },
+    {
+      "id": "sigctrl.cc.gain_phase_margins",
+      "label": "Gain margin, phase margin and robustness",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.nyquist_stability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gain margin, phase margin and robustness: definitions and notation",
+        "Gain margin, phase margin and robustness: core result",
+        "Gain margin, phase margin and robustness: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gain margin, phase margin and robustness: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gain margin, phase margin and robustness",
+            "Identify the variables, constraints and hypotheses in Gain margin, phase margin and robustness",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gain margin, phase margin and robustness: core result",
+          "subgoals": [
+            "Explain the central statement for Gain margin, phase margin and robustness in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gain margin, phase margin and robustness: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gain margin, phase margin and robustness",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.gain_phase_margins.md"
+    },
+    {
+      "id": "sigctrl.cc.lead_lag",
+      "label": "Lead and lag frequency-domain compensators",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.gain_phase_margins"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lead and lag frequency-domain compensators: definitions and notation",
+        "Lead and lag frequency-domain compensators: core result",
+        "Lead and lag frequency-domain compensators: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lead and lag frequency-domain compensators: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lead and lag frequency-domain compensators",
+            "Identify the variables, constraints and hypotheses in Lead and lag frequency-domain compensators",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lead and lag frequency-domain compensators: core result",
+          "subgoals": [
+            "Explain the central statement for Lead and lag frequency-domain compensators in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lead and lag frequency-domain compensators: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lead and lag frequency-domain compensators",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.lead_lag.md"
+    },
+    {
+      "id": "sigctrl.cc.pid_control",
+      "label": "PID control architecture and tuning tradeoffs",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.steady_state_error",
+        "sigctrl.cc.gain_phase_margins"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "PID control architecture and tuning tradeoffs: definitions and notation",
+        "PID control architecture and tuning tradeoffs: core result",
+        "PID control architecture and tuning tradeoffs: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "PID control architecture and tuning tradeoffs: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for PID control architecture and tuning tradeoffs",
+            "Identify the variables, constraints and hypotheses in PID control architecture and tuning tradeoffs",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "PID control architecture and tuning tradeoffs: core result",
+          "subgoals": [
+            "Explain the central statement for PID control architecture and tuning tradeoffs in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "PID control architecture and tuning tradeoffs: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for PID control architecture and tuning tradeoffs",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.pid_control.md"
+    },
+    {
+      "id": "sigctrl.cc.delay_nonmin",
+      "label": "Time delays and right-half-plane zero limitations",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.classical_control",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.cc.gain_phase_margins",
+        "sigctrl.tr.allpass_minphase"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Time delays and right-half-plane zero limitations: definitions and notation",
+        "Time delays and right-half-plane zero limitations: core result",
+        "Time delays and right-half-plane zero limitations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Time delays and right-half-plane zero limitations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Time delays and right-half-plane zero limitations",
+            "Identify the variables, constraints and hypotheses in Time delays and right-half-plane zero limitations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Time delays and right-half-plane zero limitations: core result",
+          "subgoals": [
+            "Explain the central statement for Time delays and right-half-plane zero limitations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Time delays and right-half-plane zero limitations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Time delays and right-half-plane zero limitations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.cc.delay_nonmin.md"
+    },
+    {
+      "id": "sigctrl.ss.realizations",
+      "label": "State-space models and matrix exponential response",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.tr.laplace_roc",
+        "ode.systems.matrix_exp"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "State-space models and matrix exponential response: definitions and notation",
+        "State-space models and matrix exponential response: core result",
+        "State-space models and matrix exponential response: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "State-space models and matrix exponential response: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for State-space models and matrix exponential response",
+            "Identify the variables, constraints and hypotheses in State-space models and matrix exponential response",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "State-space models and matrix exponential response: core result",
+          "subgoals": [
+            "Explain the central statement for State-space models and matrix exponential response in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "State-space models and matrix exponential response: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for State-space models and matrix exponential response",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.realizations.md"
+    },
+    {
+      "id": "sigctrl.ss.similarity_canonical",
+      "label": "Similarity transforms and controllable canonical forms",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.realizations",
+        "linalg.matrix.rank"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Similarity transforms and controllable canonical forms: definitions and notation",
+        "Similarity transforms and controllable canonical forms: core result",
+        "Similarity transforms and controllable canonical forms: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Similarity transforms and controllable canonical forms: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Similarity transforms and controllable canonical forms",
+            "Identify the variables, constraints and hypotheses in Similarity transforms and controllable canonical forms",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Similarity transforms and controllable canonical forms: core result",
+          "subgoals": [
+            "Explain the central statement for Similarity transforms and controllable canonical forms in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Similarity transforms and controllable canonical forms: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Similarity transforms and controllable canonical forms",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.similarity_canonical.md"
+    },
+    {
+      "id": "sigctrl.ss.controllability",
+      "label": "Kalman controllability rank test and Gramian",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.realizations"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kalman controllability rank test and Gramian: definitions and notation",
+        "Kalman controllability rank test and Gramian: core result",
+        "Kalman controllability rank test and Gramian: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kalman controllability rank test and Gramian: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kalman controllability rank test and Gramian",
+            "Identify the variables, constraints and hypotheses in Kalman controllability rank test and Gramian",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kalman controllability rank test and Gramian: core result",
+          "subgoals": [
+            "Explain the central statement for Kalman controllability rank test and Gramian in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kalman controllability rank test and Gramian: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kalman controllability rank test and Gramian",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.controllability.md"
+    },
+    {
+      "id": "sigctrl.ss.observability",
+      "label": "Observability rank test and duality",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.controllability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Observability rank test and duality: definitions and notation",
+        "Observability rank test and duality: core result",
+        "Observability rank test and duality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Observability rank test and duality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Observability rank test and duality",
+            "Identify the variables, constraints and hypotheses in Observability rank test and duality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Observability rank test and duality: core result",
+          "subgoals": [
+            "Explain the central statement for Observability rank test and duality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Observability rank test and duality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Observability rank test and duality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.observability.md"
+    },
+    {
+      "id": "sigctrl.ss.kalman_decomp",
+      "label": "Minimal realizations and Kalman decomposition",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.observability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Minimal realizations and Kalman decomposition: definitions and notation",
+        "Minimal realizations and Kalman decomposition: core result",
+        "Minimal realizations and Kalman decomposition: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Minimal realizations and Kalman decomposition: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Minimal realizations and Kalman decomposition",
+            "Identify the variables, constraints and hypotheses in Minimal realizations and Kalman decomposition",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Minimal realizations and Kalman decomposition: core result",
+          "subgoals": [
+            "Explain the central statement for Minimal realizations and Kalman decomposition in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Minimal realizations and Kalman decomposition: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Minimal realizations and Kalman decomposition",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.kalman_decomp.md"
+    },
+    {
+      "id": "sigctrl.ss.pole_placement",
+      "label": "State feedback and Ackermann pole placement",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.controllability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "State feedback and Ackermann pole placement: definitions and notation",
+        "State feedback and Ackermann pole placement: core result",
+        "State feedback and Ackermann pole placement: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "State feedback and Ackermann pole placement: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for State feedback and Ackermann pole placement",
+            "Identify the variables, constraints and hypotheses in State feedback and Ackermann pole placement",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "State feedback and Ackermann pole placement: core result",
+          "subgoals": [
+            "Explain the central statement for State feedback and Ackermann pole placement in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "State feedback and Ackermann pole placement: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for State feedback and Ackermann pole placement",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.pole_placement.md"
+    },
+    {
+      "id": "sigctrl.ss.luenberger_observer",
+      "label": "Luenberger state observers and estimation error",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.observability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Luenberger state observers and estimation error: definitions and notation",
+        "Luenberger state observers and estimation error: core result",
+        "Luenberger state observers and estimation error: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Luenberger state observers and estimation error: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Luenberger state observers and estimation error",
+            "Identify the variables, constraints and hypotheses in Luenberger state observers and estimation error",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Luenberger state observers and estimation error: core result",
+          "subgoals": [
+            "Explain the central statement for Luenberger state observers and estimation error in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Luenberger state observers and estimation error: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Luenberger state observers and estimation error",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.luenberger_observer.md"
+    },
+    {
+      "id": "sigctrl.ss.separation_principle",
+      "label": "Output feedback and the separation principle",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.pole_placement",
+        "sigctrl.ss.luenberger_observer"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Output feedback and the separation principle: definitions and notation",
+        "Output feedback and the separation principle: core result",
+        "Output feedback and the separation principle: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Output feedback and the separation principle: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Output feedback and the separation principle",
+            "Identify the variables, constraints and hypotheses in Output feedback and the separation principle",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Output feedback and the separation principle: core result",
+          "subgoals": [
+            "Explain the central statement for Output feedback and the separation principle in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Output feedback and the separation principle: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Output feedback and the separation principle",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.separation_principle.md"
+    },
+    {
+      "id": "sigctrl.ss.lyapunov_control",
+      "label": "Lyapunov matrix equations for linear control stability",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.realizations",
+        "ode.nonlinear.lyapunov"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lyapunov matrix equations for linear control stability: definitions and notation",
+        "Lyapunov matrix equations for linear control stability: core result",
+        "Lyapunov matrix equations for linear control stability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lyapunov matrix equations for linear control stability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lyapunov matrix equations for linear control stability",
+            "Identify the variables, constraints and hypotheses in Lyapunov matrix equations for linear control stability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lyapunov matrix equations for linear control stability: core result",
+          "subgoals": [
+            "Explain the central statement for Lyapunov matrix equations for linear control stability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lyapunov matrix equations for linear control stability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lyapunov matrix equations for linear control stability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.lyapunov_control.md"
+    },
+    {
+      "id": "sigctrl.ss.kalman_hinf",
+      "label": "Kalman-Bucy filtering, LQG and H-infinity robustness",
+      "domain": "signal_control",
+      "subdomain": "sigctrl.state_space",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "sigctrl.ss.separation_principle",
+        "optim.lqr",
+        "prob.process.kalman"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kalman-Bucy filtering, LQG and H-infinity robustness: definitions and notation",
+        "Kalman-Bucy filtering, LQG and H-infinity robustness: core result",
+        "Kalman-Bucy filtering, LQG and H-infinity robustness: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kalman-Bucy filtering, LQG and H-infinity robustness",
+            "Identify the variables, constraints and hypotheses in Kalman-Bucy filtering, LQG and H-infinity robustness",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: core result",
+          "subgoals": [
+            "Explain the central statement for Kalman-Bucy filtering, LQG and H-infinity robustness in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kalman-Bucy filtering, LQG and H-infinity robustness",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/sigctrl.ss.kalman_hinf.md"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Discrete-event simulation and event-calendar scheduling: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Discrete-event simulation and event-calendar scheduling",
+      "Identify the variables, constraints and hypotheses in Discrete-event simulation and event-calendar scheduling",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Discrete-event simulation and event-calendar scheduling: core result",
+    "subgoals": [
+      "Explain the central statement for Discrete-event simulation and event-calendar scheduling in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Discrete-event simulation and event-calendar scheduling: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Discrete-event simulation and event-calendar scheduling",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

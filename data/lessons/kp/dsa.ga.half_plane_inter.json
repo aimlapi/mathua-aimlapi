@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Half-plane intersection and linear programming in 2D: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Half-plane intersection and linear programming in 2D",
+      "Identify the variables, constraints and hypotheses in Half-plane intersection and linear programming in 2D",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Half-plane intersection and linear programming in 2D: core result",
+    "subgoals": [
+      "Explain the central statement for Half-plane intersection and linear programming in 2D in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Half-plane intersection and linear programming in 2D: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Half-plane intersection and linear programming in 2D",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

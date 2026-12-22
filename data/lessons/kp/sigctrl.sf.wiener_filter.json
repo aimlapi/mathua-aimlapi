@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Optimal Wiener filtering for noisy signals: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Optimal Wiener filtering for noisy signals",
+      "Identify the variables, constraints and hypotheses in Optimal Wiener filtering for noisy signals",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Optimal Wiener filtering for noisy signals: core result",
+    "subgoals": [
+      "Explain the central statement for Optimal Wiener filtering for noisy signals in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Optimal Wiener filtering for noisy signals: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Optimal Wiener filtering for noisy signals",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

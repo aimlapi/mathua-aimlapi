@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Las Vegas and Monte Carlo randomized algorithms: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Las Vegas and Monte Carlo randomized algorithms",
+      "Identify the variables, constraints and hypotheses in Las Vegas and Monte Carlo randomized algorithms",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Las Vegas and Monte Carlo randomized algorithms: core result",
+    "subgoals": [
+      "Explain the central statement for Las Vegas and Monte Carlo randomized algorithms in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Las Vegas and Monte Carlo randomized algorithms: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Las Vegas and Monte Carlo randomized algorithms",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

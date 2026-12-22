@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Kalman-Bucy filtering, LQG and H-infinity robustness",
+      "Identify the variables, constraints and hypotheses in Kalman-Bucy filtering, LQG and H-infinity robustness",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: core result",
+    "subgoals": [
+      "Explain the central statement for Kalman-Bucy filtering, LQG and H-infinity robustness in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Kalman-Bucy filtering, LQG and H-infinity robustness: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Kalman-Bucy filtering, LQG and H-infinity robustness",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

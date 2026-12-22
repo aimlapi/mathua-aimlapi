@@ -1,0 +1,2483 @@
+{
+  "wave": 25,
+  "pilot_size": 10,
+  "domain_adds": {
+    "actuarial_math": 50
+  },
+  "concepts": [
+    {
+      "id": "act.surv.future_lifetime",
+      "label": "Future lifetime random variable and survival probabilities",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.rel.survival",
+        "prob.cond.definition"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Future lifetime random variable and survival probabilities: definitions and notation",
+        "Future lifetime random variable and survival probabilities: core result",
+        "Future lifetime random variable and survival probabilities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Future lifetime random variable and survival probabilities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Future lifetime random variable and survival probabilities",
+            "Identify the variables, constraints and hypotheses in Future lifetime random variable and survival probabilities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Future lifetime random variable and survival probabilities: core result",
+          "subgoals": [
+            "Explain the central statement for Future lifetime random variable and survival probabilities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Future lifetime random variable and survival probabilities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Future lifetime random variable and survival probabilities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.future_lifetime.md"
+    },
+    {
+      "id": "act.surv.force_mortality",
+      "label": "Force of mortality and hazard integration",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.future_lifetime",
+        "prob.rel.hazard"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Force of mortality and hazard integration: definitions and notation",
+        "Force of mortality and hazard integration: core result",
+        "Force of mortality and hazard integration: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Force of mortality and hazard integration: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Force of mortality and hazard integration",
+            "Identify the variables, constraints and hypotheses in Force of mortality and hazard integration",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Force of mortality and hazard integration: core result",
+          "subgoals": [
+            "Explain the central statement for Force of mortality and hazard integration in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Force of mortality and hazard integration: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Force of mortality and hazard integration",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.force_mortality.md"
+    },
+    {
+      "id": "act.surv.curtate_lifetime",
+      "label": "Curtate future lifetime and life expectancy",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.future_lifetime"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Curtate future lifetime and life expectancy: definitions and notation",
+        "Curtate future lifetime and life expectancy: core result",
+        "Curtate future lifetime and life expectancy: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Curtate future lifetime and life expectancy: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Curtate future lifetime and life expectancy",
+            "Identify the variables, constraints and hypotheses in Curtate future lifetime and life expectancy",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Curtate future lifetime and life expectancy: core result",
+          "subgoals": [
+            "Explain the central statement for Curtate future lifetime and life expectancy in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Curtate future lifetime and life expectancy: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Curtate future lifetime and life expectancy",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.curtate_lifetime.md"
+    },
+    {
+      "id": "act.surv.life_tables",
+      "label": "Life tables and radix survivorship counts",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.curtate_lifetime"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Life tables and radix survivorship counts: definitions and notation",
+        "Life tables and radix survivorship counts: core result",
+        "Life tables and radix survivorship counts: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Life tables and radix survivorship counts: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Life tables and radix survivorship counts",
+            "Identify the variables, constraints and hypotheses in Life tables and radix survivorship counts",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Life tables and radix survivorship counts: core result",
+          "subgoals": [
+            "Explain the central statement for Life tables and radix survivorship counts in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Life tables and radix survivorship counts: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Life tables and radix survivorship counts",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.life_tables.md"
+    },
+    {
+      "id": "act.surv.fractional_udd",
+      "label": "Uniform distribution of deaths fractional-age assumption",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.life_tables"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Uniform distribution of deaths fractional-age assumption: definitions and notation",
+        "Uniform distribution of deaths fractional-age assumption: core result",
+        "Uniform distribution of deaths fractional-age assumption: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Uniform distribution of deaths fractional-age assumption: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Uniform distribution of deaths fractional-age assumption",
+            "Identify the variables, constraints and hypotheses in Uniform distribution of deaths fractional-age assumption",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Uniform distribution of deaths fractional-age assumption: core result",
+          "subgoals": [
+            "Explain the central statement for Uniform distribution of deaths fractional-age assumption in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Uniform distribution of deaths fractional-age assumption: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Uniform distribution of deaths fractional-age assumption",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.fractional_udd.md"
+    },
+    {
+      "id": "act.surv.constant_force",
+      "label": "Constant force and Balducci fractional-age assumptions",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.fractional_udd",
+        "act.surv.force_mortality"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Constant force and Balducci fractional-age assumptions: definitions and notation",
+        "Constant force and Balducci fractional-age assumptions: core result",
+        "Constant force and Balducci fractional-age assumptions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Constant force and Balducci fractional-age assumptions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Constant force and Balducci fractional-age assumptions",
+            "Identify the variables, constraints and hypotheses in Constant force and Balducci fractional-age assumptions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Constant force and Balducci fractional-age assumptions: core result",
+          "subgoals": [
+            "Explain the central statement for Constant force and Balducci fractional-age assumptions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Constant force and Balducci fractional-age assumptions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Constant force and Balducci fractional-age assumptions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.constant_force.md"
+    },
+    {
+      "id": "act.surv.gompertz_makeham",
+      "label": "Gompertz and Makeham mortality laws",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.force_mortality"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gompertz and Makeham mortality laws: definitions and notation",
+        "Gompertz and Makeham mortality laws: core result",
+        "Gompertz and Makeham mortality laws: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gompertz and Makeham mortality laws: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gompertz and Makeham mortality laws",
+            "Identify the variables, constraints and hypotheses in Gompertz and Makeham mortality laws",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gompertz and Makeham mortality laws: core result",
+          "subgoals": [
+            "Explain the central statement for Gompertz and Makeham mortality laws in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gompertz and Makeham mortality laws: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gompertz and Makeham mortality laws",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.gompertz_makeham.md"
+    },
+    {
+      "id": "act.surv.select_ultimate",
+      "label": "Select-and-ultimate mortality tables",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.life_tables"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Select-and-ultimate mortality tables: definitions and notation",
+        "Select-and-ultimate mortality tables: core result",
+        "Select-and-ultimate mortality tables: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Select-and-ultimate mortality tables: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Select-and-ultimate mortality tables",
+            "Identify the variables, constraints and hypotheses in Select-and-ultimate mortality tables",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Select-and-ultimate mortality tables: core result",
+          "subgoals": [
+            "Explain the central statement for Select-and-ultimate mortality tables in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Select-and-ultimate mortality tables: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Select-and-ultimate mortality tables",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.select_ultimate.md"
+    },
+    {
+      "id": "act.surv.central_death_rate",
+      "label": "Central death rate and exposure estimation",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.life_tables",
+        "stat.data.mean"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Central death rate and exposure estimation: definitions and notation",
+        "Central death rate and exposure estimation: core result",
+        "Central death rate and exposure estimation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Central death rate and exposure estimation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Central death rate and exposure estimation",
+            "Identify the variables, constraints and hypotheses in Central death rate and exposure estimation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Central death rate and exposure estimation: core result",
+          "subgoals": [
+            "Explain the central statement for Central death rate and exposure estimation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Central death rate and exposure estimation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Central death rate and exposure estimation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.central_death_rate.md"
+    },
+    {
+      "id": "act.surv.de_moivre_weibull",
+      "label": "De Moivre and Weibull survival models",
+      "domain": "actuarial_math",
+      "subdomain": "act.survival",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.gompertz_makeham",
+        "prob.rel.weibull"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "De Moivre and Weibull survival models: definitions and notation",
+        "De Moivre and Weibull survival models: core result",
+        "De Moivre and Weibull survival models: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "De Moivre and Weibull survival models: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for De Moivre and Weibull survival models",
+            "Identify the variables, constraints and hypotheses in De Moivre and Weibull survival models",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "De Moivre and Weibull survival models: core result",
+          "subgoals": [
+            "Explain the central statement for De Moivre and Weibull survival models in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "De Moivre and Weibull survival models: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for De Moivre and Weibull survival models",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.surv.de_moivre_weibull.md"
+    },
+    {
+      "id": "act.lc.whole_life_ins",
+      "label": "Whole-life insurance present value",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.force_mortality",
+        "finmath.fi.pv_cashflows"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Whole-life insurance present value: definitions and notation",
+        "Whole-life insurance present value: core result",
+        "Whole-life insurance present value: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Whole-life insurance present value: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Whole-life insurance present value",
+            "Identify the variables, constraints and hypotheses in Whole-life insurance present value",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Whole-life insurance present value: core result",
+          "subgoals": [
+            "Explain the central statement for Whole-life insurance present value in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Whole-life insurance present value: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Whole-life insurance present value",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.whole_life_ins.md"
+    },
+    {
+      "id": "act.lc.term_endowment",
+      "label": "Term, pure endowment and endowment insurances",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.whole_life_ins"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Term, pure endowment and endowment insurances: definitions and notation",
+        "Term, pure endowment and endowment insurances: core result",
+        "Term, pure endowment and endowment insurances: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Term, pure endowment and endowment insurances: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Term, pure endowment and endowment insurances",
+            "Identify the variables, constraints and hypotheses in Term, pure endowment and endowment insurances",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Term, pure endowment and endowment insurances: core result",
+          "subgoals": [
+            "Explain the central statement for Term, pure endowment and endowment insurances in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Term, pure endowment and endowment insurances: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Term, pure endowment and endowment insurances",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.term_endowment.md"
+    },
+    {
+      "id": "act.lc.ins_variance",
+      "label": "Variance of insurance present value and rule of moments",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.term_endowment",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Variance of insurance present value and rule of moments: definitions and notation",
+        "Variance of insurance present value and rule of moments: core result",
+        "Variance of insurance present value and rule of moments: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Variance of insurance present value and rule of moments: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Variance of insurance present value and rule of moments",
+            "Identify the variables, constraints and hypotheses in Variance of insurance present value and rule of moments",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Variance of insurance present value and rule of moments: core result",
+          "subgoals": [
+            "Explain the central statement for Variance of insurance present value and rule of moments in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Variance of insurance present value and rule of moments: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Variance of insurance present value and rule of moments",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.ins_variance.md"
+    },
+    {
+      "id": "act.lc.life_annuities_due",
+      "label": "Life annuities-due and annuities-immediate",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.whole_life_ins"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Life annuities-due and annuities-immediate: definitions and notation",
+        "Life annuities-due and annuities-immediate: core result",
+        "Life annuities-due and annuities-immediate: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Life annuities-due and annuities-immediate: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Life annuities-due and annuities-immediate",
+            "Identify the variables, constraints and hypotheses in Life annuities-due and annuities-immediate",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Life annuities-due and annuities-immediate: core result",
+          "subgoals": [
+            "Explain the central statement for Life annuities-due and annuities-immediate in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Life annuities-due and annuities-immediate: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Life annuities-due and annuities-immediate",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.life_annuities_due.md"
+    },
+    {
+      "id": "act.lc.annuity_insurance_rel",
+      "label": "Annuity-insurance identity and continuous annuities",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.life_annuities_due"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Annuity-insurance identity and continuous annuities: definitions and notation",
+        "Annuity-insurance identity and continuous annuities: core result",
+        "Annuity-insurance identity and continuous annuities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Annuity-insurance identity and continuous annuities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Annuity-insurance identity and continuous annuities",
+            "Identify the variables, constraints and hypotheses in Annuity-insurance identity and continuous annuities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Annuity-insurance identity and continuous annuities: core result",
+          "subgoals": [
+            "Explain the central statement for Annuity-insurance identity and continuous annuities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Annuity-insurance identity and continuous annuities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Annuity-insurance identity and continuous annuities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.annuity_insurance_rel.md"
+    },
+    {
+      "id": "act.lc.mthly_payments",
+      "label": "Monthly and m-thly payable annuities and Woolhouse",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.annuity_insurance_rel",
+        "act.surv.fractional_udd"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Monthly and m-thly payable annuities and Woolhouse: definitions and notation",
+        "Monthly and m-thly payable annuities and Woolhouse: core result",
+        "Monthly and m-thly payable annuities and Woolhouse: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Monthly and m-thly payable annuities and Woolhouse: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Monthly and m-thly payable annuities and Woolhouse",
+            "Identify the variables, constraints and hypotheses in Monthly and m-thly payable annuities and Woolhouse",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Monthly and m-thly payable annuities and Woolhouse: core result",
+          "subgoals": [
+            "Explain the central statement for Monthly and m-thly payable annuities and Woolhouse in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Monthly and m-thly payable annuities and Woolhouse: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Monthly and m-thly payable annuities and Woolhouse",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.mthly_payments.md"
+    },
+    {
+      "id": "act.lc.varying_benefits",
+      "label": "Increasing and decreasing insurances and annuities",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.life_annuities_due"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Increasing and decreasing insurances and annuities: definitions and notation",
+        "Increasing and decreasing insurances and annuities: core result",
+        "Increasing and decreasing insurances and annuities: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Increasing and decreasing insurances and annuities: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Increasing and decreasing insurances and annuities",
+            "Identify the variables, constraints and hypotheses in Increasing and decreasing insurances and annuities",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Increasing and decreasing insurances and annuities: core result",
+          "subgoals": [
+            "Explain the central statement for Increasing and decreasing insurances and annuities in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Increasing and decreasing insurances and annuities: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Increasing and decreasing insurances and annuities",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.varying_benefits.md"
+    },
+    {
+      "id": "act.lc.joint_life",
+      "label": "Joint-life and last-survivor statuses",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.whole_life_ins",
+        "prob.cond.multiplication"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Joint-life and last-survivor statuses: definitions and notation",
+        "Joint-life and last-survivor statuses: core result",
+        "Joint-life and last-survivor statuses: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Joint-life and last-survivor statuses: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Joint-life and last-survivor statuses",
+            "Identify the variables, constraints and hypotheses in Joint-life and last-survivor statuses",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Joint-life and last-survivor statuses: core result",
+          "subgoals": [
+            "Explain the central statement for Joint-life and last-survivor statuses in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Joint-life and last-survivor statuses: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Joint-life and last-survivor statuses",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.joint_life.md"
+    },
+    {
+      "id": "act.lc.reversionary_contingent",
+      "label": "Reversionary annuities and contingent insurances",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.joint_life"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Reversionary annuities and contingent insurances: definitions and notation",
+        "Reversionary annuities and contingent insurances: core result",
+        "Reversionary annuities and contingent insurances: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Reversionary annuities and contingent insurances: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Reversionary annuities and contingent insurances",
+            "Identify the variables, constraints and hypotheses in Reversionary annuities and contingent insurances",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Reversionary annuities and contingent insurances: core result",
+          "subgoals": [
+            "Explain the central statement for Reversionary annuities and contingent insurances in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Reversionary annuities and contingent insurances: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Reversionary annuities and contingent insurances",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.reversionary_contingent.md"
+    },
+    {
+      "id": "act.lc.multiple_decrement",
+      "label": "Multiple-decrement models and associated single decrements",
+      "domain": "actuarial_math",
+      "subdomain": "act.life_contingencies",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.surv.force_mortality",
+        "act.lc.term_endowment"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Multiple-decrement models and associated single decrements: definitions and notation",
+        "Multiple-decrement models and associated single decrements: core result",
+        "Multiple-decrement models and associated single decrements: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Multiple-decrement models and associated single decrements: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Multiple-decrement models and associated single decrements",
+            "Identify the variables, constraints and hypotheses in Multiple-decrement models and associated single decrements",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Multiple-decrement models and associated single decrements: core result",
+          "subgoals": [
+            "Explain the central statement for Multiple-decrement models and associated single decrements in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Multiple-decrement models and associated single decrements: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Multiple-decrement models and associated single decrements",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.lc.multiple_decrement.md"
+    },
+    {
+      "id": "act.pr.equivalence_principle",
+      "label": "Equivalence principle and net level premiums",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.lc.annuity_insurance_rel"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Equivalence principle and net level premiums: definitions and notation",
+        "Equivalence principle and net level premiums: core result",
+        "Equivalence principle and net level premiums: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Equivalence principle and net level premiums: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Equivalence principle and net level premiums",
+            "Identify the variables, constraints and hypotheses in Equivalence principle and net level premiums",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Equivalence principle and net level premiums: core result",
+          "subgoals": [
+            "Explain the central statement for Equivalence principle and net level premiums in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Equivalence principle and net level premiums: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Equivalence principle and net level premiums",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.equivalence_principle.md"
+    },
+    {
+      "id": "act.pr.loss_at_issue",
+      "label": "Future loss-at-issue random variable",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.equivalence_principle",
+        "act.lc.ins_variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Future loss-at-issue random variable: definitions and notation",
+        "Future loss-at-issue random variable: core result",
+        "Future loss-at-issue random variable: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Future loss-at-issue random variable: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Future loss-at-issue random variable",
+            "Identify the variables, constraints and hypotheses in Future loss-at-issue random variable",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Future loss-at-issue random variable: core result",
+          "subgoals": [
+            "Explain the central statement for Future loss-at-issue random variable in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Future loss-at-issue random variable: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Future loss-at-issue random variable",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.loss_at_issue.md"
+    },
+    {
+      "id": "act.pr.gross_premiums",
+      "label": "Gross premiums, expenses and profit loading",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.loss_at_issue"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Gross premiums, expenses and profit loading: definitions and notation",
+        "Gross premiums, expenses and profit loading: core result",
+        "Gross premiums, expenses and profit loading: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Gross premiums, expenses and profit loading: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Gross premiums, expenses and profit loading",
+            "Identify the variables, constraints and hypotheses in Gross premiums, expenses and profit loading",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Gross premiums, expenses and profit loading: core result",
+          "subgoals": [
+            "Explain the central statement for Gross premiums, expenses and profit loading in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Gross premiums, expenses and profit loading: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Gross premiums, expenses and profit loading",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.gross_premiums.md"
+    },
+    {
+      "id": "act.pr.prospective_reserves",
+      "label": "Prospective policy values and net premium reserves",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.loss_at_issue"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Prospective policy values and net premium reserves: definitions and notation",
+        "Prospective policy values and net premium reserves: core result",
+        "Prospective policy values and net premium reserves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Prospective policy values and net premium reserves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Prospective policy values and net premium reserves",
+            "Identify the variables, constraints and hypotheses in Prospective policy values and net premium reserves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Prospective policy values and net premium reserves: core result",
+          "subgoals": [
+            "Explain the central statement for Prospective policy values and net premium reserves in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Prospective policy values and net premium reserves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Prospective policy values and net premium reserves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.prospective_reserves.md"
+    },
+    {
+      "id": "act.pr.retrospective_reserves",
+      "label": "Retrospective reserves and equivalence equality",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.prospective_reserves"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Retrospective reserves and equivalence equality: definitions and notation",
+        "Retrospective reserves and equivalence equality: core result",
+        "Retrospective reserves and equivalence equality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Retrospective reserves and equivalence equality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Retrospective reserves and equivalence equality",
+            "Identify the variables, constraints and hypotheses in Retrospective reserves and equivalence equality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Retrospective reserves and equivalence equality: core result",
+          "subgoals": [
+            "Explain the central statement for Retrospective reserves and equivalence equality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Retrospective reserves and equivalence equality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Retrospective reserves and equivalence equality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.retrospective_reserves.md"
+    },
+    {
+      "id": "act.pr.recursion_reserves",
+      "label": "Recursive reserve relations and net amount at risk",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.prospective_reserves"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Recursive reserve relations and net amount at risk: definitions and notation",
+        "Recursive reserve relations and net amount at risk: core result",
+        "Recursive reserve relations and net amount at risk: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Recursive reserve relations and net amount at risk: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Recursive reserve relations and net amount at risk",
+            "Identify the variables, constraints and hypotheses in Recursive reserve relations and net amount at risk",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Recursive reserve relations and net amount at risk: core result",
+          "subgoals": [
+            "Explain the central statement for Recursive reserve relations and net amount at risk in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Recursive reserve relations and net amount at risk: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Recursive reserve relations and net amount at risk",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.recursion_reserves.md"
+    },
+    {
+      "id": "act.pr.thiele_de",
+      "label": "Thiele's differential equation for continuous reserves",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.recursion_reserves",
+        "ode.first_order.linear"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Thiele's differential equation for continuous reserves: definitions and notation",
+        "Thiele's differential equation for continuous reserves: core result",
+        "Thiele's differential equation for continuous reserves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Thiele's differential equation for continuous reserves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Thiele's differential equation for continuous reserves",
+            "Identify the variables, constraints and hypotheses in Thiele's differential equation for continuous reserves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Thiele's differential equation for continuous reserves: core result",
+          "subgoals": [
+            "Explain the central statement for Thiele's differential equation for continuous reserves in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Thiele's differential equation for continuous reserves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Thiele's differential equation for continuous reserves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.thiele_de.md"
+    },
+    {
+      "id": "act.pr.hattendorff",
+      "label": "Hattendorff's theorem and annual loss orthogonality",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.recursion_reserves",
+        "stat.adv.covariance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hattendorff's theorem and annual loss orthogonality: definitions and notation",
+        "Hattendorff's theorem and annual loss orthogonality: core result",
+        "Hattendorff's theorem and annual loss orthogonality: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hattendorff's theorem and annual loss orthogonality: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hattendorff's theorem and annual loss orthogonality",
+            "Identify the variables, constraints and hypotheses in Hattendorff's theorem and annual loss orthogonality",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hattendorff's theorem and annual loss orthogonality: core result",
+          "subgoals": [
+            "Explain the central statement for Hattendorff's theorem and annual loss orthogonality in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hattendorff's theorem and annual loss orthogonality: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hattendorff's theorem and annual loss orthogonality",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.hattendorff.md"
+    },
+    {
+      "id": "act.pr.markov_multistate",
+      "label": "Markov multi-state insurance models",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.thiele_de",
+        "prob.process.markov_chain"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Markov multi-state insurance models: definitions and notation",
+        "Markov multi-state insurance models: core result",
+        "Markov multi-state insurance models: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Markov multi-state insurance models: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Markov multi-state insurance models",
+            "Identify the variables, constraints and hypotheses in Markov multi-state insurance models",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Markov multi-state insurance models: core result",
+          "subgoals": [
+            "Explain the central statement for Markov multi-state insurance models in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Markov multi-state insurance models: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Markov multi-state insurance models",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.markov_multistate.md"
+    },
+    {
+      "id": "act.pr.profit_testing",
+      "label": "Cash-flow profit testing and asset shares",
+      "domain": "actuarial_math",
+      "subdomain": "act.premiums_reserves",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.pr.gross_premiums",
+        "act.pr.recursion_reserves"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cash-flow profit testing and asset shares: definitions and notation",
+        "Cash-flow profit testing and asset shares: core result",
+        "Cash-flow profit testing and asset shares: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cash-flow profit testing and asset shares: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cash-flow profit testing and asset shares",
+            "Identify the variables, constraints and hypotheses in Cash-flow profit testing and asset shares",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cash-flow profit testing and asset shares: core result",
+          "subgoals": [
+            "Explain the central statement for Cash-flow profit testing and asset shares in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cash-flow profit testing and asset shares: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cash-flow profit testing and asset shares",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.pr.profit_testing.md"
+    },
+    {
+      "id": "act.loss.frequency_severity",
+      "label": "Claim frequency and severity distributions",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "prob.dist.binomial",
+        "prob.dist.poisson_process"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Claim frequency and severity distributions: definitions and notation",
+        "Claim frequency and severity distributions: core result",
+        "Claim frequency and severity distributions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Claim frequency and severity distributions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Claim frequency and severity distributions",
+            "Identify the variables, constraints and hypotheses in Claim frequency and severity distributions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Claim frequency and severity distributions: core result",
+          "subgoals": [
+            "Explain the central statement for Claim frequency and severity distributions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Claim frequency and severity distributions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Claim frequency and severity distributions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.frequency_severity.md"
+    },
+    {
+      "id": "act.loss.individual_risk",
+      "label": "Individual risk model for fixed portfolios",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.frequency_severity",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Individual risk model for fixed portfolios: definitions and notation",
+        "Individual risk model for fixed portfolios: core result",
+        "Individual risk model for fixed portfolios: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Individual risk model for fixed portfolios: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Individual risk model for fixed portfolios",
+            "Identify the variables, constraints and hypotheses in Individual risk model for fixed portfolios",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Individual risk model for fixed portfolios: core result",
+          "subgoals": [
+            "Explain the central statement for Individual risk model for fixed portfolios in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Individual risk model for fixed portfolios: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Individual risk model for fixed portfolios",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.individual_risk.md"
+    },
+    {
+      "id": "act.loss.collective_risk",
+      "label": "Collective risk model and compound distributions",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.frequency_severity",
+        "prob.expect.total"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Collective risk model and compound distributions: definitions and notation",
+        "Collective risk model and compound distributions: core result",
+        "Collective risk model and compound distributions: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Collective risk model and compound distributions: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Collective risk model and compound distributions",
+            "Identify the variables, constraints and hypotheses in Collective risk model and compound distributions",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Collective risk model and compound distributions: core result",
+          "subgoals": [
+            "Explain the central statement for Collective risk model and compound distributions in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Collective risk model and compound distributions: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Collective risk model and compound distributions",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.collective_risk.md"
+    },
+    {
+      "id": "act.loss.compound_poisson",
+      "label": "Compound Poisson additivity and thinning",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.collective_risk"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Compound Poisson additivity and thinning: definitions and notation",
+        "Compound Poisson additivity and thinning: core result",
+        "Compound Poisson additivity and thinning: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Compound Poisson additivity and thinning: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Compound Poisson additivity and thinning",
+            "Identify the variables, constraints and hypotheses in Compound Poisson additivity and thinning",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Compound Poisson additivity and thinning: core result",
+          "subgoals": [
+            "Explain the central statement for Compound Poisson additivity and thinning in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Compound Poisson additivity and thinning: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Compound Poisson additivity and thinning",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.compound_poisson.md"
+    },
+    {
+      "id": "act.loss.compound_negbin",
+      "label": "Poisson-gamma mixing and compound negative binomial",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.compound_poisson"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Poisson-gamma mixing and compound negative binomial: definitions and notation",
+        "Poisson-gamma mixing and compound negative binomial: core result",
+        "Poisson-gamma mixing and compound negative binomial: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Poisson-gamma mixing and compound negative binomial: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Poisson-gamma mixing and compound negative binomial",
+            "Identify the variables, constraints and hypotheses in Poisson-gamma mixing and compound negative binomial",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Poisson-gamma mixing and compound negative binomial: core result",
+          "subgoals": [
+            "Explain the central statement for Poisson-gamma mixing and compound negative binomial in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Poisson-gamma mixing and compound negative binomial: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Poisson-gamma mixing and compound negative binomial",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.compound_negbin.md"
+    },
+    {
+      "id": "act.loss.panjer_recursion",
+      "label": "Ab0 class and Panjer recursion for aggregate claims",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.compound_negbin"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ab0 class and Panjer recursion for aggregate claims: definitions and notation",
+        "Ab0 class and Panjer recursion for aggregate claims: core result",
+        "Ab0 class and Panjer recursion for aggregate claims: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ab0 class and Panjer recursion for aggregate claims: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ab0 class and Panjer recursion for aggregate claims",
+            "Identify the variables, constraints and hypotheses in Ab0 class and Panjer recursion for aggregate claims",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ab0 class and Panjer recursion for aggregate claims: core result",
+          "subgoals": [
+            "Explain the central statement for Ab0 class and Panjer recursion for aggregate claims in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ab0 class and Panjer recursion for aggregate claims: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ab0 class and Panjer recursion for aggregate claims",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.panjer_recursion.md"
+    },
+    {
+      "id": "act.loss.deductibles",
+      "label": "Ordinary and franchise deductibles and loss elimination",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.frequency_severity"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ordinary and franchise deductibles and loss elimination: definitions and notation",
+        "Ordinary and franchise deductibles and loss elimination: core result",
+        "Ordinary and franchise deductibles and loss elimination: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ordinary and franchise deductibles and loss elimination: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ordinary and franchise deductibles and loss elimination",
+            "Identify the variables, constraints and hypotheses in Ordinary and franchise deductibles and loss elimination",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ordinary and franchise deductibles and loss elimination: core result",
+          "subgoals": [
+            "Explain the central statement for Ordinary and franchise deductibles and loss elimination in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ordinary and franchise deductibles and loss elimination: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ordinary and franchise deductibles and loss elimination",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.deductibles.md"
+    },
+    {
+      "id": "act.loss.policy_limits",
+      "label": "Policy limits, coinsurance and limited expected value",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.deductibles"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Policy limits, coinsurance and limited expected value: definitions and notation",
+        "Policy limits, coinsurance and limited expected value: core result",
+        "Policy limits, coinsurance and limited expected value: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Policy limits, coinsurance and limited expected value: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Policy limits, coinsurance and limited expected value",
+            "Identify the variables, constraints and hypotheses in Policy limits, coinsurance and limited expected value",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Policy limits, coinsurance and limited expected value: core result",
+          "subgoals": [
+            "Explain the central statement for Policy limits, coinsurance and limited expected value in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Policy limits, coinsurance and limited expected value: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Policy limits, coinsurance and limited expected value",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.policy_limits.md"
+    },
+    {
+      "id": "act.loss.reinsurance_xl",
+      "label": "Quota-share and excess-of-loss reinsurance",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.policy_limits",
+        "act.loss.compound_poisson"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Quota-share and excess-of-loss reinsurance: definitions and notation",
+        "Quota-share and excess-of-loss reinsurance: core result",
+        "Quota-share and excess-of-loss reinsurance: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Quota-share and excess-of-loss reinsurance: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Quota-share and excess-of-loss reinsurance",
+            "Identify the variables, constraints and hypotheses in Quota-share and excess-of-loss reinsurance",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Quota-share and excess-of-loss reinsurance: core result",
+          "subgoals": [
+            "Explain the central statement for Quota-share and excess-of-loss reinsurance in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Quota-share and excess-of-loss reinsurance: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Quota-share and excess-of-loss reinsurance",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.reinsurance_xl.md"
+    },
+    {
+      "id": "act.loss.stop_loss",
+      "label": "Aggregate stop-loss reinsurance and heavy tails",
+      "domain": "actuarial_math",
+      "subdomain": "act.loss_models",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.reinsurance_xl",
+        "act.loss.panjer_recursion"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Aggregate stop-loss reinsurance and heavy tails: definitions and notation",
+        "Aggregate stop-loss reinsurance and heavy tails: core result",
+        "Aggregate stop-loss reinsurance and heavy tails: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Aggregate stop-loss reinsurance and heavy tails: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Aggregate stop-loss reinsurance and heavy tails",
+            "Identify the variables, constraints and hypotheses in Aggregate stop-loss reinsurance and heavy tails",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Aggregate stop-loss reinsurance and heavy tails: core result",
+          "subgoals": [
+            "Explain the central statement for Aggregate stop-loss reinsurance and heavy tails in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Aggregate stop-loss reinsurance and heavy tails: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Aggregate stop-loss reinsurance and heavy tails",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.loss.stop_loss.md"
+    },
+    {
+      "id": "act.cr.limited_fluctuation",
+      "label": "Limited fluctuation classical credibility",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.collective_risk",
+        "prob.chf.clt"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Limited fluctuation classical credibility: definitions and notation",
+        "Limited fluctuation classical credibility: core result",
+        "Limited fluctuation classical credibility: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Limited fluctuation classical credibility: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Limited fluctuation classical credibility",
+            "Identify the variables, constraints and hypotheses in Limited fluctuation classical credibility",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Limited fluctuation classical credibility: core result",
+          "subgoals": [
+            "Explain the central statement for Limited fluctuation classical credibility in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Limited fluctuation classical credibility: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Limited fluctuation classical credibility",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.limited_fluctuation.md"
+    },
+    {
+      "id": "act.cr.bayesian_credibility",
+      "label": "Exact Bayesian credibility and conjugate priors",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.limited_fluctuation",
+        "prob.bayes.prior"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Exact Bayesian credibility and conjugate priors: definitions and notation",
+        "Exact Bayesian credibility and conjugate priors: core result",
+        "Exact Bayesian credibility and conjugate priors: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Exact Bayesian credibility and conjugate priors: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Exact Bayesian credibility and conjugate priors",
+            "Identify the variables, constraints and hypotheses in Exact Bayesian credibility and conjugate priors",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Exact Bayesian credibility and conjugate priors: core result",
+          "subgoals": [
+            "Explain the central statement for Exact Bayesian credibility and conjugate priors in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Exact Bayesian credibility and conjugate priors: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Exact Bayesian credibility and conjugate priors",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.bayesian_credibility.md"
+    },
+    {
+      "id": "act.cr.buhlmann",
+      "label": "Buhlmann linear empirical Bayes credibility",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.bayesian_credibility",
+        "stat.adv.variance"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Buhlmann linear empirical Bayes credibility: definitions and notation",
+        "Buhlmann linear empirical Bayes credibility: core result",
+        "Buhlmann linear empirical Bayes credibility: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Buhlmann linear empirical Bayes credibility: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Buhlmann linear empirical Bayes credibility",
+            "Identify the variables, constraints and hypotheses in Buhlmann linear empirical Bayes credibility",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Buhlmann linear empirical Bayes credibility: core result",
+          "subgoals": [
+            "Explain the central statement for Buhlmann linear empirical Bayes credibility in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Buhlmann linear empirical Bayes credibility: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Buhlmann linear empirical Bayes credibility",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.buhlmann.md"
+    },
+    {
+      "id": "act.cr.buhlmann_straub",
+      "label": "Buhlmann-Straub exposure-weighted credibility",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.buhlmann"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Buhlmann-Straub exposure-weighted credibility: definitions and notation",
+        "Buhlmann-Straub exposure-weighted credibility: core result",
+        "Buhlmann-Straub exposure-weighted credibility: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Buhlmann-Straub exposure-weighted credibility: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Buhlmann-Straub exposure-weighted credibility",
+            "Identify the variables, constraints and hypotheses in Buhlmann-Straub exposure-weighted credibility",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Buhlmann-Straub exposure-weighted credibility: core result",
+          "subgoals": [
+            "Explain the central statement for Buhlmann-Straub exposure-weighted credibility in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Buhlmann-Straub exposure-weighted credibility: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Buhlmann-Straub exposure-weighted credibility",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.buhlmann_straub.md"
+    },
+    {
+      "id": "act.cr.cramer_lundberg",
+      "label": "Cramer-Lundberg classical surplus process",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.compound_poisson",
+        "prob.process.renewal"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cramer-Lundberg classical surplus process: definitions and notation",
+        "Cramer-Lundberg classical surplus process: core result",
+        "Cramer-Lundberg classical surplus process: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cramer-Lundberg classical surplus process: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cramer-Lundberg classical surplus process",
+            "Identify the variables, constraints and hypotheses in Cramer-Lundberg classical surplus process",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cramer-Lundberg classical surplus process: core result",
+          "subgoals": [
+            "Explain the central statement for Cramer-Lundberg classical surplus process in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cramer-Lundberg classical surplus process: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cramer-Lundberg classical surplus process",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.cramer_lundberg.md"
+    },
+    {
+      "id": "act.cr.adjustment_coeff",
+      "label": "Net profit condition and Lundberg adjustment coefficient",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.cramer_lundberg"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Net profit condition and Lundberg adjustment coefficient: definitions and notation",
+        "Net profit condition and Lundberg adjustment coefficient: core result",
+        "Net profit condition and Lundberg adjustment coefficient: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Net profit condition and Lundberg adjustment coefficient: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Net profit condition and Lundberg adjustment coefficient",
+            "Identify the variables, constraints and hypotheses in Net profit condition and Lundberg adjustment coefficient",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Net profit condition and Lundberg adjustment coefficient: core result",
+          "subgoals": [
+            "Explain the central statement for Net profit condition and Lundberg adjustment coefficient in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Net profit condition and Lundberg adjustment coefficient: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Net profit condition and Lundberg adjustment coefficient",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.adjustment_coeff.md"
+    },
+    {
+      "id": "act.cr.lundberg_ruin",
+      "label": "Lundberg inequality and exact exponential ruin",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.adjustment_coeff"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lundberg inequality and exact exponential ruin: definitions and notation",
+        "Lundberg inequality and exact exponential ruin: core result",
+        "Lundberg inequality and exact exponential ruin: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lundberg inequality and exact exponential ruin: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lundberg inequality and exact exponential ruin",
+            "Identify the variables, constraints and hypotheses in Lundberg inequality and exact exponential ruin",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lundberg inequality and exact exponential ruin: core result",
+          "subgoals": [
+            "Explain the central statement for Lundberg inequality and exact exponential ruin in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lundberg inequality and exact exponential ruin: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lundberg inequality and exact exponential ruin",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.lundberg_ruin.md"
+    },
+    {
+      "id": "act.cr.var",
+      "label": "Value-at-Risk quantile capital measure",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.loss.collective_risk"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Value-at-Risk quantile capital measure: definitions and notation",
+        "Value-at-Risk quantile capital measure: core result",
+        "Value-at-Risk quantile capital measure: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Value-at-Risk quantile capital measure: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Value-at-Risk quantile capital measure",
+            "Identify the variables, constraints and hypotheses in Value-at-Risk quantile capital measure",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Value-at-Risk quantile capital measure: core result",
+          "subgoals": [
+            "Explain the central statement for Value-at-Risk quantile capital measure in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Value-at-Risk quantile capital measure: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Value-at-Risk quantile capital measure",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.var.md"
+    },
+    {
+      "id": "act.cr.tvar_es",
+      "label": "Tail Value-at-Risk and expected shortfall",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.var"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Tail Value-at-Risk and expected shortfall: definitions and notation",
+        "Tail Value-at-Risk and expected shortfall: core result",
+        "Tail Value-at-Risk and expected shortfall: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Tail Value-at-Risk and expected shortfall: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Tail Value-at-Risk and expected shortfall",
+            "Identify the variables, constraints and hypotheses in Tail Value-at-Risk and expected shortfall",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Tail Value-at-Risk and expected shortfall: core result",
+          "subgoals": [
+            "Explain the central statement for Tail Value-at-Risk and expected shortfall in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Tail Value-at-Risk and expected shortfall: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Tail Value-at-Risk and expected shortfall",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.tvar_es.md"
+    },
+    {
+      "id": "act.cr.coherent_risk",
+      "label": "Artzner axioms and coherent risk measures",
+      "domain": "actuarial_math",
+      "subdomain": "act.credibility_ruin",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "act.cr.tvar_es"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Artzner axioms and coherent risk measures: definitions and notation",
+        "Artzner axioms and coherent risk measures: core result",
+        "Artzner axioms and coherent risk measures: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Artzner axioms and coherent risk measures: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Artzner axioms and coherent risk measures",
+            "Identify the variables, constraints and hypotheses in Artzner axioms and coherent risk measures",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Artzner axioms and coherent risk measures: core result",
+          "subgoals": [
+            "Explain the central statement for Artzner axioms and coherent risk measures in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Artzner axioms and coherent risk measures: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Artzner axioms and coherent risk measures",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/act.cr.coherent_risk.md"
+    }
+  ]
+}

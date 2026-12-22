@@ -1,0 +1,2486 @@
+{
+  "wave": 26,
+  "pilot_size": 10,
+  "domain_adds": {
+    "math_biology": 50
+  },
+  "concepts": [
+    {
+      "id": "bio.pop.malthusian",
+      "label": "Exponential population growth and doubling time",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ode.first_order.separable"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Exponential population growth and doubling time: definitions and notation",
+        "Exponential population growth and doubling time: core result",
+        "Exponential population growth and doubling time: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Exponential population growth and doubling time: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Exponential population growth and doubling time",
+            "Identify the variables, constraints and hypotheses in Exponential population growth and doubling time",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Exponential population growth and doubling time: core result",
+          "subgoals": [
+            "Explain the central statement for Exponential population growth and doubling time in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Exponential population growth and doubling time: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Exponential population growth and doubling time",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.malthusian.md"
+    },
+    {
+      "id": "bio.pop.logistic",
+      "label": "Logistic growth and carrying capacity",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.malthusian",
+        "ode.first_order.logistic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Logistic growth and carrying capacity: definitions and notation",
+        "Logistic growth and carrying capacity: core result",
+        "Logistic growth and carrying capacity: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Logistic growth and carrying capacity: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Logistic growth and carrying capacity",
+            "Identify the variables, constraints and hypotheses in Logistic growth and carrying capacity",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Logistic growth and carrying capacity: core result",
+          "subgoals": [
+            "Explain the central statement for Logistic growth and carrying capacity in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Logistic growth and carrying capacity: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Logistic growth and carrying capacity",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.logistic.md"
+    },
+    {
+      "id": "bio.pop.allee_effect",
+      "label": "Allee effect and extinction thresholds",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Allee effect and extinction thresholds: definitions and notation",
+        "Allee effect and extinction thresholds: core result",
+        "Allee effect and extinction thresholds: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Allee effect and extinction thresholds: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Allee effect and extinction thresholds",
+            "Identify the variables, constraints and hypotheses in Allee effect and extinction thresholds",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Allee effect and extinction thresholds: core result",
+          "subgoals": [
+            "Explain the central statement for Allee effect and extinction thresholds in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Allee effect and extinction thresholds: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Allee effect and extinction thresholds",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.allee_effect.md"
+    },
+    {
+      "id": "bio.pop.harvesting_bifurc",
+      "label": "Harvesting, maximum sustainable yield and saddle-node tipping",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic",
+        "ode.nonlinear.bifurcation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Harvesting, maximum sustainable yield and saddle-node tipping: definitions and notation",
+        "Harvesting, maximum sustainable yield and saddle-node tipping: core result",
+        "Harvesting, maximum sustainable yield and saddle-node tipping: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Harvesting, maximum sustainable yield and saddle-node tipping: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Harvesting, maximum sustainable yield and saddle-node tipping",
+            "Identify the variables, constraints and hypotheses in Harvesting, maximum sustainable yield and saddle-node tipping",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Harvesting, maximum sustainable yield and saddle-node tipping: core result",
+          "subgoals": [
+            "Explain the central statement for Harvesting, maximum sustainable yield and saddle-node tipping in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Harvesting, maximum sustainable yield and saddle-node tipping: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Harvesting, maximum sustainable yield and saddle-node tipping",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.harvesting_bifurc.md"
+    },
+    {
+      "id": "bio.pop.spruce_budworm",
+      "label": "Hysteresis and multistable ecological outbreaks",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.harvesting_bifurc"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hysteresis and multistable ecological outbreaks: definitions and notation",
+        "Hysteresis and multistable ecological outbreaks: core result",
+        "Hysteresis and multistable ecological outbreaks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hysteresis and multistable ecological outbreaks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hysteresis and multistable ecological outbreaks",
+            "Identify the variables, constraints and hypotheses in Hysteresis and multistable ecological outbreaks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hysteresis and multistable ecological outbreaks: core result",
+          "subgoals": [
+            "Explain the central statement for Hysteresis and multistable ecological outbreaks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hysteresis and multistable ecological outbreaks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hysteresis and multistable ecological outbreaks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.spruce_budworm.md"
+    },
+    {
+      "id": "bio.pop.discrete_maps",
+      "label": "Discrete-time Ricker and Beverton-Holt models",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic",
+        "discrete.sequences.recurrence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Discrete-time Ricker and Beverton-Holt models: definitions and notation",
+        "Discrete-time Ricker and Beverton-Holt models: core result",
+        "Discrete-time Ricker and Beverton-Holt models: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Discrete-time Ricker and Beverton-Holt models: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Discrete-time Ricker and Beverton-Holt models",
+            "Identify the variables, constraints and hypotheses in Discrete-time Ricker and Beverton-Holt models",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Discrete-time Ricker and Beverton-Holt models: core result",
+          "subgoals": [
+            "Explain the central statement for Discrete-time Ricker and Beverton-Holt models in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Discrete-time Ricker and Beverton-Holt models: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Discrete-time Ricker and Beverton-Holt models",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.discrete_maps.md"
+    },
+    {
+      "id": "bio.pop.logistic_chaos",
+      "label": "Period doubling and chaos in the discrete logistic map",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.discrete_maps"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Period doubling and chaos in the discrete logistic map: definitions and notation",
+        "Period doubling and chaos in the discrete logistic map: core result",
+        "Period doubling and chaos in the discrete logistic map: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Period doubling and chaos in the discrete logistic map: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Period doubling and chaos in the discrete logistic map",
+            "Identify the variables, constraints and hypotheses in Period doubling and chaos in the discrete logistic map",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Period doubling and chaos in the discrete logistic map: core result",
+          "subgoals": [
+            "Explain the central statement for Period doubling and chaos in the discrete logistic map in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Period doubling and chaos in the discrete logistic map: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Period doubling and chaos in the discrete logistic map",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.logistic_chaos.md"
+    },
+    {
+      "id": "bio.pop.cobweb_stability",
+      "label": "Cobweb diagrams and multiplier stability for maps",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.discrete_maps"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cobweb diagrams and multiplier stability for maps: definitions and notation",
+        "Cobweb diagrams and multiplier stability for maps: core result",
+        "Cobweb diagrams and multiplier stability for maps: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cobweb diagrams and multiplier stability for maps: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cobweb diagrams and multiplier stability for maps",
+            "Identify the variables, constraints and hypotheses in Cobweb diagrams and multiplier stability for maps",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cobweb diagrams and multiplier stability for maps: core result",
+          "subgoals": [
+            "Explain the central statement for Cobweb diagrams and multiplier stability for maps in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cobweb diagrams and multiplier stability for maps: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cobweb diagrams and multiplier stability for maps",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.cobweb_stability.md"
+    },
+    {
+      "id": "bio.pop.leslie_matrices",
+      "label": "Age-structured Leslie matrix dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "linalg.eigen.concept",
+        "bio.pop.malthusian"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Age-structured Leslie matrix dynamics: definitions and notation",
+        "Age-structured Leslie matrix dynamics: core result",
+        "Age-structured Leslie matrix dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Age-structured Leslie matrix dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Age-structured Leslie matrix dynamics",
+            "Identify the variables, constraints and hypotheses in Age-structured Leslie matrix dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Age-structured Leslie matrix dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Age-structured Leslie matrix dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Age-structured Leslie matrix dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Age-structured Leslie matrix dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.leslie_matrices.md"
+    },
+    {
+      "id": "bio.pop.perron_frobenius_bio",
+      "label": "Stable age distribution and net reproductive rate",
+      "domain": "math_biology",
+      "subdomain": "bio.populations",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.leslie_matrices"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Stable age distribution and net reproductive rate: definitions and notation",
+        "Stable age distribution and net reproductive rate: core result",
+        "Stable age distribution and net reproductive rate: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Stable age distribution and net reproductive rate: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Stable age distribution and net reproductive rate",
+            "Identify the variables, constraints and hypotheses in Stable age distribution and net reproductive rate",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Stable age distribution and net reproductive rate: core result",
+          "subgoals": [
+            "Explain the central statement for Stable age distribution and net reproductive rate in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Stable age distribution and net reproductive rate: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Stable age distribution and net reproductive rate",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.pop.perron_frobenius_bio.md"
+    },
+    {
+      "id": "bio.int.lv_predator_prey",
+      "label": "Lotka-Volterra predator-prey oscillations",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.malthusian",
+        "ode.systems.predator_prey"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lotka-Volterra predator-prey oscillations: definitions and notation",
+        "Lotka-Volterra predator-prey oscillations: core result",
+        "Lotka-Volterra predator-prey oscillations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lotka-Volterra predator-prey oscillations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lotka-Volterra predator-prey oscillations",
+            "Identify the variables, constraints and hypotheses in Lotka-Volterra predator-prey oscillations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lotka-Volterra predator-prey oscillations: core result",
+          "subgoals": [
+            "Explain the central statement for Lotka-Volterra predator-prey oscillations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lotka-Volterra predator-prey oscillations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lotka-Volterra predator-prey oscillations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.lv_predator_prey.md"
+    },
+    {
+      "id": "bio.int.lv_competition",
+      "label": "Lotka-Volterra competition and competitive exclusion",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic",
+        "ode.dynamical.nullcline"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Lotka-Volterra competition and competitive exclusion: definitions and notation",
+        "Lotka-Volterra competition and competitive exclusion: core result",
+        "Lotka-Volterra competition and competitive exclusion: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Lotka-Volterra competition and competitive exclusion: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Lotka-Volterra competition and competitive exclusion",
+            "Identify the variables, constraints and hypotheses in Lotka-Volterra competition and competitive exclusion",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Lotka-Volterra competition and competitive exclusion: core result",
+          "subgoals": [
+            "Explain the central statement for Lotka-Volterra competition and competitive exclusion in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Lotka-Volterra competition and competitive exclusion: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Lotka-Volterra competition and competitive exclusion",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.lv_competition.md"
+    },
+    {
+      "id": "bio.int.holling_responses",
+      "label": "Holling Type I, II and III functional responses",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.lv_predator_prey"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Holling Type I, II and III functional responses: definitions and notation",
+        "Holling Type I, II and III functional responses: core result",
+        "Holling Type I, II and III functional responses: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Holling Type I, II and III functional responses: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Holling Type I, II and III functional responses",
+            "Identify the variables, constraints and hypotheses in Holling Type I, II and III functional responses",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Holling Type I, II and III functional responses: core result",
+          "subgoals": [
+            "Explain the central statement for Holling Type I, II and III functional responses in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Holling Type I, II and III functional responses: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Holling Type I, II and III functional responses",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.holling_responses.md"
+    },
+    {
+      "id": "bio.int.rosenzweig_macarthur",
+      "label": "Rosenzweig-MacArthur limit cycles and enrichment paradox",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.holling_responses",
+        "ode.dynamical.limit_cycle",
+        "ode.nonlinear.hopf"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Rosenzweig-MacArthur limit cycles and enrichment paradox: definitions and notation",
+        "Rosenzweig-MacArthur limit cycles and enrichment paradox: core result",
+        "Rosenzweig-MacArthur limit cycles and enrichment paradox: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Rosenzweig-MacArthur limit cycles and enrichment paradox",
+            "Identify the variables, constraints and hypotheses in Rosenzweig-MacArthur limit cycles and enrichment paradox",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: core result",
+          "subgoals": [
+            "Explain the central statement for Rosenzweig-MacArthur limit cycles and enrichment paradox in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Rosenzweig-MacArthur limit cycles and enrichment paradox",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.rosenzweig_macarthur.md"
+    },
+    {
+      "id": "bio.int.mutualism",
+      "label": "Obligate and facultative mutualism dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.lv_competition"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Obligate and facultative mutualism dynamics: definitions and notation",
+        "Obligate and facultative mutualism dynamics: core result",
+        "Obligate and facultative mutualism dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Obligate and facultative mutualism dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Obligate and facultative mutualism dynamics",
+            "Identify the variables, constraints and hypotheses in Obligate and facultative mutualism dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Obligate and facultative mutualism dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Obligate and facultative mutualism dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Obligate and facultative mutualism dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Obligate and facultative mutualism dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.mutualism.md"
+    },
+    {
+      "id": "bio.int.chemostat",
+      "label": "Chemostat microbial growth and Monod kinetics",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.holling_responses"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Chemostat microbial growth and Monod kinetics: definitions and notation",
+        "Chemostat microbial growth and Monod kinetics: core result",
+        "Chemostat microbial growth and Monod kinetics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Chemostat microbial growth and Monod kinetics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Chemostat microbial growth and Monod kinetics",
+            "Identify the variables, constraints and hypotheses in Chemostat microbial growth and Monod kinetics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Chemostat microbial growth and Monod kinetics: core result",
+          "subgoals": [
+            "Explain the central statement for Chemostat microbial growth and Monod kinetics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Chemostat microbial growth and Monod kinetics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Chemostat microbial growth and Monod kinetics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.chemostat.md"
+    },
+    {
+      "id": "bio.int.levins_metapop",
+      "label": "Levins metapopulation patch dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Levins metapopulation patch dynamics: definitions and notation",
+        "Levins metapopulation patch dynamics: core result",
+        "Levins metapopulation patch dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Levins metapopulation patch dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Levins metapopulation patch dynamics",
+            "Identify the variables, constraints and hypotheses in Levins metapopulation patch dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Levins metapopulation patch dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Levins metapopulation patch dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Levins metapopulation patch dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Levins metapopulation patch dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.levins_metapop.md"
+    },
+    {
+      "id": "bio.int.habitat_destruction",
+      "label": "Habitat loss and extinction debt in metapopulations",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.levins_metapop"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Habitat loss and extinction debt in metapopulations: definitions and notation",
+        "Habitat loss and extinction debt in metapopulations: core result",
+        "Habitat loss and extinction debt in metapopulations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Habitat loss and extinction debt in metapopulations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Habitat loss and extinction debt in metapopulations",
+            "Identify the variables, constraints and hypotheses in Habitat loss and extinction debt in metapopulations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Habitat loss and extinction debt in metapopulations: core result",
+          "subgoals": [
+            "Explain the central statement for Habitat loss and extinction debt in metapopulations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Habitat loss and extinction debt in metapopulations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Habitat loss and extinction debt in metapopulations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.habitat_destruction.md"
+    },
+    {
+      "id": "bio.int.community_matrix",
+      "label": "Community Jacobian matrix and local ecological stability",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.lv_competition",
+        "ode.stability"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Community Jacobian matrix and local ecological stability: definitions and notation",
+        "Community Jacobian matrix and local ecological stability: core result",
+        "Community Jacobian matrix and local ecological stability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Community Jacobian matrix and local ecological stability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Community Jacobian matrix and local ecological stability",
+            "Identify the variables, constraints and hypotheses in Community Jacobian matrix and local ecological stability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Community Jacobian matrix and local ecological stability: core result",
+          "subgoals": [
+            "Explain the central statement for Community Jacobian matrix and local ecological stability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Community Jacobian matrix and local ecological stability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Community Jacobian matrix and local ecological stability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.community_matrix.md"
+    },
+    {
+      "id": "bio.int.may_complexity",
+      "label": "Food-web complexity and May's stability bound",
+      "domain": "math_biology",
+      "subdomain": "bio.interacting",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.community_matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Food-web complexity and May's stability bound: definitions and notation",
+        "Food-web complexity and May's stability bound: core result",
+        "Food-web complexity and May's stability bound: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Food-web complexity and May's stability bound: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Food-web complexity and May's stability bound",
+            "Identify the variables, constraints and hypotheses in Food-web complexity and May's stability bound",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Food-web complexity and May's stability bound: core result",
+          "subgoals": [
+            "Explain the central statement for Food-web complexity and May's stability bound in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Food-web complexity and May's stability bound: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Food-web complexity and May's stability bound",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.int.may_complexity.md"
+    },
+    {
+      "id": "bio.epi.sir_model",
+      "label": "Kermack-McKendrick SIR epidemic model",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.int.lv_predator_prey",
+        "ode.adv.systems"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kermack-McKendrick SIR epidemic model: definitions and notation",
+        "Kermack-McKendrick SIR epidemic model: core result",
+        "Kermack-McKendrick SIR epidemic model: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kermack-McKendrick SIR epidemic model: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kermack-McKendrick SIR epidemic model",
+            "Identify the variables, constraints and hypotheses in Kermack-McKendrick SIR epidemic model",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kermack-McKendrick SIR epidemic model: core result",
+          "subgoals": [
+            "Explain the central statement for Kermack-McKendrick SIR epidemic model in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kermack-McKendrick SIR epidemic model: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kermack-McKendrick SIR epidemic model",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.sir_model.md"
+    },
+    {
+      "id": "bio.epi.r0_threshold",
+      "label": "Basic reproduction number and epidemic threshold",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.sir_model"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Basic reproduction number and epidemic threshold: definitions and notation",
+        "Basic reproduction number and epidemic threshold: core result",
+        "Basic reproduction number and epidemic threshold: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Basic reproduction number and epidemic threshold: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Basic reproduction number and epidemic threshold",
+            "Identify the variables, constraints and hypotheses in Basic reproduction number and epidemic threshold",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Basic reproduction number and epidemic threshold: core result",
+          "subgoals": [
+            "Explain the central statement for Basic reproduction number and epidemic threshold in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Basic reproduction number and epidemic threshold: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Basic reproduction number and epidemic threshold",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.r0_threshold.md"
+    },
+    {
+      "id": "bio.epi.final_size",
+      "label": "Epidemic peak and final-size relation",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.r0_threshold"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Epidemic peak and final-size relation: definitions and notation",
+        "Epidemic peak and final-size relation: core result",
+        "Epidemic peak and final-size relation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Epidemic peak and final-size relation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Epidemic peak and final-size relation",
+            "Identify the variables, constraints and hypotheses in Epidemic peak and final-size relation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Epidemic peak and final-size relation: core result",
+          "subgoals": [
+            "Explain the central statement for Epidemic peak and final-size relation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Epidemic peak and final-size relation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Epidemic peak and final-size relation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.final_size.md"
+    },
+    {
+      "id": "bio.epi.herd_immunity",
+      "label": "Herd immunity and critical vaccination threshold",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.r0_threshold"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Herd immunity and critical vaccination threshold: definitions and notation",
+        "Herd immunity and critical vaccination threshold: core result",
+        "Herd immunity and critical vaccination threshold: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Herd immunity and critical vaccination threshold: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Herd immunity and critical vaccination threshold",
+            "Identify the variables, constraints and hypotheses in Herd immunity and critical vaccination threshold",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Herd immunity and critical vaccination threshold: core result",
+          "subgoals": [
+            "Explain the central statement for Herd immunity and critical vaccination threshold in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Herd immunity and critical vaccination threshold: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Herd immunity and critical vaccination threshold",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.herd_immunity.md"
+    },
+    {
+      "id": "bio.epi.sis_endemic",
+      "label": "SIS dynamics and endemic equilibria",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.r0_threshold",
+        "bio.pop.logistic"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "SIS dynamics and endemic equilibria: definitions and notation",
+        "SIS dynamics and endemic equilibria: core result",
+        "SIS dynamics and endemic equilibria: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "SIS dynamics and endemic equilibria: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for SIS dynamics and endemic equilibria",
+            "Identify the variables, constraints and hypotheses in SIS dynamics and endemic equilibria",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "SIS dynamics and endemic equilibria: core result",
+          "subgoals": [
+            "Explain the central statement for SIS dynamics and endemic equilibria in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "SIS dynamics and endemic equilibria: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for SIS dynamics and endemic equilibria",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.sis_endemic.md"
+    },
+    {
+      "id": "bio.epi.seir_latency",
+      "label": "SEIR latency and serial-interval dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.sir_model"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "SEIR latency and serial-interval dynamics: definitions and notation",
+        "SEIR latency and serial-interval dynamics: core result",
+        "SEIR latency and serial-interval dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "SEIR latency and serial-interval dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for SEIR latency and serial-interval dynamics",
+            "Identify the variables, constraints and hypotheses in SEIR latency and serial-interval dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "SEIR latency and serial-interval dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for SEIR latency and serial-interval dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "SEIR latency and serial-interval dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for SEIR latency and serial-interval dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.seir_latency.md"
+    },
+    {
+      "id": "bio.epi.vital_dynamics",
+      "label": "SIR with births, deaths and damped endemic cycles",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.sir_model",
+        "ode.systems.linear_phase"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "SIR with births, deaths and damped endemic cycles: definitions and notation",
+        "SIR with births, deaths and damped endemic cycles: core result",
+        "SIR with births, deaths and damped endemic cycles: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "SIR with births, deaths and damped endemic cycles: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for SIR with births, deaths and damped endemic cycles",
+            "Identify the variables, constraints and hypotheses in SIR with births, deaths and damped endemic cycles",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "SIR with births, deaths and damped endemic cycles: core result",
+          "subgoals": [
+            "Explain the central statement for SIR with births, deaths and damped endemic cycles in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "SIR with births, deaths and damped endemic cycles: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for SIR with births, deaths and damped endemic cycles",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.vital_dynamics.md"
+    },
+    {
+      "id": "bio.epi.next_generation",
+      "label": "Structured populations and the next-generation matrix",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.seir_latency",
+        "bio.pop.perron_frobenius_bio"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Structured populations and the next-generation matrix: definitions and notation",
+        "Structured populations and the next-generation matrix: core result",
+        "Structured populations and the next-generation matrix: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Structured populations and the next-generation matrix: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Structured populations and the next-generation matrix",
+            "Identify the variables, constraints and hypotheses in Structured populations and the next-generation matrix",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Structured populations and the next-generation matrix: core result",
+          "subgoals": [
+            "Explain the central statement for Structured populations and the next-generation matrix in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Structured populations and the next-generation matrix: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Structured populations and the next-generation matrix",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.next_generation.md"
+    },
+    {
+      "id": "bio.epi.vector_borne",
+      "label": "Ross-Macdonald vector-borne disease dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.next_generation"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Ross-Macdonald vector-borne disease dynamics: definitions and notation",
+        "Ross-Macdonald vector-borne disease dynamics: core result",
+        "Ross-Macdonald vector-borne disease dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Ross-Macdonald vector-borne disease dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Ross-Macdonald vector-borne disease dynamics",
+            "Identify the variables, constraints and hypotheses in Ross-Macdonald vector-borne disease dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Ross-Macdonald vector-borne disease dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Ross-Macdonald vector-borne disease dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Ross-Macdonald vector-borne disease dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Ross-Macdonald vector-borne disease dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.vector_borne.md"
+    },
+    {
+      "id": "bio.epi.stochastic_outbreaks",
+      "label": "Branching-process outbreaks and extinction probability",
+      "domain": "math_biology",
+      "subdomain": "bio.epidemiology",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.epi.r0_threshold",
+        "prob.process.branching"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Branching-process outbreaks and extinction probability: definitions and notation",
+        "Branching-process outbreaks and extinction probability: core result",
+        "Branching-process outbreaks and extinction probability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Branching-process outbreaks and extinction probability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Branching-process outbreaks and extinction probability",
+            "Identify the variables, constraints and hypotheses in Branching-process outbreaks and extinction probability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Branching-process outbreaks and extinction probability: core result",
+          "subgoals": [
+            "Explain the central statement for Branching-process outbreaks and extinction probability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Branching-process outbreaks and extinction probability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Branching-process outbreaks and extinction probability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.epi.stochastic_outbreaks.md"
+    },
+    {
+      "id": "bio.bn.mass_action",
+      "label": "Law of mass action in biochemical reaction networks",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "ode.adv.systems",
+        "linalg.matrix.mult"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Law of mass action in biochemical reaction networks: definitions and notation",
+        "Law of mass action in biochemical reaction networks: core result",
+        "Law of mass action in biochemical reaction networks: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Law of mass action in biochemical reaction networks: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Law of mass action in biochemical reaction networks",
+            "Identify the variables, constraints and hypotheses in Law of mass action in biochemical reaction networks",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Law of mass action in biochemical reaction networks: core result",
+          "subgoals": [
+            "Explain the central statement for Law of mass action in biochemical reaction networks in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Law of mass action in biochemical reaction networks: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Law of mass action in biochemical reaction networks",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.mass_action.md"
+    },
+    {
+      "id": "bio.bn.michaelis_menten",
+      "label": "Michaelis-Menten enzyme kinetics and QSSA",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.mass_action",
+        "ode.asymptotic.singular"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Michaelis-Menten enzyme kinetics and QSSA: definitions and notation",
+        "Michaelis-Menten enzyme kinetics and QSSA: core result",
+        "Michaelis-Menten enzyme kinetics and QSSA: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Michaelis-Menten enzyme kinetics and QSSA: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Michaelis-Menten enzyme kinetics and QSSA",
+            "Identify the variables, constraints and hypotheses in Michaelis-Menten enzyme kinetics and QSSA",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Michaelis-Menten enzyme kinetics and QSSA: core result",
+          "subgoals": [
+            "Explain the central statement for Michaelis-Menten enzyme kinetics and QSSA in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Michaelis-Menten enzyme kinetics and QSSA: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Michaelis-Menten enzyme kinetics and QSSA",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.michaelis_menten.md"
+    },
+    {
+      "id": "bio.bn.enzyme_inhibition",
+      "label": "Competitive and noncompetitive enzyme inhibition",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.michaelis_menten"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Competitive and noncompetitive enzyme inhibition: definitions and notation",
+        "Competitive and noncompetitive enzyme inhibition: core result",
+        "Competitive and noncompetitive enzyme inhibition: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Competitive and noncompetitive enzyme inhibition: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Competitive and noncompetitive enzyme inhibition",
+            "Identify the variables, constraints and hypotheses in Competitive and noncompetitive enzyme inhibition",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Competitive and noncompetitive enzyme inhibition: core result",
+          "subgoals": [
+            "Explain the central statement for Competitive and noncompetitive enzyme inhibition in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Competitive and noncompetitive enzyme inhibition: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Competitive and noncompetitive enzyme inhibition",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.enzyme_inhibition.md"
+    },
+    {
+      "id": "bio.bn.hill_cooperativity",
+      "label": "Cooperative binding and the Hill function",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.michaelis_menten"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Cooperative binding and the Hill function: definitions and notation",
+        "Cooperative binding and the Hill function: core result",
+        "Cooperative binding and the Hill function: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Cooperative binding and the Hill function: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Cooperative binding and the Hill function",
+            "Identify the variables, constraints and hypotheses in Cooperative binding and the Hill function",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Cooperative binding and the Hill function: core result",
+          "subgoals": [
+            "Explain the central statement for Cooperative binding and the Hill function in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Cooperative binding and the Hill function: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Cooperative binding and the Hill function",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.hill_cooperativity.md"
+    },
+    {
+      "id": "bio.bn.gene_toggle",
+      "label": "Genetic toggle switch and transcriptional bistability",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.hill_cooperativity",
+        "ode.dynamical.nullcline"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Genetic toggle switch and transcriptional bistability: definitions and notation",
+        "Genetic toggle switch and transcriptional bistability: core result",
+        "Genetic toggle switch and transcriptional bistability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Genetic toggle switch and transcriptional bistability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Genetic toggle switch and transcriptional bistability",
+            "Identify the variables, constraints and hypotheses in Genetic toggle switch and transcriptional bistability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Genetic toggle switch and transcriptional bistability: core result",
+          "subgoals": [
+            "Explain the central statement for Genetic toggle switch and transcriptional bistability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Genetic toggle switch and transcriptional bistability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Genetic toggle switch and transcriptional bistability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.gene_toggle.md"
+    },
+    {
+      "id": "bio.bn.repressilator",
+      "label": "Feedback delays and the genetic repressilator",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.gene_toggle",
+        "ode.nonlinear.hopf"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Feedback delays and the genetic repressilator: definitions and notation",
+        "Feedback delays and the genetic repressilator: core result",
+        "Feedback delays and the genetic repressilator: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Feedback delays and the genetic repressilator: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Feedback delays and the genetic repressilator",
+            "Identify the variables, constraints and hypotheses in Feedback delays and the genetic repressilator",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Feedback delays and the genetic repressilator: core result",
+          "subgoals": [
+            "Explain the central statement for Feedback delays and the genetic repressilator in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Feedback delays and the genetic repressilator: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Feedback delays and the genetic repressilator",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.repressilator.md"
+    },
+    {
+      "id": "bio.bn.nernst_goldman",
+      "label": "Membrane potential, Nernst and Goldman equations",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "thermo.pot.chemical_potential",
+        "em.estat.electric_potential"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Membrane potential, Nernst and Goldman equations: definitions and notation",
+        "Membrane potential, Nernst and Goldman equations: core result",
+        "Membrane potential, Nernst and Goldman equations: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Membrane potential, Nernst and Goldman equations: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Membrane potential, Nernst and Goldman equations",
+            "Identify the variables, constraints and hypotheses in Membrane potential, Nernst and Goldman equations",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Membrane potential, Nernst and Goldman equations: core result",
+          "subgoals": [
+            "Explain the central statement for Membrane potential, Nernst and Goldman equations in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Membrane potential, Nernst and Goldman equations: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Membrane potential, Nernst and Goldman equations",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.nernst_goldman.md"
+    },
+    {
+      "id": "bio.bn.hodgkin_huxley",
+      "label": "Hodgkin-Huxley conductance model of action potentials",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.nernst_goldman",
+        "em.diel.rc_transients"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hodgkin-Huxley conductance model of action potentials: definitions and notation",
+        "Hodgkin-Huxley conductance model of action potentials: core result",
+        "Hodgkin-Huxley conductance model of action potentials: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hodgkin-Huxley conductance model of action potentials: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hodgkin-Huxley conductance model of action potentials",
+            "Identify the variables, constraints and hypotheses in Hodgkin-Huxley conductance model of action potentials",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hodgkin-Huxley conductance model of action potentials: core result",
+          "subgoals": [
+            "Explain the central statement for Hodgkin-Huxley conductance model of action potentials in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hodgkin-Huxley conductance model of action potentials: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hodgkin-Huxley conductance model of action potentials",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.hodgkin_huxley.md"
+    },
+    {
+      "id": "bio.bn.fitzhugh_nagumo",
+      "label": "FitzHugh-Nagumo phase-plane excitability",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.hodgkin_huxley",
+        "ode.dynamical.limit_cycle"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "FitzHugh-Nagumo phase-plane excitability: definitions and notation",
+        "FitzHugh-Nagumo phase-plane excitability: core result",
+        "FitzHugh-Nagumo phase-plane excitability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "FitzHugh-Nagumo phase-plane excitability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for FitzHugh-Nagumo phase-plane excitability",
+            "Identify the variables, constraints and hypotheses in FitzHugh-Nagumo phase-plane excitability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "FitzHugh-Nagumo phase-plane excitability: core result",
+          "subgoals": [
+            "Explain the central statement for FitzHugh-Nagumo phase-plane excitability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "FitzHugh-Nagumo phase-plane excitability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for FitzHugh-Nagumo phase-plane excitability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.fitzhugh_nagumo.md"
+    },
+    {
+      "id": "bio.bn.integrate_fire",
+      "label": "Leaky integrate-and-fire neurons and firing rate",
+      "domain": "math_biology",
+      "subdomain": "bio.biochem_neuro",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.bn.fitzhugh_nagumo"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Leaky integrate-and-fire neurons and firing rate: definitions and notation",
+        "Leaky integrate-and-fire neurons and firing rate: core result",
+        "Leaky integrate-and-fire neurons and firing rate: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Leaky integrate-and-fire neurons and firing rate: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Leaky integrate-and-fire neurons and firing rate",
+            "Identify the variables, constraints and hypotheses in Leaky integrate-and-fire neurons and firing rate",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Leaky integrate-and-fire neurons and firing rate: core result",
+          "subgoals": [
+            "Explain the central statement for Leaky integrate-and-fire neurons and firing rate in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Leaky integrate-and-fire neurons and firing rate: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Leaky integrate-and-fire neurons and firing rate",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.bn.integrate_fire.md"
+    },
+    {
+      "id": "bio.se.fisher_kpp",
+      "label": "Fisher-KPP reaction-diffusion traveling waves",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.pop.logistic",
+        "ode.pde.heat"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Fisher-KPP reaction-diffusion traveling waves: definitions and notation",
+        "Fisher-KPP reaction-diffusion traveling waves: core result",
+        "Fisher-KPP reaction-diffusion traveling waves: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Fisher-KPP reaction-diffusion traveling waves: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Fisher-KPP reaction-diffusion traveling waves",
+            "Identify the variables, constraints and hypotheses in Fisher-KPP reaction-diffusion traveling waves",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Fisher-KPP reaction-diffusion traveling waves: core result",
+          "subgoals": [
+            "Explain the central statement for Fisher-KPP reaction-diffusion traveling waves in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Fisher-KPP reaction-diffusion traveling waves: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Fisher-KPP reaction-diffusion traveling waves",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.fisher_kpp.md"
+    },
+    {
+      "id": "bio.se.chemotaxis",
+      "label": "Keller-Segel chemotaxis and cellular aggregation",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.fisher_kpp",
+        "calc.vec.divergence"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Keller-Segel chemotaxis and cellular aggregation: definitions and notation",
+        "Keller-Segel chemotaxis and cellular aggregation: core result",
+        "Keller-Segel chemotaxis and cellular aggregation: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Keller-Segel chemotaxis and cellular aggregation: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Keller-Segel chemotaxis and cellular aggregation",
+            "Identify the variables, constraints and hypotheses in Keller-Segel chemotaxis and cellular aggregation",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Keller-Segel chemotaxis and cellular aggregation: core result",
+          "subgoals": [
+            "Explain the central statement for Keller-Segel chemotaxis and cellular aggregation in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Keller-Segel chemotaxis and cellular aggregation: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Keller-Segel chemotaxis and cellular aggregation",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.chemotaxis.md"
+    },
+    {
+      "id": "bio.se.turing_instability",
+      "label": "Two-species reaction-diffusion and Turing patterns",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.fisher_kpp",
+        "bio.int.community_matrix"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Two-species reaction-diffusion and Turing patterns: definitions and notation",
+        "Two-species reaction-diffusion and Turing patterns: core result",
+        "Two-species reaction-diffusion and Turing patterns: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Two-species reaction-diffusion and Turing patterns: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Two-species reaction-diffusion and Turing patterns",
+            "Identify the variables, constraints and hypotheses in Two-species reaction-diffusion and Turing patterns",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Two-species reaction-diffusion and Turing patterns: core result",
+          "subgoals": [
+            "Explain the central statement for Two-species reaction-diffusion and Turing patterns in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Two-species reaction-diffusion and Turing patterns: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Two-species reaction-diffusion and Turing patterns",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.turing_instability.md"
+    },
+    {
+      "id": "bio.se.hardy_weinberg",
+      "label": "Hardy-Weinberg diploid genotype equilibrium",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "stat.prob.compound"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Hardy-Weinberg diploid genotype equilibrium: definitions and notation",
+        "Hardy-Weinberg diploid genotype equilibrium: core result",
+        "Hardy-Weinberg diploid genotype equilibrium: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Hardy-Weinberg diploid genotype equilibrium: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Hardy-Weinberg diploid genotype equilibrium",
+            "Identify the variables, constraints and hypotheses in Hardy-Weinberg diploid genotype equilibrium",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Hardy-Weinberg diploid genotype equilibrium: core result",
+          "subgoals": [
+            "Explain the central statement for Hardy-Weinberg diploid genotype equilibrium in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Hardy-Weinberg diploid genotype equilibrium: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Hardy-Weinberg diploid genotype equilibrium",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.hardy_weinberg.md"
+    },
+    {
+      "id": "bio.se.natural_selection",
+      "label": "Haploid and diploid selection dynamics",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.hardy_weinberg"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Haploid and diploid selection dynamics: definitions and notation",
+        "Haploid and diploid selection dynamics: core result",
+        "Haploid and diploid selection dynamics: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Haploid and diploid selection dynamics: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Haploid and diploid selection dynamics",
+            "Identify the variables, constraints and hypotheses in Haploid and diploid selection dynamics",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Haploid and diploid selection dynamics: core result",
+          "subgoals": [
+            "Explain the central statement for Haploid and diploid selection dynamics in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Haploid and diploid selection dynamics: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Haploid and diploid selection dynamics",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.natural_selection.md"
+    },
+    {
+      "id": "bio.se.mutation_selection",
+      "label": "Mutation-selection balance and quasispecies error threshold",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.natural_selection"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Mutation-selection balance and quasispecies error threshold: definitions and notation",
+        "Mutation-selection balance and quasispecies error threshold: core result",
+        "Mutation-selection balance and quasispecies error threshold: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Mutation-selection balance and quasispecies error threshold: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Mutation-selection balance and quasispecies error threshold",
+            "Identify the variables, constraints and hypotheses in Mutation-selection balance and quasispecies error threshold",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Mutation-selection balance and quasispecies error threshold: core result",
+          "subgoals": [
+            "Explain the central statement for Mutation-selection balance and quasispecies error threshold in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Mutation-selection balance and quasispecies error threshold: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Mutation-selection balance and quasispecies error threshold",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.mutation_selection.md"
+    },
+    {
+      "id": "bio.se.wright_fisher",
+      "label": "Wright-Fisher genetic drift and fixation probability",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.hardy_weinberg",
+        "prob.process.markov_chain"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Wright-Fisher genetic drift and fixation probability: definitions and notation",
+        "Wright-Fisher genetic drift and fixation probability: core result",
+        "Wright-Fisher genetic drift and fixation probability: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Wright-Fisher genetic drift and fixation probability: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Wright-Fisher genetic drift and fixation probability",
+            "Identify the variables, constraints and hypotheses in Wright-Fisher genetic drift and fixation probability",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Wright-Fisher genetic drift and fixation probability: core result",
+          "subgoals": [
+            "Explain the central statement for Wright-Fisher genetic drift and fixation probability in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Wright-Fisher genetic drift and fixation probability: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Wright-Fisher genetic drift and fixation probability",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.wright_fisher.md"
+    },
+    {
+      "id": "bio.se.coalescent",
+      "label": "Kingman coalescent and expected time to common ancestor",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.wright_fisher"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Kingman coalescent and expected time to common ancestor: definitions and notation",
+        "Kingman coalescent and expected time to common ancestor: core result",
+        "Kingman coalescent and expected time to common ancestor: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Kingman coalescent and expected time to common ancestor: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Kingman coalescent and expected time to common ancestor",
+            "Identify the variables, constraints and hypotheses in Kingman coalescent and expected time to common ancestor",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Kingman coalescent and expected time to common ancestor: core result",
+          "subgoals": [
+            "Explain the central statement for Kingman coalescent and expected time to common ancestor in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Kingman coalescent and expected time to common ancestor: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Kingman coalescent and expected time to common ancestor",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.coalescent.md"
+    },
+    {
+      "id": "bio.se.replicator_dynamics",
+      "label": "Replicator equation for evolutionary games",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "games.nf.mixed_strategies",
+        "bio.se.natural_selection"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Replicator equation for evolutionary games: definitions and notation",
+        "Replicator equation for evolutionary games: core result",
+        "Replicator equation for evolutionary games: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Replicator equation for evolutionary games: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Replicator equation for evolutionary games",
+            "Identify the variables, constraints and hypotheses in Replicator equation for evolutionary games",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Replicator equation for evolutionary games: core result",
+          "subgoals": [
+            "Explain the central statement for Replicator equation for evolutionary games in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Replicator equation for evolutionary games: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Replicator equation for evolutionary games",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.replicator_dynamics.md"
+    },
+    {
+      "id": "bio.se.ess",
+      "label": "Evolutionarily stable strategies",
+      "domain": "math_biology",
+      "subdomain": "bio.spatial_evolution",
+      "grading_type": "numeric",
+      "prerequisites": [
+        "bio.se.replicator_dynamics",
+        "games.nf.pure_nash"
+      ],
+      "mastery_threshold": {
+        "streak": 10,
+        "avg_time_seconds": 60.0
+      },
+      "sections": [
+        "Evolutionarily stable strategies: definitions and notation",
+        "Evolutionarily stable strategies: core result",
+        "Evolutionarily stable strategies: worked patterns"
+      ],
+      "kps": [
+        {
+          "label": "Definitions and notation",
+          "section": "Evolutionarily stable strategies: definitions and notation",
+          "subgoals": [
+            "State the definitions and notation for Evolutionarily stable strategies",
+            "Identify the variables, constraints and hypotheses in Evolutionarily stable strategies",
+            "Write a finite instance using the notation"
+          ]
+        },
+        {
+          "label": "Core result",
+          "section": "Evolutionarily stable strategies: core result",
+          "subgoals": [
+            "Explain the central statement for Evolutionarily stable strategies in one sentence",
+            "Check each step of the derivation or construction",
+            "Test the statement on the smallest nontrivial instance"
+          ]
+        },
+        {
+          "label": "Worked patterns",
+          "section": "Evolutionarily stable strategies: worked patterns",
+          "subgoals": [
+            "Apply the pattern to a parameterized finite example",
+            "Compare two parameter settings for Evolutionarily stable strategies",
+            "Identify a boundary case where a hypothesis fails"
+          ]
+        }
+      ],
+      "lesson_source": "authored/bio.se.ess.md"
+    }
+  ]
+}

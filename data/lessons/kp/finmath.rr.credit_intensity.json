@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Reduced-form intensity models and credit default swaps: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Reduced-form intensity models and credit default swaps",
+      "Identify the variables, constraints and hypotheses in Reduced-form intensity models and credit default swaps",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Reduced-form intensity models and credit default swaps: core result",
+    "subgoals": [
+      "Explain the central statement for Reduced-form intensity models and credit default swaps in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Reduced-form intensity models and credit default swaps: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Reduced-form intensity models and credit default swaps",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

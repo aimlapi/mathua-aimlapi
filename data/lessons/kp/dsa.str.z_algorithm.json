@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Z-array and linear-time pattern search: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Z-array and linear-time pattern search",
+      "Identify the variables, constraints and hypotheses in Z-array and linear-time pattern search",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Z-array and linear-time pattern search: core result",
+    "subgoals": [
+      "Explain the central statement for Z-array and linear-time pattern search in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Z-array and linear-time pattern search: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Z-array and linear-time pattern search",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

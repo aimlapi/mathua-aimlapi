@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Call and put option payoffs and combinations: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Call and put option payoffs and combinations",
+      "Identify the variables, constraints and hypotheses in Call and put option payoffs and combinations",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Call and put option payoffs and combinations: core result",
+    "subgoals": [
+      "Explain the central statement for Call and put option payoffs and combinations in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Call and put option payoffs and combinations: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Call and put option payoffs and combinations",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

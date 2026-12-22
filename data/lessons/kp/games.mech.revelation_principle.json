@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Direct mechanisms and the revelation principle: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Direct mechanisms and the revelation principle",
+      "Identify the variables, constraints and hypotheses in Direct mechanisms and the revelation principle",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Direct mechanisms and the revelation principle: core result",
+    "subgoals": [
+      "Explain the central statement for Direct mechanisms and the revelation principle in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Direct mechanisms and the revelation principle: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Direct mechanisms and the revelation principle",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

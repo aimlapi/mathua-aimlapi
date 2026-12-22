@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Fisher information and de Bruijn's identity: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Fisher information and de Bruijn's identity",
+      "Identify the variables, constraints and hypotheses in Fisher information and de Bruijn's identity",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Fisher information and de Bruijn's identity: core result",
+    "subgoals": [
+      "Explain the central statement for Fisher information and de Bruijn's identity in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Fisher information and de Bruijn's identity: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Fisher information and de Bruijn's identity",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lagrangian and Eulerian flow descriptions: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lagrangian and Eulerian flow descriptions",
+      "Identify the variables, constraints and hypotheses in Lagrangian and Eulerian flow descriptions",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lagrangian and Eulerian flow descriptions: core result",
+    "subgoals": [
+      "Explain the central statement for Lagrangian and Eulerian flow descriptions in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lagrangian and Eulerian flow descriptions: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lagrangian and Eulerian flow descriptions",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Infinite-horizon discounted Markov decision processes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Infinite-horizon discounted Markov decision processes",
+      "Identify the variables, constraints and hypotheses in Infinite-horizon discounted Markov decision processes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Infinite-horizon discounted Markov decision processes: core result",
+    "subgoals": [
+      "Explain the central statement for Infinite-horizon discounted Markov decision processes in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Infinite-horizon discounted Markov decision processes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Infinite-horizon discounted Markov decision processes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,905 @@
+[
+  {
+    "id": "sigctrl.lti.signals_energy",
+    "label": "Continuous and discrete signals, energy and power",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "calc.integral.definite",
+      "complex.ops.modulus"
+    ],
+    "key_prerequisites": [
+      "calc.integral.definite",
+      "complex.ops.modulus"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.impulse_step",
+    "label": "Unit impulse, unit step and sifting property",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.signals_energy"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.signals_energy"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.system_properties",
+    "label": "Linearity, time invariance and memory",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.impulse_step"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.impulse_step"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.discrete_convolution",
+    "label": "Discrete-time convolution sums",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.system_properties"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.system_properties"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.continuous_convolution",
+    "label": "Continuous-time convolution integrals",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.discrete_convolution",
+      "ode.transforms.convolution"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.discrete_convolution",
+      "ode.transforms.convolution"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.causality",
+    "label": "Causality and impulse-response support",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.discrete_convolution"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.discrete_convolution"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.bibo_stability",
+    "label": "BIBO stability and absolute summability",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.causality",
+      "calc.series.positive_terms"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.causality",
+      "calc.series.positive_terms"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.diff_equations",
+    "label": "Linear constant-coefficient difference equations",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.discrete_convolution",
+      "discrete.sequences.linear_recurrence"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.discrete_convolution",
+      "discrete.sequences.linear_recurrence"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.eigenfunctions",
+    "label": "Complex exponentials as LTI eigenfunctions",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.continuous_convolution",
+      "complex.adv.exponential"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.continuous_convolution",
+      "complex.adv.exponential"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.lti.block_interconnect",
+    "label": "Series, parallel and feedback LTI interconnections",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.lti",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.system_properties"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.system_properties"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.ctft",
+    "label": "Continuous-time Fourier transform and duality",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.eigenfunctions",
+      "ode.transforms.fourier"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.eigenfunctions",
+      "ode.transforms.fourier"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.dtft",
+    "label": "Discrete-time Fourier transform and spectral periodicity",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.ctft"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.ctft"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.dft",
+    "label": "Discrete Fourier transform and circular convolution",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.dtft",
+      "linalg.matrix.mult"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.dtft",
+      "linalg.matrix.mult"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.fft",
+    "label": "Cooley-Tukey fast Fourier transform complexity",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.dft"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.dft"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.parseval_energy",
+    "label": "Parseval and Plancherel energy conservation",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.dft",
+      "linalg.inner_product"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.dft",
+      "linalg.inner_product"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.laplace_roc",
+    "label": "Bilateral Laplace transform and regions of convergence",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.bibo_stability",
+      "ode.transforms.laplace"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.bibo_stability",
+      "ode.transforms.laplace"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.z_transform",
+    "label": "Z-transform and discrete regions of convergence",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.dtft",
+      "sigctrl.lti.diff_equations"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.dtft",
+      "sigctrl.lti.diff_equations"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.inverse_z",
+    "label": "Inverse Z-transform via partial fractions and residues",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.z_transform",
+      "complex.adv.residue"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.z_transform",
+      "complex.adv.residue"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.poles_zeros",
+    "label": "Poles, zeros and geometric frequency response",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.laplace_roc",
+      "sigctrl.tr.z_transform"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.laplace_roc",
+      "sigctrl.tr.z_transform"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.tr.allpass_minphase",
+    "label": "Minimum-phase and all-pass systems",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.transforms",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.nyquist_shannon",
+    "label": "Nyquist-Shannon sampling theorem",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.ctft",
+      "sigctrl.tr.dtft"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.ctft",
+      "sigctrl.tr.dtft"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.aliasing",
+    "label": "Spectral aliasing and anti-aliasing filters",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.nyquist_shannon"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.nyquist_shannon"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.windowing_leakage",
+    "label": "Finite windowing and spectral leakage",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.dft"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.dft"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.fir_design",
+    "label": "Linear-phase FIR digital filters",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.windowing_leakage",
+      "sigctrl.tr.z_transform"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.windowing_leakage",
+      "sigctrl.tr.z_transform"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.iir_design",
+    "label": "IIR filters: Butterworth, Chebyshev and bilinear transform",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.psd_wiener_khinchin",
+    "label": "Autocorrelation and Wiener-Khinchin power spectral density",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.ctft",
+      "prob.process.stationary"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.ctft",
+      "prob.process.stationary"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.wiener_filter",
+    "label": "Optimal Wiener filtering for noisy signals",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.psd_wiener_khinchin"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.psd_wiener_khinchin"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.stft_spectrogram",
+    "label": "Short-time Fourier transform and time-frequency resolution",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.windowing_leakage"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.windowing_leakage"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.wavelets",
+    "label": "Haar and multiresolution wavelet filter banks",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.stft_spectrogram"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.stft_spectrogram"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.sf.multirate",
+    "label": "Decimation, interpolation and polyphase resampling",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.sampling_filters",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.sf.aliasing",
+      "sigctrl.sf.fir_design"
+    ],
+    "key_prerequisites": [
+      "sigctrl.sf.aliasing",
+      "sigctrl.sf.fir_design"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.feedback_sensitivity",
+    "label": "Closed-loop feedback, sensitivity and disturbance rejection",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.lti.block_interconnect",
+      "sigctrl.tr.laplace_roc"
+    ],
+    "key_prerequisites": [
+      "sigctrl.lti.block_interconnect",
+      "sigctrl.tr.laplace_roc"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.steady_state_error",
+    "label": "System type and steady-state tracking errors",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.feedback_sensitivity"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.feedback_sensitivity"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.routh_hurwitz",
+    "label": "Routh-Hurwitz algebraic stability criterion",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.feedback_sensitivity"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.feedback_sensitivity"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.root_locus",
+    "label": "Evans root-locus rules and asymptotes",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.routh_hurwitz",
+      "sigctrl.tr.poles_zeros"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.routh_hurwitz",
+      "sigctrl.tr.poles_zeros"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.bode_plots",
+    "label": "Bode magnitude and phase asymptotes",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.poles_zeros"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.nyquist_stability",
+    "label": "Argument principle and Nyquist stability criterion",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.bode_plots",
+      "complex.adv.residue"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.bode_plots",
+      "complex.adv.residue"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.gain_phase_margins",
+    "label": "Gain margin, phase margin and robustness",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.nyquist_stability"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.nyquist_stability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.lead_lag",
+    "label": "Lead and lag frequency-domain compensators",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.gain_phase_margins"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.gain_phase_margins"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.pid_control",
+    "label": "PID control architecture and tuning tradeoffs",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.steady_state_error",
+      "sigctrl.cc.gain_phase_margins"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.steady_state_error",
+      "sigctrl.cc.gain_phase_margins"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.cc.delay_nonmin",
+    "label": "Time delays and right-half-plane zero limitations",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.classical_control",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.cc.gain_phase_margins",
+      "sigctrl.tr.allpass_minphase"
+    ],
+    "key_prerequisites": [
+      "sigctrl.cc.gain_phase_margins",
+      "sigctrl.tr.allpass_minphase"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.realizations",
+    "label": "State-space models and matrix exponential response",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.tr.laplace_roc",
+      "ode.systems.matrix_exp"
+    ],
+    "key_prerequisites": [
+      "sigctrl.tr.laplace_roc",
+      "ode.systems.matrix_exp"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.similarity_canonical",
+    "label": "Similarity transforms and controllable canonical forms",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.realizations",
+      "linalg.matrix.rank"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.realizations",
+      "linalg.matrix.rank"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.controllability",
+    "label": "Kalman controllability rank test and Gramian",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.realizations"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.realizations"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.observability",
+    "label": "Observability rank test and duality",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.controllability"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.controllability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.kalman_decomp",
+    "label": "Minimal realizations and Kalman decomposition",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.observability"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.observability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.pole_placement",
+    "label": "State feedback and Ackermann pole placement",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.controllability"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.controllability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.luenberger_observer",
+    "label": "Luenberger state observers and estimation error",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.observability"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.observability"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.separation_principle",
+    "label": "Output feedback and the separation principle",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.pole_placement",
+      "sigctrl.ss.luenberger_observer"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.pole_placement",
+      "sigctrl.ss.luenberger_observer"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.lyapunov_control",
+    "label": "Lyapunov matrix equations for linear control stability",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.realizations",
+      "ode.nonlinear.lyapunov"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.realizations",
+      "ode.nonlinear.lyapunov"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "sigctrl.ss.kalman_hinf",
+    "label": "Kalman-Bucy filtering, LQG and H-infinity robustness",
+    "domain": "signal_control",
+    "subdomain": "sigctrl.state_space",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "sigctrl.ss.separation_principle",
+      "optim.lqr",
+      "prob.process.kalman"
+    ],
+    "key_prerequisites": [
+      "sigctrl.ss.separation_principle",
+      "optim.lqr"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  }
+]

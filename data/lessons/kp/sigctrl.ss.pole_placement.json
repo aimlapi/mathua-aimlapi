@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "State feedback and Ackermann pole placement: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for State feedback and Ackermann pole placement",
+      "Identify the variables, constraints and hypotheses in State feedback and Ackermann pole placement",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "State feedback and Ackermann pole placement: core result",
+    "subgoals": [
+      "Explain the central statement for State feedback and Ackermann pole placement in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "State feedback and Ackermann pole placement: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for State feedback and Ackermann pole placement",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

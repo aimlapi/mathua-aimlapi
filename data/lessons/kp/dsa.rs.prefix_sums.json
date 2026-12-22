@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "One- and two-dimensional prefix sums and difference arrays: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for One- and two-dimensional prefix sums and difference arrays",
+      "Identify the variables, constraints and hypotheses in One- and two-dimensional prefix sums and difference arrays",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "One- and two-dimensional prefix sums and difference arrays: core result",
+    "subgoals": [
+      "Explain the central statement for One- and two-dimensional prefix sums and difference arrays in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "One- and two-dimensional prefix sums and difference arrays: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for One- and two-dimensional prefix sums and difference arrays",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

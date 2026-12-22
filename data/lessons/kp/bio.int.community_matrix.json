@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Community Jacobian matrix and local ecological stability: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Community Jacobian matrix and local ecological stability",
+      "Identify the variables, constraints and hypotheses in Community Jacobian matrix and local ecological stability",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Community Jacobian matrix and local ecological stability: core result",
+    "subgoals": [
+      "Explain the central statement for Community Jacobian matrix and local ecological stability in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Community Jacobian matrix and local ecological stability: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Community Jacobian matrix and local ecological stability",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

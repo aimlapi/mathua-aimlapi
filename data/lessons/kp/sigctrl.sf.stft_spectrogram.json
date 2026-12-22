@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Short-time Fourier transform and time-frequency resolution: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Short-time Fourier transform and time-frequency resolution",
+      "Identify the variables, constraints and hypotheses in Short-time Fourier transform and time-frequency resolution",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Short-time Fourier transform and time-frequency resolution: core result",
+    "subgoals": [
+      "Explain the central statement for Short-time Fourier transform and time-frequency resolution in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Short-time Fourier transform and time-frequency resolution: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Short-time Fourier transform and time-frequency resolution",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

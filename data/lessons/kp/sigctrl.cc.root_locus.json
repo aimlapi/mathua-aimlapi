@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Evans root-locus rules and asymptotes: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Evans root-locus rules and asymptotes",
+      "Identify the variables, constraints and hypotheses in Evans root-locus rules and asymptotes",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Evans root-locus rules and asymptotes: core result",
+    "subgoals": [
+      "Explain the central statement for Evans root-locus rules and asymptotes in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Evans root-locus rules and asymptotes: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Evans root-locus rules and asymptotes",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

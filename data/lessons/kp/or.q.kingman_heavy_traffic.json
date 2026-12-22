@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "G/G/1 Kingman approximation and heavy traffic: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for G/G/1 Kingman approximation and heavy traffic",
+      "Identify the variables, constraints and hypotheses in G/G/1 Kingman approximation and heavy traffic",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "G/G/1 Kingman approximation and heavy traffic: core result",
+    "subgoals": [
+      "Explain the central statement for G/G/1 Kingman approximation and heavy traffic in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "G/G/1 Kingman approximation and heavy traffic: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for G/G/1 Kingman approximation and heavy traffic",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

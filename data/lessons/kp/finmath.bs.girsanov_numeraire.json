@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Girsanov theorem and change of numeraire: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Girsanov theorem and change of numeraire",
+      "Identify the variables, constraints and hypotheses in Girsanov theorem and change of numeraire",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Girsanov theorem and change of numeraire: core result",
+    "subgoals": [
+      "Explain the central statement for Girsanov theorem and change of numeraire in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Girsanov theorem and change of numeraire: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Girsanov theorem and change of numeraire",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

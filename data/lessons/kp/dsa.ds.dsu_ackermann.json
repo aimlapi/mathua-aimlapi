@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Inverse Ackermann analysis of disjoint-set union: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Inverse Ackermann analysis of disjoint-set union",
+      "Identify the variables, constraints and hypotheses in Inverse Ackermann analysis of disjoint-set union",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Inverse Ackermann analysis of disjoint-set union: core result",
+    "subgoals": [
+      "Explain the central statement for Inverse Ackermann analysis of disjoint-set union in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Inverse Ackermann analysis of disjoint-set union: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Inverse Ackermann analysis of disjoint-set union",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

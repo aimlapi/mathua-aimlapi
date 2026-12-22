@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Isotropic linear elasticity and Hooke's law: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Isotropic linear elasticity and Hooke's law",
+      "Identify the variables, constraints and hypotheses in Isotropic linear elasticity and Hooke's law",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Isotropic linear elasticity and Hooke's law: core result",
+    "subgoals": [
+      "Explain the central statement for Isotropic linear elasticity and Hooke's law in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Isotropic linear elasticity and Hooke's law: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Isotropic linear elasticity and Hooke's law",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

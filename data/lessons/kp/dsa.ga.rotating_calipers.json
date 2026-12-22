@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Rotating calipers: diameter and minimum bounding box: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Rotating calipers: diameter and minimum bounding box",
+      "Identify the variables, constraints and hypotheses in Rotating calipers: diameter and minimum bounding box",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Rotating calipers: diameter and minimum bounding box: core result",
+    "subgoals": [
+      "Explain the central statement for Rotating calipers: diameter and minimum bounding box in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Rotating calipers: diameter and minimum bounding box: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Rotating calipers: diameter and minimum bounding box",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

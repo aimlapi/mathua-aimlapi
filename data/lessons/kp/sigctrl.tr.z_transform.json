@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Z-transform and discrete regions of convergence: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Z-transform and discrete regions of convergence",
+      "Identify the variables, constraints and hypotheses in Z-transform and discrete regions of convergence",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Z-transform and discrete regions of convergence: core result",
+    "subgoals": [
+      "Explain the central statement for Z-transform and discrete regions of convergence in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Z-transform and discrete regions of convergence: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Z-transform and discrete regions of convergence",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

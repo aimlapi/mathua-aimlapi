@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Rankine-Hugoniot jump relations and normal shocks: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Rankine-Hugoniot jump relations and normal shocks",
+      "Identify the variables, constraints and hypotheses in Rankine-Hugoniot jump relations and normal shocks",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Rankine-Hugoniot jump relations and normal shocks: core result",
+    "subgoals": [
+      "Explain the central statement for Rankine-Hugoniot jump relations and normal shocks in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Rankine-Hugoniot jump relations and normal shocks: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Rankine-Hugoniot jump relations and normal shocks",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

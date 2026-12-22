@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Forwards, futures and cost-of-carry pricing: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Forwards, futures and cost-of-carry pricing",
+      "Identify the variables, constraints and hypotheses in Forwards, futures and cost-of-carry pricing",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Forwards, futures and cost-of-carry pricing: core result",
+    "subgoals": [
+      "Explain the central statement for Forwards, futures and cost-of-carry pricing in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Forwards, futures and cost-of-carry pricing: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Forwards, futures and cost-of-carry pricing",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

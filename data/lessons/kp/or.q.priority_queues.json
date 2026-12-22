@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Nonpreemptive priority queues and c-mu rule: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Nonpreemptive priority queues and c-mu rule",
+      "Identify the variables, constraints and hypotheses in Nonpreemptive priority queues and c-mu rule",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Nonpreemptive priority queues and c-mu rule: core result",
+    "subgoals": [
+      "Explain the central statement for Nonpreemptive priority queues and c-mu rule in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Nonpreemptive priority queues and c-mu rule: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Nonpreemptive priority queues and c-mu rule",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Tarjan and Kosaraju strongly connected components: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Tarjan and Kosaraju strongly connected components",
+      "Identify the variables, constraints and hypotheses in Tarjan and Kosaraju strongly connected components",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Tarjan and Kosaraju strongly connected components: core result",
+    "subgoals": [
+      "Explain the central statement for Tarjan and Kosaraju strongly connected components in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Tarjan and Kosaraju strongly connected components: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Tarjan and Kosaraju strongly connected components",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

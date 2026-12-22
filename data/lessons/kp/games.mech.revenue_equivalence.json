@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Revenue equivalence theorem: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Revenue equivalence theorem",
+      "Identify the variables, constraints and hypotheses in Revenue equivalence theorem",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Revenue equivalence theorem: core result",
+    "subgoals": [
+      "Explain the central statement for Revenue equivalence theorem in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Revenue equivalence theorem: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Revenue equivalence theorem",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

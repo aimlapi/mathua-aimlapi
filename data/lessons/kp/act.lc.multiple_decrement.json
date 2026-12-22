@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Multiple-decrement models and associated single decrements: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Multiple-decrement models and associated single decrements",
+      "Identify the variables, constraints and hypotheses in Multiple-decrement models and associated single decrements",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Multiple-decrement models and associated single decrements: core result",
+    "subgoals": [
+      "Explain the central statement for Multiple-decrement models and associated single decrements in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Multiple-decrement models and associated single decrements: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Multiple-decrement models and associated single decrements",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

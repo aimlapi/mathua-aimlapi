@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Universal hash families and collision bounds: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Universal hash families and collision bounds",
+      "Identify the variables, constraints and hypotheses in Universal hash families and collision bounds",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Universal hash families and collision bounds: core result",
+    "subgoals": [
+      "Explain the central statement for Universal hash families and collision bounds in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Universal hash families and collision bounds: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Universal hash families and collision bounds",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
