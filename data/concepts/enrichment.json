@@ -27091,5 +27091,675 @@
       "or.rel.des_architecture",
       "stat.adv.variance"
     ]
+  },
+  {
+    "id": "dsa.ds.amortized_aggregate",
+    "encompasses": [
+      "dsa.foundations.cost",
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.ds.potential_method",
+    "encompasses": [
+      "dsa.ds.amortized_aggregate"
+    ]
+  },
+  {
+    "id": "dsa.ds.dynamic_arrays",
+    "encompasses": [
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.deque_circular",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.ds.skip_lists",
+    "encompasses": [
+      "dsa.search.binary",
+      "prob.dist.binomial"
+    ]
+  },
+  {
+    "id": "dsa.ds.treaps",
+    "encompasses": [
+      "dsa.trees.bst",
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.avl_rotations",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.red_black_trees",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.order_statistic_trees",
+    "encompasses": [
+      "dsa.ds.red_black_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.interval_trees",
+    "encompasses": [
+      "dsa.ds.order_statistic_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.b_trees",
+    "encompasses": [
+      "dsa.trees.balanced"
+    ]
+  },
+  {
+    "id": "dsa.ds.b_plus_trees",
+    "encompasses": [
+      "dsa.ds.b_trees"
+    ]
+  },
+  {
+    "id": "dsa.ds.splay_trees",
+    "encompasses": [
+      "dsa.ds.potential_method",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.ds.d_ary_heaps",
+    "encompasses": [
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.binomial_heaps",
+    "encompasses": [
+      "dsa.sorting.heap"
+    ]
+  },
+  {
+    "id": "dsa.ds.fibonacci_heaps",
+    "encompasses": [
+      "dsa.ds.binomial_heaps",
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.pairing_heaps",
+    "encompasses": [
+      "dsa.ds.binomial_heaps"
+    ]
+  },
+  {
+    "id": "dsa.ds.dsu_ackermann",
+    "encompasses": [
+      "dsa.sets.unionfind",
+      "dsa.ds.potential_method"
+    ]
+  },
+  {
+    "id": "dsa.ds.dsu_rollback",
+    "encompasses": [
+      "dsa.ds.dsu_ackermann"
+    ]
+  },
+  {
+    "id": "dsa.ds.link_cut_trees",
+    "encompasses": [
+      "dsa.ds.splay_trees"
+    ]
+  },
+  {
+    "id": "dsa.hp.universal_hashing",
+    "encompasses": [
+      "dsa.hashing",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "dsa.hp.k_independent",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.perfect_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.open_addressing",
+    "encompasses": [
+      "dsa.hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.robin_hood",
+    "encompasses": [
+      "dsa.hp.open_addressing"
+    ]
+  },
+  {
+    "id": "dsa.hp.cuckoo_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.consistent_hashing",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.bloom_filters",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.counting_cuckoo_filter",
+    "encompasses": [
+      "dsa.hp.bloom_filters",
+      "dsa.hp.cuckoo_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.count_min_sketch",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.count_sketch",
+    "encompasses": [
+      "dsa.hp.count_min_sketch"
+    ]
+  },
+  {
+    "id": "dsa.hp.flajolet_martin",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.hyperloglog",
+    "encompasses": [
+      "dsa.hp.flajolet_martin"
+    ]
+  },
+  {
+    "id": "dsa.hp.minhash",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.hp.lsh",
+    "encompasses": [
+      "dsa.hp.minhash"
+    ]
+  },
+  {
+    "id": "dsa.rs.prefix_sums",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.rs.fenwick_bit",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.fenwick_2d",
+    "encompasses": [
+      "dsa.rs.fenwick_bit"
+    ]
+  },
+  {
+    "id": "dsa.rs.segment_tree",
+    "encompasses": [
+      "dsa.rs.prefix_sums",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.lazy_propagation",
+    "encompasses": [
+      "dsa.rs.segment_tree"
+    ]
+  },
+  {
+    "id": "dsa.rs.segment_beats",
+    "encompasses": [
+      "dsa.rs.lazy_propagation"
+    ]
+  },
+  {
+    "id": "dsa.rs.sparse_table",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.cartesian_rmq",
+    "encompasses": [
+      "dsa.rs.sparse_table",
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.sqrt_decomp",
+    "encompasses": [
+      "dsa.rs.prefix_sums"
+    ]
+  },
+  {
+    "id": "dsa.rs.persistent_segtree",
+    "encompasses": [
+      "dsa.rs.segment_tree"
+    ]
+  },
+  {
+    "id": "dsa.rs.wavelet_trees",
+    "encompasses": [
+      "dsa.rs.persistent_segtree"
+    ]
+  },
+  {
+    "id": "dsa.rs.kd_trees",
+    "encompasses": [
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.rs.quadtrees_octrees",
+    "encompasses": [
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.range_trees",
+    "encompasses": [
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.r_trees",
+    "encompasses": [
+      "dsa.ds.b_trees",
+      "dsa.rs.kd_trees"
+    ]
+  },
+  {
+    "id": "dsa.rs.euler_tour_trees",
+    "encompasses": [
+      "dsa.rs.fenwick_bit",
+      "dsa.graphs.traversal"
+    ]
+  },
+  {
+    "id": "dsa.rs.binary_lifting",
+    "encompasses": [
+      "dsa.rs.sparse_table",
+      "dsa.graphs.traversal"
+    ]
+  },
+  {
+    "id": "dsa.str.tries",
+    "encompasses": [
+      "dsa.trees.bst"
+    ]
+  },
+  {
+    "id": "dsa.str.kmp_prefix",
+    "encompasses": [
+      "dsa.arrays.invariant"
+    ]
+  },
+  {
+    "id": "dsa.str.z_algorithm",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.rabin_karp",
+    "encompasses": [
+      "dsa.hp.universal_hashing"
+    ]
+  },
+  {
+    "id": "dsa.str.boyer_moore",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.aho_corasick",
+    "encompasses": [
+      "dsa.str.tries",
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.manacher",
+    "encompasses": [
+      "dsa.str.z_algorithm"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_array",
+    "encompasses": [
+      "dsa.sorting.merge"
+    ]
+  },
+  {
+    "id": "dsa.str.sa_is",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.lcp_kasai",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_trees",
+    "encompasses": [
+      "dsa.str.tries",
+      "dsa.str.lcp_kasai"
+    ]
+  },
+  {
+    "id": "dsa.str.suffix_automaton",
+    "encompasses": [
+      "dsa.str.suffix_trees",
+      "discrete.automata.fsm"
+    ]
+  },
+  {
+    "id": "dsa.str.bwt",
+    "encompasses": [
+      "dsa.str.suffix_array"
+    ]
+  },
+  {
+    "id": "dsa.str.fm_index",
+    "encompasses": [
+      "dsa.str.bwt",
+      "dsa.rs.wavelet_trees"
+    ]
+  },
+  {
+    "id": "dsa.str.edit_distance_dp",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming"
+    ]
+  },
+  {
+    "id": "dsa.str.lyndon_duval",
+    "encompasses": [
+      "dsa.str.kmp_prefix"
+    ]
+  },
+  {
+    "id": "dsa.str.bitap_approx",
+    "encompasses": [
+      "dsa.str.edit_distance_dp"
+    ]
+  },
+  {
+    "id": "dsa.gf.bellman_ford",
+    "encompasses": [
+      "dsa.graphs.shortest",
+      "graph.bellman_ford"
+    ]
+  },
+  {
+    "id": "dsa.gf.floyd_warshall",
+    "encompasses": [
+      "dsa.gf.bellman_ford"
+    ]
+  },
+  {
+    "id": "dsa.gf.johnson_apsp",
+    "encompasses": [
+      "dsa.gf.bellman_ford",
+      "dsa.graphs.shortest"
+    ]
+  },
+  {
+    "id": "dsa.gf.topo_dag_dp",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.topological_sort"
+    ]
+  },
+  {
+    "id": "dsa.gf.tarjan_scc",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.strong_connectivity"
+    ]
+  },
+  {
+    "id": "dsa.gf.bridges_articulation",
+    "encompasses": [
+      "dsa.gf.tarjan_scc",
+      "graph.bridge"
+    ]
+  },
+  {
+    "id": "dsa.gf.two_sat",
+    "encompasses": [
+      "dsa.gf.tarjan_scc",
+      "discrete.complexity.sat"
+    ]
+  },
+  {
+    "id": "dsa.gf.mst_boruvka",
+    "encompasses": [
+      "dsa.graphs.mst"
+    ]
+  },
+  {
+    "id": "dsa.gf.ford_fulkerson",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "graph.max_flow"
+    ]
+  },
+  {
+    "id": "dsa.gf.edmonds_karp",
+    "encompasses": [
+      "dsa.gf.ford_fulkerson"
+    ]
+  },
+  {
+    "id": "dsa.gf.dinic_flow",
+    "encompasses": [
+      "dsa.gf.edmonds_karp"
+    ]
+  },
+  {
+    "id": "dsa.gf.push_relabel",
+    "encompasses": [
+      "dsa.gf.dinic_flow"
+    ]
+  },
+  {
+    "id": "dsa.gf.min_cost_max_flow",
+    "encompasses": [
+      "dsa.gf.dinic_flow",
+      "dsa.gf.johnson_apsp"
+    ]
+  },
+  {
+    "id": "dsa.gf.hopcroft_karp",
+    "encompasses": [
+      "dsa.gf.dinic_flow",
+      "graph.matching"
+    ]
+  },
+  {
+    "id": "dsa.gf.hungarian_matching",
+    "encompasses": [
+      "dsa.gf.hopcroft_karp",
+      "graph.assignment"
+    ]
+  },
+  {
+    "id": "dsa.gf.blossom_edmonds",
+    "encompasses": [
+      "dsa.gf.hopcroft_karp"
+    ]
+  },
+  {
+    "id": "dsa.gf.eulerian_hierholzer",
+    "encompasses": [
+      "dsa.graphs.traversal",
+      "discrete.graphs.eulerian"
+    ]
+  },
+  {
+    "id": "dsa.gf.spfa_dial",
+    "encompasses": [
+      "dsa.graphs.shortest",
+      "dsa.ds.deque_circular"
+    ]
+  },
+  {
+    "id": "dsa.ga.orientation_predicates",
+    "encompasses": [
+      "linalg.det.2x2",
+      "dsa.foundations.cost"
+    ]
+  },
+  {
+    "id": "dsa.ga.convex_hull",
+    "encompasses": [
+      "dsa.ga.orientation_predicates",
+      "dsa.sorting.merge"
+    ]
+  },
+  {
+    "id": "dsa.ga.rotating_calipers",
+    "encompasses": [
+      "dsa.ga.convex_hull"
+    ]
+  },
+  {
+    "id": "dsa.ga.sweep_line",
+    "encompasses": [
+      "dsa.ga.orientation_predicates",
+      "dsa.ds.red_black_trees"
+    ]
+  },
+  {
+    "id": "dsa.ga.closest_pair",
+    "encompasses": [
+      "dsa.foundations.recurrences",
+      "dsa.ga.orientation_predicates"
+    ]
+  },
+  {
+    "id": "dsa.ga.point_in_polygon",
+    "encompasses": [
+      "dsa.ga.orientation_predicates"
+    ]
+  },
+  {
+    "id": "dsa.ga.half_plane_inter",
+    "encompasses": [
+      "dsa.ga.convex_hull"
+    ]
+  },
+  {
+    "id": "dsa.ga.voronoi_delaunay",
+    "encompasses": [
+      "dsa.ga.convex_hull",
+      "dsa.ga.sweep_line"
+    ]
+  },
+  {
+    "id": "dsa.ga.fft_poly_mult",
+    "encompasses": [
+      "sigctrl.tr.fft",
+      "dsa.foundations.recurrences"
+    ]
+  },
+  {
+    "id": "dsa.ga.randomized_algs",
+    "encompasses": [
+      "dsa.sorting.quick",
+      "prob.expect.total"
+    ]
+  },
+  {
+    "id": "dsa.ga.karger_min_cut",
+    "encompasses": [
+      "dsa.ga.randomized_algs",
+      "dsa.sets.unionfind"
+    ]
+  },
+  {
+    "id": "dsa.ga.approx_vertex_cover",
+    "encompasses": [
+      "discrete.complexity.np_complete",
+      "dsa.graphs.mst"
+    ]
+  },
+  {
+    "id": "dsa.ga.greedy_set_cover",
+    "encompasses": [
+      "dsa.ga.approx_vertex_cover",
+      "optim.knapsack"
+    ]
+  },
+  {
+    "id": "dsa.ga.online_competitive",
+    "encompasses": [
+      "dsa.foundations.cost"
+    ]
+  },
+  {
+    "id": "dsa.ga.streaming_reservoir",
+    "encompasses": [
+      "dsa.hp.count_min_sketch"
+    ]
+  },
+  {
+    "id": "dsa.ga.cache_oblivious",
+    "encompasses": [
+      "dsa.ds.b_trees"
+    ]
+  },
+  {
+    "id": "dsa.ga.parallel_work_span",
+    "encompasses": [
+      "dsa.foundations.recurrences"
+    ]
+  },
+  {
+    "id": "dsa.ga.bitmask_meet_middle",
+    "encompasses": [
+      "discrete.algorithms.dynamic_programming",
+      "discrete.sets.powerset"
+    ]
   }
 ]

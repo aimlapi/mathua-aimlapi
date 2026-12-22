@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Interval trees and overlap queries: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Interval trees and overlap queries",
+      "Identify the variables, constraints and hypotheses in Interval trees and overlap queries",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Interval trees and overlap queries: core result",
+    "subgoals": [
+      "Explain the central statement for Interval trees and overlap queries in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Interval trees and overlap queries: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Interval trees and overlap queries",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

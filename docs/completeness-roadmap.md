@@ -44,15 +44,15 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,880 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Concepts | 3,985 | `data/concepts/*.json`, `scripts/validate_graph.go` |
 | Subject domains | 42 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 48 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,880 / 3,880 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,880 entries across 3,880 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Courses | 49 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,985 / 3,985 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,985 entries across 3,985 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,880 files, 11,640 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,880 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,985 files, 11,955 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,985 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
 | Generator packages with recompute tests | 41 of 41 | `internal/generator/*/*_test.go` |
@@ -660,7 +660,7 @@ Wave 27 is complete. It adds 50 concepts in `signal_control`, course `sigctrl` w
 
 Wave 28 is complete. It adds 50 concepts in `operations_research`, course `or` with 22 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/operationsresearch` across 22 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 28 as delivered and `docs/expansion-waves/wave-28-review.md` records the wave review.
 
-- [ ] **Task 5.9 — Wave 29: Expand Data Structures & Algorithms (`data_structures_algorithms`, course `dsa1` + `dsa2`, +105 concepts, 15 -> 120)**
+- [x] **Task 5.9 — Wave 29: Expand Data Structures & Algorithms (`data_structures_algorithms`, course `dsa1` + `dsa2`, +105 concepts, 15 -> 120)**
   - Brings the one undersized existing domain from 15 concepts up to the 120-concept standard
     floor, organized into clean subdomains (with a second course `dsa2` for advanced algorithms):
     1. Amortized analysis and classic structures (dynamic arrays, deque, skip lists, treaps,
@@ -683,6 +683,10 @@ Wave 28 is complete. It adds 50 concepts in `operations_research`, course `or` w
     `graph_theory`.
   - **Overlap boundary:** Do not duplicate the 9 concepts in `discrete_math.algorithms`; link to
     them as prerequisites or specialize into data-structure/implementation analysis.
+
+#### Wave 29 completion record (2026-12-21)
+
+Wave 29 is complete. It adds 105 concepts in `data_structures_algorithms` (bringing the domain from 15 to 120), course `dsa2` with 61 measured targets covering the expansion, 315 numeric families in `internal/generator/dsa` using 21 reusable kinds, 105 authored lessons and 105 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 105 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 29 as delivered and `docs/expansion-waves/wave-29-review.md` records the wave review.
 
 ---
 

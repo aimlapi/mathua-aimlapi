@@ -15518,5 +15518,425 @@
   {
     "concept_id": "or.rel.steady_state_sim",
     "source": "authored/or.rel.steady_state_sim.md"
+  },
+  {
+    "concept_id": "dsa.ds.amortized_aggregate",
+    "source": "authored/dsa.ds.amortized_aggregate.md"
+  },
+  {
+    "concept_id": "dsa.ds.potential_method",
+    "source": "authored/dsa.ds.potential_method.md"
+  },
+  {
+    "concept_id": "dsa.ds.dynamic_arrays",
+    "source": "authored/dsa.ds.dynamic_arrays.md"
+  },
+  {
+    "concept_id": "dsa.ds.deque_circular",
+    "source": "authored/dsa.ds.deque_circular.md"
+  },
+  {
+    "concept_id": "dsa.ds.skip_lists",
+    "source": "authored/dsa.ds.skip_lists.md"
+  },
+  {
+    "concept_id": "dsa.ds.treaps",
+    "source": "authored/dsa.ds.treaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.avl_rotations",
+    "source": "authored/dsa.ds.avl_rotations.md"
+  },
+  {
+    "concept_id": "dsa.ds.red_black_trees",
+    "source": "authored/dsa.ds.red_black_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.order_statistic_trees",
+    "source": "authored/dsa.ds.order_statistic_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.interval_trees",
+    "source": "authored/dsa.ds.interval_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.b_trees",
+    "source": "authored/dsa.ds.b_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.b_plus_trees",
+    "source": "authored/dsa.ds.b_plus_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.splay_trees",
+    "source": "authored/dsa.ds.splay_trees.md"
+  },
+  {
+    "concept_id": "dsa.ds.d_ary_heaps",
+    "source": "authored/dsa.ds.d_ary_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.binomial_heaps",
+    "source": "authored/dsa.ds.binomial_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.fibonacci_heaps",
+    "source": "authored/dsa.ds.fibonacci_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.pairing_heaps",
+    "source": "authored/dsa.ds.pairing_heaps.md"
+  },
+  {
+    "concept_id": "dsa.ds.dsu_ackermann",
+    "source": "authored/dsa.ds.dsu_ackermann.md"
+  },
+  {
+    "concept_id": "dsa.ds.dsu_rollback",
+    "source": "authored/dsa.ds.dsu_rollback.md"
+  },
+  {
+    "concept_id": "dsa.ds.link_cut_trees",
+    "source": "authored/dsa.ds.link_cut_trees.md"
+  },
+  {
+    "concept_id": "dsa.hp.universal_hashing",
+    "source": "authored/dsa.hp.universal_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.k_independent",
+    "source": "authored/dsa.hp.k_independent.md"
+  },
+  {
+    "concept_id": "dsa.hp.perfect_hashing",
+    "source": "authored/dsa.hp.perfect_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.open_addressing",
+    "source": "authored/dsa.hp.open_addressing.md"
+  },
+  {
+    "concept_id": "dsa.hp.robin_hood",
+    "source": "authored/dsa.hp.robin_hood.md"
+  },
+  {
+    "concept_id": "dsa.hp.cuckoo_hashing",
+    "source": "authored/dsa.hp.cuckoo_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.consistent_hashing",
+    "source": "authored/dsa.hp.consistent_hashing.md"
+  },
+  {
+    "concept_id": "dsa.hp.bloom_filters",
+    "source": "authored/dsa.hp.bloom_filters.md"
+  },
+  {
+    "concept_id": "dsa.hp.counting_cuckoo_filter",
+    "source": "authored/dsa.hp.counting_cuckoo_filter.md"
+  },
+  {
+    "concept_id": "dsa.hp.count_min_sketch",
+    "source": "authored/dsa.hp.count_min_sketch.md"
+  },
+  {
+    "concept_id": "dsa.hp.count_sketch",
+    "source": "authored/dsa.hp.count_sketch.md"
+  },
+  {
+    "concept_id": "dsa.hp.flajolet_martin",
+    "source": "authored/dsa.hp.flajolet_martin.md"
+  },
+  {
+    "concept_id": "dsa.hp.hyperloglog",
+    "source": "authored/dsa.hp.hyperloglog.md"
+  },
+  {
+    "concept_id": "dsa.hp.minhash",
+    "source": "authored/dsa.hp.minhash.md"
+  },
+  {
+    "concept_id": "dsa.hp.lsh",
+    "source": "authored/dsa.hp.lsh.md"
+  },
+  {
+    "concept_id": "dsa.rs.prefix_sums",
+    "source": "authored/dsa.rs.prefix_sums.md"
+  },
+  {
+    "concept_id": "dsa.rs.fenwick_bit",
+    "source": "authored/dsa.rs.fenwick_bit.md"
+  },
+  {
+    "concept_id": "dsa.rs.fenwick_2d",
+    "source": "authored/dsa.rs.fenwick_2d.md"
+  },
+  {
+    "concept_id": "dsa.rs.segment_tree",
+    "source": "authored/dsa.rs.segment_tree.md"
+  },
+  {
+    "concept_id": "dsa.rs.lazy_propagation",
+    "source": "authored/dsa.rs.lazy_propagation.md"
+  },
+  {
+    "concept_id": "dsa.rs.segment_beats",
+    "source": "authored/dsa.rs.segment_beats.md"
+  },
+  {
+    "concept_id": "dsa.rs.sparse_table",
+    "source": "authored/dsa.rs.sparse_table.md"
+  },
+  {
+    "concept_id": "dsa.rs.cartesian_rmq",
+    "source": "authored/dsa.rs.cartesian_rmq.md"
+  },
+  {
+    "concept_id": "dsa.rs.sqrt_decomp",
+    "source": "authored/dsa.rs.sqrt_decomp.md"
+  },
+  {
+    "concept_id": "dsa.rs.persistent_segtree",
+    "source": "authored/dsa.rs.persistent_segtree.md"
+  },
+  {
+    "concept_id": "dsa.rs.wavelet_trees",
+    "source": "authored/dsa.rs.wavelet_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.kd_trees",
+    "source": "authored/dsa.rs.kd_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.quadtrees_octrees",
+    "source": "authored/dsa.rs.quadtrees_octrees.md"
+  },
+  {
+    "concept_id": "dsa.rs.range_trees",
+    "source": "authored/dsa.rs.range_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.r_trees",
+    "source": "authored/dsa.rs.r_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.euler_tour_trees",
+    "source": "authored/dsa.rs.euler_tour_trees.md"
+  },
+  {
+    "concept_id": "dsa.rs.binary_lifting",
+    "source": "authored/dsa.rs.binary_lifting.md"
+  },
+  {
+    "concept_id": "dsa.str.tries",
+    "source": "authored/dsa.str.tries.md"
+  },
+  {
+    "concept_id": "dsa.str.kmp_prefix",
+    "source": "authored/dsa.str.kmp_prefix.md"
+  },
+  {
+    "concept_id": "dsa.str.z_algorithm",
+    "source": "authored/dsa.str.z_algorithm.md"
+  },
+  {
+    "concept_id": "dsa.str.rabin_karp",
+    "source": "authored/dsa.str.rabin_karp.md"
+  },
+  {
+    "concept_id": "dsa.str.boyer_moore",
+    "source": "authored/dsa.str.boyer_moore.md"
+  },
+  {
+    "concept_id": "dsa.str.aho_corasick",
+    "source": "authored/dsa.str.aho_corasick.md"
+  },
+  {
+    "concept_id": "dsa.str.manacher",
+    "source": "authored/dsa.str.manacher.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_array",
+    "source": "authored/dsa.str.suffix_array.md"
+  },
+  {
+    "concept_id": "dsa.str.sa_is",
+    "source": "authored/dsa.str.sa_is.md"
+  },
+  {
+    "concept_id": "dsa.str.lcp_kasai",
+    "source": "authored/dsa.str.lcp_kasai.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_trees",
+    "source": "authored/dsa.str.suffix_trees.md"
+  },
+  {
+    "concept_id": "dsa.str.suffix_automaton",
+    "source": "authored/dsa.str.suffix_automaton.md"
+  },
+  {
+    "concept_id": "dsa.str.bwt",
+    "source": "authored/dsa.str.bwt.md"
+  },
+  {
+    "concept_id": "dsa.str.fm_index",
+    "source": "authored/dsa.str.fm_index.md"
+  },
+  {
+    "concept_id": "dsa.str.edit_distance_dp",
+    "source": "authored/dsa.str.edit_distance_dp.md"
+  },
+  {
+    "concept_id": "dsa.str.lyndon_duval",
+    "source": "authored/dsa.str.lyndon_duval.md"
+  },
+  {
+    "concept_id": "dsa.str.bitap_approx",
+    "source": "authored/dsa.str.bitap_approx.md"
+  },
+  {
+    "concept_id": "dsa.gf.bellman_ford",
+    "source": "authored/dsa.gf.bellman_ford.md"
+  },
+  {
+    "concept_id": "dsa.gf.floyd_warshall",
+    "source": "authored/dsa.gf.floyd_warshall.md"
+  },
+  {
+    "concept_id": "dsa.gf.johnson_apsp",
+    "source": "authored/dsa.gf.johnson_apsp.md"
+  },
+  {
+    "concept_id": "dsa.gf.topo_dag_dp",
+    "source": "authored/dsa.gf.topo_dag_dp.md"
+  },
+  {
+    "concept_id": "dsa.gf.tarjan_scc",
+    "source": "authored/dsa.gf.tarjan_scc.md"
+  },
+  {
+    "concept_id": "dsa.gf.bridges_articulation",
+    "source": "authored/dsa.gf.bridges_articulation.md"
+  },
+  {
+    "concept_id": "dsa.gf.two_sat",
+    "source": "authored/dsa.gf.two_sat.md"
+  },
+  {
+    "concept_id": "dsa.gf.mst_boruvka",
+    "source": "authored/dsa.gf.mst_boruvka.md"
+  },
+  {
+    "concept_id": "dsa.gf.ford_fulkerson",
+    "source": "authored/dsa.gf.ford_fulkerson.md"
+  },
+  {
+    "concept_id": "dsa.gf.edmonds_karp",
+    "source": "authored/dsa.gf.edmonds_karp.md"
+  },
+  {
+    "concept_id": "dsa.gf.dinic_flow",
+    "source": "authored/dsa.gf.dinic_flow.md"
+  },
+  {
+    "concept_id": "dsa.gf.push_relabel",
+    "source": "authored/dsa.gf.push_relabel.md"
+  },
+  {
+    "concept_id": "dsa.gf.min_cost_max_flow",
+    "source": "authored/dsa.gf.min_cost_max_flow.md"
+  },
+  {
+    "concept_id": "dsa.gf.hopcroft_karp",
+    "source": "authored/dsa.gf.hopcroft_karp.md"
+  },
+  {
+    "concept_id": "dsa.gf.hungarian_matching",
+    "source": "authored/dsa.gf.hungarian_matching.md"
+  },
+  {
+    "concept_id": "dsa.gf.blossom_edmonds",
+    "source": "authored/dsa.gf.blossom_edmonds.md"
+  },
+  {
+    "concept_id": "dsa.gf.eulerian_hierholzer",
+    "source": "authored/dsa.gf.eulerian_hierholzer.md"
+  },
+  {
+    "concept_id": "dsa.gf.spfa_dial",
+    "source": "authored/dsa.gf.spfa_dial.md"
+  },
+  {
+    "concept_id": "dsa.ga.orientation_predicates",
+    "source": "authored/dsa.ga.orientation_predicates.md"
+  },
+  {
+    "concept_id": "dsa.ga.convex_hull",
+    "source": "authored/dsa.ga.convex_hull.md"
+  },
+  {
+    "concept_id": "dsa.ga.rotating_calipers",
+    "source": "authored/dsa.ga.rotating_calipers.md"
+  },
+  {
+    "concept_id": "dsa.ga.sweep_line",
+    "source": "authored/dsa.ga.sweep_line.md"
+  },
+  {
+    "concept_id": "dsa.ga.closest_pair",
+    "source": "authored/dsa.ga.closest_pair.md"
+  },
+  {
+    "concept_id": "dsa.ga.point_in_polygon",
+    "source": "authored/dsa.ga.point_in_polygon.md"
+  },
+  {
+    "concept_id": "dsa.ga.half_plane_inter",
+    "source": "authored/dsa.ga.half_plane_inter.md"
+  },
+  {
+    "concept_id": "dsa.ga.voronoi_delaunay",
+    "source": "authored/dsa.ga.voronoi_delaunay.md"
+  },
+  {
+    "concept_id": "dsa.ga.fft_poly_mult",
+    "source": "authored/dsa.ga.fft_poly_mult.md"
+  },
+  {
+    "concept_id": "dsa.ga.randomized_algs",
+    "source": "authored/dsa.ga.randomized_algs.md"
+  },
+  {
+    "concept_id": "dsa.ga.karger_min_cut",
+    "source": "authored/dsa.ga.karger_min_cut.md"
+  },
+  {
+    "concept_id": "dsa.ga.approx_vertex_cover",
+    "source": "authored/dsa.ga.approx_vertex_cover.md"
+  },
+  {
+    "concept_id": "dsa.ga.greedy_set_cover",
+    "source": "authored/dsa.ga.greedy_set_cover.md"
+  },
+  {
+    "concept_id": "dsa.ga.online_competitive",
+    "source": "authored/dsa.ga.online_competitive.md"
+  },
+  {
+    "concept_id": "dsa.ga.streaming_reservoir",
+    "source": "authored/dsa.ga.streaming_reservoir.md"
+  },
+  {
+    "concept_id": "dsa.ga.cache_oblivious",
+    "source": "authored/dsa.ga.cache_oblivious.md"
+  },
+  {
+    "concept_id": "dsa.ga.parallel_work_span",
+    "source": "authored/dsa.ga.parallel_work_span.md"
+  },
+  {
+    "concept_id": "dsa.ga.bitmask_meet_middle",
+    "source": "authored/dsa.ga.bitmask_meet_middle.md"
   }
 ]

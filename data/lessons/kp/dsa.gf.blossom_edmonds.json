@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Edmonds' blossom algorithm for general matching: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Edmonds' blossom algorithm for general matching",
+      "Identify the variables, constraints and hypotheses in Edmonds' blossom algorithm for general matching",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Edmonds' blossom algorithm for general matching: core result",
+    "subgoals": [
+      "Explain the central statement for Edmonds' blossom algorithm for general matching in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Edmonds' blossom algorithm for general matching: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Edmonds' blossom algorithm for general matching",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

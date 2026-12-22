@@ -784,17 +784,23 @@
     {
       "code": "68",
       "label": "Computer science",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "data_structures_algorithms",
         "discrete_math",
         "machine_learning"
       ],
       "existing_subdomains": [
+        "data_structures_algorithms.data_structures",
         "data_structures_algorithms.foundations",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
         "data_structures_algorithms.graphs",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
         "data_structures_algorithms.search",
         "data_structures_algorithms.sorting",
+        "data_structures_algorithms.strings",
         "data_structures_algorithms.trees",
         "discrete_math.algorithms",
         "discrete_math.automata",
@@ -814,12 +820,8 @@
         "machine_learning.trees",
         "machine_learning.unsupervised"
       ],
-      "planned_waves": [
-        29
-      ],
-      "planned_domains": [
-        "data_structures_algorithms"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1338,26 +1340,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 29,
-      "domain": "data_structures_algorithms",
-      "course": "dsa1+dsa2",
-      "concepts": 105,
-      "subdomains": [
-        "data_structures_algorithms.data_structures",
-        "data_structures_algorithms.hashing_probabilistic",
-        "data_structures_algorithms.range_spatial",
-        "data_structures_algorithms.strings",
-        "data_structures_algorithms.graph_flow",
-        "data_structures_algorithms.geometry_advanced"
-      ],
-      "msc": [
-        "68"
-      ],
-      "physics_areas": [],
-      "kind": "expand_existing",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 30,
       "domain": "mathematical_physics",
       "course": "mathphys",
@@ -1730,6 +1712,26 @@
       ],
       "physics_areas": [],
       "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 29,
+      "domain": "data_structures_algorithms",
+      "course": "dsa1+dsa2",
+      "concepts": 105,
+      "subdomains": [
+        "data_structures_algorithms.data_structures",
+        "data_structures_algorithms.geometry_advanced",
+        "data_structures_algorithms.graph_flow",
+        "data_structures_algorithms.hashing_probabilistic",
+        "data_structures_algorithms.range_spatial",
+        "data_structures_algorithms.strings"
+      ],
+      "msc": [
+        "68"
+      ],
+      "physics_areas": [],
+      "kind": "expand_existing",
       "pilot_concepts": 10
     }
   ]

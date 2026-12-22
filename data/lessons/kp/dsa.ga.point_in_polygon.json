@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Polygon area, point-in-polygon and ear clipping: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Polygon area, point-in-polygon and ear clipping",
+      "Identify the variables, constraints and hypotheses in Polygon area, point-in-polygon and ear clipping",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Polygon area, point-in-polygon and ear clipping: core result",
+    "subgoals": [
+      "Explain the central statement for Polygon area, point-in-polygon and ear clipping in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Polygon area, point-in-polygon and ear clipping: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Polygon area, point-in-polygon and ear clipping",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

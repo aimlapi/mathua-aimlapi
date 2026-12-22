@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Order-statistic augmented search trees: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Order-statistic augmented search trees",
+      "Identify the variables, constraints and hypotheses in Order-statistic augmented search trees",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Order-statistic augmented search trees: core result",
+    "subgoals": [
+      "Explain the central statement for Order-statistic augmented search trees in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Order-statistic augmented search trees: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Order-statistic augmented search trees",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

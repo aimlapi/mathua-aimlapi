@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Approximation ratios: vertex cover and metric TSP: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Approximation ratios: vertex cover and metric TSP",
+      "Identify the variables, constraints and hypotheses in Approximation ratios: vertex cover and metric TSP",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Approximation ratios: vertex cover and metric TSP: core result",
+    "subgoals": [
+      "Explain the central statement for Approximation ratios: vertex cover and metric TSP in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Approximation ratios: vertex cover and metric TSP: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Approximation ratios: vertex cover and metric TSP",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

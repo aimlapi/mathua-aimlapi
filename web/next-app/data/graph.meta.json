@@ -1,7 +1,7 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3880,
-  "connectionCount": 5540,
+  "conceptCount": 3985,
+  "connectionCount": 5685,
   "domainCount": 42,
   "domainCounts": {
     "abstract_algebra": 120,
@@ -16,7 +16,7 @@
     "classical_mechanics": 50,
     "complex_numbers": 121,
     "continuum_fluid_mechanics": 50,
-    "data_structures_algorithms": 15,
+    "data_structures_algorithms": 120,
     "differential_equations": 120,
     "differential_geometry": 50,
     "discrete_math": 120,

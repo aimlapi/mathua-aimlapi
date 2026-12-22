@@ -18269,6 +18269,1871 @@
     "subdomain": "data_structures_algorithms.graphs"
   },
   {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.amortized_aggregate",
+    "key_prerequisites": [
+      "dsa.foundations.cost",
+      "dsa.arrays.invariant"
+    ],
+    "label": "Amortized analysis: aggregate and accounting methods",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.foundations.cost",
+      "dsa.arrays.invariant"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.potential_method",
+    "key_prerequisites": [
+      "dsa.ds.amortized_aggregate"
+    ],
+    "label": "Potential method for amortized bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.amortized_aggregate"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.dynamic_arrays",
+    "key_prerequisites": [
+      "dsa.ds.potential_method"
+    ],
+    "label": "Dynamic arrays and geometric table doubling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.potential_method"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.deque_circular",
+    "key_prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "label": "Circular buffers, deques and monotonic queues",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.skip_lists",
+    "key_prerequisites": [
+      "dsa.search.binary",
+      "prob.dist.binomial"
+    ],
+    "label": "Skip lists and randomized level towers",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.search.binary",
+      "prob.dist.binomial"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.treaps",
+    "key_prerequisites": [
+      "dsa.trees.bst",
+      "dsa.sorting.heap"
+    ],
+    "label": "Randomized treaps and split-merge operations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.bst",
+      "dsa.sorting.heap"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.avl_rotations",
+    "key_prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "label": "AVL tree height balance and rotations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.red_black_trees",
+    "key_prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "label": "Red-black trees and black-height invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.order_statistic_trees",
+    "key_prerequisites": [
+      "dsa.ds.red_black_trees"
+    ],
+    "label": "Order-statistic augmented search trees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.red_black_trees"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.interval_trees",
+    "key_prerequisites": [
+      "dsa.ds.order_statistic_trees"
+    ],
+    "label": "Interval trees and overlap queries",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.order_statistic_trees"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.b_trees",
+    "key_prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "label": "B-trees and external-memory branching",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.balanced"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.b_plus_trees",
+    "key_prerequisites": [
+      "dsa.ds.b_trees"
+    ],
+    "label": "B+ trees and sequential leaf range scans",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.b_trees"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.splay_trees",
+    "key_prerequisites": [
+      "dsa.ds.potential_method",
+      "dsa.trees.bst"
+    ],
+    "label": "Splay trees and self-adjusting access",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.potential_method",
+      "dsa.trees.bst"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.d_ary_heaps",
+    "key_prerequisites": [
+      "dsa.sorting.heap"
+    ],
+    "label": "d-ary heaps and meldable leftist heaps",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.sorting.heap"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.binomial_heaps",
+    "key_prerequisites": [
+      "dsa.sorting.heap"
+    ],
+    "label": "Binomial trees and binomial heaps",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.sorting.heap"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.fibonacci_heaps",
+    "key_prerequisites": [
+      "dsa.ds.binomial_heaps",
+      "dsa.ds.potential_method"
+    ],
+    "label": "Fibonacci heaps and O(1) amortized decrease-key",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.binomial_heaps",
+      "dsa.ds.potential_method"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.pairing_heaps",
+    "key_prerequisites": [
+      "dsa.ds.binomial_heaps"
+    ],
+    "label": "Pairing heaps and multi-pass merging",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.binomial_heaps"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.dsu_ackermann",
+    "key_prerequisites": [
+      "dsa.sets.unionfind",
+      "dsa.ds.potential_method"
+    ],
+    "label": "Inverse Ackermann analysis of disjoint-set union",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.sets.unionfind",
+      "dsa.ds.potential_method"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.dsu_rollback",
+    "key_prerequisites": [
+      "dsa.ds.dsu_ackermann"
+    ],
+    "label": "Rollback union-find and dynamic connectivity offline",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.dsu_ackermann"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ds.link_cut_trees",
+    "key_prerequisites": [
+      "dsa.ds.splay_trees"
+    ],
+    "label": "Heavy-light decomposition and link-cut trees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.splay_trees"
+    ],
+    "subdomain": "data_structures_algorithms.data_structures"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.universal_hashing",
+    "key_prerequisites": [
+      "dsa.hashing",
+      "prob.expect.total"
+    ],
+    "label": "Universal hash families and collision bounds",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hashing",
+      "prob.expect.total"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.k_independent",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "k-wise independent hash functions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.perfect_hashing",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Two-level FKS static perfect hashing",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.open_addressing",
+    "key_prerequisites": [
+      "dsa.hashing"
+    ],
+    "label": "Linear, quadratic and double-hashing probes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.robin_hood",
+    "key_prerequisites": [
+      "dsa.hp.open_addressing"
+    ],
+    "label": "Robin Hood hashing and probe-distance variance",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.open_addressing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.cuckoo_hashing",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Cuckoo hashing and O(1) worst-case lookup",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.consistent_hashing",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Consistent hashing on a hash ring",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.bloom_filters",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Bloom filters and false-positive tradeoffs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.counting_cuckoo_filter",
+    "key_prerequisites": [
+      "dsa.hp.bloom_filters",
+      "dsa.hp.cuckoo_hashing"
+    ],
+    "label": "Counting Bloom and cuckoo membership filters",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.bloom_filters",
+      "dsa.hp.cuckoo_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.count_min_sketch",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Count-Min sketch for heavy hitters",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.count_sketch",
+    "key_prerequisites": [
+      "dsa.hp.count_min_sketch"
+    ],
+    "label": "Count Sketch and median-of-signed estimates",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.count_min_sketch"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.flajolet_martin",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Distinct counting and trailing-zero estimators",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.hyperloglog",
+    "key_prerequisites": [
+      "dsa.hp.flajolet_martin"
+    ],
+    "label": "HyperLogLog stochastic averaging",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.flajolet_martin"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.minhash",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "MinHash sketches and Jaccard similarity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.hp.lsh",
+    "key_prerequisites": [
+      "dsa.hp.minhash"
+    ],
+    "label": "Locality-sensitive hashing for nearest neighbors",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.minhash"
+    ],
+    "subdomain": "data_structures_algorithms.hashing_probabilistic"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.prefix_sums",
+    "key_prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "label": "One- and two-dimensional prefix sums and difference arrays",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.fenwick_bit",
+    "key_prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "label": "Fenwick trees (binary indexed trees)",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.fenwick_2d",
+    "key_prerequisites": [
+      "dsa.rs.fenwick_bit"
+    ],
+    "label": "Range-update Fenwick trees and 2D BITs",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.fenwick_bit"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.segment_tree",
+    "key_prerequisites": [
+      "dsa.rs.prefix_sums",
+      "dsa.trees.bst"
+    ],
+    "label": "Segment trees for associative range queries",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.prefix_sums",
+      "dsa.trees.bst"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.lazy_propagation",
+    "key_prerequisites": [
+      "dsa.rs.segment_tree"
+    ],
+    "label": "Segment trees with lazy range propagation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.segment_tree"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.segment_beats",
+    "key_prerequisites": [
+      "dsa.rs.lazy_propagation"
+    ],
+    "label": "Dynamic and implicit sparse segment trees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.lazy_propagation"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.sparse_table",
+    "key_prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "label": "Sparse tables and O(1) idempotent RMQ",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.cartesian_rmq",
+    "key_prerequisites": [
+      "dsa.rs.sparse_table",
+      "dsa.trees.bst"
+    ],
+    "label": "Cartesian trees and linear-space LCA-RMQ reduction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.sparse_table",
+      "dsa.trees.bst"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.sqrt_decomp",
+    "key_prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "label": "Square-root decomposition and Mo's offline algorithm",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.prefix_sums"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.persistent_segtree",
+    "key_prerequisites": [
+      "dsa.rs.segment_tree"
+    ],
+    "label": "Path copying and persistent segment trees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.segment_tree"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.wavelet_trees",
+    "key_prerequisites": [
+      "dsa.rs.persistent_segtree"
+    ],
+    "label": "Wavelet trees for rank, quantile and range counting",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.persistent_segtree"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.kd_trees",
+    "key_prerequisites": [
+      "dsa.trees.bst"
+    ],
+    "label": "k-d trees for multidimensional point search",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.bst"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.quadtrees_octrees",
+    "key_prerequisites": [
+      "dsa.rs.kd_trees"
+    ],
+    "label": "Quadtrees and octrees for spatial subdivision",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.kd_trees"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.range_trees",
+    "key_prerequisites": [
+      "dsa.rs.kd_trees"
+    ],
+    "label": "Orthogonal range trees and fractional cascading",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.kd_trees"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.r_trees",
+    "key_prerequisites": [
+      "dsa.ds.b_trees",
+      "dsa.rs.kd_trees"
+    ],
+    "label": "R-trees and bounding-box spatial indexes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.b_trees",
+      "dsa.rs.kd_trees"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.euler_tour_trees",
+    "key_prerequisites": [
+      "dsa.rs.fenwick_bit",
+      "dsa.graphs.traversal"
+    ],
+    "label": "Euler tour flattening and subtree range queries",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.fenwick_bit",
+      "dsa.graphs.traversal"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.rs.binary_lifting",
+    "key_prerequisites": [
+      "dsa.rs.sparse_table",
+      "dsa.graphs.traversal"
+    ],
+    "label": "Binary lifting and O(log n) lowest common ancestor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.rs.sparse_table",
+      "dsa.graphs.traversal"
+    ],
+    "subdomain": "data_structures_algorithms.range_spatial"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.tries",
+    "key_prerequisites": [
+      "dsa.trees.bst"
+    ],
+    "label": "Prefix tries and compressed radix trees",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.trees.bst"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.kmp_prefix",
+    "key_prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "label": "Prefix function and Knuth-Morris-Pratt matching",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.arrays.invariant"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.z_algorithm",
+    "key_prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "label": "Z-array and linear-time pattern search",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.rabin_karp",
+    "key_prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "label": "Polynomial rolling hashes and Rabin-Karp matching",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.universal_hashing"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.boyer_moore",
+    "key_prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "label": "Boyer-Moore bad-character and good-suffix shifts",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.aho_corasick",
+    "key_prerequisites": [
+      "dsa.str.tries",
+      "dsa.str.kmp_prefix"
+    ],
+    "label": "Aho-Corasick multi-pattern automaton",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.tries",
+      "dsa.str.kmp_prefix"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.manacher",
+    "key_prerequisites": [
+      "dsa.str.z_algorithm"
+    ],
+    "label": "Manacher's linear-time palindromic substrings",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.z_algorithm"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.suffix_array",
+    "key_prerequisites": [
+      "dsa.sorting.merge"
+    ],
+    "label": "Suffix arrays and prefix-doubling construction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.sorting.merge"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.sa_is",
+    "key_prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "label": "Induced sorting and linear-time suffix arrays",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.lcp_kasai",
+    "key_prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "label": "LCP arrays and Kasai's linear-time algorithm",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.suffix_trees",
+    "key_prerequisites": [
+      "dsa.str.tries",
+      "dsa.str.lcp_kasai"
+    ],
+    "label": "Suffix trees and Ukkonen's online construction",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.tries",
+      "dsa.str.lcp_kasai"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.suffix_automaton",
+    "key_prerequisites": [
+      "dsa.str.suffix_trees",
+      "discrete.automata.fsm"
+    ],
+    "label": "Suffix automaton and endpos equivalence classes",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.suffix_trees",
+      "discrete.automata.fsm"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.bwt",
+    "key_prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "label": "Burrows-Wheeler transform and LF-mapping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.suffix_array"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.fm_index",
+    "key_prerequisites": [
+      "dsa.str.bwt",
+      "dsa.rs.wavelet_trees"
+    ],
+    "label": "FM-index and backward compressed string search",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.bwt",
+      "dsa.rs.wavelet_trees"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.edit_distance_dp",
+    "key_prerequisites": [
+      "discrete.algorithms.dynamic_programming"
+    ],
+    "label": "Levenshtein edit distance and Hirschberg linear space",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.algorithms.dynamic_programming"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.lyndon_duval",
+    "key_prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "label": "Lyndon words and Duval's factorization",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.kmp_prefix"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.str.bitap_approx",
+    "key_prerequisites": [
+      "dsa.str.edit_distance_dp"
+    ],
+    "label": "Bit-parallel string matching and k-mismatch search",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.str.edit_distance_dp"
+    ],
+    "subdomain": "data_structures_algorithms.strings"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.bellman_ford",
+    "key_prerequisites": [
+      "dsa.graphs.shortest",
+      "graph.bellman_ford"
+    ],
+    "label": "Bellman-Ford and negative-cycle detection",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.shortest",
+      "graph.bellman_ford"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.floyd_warshall",
+    "key_prerequisites": [
+      "dsa.gf.bellman_ford"
+    ],
+    "label": "Floyd-Warshall all-pairs shortest paths",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.bellman_ford"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.johnson_apsp",
+    "key_prerequisites": [
+      "dsa.gf.bellman_ford",
+      "dsa.graphs.shortest"
+    ],
+    "label": "Johnson's reweighting for sparse all-pairs shortest paths",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.bellman_ford",
+      "dsa.graphs.shortest"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.topo_dag_dp",
+    "key_prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.topological_sort"
+    ],
+    "label": "Topological sorting and DAG dynamic programming",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.topological_sort"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.tarjan_scc",
+    "key_prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.strong_connectivity"
+    ],
+    "label": "Tarjan and Kosaraju strongly connected components",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.strong_connectivity"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.bridges_articulation",
+    "key_prerequisites": [
+      "dsa.gf.tarjan_scc",
+      "graph.bridge"
+    ],
+    "label": "Bridges, articulation points and biconnected components",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.tarjan_scc",
+      "graph.bridge"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.two_sat",
+    "key_prerequisites": [
+      "dsa.gf.tarjan_scc",
+      "discrete.complexity.sat"
+    ],
+    "label": "Implication graphs and linear-time 2-SAT",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.tarjan_scc",
+      "discrete.complexity.sat"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.mst_boruvka",
+    "key_prerequisites": [
+      "dsa.graphs.mst"
+    ],
+    "label": "Cut property, Boruvka MST and cycle elimination",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.mst"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.ford_fulkerson",
+    "key_prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.max_flow"
+    ],
+    "label": "Residual networks and Ford-Fulkerson max flow",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.traversal",
+      "graph.max_flow"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.edmonds_karp",
+    "key_prerequisites": [
+      "dsa.gf.ford_fulkerson"
+    ],
+    "label": "Edmonds-Karp shortest augmenting paths",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.ford_fulkerson"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.dinic_flow",
+    "key_prerequisites": [
+      "dsa.gf.edmonds_karp"
+    ],
+    "label": "Level graphs and Dinic's blocking-flow algorithm",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.edmonds_karp"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.push_relabel",
+    "key_prerequisites": [
+      "dsa.gf.dinic_flow"
+    ],
+    "label": "Push-relabel preflow max-flow algorithms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.dinic_flow"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.min_cost_max_flow",
+    "key_prerequisites": [
+      "dsa.gf.dinic_flow",
+      "dsa.gf.johnson_apsp"
+    ],
+    "label": "Successive shortest paths for min-cost max-flow",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.dinic_flow",
+      "dsa.gf.johnson_apsp"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.hopcroft_karp",
+    "key_prerequisites": [
+      "dsa.gf.dinic_flow",
+      "graph.matching"
+    ],
+    "label": "Hopcroft-Karp bipartite matching in O(E sqrt(V))",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.dinic_flow",
+      "graph.matching"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.hungarian_matching",
+    "key_prerequisites": [
+      "dsa.gf.hopcroft_karp",
+      "graph.assignment"
+    ],
+    "label": "Hungarian algorithm for weighted bipartite assignment",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.hopcroft_karp",
+      "graph.assignment"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.blossom_edmonds",
+    "key_prerequisites": [
+      "dsa.gf.hopcroft_karp"
+    ],
+    "label": "Edmonds' blossom algorithm for general matching",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.gf.hopcroft_karp"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.eulerian_hierholzer",
+    "key_prerequisites": [
+      "dsa.graphs.traversal",
+      "discrete.graphs.eulerian"
+    ],
+    "label": "Hierholzer's algorithm for Eulerian tours",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.traversal",
+      "discrete.graphs.eulerian"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.gf.spfa_dial",
+    "key_prerequisites": [
+      "dsa.graphs.shortest",
+      "dsa.ds.deque_circular"
+    ],
+    "label": "0-1 BFS, Dial's buckets and A* heuristic search",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.graphs.shortest",
+      "dsa.ds.deque_circular"
+    ],
+    "subdomain": "data_structures_algorithms.graph_flow"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.orientation_predicates",
+    "key_prerequisites": [
+      "linalg.det.2x2",
+      "dsa.foundations.cost"
+    ],
+    "label": "Cross-product orientation and segment intersection",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "linalg.det.2x2",
+      "dsa.foundations.cost"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.convex_hull",
+    "key_prerequisites": [
+      "dsa.ga.orientation_predicates",
+      "dsa.sorting.merge"
+    ],
+    "label": "Convex hull: Graham scan and Andrew's monotone chain",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.orientation_predicates",
+      "dsa.sorting.merge"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.rotating_calipers",
+    "key_prerequisites": [
+      "dsa.ga.convex_hull"
+    ],
+    "label": "Rotating calipers: diameter and minimum bounding box",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.convex_hull"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.sweep_line",
+    "key_prerequisites": [
+      "dsa.ga.orientation_predicates",
+      "dsa.ds.red_black_trees"
+    ],
+    "label": "Bentley-Ottmann sweep-line segment intersections",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.orientation_predicates",
+      "dsa.ds.red_black_trees"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.closest_pair",
+    "key_prerequisites": [
+      "dsa.foundations.recurrences",
+      "dsa.ga.orientation_predicates"
+    ],
+    "label": "Divide-and-conquer closest pair of points",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.foundations.recurrences",
+      "dsa.ga.orientation_predicates"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.point_in_polygon",
+    "key_prerequisites": [
+      "dsa.ga.orientation_predicates"
+    ],
+    "label": "Polygon area, point-in-polygon and ear clipping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.orientation_predicates"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.half_plane_inter",
+    "key_prerequisites": [
+      "dsa.ga.convex_hull"
+    ],
+    "label": "Half-plane intersection and linear programming in 2D",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.convex_hull"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.voronoi_delaunay",
+    "key_prerequisites": [
+      "dsa.ga.convex_hull",
+      "dsa.ga.sweep_line"
+    ],
+    "label": "Voronoi diagrams, Delaunay triangulations and duality",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.convex_hull",
+      "dsa.ga.sweep_line"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.fft_poly_mult",
+    "key_prerequisites": [
+      "sigctrl.tr.fft",
+      "dsa.foundations.recurrences"
+    ],
+    "label": "FFT polynomial multiplication and NTT",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "sigctrl.tr.fft",
+      "dsa.foundations.recurrences"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.randomized_algs",
+    "key_prerequisites": [
+      "dsa.sorting.quick",
+      "prob.expect.total"
+    ],
+    "label": "Las Vegas and Monte Carlo randomized algorithms",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.sorting.quick",
+      "prob.expect.total"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.karger_min_cut",
+    "key_prerequisites": [
+      "dsa.ga.randomized_algs",
+      "dsa.sets.unionfind"
+    ],
+    "label": "Karger's randomized contraction for global min-cut",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.randomized_algs",
+      "dsa.sets.unionfind"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.approx_vertex_cover",
+    "key_prerequisites": [
+      "discrete.complexity.np_complete",
+      "dsa.graphs.mst"
+    ],
+    "label": "Approximation ratios: vertex cover and metric TSP",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.complexity.np_complete",
+      "dsa.graphs.mst"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.greedy_set_cover",
+    "key_prerequisites": [
+      "dsa.ga.approx_vertex_cover",
+      "optim.knapsack"
+    ],
+    "label": "Set cover harmonic approximation and PTAS knapsack",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ga.approx_vertex_cover",
+      "optim.knapsack"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.online_competitive",
+    "key_prerequisites": [
+      "dsa.foundations.cost"
+    ],
+    "label": "Online algorithms and competitive analysis",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.foundations.cost"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.streaming_reservoir",
+    "key_prerequisites": [
+      "dsa.hp.count_min_sketch"
+    ],
+    "label": "Streaming algorithms: reservoir and Misra-Gries",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.hp.count_min_sketch"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.cache_oblivious",
+    "key_prerequisites": [
+      "dsa.ds.b_trees"
+    ],
+    "label": "External-memory I/O model and cache-oblivious layout",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.ds.b_trees"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.parallel_work_span",
+    "key_prerequisites": [
+      "dsa.foundations.recurrences"
+    ],
+    "label": "Parallel work-span model and Brent's theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "dsa.foundations.recurrences"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
+    "domain": "data_structures_algorithms",
+    "grading_type": "numeric",
+    "id": "dsa.ga.bitmask_meet_middle",
+    "key_prerequisites": [
+      "discrete.algorithms.dynamic_programming",
+      "discrete.sets.powerset"
+    ],
+    "label": "Meet-in-the-middle and bitmask dynamic programming",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "discrete.algorithms.dynamic_programming",
+      "discrete.sets.powerset"
+    ],
+    "subdomain": "data_structures_algorithms.geometry_advanced"
+  },
+  {
     "domain": "differential_equations",
     "grading_type": "numeric",
     "id": "ode.basics.concept",

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Cut property, Boruvka MST and cycle elimination: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Cut property, Boruvka MST and cycle elimination",
+      "Identify the variables, constraints and hypotheses in Cut property, Boruvka MST and cycle elimination",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Cut property, Boruvka MST and cycle elimination: core result",
+    "subgoals": [
+      "Explain the central statement for Cut property, Boruvka MST and cycle elimination in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Cut property, Boruvka MST and cycle elimination: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Cut property, Boruvka MST and cycle elimination",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
