@@ -3400,5 +3400,36 @@
       "act.cr.lundberg_ruin",
       "act.cr.coherent_risk"
     ]
+  },
+  {
+    "id": "mathbio",
+    "name": "Mathematical Biology and Epidemiology",
+    "grade": "university",
+    "description": "Single-species and structured population dynamics, interacting ecological systems, compartmental epidemiology, biochemical kinetics and excitable neurons, spatial reaction-diffusion and evolutionary dynamics.",
+    "targets": [
+      "bio.pop.allee_effect",
+      "bio.pop.spruce_budworm",
+      "bio.pop.logistic_chaos",
+      "bio.pop.cobweb_stability",
+      "bio.int.rosenzweig_macarthur",
+      "bio.int.mutualism",
+      "bio.int.chemostat",
+      "bio.int.habitat_destruction",
+      "bio.int.may_complexity",
+      "bio.epi.final_size",
+      "bio.epi.herd_immunity",
+      "bio.epi.sis_endemic",
+      "bio.epi.vital_dynamics",
+      "bio.epi.vector_borne",
+      "bio.epi.stochastic_outbreaks",
+      "bio.bn.enzyme_inhibition",
+      "bio.bn.repressilator",
+      "bio.bn.integrate_fire",
+      "bio.se.chemotaxis",
+      "bio.se.turing_instability",
+      "bio.se.mutation_selection",
+      "bio.se.coalescent",
+      "bio.se.ess"
+    ]
   }
 ]

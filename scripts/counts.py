@@ -64,6 +64,7 @@ DOMAIN_LABELS = [
     ("continuum_fluid_mechanics", "Continuum Mechanics & Fluid Dynamics"),
     ("financial_math", "Financial Mathematics"),
     ("actuarial_math", "Actuarial Mathematics"),
+    ("math_biology", "Mathematical Biology"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

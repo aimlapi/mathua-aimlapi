@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "math_biology": "mathbiology",
     "actuarial_math": "actuarialmath",
     "financial_math": "financialmath",
     "continuum_fluid_mechanics": "continuumfluids",

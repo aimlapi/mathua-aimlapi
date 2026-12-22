@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Rosenzweig-MacArthur limit cycles and enrichment paradox",
+      "Identify the variables, constraints and hypotheses in Rosenzweig-MacArthur limit cycles and enrichment paradox",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: core result",
+    "subgoals": [
+      "Explain the central statement for Rosenzweig-MacArthur limit cycles and enrichment paradox in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Rosenzweig-MacArthur limit cycles and enrichment paradox: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Rosenzweig-MacArthur limit cycles and enrichment paradox",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

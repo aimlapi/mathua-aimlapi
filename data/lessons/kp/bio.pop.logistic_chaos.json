@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Period doubling and chaos in the discrete logistic map: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Period doubling and chaos in the discrete logistic map",
+      "Identify the variables, constraints and hypotheses in Period doubling and chaos in the discrete logistic map",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Period doubling and chaos in the discrete logistic map: core result",
+    "subgoals": [
+      "Explain the central statement for Period doubling and chaos in the discrete logistic map in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Period doubling and chaos in the discrete logistic map: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Period doubling and chaos in the discrete logistic map",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -352,6 +352,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "math_biology",
+      "generator": "mathbiology",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 121,
       "domain": "number_theory",
       "generator": "numtheory",
@@ -509,52 +522,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3730,
-    "domains": 39,
-    "knowledge_points": 11190,
-    "lessons_mapped": 3730
+    "concepts": 3780,
+    "domains": 40,
+    "knowledge_points": 11340,
+    "lessons_mapped": 3780
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 3118
+      "not_applicable": 3168
     },
     "definition": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "derivations": {
-      "adequate": 2758,
+      "adequate": 2808,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "misconceptions": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "notation": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "practice": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "prerequisites": {
-      "adequate": 3730
+      "adequate": 3780
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 3118
+      "not_applicable": 3168
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 3118
+      "not_applicable": 3168
     },
     "worked_examples": {
-      "adequate": 3730
+      "adequate": 3780
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -570,7 +583,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3730
+    "strong": 3780
   },
   "weak_examples": []
 }

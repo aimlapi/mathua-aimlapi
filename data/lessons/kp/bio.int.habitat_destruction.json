@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Habitat loss and extinction debt in metapopulations: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Habitat loss and extinction debt in metapopulations",
+      "Identify the variables, constraints and hypotheses in Habitat loss and extinction debt in metapopulations",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Habitat loss and extinction debt in metapopulations: core result",
+    "subgoals": [
+      "Explain the central statement for Habitat loss and extinction debt in metapopulations in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Habitat loss and extinction debt in metapopulations: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Habitat loss and extinction debt in metapopulations",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

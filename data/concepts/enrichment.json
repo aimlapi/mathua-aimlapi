@@ -26106,5 +26106,332 @@
     "encompasses": [
       "act.cr.tvar_es"
     ]
+  },
+  {
+    "id": "bio.pop.malthusian",
+    "encompasses": [
+      "ode.first_order.separable"
+    ]
+  },
+  {
+    "id": "bio.pop.logistic",
+    "encompasses": [
+      "bio.pop.malthusian",
+      "ode.first_order.logistic"
+    ]
+  },
+  {
+    "id": "bio.pop.allee_effect",
+    "encompasses": [
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.pop.harvesting_bifurc",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.nonlinear.bifurcation"
+    ]
+  },
+  {
+    "id": "bio.pop.spruce_budworm",
+    "encompasses": [
+      "bio.pop.harvesting_bifurc"
+    ]
+  },
+  {
+    "id": "bio.pop.discrete_maps",
+    "encompasses": [
+      "bio.pop.logistic",
+      "discrete.sequences.recurrence"
+    ]
+  },
+  {
+    "id": "bio.pop.logistic_chaos",
+    "encompasses": [
+      "bio.pop.discrete_maps"
+    ]
+  },
+  {
+    "id": "bio.pop.cobweb_stability",
+    "encompasses": [
+      "bio.pop.discrete_maps"
+    ]
+  },
+  {
+    "id": "bio.pop.leslie_matrices",
+    "encompasses": [
+      "linalg.eigen.concept",
+      "bio.pop.malthusian"
+    ]
+  },
+  {
+    "id": "bio.pop.perron_frobenius_bio",
+    "encompasses": [
+      "bio.pop.leslie_matrices"
+    ]
+  },
+  {
+    "id": "bio.int.lv_predator_prey",
+    "encompasses": [
+      "bio.pop.malthusian",
+      "ode.systems.predator_prey"
+    ]
+  },
+  {
+    "id": "bio.int.lv_competition",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.dynamical.nullcline"
+    ]
+  },
+  {
+    "id": "bio.int.holling_responses",
+    "encompasses": [
+      "bio.int.lv_predator_prey"
+    ]
+  },
+  {
+    "id": "bio.int.rosenzweig_macarthur",
+    "encompasses": [
+      "bio.int.holling_responses",
+      "ode.dynamical.limit_cycle",
+      "ode.nonlinear.hopf"
+    ]
+  },
+  {
+    "id": "bio.int.mutualism",
+    "encompasses": [
+      "bio.int.lv_competition"
+    ]
+  },
+  {
+    "id": "bio.int.chemostat",
+    "encompasses": [
+      "bio.int.holling_responses"
+    ]
+  },
+  {
+    "id": "bio.int.levins_metapop",
+    "encompasses": [
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.int.habitat_destruction",
+    "encompasses": [
+      "bio.int.levins_metapop"
+    ]
+  },
+  {
+    "id": "bio.int.community_matrix",
+    "encompasses": [
+      "bio.int.lv_competition",
+      "ode.stability"
+    ]
+  },
+  {
+    "id": "bio.int.may_complexity",
+    "encompasses": [
+      "bio.int.community_matrix"
+    ]
+  },
+  {
+    "id": "bio.epi.sir_model",
+    "encompasses": [
+      "bio.int.lv_predator_prey",
+      "ode.adv.systems"
+    ]
+  },
+  {
+    "id": "bio.epi.r0_threshold",
+    "encompasses": [
+      "bio.epi.sir_model"
+    ]
+  },
+  {
+    "id": "bio.epi.final_size",
+    "encompasses": [
+      "bio.epi.r0_threshold"
+    ]
+  },
+  {
+    "id": "bio.epi.herd_immunity",
+    "encompasses": [
+      "bio.epi.r0_threshold"
+    ]
+  },
+  {
+    "id": "bio.epi.sis_endemic",
+    "encompasses": [
+      "bio.epi.r0_threshold",
+      "bio.pop.logistic"
+    ]
+  },
+  {
+    "id": "bio.epi.seir_latency",
+    "encompasses": [
+      "bio.epi.sir_model"
+    ]
+  },
+  {
+    "id": "bio.epi.vital_dynamics",
+    "encompasses": [
+      "bio.epi.sir_model",
+      "ode.systems.linear_phase"
+    ]
+  },
+  {
+    "id": "bio.epi.next_generation",
+    "encompasses": [
+      "bio.epi.seir_latency",
+      "bio.pop.perron_frobenius_bio"
+    ]
+  },
+  {
+    "id": "bio.epi.vector_borne",
+    "encompasses": [
+      "bio.epi.next_generation"
+    ]
+  },
+  {
+    "id": "bio.epi.stochastic_outbreaks",
+    "encompasses": [
+      "bio.epi.r0_threshold",
+      "prob.process.branching"
+    ]
+  },
+  {
+    "id": "bio.bn.mass_action",
+    "encompasses": [
+      "ode.adv.systems",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "bio.bn.michaelis_menten",
+    "encompasses": [
+      "bio.bn.mass_action",
+      "ode.asymptotic.singular"
+    ]
+  },
+  {
+    "id": "bio.bn.enzyme_inhibition",
+    "encompasses": [
+      "bio.bn.michaelis_menten"
+    ]
+  },
+  {
+    "id": "bio.bn.hill_cooperativity",
+    "encompasses": [
+      "bio.bn.michaelis_menten"
+    ]
+  },
+  {
+    "id": "bio.bn.gene_toggle",
+    "encompasses": [
+      "bio.bn.hill_cooperativity",
+      "ode.dynamical.nullcline"
+    ]
+  },
+  {
+    "id": "bio.bn.repressilator",
+    "encompasses": [
+      "bio.bn.gene_toggle",
+      "ode.nonlinear.hopf"
+    ]
+  },
+  {
+    "id": "bio.bn.nernst_goldman",
+    "encompasses": [
+      "thermo.pot.chemical_potential",
+      "em.estat.electric_potential"
+    ]
+  },
+  {
+    "id": "bio.bn.hodgkin_huxley",
+    "encompasses": [
+      "bio.bn.nernst_goldman",
+      "em.diel.rc_transients"
+    ]
+  },
+  {
+    "id": "bio.bn.fitzhugh_nagumo",
+    "encompasses": [
+      "bio.bn.hodgkin_huxley",
+      "ode.dynamical.limit_cycle"
+    ]
+  },
+  {
+    "id": "bio.bn.integrate_fire",
+    "encompasses": [
+      "bio.bn.fitzhugh_nagumo"
+    ]
+  },
+  {
+    "id": "bio.se.fisher_kpp",
+    "encompasses": [
+      "bio.pop.logistic",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "bio.se.chemotaxis",
+    "encompasses": [
+      "bio.se.fisher_kpp",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "bio.se.turing_instability",
+    "encompasses": [
+      "bio.se.fisher_kpp",
+      "bio.int.community_matrix"
+    ]
+  },
+  {
+    "id": "bio.se.hardy_weinberg",
+    "encompasses": [
+      "stat.prob.compound"
+    ]
+  },
+  {
+    "id": "bio.se.natural_selection",
+    "encompasses": [
+      "bio.se.hardy_weinberg"
+    ]
+  },
+  {
+    "id": "bio.se.mutation_selection",
+    "encompasses": [
+      "bio.se.natural_selection"
+    ]
+  },
+  {
+    "id": "bio.se.wright_fisher",
+    "encompasses": [
+      "bio.se.hardy_weinberg",
+      "prob.process.markov_chain"
+    ]
+  },
+  {
+    "id": "bio.se.coalescent",
+    "encompasses": [
+      "bio.se.wright_fisher"
+    ]
+  },
+  {
+    "id": "bio.se.replicator_dynamics",
+    "encompasses": [
+      "games.nf.mixed_strategies",
+      "bio.se.natural_selection"
+    ]
+  },
+  {
+    "id": "bio.se.ess",
+    "encompasses": [
+      "bio.se.replicator_dynamics",
+      "games.nf.pure_nash"
+    ]
   }
 ]

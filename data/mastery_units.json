@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3730,
-  "unit_count": 250,
+  "concept_count": 3780,
+  "unit_count": 260,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -5102,6 +5102,206 @@
         "ml.unsupervised.autoencoder"
       ],
       "concept_count": 28
+    },
+    {
+      "id": "math_biology.b4",
+      "title": "Math Biology · Stage 5",
+      "domain": "math_biology",
+      "band": 4,
+      "depth_min": 12,
+      "depth_max": 14,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.hardy_weinberg",
+        "bio.se.mutation_selection",
+        "bio.se.natural_selection"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "math_biology.b5",
+      "title": "Math Biology · Stage 6",
+      "domain": "math_biology",
+      "band": 5,
+      "depth_min": 17,
+      "depth_max": 17,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.wright_fisher"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b6",
+      "title": "Math Biology · Stage 7",
+      "domain": "math_biology",
+      "band": 6,
+      "depth_min": 18,
+      "depth_max": 18,
+      "subdomains": [
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.se.coalescent"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b12",
+      "title": "Math Biology · Stage 13",
+      "domain": "math_biology",
+      "band": 12,
+      "depth_min": 37,
+      "depth_max": 38,
+      "subdomains": [
+        "bio.populations"
+      ],
+      "concept_ids": [
+        "bio.pop.leslie_matrices",
+        "bio.pop.logistic",
+        "bio.pop.malthusian"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "math_biology.b13",
+      "title": "Math Biology · Stage 14",
+      "domain": "math_biology",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "bio.biochem_neuro",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.bn.mass_action",
+        "bio.int.habitat_destruction",
+        "bio.int.levins_metapop",
+        "bio.int.lv_predator_prey",
+        "bio.pop.allee_effect",
+        "bio.pop.cobweb_stability",
+        "bio.pop.discrete_maps",
+        "bio.pop.logistic_chaos",
+        "bio.pop.perron_frobenius_bio",
+        "bio.se.chemotaxis",
+        "bio.se.fisher_kpp"
+      ],
+      "concept_count": 11
+    },
+    {
+      "id": "math_biology.b14",
+      "title": "Math Biology · Stage 15",
+      "domain": "math_biology",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.epi.final_size",
+        "bio.epi.herd_immunity",
+        "bio.epi.next_generation",
+        "bio.epi.r0_threshold",
+        "bio.epi.seir_latency",
+        "bio.epi.sir_model",
+        "bio.epi.sis_endemic",
+        "bio.epi.stochastic_outbreaks",
+        "bio.epi.vital_dynamics",
+        "bio.int.chemostat",
+        "bio.int.community_matrix",
+        "bio.int.holling_responses",
+        "bio.int.lv_competition",
+        "bio.int.may_complexity",
+        "bio.int.mutualism",
+        "bio.pop.harvesting_bifurc",
+        "bio.se.turing_instability"
+      ],
+      "concept_count": 17
+    },
+    {
+      "id": "math_biology.b15",
+      "title": "Math Biology · Stage 16",
+      "domain": "math_biology",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "bio.biochem_neuro",
+        "bio.epidemiology",
+        "bio.interacting",
+        "bio.populations",
+        "bio.spatial_evolution"
+      ],
+      "concept_ids": [
+        "bio.bn.michaelis_menten",
+        "bio.epi.vector_borne",
+        "bio.int.rosenzweig_macarthur",
+        "bio.pop.spruce_budworm",
+        "bio.se.ess",
+        "bio.se.replicator_dynamics"
+      ],
+      "concept_count": 6
+    },
+    {
+      "id": "math_biology.b16",
+      "title": "Math Biology · Stage 17",
+      "domain": "math_biology",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.enzyme_inhibition",
+        "bio.bn.gene_toggle",
+        "bio.bn.hill_cooperativity",
+        "bio.bn.repressilator"
+      ],
+      "concept_count": 4
+    },
+    {
+      "id": "math_biology.b17",
+      "title": "Math Biology · Stage 18",
+      "domain": "math_biology",
+      "band": 17,
+      "depth_min": 53,
+      "depth_max": 53,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.nernst_goldman"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "math_biology.b18",
+      "title": "Math Biology · Stage 19",
+      "domain": "math_biology",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "bio.biochem_neuro"
+      ],
+      "concept_ids": [
+        "bio.bn.fitzhugh_nagumo",
+        "bio.bn.hodgkin_huxley",
+        "bio.bn.integrate_fire"
+      ],
+      "concept_count": 3
     },
     {
       "id": "number_theory.b2",

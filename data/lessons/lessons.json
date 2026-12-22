@@ -14918,5 +14918,205 @@
   {
     "concept_id": "act.cr.coherent_risk",
     "source": "authored/act.cr.coherent_risk.md"
+  },
+  {
+    "concept_id": "bio.pop.malthusian",
+    "source": "authored/bio.pop.malthusian.md"
+  },
+  {
+    "concept_id": "bio.pop.logistic",
+    "source": "authored/bio.pop.logistic.md"
+  },
+  {
+    "concept_id": "bio.pop.allee_effect",
+    "source": "authored/bio.pop.allee_effect.md"
+  },
+  {
+    "concept_id": "bio.pop.harvesting_bifurc",
+    "source": "authored/bio.pop.harvesting_bifurc.md"
+  },
+  {
+    "concept_id": "bio.pop.spruce_budworm",
+    "source": "authored/bio.pop.spruce_budworm.md"
+  },
+  {
+    "concept_id": "bio.pop.discrete_maps",
+    "source": "authored/bio.pop.discrete_maps.md"
+  },
+  {
+    "concept_id": "bio.pop.logistic_chaos",
+    "source": "authored/bio.pop.logistic_chaos.md"
+  },
+  {
+    "concept_id": "bio.pop.cobweb_stability",
+    "source": "authored/bio.pop.cobweb_stability.md"
+  },
+  {
+    "concept_id": "bio.pop.leslie_matrices",
+    "source": "authored/bio.pop.leslie_matrices.md"
+  },
+  {
+    "concept_id": "bio.pop.perron_frobenius_bio",
+    "source": "authored/bio.pop.perron_frobenius_bio.md"
+  },
+  {
+    "concept_id": "bio.int.lv_predator_prey",
+    "source": "authored/bio.int.lv_predator_prey.md"
+  },
+  {
+    "concept_id": "bio.int.lv_competition",
+    "source": "authored/bio.int.lv_competition.md"
+  },
+  {
+    "concept_id": "bio.int.holling_responses",
+    "source": "authored/bio.int.holling_responses.md"
+  },
+  {
+    "concept_id": "bio.int.rosenzweig_macarthur",
+    "source": "authored/bio.int.rosenzweig_macarthur.md"
+  },
+  {
+    "concept_id": "bio.int.mutualism",
+    "source": "authored/bio.int.mutualism.md"
+  },
+  {
+    "concept_id": "bio.int.chemostat",
+    "source": "authored/bio.int.chemostat.md"
+  },
+  {
+    "concept_id": "bio.int.levins_metapop",
+    "source": "authored/bio.int.levins_metapop.md"
+  },
+  {
+    "concept_id": "bio.int.habitat_destruction",
+    "source": "authored/bio.int.habitat_destruction.md"
+  },
+  {
+    "concept_id": "bio.int.community_matrix",
+    "source": "authored/bio.int.community_matrix.md"
+  },
+  {
+    "concept_id": "bio.int.may_complexity",
+    "source": "authored/bio.int.may_complexity.md"
+  },
+  {
+    "concept_id": "bio.epi.sir_model",
+    "source": "authored/bio.epi.sir_model.md"
+  },
+  {
+    "concept_id": "bio.epi.r0_threshold",
+    "source": "authored/bio.epi.r0_threshold.md"
+  },
+  {
+    "concept_id": "bio.epi.final_size",
+    "source": "authored/bio.epi.final_size.md"
+  },
+  {
+    "concept_id": "bio.epi.herd_immunity",
+    "source": "authored/bio.epi.herd_immunity.md"
+  },
+  {
+    "concept_id": "bio.epi.sis_endemic",
+    "source": "authored/bio.epi.sis_endemic.md"
+  },
+  {
+    "concept_id": "bio.epi.seir_latency",
+    "source": "authored/bio.epi.seir_latency.md"
+  },
+  {
+    "concept_id": "bio.epi.vital_dynamics",
+    "source": "authored/bio.epi.vital_dynamics.md"
+  },
+  {
+    "concept_id": "bio.epi.next_generation",
+    "source": "authored/bio.epi.next_generation.md"
+  },
+  {
+    "concept_id": "bio.epi.vector_borne",
+    "source": "authored/bio.epi.vector_borne.md"
+  },
+  {
+    "concept_id": "bio.epi.stochastic_outbreaks",
+    "source": "authored/bio.epi.stochastic_outbreaks.md"
+  },
+  {
+    "concept_id": "bio.bn.mass_action",
+    "source": "authored/bio.bn.mass_action.md"
+  },
+  {
+    "concept_id": "bio.bn.michaelis_menten",
+    "source": "authored/bio.bn.michaelis_menten.md"
+  },
+  {
+    "concept_id": "bio.bn.enzyme_inhibition",
+    "source": "authored/bio.bn.enzyme_inhibition.md"
+  },
+  {
+    "concept_id": "bio.bn.hill_cooperativity",
+    "source": "authored/bio.bn.hill_cooperativity.md"
+  },
+  {
+    "concept_id": "bio.bn.gene_toggle",
+    "source": "authored/bio.bn.gene_toggle.md"
+  },
+  {
+    "concept_id": "bio.bn.repressilator",
+    "source": "authored/bio.bn.repressilator.md"
+  },
+  {
+    "concept_id": "bio.bn.nernst_goldman",
+    "source": "authored/bio.bn.nernst_goldman.md"
+  },
+  {
+    "concept_id": "bio.bn.hodgkin_huxley",
+    "source": "authored/bio.bn.hodgkin_huxley.md"
+  },
+  {
+    "concept_id": "bio.bn.fitzhugh_nagumo",
+    "source": "authored/bio.bn.fitzhugh_nagumo.md"
+  },
+  {
+    "concept_id": "bio.bn.integrate_fire",
+    "source": "authored/bio.bn.integrate_fire.md"
+  },
+  {
+    "concept_id": "bio.se.fisher_kpp",
+    "source": "authored/bio.se.fisher_kpp.md"
+  },
+  {
+    "concept_id": "bio.se.chemotaxis",
+    "source": "authored/bio.se.chemotaxis.md"
+  },
+  {
+    "concept_id": "bio.se.turing_instability",
+    "source": "authored/bio.se.turing_instability.md"
+  },
+  {
+    "concept_id": "bio.se.hardy_weinberg",
+    "source": "authored/bio.se.hardy_weinberg.md"
+  },
+  {
+    "concept_id": "bio.se.natural_selection",
+    "source": "authored/bio.se.natural_selection.md"
+  },
+  {
+    "concept_id": "bio.se.mutation_selection",
+    "source": "authored/bio.se.mutation_selection.md"
+  },
+  {
+    "concept_id": "bio.se.wright_fisher",
+    "source": "authored/bio.se.wright_fisher.md"
+  },
+  {
+    "concept_id": "bio.se.coalescent",
+    "source": "authored/bio.se.coalescent.md"
+  },
+  {
+    "concept_id": "bio.se.replicator_dynamics",
+    "source": "authored/bio.se.replicator_dynamics.md"
+  },
+  {
+    "concept_id": "bio.se.ess",
+    "source": "authored/bio.se.ess.md"
   }
 ]

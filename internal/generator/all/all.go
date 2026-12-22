@@ -40,6 +40,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/linalg"
 	"github.com/chuma-beep/mathua/internal/generator/logic"
 	"github.com/chuma-beep/mathua/internal/generator/machinelearning"
+	"github.com/chuma-beep/mathua/internal/generator/mathbiology"
 	"github.com/chuma-beep/mathua/internal/generator/numerical"
 	"github.com/chuma-beep/mathua/internal/generator/numtheory"
 	"github.com/chuma-beep/mathua/internal/generator/odes"
@@ -97,6 +98,7 @@ func Register(reg *generator.Registry) {
 	continuumfluids.Register(reg)
 	financialmath.Register(reg)
 	actuarialmath.Register(reg)
+	mathbiology.Register(reg)
 	realanalysis.Register(reg)
 }
 
