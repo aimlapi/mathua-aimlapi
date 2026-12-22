@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Unit impulse, unit step and sifting property: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Unit impulse, unit step and sifting property",
+      "Identify the variables, constraints and hypotheses in Unit impulse, unit step and sifting property",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Unit impulse, unit step and sifting property: core result",
+    "subgoals": [
+      "Explain the central statement for Unit impulse, unit step and sifting property in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Unit impulse, unit step and sifting property: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Unit impulse, unit step and sifting property",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

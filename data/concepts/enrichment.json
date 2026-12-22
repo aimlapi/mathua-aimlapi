@@ -26433,5 +26433,332 @@
       "bio.se.replicator_dynamics",
       "games.nf.pure_nash"
     ]
+  },
+  {
+    "id": "sigctrl.lti.signals_energy",
+    "encompasses": [
+      "calc.integral.definite",
+      "complex.ops.modulus"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.impulse_step",
+    "encompasses": [
+      "sigctrl.lti.signals_energy"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.system_properties",
+    "encompasses": [
+      "sigctrl.lti.impulse_step"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.discrete_convolution",
+    "encompasses": [
+      "sigctrl.lti.system_properties"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.continuous_convolution",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution",
+      "ode.transforms.convolution"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.causality",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.bibo_stability",
+    "encompasses": [
+      "sigctrl.lti.causality",
+      "calc.series.positive_terms"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.diff_equations",
+    "encompasses": [
+      "sigctrl.lti.discrete_convolution",
+      "discrete.sequences.linear_recurrence"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.eigenfunctions",
+    "encompasses": [
+      "sigctrl.lti.continuous_convolution",
+      "complex.adv.exponential"
+    ]
+  },
+  {
+    "id": "sigctrl.lti.block_interconnect",
+    "encompasses": [
+      "sigctrl.lti.system_properties"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.ctft",
+    "encompasses": [
+      "sigctrl.lti.eigenfunctions",
+      "ode.transforms.fourier"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.dtft",
+    "encompasses": [
+      "sigctrl.tr.ctft"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.dft",
+    "encompasses": [
+      "sigctrl.tr.dtft",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.fft",
+    "encompasses": [
+      "sigctrl.tr.dft"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.parseval_energy",
+    "encompasses": [
+      "sigctrl.tr.dft",
+      "linalg.inner_product"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.laplace_roc",
+    "encompasses": [
+      "sigctrl.lti.bibo_stability",
+      "ode.transforms.laplace"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.z_transform",
+    "encompasses": [
+      "sigctrl.tr.dtft",
+      "sigctrl.lti.diff_equations"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.inverse_z",
+    "encompasses": [
+      "sigctrl.tr.z_transform",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.poles_zeros",
+    "encompasses": [
+      "sigctrl.tr.laplace_roc",
+      "sigctrl.tr.z_transform"
+    ]
+  },
+  {
+    "id": "sigctrl.tr.allpass_minphase",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.nyquist_shannon",
+    "encompasses": [
+      "sigctrl.tr.ctft",
+      "sigctrl.tr.dtft"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.aliasing",
+    "encompasses": [
+      "sigctrl.sf.nyquist_shannon"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.windowing_leakage",
+    "encompasses": [
+      "sigctrl.tr.dft"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.fir_design",
+    "encompasses": [
+      "sigctrl.sf.windowing_leakage",
+      "sigctrl.tr.z_transform"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.iir_design",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.psd_wiener_khinchin",
+    "encompasses": [
+      "sigctrl.tr.ctft",
+      "prob.process.stationary"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.wiener_filter",
+    "encompasses": [
+      "sigctrl.sf.psd_wiener_khinchin"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.stft_spectrogram",
+    "encompasses": [
+      "sigctrl.sf.windowing_leakage"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.wavelets",
+    "encompasses": [
+      "sigctrl.sf.stft_spectrogram"
+    ]
+  },
+  {
+    "id": "sigctrl.sf.multirate",
+    "encompasses": [
+      "sigctrl.sf.aliasing",
+      "sigctrl.sf.fir_design"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.feedback_sensitivity",
+    "encompasses": [
+      "sigctrl.lti.block_interconnect",
+      "sigctrl.tr.laplace_roc"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.steady_state_error",
+    "encompasses": [
+      "sigctrl.cc.feedback_sensitivity"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.routh_hurwitz",
+    "encompasses": [
+      "sigctrl.cc.feedback_sensitivity"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.root_locus",
+    "encompasses": [
+      "sigctrl.cc.routh_hurwitz",
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.bode_plots",
+    "encompasses": [
+      "sigctrl.tr.poles_zeros"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.nyquist_stability",
+    "encompasses": [
+      "sigctrl.cc.bode_plots",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.gain_phase_margins",
+    "encompasses": [
+      "sigctrl.cc.nyquist_stability"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.lead_lag",
+    "encompasses": [
+      "sigctrl.cc.gain_phase_margins"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.pid_control",
+    "encompasses": [
+      "sigctrl.cc.steady_state_error",
+      "sigctrl.cc.gain_phase_margins"
+    ]
+  },
+  {
+    "id": "sigctrl.cc.delay_nonmin",
+    "encompasses": [
+      "sigctrl.cc.gain_phase_margins",
+      "sigctrl.tr.allpass_minphase"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.realizations",
+    "encompasses": [
+      "sigctrl.tr.laplace_roc",
+      "ode.systems.matrix_exp"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.similarity_canonical",
+    "encompasses": [
+      "sigctrl.ss.realizations",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.controllability",
+    "encompasses": [
+      "sigctrl.ss.realizations"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.observability",
+    "encompasses": [
+      "sigctrl.ss.controllability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.kalman_decomp",
+    "encompasses": [
+      "sigctrl.ss.observability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.pole_placement",
+    "encompasses": [
+      "sigctrl.ss.controllability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.luenberger_observer",
+    "encompasses": [
+      "sigctrl.ss.observability"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.separation_principle",
+    "encompasses": [
+      "sigctrl.ss.pole_placement",
+      "sigctrl.ss.luenberger_observer"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.lyapunov_control",
+    "encompasses": [
+      "sigctrl.ss.realizations",
+      "ode.nonlinear.lyapunov"
+    ]
+  },
+  {
+    "id": "sigctrl.ss.kalman_hinf",
+    "encompasses": [
+      "sigctrl.ss.separation_principle",
+      "optim.lqr",
+      "prob.process.kalman"
+    ]
   }
 ]

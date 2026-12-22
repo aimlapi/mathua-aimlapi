@@ -1,8 +1,8 @@
 {
   "quizGateXP": 50,
-  "conceptCount": 3780,
-  "connectionCount": 5382,
-  "domainCount": 40,
+  "conceptCount": 3830,
+  "connectionCount": 5459,
+  "domainCount": 41,
   "domainCounts": {
     "abstract_algebra": 120,
     "actuarial_math": 50,
@@ -40,6 +40,7 @@
     "probability_theory": 120,
     "quantum_mechanics": 50,
     "real_analysis": 120,
+    "signal_control": 50,
     "statistics": 120,
     "thermodynamics_statmech": 50,
     "topology": 122,

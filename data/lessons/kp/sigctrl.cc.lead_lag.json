@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lead and lag frequency-domain compensators: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lead and lag frequency-domain compensators",
+      "Identify the variables, constraints and hypotheses in Lead and lag frequency-domain compensators",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lead and lag frequency-domain compensators: core result",
+    "subgoals": [
+      "Explain the central statement for Lead and lag frequency-domain compensators in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lead and lag frequency-domain compensators: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lead and lag frequency-domain compensators",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

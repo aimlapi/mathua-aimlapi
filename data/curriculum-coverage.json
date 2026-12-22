@@ -1079,25 +1079,30 @@
     {
       "code": "93",
       "label": "Systems theory; control",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        27
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "signal_control"
       ],
+      "existing_subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "94",
       "label": "Information and communication, circuits",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
         "discrete_math",
         "information_theory",
-        "probability_theory"
+        "probability_theory",
+        "signal_control"
       ],
       "existing_subdomains": [
         "discrete_math.coding",
@@ -1108,12 +1113,8 @@
         "info.source_coding",
         "probability_theory.information"
       ],
-      "planned_waves": [
-        27
-      ],
-      "planned_domains": [
-        "signal_control"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1334,26 +1335,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 27,
-      "domain": "signal_control",
-      "course": "sigctrl",
-      "concepts": 50,
-      "subdomains": [
-        "sigctrl.lti",
-        "sigctrl.transforms",
-        "sigctrl.sampling_filters",
-        "sigctrl.classical_control",
-        "sigctrl.state_space"
-      ],
-      "msc": [
-        "93",
-        "94"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 28,
       "domain": "operations_research",
@@ -1724,6 +1705,26 @@
       ],
       "msc": [
         "92"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 27,
+      "domain": "signal_control",
+      "course": "sigctrl",
+      "concepts": 50,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "msc": [
+        "93",
+        "94"
       ],
       "physics_areas": [],
       "kind": "new_domain",

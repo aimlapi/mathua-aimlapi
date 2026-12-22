@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Similarity transforms and controllable canonical forms: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Similarity transforms and controllable canonical forms",
+      "Identify the variables, constraints and hypotheses in Similarity transforms and controllable canonical forms",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Similarity transforms and controllable canonical forms: core result",
+    "subgoals": [
+      "Explain the central statement for Similarity transforms and controllable canonical forms in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Similarity transforms and controllable canonical forms: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Similarity transforms and controllable canonical forms",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

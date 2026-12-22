@@ -3431,5 +3431,28 @@
       "bio.se.coalescent",
       "bio.se.ess"
     ]
+  },
+  {
+    "id": "sigctrl",
+    "name": "Signal Processing and Control Theory",
+    "grade": "university",
+    "description": "Linear time-invariant systems and convolution, Fourier, Laplace and Z-transforms, sampling and digital filters, classical frequency-domain control and state-space estimation and feedback.",
+    "targets": [
+      "sigctrl.tr.fft",
+      "sigctrl.tr.parseval_energy",
+      "sigctrl.tr.inverse_z",
+      "sigctrl.sf.iir_design",
+      "sigctrl.sf.wiener_filter",
+      "sigctrl.sf.wavelets",
+      "sigctrl.sf.multirate",
+      "sigctrl.cc.root_locus",
+      "sigctrl.cc.lead_lag",
+      "sigctrl.cc.pid_control",
+      "sigctrl.cc.delay_nonmin",
+      "sigctrl.ss.similarity_canonical",
+      "sigctrl.ss.kalman_decomp",
+      "sigctrl.ss.lyapunov_control",
+      "sigctrl.ss.kalman_hinf"
+    ]
   }
 ]

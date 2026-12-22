@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Routh-Hurwitz algebraic stability criterion: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Routh-Hurwitz algebraic stability criterion",
+      "Identify the variables, constraints and hypotheses in Routh-Hurwitz algebraic stability criterion",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Routh-Hurwitz algebraic stability criterion: core result",
+    "subgoals": [
+      "Explain the central statement for Routh-Hurwitz algebraic stability criterion in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Routh-Hurwitz algebraic stability criterion: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Routh-Hurwitz algebraic stability criterion",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

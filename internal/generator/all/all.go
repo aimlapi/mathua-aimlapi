@@ -50,6 +50,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/probability"
 	"github.com/chuma-beep/mathua/internal/generator/quantummechanics"
 	"github.com/chuma-beep/mathua/internal/generator/realanalysis"
+	"github.com/chuma-beep/mathua/internal/generator/signalcontrol"
 	"github.com/chuma-beep/mathua/internal/generator/statistics"
 	"github.com/chuma-beep/mathua/internal/generator/thermostatmech"
 	"github.com/chuma-beep/mathua/internal/generator/topology"
@@ -99,6 +100,7 @@ func Register(reg *generator.Registry) {
 	financialmath.Register(reg)
 	actuarialmath.Register(reg)
 	mathbiology.Register(reg)
+	signalcontrol.Register(reg)
 	realanalysis.Register(reg)
 }
 

@@ -65,6 +65,7 @@ DOMAIN_LABELS = [
     ("financial_math", "Financial Mathematics"),
     ("actuarial_math", "Actuarial Mathematics"),
     ("math_biology", "Mathematical Biology"),
+    ("signal_control", "Signal Processing & Control"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

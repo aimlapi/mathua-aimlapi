@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "signal_control": "signalcontrol",
     "math_biology": "mathbiology",
     "actuarial_math": "actuarialmath",
     "financial_math": "financialmath",

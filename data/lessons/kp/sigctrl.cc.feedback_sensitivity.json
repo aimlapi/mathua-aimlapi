@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Closed-loop feedback, sensitivity and disturbance rejection: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Closed-loop feedback, sensitivity and disturbance rejection",
+      "Identify the variables, constraints and hypotheses in Closed-loop feedback, sensitivity and disturbance rejection",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Closed-loop feedback, sensitivity and disturbance rejection: core result",
+    "subgoals": [
+      "Explain the central statement for Closed-loop feedback, sensitivity and disturbance rejection in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Closed-loop feedback, sensitivity and disturbance rejection: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Closed-loop feedback, sensitivity and disturbance rejection",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

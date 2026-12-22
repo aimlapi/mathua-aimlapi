@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,780 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 40 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 46 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,780 / 3,780 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,780 entries across 3,780 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,830 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 41 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 47 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,830 / 3,830 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,830 entries across 3,830 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,780 files, 11,340 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,780 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,830 files, 11,490 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,830 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 39 of 39 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 40 of 40 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -613,7 +613,7 @@ Wave 25 is complete. It adds 50 concepts in `actuarial_math`, course `actuarial`
 
 Wave 26 is complete. It adds 50 concepts in `math_biology`, course `mathbio` with 23 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/mathbiology` across 20 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 26 as delivered and `docs/expansion-waves/wave-26-review.md` records the wave review.
 
-- [ ] **Task 5.7 — Wave 27: Signal Processing & Control Theory (`signal_control`, course `sigctrl`, +50 concepts)**
+- [x] **Task 5.7 — Wave 27: Signal Processing & Control Theory (`signal_control`, course `sigctrl`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `sigctrl.lti` — continuous and discrete signals, LTI systems, impulse response and
        convolution, causality and BIBO stability, difference and differential system equations
@@ -633,6 +633,10 @@ Wave 26 is complete. It adds 50 concepts in `math_biology`, course `mathbio` wit
   - **Overlap boundary:** Keep optimal-control optimization methods (`hjb`, `lqr`, `mpc`,
     `collocation`, `bang_bang`) in `optimization.control`; `signal_control` owns transforms,
     filtering, classical frequency-domain design and state-space estimation/feedback theory.
+
+#### Wave 27 completion record (2026-12-21)
+
+Wave 27 is complete. It adds 50 concepts in `signal_control`, course `sigctrl` with 15 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/signalcontrol` across 20 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 27 as delivered and `docs/expansion-waves/wave-27-review.md` records the wave review.
 
 - [ ] **Task 5.8 — Wave 28: Operations Research & Stochastic Modeling (`operations_research`, course `or`, +50 concepts)**
   - **Subdomains (10 concepts each):**

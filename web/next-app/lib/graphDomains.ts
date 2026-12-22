@@ -43,6 +43,7 @@ const DOMAIN_COLORS = {
   financial_math: '#10b981',
   actuarial_math: '#84cc16',
   math_biology: '#22c55e',
+  signal_control: '#eab308',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -86,6 +87,7 @@ const DOMAIN_COLORS_LIGHT = {
   financial_math: '#047857',
   actuarial_math: '#4d7c0f',
   math_biology: '#15803d',
+  signal_control: '#a16207',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -129,6 +131,7 @@ export const DOMAIN_ORDER = [
   'financial_math',
   'actuarial_math',
   'math_biology',
+  'signal_control',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -172,6 +175,7 @@ export const DOMAIN_LABELS = {
   financial_math: 'Financial Mathematics',
   actuarial_math: 'Actuarial Mathematics',
   math_biology: 'Mathematical Biology',
+  signal_control: 'Signal Processing & Control',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3780,
-  "unit_count": 260,
+  "concept_count": 3830,
+  "unit_count": 266,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -7229,6 +7229,148 @@
         "ra.metric.weak_convergence"
       ],
       "concept_count": 18
+    },
+    {
+      "id": "signal_control.b12",
+      "title": "Signal Control · Stage 13",
+      "domain": "signal_control",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "sigctrl.lti"
+      ],
+      "concept_ids": [
+        "sigctrl.lti.impulse_step",
+        "sigctrl.lti.signals_energy",
+        "sigctrl.lti.system_properties"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "signal_control.b13",
+      "title": "Signal Control · Stage 14",
+      "domain": "signal_control",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "sigctrl.lti"
+      ],
+      "concept_ids": [
+        "sigctrl.lti.bibo_stability",
+        "sigctrl.lti.block_interconnect",
+        "sigctrl.lti.causality",
+        "sigctrl.lti.diff_equations",
+        "sigctrl.lti.discrete_convolution"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "signal_control.b14",
+      "title": "Signal Control · Stage 15",
+      "domain": "signal_control",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.lti",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.feedback_sensitivity",
+        "sigctrl.cc.routh_hurwitz",
+        "sigctrl.cc.steady_state_error",
+        "sigctrl.lti.continuous_convolution",
+        "sigctrl.lti.eigenfunctions",
+        "sigctrl.ss.controllability",
+        "sigctrl.ss.realizations",
+        "sigctrl.ss.similarity_canonical",
+        "sigctrl.tr.ctft",
+        "sigctrl.tr.laplace_roc"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "signal_control.b15",
+      "title": "Signal Control · Stage 16",
+      "domain": "signal_control",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 47,
+      "subdomains": [
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.sf.aliasing",
+        "sigctrl.sf.nyquist_shannon",
+        "sigctrl.sf.psd_wiener_khinchin",
+        "sigctrl.sf.wiener_filter",
+        "sigctrl.sf.windowing_leakage",
+        "sigctrl.ss.kalman_decomp",
+        "sigctrl.ss.luenberger_observer",
+        "sigctrl.ss.lyapunov_control",
+        "sigctrl.ss.observability",
+        "sigctrl.ss.pole_placement",
+        "sigctrl.ss.separation_principle",
+        "sigctrl.tr.dft",
+        "sigctrl.tr.dtft",
+        "sigctrl.tr.fft",
+        "sigctrl.tr.inverse_z",
+        "sigctrl.tr.parseval_energy",
+        "sigctrl.tr.poles_zeros",
+        "sigctrl.tr.z_transform"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "signal_control.b16",
+      "title": "Signal Control · Stage 17",
+      "domain": "signal_control",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "sigctrl.classical_control",
+        "sigctrl.sampling_filters",
+        "sigctrl.state_space",
+        "sigctrl.transforms"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.bode_plots",
+        "sigctrl.cc.gain_phase_margins",
+        "sigctrl.cc.nyquist_stability",
+        "sigctrl.cc.root_locus",
+        "sigctrl.sf.fir_design",
+        "sigctrl.sf.iir_design",
+        "sigctrl.sf.multirate",
+        "sigctrl.sf.stft_spectrogram",
+        "sigctrl.sf.wavelets",
+        "sigctrl.ss.kalman_hinf",
+        "sigctrl.tr.allpass_minphase"
+      ],
+      "concept_count": 11
+    },
+    {
+      "id": "signal_control.b17",
+      "title": "Signal Control · Stage 18",
+      "domain": "signal_control",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 51,
+      "subdomains": [
+        "sigctrl.classical_control"
+      ],
+      "concept_ids": [
+        "sigctrl.cc.delay_nonmin",
+        "sigctrl.cc.lead_lag",
+        "sigctrl.cc.pid_control"
+      ],
+      "concept_count": 3
     },
     {
       "id": "statistics.b0",

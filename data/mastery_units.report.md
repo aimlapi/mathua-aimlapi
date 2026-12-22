@@ -12,19 +12,19 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3780 |
-| Total units | 260 |
+| Total concepts | 3830 |
+| Total units | 266 |
 | Minimum unit size | 1 |
 | Median unit size | 10 |
 | Maximum unit size | 82 |
 | Singleton units | 33 |
-| Units with <= 3 concepts | 66 |
+| Units with <= 3 concepts | 68 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 962 |
+| Cross-unit prerequisite edges (derived) | 986 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 260 assessments cover the corpus, and the
+If the learner is assessed once per unit, then 266 assessments cover the corpus, and the
 median is one assessment per 10 concepts. That is the frequency question this report
 exists to make concrete.
 
@@ -265,6 +265,12 @@ exists to make concrete.
 | `real_analysis.b11` | real_analysis | 11 | 32 | 6 | 33–35 |
 | `real_analysis.b12` | real_analysis | 12 | 23 | 3 | 36–38 |
 | `real_analysis.b13` | real_analysis | 13 | 18 | 3 | 39–41 |
+| `signal_control.b12` | signal_control | 12 | 3 | 1 | 36–38 |
+| `signal_control.b13` | signal_control | 13 | 5 | 1 | 39–41 |
+| `signal_control.b14` | signal_control | 14 | 10 | 4 | 42–44 |
+| `signal_control.b15` | signal_control | 15 | 18 | 3 | 45–47 |
+| `signal_control.b16` | signal_control | 16 | 11 | 4 | 48–50 |
+| `signal_control.b17` | signal_control | 17 | 3 | 1 | 51–51 |
 | `statistics.b0` | statistics | 0 | 5 | 2 | 1–2 |
 | `statistics.b1` | statistics | 1 | 2 | 1 | 3–4 |
 | `statistics.b2` | statistics | 2 | 1 | 1 | 8–8 |
@@ -306,17 +312,17 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 360 | 7 | 56 | 53 | 107 | 34 | 0 |
-| 3 | 260 | 10 | 82 | 33 | 66 | 53 | 0 |
-| 4 | 208 | 12 | 86 | 19 | 47 | 57 | 0 |
-| 5 | 174 | 14 | 104 | 9 | 32 | 55 | 0 |
-| 6 | 157 | 17 | 130 | 11 | 29 | 56 | 0 |
-| 8 | 131 | 19 | 117 | 11 | 26 | 57 | 0 |
-| 10 | 107 | 22 | 145 | 4 | 13 | 50 | 0 |
-| 12 | 100 | 31 | 191 | 2 | 11 | 57 | 0 |
-| 15 | 88 | 31 | 172 | 1 | 8 | 49 | 0 |
-| 20 | 74 | 43 | 145 | 1 | 7 | 46 | 0 |
-| 45 | 54 | 50 | 172 | 0 | 2 | 40 | 0 |
+| 2 | 368 | 7 | 56 | 53 | 110 | 34 | 0 |
+| 3 | 266 | 10 | 82 | 33 | 68 | 53 | 0 |
+| 4 | 212 | 12 | 86 | 19 | 47 | 57 | 0 |
+| 5 | 178 | 13 | 104 | 9 | 32 | 56 | 0 |
+| 6 | 160 | 17 | 130 | 11 | 29 | 57 | 0 |
+| 8 | 134 | 19 | 117 | 11 | 26 | 58 | 0 |
+| 10 | 110 | 22 | 145 | 4 | 13 | 51 | 0 |
+| 12 | 102 | 31 | 191 | 2 | 11 | 58 | 0 |
+| 15 | 90 | 31 | 172 | 1 | 8 | 50 | 0 |
+| 20 | 76 | 43 | 145 | 1 | 7 | 47 | 0 |
+| 45 | 56 | 47 | 172 | 0 | 2 | 41 | 0 |
 
 **No width is clean.** Small widths fragment, at 3 there are 33 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
@@ -333,7 +339,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**319 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**324 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -694,54 +700,60 @@ Unresolvable subdomains:
 
 `real_analysis.order`
 `real_analysis.seq`
-`statistics.advanced`
-`statistics.central_tendency`
+`sigctrl.classical_control`
+`sigctrl.lti`
 
+`sigctrl.sampling_filters`
+`sigctrl.state_space`
+`sigctrl.transforms`
+`statistics.advanced`
+
+`statistics.central_tendency`
 `statistics.data_collection`
 `statistics.data_representation`
 `statistics.distributions`
-`statistics.inference`
 
+`statistics.inference`
 `statistics.probability`
 `statistics.regression`
 `statistics.spread`
-`thermo.entropy_engines`
 
+`thermo.entropy_engines`
 `thermo.kinetic_ensembles`
 `thermo.laws`
 `thermo.potentials`
-`thermo.quantum_stat`
 
+`thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
 `topology.compact`
-`topology.connected`
 
+`topology.connected`
 `topology.constructions`
 `topology.covering`
 `topology.differential`
-`topology.dimension`
 
+`topology.dimension`
 `topology.geometric`
 `topology.homological`
 `topology.invariants`
-`topology.knot`
 
+`topology.knot`
 `topology.manifolds`
 `topology.metrization`
 `topology.separation`
-`topology.surfaces`
 
+`topology.surfaces`
 `trigonometry.advanced`
 `trigonometry.equations`
 `trigonometry.functions`
-`trigonometry.graphs`
 
+`trigonometry.graphs`
 `trigonometry.hyperbolic`
 `trigonometry.identities`
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3780
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3830
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings
