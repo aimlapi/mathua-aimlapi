@@ -16203,6 +16203,938 @@
     "variants": []
   },
   {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.continuum_hypothesis",
+    "key_prerequisites": [
+      "thermo.kin.mean_free_path",
+      "mech.kin.dimensional_analysis"
+    ],
+    "label": "Continuum hypothesis and Knudsen number",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "thermo.kin.mean_free_path",
+      "mech.kin.dimensional_analysis"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.lagrangian_eulerian",
+    "key_prerequisites": [
+      "fluids.kin.continuum_hypothesis",
+      "mech.kin.position_velocity"
+    ],
+    "label": "Lagrangian and Eulerian flow descriptions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.continuum_hypothesis",
+      "mech.kin.position_velocity"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.material_derivative",
+    "key_prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.chain_multi"
+    ],
+    "label": "Material derivative and convective acceleration",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.chain_multi"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.streamlines_pathlines",
+    "key_prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "ode.basics.concept"
+    ],
+    "label": "Streamlines, pathlines and streaklines",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "ode.basics.concept"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.deformation_gradient",
+    "key_prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.jacobian"
+    ],
+    "label": "Deformation gradient and Jacobian volume change",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.jacobian"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.strain_tensors",
+    "key_prerequisites": [
+      "fluids.kin.deformation_gradient",
+      "linalg.matrix.mult"
+    ],
+    "label": "Finite and infinitesimal strain tensors",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.deformation_gradient",
+      "linalg.matrix.mult"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.rate_of_strain",
+    "key_prerequisites": [
+      "fluids.kin.material_derivative",
+      "fluids.kin.strain_tensors"
+    ],
+    "label": "Velocity gradient, rate of strain and spin tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.material_derivative",
+      "fluids.kin.strain_tensors"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.vorticity",
+    "key_prerequisites": [
+      "fluids.kin.rate_of_strain",
+      "calc.vec.curl"
+    ],
+    "label": "Vorticity field and irrotational flow",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.rate_of_strain",
+      "calc.vec.curl"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.circulation",
+    "key_prerequisites": [
+      "fluids.kin.vorticity",
+      "calc.vec.greens_theorem"
+    ],
+    "label": "Fluid circulation and Stokes' theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.vorticity",
+      "calc.vec.greens_theorem"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.kin.stream_function",
+    "key_prerequisites": [
+      "fluids.kin.streamlines_pathlines",
+      "calc.vec.divergence"
+    ],
+    "label": "Incompressible stream function in two dimensions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.streamlines_pathlines",
+      "calc.vec.divergence"
+    ],
+    "subdomain": "fluids.kinematics"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.reynolds_transport",
+    "key_prerequisites": [
+      "fluids.kin.material_derivative",
+      "calc.vec.divergence_theorem"
+    ],
+    "label": "Reynolds transport theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.material_derivative",
+      "calc.vec.divergence_theorem"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.mass_continuity",
+    "key_prerequisites": [
+      "fluids.cons.reynolds_transport"
+    ],
+    "label": "Continuity equation for mass conservation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.reynolds_transport"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.cauchy_stress",
+    "key_prerequisites": [
+      "fluids.cons.reynolds_transport",
+      "mech.newt.free_body"
+    ],
+    "label": "Traction vector and Cauchy stress tensor",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.reynolds_transport",
+      "mech.newt.free_body"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.cauchy_momentum",
+    "key_prerequisites": [
+      "fluids.cons.cauchy_stress",
+      "mech.cons.linear_momentum"
+    ],
+    "label": "Cauchy momentum equation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.cauchy_stress",
+      "mech.cons.linear_momentum"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.angular_symmetry",
+    "key_prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "mech.rot.torque_angmom"
+    ],
+    "label": "Angular momentum balance and stress symmetry",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "mech.rot.torque_angmom"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.principal_stresses",
+    "key_prerequisites": [
+      "fluids.cons.angular_symmetry",
+      "linalg.eigen.diagonalization"
+    ],
+    "label": "Principal stresses and stress invariants",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.angular_symmetry",
+      "linalg.eigen.diagonalization"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.hydrostatics",
+    "key_prerequisites": [
+      "fluids.cons.cauchy_momentum"
+    ],
+    "label": "Hydrostatic equilibrium and buoyancy",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.cauchy_momentum"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.energy_balance",
+    "key_prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "thermo.laws.heat_first_law"
+    ],
+    "label": "Continuum internal energy and viscous dissipation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "thermo.laws.heat_first_law"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.constitutive_objectivity",
+    "key_prerequisites": [
+      "fluids.cons.angular_symmetry",
+      "fluids.kin.rate_of_strain"
+    ],
+    "label": "Constitutive modeling and frame indifference",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.angular_symmetry",
+      "fluids.kin.rate_of_strain"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.cons.surface_tension",
+    "key_prerequisites": [
+      "fluids.cons.hydrostatics",
+      "calc.vec.curvature"
+    ],
+    "label": "Surface tension and Young-Laplace jump",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.hydrostatics",
+      "calc.vec.curvature"
+    ],
+    "subdomain": "fluids.conservation"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.hookes_law",
+    "key_prerequisites": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.kin.strain_tensors"
+    ],
+    "label": "Isotropic linear elasticity and Hooke's law",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.kin.strain_tensors"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.lame_moduli",
+    "key_prerequisites": [
+      "fluids.elas.hookes_law"
+    ],
+    "label": "Lame parameters, Young's modulus and Poisson's ratio",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.hookes_law"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.navier_cauchy",
+    "key_prerequisites": [
+      "fluids.elas.lame_moduli",
+      "fluids.cons.cauchy_momentum"
+    ],
+    "label": "Navier-Cauchy equations of elastodynamics",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.lame_moduli",
+      "fluids.cons.cauchy_momentum"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.compatibility",
+    "key_prerequisites": [
+      "fluids.kin.strain_tensors",
+      "fluids.elas.navier_cauchy"
+    ],
+    "label": "Saint-Venant strain compatibility conditions",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.kin.strain_tensors",
+      "fluids.elas.navier_cauchy"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.airy_stress",
+    "key_prerequisites": [
+      "fluids.elas.compatibility"
+    ],
+    "label": "Plane stress, plane strain and Airy stress function",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.compatibility"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.euler_bernoulli_beam",
+    "key_prerequisites": [
+      "fluids.elas.lame_moduli",
+      "ode.boundary_value"
+    ],
+    "label": "Euler-Bernoulli beam bending",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.lame_moduli",
+      "ode.boundary_value"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.saint_venant_torsion",
+    "key_prerequisites": [
+      "fluids.elas.airy_stress",
+      "ode.pde.laplace_eq"
+    ],
+    "label": "Elastic torsion of shafts and Prandtl stress function",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.airy_stress",
+      "ode.pde.laplace_eq"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.strain_energy",
+    "key_prerequisites": [
+      "fluids.elas.hookes_law",
+      "mech.cons.work_energy"
+    ],
+    "label": "Elastic strain energy and Betti reciprocity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.hookes_law",
+      "mech.cons.work_energy"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.elastic_waves",
+    "key_prerequisites": [
+      "fluids.elas.navier_cauchy",
+      "ode.pde.wave"
+    ],
+    "label": "Longitudinal P-waves and transverse S-waves",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.navier_cauchy",
+      "ode.pde.wave"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.elas.buckling_euler",
+    "key_prerequisites": [
+      "fluids.elas.euler_bernoulli_beam",
+      "ode.boundary.eigenfunction"
+    ],
+    "label": "Elastic instability and Euler column buckling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.elas.euler_bernoulli_beam",
+      "ode.boundary.eigenfunction"
+    ],
+    "subdomain": "fluids.elasticity"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.euler_equations",
+    "key_prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "fluids.cons.mass_continuity"
+    ],
+    "label": "Inviscid flow and the Euler equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.cauchy_momentum",
+      "fluids.cons.mass_continuity"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.bernoulli",
+    "key_prerequisites": [
+      "fluids.iv.euler_equations",
+      "mech.cons.energy_conservation"
+    ],
+    "label": "Bernoulli's equation along streamlines",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.euler_equations",
+      "mech.cons.energy_conservation"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.kelvin_circulation",
+    "key_prerequisites": [
+      "fluids.iv.euler_equations",
+      "fluids.kin.circulation"
+    ],
+    "label": "Kelvin's circulation theorem and Helmholtz vorticity",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.euler_equations",
+      "fluids.kin.circulation"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.potential_flow",
+    "key_prerequisites": [
+      "fluids.iv.kelvin_circulation",
+      "ode.pde.laplace_eq"
+    ],
+    "label": "Velocity potentials and Laplace flow",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.kelvin_circulation",
+      "ode.pde.laplace_eq"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.complex_potential",
+    "key_prerequisites": [
+      "fluids.iv.potential_flow",
+      "complex.adv.conformal"
+    ],
+    "label": "Complex potentials and conformal airfoil mapping",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.potential_flow",
+      "complex.adv.conformal"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.kutta_joukowski",
+    "key_prerequisites": [
+      "fluids.iv.complex_potential",
+      "complex.adv.residue"
+    ],
+    "label": "Circulation and the Kutta-Joukowski lift theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.complex_potential",
+      "complex.adv.residue"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.navier_stokes",
+    "key_prerequisites": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.iv.euler_equations"
+    ],
+    "label": "Newtonian fluids and the Navier-Stokes equations",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.iv.euler_equations"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.couette_poiseuille",
+    "key_prerequisites": [
+      "fluids.iv.navier_stokes"
+    ],
+    "label": "Exact viscous solutions: Couette and Poiseuille flows",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.navier_stokes"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.vorticity_transport",
+    "key_prerequisites": [
+      "fluids.iv.navier_stokes",
+      "fluids.kin.vorticity"
+    ],
+    "label": "Vorticity transport, stretching and viscous diffusion",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.navier_stokes",
+      "fluids.kin.vorticity"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.iv.stokes_creeping",
+    "key_prerequisites": [
+      "fluids.iv.navier_stokes"
+    ],
+    "label": "Low-Reynolds Stokes flow and Stokes drag",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.navier_stokes"
+    ],
+    "subdomain": "fluids.inviscid_viscous"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.buckingham_pi",
+    "key_prerequisites": [
+      "mech.kin.dimensional_analysis",
+      "fluids.iv.navier_stokes"
+    ],
+    "label": "Dimensional analysis and Buckingham Pi theorem",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "mech.kin.dimensional_analysis",
+      "fluids.iv.navier_stokes"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.reynolds_mach_froude",
+    "key_prerequisites": [
+      "fluids.bt.buckingham_pi"
+    ],
+    "label": "Reynolds, Mach and Froude similarity numbers",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.buckingham_pi"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.prandtl_boundary_layer",
+    "key_prerequisites": [
+      "fluids.bt.reynolds_mach_froude",
+      "ode.asymptotic.boundary_layer"
+    ],
+    "label": "Prandtl boundary-layer approximation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.reynolds_mach_froude",
+      "ode.asymptotic.boundary_layer"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.blasius_solution",
+    "key_prerequisites": [
+      "fluids.bt.prandtl_boundary_layer"
+    ],
+    "label": "Blasius flat-plate similarity solution",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.prandtl_boundary_layer"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.separation_drag",
+    "key_prerequisites": [
+      "fluids.bt.blasius_solution"
+    ],
+    "label": "Adverse pressure gradients and flow separation",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.blasius_solution"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.hydrodynamic_stability",
+    "key_prerequisites": [
+      "fluids.iv.navier_stokes",
+      "ode.stability"
+    ],
+    "label": "Linear hydrodynamic stability: Rayleigh and Orr-Sommerfeld",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.navier_stokes",
+      "ode.stability"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.compressible_isentropic",
+    "key_prerequisites": [
+      "fluids.iv.euler_equations",
+      "thermo.laws.adiabatic_process"
+    ],
+    "label": "Compressible gas dynamics and sound speed",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.euler_equations",
+      "thermo.laws.adiabatic_process"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.normal_shocks",
+    "key_prerequisites": [
+      "fluids.bt.compressible_isentropic",
+      "thermo.ent.second_law"
+    ],
+    "label": "Rankine-Hugoniot jump relations and normal shocks",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.compressible_isentropic",
+      "thermo.ent.second_law"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.reynolds_averaging",
+    "key_prerequisites": [
+      "fluids.iv.navier_stokes",
+      "stat.adv.covariance"
+    ],
+    "label": "Reynolds decomposition and Reynolds stress",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.iv.navier_stokes",
+      "stat.adv.covariance"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
+    "domain": "continuum_fluid_mechanics",
+    "grading_type": "numeric",
+    "id": "fluids.bt.kolmogorov_cascade",
+    "key_prerequisites": [
+      "fluids.bt.reynolds_averaging",
+      "fluids.bt.buckingham_pi"
+    ],
+    "label": "Energy cascade and Kolmogorov scaling",
+    "mastery_threshold": {
+      "avg_time_seconds": 60,
+      "streak": 10
+    },
+    "prerequisites": [
+      "fluids.bt.reynolds_averaging",
+      "fluids.bt.buckingham_pi"
+    ],
+    "subdomain": "fluids.boundary_turbulence"
+  },
+  {
     "domain": "data_structures_algorithms",
     "grading_type": "numeric",
     "id": "dsa.foundations.cost",

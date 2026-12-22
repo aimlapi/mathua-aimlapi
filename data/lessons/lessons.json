@@ -14318,5 +14318,205 @@
   {
     "concept_id": "info.adv.broadcast_degraded",
     "source": "authored/info.adv.broadcast_degraded.md"
+  },
+  {
+    "concept_id": "fluids.kin.continuum_hypothesis",
+    "source": "authored/fluids.kin.continuum_hypothesis.md"
+  },
+  {
+    "concept_id": "fluids.kin.lagrangian_eulerian",
+    "source": "authored/fluids.kin.lagrangian_eulerian.md"
+  },
+  {
+    "concept_id": "fluids.kin.material_derivative",
+    "source": "authored/fluids.kin.material_derivative.md"
+  },
+  {
+    "concept_id": "fluids.kin.streamlines_pathlines",
+    "source": "authored/fluids.kin.streamlines_pathlines.md"
+  },
+  {
+    "concept_id": "fluids.kin.deformation_gradient",
+    "source": "authored/fluids.kin.deformation_gradient.md"
+  },
+  {
+    "concept_id": "fluids.kin.strain_tensors",
+    "source": "authored/fluids.kin.strain_tensors.md"
+  },
+  {
+    "concept_id": "fluids.kin.rate_of_strain",
+    "source": "authored/fluids.kin.rate_of_strain.md"
+  },
+  {
+    "concept_id": "fluids.kin.vorticity",
+    "source": "authored/fluids.kin.vorticity.md"
+  },
+  {
+    "concept_id": "fluids.kin.circulation",
+    "source": "authored/fluids.kin.circulation.md"
+  },
+  {
+    "concept_id": "fluids.kin.stream_function",
+    "source": "authored/fluids.kin.stream_function.md"
+  },
+  {
+    "concept_id": "fluids.cons.reynolds_transport",
+    "source": "authored/fluids.cons.reynolds_transport.md"
+  },
+  {
+    "concept_id": "fluids.cons.mass_continuity",
+    "source": "authored/fluids.cons.mass_continuity.md"
+  },
+  {
+    "concept_id": "fluids.cons.cauchy_stress",
+    "source": "authored/fluids.cons.cauchy_stress.md"
+  },
+  {
+    "concept_id": "fluids.cons.cauchy_momentum",
+    "source": "authored/fluids.cons.cauchy_momentum.md"
+  },
+  {
+    "concept_id": "fluids.cons.angular_symmetry",
+    "source": "authored/fluids.cons.angular_symmetry.md"
+  },
+  {
+    "concept_id": "fluids.cons.principal_stresses",
+    "source": "authored/fluids.cons.principal_stresses.md"
+  },
+  {
+    "concept_id": "fluids.cons.hydrostatics",
+    "source": "authored/fluids.cons.hydrostatics.md"
+  },
+  {
+    "concept_id": "fluids.cons.energy_balance",
+    "source": "authored/fluids.cons.energy_balance.md"
+  },
+  {
+    "concept_id": "fluids.cons.constitutive_objectivity",
+    "source": "authored/fluids.cons.constitutive_objectivity.md"
+  },
+  {
+    "concept_id": "fluids.cons.surface_tension",
+    "source": "authored/fluids.cons.surface_tension.md"
+  },
+  {
+    "concept_id": "fluids.elas.hookes_law",
+    "source": "authored/fluids.elas.hookes_law.md"
+  },
+  {
+    "concept_id": "fluids.elas.lame_moduli",
+    "source": "authored/fluids.elas.lame_moduli.md"
+  },
+  {
+    "concept_id": "fluids.elas.navier_cauchy",
+    "source": "authored/fluids.elas.navier_cauchy.md"
+  },
+  {
+    "concept_id": "fluids.elas.compatibility",
+    "source": "authored/fluids.elas.compatibility.md"
+  },
+  {
+    "concept_id": "fluids.elas.airy_stress",
+    "source": "authored/fluids.elas.airy_stress.md"
+  },
+  {
+    "concept_id": "fluids.elas.euler_bernoulli_beam",
+    "source": "authored/fluids.elas.euler_bernoulli_beam.md"
+  },
+  {
+    "concept_id": "fluids.elas.saint_venant_torsion",
+    "source": "authored/fluids.elas.saint_venant_torsion.md"
+  },
+  {
+    "concept_id": "fluids.elas.strain_energy",
+    "source": "authored/fluids.elas.strain_energy.md"
+  },
+  {
+    "concept_id": "fluids.elas.elastic_waves",
+    "source": "authored/fluids.elas.elastic_waves.md"
+  },
+  {
+    "concept_id": "fluids.elas.buckling_euler",
+    "source": "authored/fluids.elas.buckling_euler.md"
+  },
+  {
+    "concept_id": "fluids.iv.euler_equations",
+    "source": "authored/fluids.iv.euler_equations.md"
+  },
+  {
+    "concept_id": "fluids.iv.bernoulli",
+    "source": "authored/fluids.iv.bernoulli.md"
+  },
+  {
+    "concept_id": "fluids.iv.kelvin_circulation",
+    "source": "authored/fluids.iv.kelvin_circulation.md"
+  },
+  {
+    "concept_id": "fluids.iv.potential_flow",
+    "source": "authored/fluids.iv.potential_flow.md"
+  },
+  {
+    "concept_id": "fluids.iv.complex_potential",
+    "source": "authored/fluids.iv.complex_potential.md"
+  },
+  {
+    "concept_id": "fluids.iv.kutta_joukowski",
+    "source": "authored/fluids.iv.kutta_joukowski.md"
+  },
+  {
+    "concept_id": "fluids.iv.navier_stokes",
+    "source": "authored/fluids.iv.navier_stokes.md"
+  },
+  {
+    "concept_id": "fluids.iv.couette_poiseuille",
+    "source": "authored/fluids.iv.couette_poiseuille.md"
+  },
+  {
+    "concept_id": "fluids.iv.vorticity_transport",
+    "source": "authored/fluids.iv.vorticity_transport.md"
+  },
+  {
+    "concept_id": "fluids.iv.stokes_creeping",
+    "source": "authored/fluids.iv.stokes_creeping.md"
+  },
+  {
+    "concept_id": "fluids.bt.buckingham_pi",
+    "source": "authored/fluids.bt.buckingham_pi.md"
+  },
+  {
+    "concept_id": "fluids.bt.reynolds_mach_froude",
+    "source": "authored/fluids.bt.reynolds_mach_froude.md"
+  },
+  {
+    "concept_id": "fluids.bt.prandtl_boundary_layer",
+    "source": "authored/fluids.bt.prandtl_boundary_layer.md"
+  },
+  {
+    "concept_id": "fluids.bt.blasius_solution",
+    "source": "authored/fluids.bt.blasius_solution.md"
+  },
+  {
+    "concept_id": "fluids.bt.separation_drag",
+    "source": "authored/fluids.bt.separation_drag.md"
+  },
+  {
+    "concept_id": "fluids.bt.hydrodynamic_stability",
+    "source": "authored/fluids.bt.hydrodynamic_stability.md"
+  },
+  {
+    "concept_id": "fluids.bt.compressible_isentropic",
+    "source": "authored/fluids.bt.compressible_isentropic.md"
+  },
+  {
+    "concept_id": "fluids.bt.normal_shocks",
+    "source": "authored/fluids.bt.normal_shocks.md"
+  },
+  {
+    "concept_id": "fluids.bt.reynolds_averaging",
+    "source": "authored/fluids.bt.reynolds_averaging.md"
+  },
+  {
+    "concept_id": "fluids.bt.kolmogorov_cascade",
+    "source": "authored/fluids.bt.kolmogorov_cascade.md"
   }
 ]

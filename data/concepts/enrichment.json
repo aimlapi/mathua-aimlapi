@@ -25116,5 +25116,346 @@
     "encompasses": [
       "info.adv.mac_capacity"
     ]
+  },
+  {
+    "id": "fluids.kin.continuum_hypothesis",
+    "encompasses": [
+      "thermo.kin.mean_free_path",
+      "mech.kin.dimensional_analysis"
+    ]
+  },
+  {
+    "id": "fluids.kin.lagrangian_eulerian",
+    "encompasses": [
+      "fluids.kin.continuum_hypothesis",
+      "mech.kin.position_velocity"
+    ]
+  },
+  {
+    "id": "fluids.kin.material_derivative",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.chain_multi"
+    ]
+  },
+  {
+    "id": "fluids.kin.streamlines_pathlines",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "ode.basics.concept"
+    ]
+  },
+  {
+    "id": "fluids.kin.deformation_gradient",
+    "encompasses": [
+      "fluids.kin.lagrangian_eulerian",
+      "calc.deriv.jacobian"
+    ]
+  },
+  {
+    "id": "fluids.kin.strain_tensors",
+    "encompasses": [
+      "fluids.kin.deformation_gradient",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "fluids.kin.rate_of_strain",
+    "encompasses": [
+      "fluids.kin.material_derivative",
+      "fluids.kin.strain_tensors"
+    ]
+  },
+  {
+    "id": "fluids.kin.vorticity",
+    "encompasses": [
+      "fluids.kin.rate_of_strain",
+      "calc.vec.curl"
+    ]
+  },
+  {
+    "id": "fluids.kin.circulation",
+    "encompasses": [
+      "fluids.kin.vorticity",
+      "calc.vec.greens_theorem"
+    ]
+  },
+  {
+    "id": "fluids.kin.stream_function",
+    "encompasses": [
+      "fluids.kin.streamlines_pathlines",
+      "calc.vec.divergence"
+    ]
+  },
+  {
+    "id": "fluids.cons.reynolds_transport",
+    "encompasses": [
+      "fluids.kin.material_derivative",
+      "calc.vec.divergence_theorem"
+    ]
+  },
+  {
+    "id": "fluids.cons.mass_continuity",
+    "encompasses": [
+      "fluids.cons.reynolds_transport"
+    ]
+  },
+  {
+    "id": "fluids.cons.cauchy_stress",
+    "encompasses": [
+      "fluids.cons.reynolds_transport",
+      "mech.newt.free_body"
+    ]
+  },
+  {
+    "id": "fluids.cons.cauchy_momentum",
+    "encompasses": [
+      "fluids.cons.cauchy_stress",
+      "mech.cons.linear_momentum"
+    ]
+  },
+  {
+    "id": "fluids.cons.angular_symmetry",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "mech.rot.torque_angmom"
+    ]
+  },
+  {
+    "id": "fluids.cons.principal_stresses",
+    "encompasses": [
+      "fluids.cons.angular_symmetry",
+      "linalg.eigen.diagonalization"
+    ]
+  },
+  {
+    "id": "fluids.cons.hydrostatics",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum"
+    ]
+  },
+  {
+    "id": "fluids.cons.energy_balance",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "thermo.laws.heat_first_law"
+    ]
+  },
+  {
+    "id": "fluids.cons.constitutive_objectivity",
+    "encompasses": [
+      "fluids.cons.angular_symmetry",
+      "fluids.kin.rate_of_strain"
+    ]
+  },
+  {
+    "id": "fluids.cons.surface_tension",
+    "encompasses": [
+      "fluids.cons.hydrostatics",
+      "calc.vec.curvature"
+    ]
+  },
+  {
+    "id": "fluids.elas.hookes_law",
+    "encompasses": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.kin.strain_tensors"
+    ]
+  },
+  {
+    "id": "fluids.elas.lame_moduli",
+    "encompasses": [
+      "fluids.elas.hookes_law"
+    ]
+  },
+  {
+    "id": "fluids.elas.navier_cauchy",
+    "encompasses": [
+      "fluids.elas.lame_moduli",
+      "fluids.cons.cauchy_momentum"
+    ]
+  },
+  {
+    "id": "fluids.elas.compatibility",
+    "encompasses": [
+      "fluids.kin.strain_tensors",
+      "fluids.elas.navier_cauchy"
+    ]
+  },
+  {
+    "id": "fluids.elas.airy_stress",
+    "encompasses": [
+      "fluids.elas.compatibility"
+    ]
+  },
+  {
+    "id": "fluids.elas.euler_bernoulli_beam",
+    "encompasses": [
+      "fluids.elas.lame_moduli",
+      "ode.boundary_value"
+    ]
+  },
+  {
+    "id": "fluids.elas.saint_venant_torsion",
+    "encompasses": [
+      "fluids.elas.airy_stress",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "fluids.elas.strain_energy",
+    "encompasses": [
+      "fluids.elas.hookes_law",
+      "mech.cons.work_energy"
+    ]
+  },
+  {
+    "id": "fluids.elas.elastic_waves",
+    "encompasses": [
+      "fluids.elas.navier_cauchy",
+      "ode.pde.wave"
+    ]
+  },
+  {
+    "id": "fluids.elas.buckling_euler",
+    "encompasses": [
+      "fluids.elas.euler_bernoulli_beam",
+      "ode.boundary.eigenfunction"
+    ]
+  },
+  {
+    "id": "fluids.iv.euler_equations",
+    "encompasses": [
+      "fluids.cons.cauchy_momentum",
+      "fluids.cons.mass_continuity"
+    ]
+  },
+  {
+    "id": "fluids.iv.bernoulli",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "mech.cons.energy_conservation"
+    ]
+  },
+  {
+    "id": "fluids.iv.kelvin_circulation",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "fluids.kin.circulation"
+    ]
+  },
+  {
+    "id": "fluids.iv.potential_flow",
+    "encompasses": [
+      "fluids.iv.kelvin_circulation",
+      "ode.pde.laplace_eq"
+    ]
+  },
+  {
+    "id": "fluids.iv.complex_potential",
+    "encompasses": [
+      "fluids.iv.potential_flow",
+      "complex.adv.conformal"
+    ]
+  },
+  {
+    "id": "fluids.iv.kutta_joukowski",
+    "encompasses": [
+      "fluids.iv.complex_potential",
+      "complex.adv.residue"
+    ]
+  },
+  {
+    "id": "fluids.iv.navier_stokes",
+    "encompasses": [
+      "fluids.cons.constitutive_objectivity",
+      "fluids.iv.euler_equations"
+    ]
+  },
+  {
+    "id": "fluids.iv.couette_poiseuille",
+    "encompasses": [
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.iv.vorticity_transport",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "fluids.kin.vorticity"
+    ]
+  },
+  {
+    "id": "fluids.iv.stokes_creeping",
+    "encompasses": [
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.bt.buckingham_pi",
+    "encompasses": [
+      "mech.kin.dimensional_analysis",
+      "fluids.iv.navier_stokes"
+    ]
+  },
+  {
+    "id": "fluids.bt.reynolds_mach_froude",
+    "encompasses": [
+      "fluids.bt.buckingham_pi"
+    ]
+  },
+  {
+    "id": "fluids.bt.prandtl_boundary_layer",
+    "encompasses": [
+      "fluids.bt.reynolds_mach_froude",
+      "ode.asymptotic.boundary_layer"
+    ]
+  },
+  {
+    "id": "fluids.bt.blasius_solution",
+    "encompasses": [
+      "fluids.bt.prandtl_boundary_layer"
+    ]
+  },
+  {
+    "id": "fluids.bt.separation_drag",
+    "encompasses": [
+      "fluids.bt.blasius_solution"
+    ]
+  },
+  {
+    "id": "fluids.bt.hydrodynamic_stability",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "ode.stability"
+    ]
+  },
+  {
+    "id": "fluids.bt.compressible_isentropic",
+    "encompasses": [
+      "fluids.iv.euler_equations",
+      "thermo.laws.adiabatic_process"
+    ]
+  },
+  {
+    "id": "fluids.bt.normal_shocks",
+    "encompasses": [
+      "fluids.bt.compressible_isentropic",
+      "thermo.ent.second_law"
+    ]
+  },
+  {
+    "id": "fluids.bt.reynolds_averaging",
+    "encompasses": [
+      "fluids.iv.navier_stokes",
+      "stat.adv.covariance"
+    ]
+  },
+  {
+    "id": "fluids.bt.kolmogorov_cascade",
+    "encompasses": [
+      "fluids.bt.reynolds_averaging",
+      "fluids.bt.buckingham_pi"
+    ]
   }
 ]

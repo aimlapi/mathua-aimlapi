@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,580 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 36 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 42 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,580 / 3,580 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,580 entries across 3,580 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 3,630 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 37 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 43 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 3,630 / 3,630 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 3,630 entries across 3,630 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,580 files, 10,740 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,580 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 3,630 files, 10,890 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 3,630 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 35 of 35 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 36 of 36 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -516,7 +516,7 @@ Wave 21 is complete. It adds 50 concepts in `game_theory`, course `games` with 1
 
 Wave 22 is complete. It adds 50 concepts in `information_theory`, course `infotheory` with 19 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/informationtheory` across 23 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 22 as delivered and `docs/expansion-waves/wave-22-review.md` records the wave review.
 
-- [ ] **Task 5.3 — Wave 23: Continuum Mechanics & Fluid Dynamics (`continuum_fluid_mechanics`, course `fluids`, +50 concepts)**
+- [x] **Task 5.3 — Wave 23: Continuum Mechanics & Fluid Dynamics (`continuum_fluid_mechanics`, course `fluids`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `fluids.kinematics` — Lagrangian vs Eulerian descriptions, material derivative, deformation
        gradient, strain and rate-of-strain tensors, vorticity and circulation, streamlines and
@@ -535,6 +535,10 @@ Wave 22 is complete. It adds 50 concepts in `information_theory`, course `infoth
        turbulence scaling
   - **Prerequisites:** `calc3`, `complex_numbers`, `differential_equations.{pde,pde_theory}`,
     `classical_mechanics`.
+
+#### Wave 23 completion record (2026-12-21)
+
+Wave 23 is complete. It adds 50 concepts in `continuum_fluid_mechanics`, course `fluids` with 17 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/continuumfluids` across 19 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 23 as delivered and `docs/expansion-waves/wave-23-review.md` records the wave review.
 
 - [ ] **Task 5.4 — Wave 24: Financial Mathematics & Quantitative Finance (`financial_math`, course `finmath`, +50 concepts)**
   - **Subdomains (10 concepts each):**

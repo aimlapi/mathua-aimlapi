@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Reynolds, Mach and Froude similarity numbers: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Reynolds, Mach and Froude similarity numbers",
+      "Identify the variables, constraints and hypotheses in Reynolds, Mach and Froude similarity numbers",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Reynolds, Mach and Froude similarity numbers: core result",
+    "subgoals": [
+      "Explain the central statement for Reynolds, Mach and Froude similarity numbers in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Reynolds, Mach and Froude similarity numbers: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Reynolds, Mach and Froude similarity numbers",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

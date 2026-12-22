@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Traction vector and Cauchy stress tensor: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Traction vector and Cauchy stress tensor",
+      "Identify the variables, constraints and hypotheses in Traction vector and Cauchy stress tensor",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Traction vector and Cauchy stress tensor: core result",
+    "subgoals": [
+      "Explain the central statement for Traction vector and Cauchy stress tensor in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Traction vector and Cauchy stress tensor: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Traction vector and Cauchy stress tensor",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

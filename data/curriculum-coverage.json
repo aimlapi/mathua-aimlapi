@@ -854,29 +854,32 @@
     {
       "code": "74",
       "label": "Mechanics of deformable solids",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        23
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "continuum_fluid_mechanics"
       ],
+      "existing_subdomains": [
+        "fluids.elasticity"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
       "code": "76",
       "label": "Fluid mechanics",
-      "status": "planned",
-      "existing_domains": [],
-      "existing_subdomains": [],
-      "planned_waves": [
-        23
-      ],
-      "planned_domains": [
+      "status": "covered",
+      "existing_domains": [
         "continuum_fluid_mechanics"
       ],
+      "existing_subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1328,26 +1331,6 @@
   ],
   "planned_waves": [
     {
-      "wave": 23,
-      "domain": "continuum_fluid_mechanics",
-      "course": "fluids",
-      "concepts": 50,
-      "subdomains": [
-        "fluids.kinematics",
-        "fluids.conservation",
-        "fluids.elasticity",
-        "fluids.inviscid_viscous",
-        "fluids.boundary_turbulence"
-      ],
-      "msc": [
-        "74",
-        "76"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
-    {
       "wave": 24,
       "domain": "financial_math",
       "course": "finmath",
@@ -1717,6 +1700,26 @@
       ],
       "msc": [
         "94"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 23,
+      "domain": "continuum_fluid_mechanics",
+      "course": "fluids",
+      "concepts": 50,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.elasticity",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "msc": [
+        "74",
+        "76"
       ],
       "physics_areas": [],
       "kind": "new_domain",

@@ -3324,5 +3324,30 @@
       "info.adv.slepian_wolf",
       "info.adv.broadcast_degraded"
     ]
+  },
+  {
+    "id": "fluids",
+    "name": "Continuum Mechanics and Fluid Dynamics",
+    "grade": "university",
+    "description": "Continuum kinematics, stress and conservation laws, linear elasticity, Euler and Navier-Stokes fluid dynamics, potential flows, boundary layers, compressible shocks and turbulence scaling.",
+    "targets": [
+      "fluids.kin.stream_function",
+      "fluids.cons.principal_stresses",
+      "fluids.cons.energy_balance",
+      "fluids.cons.surface_tension",
+      "fluids.elas.saint_venant_torsion",
+      "fluids.elas.strain_energy",
+      "fluids.elas.elastic_waves",
+      "fluids.elas.buckling_euler",
+      "fluids.iv.bernoulli",
+      "fluids.iv.kutta_joukowski",
+      "fluids.iv.couette_poiseuille",
+      "fluids.iv.vorticity_transport",
+      "fluids.iv.stokes_creeping",
+      "fluids.bt.separation_drag",
+      "fluids.bt.hydrodynamic_stability",
+      "fluids.bt.normal_shocks",
+      "fluids.bt.kolmogorov_cascade"
+    ]
   }
 ]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Exact viscous solutions: Couette and Poiseuille flows: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Exact viscous solutions: Couette and Poiseuille flows",
+      "Identify the variables, constraints and hypotheses in Exact viscous solutions: Couette and Poiseuille flows",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Exact viscous solutions: Couette and Poiseuille flows: core result",
+    "subgoals": [
+      "Explain the central statement for Exact viscous solutions: Couette and Poiseuille flows in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Exact viscous solutions: Couette and Poiseuille flows: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Exact viscous solutions: Couette and Poiseuille flows",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

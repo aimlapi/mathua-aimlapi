@@ -12,19 +12,19 @@ assessed; `3` is a candidate, not a decision. Regenerate with `-band 2` or `-ban
 
 | Metric | Value |
 |---|---|
-| Total concepts | 3580 |
-| Total units | 231 |
+| Total concepts | 3630 |
+| Total units | 236 |
 | Minimum unit size | 1 |
 | Median unit size | 10 |
 | Maximum unit size | 82 |
 | Singleton units | 29 |
-| Units with <= 3 concepts | 54 |
+| Units with <= 3 concepts | 55 |
 | Units with > 25 concepts | 53 |
 | Units with > 50 concepts | 11 |
-| Cross-unit prerequisite edges (derived) | 850 |
+| Cross-unit prerequisite edges (derived) | 882 |
 | Backward band edges | 0 |
 
-If the learner is assessed once per unit, then 231 assessments cover the corpus, and the
+If the learner is assessed once per unit, then 236 assessments cover the corpus, and the
 median is one assessment per 10 concepts. That is the frequency question this report
 exists to make concrete.
 
@@ -90,6 +90,11 @@ exists to make concrete.
 | `complex_numbers.b10` | complex_numbers | 10 | 2 | 2 | 32–32 |
 | `complex_numbers.b11` | complex_numbers | 11 | 26 | 4 | 33–35 |
 | `complex_numbers.b12` | complex_numbers | 12 | 30 | 5 | 36–38 |
+| `continuum_fluid_mechanics.b15` | continuum_fluid_mechanics | 15 | 2 | 1 | 46–47 |
+| `continuum_fluid_mechanics.b16` | continuum_fluid_mechanics | 16 | 9 | 2 | 48–50 |
+| `continuum_fluid_mechanics.b17` | continuum_fluid_mechanics | 17 | 13 | 4 | 51–53 |
+| `continuum_fluid_mechanics.b18` | continuum_fluid_mechanics | 18 | 18 | 3 | 54–56 |
+| `continuum_fluid_mechanics.b19` | continuum_fluid_mechanics | 19 | 8 | 2 | 57–59 |
 | `data_structures_algorithms.b9` | data_structures_algorithms | 9 | 4 | 2 | 28–29 |
 | `data_structures_algorithms.b10` | data_structures_algorithms | 10 | 11 | 4 | 30–32 |
 | `differential_equations.b11` | differential_equations | 11 | 6 | 2 | 33–35 |
@@ -277,17 +282,17 @@ at every width.
 
 | Band width | Units | Median | Max | Singletons | <=3 | >25 | Backward |
 |---|---|---|---|---|---|---|---|
-| 2 | 317 | 8 | 56 | 41 | 84 | 34 | 0 |
-| 3 | 231 | 10 | 82 | 29 | 54 | 53 | 0 |
-| 4 | 184 | 13 | 86 | 17 | 38 | 56 | 0 |
-| 5 | 153 | 17 | 104 | 9 | 24 | 54 | 0 |
-| 6 | 139 | 19 | 130 | 10 | 23 | 54 | 0 |
-| 8 | 114 | 21 | 117 | 9 | 19 | 53 | 0 |
-| 10 | 93 | 26 | 145 | 4 | 11 | 47 | 0 |
-| 12 | 90 | 34 | 191 | 2 | 9 | 53 | 0 |
-| 15 | 76 | 38 | 172 | 1 | 3 | 45 | 0 |
-| 20 | 64 | 48 | 145 | 1 | 6 | 43 | 0 |
-| 45 | 47 | 88 | 172 | 0 | 1 | 36 | 0 |
+| 2 | 324 | 8 | 56 | 41 | 85 | 34 | 0 |
+| 3 | 236 | 10 | 82 | 29 | 55 | 53 | 0 |
+| 4 | 188 | 13 | 86 | 17 | 39 | 56 | 0 |
+| 5 | 156 | 17 | 104 | 9 | 24 | 54 | 0 |
+| 6 | 142 | 19 | 130 | 10 | 24 | 55 | 0 |
+| 8 | 117 | 21 | 117 | 9 | 20 | 54 | 0 |
+| 10 | 95 | 26 | 145 | 4 | 11 | 48 | 0 |
+| 12 | 92 | 34 | 191 | 2 | 10 | 54 | 0 |
+| 15 | 77 | 38 | 172 | 1 | 3 | 46 | 0 |
+| 20 | 65 | 48 | 145 | 1 | 6 | 44 | 0 |
+| 45 | 48 | 88 | 172 | 0 | 1 | 37 | 0 |
 
 **No width is clean.** Small widths fragment, at 3 there are 29 singleton units, which is a
 quiz per concept and is exactly what §12 rules out. Large widths stop fragmenting but produce
@@ -304,7 +309,7 @@ The subdomain condensation of the concept DAG **contains cycles**: grouping conc
 subdomain discards the per-concept ordering, so a concept in subdomain A can be a
 prerequisite of one in subdomain B whose other members depend on A.
 
-**299 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
+**304 of 125 subdomains cannot be levelled**, they sit inside a cycle, or downstream
 of one, so no depth function exists for them at all. (Tarjan puts 26 inside cycles and
 the remaining 34 behind them; Kahn cannot order either group, because ordering a node
 requires its predecessors to be ordered first.) An implementation that ignores this
@@ -448,246 +453,252 @@ Unresolvable subdomains:
 `fa.spectral_theory`
 `fa.topological_vs`
 
+`fluids.boundary_turbulence`
+`fluids.conservation`
+`fluids.elasticity`
+`fluids.inviscid_viscous`
+
+`fluids.kinematics`
 `frac.compare`
 `frac.div`
 `frac.mixed`
-`frac.mult`
 
+`frac.mult`
 `frac.sub`
 `fractions.addition`
 `fractions.concept`
-`fractions.division`
 
+`fractions.division`
 `fractions.equivalence`
 `fractions.mixed`
 `fractions.multiplication`
-`fractions.subtraction`
 
+`fractions.subtraction`
 `games.cooperative`
 `games.extensive_form`
 `games.incomplete_info`
-`games.mechanisms_auctions`
 
+`games.mechanisms_auctions`
 `games.normal_form`
 `geometry.basics`
 `geometry.coordinate`
-`geometry.solid`
 
+`geometry.solid`
 `geometry.transform`
 `graph_theory.basics`
 `graph_theory.coloring`
-`graph_theory.connectivity`
 
+`graph_theory.connectivity`
 `graph_theory.extremal`
 `graph_theory.flows`
 `graph_theory.matching`
-`graph_theory.planarity`
 
+`graph_theory.planarity`
 `graph_theory.spectral`
 `info.advanced`
 `info.channel_capacity`
-`info.continuous`
 
+`info.continuous`
 `info.measures`
 `info.source_coding`
 `linear_algebra.decompositions`
-`linear_algebra.determinants`
 
+`linear_algebra.determinants`
 `linear_algebra.eigenvalues`
 `linear_algebra.functional`
 `linear_algebra.inner_product`
-`linear_algebra.iterative`
 
+`linear_algebra.iterative`
 `linear_algebra.matrices`
 `linear_algebra.multilinear`
 `linear_algebra.stability`
-`linear_algebra.systems`
 
+`linear_algebra.systems`
 `linear_algebra.transformations`
 `linear_algebra.vectors`
 `logic.computability_types`
-`logic.first_order`
 
+`logic.first_order`
 `logic.model_theory`
 `logic.proof_theory`
 `logic.set_theory`
-`machine_learning.causal`
 
+`machine_learning.causal`
 `machine_learning.classification`
 `machine_learning.data`
 `machine_learning.evaluation`
-`machine_learning.kernels`
 
+`machine_learning.kernels`
 `machine_learning.learning_theory`
 `machine_learning.neural_networks`
 `machine_learning.nlp`
-`machine_learning.probabilistic`
 
+`machine_learning.probabilistic`
 `machine_learning.regression`
 `machine_learning.reinforcement`
 `machine_learning.robustness`
-`machine_learning.trees`
 
+`machine_learning.trees`
 `machine_learning.unsupervised`
 `mech.conservation`
 `mech.kinematics`
-`mech.newtonian`
 
+`mech.newtonian`
 `mech.oscillations_analytical`
 `mech.rotation_gravity`
 `number_theory.additive`
-`number_theory.advanced`
 
+`number_theory.advanced`
 `number_theory.analytic`
 `number_theory.applications`
 `number_theory.basics`
-`number_theory.computational`
 
+`number_theory.computational`
 `number_theory.diophantine`
 `numerical_analysis.errors`
 `numerical_analysis.fourier`
-`numerical_analysis.integration`
 
+`numerical_analysis.integration`
 `numerical_analysis.pde`
 `numerical_analysis.roots`
 `numerical_analysis.sparse`
-`numerical_analysis.stochastic`
 
+`numerical_analysis.stochastic`
 `optimization.adaptive`
 `optimization.advanced`
 `optimization.conic_apps`
-`optimization.constrained`
 
+`optimization.constrained`
 `optimization.control`
 `optimization.convex`
 `optimization.decomposition`
-`optimization.discrete`
 
+`optimization.discrete`
 `optimization.foundations`
 `optimization.large_scale`
 `optimization.learning`
-`optimization.mip`
 
+`optimization.mip`
 `optimization.multiobjective`
 `optimization.nonsmooth`
 `optimization.numerical`
-`optimization.saddle`
 
+`optimization.saddle`
 `optimization.stochastic`
 `optimization.structured`
 `optimization.unconstrained`
-`optimization.variance_reduced`
 
+`optimization.variance_reduced`
 `prealgebra.decimals`
 `prealgebra.equations`
 `prealgebra.exponents`
-`prealgebra.inequalities`
 
+`prealgebra.inequalities`
 `prealgebra.measurement`
 `prealgebra.negatives`
 `prealgebra.percentages`
-`prealgebra.ratios`
 
+`prealgebra.ratios`
 `prealgebra.variables`
 `precalculus.analytic`
 `precalculus.conics`
-`precalculus.discrete`
 
+`precalculus.discrete`
 `precalculus.exponential`
 `precalculus.functions`
 `precalculus.parametric`
-`precalculus.polar`
 
+`precalculus.polar`
 `precalculus.polynomials`
 `precalculus.rational`
 `precalculus.sequences`
-`precalculus.systems`
 
+`precalculus.systems`
 `precalculus.trig`
 `precalculus.vectors`
 `probability_theory.characteristic`
-`probability_theory.combinatorial`
 
+`probability_theory.combinatorial`
 `probability_theory.concentration`
 `probability_theory.convergence`
 `probability_theory.distributions`
-`probability_theory.foundations`
 
+`probability_theory.foundations`
 `probability_theory.information`
 `probability_theory.joint`
 `probability_theory.joint_distributions`
-`probability_theory.limits`
 
+`probability_theory.limits`
 `probability_theory.moments`
 `probability_theory.multivariate`
 `probability_theory.processes`
-`probability_theory.random_variables`
 
+`probability_theory.random_variables`
 `probability_theory.reliability`
 `probability_theory.statistics`
 `probability_theory.stochastic_calculus`
-`qm.formalism_3d`
 
+`qm.formalism_3d`
 `qm.foundations`
 `qm.one_d`
 `qm.spin_approx`
-`qm.waves_optics`
 
+`qm.waves_optics`
 `real_analysis.deriv`
 `real_analysis.limit`
 `real_analysis.measure`
-`real_analysis.metric`
 
+`real_analysis.metric`
 `real_analysis.order`
 `real_analysis.seq`
 `statistics.advanced`
-`statistics.central_tendency`
 
+`statistics.central_tendency`
 `statistics.data_collection`
 `statistics.data_representation`
 `statistics.distributions`
-`statistics.inference`
 
+`statistics.inference`
 `statistics.probability`
 `statistics.regression`
 `statistics.spread`
-`thermo.entropy_engines`
 
+`thermo.entropy_engines`
 `thermo.kinetic_ensembles`
 `thermo.laws`
 `thermo.potentials`
-`thermo.quantum_stat`
 
+`thermo.quantum_stat`
 `topology.algebraic`
 `topology.basics`
 `topology.compact`
-`topology.connected`
 
+`topology.connected`
 `topology.constructions`
 `topology.covering`
 `topology.differential`
-`topology.dimension`
 
+`topology.dimension`
 `topology.geometric`
 `topology.homological`
 `topology.invariants`
-`topology.knot`
 
+`topology.knot`
 `topology.manifolds`
 `topology.metrization`
 `topology.separation`
-`topology.surfaces`
 
+`topology.surfaces`
 `trigonometry.advanced`
 `trigonometry.equations`
 `trigonometry.functions`
-`trigonometry.graphs`
 
+`trigonometry.graphs`
 `trigonometry.hyperbolic`
 `trigonometry.identities`
 `trigonometry.spherical`
 
-Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3580
+Concept depth is a proper topological ranking on an acyclic graph, so it resolves all 3630
 concepts and yields zero backward band edges by construction.
 
 ## Validation findings

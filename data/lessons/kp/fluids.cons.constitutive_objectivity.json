@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Constitutive modeling and frame indifference: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Constitutive modeling and frame indifference",
+      "Identify the variables, constraints and hypotheses in Constitutive modeling and frame indifference",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Constitutive modeling and frame indifference: core result",
+    "subgoals": [
+      "Explain the central statement for Constitutive modeling and frame indifference in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Constitutive modeling and frame indifference: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Constitutive modeling and frame indifference",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

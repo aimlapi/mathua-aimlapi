@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3580,
-  "unit_count": 231,
+  "concept_count": 3630,
+  "unit_count": 236,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -2008,6 +2008,133 @@
         "complex.topology.riemann_sphere"
       ],
       "concept_count": 30
+    },
+    {
+      "id": "continuum_fluid_mechanics.b15",
+      "title": "Continuum Fluid Mechanics · Stage 16",
+      "domain": "continuum_fluid_mechanics",
+      "band": 15,
+      "depth_min": 46,
+      "depth_max": 47,
+      "subdomains": [
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.kin.continuum_hypothesis",
+        "fluids.kin.lagrangian_eulerian"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "continuum_fluid_mechanics.b16",
+      "title": "Continuum Fluid Mechanics · Stage 17",
+      "domain": "continuum_fluid_mechanics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "fluids.conservation",
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.cons.cauchy_stress",
+        "fluids.cons.mass_continuity",
+        "fluids.cons.reynolds_transport",
+        "fluids.kin.deformation_gradient",
+        "fluids.kin.material_derivative",
+        "fluids.kin.rate_of_strain",
+        "fluids.kin.strain_tensors",
+        "fluids.kin.stream_function",
+        "fluids.kin.streamlines_pathlines"
+      ],
+      "concept_count": 9
+    },
+    {
+      "id": "continuum_fluid_mechanics.b17",
+      "title": "Continuum Fluid Mechanics · Stage 18",
+      "domain": "continuum_fluid_mechanics",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.conservation",
+        "fluids.inviscid_viscous",
+        "fluids.kinematics"
+      ],
+      "concept_ids": [
+        "fluids.bt.compressible_isentropic",
+        "fluids.cons.angular_symmetry",
+        "fluids.cons.cauchy_momentum",
+        "fluids.cons.constitutive_objectivity",
+        "fluids.cons.energy_balance",
+        "fluids.cons.hydrostatics",
+        "fluids.cons.principal_stresses",
+        "fluids.cons.surface_tension",
+        "fluids.iv.bernoulli",
+        "fluids.iv.euler_equations",
+        "fluids.iv.kelvin_circulation",
+        "fluids.kin.circulation",
+        "fluids.kin.vorticity"
+      ],
+      "concept_count": 13
+    },
+    {
+      "id": "continuum_fluid_mechanics.b18",
+      "title": "Continuum Fluid Mechanics · Stage 19",
+      "domain": "continuum_fluid_mechanics",
+      "band": 18,
+      "depth_min": 54,
+      "depth_max": 56,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.elasticity",
+        "fluids.inviscid_viscous"
+      ],
+      "concept_ids": [
+        "fluids.bt.buckingham_pi",
+        "fluids.bt.hydrodynamic_stability",
+        "fluids.bt.kolmogorov_cascade",
+        "fluids.bt.normal_shocks",
+        "fluids.bt.reynolds_averaging",
+        "fluids.bt.reynolds_mach_froude",
+        "fluids.elas.euler_bernoulli_beam",
+        "fluids.elas.hookes_law",
+        "fluids.elas.lame_moduli",
+        "fluids.elas.navier_cauchy",
+        "fluids.elas.strain_energy",
+        "fluids.iv.complex_potential",
+        "fluids.iv.couette_poiseuille",
+        "fluids.iv.kutta_joukowski",
+        "fluids.iv.navier_stokes",
+        "fluids.iv.potential_flow",
+        "fluids.iv.stokes_creeping",
+        "fluids.iv.vorticity_transport"
+      ],
+      "concept_count": 18
+    },
+    {
+      "id": "continuum_fluid_mechanics.b19",
+      "title": "Continuum Fluid Mechanics · Stage 20",
+      "domain": "continuum_fluid_mechanics",
+      "band": 19,
+      "depth_min": 57,
+      "depth_max": 59,
+      "subdomains": [
+        "fluids.boundary_turbulence",
+        "fluids.elasticity"
+      ],
+      "concept_ids": [
+        "fluids.bt.blasius_solution",
+        "fluids.bt.prandtl_boundary_layer",
+        "fluids.bt.separation_drag",
+        "fluids.elas.airy_stress",
+        "fluids.elas.buckling_euler",
+        "fluids.elas.compatibility",
+        "fluids.elas.elastic_waves",
+        "fluids.elas.saint_venant_torsion"
+      ],
+      "concept_count": 8
     },
     {
       "id": "data_structures_algorithms.b9",

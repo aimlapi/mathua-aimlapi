@@ -39,6 +39,7 @@ const DOMAIN_COLORS = {
   quantum_mechanics: '#a855f7',
   game_theory: '#ec4899',
   information_theory: '#14b8a6',
+  continuum_fluid_mechanics: '#06b6d4',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -78,6 +79,7 @@ const DOMAIN_COLORS_LIGHT = {
   quantum_mechanics: '#7e22ce',
   game_theory: '#be185d',
   information_theory: '#0f766e',
+  continuum_fluid_mechanics: '#0e7490',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -117,6 +119,7 @@ export const DOMAIN_ORDER = [
   'quantum_mechanics',
   'game_theory',
   'information_theory',
+  'continuum_fluid_mechanics',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -156,6 +159,7 @@ export const DOMAIN_LABELS = {
   quantum_mechanics: 'Waves, Optics & Quantum Mechanics',
   game_theory: 'Game Theory & Mechanism Design',
   information_theory: 'Information Theory',
+  continuum_fluid_mechanics: 'Continuum Mechanics & Fluid Dynamics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'

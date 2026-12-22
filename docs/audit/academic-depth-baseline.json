@@ -131,6 +131,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "continuum_fluid_mechanics",
+      "generator": "continuumfluids",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 511,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 15,
       "domain": "data_structures_algorithms",
       "generator": "dsa",
@@ -470,52 +483,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3580,
-    "domains": 36,
-    "knowledge_points": 10740,
-    "lessons_mapped": 3580
+    "concepts": 3630,
+    "domains": 37,
+    "knowledge_points": 10890,
+    "lessons_mapped": 3630
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 2968
+      "not_applicable": 3018
     },
     "definition": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "derivations": {
-      "adequate": 2608,
+      "adequate": 2658,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "misconceptions": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "notation": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "practice": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "prerequisites": {
-      "adequate": 3580
+      "adequate": 3630
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 2968
+      "not_applicable": 3018
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 2968
+      "not_applicable": 3018
     },
     "worked_examples": {
-      "adequate": 3580
+      "adequate": 3630
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -531,7 +544,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3580
+    "strong": 3630
   },
   "weak_examples": []
 }

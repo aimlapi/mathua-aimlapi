@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Surface tension and Young-Laplace jump: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Surface tension and Young-Laplace jump",
+      "Identify the variables, constraints and hypotheses in Surface tension and Young-Laplace jump",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Surface tension and Young-Laplace jump: core result",
+    "subgoals": [
+      "Explain the central statement for Surface tension and Young-Laplace jump in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Surface tension and Young-Laplace jump: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Surface tension and Young-Laplace jump",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]
