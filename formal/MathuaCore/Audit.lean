@@ -88,7 +88,7 @@ private def collectDeclAxioms (env : Environment) (declName : Name) : IO (Array 
     fileMap  := FileMap.ofString ""
   }
   let state : Core.State := { env := env }
-  let (axioms, _) ← (Lean.collectAxioms declName).toIO ctx state
+  let (axioms, _) ← Core.CoreM.toIO (Lean.collectAxioms declName) ctx state
   return axioms
 
 private def auditTarget (env : Environment) (spec : TargetSpec) : IO (Array String) := do
