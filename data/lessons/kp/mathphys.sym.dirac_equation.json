@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Dirac equation, spinors and antiparticles: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Dirac equation, spinors and antiparticles",
+      "Identify the variables, constraints and hypotheses in Dirac equation, spinors and antiparticles",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Dirac equation, spinors and antiparticles: core result",
+    "subgoals": [
+      "Explain the central statement for Dirac equation, spinors and antiparticles in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Dirac equation, spinors and antiparticles: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Dirac equation, spinors and antiparticles",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

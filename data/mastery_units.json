@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3985,
-  "unit_count": 280,
+  "concept_count": 4035,
+  "unit_count": 289,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -5462,6 +5462,186 @@
         "bio.bn.integrate_fire"
       ],
       "concept_count": 3
+    },
+    {
+      "id": "mathematical_physics.b14",
+      "title": "Mathematical Physics · Stage 15",
+      "domain": "mathematical_physics",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 42,
+      "subdomains": [
+        "mathphys.relativity_gauge"
+      ],
+      "concept_ids": [
+        "mathphys.rg.lorentzian_causal"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "mathematical_physics.b15",
+      "title": "Mathematical Physics · Stage 16",
+      "domain": "mathematical_physics",
+      "band": 15,
+      "depth_min": 47,
+      "depth_max": 47,
+      "subdomains": [
+        "mathphys.relativity_gauge"
+      ],
+      "concept_ids": [
+        "mathphys.rg.timelike_geodesics"
+      ],
+      "concept_count": 1
+    },
+    {
+      "id": "mathematical_physics.b16",
+      "title": "Mathematical Physics · Stage 17",
+      "domain": "mathematical_physics",
+      "band": 16,
+      "depth_min": 48,
+      "depth_max": 50,
+      "subdomains": [
+        "mathphys.relativity_gauge",
+        "mathphys.symplectic"
+      ],
+      "concept_ids": [
+        "mathphys.rg.einstein_equations",
+        "mathphys.rg.energy_singularities",
+        "mathphys.rg.gauge_bundles",
+        "mathphys.rg.instantons_selfdual",
+        "mathphys.rg.kerr_black_holes",
+        "mathphys.rg.schwarzschild",
+        "mathphys.rg.yang_mills",
+        "mathphys.symp.darboux_theorem",
+        "mathphys.symp.hamiltonian_vf",
+        "mathphys.symp.symplectic_manifolds"
+      ],
+      "concept_count": 10
+    },
+    {
+      "id": "mathematical_physics.b17",
+      "title": "Mathematical Physics · Stage 18",
+      "domain": "mathematical_physics",
+      "band": 17,
+      "depth_min": 51,
+      "depth_max": 53,
+      "subdomains": [
+        "mathphys.relativity_gauge",
+        "mathphys.symplectic"
+      ],
+      "concept_ids": [
+        "mathphys.rg.topological_charges",
+        "mathphys.symp.action_angle",
+        "mathphys.symp.canonical_transforms",
+        "mathphys.symp.lagrangian_submanifolds",
+        "mathphys.symp.liouville_integrability",
+        "mathphys.symp.marsden_weinstein",
+        "mathphys.symp.momentum_maps",
+        "mathphys.symp.poisson_brackets"
+      ],
+      "concept_count": 8
+    },
+    {
+      "id": "mathematical_physics.b19",
+      "title": "Mathematical Physics · Stage 20",
+      "domain": "mathematical_physics",
+      "band": 19,
+      "depth_min": 58,
+      "depth_max": 59,
+      "subdomains": [
+        "mathphys.statmech_rigorous"
+      ],
+      "concept_ids": [
+        "mathphys.sm.dlr_equations",
+        "mathphys.sm.griffiths_fkg",
+        "mathphys.sm.lattice_gibbs",
+        "mathphys.sm.thermodynamic_limit",
+        "mathphys.sm.transfer_matrix"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "mathematical_physics.b20",
+      "title": "Mathematical Physics · Stage 21",
+      "domain": "mathematical_physics",
+      "band": 20,
+      "depth_min": 60,
+      "depth_max": 61,
+      "subdomains": [
+        "mathphys.statmech_rigorous"
+      ],
+      "concept_ids": [
+        "mathphys.sm.block_spin_rg",
+        "mathphys.sm.high_temp_cluster",
+        "mathphys.sm.lee_yang",
+        "mathphys.sm.peierls_argument",
+        "mathphys.sm.rg_universality"
+      ],
+      "concept_count": 5
+    },
+    {
+      "id": "mathematical_physics.b22",
+      "title": "Mathematical Physics · Stage 23",
+      "domain": "mathematical_physics",
+      "band": 22,
+      "depth_min": 67,
+      "depth_max": 68,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.qs.deficiency_indices",
+        "mathphys.qs.hilbert_axioms",
+        "mathphys.sym.wigner_theorem"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "mathematical_physics.b23",
+      "title": "Mathematical Physics · Stage 24",
+      "domain": "mathematical_physics",
+      "band": 23,
+      "depth_min": 69,
+      "depth_max": 71,
+      "subdomains": [
+        "mathphys.quantum_spectral",
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.qs.kato_rellich",
+        "mathphys.qs.minmax_courant",
+        "mathphys.qs.moller_scattering",
+        "mathphys.qs.path_integrals",
+        "mathphys.qs.quadratic_forms",
+        "mathphys.qs.schrodinger_spectrum",
+        "mathphys.qs.stone_unitary",
+        "mathphys.qs.wiener_feynman_kac",
+        "mathphys.sym.lorentz_group",
+        "mathphys.sym.projective_reps",
+        "mathphys.sym.su2_so3_spinors",
+        "mathphys.sym.wigner_eckart"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "mathematical_physics.b24",
+      "title": "Mathematical Physics · Stage 25",
+      "domain": "mathematical_physics",
+      "band": 24,
+      "depth_min": 72,
+      "depth_max": 74,
+      "subdomains": [
+        "mathphys.symmetry_reps"
+      ],
+      "concept_ids": [
+        "mathphys.sym.clifford_algebras",
+        "mathphys.sym.cpt_discrete",
+        "mathphys.sym.dirac_equation",
+        "mathphys.sym.poincare_algebra",
+        "mathphys.sym.wigner_classification"
+      ],
+      "concept_count": 5
     },
     {
       "id": "number_theory.b2",

@@ -44,18 +44,18 @@ Every figure below was verified directly against the repository guards (`scripts
 
 | Metric | Measured value | Owner / guard |
 |---|---:|---|
-| Concepts | 3,985 | `data/concepts/*.json`, `scripts/validate_graph.go` |
-| Subject domains | 42 | `data/concepts/*.json` (excluding `enrichment.json`) |
-| Courses | 49 | `data/courses.json`, `scripts/counts.py --check` |
-| Course-reachable concepts | 3,985 / 3,985 (0 unreachable) | `scripts/check_docs.py` |
-| Lesson mappings | 3,985 entries across 3,985 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
+| Concepts | 4,035 | `data/concepts/*.json`, `scripts/validate_graph.go` |
+| Subject domains | 43 | `data/concepts/*.json` (excluding `enrichment.json`) |
+| Courses | 50 | `data/courses.json`, `scripts/counts.py --check` |
+| Course-reachable concepts | 4,035 / 4,035 (0 unreachable) | `scripts/check_docs.py` |
+| Lesson mappings | 4,035 entries across 4,035 unique source files | `data/lessons/lessons.json`, `scripts/audit_lessons.py` |
 | Shared lesson files | 0 source files serving 0 extra mappings | `data/lessons/lessons.json` |
 | Byte-identical distinct lesson files | 0 groups | `data/lessons/teaching/` |
-| Knowledge-point shards | 3,985 files, 11,955 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
-| Academic-depth structural verdicts | 3,985 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
+| Knowledge-point shards | 4,035 files, 12,105 KPs (3 per concept) | `data/lessons/kp/`, `scripts/audit_lessons.py` |
+| Academic-depth structural verdicts | 4,035 `strong`; every applicable dimension `adequate` or `not_applicable` | `docs/audit/academic-depth-baseline.json` |
 | Remaining per-domain expansion slots | 0 | `docs/content-expansion.md` section 5.5 |
 | Dropped-figure orphan caption candidates | 0 paragraphs across 0 lessons | `docs/lesson-media.md`, `scripts/audit_lesson_media.py` |
-| Generator packages with recompute tests | 41 of 41 | `internal/generator/*/*_test.go` |
+| Generator packages with recompute tests | 42 of 42 | `internal/generator/*/*_test.go` |
 
 ### Existing coverage that future waves must not duplicate
 
@@ -695,7 +695,7 @@ Wave 29 is complete. It adds 105 concepts in `data_structures_algorithms` (bring
 Built **only after** Stage 3 (`functional_analysis`, `differential_geometry`) and Stage 4 (all
 four Physics domains) are complete. Uses the `proof` band in `scripts/audit_depth.py`.
 
-- [ ] **Task 6.1 — Wave 30: Mathematical Physics (`mathematical_physics`, course `mathphys`, +50 concepts)**
+- [x] **Task 6.1 — Wave 30: Mathematical Physics (`mathematical_physics`, course `mathphys`, +50 concepts)**
   - **Subdomains (10 concepts each):**
     1. `mathphys.symplectic` — symplectic manifolds, Darboux theorem, Hamiltonian vector fields,
        Poisson brackets, canonical transformations, Liouville integrability and action-angle
@@ -716,6 +716,10 @@ four Physics domains) are complete. Uses the `proof` band in `scripts/audit_dept
        topological invariants
   - **Prerequisites:** `functional_analysis`, `differential_geometry`, `classical_mechanics`,
     `electromagnetism`, `thermodynamics_statmech`, `quantum_mechanics`.
+
+#### Wave 30 completion record (2026-12-21)
+
+Wave 30 is complete. It adds 50 concepts in `mathematical_physics`, course `mathphys` with 18 measured targets reaching all 50 new concepts, 150 numeric families in `internal/generator/mathematicalphysics` across 24 reusable kinds, 50 authored lessons and 50 KP shards. The package has independent recomputation tests and the enrichment overlay publishes `encompasses` links for the 50 new concepts. The generated graph, mastery units, web concept data, flow positions and depth baseline were regenerated. `make validate`, generator tests and corpus checks pass; `data/curriculum-coverage.json` records Wave 30 as delivered and `docs/expansion-waves/wave-30-review.md` records the wave review.
 
 ---
 

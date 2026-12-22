@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Hamiltonian vector fields and Liouville volume: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Hamiltonian vector fields and Liouville volume",
+      "Identify the variables, constraints and hypotheses in Hamiltonian vector fields and Liouville volume",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Hamiltonian vector fields and Liouville volume: core result",
+    "subgoals": [
+      "Explain the central statement for Hamiltonian vector fields and Liouville volume in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Hamiltonian vector fields and Liouville volume: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Hamiltonian vector fields and Liouville volume",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -15938,5 +15938,205 @@
   {
     "concept_id": "dsa.ga.bitmask_meet_middle",
     "source": "authored/dsa.ga.bitmask_meet_middle.md"
+  },
+  {
+    "concept_id": "mathphys.symp.symplectic_manifolds",
+    "source": "authored/mathphys.symp.symplectic_manifolds.md"
+  },
+  {
+    "concept_id": "mathphys.symp.darboux_theorem",
+    "source": "authored/mathphys.symp.darboux_theorem.md"
+  },
+  {
+    "concept_id": "mathphys.symp.hamiltonian_vf",
+    "source": "authored/mathphys.symp.hamiltonian_vf.md"
+  },
+  {
+    "concept_id": "mathphys.symp.poisson_brackets",
+    "source": "authored/mathphys.symp.poisson_brackets.md"
+  },
+  {
+    "concept_id": "mathphys.symp.canonical_transforms",
+    "source": "authored/mathphys.symp.canonical_transforms.md"
+  },
+  {
+    "concept_id": "mathphys.symp.lagrangian_submanifolds",
+    "source": "authored/mathphys.symp.lagrangian_submanifolds.md"
+  },
+  {
+    "concept_id": "mathphys.symp.liouville_integrability",
+    "source": "authored/mathphys.symp.liouville_integrability.md"
+  },
+  {
+    "concept_id": "mathphys.symp.action_angle",
+    "source": "authored/mathphys.symp.action_angle.md"
+  },
+  {
+    "concept_id": "mathphys.symp.momentum_maps",
+    "source": "authored/mathphys.symp.momentum_maps.md"
+  },
+  {
+    "concept_id": "mathphys.symp.marsden_weinstein",
+    "source": "authored/mathphys.symp.marsden_weinstein.md"
+  },
+  {
+    "concept_id": "mathphys.qs.hilbert_axioms",
+    "source": "authored/mathphys.qs.hilbert_axioms.md"
+  },
+  {
+    "concept_id": "mathphys.qs.stone_unitary",
+    "source": "authored/mathphys.qs.stone_unitary.md"
+  },
+  {
+    "concept_id": "mathphys.qs.deficiency_indices",
+    "source": "authored/mathphys.qs.deficiency_indices.md"
+  },
+  {
+    "concept_id": "mathphys.qs.kato_rellich",
+    "source": "authored/mathphys.qs.kato_rellich.md"
+  },
+  {
+    "concept_id": "mathphys.qs.schrodinger_spectrum",
+    "source": "authored/mathphys.qs.schrodinger_spectrum.md"
+  },
+  {
+    "concept_id": "mathphys.qs.minmax_courant",
+    "source": "authored/mathphys.qs.minmax_courant.md"
+  },
+  {
+    "concept_id": "mathphys.qs.quadratic_forms",
+    "source": "authored/mathphys.qs.quadratic_forms.md"
+  },
+  {
+    "concept_id": "mathphys.qs.moller_scattering",
+    "source": "authored/mathphys.qs.moller_scattering.md"
+  },
+  {
+    "concept_id": "mathphys.qs.wiener_feynman_kac",
+    "source": "authored/mathphys.qs.wiener_feynman_kac.md"
+  },
+  {
+    "concept_id": "mathphys.qs.path_integrals",
+    "source": "authored/mathphys.qs.path_integrals.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_theorem",
+    "source": "authored/mathphys.sym.wigner_theorem.md"
+  },
+  {
+    "concept_id": "mathphys.sym.projective_reps",
+    "source": "authored/mathphys.sym.projective_reps.md"
+  },
+  {
+    "concept_id": "mathphys.sym.su2_so3_spinors",
+    "source": "authored/mathphys.sym.su2_so3_spinors.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_eckart",
+    "source": "authored/mathphys.sym.wigner_eckart.md"
+  },
+  {
+    "concept_id": "mathphys.sym.lorentz_group",
+    "source": "authored/mathphys.sym.lorentz_group.md"
+  },
+  {
+    "concept_id": "mathphys.sym.poincare_algebra",
+    "source": "authored/mathphys.sym.poincare_algebra.md"
+  },
+  {
+    "concept_id": "mathphys.sym.wigner_classification",
+    "source": "authored/mathphys.sym.wigner_classification.md"
+  },
+  {
+    "concept_id": "mathphys.sym.clifford_algebras",
+    "source": "authored/mathphys.sym.clifford_algebras.md"
+  },
+  {
+    "concept_id": "mathphys.sym.dirac_equation",
+    "source": "authored/mathphys.sym.dirac_equation.md"
+  },
+  {
+    "concept_id": "mathphys.sym.cpt_discrete",
+    "source": "authored/mathphys.sym.cpt_discrete.md"
+  },
+  {
+    "concept_id": "mathphys.sm.lattice_gibbs",
+    "source": "authored/mathphys.sm.lattice_gibbs.md"
+  },
+  {
+    "concept_id": "mathphys.sm.dlr_equations",
+    "source": "authored/mathphys.sm.dlr_equations.md"
+  },
+  {
+    "concept_id": "mathphys.sm.thermodynamic_limit",
+    "source": "authored/mathphys.sm.thermodynamic_limit.md"
+  },
+  {
+    "concept_id": "mathphys.sm.transfer_matrix",
+    "source": "authored/mathphys.sm.transfer_matrix.md"
+  },
+  {
+    "concept_id": "mathphys.sm.peierls_argument",
+    "source": "authored/mathphys.sm.peierls_argument.md"
+  },
+  {
+    "concept_id": "mathphys.sm.high_temp_cluster",
+    "source": "authored/mathphys.sm.high_temp_cluster.md"
+  },
+  {
+    "concept_id": "mathphys.sm.griffiths_fkg",
+    "source": "authored/mathphys.sm.griffiths_fkg.md"
+  },
+  {
+    "concept_id": "mathphys.sm.lee_yang",
+    "source": "authored/mathphys.sm.lee_yang.md"
+  },
+  {
+    "concept_id": "mathphys.sm.block_spin_rg",
+    "source": "authored/mathphys.sm.block_spin_rg.md"
+  },
+  {
+    "concept_id": "mathphys.sm.rg_universality",
+    "source": "authored/mathphys.sm.rg_universality.md"
+  },
+  {
+    "concept_id": "mathphys.rg.lorentzian_causal",
+    "source": "authored/mathphys.rg.lorentzian_causal.md"
+  },
+  {
+    "concept_id": "mathphys.rg.timelike_geodesics",
+    "source": "authored/mathphys.rg.timelike_geodesics.md"
+  },
+  {
+    "concept_id": "mathphys.rg.einstein_equations",
+    "source": "authored/mathphys.rg.einstein_equations.md"
+  },
+  {
+    "concept_id": "mathphys.rg.schwarzschild",
+    "source": "authored/mathphys.rg.schwarzschild.md"
+  },
+  {
+    "concept_id": "mathphys.rg.kerr_black_holes",
+    "source": "authored/mathphys.rg.kerr_black_holes.md"
+  },
+  {
+    "concept_id": "mathphys.rg.energy_singularities",
+    "source": "authored/mathphys.rg.energy_singularities.md"
+  },
+  {
+    "concept_id": "mathphys.rg.gauge_bundles",
+    "source": "authored/mathphys.rg.gauge_bundles.md"
+  },
+  {
+    "concept_id": "mathphys.rg.yang_mills",
+    "source": "authored/mathphys.rg.yang_mills.md"
+  },
+  {
+    "concept_id": "mathphys.rg.instantons_selfdual",
+    "source": "authored/mathphys.rg.instantons_selfdual.md"
+  },
+  {
+    "concept_id": "mathphys.rg.topological_charges",
+    "source": "authored/mathphys.rg.topological_charges.md"
   }
 ]

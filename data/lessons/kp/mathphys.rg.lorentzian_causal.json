@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Lorentzian manifolds, light cones and causal structure: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Lorentzian manifolds, light cones and causal structure",
+      "Identify the variables, constraints and hypotheses in Lorentzian manifolds, light cones and causal structure",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Lorentzian manifolds, light cones and causal structure: core result",
+    "subgoals": [
+      "Explain the central statement for Lorentzian manifolds, light cones and causal structure in one sentence",
+      "Check each step of the proof or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Lorentzian manifolds, light cones and causal structure: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Lorentzian manifolds, light cones and causal structure",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

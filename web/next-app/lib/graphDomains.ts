@@ -45,6 +45,7 @@ const DOMAIN_COLORS = {
   math_biology: '#22c55e',
   signal_control: '#eab308',
   operations_research: '#6366f1',
+  mathematical_physics: '#e11d48',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -90,6 +91,7 @@ const DOMAIN_COLORS_LIGHT = {
   math_biology: '#15803d',
   signal_control: '#a16207',
   operations_research: '#4338ca',
+  mathematical_physics: '#9f1239',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -135,6 +137,7 @@ export const DOMAIN_ORDER = [
   'math_biology',
   'signal_control',
   'operations_research',
+  'mathematical_physics',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -180,6 +183,7 @@ export const DOMAIN_LABELS = {
   math_biology: 'Mathematical Biology',
   signal_control: 'Signal Processing & Control',
   operations_research: 'Operations Research',
+  mathematical_physics: 'Mathematical Physics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'
