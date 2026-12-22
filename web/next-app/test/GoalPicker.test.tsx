@@ -54,4 +54,26 @@ describe('GoalPicker', () => {
     fireEvent.keyDown(window, { key: 'Escape' })
     expect(onClose).toHaveBeenCalled()
   })
+
+  it('paginates large concept catalogs and supports keyboard selection', () => {
+    const onSelect = vi.fn()
+    const many = Array.from({ length: 150 }, (_, i) => ({
+      id: `concept-${i}`,
+      label: `Concept ${i}`,
+      domain: 'calc1',
+    }))
+    render(<GoalPicker concepts={many} onSelect={onSelect} onClose={vi.fn()} />)
+
+    expect(screen.getByText('Concept 0')).toBeInTheDocument()
+    expect(screen.queryByText('Concept 120')).not.toBeInTheDocument()
+    expect(screen.getByText(/Showing 80 of 150/)).toBeInTheDocument()
+
+    fireEvent.click(screen.getByRole('button', { name: /Show 70 more/ }))
+    expect(screen.getByText('Concept 120')).toBeInTheDocument()
+
+    const input = screen.getByLabelText('Search concepts for a goal')
+    fireEvent.keyDown(input, { key: 'ArrowDown' })
+    fireEvent.keyDown(input, { key: 'Enter' })
+    expect(onSelect).toHaveBeenCalledWith('concept-1')
+  })
 })

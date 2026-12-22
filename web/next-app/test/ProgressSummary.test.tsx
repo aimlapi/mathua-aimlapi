@@ -1,5 +1,5 @@
-import { describe, it, expect } from 'vitest'
-import { render, screen } from '@testing-library/react'
+import { describe, it, expect, vi } from 'vitest'
+import { render, screen, fireEvent } from '@testing-library/react'
 import ProgressSummary from '../components/ProgressSummary'
 import type { Scores } from '../lib/api'
 
@@ -50,5 +50,19 @@ describe('ProgressSummary', () => {
       .filter((v): v is string => v !== null)
 
     expect(offenders, `rounded bordered boxes: ${JSON.stringify(offenders)}`).toEqual([])
+  })
+
+  it('makes weak-domain cards clickable when onSelectDomain is provided', () => {
+    const onSelectDomain = vi.fn()
+    render(
+      <ProgressSummary
+        scores={SCORES}
+        weakByDomain={{ calc1: [{ id: 'calc1.limit', label: 'Limits' }] }}
+        onSelectDomain={onSelectDomain}
+        compact
+      />,
+    )
+    fireEvent.click(screen.getByRole('button', { name: /Open Calculus I concept map/i }))
+    expect(onSelectDomain).toHaveBeenCalledWith('calc1')
   })
 })
