@@ -71,6 +71,7 @@ validate: fmt-check lint-go
 	python3 scripts/audit_solutions.py
 	python3 scripts/counts.py --check
 	python3 scripts/check_additive.py
+	python3 scripts/check_formal.py --manifest-only
 	python3 scripts/check_docs.py
 	# Frontend data the corpus checks cannot see: the allowlist, the registry and
 	# the authored shards are three lists edited by hand, and a template can be
@@ -119,3 +120,13 @@ tidy:
 
 serve:
 	go run ./cmd/mathua --serve --port 8080
+
+formal-manifest:
+	python3 scripts/check_formal.py --manifest-only
+	python3 -m unittest scripts/test_check_formal.py
+
+formal-mathlib-cache:
+	cd formal/mathlib && lake exe cache get
+
+formal-check:
+	python3 scripts/check_formal.py --verify

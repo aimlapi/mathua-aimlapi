@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "toolchain": "leanprover/lean4:v4.28.0",
+  "mathlib_rev": "v4.28.0",
+  "required_smoke_targets": [
+    "reason.assumption.induction_parts",
+    "reason.counterexample.induction_gap",
+    "reason.proof.sum_formula"
+  ],
+  "targets": [
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.induction_parts",
+      "concept_id": "discrete.proof.induction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Smoke.Reasoning",
+      "declarations": [
+        "MathuaCore.Smoke.Reasoning.induction_parts_sound",
+        "MathuaCore.Smoke.Reasoning.induction_parts_o1_necessary",
+        "MathuaCore.Smoke.Reasoning.induction_parts_o2_necessary",
+        "MathuaCore.Smoke.Reasoning.induction_parts_o3_irrelevant",
+        "MathuaCore.Smoke.Reasoning.induction_parts_o4_sufficient",
+        "MathuaCore.Smoke.Reasoning.induction_parts_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.induction_gap",
+      "concept_id": "discrete.proof.induction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Smoke.Reasoning",
+      "declarations": [
+        "MathuaCore.Smoke.Reasoning.induction_gap_o1_verdict",
+        "MathuaCore.Smoke.Reasoning.induction_gap_o2_verdict",
+        "MathuaCore.Smoke.Reasoning.induction_gap_o3_verdict",
+        "MathuaCore.Smoke.Reasoning.induction_gap_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.sum_formula",
+      "concept_id": "discrete.proof.induction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.Smoke.Reasoning",
+      "declarations": [
+        "MathuaCore.Smoke.Reasoning.sum_formula_step_s1",
+        "MathuaCore.Smoke.Reasoning.sum_formula_step_s2",
+        "MathuaCore.Smoke.Reasoning.sum_formula_step_s3",
+        "MathuaCore.Smoke.Reasoning.sum_formula_step_s4",
+        "MathuaCore.Smoke.Reasoning.sum_formula_step_s5"
+      ]
+    }
+  ]
+}

@@ -98,6 +98,21 @@ The Go module's dependency licences are recorded in `go.sum` and in each module'
 repository. SymPy (MIT) is the grading runtime; it is pinned in
 `grading/requirements.txt` and installed into the image.
 
+## Offline formal verification dependencies
+
+Authored Lean 4 source files under `formal/` remain under Mathua's MIT License (`LICENSE`).
+The two external verification toolchains below are **used in offline CI, not vendored** and
+are not shipped in the production web or Go server runtime:
+
+- **Lean 4**, `leanprover/lean4:v4.28.0` (including the bundled `leanchecker` kernel replay
+  tool), pinned in `formal/lean-toolchain` and `formal/mathlib/lean-toolchain`. Licensed under
+  the **Apache License 2.0**. Upstream: <https://github.com/leanprover/lean4>.
+- **Mathlib4**, `v4.28.0`, pinned in `formal/mathlib/lakefile.toml` (fetched only when
+  `formal/manifest.json` registers `MathuaFormal` targets). Licensed under the **Apache
+  License 2.0**. Upstream: <https://github.com/leanprover-community/mathlib4>.
+
+`lean4game` (GPLv3) is deliberately not used or vendored in this repository.
+
 ## Content
 
 ### Algebrica, CC BY-NC 4.0

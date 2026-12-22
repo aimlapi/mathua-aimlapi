@@ -1,0 +1,93 @@
+name: Formal verification (advisory)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'formal/**'
+      - 'internal/reasoning/**'
+      - 'internal/proof/**'
+      - 'scripts/check_formal.py'
+      - 'data/concepts/**'
+      - 'data/lessons/**'
+      - '.github/workflows/formal-verify.yml'
+      - 'Makefile'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'formal/**'
+      - 'internal/reasoning/**'
+      - 'internal/proof/**'
+      - 'scripts/check_formal.py'
+      - 'data/concepts/**'
+      - 'data/lessons/**'
+      - '.github/workflows/formal-verify.yml'
+      - 'Makefile'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: formal-verify-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  # Advisory during Phase 0 so formal verification reports clearly without
+  # blocking unrelated releases. Required enforcement on formal/** and
+  # internal/reasoning/** requires removing continue-on-error and adding this
+  # check in GitHub branch protection after Phase 1 reaches 36/36 green.
+  formal-verify:
+    name: Lean 4 formal verification (advisory)
+    runs-on: ubuntu-24.04
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.11'
+
+      - name: Validate formal manifest and parser tests
+        run: |
+          python3 scripts/check_formal.py --manifest-only
+          python3 -m unittest scripts/test_check_formal.py
+
+      - name: Check whether Mathlib is needed by manifest
+        id: mathlib_flag
+        run: echo "needed=$(python3 scripts/check_formal.py --needs-mathlib)" >> "$GITHUB_OUTPUT"
+
+      - name: Cache elan toolchain
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: ~/.elan
+          key: ${{ runner.os }}-elan-${{ hashFiles('formal/lean-toolchain') }}
+
+      - name: Install elan and pinned Lean 4 toolchain
+        run: |
+          if ! command -v elan >/dev/null 2>&1; then
+            curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+              | sh -s -- -y --default-toolchain none
+          fi
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          export PATH="$HOME/.elan/bin:$PATH"
+          elan toolchain install "$(cat formal/lean-toolchain)"
+
+      - name: Cache Mathlib build artifacts (only when MathuaFormal targets exist)
+        if: steps.mathlib_flag.outputs.needed == 'true'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: formal/mathlib/.lake
+          key: ${{ runner.os }}-mathlib-${{ hashFiles('formal/mathlib/lean-toolchain', 'formal/mathlib/lakefile.toml') }}
+
+      - name: Fetch prebuilt Mathlib olean cache (only when MathuaFormal targets exist)
+        if: steps.mathlib_flag.outputs.needed == 'true'
+        working-directory: formal/mathlib
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          lake exe cache get
+
+      - name: Build, leanchecker replay and axiom audit
+        run: |
+          export PATH="$HOME/.elan/bin:$PATH"
+          python3 scripts/check_formal.py --verify

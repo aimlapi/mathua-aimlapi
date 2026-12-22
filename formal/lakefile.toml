@@ -1,0 +1,11 @@
+name = "mathua_core"
+version = "0.1.0"
+defaultTargets = ["MathuaCore"]
+
+[[lean_lib]]
+name = "MathuaCore"
+
+[[lean_exe]]
+name = "mathua-audit"
+root = "MathuaCore.Audit"
+supportInterpreter = true
