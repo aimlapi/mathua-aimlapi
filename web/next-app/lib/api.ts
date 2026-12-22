@@ -5798,7 +5798,7 @@ export async function resolveCourseMapUnplaced(mapId: string): Promise<CourseRes
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({}),
-    timeoutMs: 90000,
+    timeoutMs: 120000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not resolve unplaced topics with AI')
   return res.json()
@@ -5830,7 +5830,7 @@ export async function auditCourseMapWithAI(
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({ only_unplaced: onlyUnplaced }),
-    timeoutMs: 90000,
+    timeoutMs: 120000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not audit syllabus with AI')
   return res.json()
@@ -5856,7 +5856,7 @@ export async function reanalyzeCourseMap(
     method: 'POST',
     headers: { 'Content-Type': 'application/json', ...getAuthHeaders() },
     body: JSON.stringify({ preserve_confirmed: preserveConfirmed }),
-    timeoutMs: 90000,
+    timeoutMs: 120000,
   })
   if (!res.ok) await throwWithResponse(res, 'Could not re-analyze syllabus with AI')
   return res.json()

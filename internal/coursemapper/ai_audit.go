@@ -14,10 +14,11 @@ import (
 
 const (
 	AIAuditMaxTopics         = 60
+	AIAuditTriageBatchSize   = 20
 	AIAuditMaxSplitSubtopics = 3
 	AICleanupRationalePrefix = "AI cleanup: "
 	OutOfCurriculumPrefix    = "Outside Mathua curriculum: "
-	aiAuditTriageMaxTok      = 3500
+	aiAuditTriageMaxTok      = 4096
 	aiAuditActionKeep        = "keep"
 	aiAuditActionRemoveNoise = "remove_noise"
 	aiAuditActionMap         = "map"
@@ -346,7 +347,6 @@ func AIAuditCourseTopics(
 	courseDomains := topDomains(domainVotes, 3)
 
 	inputItems := make([]aiAuditInputTopic, 0, maxTopics)
-	validIDs := make(map[string]bool, maxTopics)
 	topicByID := make(map[string]Topic, len(allTopics))
 	for _, t := range allTopics {
 		topicByID[t.ID] = t
@@ -373,7 +373,6 @@ func AIAuditCourseTopics(
 			CurrentDomain: dom,
 			Confidence:    string(t.Confidence),
 		})
-		validIDs[t.ID] = true
 		if len(inputItems) >= maxTopics {
 			break
 		}
@@ -388,37 +387,50 @@ func AIAuditCourseTopics(
 	}
 
 	// Pass 1: Semantic triage, noise removal, unit grouping, metadata repair,
-	// normalization and split detection.
+	// normalization and split detection. Chunk into bounded batches so
+	// reasoning models do not exhaust their completion budget thinking about 60
+	// topics in a single call.
 	courseCode := ""
 	institution := ""
 	if opts.CurrentMeta != nil {
 		courseCode = opts.CurrentMeta.CourseCode.Value
 		institution = opts.CurrentMeta.Institution.Value
 	}
-	triageCtx, cancel1 := context.WithTimeout(ctx, AIExtractTimeout)
-	res1, err := triageCompleter.Complete(triageCtx, ai.DataPseudonymous, ai.Request{
-		Messages:  AIAuditTriageMessagesWithContext(courseTitle, courseCode, institution, opts.DocumentFilename, confirmedContext, inputItems, opts.OnlyUnplaced),
-		MaxTokens: aiAuditTriageMaxTok,
-		JSON:      true,
-	})
-	cancel1()
-	if err != nil {
-		return out, fmt.Errorf("ai_audit_triage: %w", err)
+	decisionByID := make(map[string]aiAuditDecision, len(inputItems))
+	for start := 0; start < len(inputItems); start += AIAuditTriageBatchSize {
+		end := start + AIAuditTriageBatchSize
+		if end > len(inputItems) {
+			end = len(inputItems)
+		}
+		chunk := inputItems[start:end]
+		chunkValidIDs := make(map[string]bool, len(chunk))
+		for _, item := range chunk {
+			chunkValidIDs[item.TopicID] = true
+		}
+		res1, err := completeCourseMapperAI(ctx, triageCompleter, AIExtractTimeout, ai.Request{
+			Messages:  AIAuditTriageMessagesWithContext(courseTitle, courseCode, institution, opts.DocumentFilename, confirmedContext, chunk, opts.OnlyUnplaced),
+			MaxTokens: aiAuditTriageMaxTok,
+			JSON:      true,
+		})
+		if err != nil {
+			return out, fmt.Errorf("ai_audit_triage: %w", err)
+		}
+		if out.Provider == "" {
+			out.Provider = res1.Provider
+		}
+		if out.Model == "" {
+			out.Model = strings.TrimSpace(res1.Response.Model)
+		}
+		chunkDecisions, metaFixes := parseAIAuditResponse(res1.Response.Text, chunkValidIDs)
+		if start == 0 && !opts.OnlyUnplaced {
+			out.MetaFixes = metaFixes
+		}
+		for _, d := range chunkDecisions {
+			decisionByID[d.TopicID] = d
+		}
 	}
-	out.Provider = res1.Provider
-	out.Model = strings.TrimSpace(res1.Response.Model)
-
-	decisions, metaFixes := parseAIAuditResponse(res1.Response.Text, validIDs)
-	if !opts.OnlyUnplaced {
-		out.MetaFixes = metaFixes
-	}
-	if len(decisions) == 0 {
+	if len(decisionByID) == 0 {
 		return out, errors.New("ai_audit_triage: empty or unparseable decisions")
-	}
-
-	decisionByID := make(map[string]aiAuditDecision, len(decisions))
-	for _, d := range decisions {
-		decisionByID[d.TopicID] = d
 	}
 
 	// Build Pass 2 mapping requests ONLY for `map` and `split` items, using
@@ -511,13 +523,11 @@ func AIAuditCourseTopics(
 			if len(requests) == 0 {
 				continue
 			}
-			mapCtx, cancel2 := context.WithTimeout(ctx, AIMapTimeout)
-			res2, err := mapCompleter.Complete(mapCtx, ai.DataPseudonymous, ai.Request{
+			res2, err := completeCourseMapperAI(ctx, mapCompleter, AIMapTimeout, ai.Request{
 				Messages:  AIMappingMessages(courseTitle, requests),
 				MaxTokens: aiMappingMaxTok,
 				JSON:      true,
 			})
-			cancel2()
 			if err != nil {
 				return out, fmt.Errorf("ai_audit_map: %w", err)
 			}

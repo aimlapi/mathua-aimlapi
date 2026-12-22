@@ -18,23 +18,24 @@ import (
 // identifier in the reply is checked against the DAG and the shortlist that
 // was sent, so a model cannot add a concept, a label or a prerequisite.
 const (
-	AITopicLimit        = 60
-	AIBatchSize         = 25
-	AIShortlistSize     = 20
-	AIShortlistFloor    = 6
-	AIShortlistPad      = 14
-	AITopicChars        = 240
-	AIRationaleChars    = 200
-	AIExtractTimeout    = 35 * time.Second
-	AIMapTimeout        = 30 * time.Second
-	AIPipelineTimeout   = 75 * time.Second
-	AIMaxDigestChars    = DigestMaxChars
-	aiExtractionMaxTok  = 2500
-	aiMappingMaxTok     = 2500
-	untrustedOpenTag    = "<untrusted_course_document>"
-	untrustedCloseTag   = "</untrusted_course_document>"
-	aiPipelineName      = "ai_v2"
-	aiFallbackExtractor = "deterministic"
+	AITopicLimit           = 60
+	AIBatchSize            = 25
+	AIShortlistSize        = 20
+	AIShortlistFloor       = 6
+	AIShortlistPad         = 14
+	AITopicChars           = 240
+	AIRationaleChars       = 200
+	AIExtractTimeout       = 50 * time.Second
+	AIMapTimeout           = 45 * time.Second
+	AIPipelineTimeout      = 110 * time.Second
+	AIMaxDigestChars       = DigestMaxChars
+	aiExtractionMaxTok     = 4096
+	aiMappingMaxTok        = 4096
+	aiReasoningRetryMaxTok = 8000
+	untrustedOpenTag       = "<untrusted_course_document>"
+	untrustedCloseTag      = "</untrusted_course_document>"
+	aiPipelineName         = "ai_v2"
+	aiFallbackExtractor    = "deterministic"
 )
 
 // CourseDomainIDs is the canonical list of domains a topic may name. It is
@@ -425,13 +426,11 @@ func AIMapDocumentWithCompleters(ctx context.Context, extractCompleter, mapCompl
 	if len([]rune(digest)) > AIMaxDigestChars {
 		digest = string([]rune(digest)[:AIMaxDigestChars])
 	}
-	call1Ctx, cancel1 := context.WithTimeout(ctx, AIExtractTimeout)
-	res1, err := extractCompleter.Complete(call1Ctx, ai.DataPseudonymous, ai.Request{
+	res1, err := completeCourseMapperAI(ctx, extractCompleter, AIExtractTimeout, ai.Request{
 		Messages:  AIExtractionMessages(digest),
 		MaxTokens: aiExtractionMaxTok,
 		JSON:      true,
 	})
-	cancel1()
 	if err != nil {
 		return AIMapResult{}, fmt.Errorf("ai_extract: %w", err)
 	}
@@ -543,13 +542,11 @@ func AIMapDocumentWithCompleters(ctx context.Context, extractCompleter, mapCompl
 				Candidates:     candidates,
 			})
 		}
-		callCtx, cancel := context.WithTimeout(ctx, AIMapTimeout)
-		res, err := mapCompleter.Complete(callCtx, ai.DataPseudonymous, ai.Request{
+		res, err := completeCourseMapperAI(ctx, mapCompleter, AIMapTimeout, ai.Request{
 			Messages:  AIMappingMessages(extraction.CourseTitle, requests),
 			MaxTokens: aiMappingMaxTok,
 			JSON:      true,
 		})
-		cancel()
 		if err != nil {
 			return AIMapResult{}, fmt.Errorf("ai_mapping: %w", err)
 		}
@@ -686,9 +683,7 @@ func AIResolveUnplacedTopics(ctx context.Context, completer AICompleter, dag *co
 		return out, nil
 	}
 
-	callCtx, cancel := context.WithTimeout(ctx, AIMapTimeout)
-	defer cancel()
-	res, err := completer.Complete(callCtx, ai.DataPseudonymous, ai.Request{
+	res, err := completeCourseMapperAI(ctx, completer, AIMapTimeout, ai.Request{
 		Messages:  AIMappingMessages(courseTitle, requests),
 		MaxTokens: aiMappingMaxTok,
 		JSON:      true,
@@ -978,4 +973,31 @@ func mergeAIExtractionMeta(meta *CourseMeta, extraction AIExtraction) {
 			meta.Assessment = append(meta.Assessment, Field{Value: a, Status: StatusInferred, Source: "model summary"})
 		}
 	}
+}
+
+// completeCourseMapperAI executes one structured Course Mapper AI call with a
+// bounded per-call timeout. If a reasoning model exhausts MaxTokens on hidden
+// chain-of-thought and returns ErrEmptyCompletion or ErrTruncated, it retries
+// once with aiReasoningRetryMaxTok so models like deepseek-flash and
+// deepseek-reasoner have room to finish emitting JSON.
+func completeCourseMapperAI(ctx context.Context, completer AICompleter, timeout time.Duration, req ai.Request) (ai.Result, error) {
+	run := func(r ai.Request) (ai.Result, error) {
+		callCtx, cancel := context.WithTimeout(ctx, timeout)
+		defer cancel()
+		return completer.Complete(callCtx, ai.DataPseudonymous, r)
+	}
+	res, err := run(req)
+	if err == nil {
+		return res, nil
+	}
+	if ctx.Err() != nil {
+		return res, err
+	}
+	if (errors.Is(err, ai.ErrEmptyCompletion) || errors.Is(err, ai.ErrTruncated)) &&
+		req.MaxTokens > 0 && req.MaxTokens < aiReasoningRetryMaxTok {
+		retryReq := req
+		retryReq.MaxTokens = aiReasoningRetryMaxTok
+		return run(retryReq)
+	}
+	return res, err
 }

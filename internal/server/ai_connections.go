@@ -1226,9 +1226,9 @@ func (s *Server) resolveAIConnectionBaseURL(m ecosystem.ProviderManifest, conn s
 
 func (s *Server) httpClientForConnection(m ecosystem.ProviderManifest) *http.Client {
 	if m.SupportsCustomBaseURL {
-		return ai.NewSSRFProtectedClient(45*time.Second, allowLocalAIEndpoints())
+		return ai.NewSSRFProtectedClient(60*time.Second, allowLocalAIEndpoints())
 	}
-	return &http.Client{Timeout: 45 * time.Second}
+	return &http.Client{Timeout: 60 * time.Second}
 }
 
 func (s *Server) loadRoutingView(studentID string, ecoStore storage.AIEcosystemStore, conns []storage.AIConnectionRecord) aiRoutingView {

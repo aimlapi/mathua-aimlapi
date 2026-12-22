@@ -3,8 +3,11 @@ package coursemapper
 import (
 	"context"
 	"encoding/json"
+	"errors"
+	"fmt"
 	"strings"
 	"testing"
+	"time"
 
 	"github.com/chuma-beep/mathua/internal/ai"
 )
@@ -253,4 +256,91 @@ func TestAIAuditAssignsUnitsAndRepairsMetadata(t *testing.T) {
 	if meta.Title.Value != "Advanced Engineering Mathematics" || meta.CourseCode.Value != "" || meta.Description.Value != "" {
 		t.Fatalf("unexpected repaired meta: %+v", meta)
 	}
+}
+
+type batchRecordingAuditCompleter struct {
+	batchSizes []int
+	maxTokens  []int
+	failFirst  bool
+}
+
+func (b *batchRecordingAuditCompleter) Enabled() bool { return true }
+
+func (b *batchRecordingAuditCompleter) Complete(_ context.Context, _ ai.DataClass, req ai.Request) (ai.Result, error) {
+	b.maxTokens = append(b.maxTokens, req.MaxTokens)
+	if b.failFirst && len(b.maxTokens) == 1 {
+		return ai.Result{}, fmt.Errorf("ai-deepseek: %w (finish_reason=%q reasoning_tokens=%d max_tokens=%d)",
+			ai.ErrEmptyCompletion, "length", req.MaxTokens, req.MaxTokens)
+	}
+	var payload struct {
+		Items []aiAuditInputTopic `json:"items"`
+	}
+	user := req.Messages[len(req.Messages)-1].Content
+	if err := json.Unmarshal([]byte(user), &payload); err != nil {
+		return ai.Result{}, err
+	}
+	b.batchSizes = append(b.batchSizes, len(payload.Items))
+	decisions := make([]map[string]any, 0, len(payload.Items))
+	for _, item := range payload.Items {
+		decisions = append(decisions, map[string]any{
+			"topic_id": item.TopicID,
+			"action":   "keep",
+			"unit":     "Unit 1: Core Topics",
+		})
+	}
+	raw, _ := json.Marshal(map[string]any{"decisions": decisions})
+	return ai.Result{Provider: "deepseek", Response: ai.Response{Text: string(raw), Model: "deepseek-flash"}}, nil
+}
+
+func TestAIAuditCourseTopicsBatchesLargeSyllabiAndRetriesReasoningBudget(t *testing.T) {
+	dag := mustLoadDAG(t)
+	topics := make([]Topic, 45)
+	for i := range topics {
+		topics[i] = Topic{
+			ID:           fmt.Sprintf("t%d", i+1),
+			Name:         fmt.Sprintf("Linear Algebra Topic %d", i+1),
+			ConceptID:    "alg.poly.fundamental_theorem",
+			ConceptLabel: "The fundamental theorem of algebra",
+			Confidence:   ConfidenceHigh,
+			Status:       TopicSuggested,
+		}
+	}
+
+	stub := &batchRecordingAuditCompleter{failFirst: true}
+	res, err := AIAuditCourseTopics(context.Background(), stub, stub, dag, "Mathematics for Machine Learning", topics, AIAuditOptions{})
+	if err != nil {
+		t.Fatalf("AIAuditCourseTopics: %v", err)
+	}
+	// First batch fails with ErrEmptyCompletion at 4096 and succeeds on retry at 8000;
+	// batches 2 and 3 succeed at 4096 -> 4 calls total, 3 processed batches (20, 20, 5).
+	if len(stub.batchSizes) != 3 || stub.batchSizes[0] != 20 || stub.batchSizes[1] != 20 || stub.batchSizes[2] != 5 {
+		t.Fatalf("batchSizes = %v, want [20 20 5]", stub.batchSizes)
+	}
+	if len(stub.maxTokens) != 4 || stub.maxTokens[0] != aiAuditTriageMaxTok || stub.maxTokens[1] != aiReasoningRetryMaxTok {
+		t.Fatalf("maxTokens = %v, want initial %d then retry %d", stub.maxTokens, aiAuditTriageMaxTok, aiReasoningRetryMaxTok)
+	}
+	if res.KeptCount != 45 || res.UnitsAssignedCount != 45 {
+		t.Fatalf("counts = kept:%d units:%d, want 45/45", res.KeptCount, res.UnitsAssignedCount)
+	}
+}
+
+func TestCompleteCourseMapperAIDoesNotRetryNonBudgetErrors(t *testing.T) {
+	calls := 0
+	comp := &funcCompleter{fn: func(_ context.Context, _ ai.Request) (ai.Result, error) {
+		calls++
+		return ai.Result{}, errors.New("unauthorized")
+	}}
+	_, err := completeCourseMapperAI(context.Background(), comp, time.Second, ai.Request{MaxTokens: 4096})
+	if err == nil || calls != 1 {
+		t.Fatalf("err=%v calls=%d, want 1 call on non-budget error", err, calls)
+	}
+}
+
+type funcCompleter struct {
+	fn func(context.Context, ai.Request) (ai.Result, error)
+}
+
+func (f *funcCompleter) Enabled() bool { return true }
+func (f *funcCompleter) Complete(ctx context.Context, _ ai.DataClass, req ai.Request) (ai.Result, error) {
+	return f.fn(ctx, req)
 }
