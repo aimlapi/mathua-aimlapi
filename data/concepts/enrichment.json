@@ -25457,5 +25457,330 @@
       "fluids.bt.reynolds_averaging",
       "fluids.bt.buckingham_pi"
     ]
+  },
+  {
+    "id": "finmath.fi.compounding",
+    "encompasses": [
+      "calc.deriv.exp_log",
+      "calc.seq.euler"
+    ]
+  },
+  {
+    "id": "finmath.fi.pv_cashflows",
+    "encompasses": [
+      "finmath.fi.compounding"
+    ]
+  },
+  {
+    "id": "finmath.fi.bond_pricing",
+    "encompasses": [
+      "finmath.fi.pv_cashflows"
+    ]
+  },
+  {
+    "id": "finmath.fi.ytm",
+    "encompasses": [
+      "finmath.fi.bond_pricing",
+      "numa.roots.newton"
+    ]
+  },
+  {
+    "id": "finmath.fi.duration",
+    "encompasses": [
+      "finmath.fi.ytm",
+      "calc.deriv.concept"
+    ]
+  },
+  {
+    "id": "finmath.fi.convexity_immunization",
+    "encompasses": [
+      "finmath.fi.duration"
+    ]
+  },
+  {
+    "id": "finmath.fi.spot_rates",
+    "encompasses": [
+      "finmath.fi.bond_pricing"
+    ]
+  },
+  {
+    "id": "finmath.fi.forward_rates",
+    "encompasses": [
+      "finmath.fi.spot_rates"
+    ]
+  },
+  {
+    "id": "finmath.fi.interest_rate_swaps",
+    "encompasses": [
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.fi.fra_futures",
+    "encompasses": [
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.port.return_risk",
+    "encompasses": [
+      "stat.adv.variance",
+      "stat.adv.covariance",
+      "linalg.matrix.mult"
+    ]
+  },
+  {
+    "id": "finmath.port.mean_variance",
+    "encompasses": [
+      "finmath.port.return_risk",
+      "optim.portfolio_socp"
+    ]
+  },
+  {
+    "id": "finmath.port.efficient_frontier",
+    "encompasses": [
+      "finmath.port.mean_variance"
+    ]
+  },
+  {
+    "id": "finmath.port.capm",
+    "encompasses": [
+      "finmath.port.efficient_frontier"
+    ]
+  },
+  {
+    "id": "finmath.port.sharpe_sortino",
+    "encompasses": [
+      "finmath.port.capm"
+    ]
+  },
+  {
+    "id": "finmath.port.apt_factors",
+    "encompasses": [
+      "finmath.port.capm",
+      "linalg.matrix.rank"
+    ]
+  },
+  {
+    "id": "finmath.port.utility_risk_aversion",
+    "encompasses": [
+      "prob.expect.total",
+      "calc.deriv.applications"
+    ]
+  },
+  {
+    "id": "finmath.port.certainty_equivalent",
+    "encompasses": [
+      "finmath.port.utility_risk_aversion",
+      "finmath.port.return_risk"
+    ]
+  },
+  {
+    "id": "finmath.port.kelly_criterion",
+    "encompasses": [
+      "finmath.port.utility_risk_aversion",
+      "info.meas.kl_gibbs"
+    ]
+  },
+  {
+    "id": "finmath.port.risk_parity",
+    "encompasses": [
+      "finmath.port.return_risk"
+    ]
+  },
+  {
+    "id": "finmath.disc.forwards_futures",
+    "encompasses": [
+      "finmath.fi.compounding"
+    ]
+  },
+  {
+    "id": "finmath.disc.options_payoffs",
+    "encompasses": [
+      "finmath.disc.forwards_futures"
+    ]
+  },
+  {
+    "id": "finmath.disc.put_call_parity",
+    "encompasses": [
+      "finmath.disc.options_payoffs"
+    ]
+  },
+  {
+    "id": "finmath.disc.one_step_binomial",
+    "encompasses": [
+      "finmath.disc.options_payoffs",
+      "linalg.systems.matrix"
+    ]
+  },
+  {
+    "id": "finmath.disc.risk_neutral",
+    "encompasses": [
+      "finmath.disc.one_step_binomial",
+      "prob.process.martingale"
+    ]
+  },
+  {
+    "id": "finmath.disc.multi_step_binomial",
+    "encompasses": [
+      "finmath.disc.risk_neutral"
+    ]
+  },
+  {
+    "id": "finmath.disc.ftap_first",
+    "encompasses": [
+      "finmath.disc.risk_neutral",
+      "optim.strong_duality"
+    ]
+  },
+  {
+    "id": "finmath.disc.ftap_second",
+    "encompasses": [
+      "finmath.disc.ftap_first"
+    ]
+  },
+  {
+    "id": "finmath.disc.american_options",
+    "encompasses": [
+      "finmath.disc.multi_step_binomial",
+      "prob.martingale.stopping"
+    ]
+  },
+  {
+    "id": "finmath.disc.discrete_dividends",
+    "encompasses": [
+      "finmath.disc.american_options"
+    ]
+  },
+  {
+    "id": "finmath.bs.gbm",
+    "encompasses": [
+      "prob.process.brownian",
+      "prob.stoch.ito_formula"
+    ]
+  },
+  {
+    "id": "finmath.bs.pde_derivation",
+    "encompasses": [
+      "finmath.bs.gbm",
+      "ode.pde.heat"
+    ]
+  },
+  {
+    "id": "finmath.bs.closed_form",
+    "encompasses": [
+      "finmath.bs.pde_derivation",
+      "finmath.disc.put_call_parity"
+    ]
+  },
+  {
+    "id": "finmath.bs.girsanov_numeraire",
+    "encompasses": [
+      "finmath.bs.gbm",
+      "prob.stoch.girsanov"
+    ]
+  },
+  {
+    "id": "finmath.bs.delta_gamma",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.bs.vega_theta_rho",
+    "encompasses": [
+      "finmath.bs.delta_gamma"
+    ]
+  },
+  {
+    "id": "finmath.bs.delta_gamma_hedging",
+    "encompasses": [
+      "finmath.bs.vega_theta_rho"
+    ]
+  },
+  {
+    "id": "finmath.bs.implied_volatility",
+    "encompasses": [
+      "finmath.bs.closed_form",
+      "numa.roots.newton"
+    ]
+  },
+  {
+    "id": "finmath.bs.feynman_kac",
+    "encompasses": [
+      "finmath.bs.pde_derivation",
+      "finmath.bs.girsanov_numeraire"
+    ]
+  },
+  {
+    "id": "finmath.bs.merton_dividends",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.vasicek_cir",
+    "encompasses": [
+      "finmath.fi.spot_rates",
+      "prob.process.sde"
+    ]
+  },
+  {
+    "id": "finmath.rr.hull_white",
+    "encompasses": [
+      "finmath.rr.vasicek_cir"
+    ]
+  },
+  {
+    "id": "finmath.rr.hjm_framework",
+    "encompasses": [
+      "finmath.rr.hull_white",
+      "finmath.fi.forward_rates"
+    ]
+  },
+  {
+    "id": "finmath.rr.exotics_barrier",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.asian_options",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.local_vol_dupire",
+    "encompasses": [
+      "finmath.bs.implied_volatility"
+    ]
+  },
+  {
+    "id": "finmath.rr.stochastic_vol_heston",
+    "encompasses": [
+      "finmath.rr.local_vol_dupire",
+      "finmath.rr.vasicek_cir"
+    ]
+  },
+  {
+    "id": "finmath.rr.credit_merton",
+    "encompasses": [
+      "finmath.bs.closed_form"
+    ]
+  },
+  {
+    "id": "finmath.rr.credit_intensity",
+    "encompasses": [
+      "finmath.rr.credit_merton",
+      "prob.dist.poisson_process"
+    ]
+  },
+  {
+    "id": "finmath.rr.monte_carlo_pricing",
+    "encompasses": [
+      "finmath.bs.feynman_kac",
+      "numa.stochastic.antithetic"
+    ]
   }
 ]

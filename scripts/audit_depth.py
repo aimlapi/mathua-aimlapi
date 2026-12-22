@@ -71,6 +71,7 @@ SAMPLE_DOMAINS = [
 ]
 
 DOMAIN_GENERATOR = {
+    "financial_math": "financialmath",
     "continuum_fluid_mechanics": "continuumfluids",
     "information_theory": "informationtheory",
     "game_theory": "gametheory",

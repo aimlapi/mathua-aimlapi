@@ -29,6 +29,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/generator/discrete"
 	"github.com/chuma-beep/mathua/internal/generator/dsa"
 	"github.com/chuma-beep/mathua/internal/generator/electromagnetism"
+	"github.com/chuma-beep/mathua/internal/generator/financialmath"
 	"github.com/chuma-beep/mathua/internal/generator/fractions"
 	"github.com/chuma-beep/mathua/internal/generator/functionalanalysis"
 	"github.com/chuma-beep/mathua/internal/generator/gametheory"
@@ -93,6 +94,7 @@ func Register(reg *generator.Registry) {
 	gametheory.Register(reg)
 	informationtheory.Register(reg)
 	continuumfluids.Register(reg)
+	financialmath.Register(reg)
 	realanalysis.Register(reg)
 }
 

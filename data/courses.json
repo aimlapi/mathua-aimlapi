@@ -3349,5 +3349,31 @@
       "fluids.bt.normal_shocks",
       "fluids.bt.kolmogorov_cascade"
     ]
+  },
+  {
+    "id": "finmath",
+    "name": "Financial Mathematics and Quantitative Finance",
+    "grade": "university",
+    "description": "Fixed income and term structure, mean-variance portfolio theory, discrete binomial derivatives and arbitrage pricing, Black-Scholes PDE and Greeks, interest-rate models, exotics and credit risk.",
+    "targets": [
+      "finmath.fi.convexity_immunization",
+      "finmath.fi.interest_rate_swaps",
+      "finmath.fi.fra_futures",
+      "finmath.port.sharpe_sortino",
+      "finmath.port.apt_factors",
+      "finmath.port.certainty_equivalent",
+      "finmath.port.kelly_criterion",
+      "finmath.port.risk_parity",
+      "finmath.disc.ftap_second",
+      "finmath.disc.discrete_dividends",
+      "finmath.bs.delta_gamma_hedging",
+      "finmath.bs.merton_dividends",
+      "finmath.rr.hjm_framework",
+      "finmath.rr.exotics_barrier",
+      "finmath.rr.asian_options",
+      "finmath.rr.stochastic_vol_heston",
+      "finmath.rr.credit_intensity",
+      "finmath.rr.monte_carlo_pricing"
+    ]
   }
 ]

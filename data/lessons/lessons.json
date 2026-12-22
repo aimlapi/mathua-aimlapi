@@ -14518,5 +14518,205 @@
   {
     "concept_id": "fluids.bt.kolmogorov_cascade",
     "source": "authored/fluids.bt.kolmogorov_cascade.md"
+  },
+  {
+    "concept_id": "finmath.fi.compounding",
+    "source": "authored/finmath.fi.compounding.md"
+  },
+  {
+    "concept_id": "finmath.fi.pv_cashflows",
+    "source": "authored/finmath.fi.pv_cashflows.md"
+  },
+  {
+    "concept_id": "finmath.fi.bond_pricing",
+    "source": "authored/finmath.fi.bond_pricing.md"
+  },
+  {
+    "concept_id": "finmath.fi.ytm",
+    "source": "authored/finmath.fi.ytm.md"
+  },
+  {
+    "concept_id": "finmath.fi.duration",
+    "source": "authored/finmath.fi.duration.md"
+  },
+  {
+    "concept_id": "finmath.fi.convexity_immunization",
+    "source": "authored/finmath.fi.convexity_immunization.md"
+  },
+  {
+    "concept_id": "finmath.fi.spot_rates",
+    "source": "authored/finmath.fi.spot_rates.md"
+  },
+  {
+    "concept_id": "finmath.fi.forward_rates",
+    "source": "authored/finmath.fi.forward_rates.md"
+  },
+  {
+    "concept_id": "finmath.fi.interest_rate_swaps",
+    "source": "authored/finmath.fi.interest_rate_swaps.md"
+  },
+  {
+    "concept_id": "finmath.fi.fra_futures",
+    "source": "authored/finmath.fi.fra_futures.md"
+  },
+  {
+    "concept_id": "finmath.port.return_risk",
+    "source": "authored/finmath.port.return_risk.md"
+  },
+  {
+    "concept_id": "finmath.port.mean_variance",
+    "source": "authored/finmath.port.mean_variance.md"
+  },
+  {
+    "concept_id": "finmath.port.efficient_frontier",
+    "source": "authored/finmath.port.efficient_frontier.md"
+  },
+  {
+    "concept_id": "finmath.port.capm",
+    "source": "authored/finmath.port.capm.md"
+  },
+  {
+    "concept_id": "finmath.port.sharpe_sortino",
+    "source": "authored/finmath.port.sharpe_sortino.md"
+  },
+  {
+    "concept_id": "finmath.port.apt_factors",
+    "source": "authored/finmath.port.apt_factors.md"
+  },
+  {
+    "concept_id": "finmath.port.utility_risk_aversion",
+    "source": "authored/finmath.port.utility_risk_aversion.md"
+  },
+  {
+    "concept_id": "finmath.port.certainty_equivalent",
+    "source": "authored/finmath.port.certainty_equivalent.md"
+  },
+  {
+    "concept_id": "finmath.port.kelly_criterion",
+    "source": "authored/finmath.port.kelly_criterion.md"
+  },
+  {
+    "concept_id": "finmath.port.risk_parity",
+    "source": "authored/finmath.port.risk_parity.md"
+  },
+  {
+    "concept_id": "finmath.disc.forwards_futures",
+    "source": "authored/finmath.disc.forwards_futures.md"
+  },
+  {
+    "concept_id": "finmath.disc.options_payoffs",
+    "source": "authored/finmath.disc.options_payoffs.md"
+  },
+  {
+    "concept_id": "finmath.disc.put_call_parity",
+    "source": "authored/finmath.disc.put_call_parity.md"
+  },
+  {
+    "concept_id": "finmath.disc.one_step_binomial",
+    "source": "authored/finmath.disc.one_step_binomial.md"
+  },
+  {
+    "concept_id": "finmath.disc.risk_neutral",
+    "source": "authored/finmath.disc.risk_neutral.md"
+  },
+  {
+    "concept_id": "finmath.disc.multi_step_binomial",
+    "source": "authored/finmath.disc.multi_step_binomial.md"
+  },
+  {
+    "concept_id": "finmath.disc.ftap_first",
+    "source": "authored/finmath.disc.ftap_first.md"
+  },
+  {
+    "concept_id": "finmath.disc.ftap_second",
+    "source": "authored/finmath.disc.ftap_second.md"
+  },
+  {
+    "concept_id": "finmath.disc.american_options",
+    "source": "authored/finmath.disc.american_options.md"
+  },
+  {
+    "concept_id": "finmath.disc.discrete_dividends",
+    "source": "authored/finmath.disc.discrete_dividends.md"
+  },
+  {
+    "concept_id": "finmath.bs.gbm",
+    "source": "authored/finmath.bs.gbm.md"
+  },
+  {
+    "concept_id": "finmath.bs.pde_derivation",
+    "source": "authored/finmath.bs.pde_derivation.md"
+  },
+  {
+    "concept_id": "finmath.bs.closed_form",
+    "source": "authored/finmath.bs.closed_form.md"
+  },
+  {
+    "concept_id": "finmath.bs.girsanov_numeraire",
+    "source": "authored/finmath.bs.girsanov_numeraire.md"
+  },
+  {
+    "concept_id": "finmath.bs.delta_gamma",
+    "source": "authored/finmath.bs.delta_gamma.md"
+  },
+  {
+    "concept_id": "finmath.bs.vega_theta_rho",
+    "source": "authored/finmath.bs.vega_theta_rho.md"
+  },
+  {
+    "concept_id": "finmath.bs.delta_gamma_hedging",
+    "source": "authored/finmath.bs.delta_gamma_hedging.md"
+  },
+  {
+    "concept_id": "finmath.bs.implied_volatility",
+    "source": "authored/finmath.bs.implied_volatility.md"
+  },
+  {
+    "concept_id": "finmath.bs.feynman_kac",
+    "source": "authored/finmath.bs.feynman_kac.md"
+  },
+  {
+    "concept_id": "finmath.bs.merton_dividends",
+    "source": "authored/finmath.bs.merton_dividends.md"
+  },
+  {
+    "concept_id": "finmath.rr.vasicek_cir",
+    "source": "authored/finmath.rr.vasicek_cir.md"
+  },
+  {
+    "concept_id": "finmath.rr.hull_white",
+    "source": "authored/finmath.rr.hull_white.md"
+  },
+  {
+    "concept_id": "finmath.rr.hjm_framework",
+    "source": "authored/finmath.rr.hjm_framework.md"
+  },
+  {
+    "concept_id": "finmath.rr.exotics_barrier",
+    "source": "authored/finmath.rr.exotics_barrier.md"
+  },
+  {
+    "concept_id": "finmath.rr.asian_options",
+    "source": "authored/finmath.rr.asian_options.md"
+  },
+  {
+    "concept_id": "finmath.rr.local_vol_dupire",
+    "source": "authored/finmath.rr.local_vol_dupire.md"
+  },
+  {
+    "concept_id": "finmath.rr.stochastic_vol_heston",
+    "source": "authored/finmath.rr.stochastic_vol_heston.md"
+  },
+  {
+    "concept_id": "finmath.rr.credit_merton",
+    "source": "authored/finmath.rr.credit_merton.md"
+  },
+  {
+    "concept_id": "finmath.rr.credit_intensity",
+    "source": "authored/finmath.rr.credit_intensity.md"
+  },
+  {
+    "concept_id": "finmath.rr.monte_carlo_pricing",
+    "source": "authored/finmath.rr.monte_carlo_pricing.md"
   }
 ]

@@ -209,6 +209,19 @@
       "weak_example": 0
     },
     {
+      "concepts": 50,
+      "domain": "financial_math",
+      "generator": "financialmath",
+      "kps": 150,
+      "kps_aligned": 50,
+      "median_words": 508,
+      "proof_gap": 0,
+      "verdicts": {
+        "strong": 50
+      },
+      "weak_example": 0
+    },
+    {
       "concepts": 120,
       "domain": "fractions",
       "generator": "fractions",
@@ -483,52 +496,52 @@
     }
   ],
   "corpus": {
-    "concepts": 3630,
-    "domains": 37,
-    "knowledge_points": 10890,
-    "lessons_mapped": 3630
+    "concepts": 3680,
+    "domains": 38,
+    "knowledge_points": 11040,
+    "lessons_mapped": 3680
   },
   "dangling_prerequisites": [],
   "dimension_status": {
     "connections": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "counterexamples": {
       "adequate": 612,
-      "not_applicable": 3018
+      "not_applicable": 3068
     },
     "definition": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "derivations": {
-      "adequate": 2658,
+      "adequate": 2708,
       "not_applicable": 972
     },
     "intuition": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "misconceptions": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "notation": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "practice": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "prerequisites": {
-      "adequate": 3630
+      "adequate": 3680
     },
     "proofs": {
       "adequate": 612,
-      "not_applicable": 3018
+      "not_applicable": 3068
     },
     "theorems": {
       "adequate": 612,
-      "not_applicable": 3018
+      "not_applicable": 3068
     },
     "worked_examples": {
-      "adequate": 3630
+      "adequate": 3680
     }
   },
   "generated_by": "scripts/audit_depth.py",
@@ -544,7 +557,7 @@
   "rubric": "docs/academic-depth.md",
   "schema": 1,
   "status_counts": {
-    "strong": 3630
+    "strong": 3680
   },
   "weak_examples": []
 }

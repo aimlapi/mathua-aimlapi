@@ -700,8 +700,9 @@
     {
       "code": "60",
       "label": "Probability theory and stochastic processes",
-      "status": "partial_subdomain",
+      "status": "covered",
       "existing_domains": [
+        "financial_math",
         "probability_theory"
       ],
       "existing_subdomains": [
@@ -721,12 +722,8 @@
         "probability_theory.reliability",
         "probability_theory.stochastic_calculus"
       ],
-      "planned_waves": [
-        24
-      ],
-      "planned_domains": [
-        "financial_math"
-      ],
+      "planned_waves": [],
+      "planned_domains": [],
       "reason": ""
     },
     {
@@ -1039,9 +1036,15 @@
       "label": "Game theory, economics, social and behavioral sciences",
       "status": "partial_subdomain",
       "existing_domains": [
+        "financial_math",
         "game_theory"
       ],
       "existing_subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.portfolio",
+        "finmath.rates_risk",
         "games.cooperative",
         "games.extensive_form",
         "games.incomplete_info",
@@ -1049,12 +1052,10 @@
         "games.normal_form"
       ],
       "planned_waves": [
-        24,
         25
       ],
       "planned_domains": [
-        "actuarial_math",
-        "financial_math"
+        "actuarial_math"
       ],
       "reason": ""
     },
@@ -1330,26 +1331,6 @@
     }
   ],
   "planned_waves": [
-    {
-      "wave": 24,
-      "domain": "financial_math",
-      "course": "finmath",
-      "concepts": 50,
-      "subdomains": [
-        "finmath.fixed_income",
-        "finmath.portfolio",
-        "finmath.discrete_derivatives",
-        "finmath.black_scholes",
-        "finmath.rates_risk"
-      ],
-      "msc": [
-        "91",
-        "60"
-      ],
-      "physics_areas": [],
-      "kind": "new_domain",
-      "pilot_concepts": 10
-    },
     {
       "wave": 25,
       "domain": "actuarial_math",
@@ -1720,6 +1701,26 @@
       "msc": [
         "74",
         "76"
+      ],
+      "physics_areas": [],
+      "kind": "new_domain",
+      "pilot_concepts": 10
+    },
+    {
+      "wave": 24,
+      "domain": "financial_math",
+      "course": "finmath",
+      "concepts": 50,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.portfolio",
+        "finmath.rates_risk"
+      ],
+      "msc": [
+        "91",
+        "60"
       ],
       "physics_areas": [],
       "kind": "new_domain",

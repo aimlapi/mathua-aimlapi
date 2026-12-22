@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Interest rate swaps and par swap rates: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Interest rate swaps and par swap rates",
+      "Identify the variables, constraints and hypotheses in Interest rate swaps and par swap rates",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Interest rate swaps and par swap rates: core result",
+    "subgoals": [
+      "Explain the central statement for Interest rate swaps and par swap rates in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Interest rate swaps and par swap rates: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Interest rate swaps and par swap rates",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

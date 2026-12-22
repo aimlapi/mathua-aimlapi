@@ -5,8 +5,8 @@
   "band_width": 3,
   "note": "DRAFT, ADR-046 D3. Band width is the open decision (how often a learner is assessed), not product policy. Unit prerequisite order is DERIVED from the concept DAG and deliberately not stored: authoring it would be a second hierarchy. Do not hand-edit concept_ids; regenerate with `go run ./cmd/masteryunits -band N`.",
   "source": "data/concepts",
-  "concept_count": 3630,
-  "unit_count": 236,
+  "concept_count": 3680,
+  "unit_count": 243,
   "units": [
     {
       "id": "abstract_algebra.b6",
@@ -2942,6 +2942,162 @@
         "em.wave.waveguides"
       ],
       "concept_count": 9
+    },
+    {
+      "id": "financial_math.b4",
+      "title": "Financial Math · Stage 5",
+      "domain": "financial_math",
+      "band": 4,
+      "depth_min": 12,
+      "depth_max": 13,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.return_risk",
+        "finmath.port.risk_parity"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "financial_math.b7",
+      "title": "Financial Math · Stage 8",
+      "domain": "financial_math",
+      "band": 7,
+      "depth_min": 21,
+      "depth_max": 23,
+      "subdomains": [
+        "finmath.black_scholes"
+      ],
+      "concept_ids": [
+        "finmath.bs.gbm",
+        "finmath.bs.girsanov_numeraire"
+      ],
+      "concept_count": 2
+    },
+    {
+      "id": "financial_math.b11",
+      "title": "Financial Math · Stage 12",
+      "domain": "financial_math",
+      "band": 11,
+      "depth_min": 33,
+      "depth_max": 34,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.certainty_equivalent",
+        "finmath.port.kelly_criterion",
+        "finmath.port.utility_risk_aversion"
+      ],
+      "concept_count": 3
+    },
+    {
+      "id": "financial_math.b12",
+      "title": "Financial Math · Stage 13",
+      "domain": "financial_math",
+      "band": 12,
+      "depth_min": 36,
+      "depth_max": 38,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income"
+      ],
+      "concept_ids": [
+        "finmath.bs.feynman_kac",
+        "finmath.bs.pde_derivation",
+        "finmath.disc.forwards_futures",
+        "finmath.disc.options_payoffs",
+        "finmath.fi.bond_pricing",
+        "finmath.fi.compounding",
+        "finmath.fi.pv_cashflows"
+      ],
+      "concept_count": 7
+    },
+    {
+      "id": "financial_math.b13",
+      "title": "Financial Math · Stage 14",
+      "domain": "financial_math",
+      "band": 13,
+      "depth_min": 39,
+      "depth_max": 41,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.fixed_income",
+        "finmath.rates_risk"
+      ],
+      "concept_ids": [
+        "finmath.bs.closed_form",
+        "finmath.bs.delta_gamma",
+        "finmath.bs.implied_volatility",
+        "finmath.bs.merton_dividends",
+        "finmath.disc.ftap_first",
+        "finmath.disc.multi_step_binomial",
+        "finmath.disc.one_step_binomial",
+        "finmath.disc.put_call_parity",
+        "finmath.disc.risk_neutral",
+        "finmath.fi.convexity_immunization",
+        "finmath.fi.duration",
+        "finmath.fi.forward_rates",
+        "finmath.fi.fra_futures",
+        "finmath.fi.interest_rate_swaps",
+        "finmath.fi.spot_rates",
+        "finmath.fi.ytm",
+        "finmath.rr.asian_options",
+        "finmath.rr.credit_merton",
+        "finmath.rr.exotics_barrier",
+        "finmath.rr.hull_white",
+        "finmath.rr.vasicek_cir"
+      ],
+      "concept_count": 21
+    },
+    {
+      "id": "financial_math.b14",
+      "title": "Financial Math · Stage 15",
+      "domain": "financial_math",
+      "band": 14,
+      "depth_min": 42,
+      "depth_max": 44,
+      "subdomains": [
+        "finmath.black_scholes",
+        "finmath.discrete_derivatives",
+        "finmath.portfolio",
+        "finmath.rates_risk"
+      ],
+      "concept_ids": [
+        "finmath.bs.delta_gamma_hedging",
+        "finmath.bs.vega_theta_rho",
+        "finmath.disc.american_options",
+        "finmath.disc.discrete_dividends",
+        "finmath.disc.ftap_second",
+        "finmath.port.efficient_frontier",
+        "finmath.port.mean_variance",
+        "finmath.rr.credit_intensity",
+        "finmath.rr.hjm_framework",
+        "finmath.rr.local_vol_dupire",
+        "finmath.rr.monte_carlo_pricing",
+        "finmath.rr.stochastic_vol_heston"
+      ],
+      "concept_count": 12
+    },
+    {
+      "id": "financial_math.b15",
+      "title": "Financial Math · Stage 16",
+      "domain": "financial_math",
+      "band": 15,
+      "depth_min": 45,
+      "depth_max": 46,
+      "subdomains": [
+        "finmath.portfolio"
+      ],
+      "concept_ids": [
+        "finmath.port.apt_factors",
+        "finmath.port.capm",
+        "finmath.port.sharpe_sortino"
+      ],
+      "concept_count": 3
     },
     {
       "id": "fractions.b2",

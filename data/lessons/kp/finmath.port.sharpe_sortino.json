@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Sharpe ratio, Sortino ratio and information ratio: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Sharpe ratio, Sortino ratio and information ratio",
+      "Identify the variables, constraints and hypotheses in Sharpe ratio, Sortino ratio and information ratio",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Sharpe ratio, Sortino ratio and information ratio: core result",
+    "subgoals": [
+      "Explain the central statement for Sharpe ratio, Sortino ratio and information ratio in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Sharpe ratio, Sortino ratio and information ratio: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Sharpe ratio, Sortino ratio and information ratio",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

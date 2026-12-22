@@ -62,6 +62,7 @@ DOMAIN_LABELS = [
     ("game_theory", "Game Theory & Mechanism Design"),
     ("information_theory", "Information Theory"),
     ("continuum_fluid_mechanics", "Continuum Mechanics & Fluid Dynamics"),
+    ("financial_math", "Financial Mathematics"),
 ]
 
 # Numbers that were correct at some past corpus size and must never reappear.

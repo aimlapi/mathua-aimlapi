@@ -1,0 +1,901 @@
+[
+  {
+    "id": "finmath.fi.compounding",
+    "label": "Discrete and continuous compounding conventions",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "calc.deriv.exp_log",
+      "calc.seq.euler"
+    ],
+    "key_prerequisites": [
+      "calc.deriv.exp_log",
+      "calc.seq.euler"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.pv_cashflows",
+    "label": "Present value, annuities and net present value",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.compounding"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.compounding"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.bond_pricing",
+    "label": "Fixed-rate bond pricing and accrued interest",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.pv_cashflows"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.pv_cashflows"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.ytm",
+    "label": "Yield to maturity and internal rate of return",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.bond_pricing",
+      "numa.roots.newton"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.bond_pricing",
+      "numa.roots.newton"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.duration",
+    "label": "Macaulay and modified duration",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.ytm",
+      "calc.deriv.concept"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.ytm",
+      "calc.deriv.concept"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.convexity_immunization",
+    "label": "Bond convexity and portfolio immunization",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.duration"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.duration"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.spot_rates",
+    "label": "Zero-coupon yield curve and bootstrapping",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.bond_pricing"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.bond_pricing"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.forward_rates",
+    "label": "Implied forward rates and no-arbitrage curve",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.spot_rates"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.spot_rates"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.interest_rate_swaps",
+    "label": "Interest rate swaps and par swap rates",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.forward_rates"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.forward_rates"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.fi.fra_futures",
+    "label": "Forward rate agreements and Eurodollar conventions",
+    "domain": "financial_math",
+    "subdomain": "finmath.fixed_income",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.forward_rates"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.forward_rates"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.return_risk",
+    "label": "Expected return, variance and covariance of portfolios",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "stat.adv.variance",
+      "stat.adv.covariance",
+      "linalg.matrix.mult"
+    ],
+    "key_prerequisites": [
+      "stat.adv.variance",
+      "stat.adv.covariance"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.mean_variance",
+    "label": "Markowitz mean-variance optimization",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.return_risk",
+      "optim.portfolio_socp"
+    ],
+    "key_prerequisites": [
+      "finmath.port.return_risk",
+      "optim.portfolio_socp"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.efficient_frontier",
+    "label": "Efficient frontier and two-fund separation",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.mean_variance"
+    ],
+    "key_prerequisites": [
+      "finmath.port.mean_variance"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.capm",
+    "label": "Capital asset pricing model and market beta",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.efficient_frontier"
+    ],
+    "key_prerequisites": [
+      "finmath.port.efficient_frontier"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.sharpe_sortino",
+    "label": "Sharpe ratio, Sortino ratio and information ratio",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.capm"
+    ],
+    "key_prerequisites": [
+      "finmath.port.capm"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.apt_factors",
+    "label": "Arbitrage pricing theory and linear factor models",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.capm",
+      "linalg.matrix.rank"
+    ],
+    "key_prerequisites": [
+      "finmath.port.capm",
+      "linalg.matrix.rank"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.utility_risk_aversion",
+    "label": "Expected utility and Arrow-Pratt risk aversion",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "prob.expect.total",
+      "calc.deriv.applications"
+    ],
+    "key_prerequisites": [
+      "prob.expect.total",
+      "calc.deriv.applications"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.certainty_equivalent",
+    "label": "Certainty equivalents and portfolio choice",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.utility_risk_aversion",
+      "finmath.port.return_risk"
+    ],
+    "key_prerequisites": [
+      "finmath.port.utility_risk_aversion",
+      "finmath.port.return_risk"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.kelly_criterion",
+    "label": "Log-optimal growth and the Kelly criterion",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.utility_risk_aversion",
+      "info.meas.kl_gibbs"
+    ],
+    "key_prerequisites": [
+      "finmath.port.utility_risk_aversion",
+      "info.meas.kl_gibbs"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.port.risk_parity",
+    "label": "Diversification, marginal risk contribution and risk parity",
+    "domain": "financial_math",
+    "subdomain": "finmath.portfolio",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.port.return_risk"
+    ],
+    "key_prerequisites": [
+      "finmath.port.return_risk"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.forwards_futures",
+    "label": "Forwards, futures and cost-of-carry pricing",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.compounding"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.compounding"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.options_payoffs",
+    "label": "Call and put option payoffs and combinations",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.forwards_futures"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.forwards_futures"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.put_call_parity",
+    "label": "Put-call parity and no-arbitrage bounds",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.options_payoffs"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.options_payoffs"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.one_step_binomial",
+    "label": "One-step binomial replication and no-arbitrage",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.options_payoffs",
+      "linalg.systems.matrix"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.options_payoffs",
+      "linalg.systems.matrix"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.risk_neutral",
+    "label": "Risk-neutral probability and martingale pricing",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.one_step_binomial",
+      "prob.process.martingale"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.one_step_binomial",
+      "prob.process.martingale"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.multi_step_binomial",
+    "label": "Multi-step binomial trees and backward induction",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.risk_neutral"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.risk_neutral"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.ftap_first",
+    "label": "First Fundamental Theorem of Asset Pricing",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.risk_neutral",
+      "optim.strong_duality"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.risk_neutral",
+      "optim.strong_duality"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.ftap_second",
+    "label": "Market completeness and Second Fundamental Theorem",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.ftap_first"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.ftap_first"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.american_options",
+    "label": "American options and optimal stopping on trees",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.multi_step_binomial",
+      "prob.martingale.stopping"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.multi_step_binomial",
+      "prob.martingale.stopping"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.disc.discrete_dividends",
+    "label": "Discrete dividends and early-exercise boundaries",
+    "domain": "financial_math",
+    "subdomain": "finmath.discrete_derivatives",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.disc.american_options"
+    ],
+    "key_prerequisites": [
+      "finmath.disc.american_options"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.gbm",
+    "label": "Geometric Brownian motion and lognormal returns",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "prob.process.brownian",
+      "prob.stoch.ito_formula"
+    ],
+    "key_prerequisites": [
+      "prob.process.brownian",
+      "prob.stoch.ito_formula"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.pde_derivation",
+    "label": "Black-Scholes-Merton PDE via delta hedging",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.gbm",
+      "ode.pde.heat"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.gbm",
+      "ode.pde.heat"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.closed_form",
+    "label": "Black-Scholes closed-form pricing formula",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.pde_derivation",
+      "finmath.disc.put_call_parity"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.pde_derivation",
+      "finmath.disc.put_call_parity"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.girsanov_numeraire",
+    "label": "Girsanov theorem and change of numeraire",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.gbm",
+      "prob.stoch.girsanov"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.gbm",
+      "prob.stoch.girsanov"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.delta_gamma",
+    "label": "Option Greeks: Delta and Gamma",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.vega_theta_rho",
+    "label": "Option Greeks: Vega, Theta and Rho",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.delta_gamma"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.delta_gamma"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.delta_gamma_hedging",
+    "label": "Dynamic delta and delta-gamma hedging",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.vega_theta_rho"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.vega_theta_rho"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.implied_volatility",
+    "label": "Implied volatility and the volatility smile",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form",
+      "numa.roots.newton"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form",
+      "numa.roots.newton"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.feynman_kac",
+    "label": "Feynman-Kac link between PDEs and expectations",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.pde_derivation",
+      "finmath.bs.girsanov_numeraire"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.pde_derivation",
+      "finmath.bs.girsanov_numeraire"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.bs.merton_dividends",
+    "label": "Continuous dividends and Garman-Kohlhagen FX options",
+    "domain": "financial_math",
+    "subdomain": "finmath.black_scholes",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.vasicek_cir",
+    "label": "Short-rate models: Vasicek and Cox-Ingersoll-Ross",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.fi.spot_rates",
+      "prob.process.sde"
+    ],
+    "key_prerequisites": [
+      "finmath.fi.spot_rates",
+      "prob.process.sde"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.hull_white",
+    "label": "No-arbitrage calibration and Hull-White model",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.rr.vasicek_cir"
+    ],
+    "key_prerequisites": [
+      "finmath.rr.vasicek_cir"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.hjm_framework",
+    "label": "Heath-Jarrow-Morton forward-rate drift condition",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.rr.hull_white",
+      "finmath.fi.forward_rates"
+    ],
+    "key_prerequisites": [
+      "finmath.rr.hull_white",
+      "finmath.fi.forward_rates"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.exotics_barrier",
+    "label": "Barrier and lookback path-dependent options",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.asian_options",
+    "label": "Asian arithmetic and geometric average options",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.local_vol_dupire",
+    "label": "Local volatility and Dupire's equation",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.implied_volatility"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.implied_volatility"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.stochastic_vol_heston",
+    "label": "Stochastic volatility and the Heston model",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.rr.local_vol_dupire",
+      "finmath.rr.vasicek_cir"
+    ],
+    "key_prerequisites": [
+      "finmath.rr.local_vol_dupire",
+      "finmath.rr.vasicek_cir"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.credit_merton",
+    "label": "Structural credit risk and Merton's default model",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.closed_form"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.credit_intensity",
+    "label": "Reduced-form intensity models and credit default swaps",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.rr.credit_merton",
+      "prob.dist.poisson_process"
+    ],
+    "key_prerequisites": [
+      "finmath.rr.credit_merton",
+      "prob.dist.poisson_process"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  },
+  {
+    "id": "finmath.rr.monte_carlo_pricing",
+    "label": "Monte Carlo option pricing and variance reduction",
+    "domain": "financial_math",
+    "subdomain": "finmath.rates_risk",
+    "grading_type": "numeric",
+    "prerequisites": [
+      "finmath.bs.feynman_kac",
+      "numa.stochastic.antithetic"
+    ],
+    "key_prerequisites": [
+      "finmath.bs.feynman_kac",
+      "numa.stochastic.antithetic"
+    ],
+    "mastery_threshold": {
+      "streak": 10,
+      "avg_time_seconds": 60.0
+    }
+  }
+]

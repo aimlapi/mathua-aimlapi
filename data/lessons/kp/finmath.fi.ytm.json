@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Yield to maturity and internal rate of return: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Yield to maturity and internal rate of return",
+      "Identify the variables, constraints and hypotheses in Yield to maturity and internal rate of return",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Yield to maturity and internal rate of return: core result",
+    "subgoals": [
+      "Explain the central statement for Yield to maturity and internal rate of return in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Yield to maturity and internal rate of return: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Yield to maturity and internal rate of return",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "label": "Definitions and notation",
+    "section": "Dynamic delta and delta-gamma hedging: definitions and notation",
+    "subgoals": [
+      "State the definitions and notation for Dynamic delta and delta-gamma hedging",
+      "Identify the variables, constraints and hypotheses in Dynamic delta and delta-gamma hedging",
+      "Write a finite instance using the notation"
+    ]
+  },
+  {
+    "label": "Core result",
+    "section": "Dynamic delta and delta-gamma hedging: core result",
+    "subgoals": [
+      "Explain the central statement for Dynamic delta and delta-gamma hedging in one sentence",
+      "Check each step of the derivation or construction",
+      "Test the statement on the smallest nontrivial instance"
+    ]
+  },
+  {
+    "label": "Worked patterns",
+    "section": "Dynamic delta and delta-gamma hedging: worked patterns",
+    "subgoals": [
+      "Apply the pattern to a parameterized finite example",
+      "Compare two parameter settings for Dynamic delta and delta-gamma hedging",
+      "Identify a boundary case where a hypothesis fails"
+    ]
+  }
+]

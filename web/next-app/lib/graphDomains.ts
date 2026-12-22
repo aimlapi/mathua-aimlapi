@@ -40,6 +40,7 @@ const DOMAIN_COLORS = {
   game_theory: '#ec4899',
   information_theory: '#14b8a6',
   continuum_fluid_mechanics: '#06b6d4',
+  financial_math: '#10b981',
 } satisfies Record<string, string>
 
 const DOMAIN_COLORS_LIGHT = {
@@ -80,6 +81,7 @@ const DOMAIN_COLORS_LIGHT = {
   game_theory: '#be185d',
   information_theory: '#0f766e',
   continuum_fluid_mechanics: '#0e7490',
+  financial_math: '#047857',
 } satisfies Record<string, string>
 
 export const DOMAIN_ORDER = [
@@ -120,6 +122,7 @@ export const DOMAIN_ORDER = [
   'game_theory',
   'information_theory',
   'continuum_fluid_mechanics',
+  'financial_math',
 ] as const
 
 export const DOMAIN_LABELS = {
@@ -160,6 +163,7 @@ export const DOMAIN_LABELS = {
   game_theory: 'Game Theory & Mechanism Design',
   information_theory: 'Information Theory',
   continuum_fluid_mechanics: 'Continuum Mechanics & Fluid Dynamics',
+  financial_math: 'Financial Mathematics',
 } satisfies Record<string, string>
 
 const FALLBACK_COLOR = '#5a6577'
