@@ -101,7 +101,7 @@ var realAnalysisCatalogue = []Exercise{
 		KPOrdinal:    1,
 		KPLabel:      "Bounded monotone sequences converge",
 		Kind:         KindAssumption,
-		Prompt:       "Select every hypothesis needed for a nondecreasing sequence of reals to converge.",
+		Prompt:       "Select every hypothesis needed by the monotone convergence theorem for a real sequence to converge.",
 		Origin: Provenance{
 			SourceTitle: "Rudin, Principles of Mathematical Analysis, monotone sequences",
 			Note:        "The statement and the distractors were written for this exercise.",
@@ -204,10 +204,10 @@ var realAnalysisCatalogue = []Exercise{
 			"o1": RoleNecessary,
 			"o2": RoleNecessary,
 			"o3": RoleIrrelevant,
-			"o4": RoleIrrelevant,
+			"o4": RoleSufficient,
 			"o5": RoleIrrelevant,
 		},
-		Explanation: "Boundedness and real values are what the bisection proof uses. Monotonicity is not assumed, the sequence itself need not converge, and a sequence with finitely many distinct terms also has a constant, hence convergent, subsequence.",
+		Explanation: "Boundedness and real values are what the bisection proof uses. Convergence of the sequence itself is sufficient via the identity subsequence but not necessary, while monotonicity and having infinitely many distinct terms are unrelated.",
 	},
 	{
 		ID:           "reason.counterexample.bw_limit_not_term",
@@ -275,7 +275,7 @@ var realAnalysisCatalogue = []Exercise{
 		KPOrdinal:    1,
 		KPLabel:      "The definition",
 		Kind:         KindAssumption,
-		Prompt:       "Select every hypothesis needed for a Cauchy sequence to converge.",
+		Prompt:       "Select every hypothesis needed by the completeness criterion for a sequence in a metric space to converge.",
 		Origin: Provenance{
 			SourceTitle: "Rudin, Principles of Mathematical Analysis, Cauchy sequences",
 			Note:        "The statement and the distractors were written for this exercise.",
@@ -371,7 +371,7 @@ var realAnalysisCatalogue = []Exercise{
 			{ID: "o1", Text: "Every function in the sequence is continuous."},
 			{ID: "o2", Text: "The convergence is uniform."},
 			{ID: "o3", Text: "The domain is compact."},
-			{ID: "o4", Text: "The convergence is pointwise."},
+			{ID: "o4", Text: "Every function in the sequence is monotone."},
 			{ID: "o5", Text: "Every function in the sequence is bounded."},
 		},
 		AssumptionRoles: map[string]Role{
@@ -381,7 +381,7 @@ var realAnalysisCatalogue = []Exercise{
 			"o4": RoleIrrelevant,
 			"o5": RoleIrrelevant,
 		},
-		Explanation: "Continuity of each term and uniform convergence are what the epsilon over three argument uses. Compactness, pointwise convergence and boundedness do not by themselves preserve continuity.",
+		Explanation: "Continuity of each term and uniform convergence are what the epsilon over three argument uses. Compactness, monotonicity and boundedness are neither necessary nor sufficient on their own.",
 	},
 	{
 		ID:           "reason.counterexample.pointwise_limit",

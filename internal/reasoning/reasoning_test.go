@@ -1018,3 +1018,68 @@ func TestFormalAuditCounterexampleFixes(t *testing.T) {
 		t.Fatalf("normal_not_abelian o3 grade = %+v, want hypothesis rejection", naRes)
 	}
 }
+
+func TestPhase1EditorialCleanup(t *testing.T) {
+	// Prompt leaks removed.
+	mc, _ := Lookup("reason.assumption.monotone_convergence")
+	if strings.Contains(strings.ToLower(mc.Prompt), "nondecreasing") {
+		t.Fatalf("monotone_convergence prompt leaks o1: %q", mc.Prompt)
+	}
+	cc, _ := Lookup("reason.assumption.cauchy_complete")
+	if strings.Contains(strings.ToLower(cc.Prompt), "cauchy") {
+		t.Fatalf("cauchy_complete prompt leaks o1: %q", cc.Prompt)
+	}
+	id, _ := Lookup("reason.assumption.integral_domain")
+	if strings.Contains(strings.ToLower(id.Prompt), "commutative") {
+		t.Fatalf("integral_domain prompt leaks o3: %q", id.Prompt)
+	}
+
+	// Bolzano-Weierstrass o4 is now RoleSufficient.
+	bw, _ := Lookup("reason.assumption.bolzano_weierstrass")
+	if bw.AssumptionRoles["o4"] != RoleSufficient {
+		t.Fatalf("bolzano_weierstrass o4 role = %q, want sufficient", bw.AssumptionRoles["o4"])
+	}
+	bwO1 := publicOptionForText(t, bw, "The sequence is bounded.")
+	bwO2 := publicOptionForText(t, bw, "The terms are real numbers.")
+	bwO4 := publicOptionForText(t, bw, "The sequence itself converges.")
+	bwOver := Grade(bw, Submission{Kind: KindAssumption, Selected: []string{bwO1, bwO2, bwO4}})
+	if bwOver.Correct || bwOver.Score != 95 || !strings.Contains(bwOver.Feedback, "Sufficient but not necessary") {
+		t.Fatalf("bolzano_weierstrass o1+o2+o4 grade = %+v, want 95/sufficient", bwOver)
+	}
+	bwReplay := Replay(bw, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2", "o4"}})
+	if bwReplay.Correct || bwReplay.Score != 95 {
+		t.Fatalf("bolzano_weierstrass replay = %+v, want 95/false", bwReplay)
+	}
+
+	// Uniform limit o4 replaced with monotonicity (RoleIrrelevant).
+	ul, _ := Lookup("reason.assumption.uniform_limit")
+	ulO1 := publicOptionForText(t, ul, "Every function in the sequence is continuous.")
+	ulO2 := publicOptionForText(t, ul, "The convergence is uniform.")
+	ulO4 := publicOptionForText(t, ul, "Every function in the sequence is monotone.")
+	ulExact := Grade(ul, Submission{Kind: KindAssumption, Selected: []string{ulO1, ulO2}})
+	if !ulExact.Correct || ulExact.Score != 100 {
+		t.Fatalf("uniform_limit o1+o2 grade = %+v, want 100/true", ulExact)
+	}
+	ulIrrel := Grade(ul, Submission{Kind: KindAssumption, Selected: []string{ulO1, ulO2, ulO4}})
+	if ulIrrel.Correct || ulIrrel.Score != 90 {
+		t.Fatalf("uniform_limit o1+o2+o4 grade = %+v, want 90/false", ulIrrel)
+	}
+
+	// Prime ideal o3 replaced with nonzeroness (RoleIrrelevant), preserving replay of o3.
+	pi, _ := Lookup("reason.assumption.prime_ideal")
+	piO1 := publicOptionForText(t, pi, "P is a proper ideal.")
+	piO2 := publicOptionForText(t, pi, "A product in P forces one factor into P.")
+	piO3 := publicOptionForText(t, pi, "P is nonzero.")
+	piExact := Grade(pi, Submission{Kind: KindAssumption, Selected: []string{piO1, piO2}})
+	if !piExact.Correct || piExact.Score != 100 {
+		t.Fatalf("prime_ideal o1+o2 grade = %+v, want 100/true", piExact)
+	}
+	piWithO3 := Grade(pi, Submission{Kind: KindAssumption, Selected: []string{piO1, piO2, piO3}})
+	if piWithO3.Correct || piWithO3.Score != 90 {
+		t.Fatalf("prime_ideal o1+o2+o3 grade = %+v, want 90/false", piWithO3)
+	}
+	piLegacy := Replay(pi, Submission{Kind: KindAssumption, Selected: []string{"o1", "o2", "o3"}})
+	if piLegacy.Correct || piLegacy.Score != 90 || strings.Contains(piLegacy.Feedback, "not part of this exercise") {
+		t.Fatalf("prime_ideal legacy replay = %+v, want 90/false valid option set", piLegacy)
+	}
+}

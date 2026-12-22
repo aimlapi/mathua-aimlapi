@@ -496,9 +496,14 @@ theorem prime_ideal_o2_necessary :
     · rw [Ideal.mem_span_singleton] at h2; rcases h2 with ⟨k, hk⟩; omega
     · rw [Ideal.mem_span_singleton] at h3; rcases h3 with ⟨k, hk⟩; omega
 
-theorem prime_ideal_o3_equiv {R : Type*} [CommRing R] (P : Ideal R) :
-    P.IsPrime ↔ IsDomain (R ⧸ P) :=
-  (Ideal.Quotient.isDomain_iff_prime P).symm
+theorem prime_ideal_o3_irrelevant :
+    ((⊥ : Ideal ℤ).IsPrime ∧ (⊥ : Ideal ℤ) = ⊥) ∧
+    (Ideal.span {(6 : ℤ)} ≠ ⊥ ∧ ¬ (Ideal.span {(6 : ℤ)}).IsPrime) := by
+  refine ⟨⟨Ideal.isPrime_bot, rfl⟩, ⟨?_, prime_ideal_o2_necessary.2⟩⟩
+  intro hBot
+  have h6 : (6 : ℤ) ∈ Ideal.span {(6 : ℤ)} := Ideal.subset_span (Set.mem_singleton 6)
+  rw [hBot, Ideal.mem_bot] at h6
+  norm_num at h6
 
 theorem prime_ideal_o4_sufficient {R : Type*} [CommRing R] (P : Ideal R)
     (hField : IsField (R ⧸ P)) : P.IsPrime :=

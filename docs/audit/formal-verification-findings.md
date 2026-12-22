@@ -59,31 +59,25 @@ counterexample verdicts and proof-order steps into kernel-checked Lean 4 theorem
 
 ---
 
-## 2. Residual editorial observations (logged for follow-up review)
+## 2. Editorial cleanup items (all 6 resolved after Phase 1)
 
-These six assumption exercises remain logically valid in their core theorem and counterexample
-proofs, but formalization highlighted wording or classification subtleties worth tightening in
-small follow-up editorial commits:
+These six assumption exercises were tightened in a dedicated post-Phase-1 cleanup commit with
+matching Lean 4 proofs and grading/replay tests (`TestPhase1EditorialCleanup`), preserving every
+option ID (`o1`–`o5`) for stored-attempt replay:
 
-1. **`reason.assumption.monotone_convergence`** (`catalogue_real_analysis.go`): The prompt states
-   `"for a nondecreasing sequence of reals to converge"` while also grading `o1`
-   (`"The sequence is nondecreasing."`) as `RoleNecessary` (same prompt-leak pattern as
-   `subgroup_test`).
-2. **`reason.assumption.cauchy_complete`** (`catalogue_real_analysis.go`): The prompt states
-   `"for a Cauchy sequence to converge"` while also grading `o1` (`"The sequence is Cauchy."`)
-   as `RoleNecessary`.
-3. **`reason.assumption.integral_domain`** (`catalogue_abstract_algebra.go`): The prompt states
-   `"a commutative ring with unity"` while also grading `o3` (`"It is commutative."`) as
-   `RoleNecessary`.
-4. **`reason.assumption.prime_ideal`** (`catalogue_abstract_algebra.go`): Options `o1`
-   (`"P is a proper ideal."`) + `o2` (`"A product in P forces one factor into P."`) are jointly
-   equivalent to `o3` (`"The quotient by P is an integral domain."`), so `o3` is an equivalent
-   characterization rather than an independent third hypothesis.
-5. **`reason.assumption.bolzano_weierstrass`** (`catalogue_real_analysis.go`): Option `o4`
-   (`"The sequence itself converges."`) is labeled `RoleIrrelevant`; formally, convergence of a
-   sequence is sufficient (via the identity subsequence) though not necessary, so `RoleSufficient`
-   would be sharper.
-6. **`reason.assumption.uniform_limit`** (`catalogue_real_analysis.go`): Option `o4`
-   (`"The convergence is pointwise."`) is labeled `RoleIrrelevant`; formally, uniform convergence
-   entails pointwise convergence (so pointwise convergence is necessary, though redundant once
-   uniform convergence is assumed, and insufficient on its own).
+1. **`reason.assumption.monotone_convergence`** (`catalogue_real_analysis.go`): Removed the
+   `"nondecreasing"` leak from the prompt so `o1` is not given away.
+2. **`reason.assumption.cauchy_complete`** (`catalogue_real_analysis.go`): Removed the `"Cauchy"`
+   leak from the prompt so `o1` is not given away.
+3. **`reason.assumption.integral_domain`** (`catalogue_abstract_algebra.go`): Removed the
+   `"commutative"` leak from the prompt so `o3` is not given away.
+4. **`reason.assumption.prime_ideal`** (`catalogue_abstract_algebra.go`): Replaced redundant `o3`
+   (`"The quotient by P is an integral domain."`, equivalent to `o1` + `o2`) with
+   `"P is nonzero."` (`RoleIrrelevant`), verified by `prime_ideal_o3_irrelevant`.
+5. **`reason.assumption.bolzano_weierstrass`** (`catalogue_real_analysis.go`): Promoted `o4`
+   (`"The sequence itself converges."`) from `RoleIrrelevant` to `RoleSufficient`, verified by
+   `bw_o4_sufficient` and `bw_o3_o4_not_necessary`.
+6. **`reason.assumption.uniform_limit`** (`catalogue_real_analysis.go`): Replaced `o4`
+   (`"The convergence is pointwise."`, entailed by `o2`) with
+   `"Every function in the sequence is monotone."` (`RoleIrrelevant`), verified by
+   `uniform_limit_o4_irrelevant`.

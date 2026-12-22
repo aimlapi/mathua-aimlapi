@@ -444,6 +444,10 @@ theorem bw_o2_necessary :
     constructor <;> linarith
   exact_mod_cast hR
 
+theorem bw_o4_sufficient (a : ℕ → ℝ) (hConv : ConvergentSeq a) : HasConvSubseq a := by
+  rcases hConv with ⟨L, hL⟩
+  exact ⟨L, id, strictMono_id, hL⟩
+
 theorem bw_o3_o4_not_necessary :
     ¬ Monotone (fun n => (-1 : ℝ) ^ n) ∧
     ¬ ConvergentSeq (fun n => (-1 : ℝ) ^ n) ∧
@@ -783,6 +787,21 @@ theorem uniform_limit_o2_necessary :
   ⟨fun n x => (x : ℝ) ^ n, unitStep,
    fun n => continuous_subtype_val.pow n,
    pow_tendsto_unitStep, unitStep_not_continuous⟩
+
+theorem uniform_limit_o4_irrelevant :
+    (Continuous (fun x : ℝ => x ^ 2) ∧ ¬ Monotone (fun x : ℝ => x ^ 2)) ∧
+    (Monotone unitStep ∧ ¬ Continuous unitStep) := by
+  refine ⟨⟨continuous_pow 2, ?_⟩, ⟨?_, unitStep_not_continuous⟩⟩
+  · intro hM
+    have hle : (-1 : ℝ) ^ 2 ≤ (0 : ℝ) ^ 2 := hM (by norm_num)
+    norm_num at hle
+  · intro x y hxy
+    simp only [unitStep]
+    by_cases hx : (x : ℝ) = 1
+    · have hxy' : (x : ℝ) ≤ (y : ℝ) := hxy
+      have hy : (y : ℝ) = 1 := le_antisymm y.2.2 (by linarith)
+      simp [hx, hy]
+    · by_cases hy : (y : ℝ) = 1 <;> simp [hx, hy]
 
 theorem uniform_limit_o3_o4_o5_irrelevant :
     (¬ CompactSpace ℝ ∧ Continuous (fun x : ℝ => x) ∧

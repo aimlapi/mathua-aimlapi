@@ -275,7 +275,7 @@ var abstractAlgebraCatalogue = []Exercise{
 		KPOrdinal:    1,
 		KPLabel:      "A commutative ring with no zero divisors",
 		Kind:         KindAssumption,
-		Prompt:       "Select every condition a commutative ring with unity needs to be an integral domain.",
+		Prompt:       "Select every condition a ring with unity needs to be an integral domain.",
 		Origin: Provenance{
 			SourceTitle: "Dummit and Foote, Abstract Algebra, integral domains",
 			Note:        "The statement and the distractors were written for this exercise.",
@@ -370,18 +370,18 @@ var abstractAlgebraCatalogue = []Exercise{
 		Options: []Option{
 			{ID: "o1", Text: "P is a proper ideal."},
 			{ID: "o2", Text: "A product in P forces one factor into P."},
-			{ID: "o3", Text: "The quotient by P is an integral domain."},
+			{ID: "o3", Text: "P is nonzero."},
 			{ID: "o4", Text: "The quotient by P is a field."},
 			{ID: "o5", Text: "P is principal."},
 		},
 		AssumptionRoles: map[string]Role{
 			"o1": RoleNecessary,
 			"o2": RoleNecessary,
-			"o3": RoleNecessary,
+			"o3": RoleIrrelevant,
 			"o4": RoleSufficient,
 			"o5": RoleIrrelevant,
 		},
-		Explanation: "A prime ideal is proper and absorbs products into one factor, which is exactly the condition that the quotient has no zero divisors. A field quotient means maximal, which is stronger, and being principal is unrelated.",
+		Explanation: "A prime ideal is a proper ideal that absorbs products into one factor. A field quotient means maximal, which is stronger than prime; being nonzero or principal is neither necessary nor sufficient, because the zero ideal is prime in every integral domain.",
 	},
 	{
 		ID:           "reason.counterexample.prime_not_maximal",
