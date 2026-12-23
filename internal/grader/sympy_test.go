@@ -124,3 +124,26 @@ func TestSympyGrade_IntegrationConstantVsAlgebraicC(t *testing.T) {
 		t.Errorf("Grade(x^2 + C, x^2 + c) = incorrect: %q", res.Feedback)
 	}
 }
+
+func TestSympyGrade_SupremumBounds(t *testing.T) {
+	if !sympyAvailable(t) {
+		t.Skip("SymPy not available")
+	}
+	r := NewRouter()
+	for _, tc := range []struct {
+		expected, answer string
+		correct          bool
+	}{
+		{"-8", "-16/2", true},
+		{"0", "0/2", true},
+		{"17", "34/2", true},
+		{"sqrt(2)", "sqrt(2)", true},
+		{"sqrt(8)", "2sqrt(2)", true},
+		{"sqrt(11)", "(sqrt(44))/2", true},
+		{"sqrt(2)", "-sqrt(2)", false},
+	} {
+		if res := r.Grade(GradingSymbolic, tc.expected, tc.answer); res.Correct != tc.correct {
+			t.Errorf("grade %q against %q = %v, want %v: %s", tc.answer, tc.expected, res.Correct, tc.correct, res.Feedback)
+		}
+	}
+}
