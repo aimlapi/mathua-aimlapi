@@ -18,18 +18,21 @@ import (
 )
 
 const (
-	defaultMaxWorkers   = 4
-	defaultQueueTimeout = 3 * time.Second
-	defaultExecTimeout  = 8 * time.Second
-	defaultLeanMemoryMB = 1024
-	defaultLeanStackKB  = 100000
-	maxOutputBytes      = 64 << 10
+	defaultMaxWorkers     = 4
+	defaultQueueTimeout   = 3 * time.Second
+	defaultExecTimeout    = 8 * time.Second
+	mathlibMinExecTimeout = 15 * time.Second
+	defaultLeanMemoryMB   = 1024
+	mathlibMinMemoryMB    = 2048
+	defaultLeanStackKB    = 100000
+	maxOutputBytes        = 64 << 10
 )
 
 // LocalConfig tunes a local Bubblewrap-isolated Lean 4 verifier.
 type LocalConfig struct {
 	LeanBin          string
 	BwrapBin         string
+	MathlibDir       string
 	MaxWorkers       int
 	QueueTimeout     time.Duration
 	ExecTimeout      time.Duration
@@ -44,6 +47,10 @@ type LocalVerifier struct {
 	leanBin          string
 	leanPrefix       string
 	bwrapBin         string
+	mathlibDir       string
+	mathlibLakeDir   string
+	mathlibLeanPath  string
+	mathlibReady     bool
 	allowUnsandboxed bool
 	queueTimeout     time.Duration
 	execTimeout      time.Duration
@@ -100,6 +107,7 @@ func NewLocalVerifier(cfg LocalConfig) *LocalVerifier {
 	return &LocalVerifier{
 		leanBin:          leanBin,
 		bwrapBin:         bwrapBin,
+		mathlibDir:       strings.TrimSpace(cfg.MathlibDir),
 		allowUnsandboxed: cfg.AllowUnsandboxed,
 		queueTimeout:     qTimeout,
 		execTimeout:      eTimeout,
@@ -144,6 +152,58 @@ func findFormalDir() string {
 	return ""
 }
 
+// resolveMathlibLake locates a precompiled `.lake` directory containing
+// Mathlib `.olean` libraries and returns the lake directory plus LEAN_PATH.
+func resolveMathlibLake(explicitDir, leanPrefix string) (lakeDir, leanPath string) {
+	candidates := make([]string, 0, 3)
+	if explicitDir != "" {
+		candidates = append(candidates, explicitDir, filepath.Join(explicitDir, ".lake"))
+	}
+	if envDir := strings.TrimSpace(os.Getenv("LEAN4_MATHLIB_DIR")); envDir != "" {
+		candidates = append(candidates, envDir, filepath.Join(envDir, ".lake"))
+	}
+	if formalDir := findFormalDir(); formalDir != "" {
+		candidates = append(candidates, filepath.Join(formalDir, "mathlib", ".lake"))
+	}
+	for _, cand := range candidates {
+		abs, err := filepath.Abs(cand)
+		if err != nil {
+			continue
+		}
+		mathlibLib := filepath.Join(abs, "packages", "mathlib", ".lake", "build", "lib", "lean")
+		if fi, err := os.Stat(mathlibLib); err != nil || !fi.IsDir() {
+			continue
+		}
+		var entries []string
+		pkgDir := filepath.Join(abs, "packages")
+		if pkgs, err := os.ReadDir(pkgDir); err == nil {
+			for _, p := range pkgs {
+				if !p.IsDir() {
+					continue
+				}
+				lib := filepath.Join(pkgDir, p.Name(), ".lake", "build", "lib", "lean")
+				if fi, err := os.Stat(lib); err == nil && fi.IsDir() {
+					entries = append(entries, lib)
+				}
+			}
+		}
+		projectLib := filepath.Join(abs, "build", "lib", "lean")
+		if fi, err := os.Stat(projectLib); err == nil && fi.IsDir() {
+			entries = append(entries, projectLib)
+		}
+		if leanPrefix != "" {
+			stdLib := filepath.Join(leanPrefix, "lib", "lean")
+			if fi, err := os.Stat(stdLib); err == nil && fi.IsDir() {
+				entries = append(entries, stdLib)
+			}
+		}
+		if len(entries) > 0 {
+			return abs, strings.Join(entries, string(os.PathListSeparator))
+		}
+	}
+	return "", ""
+}
+
 func (v *LocalVerifier) probe() error {
 	v.probeOnce.Do(func() {
 		if v.leanBin == "" {
@@ -177,10 +237,15 @@ func (v *LocalVerifier) probe() error {
 			return
 		}
 		v.leanVer = strings.TrimSpace(string(verOut))
+		if lakeDir, lp := resolveMathlibLake(v.mathlibDir, v.leanPrefix); lakeDir != "" && lp != "" {
+			v.mathlibLakeDir = lakeDir
+			v.mathlibLeanPath = lp
+			v.mathlibReady = true
+		}
 
 		if v.bwrapBin != "" {
 			// Verify bwrap can execute lean --version in isolated namespaces.
-			args := v.buildBwrapArgs([]string{"--version"})
+			args := v.buildBwrapArgs([]string{"--version"}, false)
 			cmd := exec.Command(v.bwrapBin, args...)
 			if out, berr := cmd.CombinedOutput(); berr == nil {
 				v.usingBwrap = true
@@ -210,6 +275,7 @@ func (v *LocalVerifier) Stats() RuntimeStats {
 	return RuntimeStats{
 		Mode:               "local",
 		Sandboxed:          v.usingBwrap,
+		MathlibReady:       v.mathlibReady,
 		PoolSize:           cap(v.sem),
 		ActiveWorkers:      int(v.activeWorkers.Load()),
 		VerifiedTotal:      v.verifiedTotal.Load(),
@@ -219,8 +285,8 @@ func (v *LocalVerifier) Stats() RuntimeStats {
 	}
 }
 
-func (v *LocalVerifier) buildBwrapArgs(leanArgs []string) []string {
-	args := make([]string, 0, 48)
+func (v *LocalVerifier) buildBwrapArgs(leanArgs []string, useMathlib bool) []string {
+	args := make([]string, 0, 52)
 	if os.Geteuid() != 0 {
 		args = append(args, "--unshare-user")
 	}
@@ -237,6 +303,9 @@ func (v *LocalVerifier) buildBwrapArgs(leanArgs []string) []string {
 		"--setenv", "HOME", "/tmp",
 		"--setenv", "TZ", "UTC",
 	)
+	if useMathlib && v.mathlibLeanPath != "" {
+		args = append(args, "--setenv", "LEAN_PATH", v.mathlibLeanPath)
+	}
 	bound := map[string]bool{}
 	for _, sysdir := range []string{
 		"/usr",
@@ -265,6 +334,10 @@ func (v *LocalVerifier) buildBwrapArgs(leanArgs []string) []string {
 	if v.leanPrefix != "" && !bound[v.leanPrefix] && !strings.HasPrefix(v.leanPrefix, "/usr/") && v.leanPrefix != "/usr" {
 		args = append(args, "--ro-bind", v.leanPrefix, v.leanPrefix)
 		bound[v.leanPrefix] = true
+	}
+	if useMathlib && v.mathlibLakeDir != "" && !bound[v.mathlibLakeDir] {
+		args = append(args, "--ro-bind", v.mathlibLakeDir, v.mathlibLakeDir)
+		bound[v.mathlibLakeDir] = true
 	}
 	args = append(args, "--chdir", "/tmp", v.leanBin)
 	args = append(args, leanArgs...)
@@ -303,6 +376,16 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 			ElapsedMs:   time.Since(start).Milliseconds(),
 		}
 	}
+	useMathlib := req.Profile == ProfileMathlib
+	if useMathlib && !v.mathlibReady {
+		v.unavailableTotal.Add(1)
+		return Result{
+			Verified:    false,
+			Unavailable: true,
+			Feedback:    "Mathlib 4 verification environment is not configured on this server; no attempt was penalized.",
+			ElapsedMs:   time.Since(start).Milliseconds(),
+		}
+	}
 
 	// Acquire bounded concurrency slot; fail open as Unavailable under saturation.
 	waitTimer := time.NewTimer(v.queueTimeout)
@@ -333,10 +416,14 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 		}
 	}
 
-	runCtx, cancel := context.WithTimeout(ctx, v.execTimeout)
+	execTimeout := v.execTimeout
+	if useMathlib && execTimeout < mathlibMinExecTimeout {
+		execTimeout = mathlibMinExecTimeout
+	}
+	runCtx, cancel := context.WithTimeout(ctx, execTimeout)
 	defer cancel()
 
-	stdout, stderr, exitCode, timedOut, execErr := v.execSandboxed(runCtx, source)
+	stdout, stderr, exitCode, timedOut, execErr := v.execSandboxed(runCtx, source, useMathlib)
 	dur := time.Since(start)
 	v.totalDurationNanos.Add(uint64(dur.Nanoseconds()))
 	elapsed := dur.Milliseconds()
@@ -462,7 +549,7 @@ func (l *limitedBuffer) Write(p []byte) (int, error) {
 // execSandboxed runs `lean --stdin` on a thread-pinned goroutine so Linux
 // `bwrap --die-with-parent` (PR_SET_PDEATHSIG) never misfires on goroutine
 // thread migration, and kills the full process group on context expiration.
-func (v *LocalVerifier) execSandboxed(ctx context.Context, source string) (stdout, stderr string, exitCode int, timedOut bool, execErr error) {
+func (v *LocalVerifier) execSandboxed(ctx context.Context, source string, useMathlib bool) (stdout, stderr string, exitCode int, timedOut bool, execErr error) {
 	type outcome struct {
 		stdout   string
 		stderr   string
@@ -476,17 +563,25 @@ func (v *LocalVerifier) execSandboxed(ctx context.Context, source string) (stdou
 		runtime.LockOSThread()
 		defer runtime.UnlockOSThread()
 
+		memMB := v.memoryMB
+		if useMathlib && memMB < mathlibMinMemoryMB {
+			memMB = mathlibMinMemoryMB
+		}
 		leanArgs := []string{
-			"-M", strconv.Itoa(v.memoryMB),
+			"-M", strconv.Itoa(memMB),
 			"-T", strconv.Itoa(defaultLeanStackKB),
 			"--stdin",
 		}
 		var cmd *exec.Cmd
 		if v.usingBwrap {
-			cmd = exec.Command(v.bwrapBin, v.buildBwrapArgs(leanArgs)...)
+			cmd = exec.Command(v.bwrapBin, v.buildBwrapArgs(leanArgs, useMathlib)...)
 		} else {
 			cmd = exec.Command(v.leanBin, leanArgs...)
-			cmd.Env = []string{"PATH=/usr/bin:/bin", "HOME=/tmp", "TZ=UTC"}
+			env := []string{"PATH=/usr/bin:/bin", "HOME=/tmp", "TZ=UTC"}
+			if useMathlib && v.mathlibLeanPath != "" {
+				env = append(env, "LEAN_PATH="+v.mathlibLeanPath)
+			}
+			cmd.Env = env
 		}
 		cmd.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
 		cmd.Stdin = strings.NewReader(source)

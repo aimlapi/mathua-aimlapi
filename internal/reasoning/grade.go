@@ -80,6 +80,7 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	}
 	vres := verifier.Verify(ctx, leanverify.Request{
 		Profile:           e.Formal.Profile,
+		Imports:           e.Formal.Imports,
 		Preamble:          e.Formal.Preamble,
 		Header:            e.Formal.Header,
 		TheoremName:       e.Formal.TheoremName,

@@ -1950,6 +1950,7 @@ export interface LeanGoal {
 
 export interface ReasoningFormalSpec {
 	profile: string
+	imports?: string[]
 	track?: string
 	track_order?: number
 	preamble?: string

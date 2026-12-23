@@ -38,9 +38,10 @@ var (
 	}
 
 	diagHeaderRe = regexp.MustCompile(`^<stdin>:(\d+):(\d+):\s*(error|warning|info):\s*(.*)$`)
-	axiomsListRe = regexp.MustCompile(`'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]`)
-	noAxiomsRe   = regexp.MustCompile(`'([^']+)'\s+does not depend on any axioms`)
-	validIdentRe = regexp.MustCompile(`^[A-Za-z_][A-Za-z0-9_']*$`)
+	axiomsListRe  = regexp.MustCompile(`'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]`)
+	noAxiomsRe    = regexp.MustCompile(`'([^']+)'\s+does not depend on any axioms`)
+	validIdentRe  = regexp.MustCompile(`^[A-Za-z_][A-Za-z0-9_']*$`)
+	validModuleRe = regexp.MustCompile(`^[A-Za-z][A-Za-z0-9_.]*$`)
 )
 
 // stripLeanComments replaces line comments (--) and nested block comments
@@ -150,8 +151,26 @@ func ValidateBodyWithDisallowed(body string, disallowed []string) error {
 // inside an isolated namespace and appends a server-owned kernel type-equality
 // replay plus `#print axioms` audit.
 func AssembleSource(req Request) (source string, bodyStartLine int, err error) {
-	if req.Profile != "" && req.Profile != ProfileInitStd {
+	profile := req.Profile
+	if profile == "" {
+		profile = ProfileInitStd
+	}
+	if profile != ProfileInitStd && profile != ProfileMathlib {
 		return "", 0, fmt.Errorf("unsupported Lean verification profile %q", req.Profile)
+	}
+	if profile != ProfileMathlib && len(req.Imports) > 0 {
+		return "", 0, fmt.Errorf("imports are only allowed in the mathlib verification profile")
+	}
+	if profile == ProfileMathlib {
+		if len(req.Imports) == 0 {
+			return "", 0, fmt.Errorf("mathlib profile requires at least one selective import")
+		}
+		for _, mod := range req.Imports {
+			trimmed := strings.TrimSpace(mod)
+			if !validModuleRe.MatchString(trimmed) || trimmed == "Mathlib" {
+				return "", 0, fmt.Errorf("invalid or overly broad Mathlib import %q", mod)
+			}
+		}
 	}
 	if !validIdentRe.MatchString(req.TheoremName) {
 		return "", 0, fmt.Errorf("invalid theorem name %q", req.TheoremName)
@@ -164,7 +183,14 @@ func AssembleSource(req Request) (source string, bodyStartLine int, err error) {
 	}
 
 	var b strings.Builder
-	b.WriteString("set_option maxHeartbeats 200000\n")
+	for _, mod := range req.Imports {
+		b.WriteString("import " + strings.TrimSpace(mod) + "\n")
+	}
+	if profile == ProfileMathlib {
+		b.WriteString("set_option maxHeartbeats 400000\n")
+	} else {
+		b.WriteString("set_option maxHeartbeats 200000\n")
+	}
 	b.WriteString("set_option linter.unusedVariables false\n")
 	b.WriteString("namespace " + sandboxNamespace + "\n")
 	if trimmed := strings.TrimSpace(req.Preamble); trimmed != "" {

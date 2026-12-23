@@ -11,6 +11,11 @@ const (
 	// Phase 3 benchmarks verified 147-167 MB incremental PSS and 228 ms p95 on this tier.
 	ProfileInitStd = "init_std"
 
+	// ProfileMathlib enables selective server-owned Mathlib 4 imports (such as
+	// Mathlib.Tactic.Ring and Mathlib.Data.Real.Basic) inside the same
+	// read-only Bubblewrap sandbox using precompiled .olean artifacts.
+	ProfileMathlib = "mathlib"
+
 	// MaxBodyBytes caps untrusted learner proof submissions.
 	MaxBodyBytes = 8192
 	// MaxBodyLines caps line count in learner proof submissions.
@@ -18,10 +23,11 @@ const (
 )
 
 // Request describes one server-owned theorem and an untrusted learner proof body.
-// Preamble, Header, TheoremName and GoalType are always supplied by the server's
-// private exercise catalogue, never trusted from the browser.
+// Imports, Preamble, Header, TheoremName and GoalType are always supplied by
+// the server's private exercise catalogue, never trusted from the browser.
 type Request struct {
 	Profile           string   `json:"profile"`
+	Imports           []string `json:"imports,omitempty"`
 	Preamble          string   `json:"preamble,omitempty"`
 	Header            string   `json:"header"`
 	TheoremName       string   `json:"theorem_name"`
@@ -35,6 +41,7 @@ type Request struct {
 type RuntimeStats struct {
 	Mode               string
 	Sandboxed          bool
+	MathlibReady       bool
 	PoolSize           int
 	ActiveWorkers      int
 	CircuitOpen        bool

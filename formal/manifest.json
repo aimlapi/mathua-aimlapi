@@ -2465,6 +2465,138 @@
       "declarations": [
         "MathuaFormal.Lessons.PureMathWaves.manifold_tangent_chain_rule"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_rfl",
+      "concept_id": "discrete.logic.propositions",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.add_zero_rfl"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_exact",
+      "concept_id": "discrete.logic.propositions",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.hypothesis_exact"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_intro",
+      "concept_id": "discrete.logic.connectives",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.implication_self"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_apply",
+      "concept_id": "discrete.logic.inference",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.chain_implications"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_rw",
+      "concept_id": "discrete.logic.equivalence",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.rewrite_add_eq"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.foundations_witness",
+      "concept_id": "discrete.proof.constructive",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.witness_from_eq"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_binomial_sq",
+      "concept_id": "abstract.rings.def",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.binomial_square_int"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_cube_diff",
+      "concept_id": "abstract.rings.integral_domain",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.diff_of_cubes"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_real_midpoint",
+      "concept_id": "ra.order.density",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.real_midpoint_between"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_am_gm_two",
+      "concept_id": "ra.order.completeness",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.two_mul_le_sq_add_sq"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_cauchy_schwarz_2d",
+      "concept_id": "ra.metric.cauchy_schwarz",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.cauchy_schwarz_2d"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_squeeze_bound",
+      "concept_id": "calc.limit.squeeze",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.squeeze_eps_bound"
+      ]
     }
   ]
 }

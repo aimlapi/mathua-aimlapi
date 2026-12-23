@@ -127,6 +127,7 @@ type Exercise struct {
 // ReferenceProof never leave the server; the browser receives PublicFormalSpec.
 type FormalSpec struct {
 	Profile          string
+	Imports          []string
 	Track            string
 	TrackOrder       int
 	Preamble         string
@@ -143,6 +144,7 @@ type FormalSpec struct {
 // PublicFormalSpec is the browser-safe view of a Lean 4 formal-proof exercise.
 type PublicFormalSpec struct {
 	Profile          string   `json:"profile"`
+	Imports          []string `json:"imports,omitempty"`
 	Track            string   `json:"track,omitempty"`
 	TrackOrder       int      `json:"track_order,omitempty"`
 	Preamble         string   `json:"preamble,omitempty"`
@@ -275,6 +277,7 @@ func (e *Exercise) Public() PublicExercise {
 	if e.Formal != nil {
 		p.Formal = &PublicFormalSpec{
 			Profile:          e.Formal.Profile,
+			Imports:          append([]string(nil), e.Formal.Imports...),
 			Track:            e.Formal.Track,
 			TrackOrder:       e.Formal.TrackOrder,
 			Preamble:         e.Formal.Preamble,
@@ -579,8 +582,14 @@ func (e *Exercise) Validate() error {
 		if e.Formal == nil {
 			return fmt.Errorf("%s: formal_proof exercise needs a Formal spec", e.ID)
 		}
-		if e.Formal.Profile != leanverify.ProfileInitStd {
+		if e.Formal.Profile != leanverify.ProfileInitStd && e.Formal.Profile != leanverify.ProfileMathlib {
 			return fmt.Errorf("%s: unsupported formal profile %q", e.ID, e.Formal.Profile)
+		}
+		if e.Formal.Profile == leanverify.ProfileMathlib && len(e.Formal.Imports) == 0 {
+			return fmt.Errorf("%s: mathlib formal profile requires explicit selective imports", e.ID)
+		}
+		if e.Formal.Profile == leanverify.ProfileInitStd && len(e.Formal.Imports) > 0 {
+			return fmt.Errorf("%s: init_std formal profile must not declare Mathlib imports", e.ID)
 		}
 		if strings.TrimSpace(e.Formal.Header) == "" || strings.TrimSpace(e.Formal.TheoremName) == "" || strings.TrimSpace(e.Formal.GoalType) == "" {
 			return fmt.Errorf("%s: formal spec needs header, theorem_name and goal_type", e.ID)

@@ -188,4 +188,27 @@ describe('FormalProofInput workbench', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Dismiss Lean 4 quick start' }))
     expect(onDismiss).toHaveBeenCalledTimes(1)
   })
+
+  it('displays Mathlib 4 profile label and selective server-owned imports', () => {
+    render(
+      <FormalProofInput
+        formal={{
+          profile: 'mathlib',
+          imports: ['Mathlib.Data.Real.Basic', 'Mathlib.Tactic.Linarith'],
+          track: '5. Mathlib Real Analysis and Algebra',
+          track_order: 34,
+          header: 'theorem two_mul_le_sq_add_sq (x y : ℝ) : 2 * x * y ≤ x ^ 2 + y ^ 2 := by',
+          theorem_name: 'two_mul_le_sq_add_sq',
+          allowed_tactics: ['nlinarith', 'linarith'],
+        }}
+        value=""
+        onChange={() => {}}
+      />,
+    )
+
+    expect(screen.getByText(/Lean 4 · Mathlib 4 · 5\. Mathlib Real Analysis and Algebra/)).toBeTruthy()
+    expect(screen.getByText(/import Mathlib\.Data\.Real\.Basic/)).toBeTruthy()
+    expect(screen.getByText(/import Mathlib\.Tactic\.Linarith/)).toBeTruthy()
+    expect(screen.getByRole('button', { name: 'nlinarith' })).toBeTruthy()
+  })
 })

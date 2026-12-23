@@ -264,3 +264,45 @@ func TestClassifyDiagnosticsFiveCategories(t *testing.T) {
 		t.Fatalf("expected proof_error, got cat=%q diag=%+v", cat, enriched)
 	}
 }
+
+func TestMathlibAssembleAndLocalSandbox(t *testing.T) {
+	// Reject monolithic `import Mathlib` or imports on Init/Std.
+	if _, _, err := AssembleSource(Request{
+		Profile:     ProfileMathlib,
+		Imports:     []string{"Mathlib"},
+		Header:      "theorem t : True := by",
+		TheoremName: "t",
+		GoalType:    "True",
+		Body:        "trivial",
+	}); err == nil {
+		t.Fatalf("expected monolithic Mathlib import to be rejected")
+	}
+	if _, _, err := AssembleSource(Request{
+		Profile:     ProfileInitStd,
+		Imports:     []string{"Mathlib.Tactic.Ring"},
+		Header:      "theorem t : True := by",
+		TheoremName: "t",
+		GoalType:    "True",
+		Body:        "trivial",
+	}); err == nil {
+		t.Fatalf("expected imports in Init/Std profile to be rejected")
+	}
+
+	v := NewLocalVerifier(LocalConfig{})
+	ok, _, _, _ := v.Health()
+	if !ok || !v.Stats().MathlibReady {
+		t.Skip("local Lean 4 + Mathlib .olean cache unavailable in this environment")
+	}
+
+	res := v.Verify(context.Background(), Request{
+		Profile:     ProfileMathlib,
+		Imports:     []string{"Mathlib.Data.Real.Basic", "Mathlib.Tactic.Linarith"},
+		Header:      "theorem am_gm_two (x y : ℝ) : 2 * x * y ≤ x ^ 2 + y ^ 2 := by",
+		TheoremName: "am_gm_two",
+		GoalType:    "∀ (x y : ℝ), 2 * x * y ≤ x ^ 2 + y ^ 2",
+		Body:        "nlinarith [sq_nonneg (x - y)]",
+	})
+	if !res.Verified || res.Unavailable || res.StatusCategory != CategoryVerified {
+		t.Fatalf("expected sandboxed Mathlib proof to verify cleanly; got %+v", res)
+	}
+}

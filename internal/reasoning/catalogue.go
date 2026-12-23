@@ -19,6 +19,7 @@ var catalogue = assemble(
 	realAnalysisCatalogue,
 	abstractAlgebraCatalogue,
 	formalCatalogue,
+	formalTracksCatalogue,
 )
 
 func assemble(groups ...[]Exercise) []Exercise {
@@ -89,6 +90,7 @@ func cloneExercise(e Exercise) Exercise {
 	}
 	if e.Formal != nil {
 		cp := *e.Formal
+		cp.Imports = append([]string(nil), e.Formal.Imports...)
 		cp.AllowedTactics = append([]string(nil), e.Formal.AllowedTactics...)
 		cp.TacticHints = append([]string(nil), e.Formal.TacticHints...)
 		cp.ManualDisallowed = append([]string(nil), e.Formal.ManualDisallowed...)

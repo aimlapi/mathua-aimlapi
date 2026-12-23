@@ -50,6 +50,9 @@ const TACTIC_HELP: Record<string, { snippet: string; note: string }> = {
   grind: { snippet: 'grind', note: 'Close equality and algebraic goals via automated congruence and ring reasoning.' },
   exfalso: { snippet: 'exfalso', note: 'Change any goal into proving False.' },
   contradiction: { snippet: 'contradiction', note: 'Close the goal when hypotheses directly contradict each other.' },
+  ring: { snippet: 'ring', note: 'Prove commutative-ring polynomial equalities in Mathlib drills.' },
+  linarith: { snippet: 'linarith', note: 'Decide linear inequalities over ℝ, ℚ, ℤ and ℕ in Mathlib drills.' },
+  nlinarith: { snippet: 'nlinarith [sq_nonneg ()]', note: 'Prove polynomial inequalities over ℝ using supplied non-negative terms.' },
 }
 
 const LEAN_SYMBOLS = ['→', '↔', '∧', '∨', '¬', '∀', '∃', '≤', '≥', '≠', '⟨', '⟩', '←'] as const
@@ -212,6 +215,9 @@ export default function FormalProofInput({
   const tactics = formal.allowed_tactics ?? []
   const hints = formal.tactic_hints ?? []
   const manualDisallowed = formal.manual_disallowed ?? []
+  const imports = formal.imports ?? []
+  const isMathlib = formal.profile === 'mathlib'
+  const profileLabel = isMathlib ? 'Mathlib 4' : 'Init/Std'
   const statusMeta = checkResult?.status_category
     ? STATUS_CATEGORY_META[checkResult.status_category]
     : undefined
@@ -222,7 +228,10 @@ export default function FormalProofInput({
       {showQuickStart && (
         <div className="flex items-start justify-between gap-3 border border-mathua-blue bg-mathua-blue-faint px-3.5 py-2.5">
           <p className="font-mono text-[11px] leading-relaxed text-mathua-primary">
-            Quick start: press <span className="text-mathua-blue">Ctrl+Enter</span> anytime to inspect live Lean 4 goals, type shortcuts like <span className="text-mathua-blue">\to</span> or <span className="text-mathua-blue">\&lt;</span> + Space for symbols, and note this track runs Lean 4 Init/Std (use <span className="text-mathua-blue">grind</span> or <span className="text-mathua-blue">omega</span> instead of Mathlib tactics like <span className="text-mathua-blue">ring</span>).
+            Quick start: press <span className="text-mathua-blue">Ctrl+Enter</span> anytime to inspect live Lean 4 goals and type shortcuts like <span className="text-mathua-blue">\to</span> or <span className="text-mathua-blue">\&lt;</span> + Space for symbols.{' '}
+            {isMathlib
+              ? 'This drill runs Lean 4 with selective Mathlib 4 imports (ring, linarith, nlinarith).'
+              : 'Core tracks run Lean 4 Init/Std (use grind or omega here; Track 5 unlocks Mathlib ring and linarith).'}
           </p>
           {onDismissQuickStart && (
             <button
@@ -241,11 +250,12 @@ export default function FormalProofInput({
       <div className="border border-mathua-border bg-mathua-surface">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-mathua-border bg-mathua-bg px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
           <span>
-            Lean 4 · Init/Std{formal.track ? ` · ${formal.track}` : ''} · Server-owned theorem header
+            Lean 4 · {profileLabel}{formal.track ? ` · ${formal.track}` : ''} · Server-owned theorem header
           </span>
           <span>Read-only</span>
         </div>
         <pre className="overflow-x-auto px-3.5 py-2.5 font-mono text-xs leading-relaxed text-mathua-primary">
+          {imports.length > 0 ? `${imports.map((m) => `import ${m}`).join('\n')}\n\n` : ''}
           {formal.preamble ? `${formal.preamble}\n\n` : ''}
           {formal.header}
         </pre>

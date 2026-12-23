@@ -26,7 +26,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     1,
+			TrackOrder:     7,
 			Header:         "theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by",
 			TheoremName:    "modus_ponens",
 			GoalType:       "∀ (P Q : Prop), P → (P → Q) → Q",
@@ -56,7 +56,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     2,
+			TrackOrder:     8,
 			Header:         "theorem and_comm_prop (P Q : Prop) (h : P ∧ Q) : Q ∧ P := by",
 			TheoremName:    "and_comm_prop",
 			GoalType:       "∀ (P Q : Prop), P ∧ Q → Q ∧ P",
@@ -86,7 +86,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     3,
+			TrackOrder:     9,
 			Header:         "theorem or_comm_prop (P Q : Prop) (h : P ∨ Q) : Q ∨ P := by",
 			TheoremName:    "or_comm_prop",
 			GoalType:       "∀ (P Q : Prop), P ∨ Q → Q ∨ P",
@@ -116,7 +116,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     4,
+			TrackOrder:     10,
 			Header:         "theorem contrapositive_step (P Q : Prop) (h : P → Q) : ¬Q → ¬P := by",
 			TheoremName:    "contrapositive_step",
 			GoalType:       "∀ (P Q : Prop), (P → Q) → ¬Q → ¬P",
@@ -146,7 +146,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     5,
+			TrackOrder:     11,
 			Header:         "theorem absurd_elim (P Q : Prop) (hp : P) (hnp : ¬P) : Q := by",
 			TheoremName:    "absurd_elim",
 			GoalType:       "∀ (P Q : Prop), P → ¬P → Q",
@@ -176,7 +176,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "2. Quantifiers and Witnesses",
-			TrackOrder:     8,
+			TrackOrder:     14,
 			Header:         "theorem even_sum (a b : Int) (ha : ∃ k : Int, a = 2 * k) (hb : ∃ m : Int, b = 2 * m) : ∃ n : Int, a + b = 2 * n := by",
 			TheoremName:    "even_sum",
 			GoalType:       "∀ (a b : Int), (∃ k : Int, a = 2 * k) → (∃ m : Int, b = 2 * m) → ∃ n : Int, a + b = 2 * n",
@@ -206,7 +206,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "2. Quantifiers and Witnesses",
-			TrackOrder:     9,
+			TrackOrder:     15,
 			Header:         "theorem divides_trans (a b c : Int) (hab : ∃ k : Int, b = a * k) (hbc : ∃ m : Int, c = b * m) : ∃ n : Int, c = a * n := by",
 			TheoremName:    "divides_trans",
 			GoalType:       "∀ (a b c : Int), (∃ k : Int, b = a * k) → (∃ m : Int, c = b * m) → ∃ n : Int, c = a * n",
@@ -237,7 +237,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:          leanverify.ProfileInitStd,
 			Track:            "2. Quantifiers and Witnesses",
-			TrackOrder:       10,
+			TrackOrder:       16,
 			Header:           "theorem mod_add_compat (m a b c d : Int) (h1 : a % m = b % m) (h2 : c % m = d % m) : (a + c) % m = (b + d) % m := by",
 			ManualDisallowed: []string{"omega", "grind"},
 			TheoremName:      "mod_add_compat",
@@ -269,7 +269,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "3. Induction and Invariants",
-			TrackOrder:     11,
+			TrackOrder:     17,
 			Preamble:       "def triSum : Nat → Nat\n  | 0 => 0\n  | n + 1 => triSum n + (n + 1)",
 			Header:         "theorem twice_triSum (n : Nat) : 2 * triSum n = n * (n + 1) := by",
 			TheoremName:    "twice_triSum",
@@ -300,7 +300,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "3. Induction and Invariants",
-			TrackOrder:     12,
+			TrackOrder:     18,
 			Header:         "theorem invariant_step (s k : Nat) (h : 2 * s = k * (k + 1)) : 2 * (s + (k + 1)) = (k + 1) * (k + 2) := by",
 			TheoremName:    "invariant_step",
 			GoalType:       "∀ (s k : Nat), 2 * s = k * (k + 1) → 2 * (s + (k + 1)) = (k + 1) * (k + 2)",
@@ -331,7 +331,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     16,
+			TrackOrder:     22,
 			Header:         "theorem binsearch_mid_bounds (lo hi : Nat) (h : lo < hi) : lo ≤ lo + (hi - lo) / 2 ∧ lo + (hi - lo) / 2 < hi := by",
 			TheoremName:    "binsearch_mid_bounds",
 			GoalType:       "∀ (lo hi : Nat), lo < hi → lo ≤ lo + (hi - lo) / 2 ∧ lo + (hi - lo) / 2 < hi",
@@ -361,7 +361,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     17,
+			TrackOrder:     23,
 			Header:         "theorem binsearch_strict_shrink (lo hi : Nat) (h : lo < hi) : hi - (lo + (hi - lo) / 2 + 1) < hi - lo ∧ (lo + (hi - lo) / 2) - lo < hi - lo := by",
 			TheoremName:    "binsearch_strict_shrink",
 			GoalType:       "∀ (lo hi : Nat), lo < hi → hi - (lo + (hi - lo) / 2 + 1) < hi - lo ∧ (lo + (hi - lo) / 2) - lo < hi - lo",
@@ -391,7 +391,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "1. Propositional Logic",
-			TrackOrder:     6,
+			TrackOrder:     12,
 			Header:         "theorem de_morgan_or (P Q : Prop) (h : ¬(P ∨ Q)) : ¬P ∧ ¬Q := by",
 			TheoremName:    "de_morgan_or",
 			GoalType:       "∀ (P Q : Prop), ¬(P ∨ Q) → ¬P ∧ ¬Q",
@@ -421,7 +421,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "2. Quantifiers and Witnesses",
-			TrackOrder:     7,
+			TrackOrder:     13,
 			Header:         "theorem exists_forall_to_forall_exists (α β : Type) (R : α → β → Prop) (h : ∃ x : α, ∀ y : β, R x y) : ∀ y : β, ∃ x : α, R x y := by",
 			TheoremName:    "exists_forall_to_forall_exists",
 			GoalType:       "∀ (α β : Type) (R : α → β → Prop), (∃ x : α, ∀ y : β, R x y) → ∀ y : β, ∃ x : α, R x y",
@@ -451,7 +451,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "3. Induction and Invariants",
-			TrackOrder:     13,
+			TrackOrder:     19,
 			Header:         "theorem list_append_len (α : Type) (xs ys : List α) : (xs ++ ys).length = xs.length + ys.length := by",
 			TheoremName:    "list_append_len",
 			GoalType:       "∀ (α : Type) (xs ys : List α), (xs ++ ys).length = xs.length + ys.length",
@@ -481,7 +481,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "3. Induction and Invariants",
-			TrackOrder:     14,
+			TrackOrder:     20,
 			Header:         "theorem pow_two_gt_n (n : Nat) : n < 2 ^ n := by",
 			TheoremName:    "pow_two_gt_n",
 			GoalType:       "∀ (n : Nat), n < 2 ^ n",
@@ -511,7 +511,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "3. Induction and Invariants",
-			TrackOrder:     15,
+			TrackOrder:     21,
 			Preamble:       "def choose : Nat → Nat → Nat\n  | _, 0 => 1\n  | 0, _ + 1 => 0\n  | n + 1, k + 1 => choose n k + choose n (k + 1)",
 			Header:         "theorem choose_one (n : Nat) : choose n 1 = n := by",
 			TheoremName:    "choose_one",
@@ -543,7 +543,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     18,
+			TrackOrder:     24,
 			Header:         "theorem heap_parent_strictly_smaller (i : Nat) (h : 0 < i) : (i - 1) / 2 < i := by",
 			TheoremName:    "heap_parent_strictly_smaller",
 			GoalType:       "∀ (i : Nat), 0 < i → (i - 1) / 2 < i",
@@ -573,7 +573,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     19,
+			TrackOrder:     25,
 			Header:         "theorem heap_children_invert_parent (i : Nat) : ((2 * i + 1) - 1) / 2 = i ∧ ((2 * i + 2) - 1) / 2 = i := by",
 			TheoremName:    "heap_children_invert_parent",
 			GoalType:       "∀ (i : Nat), ((2 * i + 1) - 1) / 2 = i ∧ ((2 * i + 2) - 1) / 2 = i",
@@ -604,7 +604,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     20,
+			TrackOrder:     26,
 			Header:         "theorem split_sizes_sum (n : Nat) : n / 2 + (n - n / 2) = n ∧ n / 2 ≤ n := by",
 			TheoremName:    "split_sizes_sum",
 			GoalType:       "∀ (n : Nat), n / 2 + (n - n / 2) = n ∧ n / 2 ≤ n",
@@ -634,7 +634,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:          leanverify.ProfileInitStd,
 			Track:            "4. Algorithms and Algebra",
-			TrackOrder:       21,
+			TrackOrder:       27,
 			Header:           "theorem dot2_comm (x₁ x₂ y₁ y₂ : Int) : x₁ * y₁ + x₂ * y₂ = y₁ * x₁ + y₂ * x₂ := by",
 			ManualDisallowed: []string{"omega", "grind"},
 			TheoremName:      "dot2_comm",
@@ -665,7 +665,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:        leanverify.ProfileInitStd,
 			Track:          "4. Algorithms and Algebra",
-			TrackOrder:     22,
+			TrackOrder:     28,
 			Header:         "theorem det2_multiplicative (a b c d e f g h : Int) : (a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g) = (a * d - b * c) * (e * h - f * g) := by",
 			TheoremName:    "det2_multiplicative",
 			GoalType:       "∀ (a b c d e f g h : Int), (a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g) = (a * d - b * c) * (e * h - f * g)",
@@ -695,7 +695,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:          leanverify.ProfileInitStd,
 			Track:            "4. Algorithms and Algebra",
-			TrackOrder:       23,
+			TrackOrder:       29,
 			Header:           "theorem group_left_cancel (G : Type) (mul : G → G → G) (e : G) (inv : G → G) (assoc : ∀ x y z, mul (mul x y) z = mul x (mul y z)) (one_mul : ∀ x, mul e x = x) (inv_mul : ∀ x, mul (inv x) x = e) (a b c : G) (h : mul a b = mul a c) : b = c := by",
 			ManualDisallowed: []string{"omega", "grind"},
 			TheoremName:      "group_left_cancel",
@@ -727,7 +727,7 @@ var formalCatalogue = []Exercise{
 		Formal: &FormalSpec{
 			Profile:          leanverify.ProfileInitStd,
 			Track:            "4. Algorithms and Algebra",
-			TrackOrder:       24,
+			TrackOrder:       30,
 			Header:           "theorem group_identity_unique (G : Type) (mul : G → G → G) (e e' : G) (he : ∀ x, mul e x = x) (he' : ∀ x, mul x e' = x) : e = e' := by",
 			ManualDisallowed: []string{"omega", "grind"},
 			TheoremName:      "group_identity_unique",

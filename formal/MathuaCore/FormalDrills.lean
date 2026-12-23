@@ -2,8 +2,8 @@
 Copyright (c) 2026 Mathua contributors.
 Released under the MIT license (see repository root LICENSE).
 
-Offline Lean 4 verification of all 12 Phase 4 interactive Init/Std formal-proof
-drills from internal/reasoning/catalogue_formal.go. Every theorem compiles using
+Offline Lean 4 verification of all interactive Init/Std formal-proof drills
+from internal/reasoning/catalogue_formal*.go. Every theorem compiles using
 Init/Std only (zero Mathlib) and standard axioms only.
 -/
 
@@ -141,5 +141,28 @@ theorem group_identity_unique (G : Type) (mul : G → G → G) (e e' : G)
     (he : ∀ x, mul e x = x) (he' : ∀ x, mul x e' = x) : e = e' := by
   calc e = mul e e' := (he' e).symm
     _ = e' := he e'
+
+-- Track 0: Lean 4 Foundations (Init/Std)
+
+theorem add_zero_rfl (n : Nat) : n + 0 = n := by
+  rfl
+
+theorem hypothesis_exact (P : Prop) (hp : P) : P := by
+  exact hp
+
+theorem implication_self (P : Prop) : P → P := by
+  intro hp
+  exact hp
+
+theorem chain_implications (P Q R : Prop) (hp : P) (hpq : P → Q) (hqr : Q → R) : R := by
+  apply hqr
+  apply hpq
+  exact hp
+
+theorem rewrite_add_eq (a b c : Nat) (h : a = b) : a + c = b + c := by
+  rw [h]
+
+theorem witness_from_eq (a : Int) (h : a = 3) : ∃ k : Int, a = k := by
+  exact ⟨3, h⟩
 
 end MathuaCore.FormalDrills

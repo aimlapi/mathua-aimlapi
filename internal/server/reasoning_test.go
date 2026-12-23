@@ -113,8 +113,8 @@ func TestReasoningExercisesArePublicButKeyless(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &res); err != nil {
 		t.Fatal(err)
 	}
-	if len(res.Exercises) != 174 {
-		t.Fatalf("got %d exercises, want 174", len(res.Exercises))
+	if len(res.Exercises) != 186 {
+		t.Fatalf("got %d exercises, want 186", len(res.Exercises))
 	}
 	body := rec.Body.String()
 	for _, forbidden := range []string{"assumption_roles", "counterexample_answer", "counterexample_verdicts", "dependencies", "sufficient_unnecessary"} {

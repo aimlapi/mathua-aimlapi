@@ -27,7 +27,7 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 174 exercises across the eight corpus domains that carry
+The catalogue holds 186 exercises across the eight corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
@@ -35,16 +35,16 @@ fails when either label drifts.
 | Domain | Exercises |
 | --- | --- |
 | Data structures and algorithms | 29 |
-| Calculus I | 18 |
+| Calculus I | 19 |
 | Calculus II | 18 |
 | Linear algebra | 20 |
-| Discrete mathematics | 33 |
+| Discrete mathematics | 39 |
 | Probability theory | 18 |
-| Real analysis | 18 |
-| Abstract algebra | 20 |
+| Real analysis | 21 |
+| Abstract algebra | 22 |
 
 By kind, that is 48 assumption identification exercises, 48 counterexample
-selection exercises, 54 proof-order exercises and 24 Lean 4 formal-proof
+selection exercises, 54 proof-order exercises and 36 Lean 4 formal-proof
 exercises.
 
 Assumption identification asks the learner to select every condition the claim
@@ -55,7 +55,8 @@ hypotheses and breaks the conclusion, at least one fails the hypotheses and at
 least one satisfies both. Proof order uses four to six steps with an acyclic
 dependency graph, and the grader credits every topological order rather than one
 memorised sequence. Formal proof gives the learner an immutable Lean 4 theorem
-header (using `Init`/`Std` only) and checks their tactic body inside a
+header (using either `Init`/`Std` for core tracks or selective `Mathlib 4`
+imports for real analysis and algebra) and checks their tactic body inside a
 Bubblewrap sandbox with deterministic heartbeat limits and kernel axiom replay;
 if the Lean verifier is temporarily unavailable, ADR-006 applies and no attempt
 is penalized or recorded.
