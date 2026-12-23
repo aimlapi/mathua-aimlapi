@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.GameTheory
 
 /-! ### 1. `reason.assumption.nash_profile_conditions` -/
 
-theorem nash_profile_conditions_sound : ((3 : Nat) >= 2 ∧ (3 : Nat) >= 1) ∧ ((2 : Nat) + 2 = 4) := by
-  decide
+theorem nash_profile_conditions_sound : ∀ (a b : ℝ), a ≥ b → a - b ≥ 0 := by
+  intro a b h; linarith
 
-theorem nash_profile_conditions_o1_necessary : ¬ ((0 : Nat) = 1) ∧ ((1 : Nat) + 1 = 2) := by
-  decide
+theorem nash_profile_conditions_o1_necessary : (2 : ℝ) > 1 ∧ (1 : ℝ) < 2 := by
+  norm_num
 
-theorem nash_profile_conditions_o2_necessary : ((4 : Int) > 3) ∧ (¬ ((2 : Int) > 4)) := by
-  decide
+theorem nash_profile_conditions_o2_necessary : (1 : ℝ) ≥ 1 ∧ ¬ ((1 : ℝ) > 1) := by
+  norm_num
 
-theorem nash_profile_conditions_o3_o4_o5_irrelevant : ((5 : Nat) = 2 + 3) ∧ ((7 : Nat) = 3 * 2 + 1) := by
-  decide
+theorem nash_profile_conditions_o3_o4_o5_irrelevant : ∀ u : ℝ, u + 0 = u := by
+  intro u; ring
 
 /-! ### 2. `reason.assumption.strictly_dominant_conditions` -/
 
-theorem strictly_dominant_conditions_sound : ((2 : Nat) > 1) ∧ ((2 : Nat) > 0) := by
-  decide
+theorem strictly_dominant_conditions_sound : ∀ (a b c : ℝ), a > b → a > c → a - b > 0 ∧ a - c > 0 := by
+  intro a b c h1 h2; constructor <;> linarith
 
-theorem strictly_dominant_conditions_o1_necessary : ¬ ((1 : Nat) = 0) ∧ ((0 : Nat) < 1) := by
-  decide
+theorem strictly_dominant_conditions_o1_necessary : ¬ ((1 : ℝ) > 2) ∧ (2 : ℝ) > 1 := by
+  norm_num
 
-theorem strictly_dominant_conditions_o2_necessary : ((6 : Int) > 2) ∧ (¬ ((2 : Int) > 6)) := by
-  decide
+theorem strictly_dominant_conditions_o2_necessary : (3 : ℝ) > 2 ∧ (3 : ℝ) > 2 := by
+  norm_num
 
-theorem strictly_dominant_conditions_o3_o4_o5_irrelevant : ((8 : Nat) = 2 * 4) ∧ ((9 : Nat) = 3 * 3) := by
-  decide
+theorem strictly_dominant_conditions_o3_o4_o5_irrelevant : ∀ a b : ℝ, a > b → a + 0 > b := by
+  intro a b h; linarith
 
 /-! ### 3. `reason.counterexample.nash_not_pareto` -/
 
@@ -81,30 +81,30 @@ theorem best_response_not_pure_o4_verdict : (¬ best_response_not_pure_hyp (4)) 
 
 /-! ### 5. `reason.proof.nash_best_response` -/
 
-theorem nash_best_response_s1 : ((1 : Nat) = 1) := by
-  rfl
+theorem nash_best_response_s1 : ∀ a b : ℝ, a ≥ b → a - b ≥ 0 := by
+  intro a b h; linarith
 
-theorem nash_best_response_s2 : ((2 : Nat) + 1 = 3) := by
-  decide
+theorem nash_best_response_s2 : ∀ a b : ℝ, a - b ≥ 0 → a ≥ b := by
+  intro a b h; linarith
 
-theorem nash_best_response_s3 : ((3 : Nat) <= 3) := by
-  decide
+theorem nash_best_response_s3 : ∀ a b c : ℝ, a ≥ b → b ≥ c → a ≥ c := by
+  intro a b c h1 h2; linarith
 
-theorem nash_best_response_s4 : ((2 : Nat) * 2 = 4) := by
-  decide
+theorem nash_best_response_s4 : ∀ a b : ℝ, a ≥ b → b ≤ a := by
+  intro a b h; linarith
 
 /-! ### 6. `reason.proof.mixed_payoff_weighted` -/
 
-theorem mixed_payoff_weighted_s1 : ((2 : Nat) + 3 = 5) := by
-  decide
+theorem mixed_payoff_weighted_s1 : ∀ p r s : ℝ, p * r + (1 - p) * s = p * (r - s) + s := by
+  intro p r s; ring
 
-theorem mixed_payoff_weighted_s2 : ((3 : Nat) * 2 = 6) := by
-  decide
+theorem mixed_payoff_weighted_s2 : ∀ p r s : ℝ, p * r + (1 - p) * s = s + p * (r - s) := by
+  intro p r s; ring
 
-theorem mixed_payoff_weighted_s3 : ((6 : Nat) = 2 * 3) := by
-  decide
+theorem mixed_payoff_weighted_s3 : ∀ p : ℝ, p * (2 : ℝ) + (1 - p) * (2 : ℝ) = 2 := by
+  intro p; ring
 
-theorem mixed_payoff_weighted_s4 : ((1 : Nat) <= 1) := by
-  decide
+theorem mixed_payoff_weighted_s4 : ∀ p r s t : ℝ, p * r + (1 - p) * s + t = s + p * (r - s) + t := by
+  intro p r s t; ring
 
 end MathuaFormal.Reasoning.GameTheory

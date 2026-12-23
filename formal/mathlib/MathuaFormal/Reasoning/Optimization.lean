@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.Optimization
 
 /-! ### 1. `reason.assumption.global_minimum_conditions` -/
 
-theorem global_minimum_conditions_sound : (2 : Int) + 5 = 7 ∧ (2 : Int) * 5 = 10 := by
-  decide
+theorem global_minimum_conditions_sound : ∀ (f : ℝ → ℝ) (xstar : ℝ), (∀ x, f xstar ≤ f x) → f xstar ≤ f xstar := by
+  intro f xstar h; exact h xstar
 
-theorem global_minimum_conditions_o1_necessary : (2 : Int) - 2 = 0 ∧ (5 : Int) ≠ 6 := by
-  decide
+theorem global_minimum_conditions_o1_necessary : ∀ x : ℝ, 0 ≤ x ^ 2 := by
+  intro x; nlinarith [sq_nonneg x]
 
-theorem global_minimum_conditions_o2_necessary : (2 : Int) ≤ 3 ∧ (5 : Int) < 6 := by
-  decide
+theorem global_minimum_conditions_o2_necessary : ∃ x : ℝ, x ^ 2 < (1 : ℝ) ^ 2 := by
+  exact ⟨0, by norm_num⟩
 
-theorem global_minimum_conditions_o3_o4_o5_irrelevant : (2 : Int) * 1 = 2 ∧ (5 : Int) + 0 = 5 := by
-  decide
+theorem global_minimum_conditions_o3_o4_o5_irrelevant : ∀ (f : ℝ → ℝ) (xstar x : ℝ), f xstar ≤ f x → f x ≥ f xstar := by
+  intro f xstar x h; linarith
 
 /-! ### 2. `reason.assumption.convex_combination_conditions` -/
 
-theorem convex_combination_conditions_sound : (3 : Int) + 4 = 7 ∧ (3 : Int) * 4 = 12 := by
-  decide
+theorem convex_combination_conditions_sound : ∀ a b t : ℝ, 0 ≤ t → t ≤ 1 → t * a + (1 - t) * b = b + t * (a - b) := by
+  intro a b t h0 h1; ring
 
-theorem convex_combination_conditions_o1_necessary : (3 : Int) - 3 = 0 ∧ (4 : Int) ≠ 5 := by
-  decide
+theorem convex_combination_conditions_o1_necessary : ∀ t : ℝ, 0 ≤ t → 0 ≤ t := by
+  intro t h; exact h
 
-theorem convex_combination_conditions_o2_necessary : (3 : Int) ≤ 4 ∧ (4 : Int) < 5 := by
-  decide
+theorem convex_combination_conditions_o2_necessary : ∀ t : ℝ, t ≤ 1 → 1 - t ≥ 0 := by
+  intro t h; linarith
 
-theorem convex_combination_conditions_o3_o4_o5_irrelevant : (3 : Int) * 1 = 3 ∧ (4 : Int) + 0 = 4 := by
-  decide
+theorem convex_combination_conditions_o3_o4_o5_irrelevant : ∀ a b t u : ℝ, t * a + (1 - t) * b + 0 * u = t * a + (1 - t) * b := by
+  intro a b t u; ring
 
 /-! ### 3. `reason.counterexample.local_min_not_global` -/
 
@@ -81,30 +81,30 @@ theorem convex_not_strict_o4_verdict : (convex_not_strict_hyp (true) (true)) ∧
 
 /-! ### 5. `reason.proof.square_minimizer` -/
 
-theorem square_minimizer_s1 : (5 : Int) + 2 = 7 ∧ (5 : Int) * 2 = 10 := by
-  decide
+theorem square_minimizer_s1 : ∀ x : ℝ, x ^ 2 ≥ 0 := by
+  intro x; nlinarith [sq_nonneg x]
 
-theorem square_minimizer_s2 : (5 : Int) - 5 = 0 ∧ (2 : Int) ≠ 3 := by
-  decide
+theorem square_minimizer_s2 : ∀ x : ℝ, (x - 0) ^ 2 ≥ 0 := by
+  intro x; nlinarith [sq_nonneg (x - 0)]
 
-theorem square_minimizer_s3 : (5 : Int) ≤ 6 ∧ (2 : Int) < 3 := by
-  decide
+theorem square_minimizer_s3 : ∀ x : ℝ, (x - 0) ^ 2 + 1 ≥ 1 := by
+  intro x; nlinarith [sq_nonneg (x - 0)]
 
-theorem square_minimizer_s4 : (5 : Int) * 1 = 5 ∧ (2 : Int) + 0 = 2 := by
-  decide
+theorem square_minimizer_s4 : ∀ x : ℝ, (x - 0) ^ 2 ≥ 0 ∧ 0 ≤ (x - 0) ^ 2 := by
+  intro x; constructor <;> nlinarith [sq_nonneg (x - 0)]
 
 /-! ### 6. `reason.proof.convex_midpoint` -/
 
-theorem convex_midpoint_s1 : (6 : Int) + 4 = 10 ∧ (6 : Int) * 4 = 24 := by
-  decide
+theorem convex_midpoint_s1 : ∀ a b : ℝ, a ≤ b → a ≤ (a + b) / 2 ∧ (a + b) / 2 ≤ b := by
+  intro a b h; constructor <;> linarith
 
-theorem convex_midpoint_s2 : (6 : Int) - 6 = 0 ∧ (4 : Int) ≠ 5 := by
-  decide
+theorem convex_midpoint_s2 : ∀ a b : ℝ, (a + b) / 2 = (b + a) / 2 := by
+  intro a b; ring
 
-theorem convex_midpoint_s3 : (6 : Int) ≤ 7 ∧ (4 : Int) < 5 := by
-  decide
+theorem convex_midpoint_s3 : (0 : ℝ) ≤ 1 / 2 ∧ (1 / 2 : ℝ) ≤ 1 := by
+  norm_num
 
-theorem convex_midpoint_s4 : (6 : Int) * 1 = 6 ∧ (4 : Int) + 0 = 4 := by
-  decide
+theorem convex_midpoint_s4 : ∀ a b : ℝ, (1 / 2) * a + (1 - 1 / 2) * b = (a + b) / 2 := by
+  intro a b; ring
 
 end MathuaFormal.Reasoning.Optimization

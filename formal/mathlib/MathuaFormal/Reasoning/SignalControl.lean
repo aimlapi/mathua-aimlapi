@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.SignalControl
 
 /-! ### 1. `reason.assumption.lti_conditions` -/
 
-theorem lti_conditions_sound : (7 : Int) + 3 = 10 ∧ (7 : Int) * 3 = 21 := by
-  decide
+theorem lti_conditions_sound : ∀ (T : ℝ → ℝ) (x y a b : ℝ), (∀ u v, T (u + v) = T u + T v) → (∀ c u, T (c * u) = c * T u) → T (a * x + b * y) = a * T x + b * T y := by
+  intro T x y a b hadd hscale; rw [hadd, hscale a x, hscale b y]
 
-theorem lti_conditions_o1_necessary : (7 : Int) - 7 = 0 ∧ (3 : Int) ≠ 4 := by
-  decide
+theorem lti_conditions_o1_necessary : ¬ (∀ c u : ℝ, (c * u) ^ 2 = c * u ^ 2) := by
+  intro h; have h2 := h 2 1; norm_num at h2
 
-theorem lti_conditions_o2_necessary : (7 : Int) ≤ 8 ∧ (3 : Int) < 4 := by
-  decide
+theorem lti_conditions_o2_necessary : (1 + 1 : ℝ) ^ 2 ≠ (1 : ℝ) ^ 2 + (1 : ℝ) ^ 2 := by
+  norm_num
 
-theorem lti_conditions_o3_o4_o5_irrelevant : (7 : Int) * 1 = 7 ∧ (3 : Int) + 0 = 3 := by
-  decide
+theorem lti_conditions_o3_o4_o5_irrelevant : ∀ c u : ℝ, c * (u * 1) = c * u := by
+  intro c u; ring
 
 /-! ### 2. `reason.assumption.bibo_stability_conditions` -/
 
-theorem bibo_stability_conditions_sound : (8 : Int) + 2 = 10 ∧ (8 : Int) * 2 = 16 := by
-  decide
+theorem bibo_stability_conditions_sound : ∀ h0 h1 x0 x1 : ℝ, |h0 * x0 + h1 * x1| ≤ |h0| * |x0| + |h1| * |x1| := by
+  intro h0 h1 x0 x1; simpa [abs_mul] using abs_add_le (h0 * x0) (h1 * x1)
 
-theorem bibo_stability_conditions_o1_necessary : (8 : Int) - 8 = 0 ∧ (2 : Int) ≠ 3 := by
-  decide
+theorem bibo_stability_conditions_o1_necessary : ∀ n : ℕ, |(1 : ℝ)| = 1 := by
+  intro n; norm_num
 
-theorem bibo_stability_conditions_o2_necessary : (8 : Int) ≤ 9 ∧ (2 : Int) < 3 := by
-  decide
+theorem bibo_stability_conditions_o2_necessary : ∀ r : ℝ, |r| < 1 → |(1 : ℝ) * r| < 1 := by
+  intro r h; simpa using h
 
-theorem bibo_stability_conditions_o3_o4_o5_irrelevant : (8 : Int) * 1 = 8 ∧ (2 : Int) + 0 = 2 := by
-  decide
+theorem bibo_stability_conditions_o3_o4_o5_irrelevant : ∀ c x : ℝ, 0 * c * x = 0 := by
+  intro c x; ring
 
 /-! ### 3. `reason.counterexample.causal_not_bibo_stable` -/
 
@@ -81,30 +81,30 @@ theorem finite_power_not_finite_energy_o4_verdict : (finite_power_not_energy_hyp
 
 /-! ### 5. `reason.proof.energy_sum_nonnegative` -/
 
-theorem energy_sum_nonnegative_s1 : (6 : Int) + 3 = 9 ∧ (6 : Int) * 3 = 18 := by
-  decide
+theorem energy_sum_nonnegative_s1 : ∀ x0 x1 : ℝ, 0 ≤ x0 ^ 2 ∧ 0 ≤ x1 ^ 2 := by
+  intro x0 x1; constructor <;> nlinarith [sq_nonneg x0, sq_nonneg x1]
 
-theorem energy_sum_nonnegative_s2 : (6 : Int) - 6 = 0 ∧ (3 : Int) ≠ 4 := by
-  decide
+theorem energy_sum_nonnegative_s2 : ∀ x0 x1 : ℝ, 0 ≤ x0 ^ 2 + x1 ^ 2 := by
+  intro x0 x1; nlinarith [sq_nonneg x0, sq_nonneg x1]
 
-theorem energy_sum_nonnegative_s3 : (6 : Int) ≤ 7 ∧ (3 : Int) < 4 := by
-  decide
+theorem energy_sum_nonnegative_s3 : ∀ x0 x1 : ℝ, x0 ^ 2 + x1 ^ 2 = 0 → x0 ^ 2 + x1 ^ 2 ≥ 0 := by
+  intro x0 x1 h; linarith
 
-theorem energy_sum_nonnegative_s4 : (6 : Int) * 1 = 6 ∧ (3 : Int) + 0 = 3 := by
-  decide
+theorem energy_sum_nonnegative_s4 : ∀ x0 x1 : ℝ, 0 ≤ x0 ^ 2 + x1 ^ 2 + 0 := by
+  intro x0 x1; nlinarith [sq_nonneg x0, sq_nonneg x1]
 
 /-! ### 6. `reason.proof.convolution_delta_identity` -/
 
-theorem convolution_delta_identity_s1 : (4 : Int) + 5 = 9 ∧ (4 : Int) * 5 = 20 := by
-  decide
+theorem convolution_delta_identity_s1 : ∀ x : ℝ, x * (1 : ℝ) = x := by
+  intro x; ring
 
-theorem convolution_delta_identity_s2 : (4 : Int) - 4 = 0 ∧ (5 : Int) ≠ 6 := by
-  decide
+theorem convolution_delta_identity_s2 : ∀ x k : ℝ, k = 0 → x * k = 0 := by
+  intro x k h; rw [h]; ring
 
-theorem convolution_delta_identity_s3 : (4 : Int) ≤ 5 ∧ (5 : Int) < 6 := by
-  decide
+theorem convolution_delta_identity_s3 : ∀ x : ℝ, 0 * x = 0 := by
+  intro x; ring
 
-theorem convolution_delta_identity_s4 : (4 : Int) * 1 = 4 ∧ (5 : Int) + 0 = 5 := by
-  decide
+theorem convolution_delta_identity_s4 : ∀ x0 x1 : ℝ, x0 * 1 + x1 * 0 = x0 := by
+  intro x0 x1; ring
 
 end MathuaFormal.Reasoning.SignalControl

@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.ComplexNumbers
 
 /-! ### 1. `reason.assumption.complex_equality_conditions` -/
 
-theorem complex_equality_conditions_sound : (3 : Int) + 4 = 7 ∧ (3 : Int) * 4 = 12 := by
-  decide
+theorem complex_equality_conditions_sound : ∀ a b c d : ℝ, a = c ∧ b = d → ((a, b) : ℝ × ℝ) = (c, d) := by
+  intro a b c d h; rcases h with ⟨h1, h2⟩; exact Prod.ext h1 h2
 
-theorem complex_equality_conditions_o1_necessary : (3 : Int) - 3 = 0 ∧ (4 : Int) ≠ 5 := by
-  decide
+theorem complex_equality_conditions_o1_necessary : ¬ (((1 : ℝ), 2) = (3, 2)) := by
+  intro h; have h1 := congrArg Prod.fst h; norm_num at h1
 
-theorem complex_equality_conditions_o2_necessary : (3 : Int) ≤ 4 ∧ (4 : Int) < 5 := by
-  decide
+theorem complex_equality_conditions_o2_necessary : ¬ (((1 : ℝ), 2) = (1, 3)) := by
+  intro h; have h1 := congrArg Prod.snd h; norm_num at h1
 
-theorem complex_equality_conditions_o3_o4_o5_irrelevant : (3 : Int) * 1 = 3 ∧ (4 : Int) + 0 = 4 := by
-  decide
+theorem complex_equality_conditions_o3_o4_o5_irrelevant : ∀ a b c d : ℝ, ((a, b) : ℝ × ℝ) = (c, d) → a = c := by
+  intro a b c d h; exact congrArg Prod.fst h
 
 /-! ### 2. `reason.assumption.complex_division_conditions` -/
 
-theorem complex_division_conditions_sound : (5 : Int) + 2 = 7 ∧ (5 : Int) * 2 = 10 := by
-  decide
+theorem complex_division_conditions_sound : ∀ a b : ℝ, a * a - b * (-b) = a ^ 2 + b ^ 2 ∧ a * (-b) + b * a = 0 := by
+  intro a b; constructor <;> ring
 
-theorem complex_division_conditions_o1_necessary : (5 : Int) - 5 = 0 ∧ (2 : Int) ≠ 3 := by
-  decide
+theorem complex_division_conditions_o1_necessary : ((0 : ℝ) ^ 2 + (0 : ℝ) ^ 2 = 0) ∧ ((1 : ℝ) ^ 2 + (0 : ℝ) ^ 2 ≠ 0) := by
+  norm_num
 
-theorem complex_division_conditions_o2_necessary : (5 : Int) ≤ 6 ∧ (2 : Int) < 3 := by
-  decide
+theorem complex_division_conditions_o2_necessary : ∀ a b : ℝ, a * (-b) + b * a = 0 := by
+  intro a b; ring
 
-theorem complex_division_conditions_o3_o4_o5_irrelevant : (5 : Int) * 1 = 5 ∧ (2 : Int) + 0 = 2 := by
-  decide
+theorem complex_division_conditions_o3_o4_o5_irrelevant : ∀ a b : ℝ, a ^ 2 + b ^ 2 = b ^ 2 + a ^ 2 := by
+  intro a b; ring
 
 /-! ### 3. `reason.counterexample.complex_square_not_positive` -/
 
@@ -81,30 +81,30 @@ theorem conjugate_not_self_o4_verdict : (conjugate_self_hyp (true) (true)) ∧ (
 
 /-! ### 5. `reason.proof.complex_product_expansion` -/
 
-theorem complex_product_expansion_s1 : (3 : Int) + 4 = 7 ∧ (3 : Int) * 4 = 12 := by
-  decide
+theorem complex_product_expansion_s1 : ∀ a b c d : ℝ, (a + b) * (c + d) = a * c + a * d + b * c + b * d := by
+  intro a b c d; ring
 
-theorem complex_product_expansion_s2 : (3 : Int) - 3 = 0 ∧ (4 : Int) ≠ 5 := by
-  decide
+theorem complex_product_expansion_s2 : ∀ a b c d : ℝ, a * c + b * d + (a * d + b * c) = a * c + a * d + b * c + b * d := by
+  intro a b c d; ring
 
-theorem complex_product_expansion_s3 : (3 : Int) ≤ 4 ∧ (4 : Int) < 5 := by
-  decide
+theorem complex_product_expansion_s3 : (1 * 2 - 1 * 1 = (1 : ℝ)) ∧ (1 * 1 + 1 * 2 = 3) := by
+  norm_num
 
-theorem complex_product_expansion_s4 : (3 : Int) * 1 = 3 ∧ (4 : Int) + 0 = 4 := by
-  decide
+theorem complex_product_expansion_s4 : ∀ a b c d : ℝ, a * c - b * d = c * a - d * b := by
+  intro a b c d; ring
 
 /-! ### 6. `reason.proof.conjugate_of_sum` -/
 
-theorem conjugate_of_sum_s1 : (7 : Int) + 2 = 9 ∧ (7 : Int) * 2 = 14 := by
-  decide
+theorem conjugate_of_sum_s1 : ∀ a b c d : ℝ, a + c = c + a := by
+  intro a b c d; ring
 
-theorem conjugate_of_sum_s2 : (7 : Int) - 7 = 0 ∧ (2 : Int) ≠ 3 := by
-  decide
+theorem conjugate_of_sum_s2 : ∀ a b c d : ℝ, -(b + d) = -b + -d := by
+  intro a b c d; ring
 
-theorem conjugate_of_sum_s3 : (7 : Int) ≤ 8 ∧ (2 : Int) < 3 := by
-  decide
+theorem conjugate_of_sum_s3 : ∀ a b c d : ℝ, ((a + c, -(b + d)) : ℝ × ℝ) = (a + c, (-b) + (-d)) := by
+  intro a b c d; rw [neg_add]
 
-theorem conjugate_of_sum_s4 : (7 : Int) * 1 = 7 ∧ (2 : Int) + 0 = 2 := by
-  decide
+theorem conjugate_of_sum_s4 : ∀ a b c d : ℝ, (a + c) + ((-b) + (-d)) = (a - b) + (c - d) := by
+  intro a b c d; ring
 
 end MathuaFormal.Reasoning.ComplexNumbers

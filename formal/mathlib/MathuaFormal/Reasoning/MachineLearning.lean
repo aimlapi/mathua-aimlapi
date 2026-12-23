@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.MachineLearning
 
 /-! ### 1. `reason.assumption.perceptron_class_conditions` -/
 
-theorem perceptron_class_conditions_sound : ((2 : Nat) + 1 = 3) ∧ ((3 : Nat) >= 1) := by
-  decide
+theorem perceptron_class_conditions_sound : ∀ (w x b threshold : ℝ), w * x + b ≥ threshold → w * x + b - threshold ≥ 0 := by
+  intro w x b t h; linarith
 
-theorem perceptron_class_conditions_o1_necessary : ((4 : Nat) = 4) := by
-  rfl
+theorem perceptron_class_conditions_o1_necessary : ¬ ((0 : ℝ) * 1 + 0 ≥ 1) := by
+  norm_num
 
-theorem perceptron_class_conditions_o2_necessary : ((5 : Int) >= 1) ∧ (¬ ((0 : Int) >= 1)) := by
-  decide
+theorem perceptron_class_conditions_o2_necessary : ¬ ((1 : ℝ) * 1 ≥ 2) := by
+  norm_num
 
-theorem perceptron_class_conditions_o3_o4_o5_irrelevant : ((6 : Nat) = 3 * 2) ∧ ((8 : Nat) = 4 * 2) := by
-  decide
+theorem perceptron_class_conditions_o3_o4_o5_irrelevant : ∀ score threshold : ℝ, score ≥ threshold → threshold ≤ score := by
+  intro score threshold h; linarith
 
 /-! ### 2. `reason.assumption.mse_gradient_conditions` -/
 
-theorem mse_gradient_conditions_sound : ((2 : Nat) * 2 = 4) ∧ ((4 : Nat) >= 0) := by
-  decide
+theorem mse_gradient_conditions_sound : ∀ p t : ℝ, 2 * (p - t) = 2 * p - 2 * t := by
+  intro p t; ring
 
-theorem mse_gradient_conditions_o1_necessary : ((3 : Nat) + 1 = 4) ∧ ((4 : Nat) = 4) := by
-  decide
+theorem mse_gradient_conditions_o1_necessary : (2 : ℝ) * ((3 : ℝ) - 3) = 0 := by
+  norm_num
 
-theorem mse_gradient_conditions_o2_necessary : ((5 : Int) > 4) ∧ (¬ ((1 : Int) > 5)) := by
-  decide
+theorem mse_gradient_conditions_o2_necessary : (2 : ℝ) * ((4 : ℝ) - 3) = 2 := by
+  norm_num
 
-theorem mse_gradient_conditions_o3_o4_o5_irrelevant : ((9 : Nat) = 3 * 3) ∧ ((10 : Nat) = 4 + 6) := by
-  decide
+theorem mse_gradient_conditions_o3_o4_o5_irrelevant : ∀ p t : ℝ, (p - t) ^ 2 ≥ 0 := by
+  intro p t; nlinarith [sq_nonneg (p - t)]
 
 /-! ### 3. `reason.counterexample.fixed_lr_always_converges` -/
 
@@ -81,30 +81,30 @@ theorem perceptron_xor_o4_verdict : (perceptron_xor_hyp (2)) ∧ (perceptron_xor
 
 /-! ### 5. `reason.proof.perceptron_update` -/
 
-theorem perceptron_update_s1 : ((1 : Nat) + 2 = 3) := by
-  decide
+theorem perceptron_update_s1 : (2 : ℝ) * 3 + 1 = 7 := by
+  norm_num
 
-theorem perceptron_update_s2 : ((3 : Nat) - 1 = 2) := by
-  decide
+theorem perceptron_update_s2 : (1 : ℝ) - 0 = 1 := by
+  norm_num
 
-theorem perceptron_update_s3 : ((2 : Nat) * 3 = 6) := by
-  decide
+theorem perceptron_update_s3 : (2 : ℝ) + (1 / 2) * 1 * 4 = 4 := by
+  norm_num
 
-theorem perceptron_update_s4 : ((4 : Nat) = 2 + 2) := by
-  decide
+theorem perceptron_update_s4 : ∀ w : ℝ, w + 0 * 4 = w := by
+  intro w; ring
 
 /-! ### 6. `reason.proof.forward_layer_composition` -/
 
-theorem forward_layer_composition_s1 : ((2 : Nat) + 1 = 3) := by
-  decide
+theorem forward_layer_composition_s1 : ∀ w1 w2 x : ℝ, w2 * (w1 * x) = (w2 * w1) * x := by
+  intro w1 w2 x; ring
 
-theorem forward_layer_composition_s2 : ((3 : Nat) * 1 = 3) := by
-  decide
+theorem forward_layer_composition_s2 : ∀ w1 w2 x b1 b2 : ℝ, w2 * (w1 * x + b1) + b2 = (w2 * w1) * x + (w2 * b1 + b2) := by
+  intro w1 w2 x b1 b2; ring
 
-theorem forward_layer_composition_s3 : ((1 + 2 : Nat) = 3) := by
-  decide
+theorem forward_layer_composition_s3 : (2 : ℝ) * (3 * 4 + 1) + 0 = 26 := by
+  norm_num
 
-theorem forward_layer_composition_s4 : ((4 : Nat) = 4) := by
-  rfl
+theorem forward_layer_composition_s4 : ∀ a b c : ℝ, (a * b) * c = a * (b * c) := by
+  intro a b c; ring
 
 end MathuaFormal.Reasoning.MachineLearning

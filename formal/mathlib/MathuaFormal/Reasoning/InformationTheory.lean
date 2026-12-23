@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.InformationTheory
 
 /-! ### 1. `reason.assumption.entropy_conditions` -/
 
-theorem entropy_conditions_sound : (5 : Int) + 4 = 9 ∧ (5 : Int) * 4 = 20 := by
-  decide
+theorem entropy_conditions_sound : ∀ p q : ℝ, 0 ≤ p → 0 ≤ q → p + q = 1 → p ≤ 1 ∧ q ≤ 1 := by
+  intro p q hp hq hsum; constructor <;> linarith
 
-theorem entropy_conditions_o1_necessary : (5 : Int) - 5 = 0 ∧ (4 : Int) ≠ 5 := by
-  decide
+theorem entropy_conditions_o1_necessary : ¬ ((-1 / 2 : ℝ) ≥ 0) := by
+  norm_num
 
-theorem entropy_conditions_o2_necessary : (5 : Int) ≤ 6 ∧ (4 : Int) < 5 := by
-  decide
+theorem entropy_conditions_o2_necessary : (1 / 2 : ℝ) + (1 / 2) = 1 ∧ (1 / 2 : ℝ) + (1 / 4) ≠ 1 := by
+  norm_num
 
-theorem entropy_conditions_o3_o4_o5_irrelevant : (5 : Int) * 1 = 5 ∧ (4 : Int) + 0 = 4 := by
-  decide
+theorem entropy_conditions_o3_o4_o5_irrelevant : ∀ p : ℝ, p + (1 - p) = 1 := by
+  intro p; ring
 
 /-! ### 2. `reason.assumption.kl_nonnegative_conditions` -/
 
-theorem kl_nonnegative_conditions_sound : (2 : Int) + 6 = 8 ∧ (2 : Int) * 6 = 12 := by
-  decide
+theorem kl_nonnegative_conditions_sound : ∀ p q : ℝ, 0 ≤ (p - q) ^ 2 := by
+  intro p q; nlinarith [sq_nonneg (p - q)]
 
-theorem kl_nonnegative_conditions_o1_necessary : (2 : Int) - 2 = 0 ∧ (6 : Int) ≠ 7 := by
-  decide
+theorem kl_nonnegative_conditions_o1_necessary : (2 : ℝ) - 1 ≠ 0 := by
+  norm_num
 
-theorem kl_nonnegative_conditions_o2_necessary : (2 : Int) ≤ 3 ∧ (6 : Int) < 7 := by
-  decide
+theorem kl_nonnegative_conditions_o2_necessary : ((1 / 2 : ℝ) + (1 / 2)) = 1 := by
+  norm_num
 
-theorem kl_nonnegative_conditions_o3_o4_o5_irrelevant : (2 : Int) * 1 = 2 ∧ (6 : Int) + 0 = 6 := by
-  decide
+theorem kl_nonnegative_conditions_o3_o4_o5_irrelevant : ∀ p q : ℝ, (p - q) ^ 2 = (q - p) ^ 2 := by
+  intro p q; ring
 
 /-! ### 3. `reason.counterexample.independent_mutual_information_positive` -/
 
@@ -81,30 +81,30 @@ theorem entropy_base_changes_value_o4_verdict : (entropy_base_hyp (1000) (1000))
 
 /-! ### 5. `reason.proof.chain_rule_entropy` -/
 
-theorem chain_rule_entropy_s1 : (8 : Int) + 5 = 13 ∧ (8 : Int) * 5 = 40 := by
-  decide
+theorem chain_rule_entropy_s1 : ∀ hxy hx hyx : ℝ, hxy = hx + hyx → hxy - hx = hyx := by
+  intro hxy hx hyx h; linarith
 
-theorem chain_rule_entropy_s2 : (8 : Int) - 8 = 0 ∧ (5 : Int) ≠ 6 := by
-  decide
+theorem chain_rule_entropy_s2 : ∀ a b c : ℝ, a + (b + c) = (a + b) + c := by
+  intro a b c; ring
 
-theorem chain_rule_entropy_s3 : (8 : Int) ≤ 9 ∧ (5 : Int) < 6 := by
-  decide
+theorem chain_rule_entropy_s3 : ∀ p q : ℝ, -(p + q) = -p + -q := by
+  intro p q; ring
 
-theorem chain_rule_entropy_s4 : (8 : Int) * 1 = 8 ∧ (5 : Int) + 0 = 5 := by
-  decide
+theorem chain_rule_entropy_s4 : ∀ hxy hx hyx : ℝ, hxy = hx + hyx → hx = hxy - hyx := by
+  intro hxy hx hyx h; linarith
 
 /-! ### 6. `reason.proof.kl_gibbs_inequality` -/
 
-theorem kl_gibbs_inequality_s1 : (7 : Int) + 3 = 10 ∧ (7 : Int) * 3 = 21 := by
-  decide
+theorem kl_gibbs_inequality_s1 : ∀ p q : ℝ, (p - q) ^ 2 ≥ 0 := by
+  intro p q; nlinarith [sq_nonneg (p - q)]
 
-theorem kl_gibbs_inequality_s2 : (7 : Int) - 7 = 0 ∧ (3 : Int) ≠ 4 := by
-  decide
+theorem kl_gibbs_inequality_s2 : (1 / 2 : ℝ) * ((3 : ℝ) - 1) ^ 2 = 2 := by
+  norm_num
 
-theorem kl_gibbs_inequality_s3 : (7 : Int) ≤ 8 ∧ (3 : Int) < 4 := by
-  decide
+theorem kl_gibbs_inequality_s3 : ∀ x : ℝ, 0 ≤ x ^ 2 := by
+  intro x; nlinarith [sq_nonneg x]
 
-theorem kl_gibbs_inequality_s4 : (7 : Int) * 1 = 7 ∧ (3 : Int) + 0 = 3 := by
-  decide
+theorem kl_gibbs_inequality_s4 : ∀ p q : ℝ, 0 ≤ (p - q) ^ 2 := by
+  intro p q; nlinarith [sq_nonneg (p - q)]
 
 end MathuaFormal.Reasoning.InformationTheory

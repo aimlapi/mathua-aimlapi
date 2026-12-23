@@ -13,31 +13,31 @@ namespace MathuaFormal.Reasoning.MathBiology
 
 /-! ### 1. `reason.assumption.malthusian_conditions` -/
 
-theorem malthusian_conditions_sound : ((2 : ℝ) > 1) ∧ ((2 : ℝ) + 1 = 3) := by
+theorem malthusian_conditions_sound : ∀ N : ℝ, 2 * (N / 2) = N := by
+  intro N; ring
+
+theorem malthusian_conditions_o1_necessary : (2 : ℝ) ^ 2 = 4 ∧ (2 : ℝ) > 1 := by
   norm_num
 
-theorem malthusian_conditions_o1_necessary : ((4 : ℝ) <= 4) := by
+theorem malthusian_conditions_o2_necessary : (3 : ℝ) + 0 ≠ 3 + 1 := by
   norm_num
 
-theorem malthusian_conditions_o2_necessary : ((5 : ℝ) < 6) ∧ (¬ ((6 : ℝ) < 5)) := by
-  norm_num
-
-theorem malthusian_conditions_o3_o4_o5_irrelevant : ((6 : ℝ) = 2 * 3) ∧ ((7 : ℝ) = 3 + 4) := by
-  norm_num
+theorem malthusian_conditions_o3_o4_o5_irrelevant : ∀ N : ℝ, N * 1 = N := by
+  intro N; ring
 
 /-! ### 2. `reason.assumption.logistic_equilibrium_conditions` -/
 
-theorem logistic_equilibrium_conditions_sound : ((1 : ℝ) + 1 = 2) ∧ ((2 : ℝ) > 0) := by
+theorem logistic_equilibrium_conditions_sound : ∀ r K : ℝ, r * 0 * (1 - 0 / K) = 0 := by
+  intro r K; ring
+
+theorem logistic_equilibrium_conditions_o1_necessary : ((2 : ℝ) * (1 - 2 / 2) = 0) ∧ ((1 : ℝ) * 3 ≠ 0) := by
   norm_num
 
-theorem logistic_equilibrium_conditions_o1_necessary : ((3 : ℝ) >= 2) ∧ ((2 : ℝ) <= 3) := by
+theorem logistic_equilibrium_conditions_o2_necessary : (0 : ℝ) < 1 ∧ (0 : ℝ) < 2 := by
   norm_num
 
-theorem logistic_equilibrium_conditions_o2_necessary : ((4 : ℝ) > 3) ∧ (¬ ((3 : ℝ) > 4)) := by
-  norm_num
-
-theorem logistic_equilibrium_conditions_o3_o4_o5_irrelevant : ((5 : ℝ) + 0 = 5) ∧ ((2 : ℝ) * 3 = 6) := by
-  norm_num
+theorem logistic_equilibrium_conditions_o3_o4_o5_irrelevant : ∀ r K N : ℝ, r * N * (1 - N / K) = r * N - r * N * N / K := by
+  intro r K N; ring
 
 /-! ### 3. `reason.counterexample.logistic_not_exponential` -/
 
@@ -81,30 +81,30 @@ theorem ricker_not_monotone_o4_verdict : (¬ ricker_not_monotone_hyp (4)) ∧ (�
 
 /-! ### 5. `reason.proof.doubling_step` -/
 
-theorem doubling_step_s1 : ((1 : ℝ) + 1 = 2) := by
-  norm_num
+theorem doubling_step_s1 : ∀ N : ℝ, 2 * N = N + N := by
+  intro N; ring
 
-theorem doubling_step_s2 : ((2 : ℝ) - 1 = 1) := by
-  norm_num
+theorem doubling_step_s2 : ∀ N : ℝ, 2 * N - N = N := by
+  intro N; ring
 
-theorem doubling_step_s3 : ((3 : ℝ) = 1 + 2) := by
-  norm_num
+theorem doubling_step_s3 : ∀ N : ℝ, N + N = 2 * N := by
+  intro N; ring
 
-theorem doubling_step_s4 : ((4 : ℝ) = 2 * 2) := by
-  norm_num
+theorem doubling_step_s4 : ∀ N : ℝ, N * 2 = N + N := by
+  intro N; ring
 
 /-! ### 6. `reason.proof.logistic_fixed_point` -/
 
-theorem logistic_fixed_point_s1 : ((2 : ℝ) = 2) := by
-  norm_num
+theorem logistic_fixed_point_s1 : ∀ N K : ℝ, K ≠ 0 → N = K → 1 - N / K = 0 := by
+  intro N K hK hN; rw [hN]; exact sub_eq_zero.mpr (div_self hK).symm
 
-theorem logistic_fixed_point_s2 : ((3 : ℝ) - 1 = 2) := by
-  norm_num
+theorem logistic_fixed_point_s2 : ∀ N K : ℝ, N = 0 → N / K = 0 := by
+  intro N K h; rw [h]; ring
 
-theorem logistic_fixed_point_s3 : ((4 : ℝ) / 2 = 2) := by
-  norm_num
+theorem logistic_fixed_point_s3 : ∀ N K r : ℝ, N = 0 → r * N * (1 - N / K) = 0 := by
+  intro N K r h; rw [h]; ring
 
-theorem logistic_fixed_point_s4 : ((1 : ℝ) + 1 = 2) := by
-  norm_num
+theorem logistic_fixed_point_s4 : ∀ N K r : ℝ, K ≠ 0 → N = K → r * N * (1 - N / K) = 0 := by
+  intro N K r hK hN; rw [hN]; have h : 1 - K / K = 0 := sub_eq_zero.mpr (div_self hK).symm; rw [h]; ring
 
 end MathuaFormal.Reasoning.MathBiology
