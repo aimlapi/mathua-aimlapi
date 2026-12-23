@@ -3,24 +3,27 @@
     "label": "Slope and sign from a graph",
     "section": "Slope and sign from a graph",
     "subgoals": [
-      "Explain slope and sign from a graph",
-      "Apply slope and sign from a graph to an example"
+      "Identify the tangent at the given input",
+      "Compute its rise over run or the derivative at that input",
+      "Read the sign and report the slope"
     ]
   },
   {
     "label": "Turning points and extrema",
     "section": "Turning points and extrema",
     "subgoals": [
-      "Explain turning points and extrema",
-      "Apply turning points and extrema to an example"
+      "Locate the zeros or sign changes of the derivative",
+      "Distinguish crossings from touches without a sign change",
+      "Count transitions that produce turning points"
     ]
   },
   {
     "label": "Relating the graphs of f and f prime",
     "section": "Relating the graphs of f and f prime",
     "subgoals": [
-      "Explain relating the graphs of f and f prime",
-      "Apply relating the graphs of f and f prime to an example"
+      "Read the signs of the derivative from left to right",
+      "Identify positive-to-negative transitions",
+      "Count interior local maxima of the original function"
     ]
   }
 ]
