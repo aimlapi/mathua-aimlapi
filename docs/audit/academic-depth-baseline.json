@@ -71,7 +71,7 @@
       "generator": "calculus",
       "kps": 360,
       "kps_aligned": 120,
-      "median_words": 640,
+      "median_words": 626,
       "proof_gap": 0,
       "verdicts": {
         "strong": 120

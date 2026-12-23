@@ -1,29 +1,29 @@
 [
   {
-    "label": "What is the difference quotient",
+    "label": "Compute a difference quotient",
     "section": "What is the difference quotient",
     "subgoals": [
-      "Form [f(x+h)-f(x)]/h for the given f",
-      "Simplify the numerator before taking h to 0",
-      "Evaluate the quotient for x^2 to get 2x+h"
+      "Find the second input using a nonzero increment",
+      "Evaluate the function at both inputs",
+      "Subtract the outputs and divide by the increment"
     ]
   },
   {
-    "label": "Alternative forms",
+    "label": "Use two input values",
     "section": "Alternative forms",
     "subgoals": [
-      "Rewrite with [f(x)-f(a)]/(x-a) at x = a",
-      "Swap h-form for x-to-a form on demand",
-      "Check both forms agree on 1/x"
+      "Check both inputs are in the domain and distinct",
+      "Find the change in inputs and outputs",
+      "Divide the output change by the input change"
     ]
   },
   {
-    "label": "Selected references",
-    "section": "Selected references",
+    "label": "Find the limit of a difference quotient",
+    "section": "From secant slope to a limit",
     "subgoals": [
-      "Collect the quotient-limit definition",
-      "Point each reference at slope vs rate",
-      "Pick the worked-example source first"
+      "Expand the numerator and collect terms",
+      "Cancel the nonzero increment",
+      "Take the limit of the simplified expression"
     ]
   }
 ]
