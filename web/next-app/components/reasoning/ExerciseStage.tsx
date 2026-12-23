@@ -39,7 +39,12 @@ interface ExerciseStageProps {
   detailRef: RefObject<HTMLElement | null>
   headingRef: RefObject<HTMLHeadingElement | null>
   resultRef: RefObject<HTMLDivElement | null>
-  onCheckFormal?: (body: string, cursorLine?: number, cursorColumn?: number) => void
+  onCheckFormal?: (
+    body: string,
+    cursorLine?: number,
+    cursorColumn?: number,
+    options?: { live?: boolean },
+  ) => void
   formalCheckBusy?: boolean
   formalCheckResult?: FormalCheckRes | null
   manualChallenge?: boolean

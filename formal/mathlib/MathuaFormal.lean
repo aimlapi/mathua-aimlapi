@@ -13,5 +13,10 @@ import MathuaFormal.Reasoning.Probability
 import MathuaFormal.Reasoning.Calc1
 import MathuaFormal.Reasoning.Calc2
 import MathuaFormal.Reasoning.FormalMathlibDrills
+import MathuaFormal.Reasoning.Logic
+import MathuaFormal.Reasoning.CategoryTheory
+import MathuaFormal.Reasoning.FunctionalAnalysis
+import MathuaFormal.Reasoning.DifferentialGeometry
+import MathuaFormal.Reasoning.AlgebraicGeometry
 import MathuaFormal.Lessons.ProofBand
 import MathuaFormal.Lessons.PureMathWaves

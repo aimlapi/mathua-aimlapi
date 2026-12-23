@@ -129,6 +129,9 @@ export default function ReasoningPage() {
   const resultRef = useRef<HTMLDivElement | null>(null)
   const pendingAttemptKey = useRef('')
   const deepLinkApplied = useRef(false)
+  const formalRequestSeq = useRef(0)
+  const formalAbortRef = useRef<AbortController | null>(null)
+  const formalManualBusyRef = useRef(false)
 
   useEffect(() => {
     setHydrated(true)
@@ -271,6 +274,9 @@ export default function ReasoningPage() {
   const proof = useMemo(() => (selected ? reasoningProofItem(selected) : null), [selected])
 
   useEffect(() => {
+    formalRequestSeq.current += 1
+    formalAbortRef.current?.abort()
+    formalAbortRef.current = null
     setResult(null)
     setSubmitError('')
     setFormalCheckResult(null)
@@ -303,6 +309,12 @@ export default function ReasoningPage() {
     if (!result) return
     resultRef.current?.focus()
   }, [result])
+
+  useEffect(() => {
+    return () => {
+      formalAbortRef.current?.abort()
+    }
+  }, [])
 
   const recommendedRank = useMemo(() => {
     const rank = new Map<string, number>()
@@ -535,22 +547,54 @@ export default function ReasoningPage() {
     }
   }
 
-  async function handleCheckFormal(body: string, cursorLine?: number, cursorColumn?: number) {
-    if (!selected || selected.kind !== 'formal_proof' || formalCheckBusy) return
-    setFormalCheckBusy(true)
-    setSubmitError('')
+  async function handleCheckFormal(
+    body: string,
+    cursorLine?: number,
+    cursorColumn?: number,
+    options?: { live?: boolean },
+  ) {
+    const live = options?.live === true
+    if (!selected || selected.kind !== 'formal_proof') return
+    if (!live && formalManualBusyRef.current) return
+    const targetID = selected.id
+    const seq = formalRequestSeq.current + 1
+    formalRequestSeq.current = seq
+    formalAbortRef.current?.abort()
+    const controller = new AbortController()
+    formalAbortRef.current = controller
+    if (!live) {
+      formalManualBusyRef.current = true
+      setFormalCheckBusy(true)
+      setSubmitError('')
+    }
     try {
-      const res = await checkFormalProof(selected.id, body, manualChallenge, cursorLine, cursorColumn)
+      const res = await checkFormalProof(
+        targetID,
+        body,
+        manualChallenge,
+        cursorLine,
+        cursorColumn,
+        controller.signal,
+      )
+      if (seq !== formalRequestSeq.current || controller.signal.aborted) return
       setFormalCheckResult(res)
     } catch (err) {
+      if (seq !== formalRequestSeq.current || controller.signal.aborted) return
+      if (err instanceof DOMException && err.name === 'AbortError') return
       setFormalCheckResult({
-        exercise_id: selected.id,
+        exercise_id: targetID,
         verified: false,
         unavailable: true,
         feedback: getErrorMessage(err),
       })
     } finally {
-      setFormalCheckBusy(false)
+      if (!live) {
+        formalManualBusyRef.current = false
+        setFormalCheckBusy(false)
+      }
+      if (formalAbortRef.current === controller) {
+        formalAbortRef.current = null
+      }
     }
   }
 
@@ -727,7 +771,8 @@ export default function ReasoningPage() {
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {isSampler && (
               <span>
-                {exercises.length} free preview exercises · {lockedTotal} more across 8 domains with Mathua Plus
+                {exercises.length} free preview exercises · {lockedTotal} more across {Object.keys(domainCounts).length}{' '}
+                {Object.keys(domainCounts).length === 1 ? 'domain' : 'domains'} with Mathua Plus
               </span>
             )}
             {conceptFilter && (

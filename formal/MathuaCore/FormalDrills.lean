@@ -165,4 +165,66 @@ theorem rewrite_add_eq (a b c : Nat) (h : a = b) : a + c = b + c := by
 theorem witness_from_eq (a : Int) (h : a = 3) : ∃ k : Int, a = k := by
   exact ⟨3, h⟩
 
+
+-- Track 8: Logic and Category Theory (Init/Std)
+
+theorem hypothetical_syllogism (P Q R : Prop) (hpq : P → Q) (hqr : Q → R) : P → R := by
+  intro hp
+  exact hqr (hpq hp)
+
+theorem contrapositive_equiv (P Q : Prop) : (P → Q) ↔ (¬Q → ¬P) := by
+  constructor
+  · intro h hq hp
+    exact hq (h hp)
+  · intro h hp
+    exact Classical.byContradiction (fun hq => h hq hp)
+
+theorem forall_and_distrib (α : Type) (P Q : α → Prop) :
+    (∀ x, P x ∧ Q x) ↔ (∀ x, P x) ∧ (∀ x, Q x) := by
+  constructor
+  · intro h
+    constructor
+    · intro x
+      exact (h x).1
+    · intro x
+      exact (h x).2
+  · intro h x
+    exact ⟨h.1 x, h.2 x⟩
+
+structure PreCat where
+  Obj : Type
+  Hom : Obj → Obj → Type
+  id : (X : Obj) → Hom X X
+  comp : {X Y Z : Obj} → Hom X Y → Hom Y Z → Hom X Z
+  id_comp : ∀ {X Y} (f : Hom X Y), comp (id X) f = f
+  comp_id : ∀ {X Y} (f : Hom X Y), comp f (id Y) = f
+  assoc : ∀ {W X Y Z} (f : Hom W X) (g : Hom X Y) (h : Hom Y Z),
+    comp (comp f g) h = comp f (comp g h)
+
+theorem cat_identity_unique (C : PreCat) {X : C.Obj} (e : C.Hom X X)
+    (hL : ∀ (Y : C.Obj) (f : C.Hom X Y), C.comp e f = f) : e = C.id X := by
+  have h := hL X (C.id X)
+  exact (C.comp_id e).symm.trans h
+
+theorem cat_inverse_unique (C : PreCat) {X Y : C.Obj} (f : C.Hom X Y)
+    (g h : C.Hom Y X) (hfg : C.comp f g = C.id X) (hgf : C.comp g f = C.id Y)
+    (hhf : C.comp h f = C.id Y) (hhg : C.comp f h = C.id X) : g = h := by
+  calc g = C.comp (C.id Y) g := (C.id_comp g).symm
+    _ = C.comp (C.comp h f) g := by rw [hhf]
+    _ = C.comp h (C.comp f g) := C.assoc h f g
+    _ = C.comp h (C.id X) := by rw [hfg]
+    _ = h := C.comp_id h
+
+theorem cat_mono_comp (C : PreCat) {W X Y : C.Obj} (f : C.Hom W X) (g : C.Hom X Y)
+    (hf : ∀ (Z : C.Obj) (a b : C.Hom Z W), C.comp a f = C.comp b f → a = b)
+    (hg : ∀ (Z : C.Obj) (a b : C.Hom Z X), C.comp a g = C.comp b g → a = b) :
+    ∀ (Z : C.Obj) (a b : C.Hom Z W),
+      C.comp a (C.comp f g) = C.comp b (C.comp f g) → a = b := by
+  intro Z a b hab
+  have hmid : C.comp a f = C.comp b f := by
+    refine hg Z (C.comp a f) (C.comp b f) ?_
+    rw [C.assoc a f g, C.assoc b f g]
+    exact hab
+  exact hf Z a b hmid
+
 end MathuaCore.FormalDrills

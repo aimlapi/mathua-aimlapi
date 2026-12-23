@@ -37,8 +37,24 @@ vi.mock('next/link', () => ({
 }))
 
 vi.mock('../components/proof/ProofInput', () => ({
-  default: ({ onChange }: { onChange: (order: string[]) => void }) => (
-    <button type="button" onClick={() => onChange(['a', 'b'])}>Set order</button>
+  default: ({
+    onChange,
+    onCheckFormal,
+    formalCheckResult,
+  }: {
+    onChange: (order: string[]) => void
+    onCheckFormal?: (body: string, line?: number, col?: number, options?: { live?: boolean }) => void
+    formalCheckResult?: { feedback?: string } | null
+  }) => (
+    <div>
+      <button type="button" onClick={() => onChange(['a', 'b'])}>Set order</button>
+      {onCheckFormal && (
+        <button type="button" onClick={() => onCheckFormal('exact h', 1, 1, { live: true })}>
+          Live check
+        </button>
+      )}
+      {formalCheckResult?.feedback && <div data-testid="formal-result">{formalCheckResult.feedback}</div>}
+    </div>
   ),
   proofInitialOrder: () => ['a', 'b'],
   proofAnswerForOrder: () => '{"v":1,"kind":"proof_order","order":["a","b"]}',
@@ -124,7 +140,91 @@ describe('the Reasoning Lab page', () => {
     })
     render(<ReasoningPage />)
     expect(await screen.findByText(/1 free preview exercises/)).toBeTruthy()
-    expect(screen.getByText(/158 more across 8 domains/)).toBeTruthy()
+    expect(screen.getByText(/158 more across 1 domain with Mathua Plus/)).toBeTruthy()
+  })
+
+  it('renders the live plural domain count in the Free sampler banner', async () => {
+    const domainCounts = Object.fromEntries(
+      [
+        'data_structures_algorithms',
+        'calculus_1',
+        'calculus_2',
+        'linear_algebra',
+        'discrete_math',
+        'probability',
+        'real_analysis',
+        'algebra',
+        'number_theory',
+        'abstract_algebra',
+        'logic',
+        'category_theory',
+        'functional_analysis',
+      ].map((domain) => [domain, 1]),
+    )
+    listExercises.mockResolvedValue({
+      exercises: [exercises[0]],
+      domain_counts: domainCounts,
+      is_sampler: true,
+      locked_total: 236,
+    })
+    render(<ReasoningPage />)
+    expect(await screen.findByText(/236 more across 13 domains with Mathua Plus/)).toBeTruthy()
+  })
+
+  it('ignores an older Live Infoview response after a newer request is aborted and superseded', async () => {
+    const formalEx = {
+      id: 'reason.formal.modus_ponens',
+      kind: 'formal_proof',
+      title: 'Prove modus ponens in Lean 4',
+      concept_id: 'discrete.logic.inference',
+      concept_label: 'Valid argument forms and fallacies',
+      domain: 'discrete_math',
+      kp_ordinal: 1,
+      kp_label: 'Valid forms',
+      prompt: 'Prove it.',
+      origin: { source_title: 'Source', note: 'Original.' },
+      formal: {
+        profile: 'init_std',
+        track: '1. Propositional Logic',
+        track_order: 7,
+        header: 'theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by',
+        theorem_name: 'modus_ponens',
+        allowed_tactics: ['exact'],
+      },
+    }
+    listExercises.mockResolvedValue({
+      exercises: [formalEx],
+      domain_counts: { discrete_math: 1 },
+      is_sampler: false,
+    })
+    const resolvers: Array<(value: unknown) => void> = []
+    const signals: AbortSignal[] = []
+    checkFormal.mockImplementation((...args: unknown[]) => {
+      signals.push(args[5] as AbortSignal)
+      return new Promise((resolve) => resolvers.push(resolve))
+    })
+    render(<ReasoningPage />)
+    const live = await screen.findByRole('button', { name: 'Live check' })
+    fireEvent.click(live)
+    fireEvent.click(live)
+    await waitFor(() => expect(checkFormal).toHaveBeenCalledTimes(2))
+    expect(signals[0].aborted).toBe(true)
+    expect(signals[1].aborted).toBe(false)
+    resolvers[1]({
+      exercise_id: 'reason.formal.modus_ponens',
+      verified: false,
+      feedback: 'newer cursor position',
+      cursor_goals: [{ target: 'Q' }],
+    })
+    await waitFor(() => expect(screen.getByTestId('formal-result').textContent).toBe('newer cursor position'))
+    resolvers[0]({
+      exercise_id: 'reason.formal.modus_ponens',
+      verified: false,
+      feedback: 'stale cursor position',
+      cursor_goals: [{ target: 'P' }],
+    })
+    await new Promise((resolve) => setTimeout(resolve, 0))
+    expect(screen.getByTestId('formal-result').textContent).toBe('newer cursor position')
   })
 
   it('filters by domain from the compact domain picker without hiding the list', async () => {

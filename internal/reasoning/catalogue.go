@@ -18,8 +18,14 @@ var catalogue = assemble(
 	probabilityCatalogue,
 	realAnalysisCatalogue,
 	abstractAlgebraCatalogue,
+	logicCatalogue,
+	categoryTheoryCatalogue,
+	functionalAnalysisCatalogue,
+	differentialGeometryCatalogue,
+	algebraicGeometryCatalogue,
 	formalCatalogue,
 	formalTracksCatalogue,
+	formalPureMathCatalogue,
 )
 
 func assemble(groups ...[]Exercise) []Exercise {

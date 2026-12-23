@@ -1,6 +1,6 @@
-import { describe, expect, it, vi } from 'vitest'
-import { fireEvent, render, screen } from '@testing-library/react'
-import FormalProofInput, { expandLeanBackslash } from '../components/proof/FormalProofInput'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { act, fireEvent, render, screen } from '@testing-library/react'
+import FormalProofInput, { expandLeanBackslash, hasLeanCode } from '../components/proof/FormalProofInput'
 import type { ReasoningFormalSpec } from '../lib/api'
 
 const sampleFormal: ReasoningFormalSpec = {
@@ -240,5 +240,108 @@ describe('FormalProofInput workbench', () => {
     expect(screen.getByText(/Tactic state at line 2/)).toBeTruthy()
     expect(screen.getByText('⊢ P')).toBeTruthy()
     expect(screen.queryByText('⊢ stale goal')).toBeNull()
+  })
+})
+
+describe('FormalProofInput Live Infoview', () => {
+  beforeEach(() => {
+    window.localStorage.clear()
+    vi.useFakeTimers()
+  })
+
+  afterEach(() => {
+    vi.useRealTimers()
+    window.localStorage.clear()
+  })
+
+  it('defaults Live Infoview Off, persists the toggle and restores it from localStorage', () => {
+    const first = render(<FormalProofInput formal={sampleFormal} value="" onChange={() => {}} onCheck={() => {}} />)
+    const toggle = screen.getByRole('button', { name: 'Live Infoview (Off)' })
+    expect(toggle.getAttribute('aria-pressed')).toBe('false')
+    fireEvent.click(toggle)
+    expect(screen.getByRole('button', { name: 'Live Infoview (On)' }).getAttribute('aria-pressed')).toBe('true')
+    expect(window.localStorage.getItem('mathua_formal_live_infoview')).toBe('1')
+    first.unmount()
+
+    render(<FormalProofInput formal={sampleFormal} value="" onChange={() => {}} onCheck={() => {}} />)
+    expect(screen.getByRole('button', { name: 'Live Infoview (On)' })).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Live Infoview (On)' }))
+    expect(window.localStorage.getItem('mathua_formal_live_infoview')).toBe('0')
+  })
+
+  it('debounces cursor changes, deduplicates identical requests and skips comment-only bodies', () => {
+    window.localStorage.setItem('mathua_formal_live_infoview', '1')
+    const onCheck = vi.fn()
+    const { rerender } = render(
+      <FormalProofInput
+        formal={sampleFormal}
+        value={'intro h\nexact h'}
+        onChange={() => {}}
+        onCheck={onCheck}
+      />,
+    )
+    const editor = screen.getByRole('textbox', { name: 'Lean 4 proof body' }) as HTMLTextAreaElement
+    editor.setSelectionRange(14, 14)
+    fireEvent.click(editor)
+    act(() => vi.advanceTimersByTime(200))
+    expect(onCheck).not.toHaveBeenCalled()
+    act(() => vi.advanceTimersByTime(300))
+    expect(onCheck).toHaveBeenCalledTimes(1)
+    expect(onCheck).toHaveBeenCalledWith('intro h\nexact h', 2, 7, { live: true })
+
+    // Same body and cursor position must not issue a duplicate request.
+    fireEvent.click(editor)
+    act(() => vi.advanceTimersByTime(600))
+    expect(onCheck).toHaveBeenCalledTimes(1)
+
+    // A new cursor line schedules a fresh inspection.
+    editor.setSelectionRange(3, 3)
+    fireEvent.click(editor)
+    act(() => vi.advanceTimersByTime(450))
+    expect(onCheck).toHaveBeenCalledTimes(2)
+    expect(onCheck).toHaveBeenLastCalledWith('intro h\nexact h', 1, 4, { live: true })
+
+    // Comment-only bodies are skipped.
+    onCheck.mockClear()
+    rerender(
+      <FormalProofInput
+        formal={sampleFormal}
+        value={'-- only a comment\n/- block /- nested -/ comment -/'}
+        onChange={() => {}}
+        onCheck={onCheck}
+      />,
+    )
+    const editor2 = screen.getByRole('textbox', { name: 'Lean 4 proof body' }) as HTMLTextAreaElement
+    fireEvent.click(editor2)
+    act(() => vi.advanceTimersByTime(600))
+    expect(onCheck).not.toHaveBeenCalled()
+  })
+
+  it('cancels an earlier pending cursor check when the cursor moves again during the debounce', () => {
+    window.localStorage.setItem('mathua_formal_live_infoview', '1')
+    const onCheck = vi.fn()
+    render(
+      <FormalProofInput
+        formal={sampleFormal}
+        value={'intro h\nexact h'}
+        onChange={() => {}}
+        onCheck={onCheck}
+      />,
+    )
+    const editor = screen.getByRole('textbox', { name: 'Lean 4 proof body' }) as HTMLTextAreaElement
+    editor.setSelectionRange(14, 14)
+    fireEvent.click(editor)
+    act(() => vi.advanceTimersByTime(200))
+    editor.setSelectionRange(3, 3)
+    fireEvent.click(editor)
+    act(() => vi.advanceTimersByTime(450))
+    expect(onCheck).toHaveBeenCalledTimes(1)
+    expect(onCheck).toHaveBeenCalledWith('intro h\nexact h', 1, 4, { live: true })
+  })
+
+  it('recognises Lean code outside comments', () => {
+    expect(hasLeanCode('   \n -- note\n')).toBe(false)
+    expect(hasLeanCode('/- outer /- inner -/ still outer -/')).toBe(false)
+    expect(hasLeanCode('-- note\nexact h')).toBe(true)
   })
 })

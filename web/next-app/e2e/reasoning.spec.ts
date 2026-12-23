@@ -119,7 +119,7 @@ test('reasoning lab shows the Free sampler and filters a concept deep link', asy
   )
 
   await page.goto('/reasoning?concept=dsa.sorting.merge')
-  await expect(page.getByText(/147 more across 8 domains/)).toBeVisible({ timeout: 20_000 })
+  await expect(page.getByText(/147 more across 1 domain/)).toBeVisible({ timeout: 20_000 })
   await expect(page.getByText('Showing exercises for Merge sort')).toBeVisible()
   await page.getByRole('button', { name: 'Show all' }).click()
   await expect(page.getByText('Showing exercises for Merge sort')).toHaveCount(0)

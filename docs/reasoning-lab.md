@@ -27,7 +27,7 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 198 exercises across the ten corpus domains that carry
+The catalogue holds 240 exercises across the fifteen corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
@@ -44,9 +44,14 @@ fails when either label drifts.
 | Algebra | 2 |
 | Number theory | 3 |
 | Abstract algebra | 24 |
+| Logic | 9 |
+| Category theory | 9 |
+| Functional analysis | 8 |
+| Differential geometry | 8 |
+| Algebraic geometry | 8 |
 
-By kind, that is 48 assumption identification exercises, 48 counterexample
-selection exercises, 54 proof-order exercises and 48 Lean 4 formal-proof
+By kind, that is 58 assumption identification exercises, 58 counterexample
+selection exercises, 64 proof-order exercises and 60 Lean 4 formal-proof
 exercises.
 
 Assumption identification asks the learner to select every condition the claim
@@ -61,7 +66,9 @@ header (using either `Init`/`Std` for core tracks or selective `Mathlib 4`
 imports for real analysis and algebra) and checks their tactic body inside a
 Bubblewrap sandbox with deterministic heartbeat limits and kernel axiom replay;
 if the Lean verifier is temporarily unavailable, ADR-006 applies and no attempt
-is penalized or recorded.
+is penalized or recorded. The formal proof workbench keeps manual checking and
+Ctrl+Enter available, and exposes an opt-in Live Infoview toggle that debounces
+cursor and edit checks while discarding stale responses.
 
 Statements, options and steps are original. Provenance names the classical
 result or textbook chapter the exercise is built on and records that the wording

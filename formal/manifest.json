@@ -2729,6 +2729,561 @@
       "declarations": [
         "MathuaFormal.Reasoning.FormalMathlibDrills.linear_growth_bound"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.soundness_conditions",
+      "concept_id": "logic.first_order.soundness",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.soundness_conditions_sound",
+        "MathuaFormal.Reasoning.Logic.soundness_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.Logic.soundness_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.Logic.soundness_conditions_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.soundness_not_complete",
+      "concept_id": "logic.first_order.completeness",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.soundness_not_complete_o1_verdict",
+        "MathuaFormal.Reasoning.Logic.soundness_not_complete_o2_verdict",
+        "MathuaFormal.Reasoning.Logic.soundness_not_complete_o3_verdict",
+        "MathuaFormal.Reasoning.Logic.soundness_not_complete_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.hypothetical_syllogism",
+      "concept_id": "logic.proof_theory.natural_deduction",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.hypothetical_syllogism_s1",
+        "MathuaFormal.Reasoning.Logic.hypothetical_syllogism_s2",
+        "MathuaFormal.Reasoning.Logic.hypothetical_syllogism_s3",
+        "MathuaFormal.Reasoning.Logic.hypothetical_syllogism_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.quantifier_instantiation",
+      "concept_id": "logic.first_order.consequence",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.quantifier_instantiation_sound",
+        "MathuaFormal.Reasoning.Logic.quantifier_instantiation_o1_necessary",
+        "MathuaFormal.Reasoning.Logic.quantifier_instantiation_o2_necessary",
+        "MathuaFormal.Reasoning.Logic.quantifier_instantiation_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.pairwise_not_joint",
+      "concept_id": "logic.first_order.compactness",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.pairwise_not_joint_o1_verdict",
+        "MathuaFormal.Reasoning.Logic.pairwise_not_joint_o2_verdict",
+        "MathuaFormal.Reasoning.Logic.pairwise_not_joint_o3_verdict",
+        "MathuaFormal.Reasoning.Logic.pairwise_not_joint_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.contrapositive_equivalence",
+      "concept_id": "logic.proof_theory.natural_deduction",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Logic",
+      "declarations": [
+        "MathuaFormal.Reasoning.Logic.contrapositive_equivalence_s1",
+        "MathuaFormal.Reasoning.Logic.contrapositive_equivalence_s2",
+        "MathuaFormal.Reasoning.Logic.contrapositive_equivalence_s3",
+        "MathuaFormal.Reasoning.Logic.contrapositive_equivalence_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.isomorphism_witness",
+      "concept_id": "cat.basics.isomorphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.isomorphism_witness_sound",
+        "MathuaFormal.Reasoning.CategoryTheory.isomorphism_witness_o1_necessary",
+        "MathuaFormal.Reasoning.CategoryTheory.isomorphism_witness_o2_necessary",
+        "MathuaFormal.Reasoning.CategoryTheory.isomorphism_witness_o3_o4_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.mono_not_iso",
+      "concept_id": "cat.basics.morphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.mono_not_iso_o1_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_not_iso_o2_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_not_iso_o3_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_not_iso_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.identity_uniqueness",
+      "concept_id": "cat.basics.category",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.identity_uniqueness_s1",
+        "MathuaFormal.Reasoning.CategoryTheory.identity_uniqueness_s2",
+        "MathuaFormal.Reasoning.CategoryTheory.identity_uniqueness_s3",
+        "MathuaFormal.Reasoning.CategoryTheory.identity_uniqueness_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.inverse_uniqueness",
+      "concept_id": "cat.basics.isomorphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.inverse_uniqueness_s1",
+        "MathuaFormal.Reasoning.CategoryTheory.inverse_uniqueness_s2",
+        "MathuaFormal.Reasoning.CategoryTheory.inverse_uniqueness_s3",
+        "MathuaFormal.Reasoning.CategoryTheory.inverse_uniqueness_s4",
+        "MathuaFormal.Reasoning.CategoryTheory.inverse_uniqueness_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.mono_composition_conditions",
+      "concept_id": "cat.basics.morphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.mono_composition_conditions_sound",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_composition_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_composition_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_composition_conditions_o3_o4_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.mono_comp_converse",
+      "concept_id": "cat.basics.morphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.CategoryTheory",
+      "declarations": [
+        "MathuaFormal.Reasoning.CategoryTheory.mono_comp_converse_o1_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_comp_converse_o2_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_comp_converse_o3_verdict",
+        "MathuaFormal.Reasoning.CategoryTheory.mono_comp_converse_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.seminorm_conditions",
+      "concept_id": "fa.topological_vs.seminorms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_conditions_sound",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_conditions_o3_sufficient_unnecessary",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_conditions_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.seminorm_not_norm",
+      "concept_id": "fa.topological_vs.seminorms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_not_norm_o1_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_not_norm_o2_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_not_norm_o3_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_not_norm_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.seminorm_nonnegative",
+      "concept_id": "fa.topological_vs.seminorms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_nonnegative_s1",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_nonnegative_s2",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_nonnegative_s3",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.seminorm_nonnegative_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.inner_product_cauchy_schwarz",
+      "concept_id": "fa.compact_fredholm.hilbert_schmidt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.inner_product_cauchy_schwarz_sound",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.inner_product_cauchy_schwarz_o1_necessary",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.inner_product_cauchy_schwarz_o2_necessary",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.inner_product_cauchy_schwarz_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.cauchy_schwarz_fails_degenerate",
+      "concept_id": "fa.spectral_theory.self_adjoint",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.cauchy_schwarz_fails_degenerate_o1_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.cauchy_schwarz_fails_degenerate_o2_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.cauchy_schwarz_fails_degenerate_o3_verdict",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.cauchy_schwarz_fails_degenerate_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.parallelogram_law",
+      "concept_id": "fa.topological_vs.frechet",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FunctionalAnalysis",
+      "declarations": [
+        "MathuaFormal.Reasoning.FunctionalAnalysis.parallelogram_law_s1",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.parallelogram_law_s2",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.parallelogram_law_s3",
+        "MathuaFormal.Reasoning.FunctionalAnalysis.parallelogram_law_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.linear_approx_continuity",
+      "concept_id": "diffgeo.manifolds.tangent_map",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.linear_approx_continuity_sound",
+        "MathuaFormal.Reasoning.DifferentialGeometry.linear_approx_continuity_o1_necessary",
+        "MathuaFormal.Reasoning.DifferentialGeometry.linear_approx_continuity_o2_o3_o4_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.riemannian_metric_conditions",
+      "concept_id": "diffgeo.riemannian.metric",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.riemannian_metric_conditions_sound",
+        "MathuaFormal.Reasoning.DifferentialGeometry.riemannian_metric_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.DifferentialGeometry.riemannian_metric_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.DifferentialGeometry.riemannian_metric_conditions_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.derivative_zero_not_constant",
+      "concept_id": "diffgeo.manifolds.smooth_maps",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivative_zero_not_constant_o1_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivative_zero_not_constant_o2_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivative_zero_not_constant_o3_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivative_zero_not_constant_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.symmetric_not_positive_definite",
+      "concept_id": "diffgeo.riemannian.metric",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.symmetric_not_positive_definite_o1_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.symmetric_not_positive_definite_o2_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.symmetric_not_positive_definite_o3_verdict",
+        "MathuaFormal.Reasoning.DifferentialGeometry.symmetric_not_positive_definite_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.derivation_constant_rule",
+      "concept_id": "diffgeo.manifolds.tangent_map",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivation_constant_rule_s1",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivation_constant_rule_s2",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivation_constant_rule_s3",
+        "MathuaFormal.Reasoning.DifferentialGeometry.derivation_constant_rule_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.affine_chart_composition",
+      "concept_id": "diffgeo.manifolds.smooth_atlas",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.DifferentialGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.DifferentialGeometry.affine_chart_composition_s1",
+        "MathuaFormal.Reasoning.DifferentialGeometry.affine_chart_composition_s2",
+        "MathuaFormal.Reasoning.DifferentialGeometry.affine_chart_composition_s3",
+        "MathuaFormal.Reasoning.DifferentialGeometry.affine_chart_composition_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.vanishing_ideal_closure",
+      "concept_id": "ag.affine.vanishing_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_closure_sound",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_closure_o1_necessary",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_closure_o2_necessary",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_closure_o3_necessary",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_closure_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.vanishing_ideal_radical",
+      "concept_id": "ag.affine.vanishing_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_radical_sound",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_radical_o1_necessary",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_radical_o2_o3_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.real_quadric_empty",
+      "concept_id": "ag.affine.hypersurface",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.real_quadric_empty_o1_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.real_quadric_empty_o2_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.real_quadric_empty_o3_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.real_quadric_empty_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.quadratic_not_finite",
+      "concept_id": "ag.affine.zariski",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.quadratic_not_finite_o1_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.quadratic_not_finite_o2_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.quadratic_not_finite_o3_verdict",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.quadratic_not_finite_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.vanishing_ideal_addition",
+      "concept_id": "ag.affine.vanishing_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_addition_s1",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_addition_s2",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_addition_s3",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_addition_s4",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.vanishing_ideal_addition_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.conic_factorization",
+      "concept_id": "ag.affine.hypersurface",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.AlgebraicGeometry",
+      "declarations": [
+        "MathuaFormal.Reasoning.AlgebraicGeometry.conic_factorization_s1",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.conic_factorization_s2",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.conic_factorization_s3",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.conic_factorization_s4",
+        "MathuaFormal.Reasoning.AlgebraicGeometry.conic_factorization_s5"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.logic_implication_chain",
+      "concept_id": "logic.proof_theory.natural_deduction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.hypothetical_syllogism"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.logic_contrapositive_equiv",
+      "concept_id": "logic.proof_theory.natural_deduction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.contrapositive_equiv"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.logic_forall_and_distrib",
+      "concept_id": "logic.first_order.consequence",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.forall_and_distrib"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.cat_identity_unique",
+      "concept_id": "cat.basics.category",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.cat_identity_unique"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.cat_inverse_unique",
+      "concept_id": "cat.basics.isomorphisms",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.cat_inverse_unique"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.cat_mono_comp",
+      "concept_id": "cat.basics.morphisms",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.cat_mono_comp"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.fa_seminorm_nonnegative",
+      "concept_id": "fa.topological_vs.seminorms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.seminorm_nonnegative"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.fa_parallelogram_2d",
+      "concept_id": "fa.topological_vs.frechet",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.parallelogram_2d"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.ag_vanishing_ideal_add",
+      "concept_id": "ag.affine.vanishing_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.vanishing_ideal_add"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.ag_conic_factor",
+      "concept_id": "ag.affine.hypersurface",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.conic_factor"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.dg_derivation_one_eq_zero",
+      "concept_id": "diffgeo.manifolds.tangent_map",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.derivation_one_eq_zero"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.dg_affine_chart_composition",
+      "concept_id": "diffgeo.manifolds.smooth_atlas",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.affine_chart_composition"
+      ]
     }
   ]
 }

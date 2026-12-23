@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Check, Close, Lightbulb, Play } from '../icons'
 import type { FormalCheckRes, ReasoningFormalSpec } from '../../lib/api'
 
@@ -114,12 +114,56 @@ function offsetForLineCol(text: string, line: number, col: number): number {
   return offset + (clampedCol - 1)
 }
 
+const LIVE_INFOVIEW_STORAGE_KEY = 'mathua_formal_live_infoview'
+const LIVE_INFOVIEW_DEBOUNCE_MS = 450
+
+/**
+ * Returns true when a Lean proof body contains at least one token beyond
+ * whitespace and comments (`--` line comments and nested `/- ... -/` blocks).
+ */
+export function hasLeanCode(body: string): boolean {
+  let i = 0
+  let blockDepth = 0
+  while (i < body.length) {
+    if (blockDepth > 0) {
+      if (body.startsWith('/-', i)) {
+        blockDepth += 1
+        i += 2
+      } else if (body.startsWith('-/', i)) {
+        blockDepth -= 1
+        i += 2
+      } else {
+        i += 1
+      }
+      continue
+    }
+    if (body.startsWith('/-', i)) {
+      blockDepth = 1
+      i += 2
+      continue
+    }
+    if (body.startsWith('--', i)) {
+      const nl = body.indexOf('\n', i + 2)
+      i = nl === -1 ? body.length : nl + 1
+      continue
+    }
+    if (!/\s/.test(body[i])) return true
+    i += 1
+  }
+  return false
+}
+
 interface FormalProofInputProps {
   formal: ReasoningFormalSpec
   value: string
   onChange: (next: string) => void
   disabled?: boolean
-  onCheck?: (body: string, cursorLine?: number, cursorColumn?: number) => void
+  onCheck?: (
+    body: string,
+    cursorLine?: number,
+    cursorColumn?: number,
+    options?: { live?: boolean },
+  ) => void
   checkBusy?: boolean
   checkResult?: FormalCheckRes | null
   manualChallenge?: boolean
@@ -148,6 +192,78 @@ export default function FormalProofInput({
   const [activeTactic, setActiveTactic] = useState('')
   const [cursor, setCursor] = useState({ line: 1, column: 1 })
   const [checkedCursorLine, setCheckedCursorLine] = useState<number | null>(null)
+  const [liveInfoview, setLiveInfoview] = useState(false)
+  const liveEnabledRef = useRef(false)
+  const liveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const lastLiveKeyRef = useRef('')
+
+  useEffect(() => {
+    try {
+      const stored = window.localStorage.getItem(LIVE_INFOVIEW_STORAGE_KEY)
+      if (stored === '1' || stored === 'true') {
+        setLiveInfoview(true)
+        liveEnabledRef.current = true
+      }
+    } catch {
+      // Storage may be unavailable in private or embedded contexts.
+    }
+  }, [])
+
+  useEffect(() => {
+    lastLiveKeyRef.current = ''
+    if (liveTimerRef.current) {
+      clearTimeout(liveTimerRef.current)
+      liveTimerRef.current = null
+    }
+  }, [formal.theorem_name, formal.header])
+
+  useEffect(() => {
+    return () => {
+      if (liveTimerRef.current) {
+        clearTimeout(liveTimerRef.current)
+        liveTimerRef.current = null
+      }
+    }
+  }, [])
+
+  function clearLiveTimer() {
+    if (liveTimerRef.current) {
+      clearTimeout(liveTimerRef.current)
+      liveTimerRef.current = null
+    }
+  }
+
+  function scheduleLiveCheck(body: string, line: number, column: number, force = false) {
+    if (!liveEnabledRef.current || !onCheck || disabled) return
+    if (!hasLeanCode(body)) return
+    const key = `${body}\u0000${line}\u0000${column}`
+    if (!force && key === lastLiveKeyRef.current) return
+    clearLiveTimer()
+    liveTimerRef.current = setTimeout(() => {
+      liveTimerRef.current = null
+      const currentKey = `${body}\u0000${line}\u0000${column}`
+      if (!liveEnabledRef.current || currentKey === lastLiveKeyRef.current) return
+      lastLiveKeyRef.current = currentKey
+      onCheck(body, line, column, { live: true })
+    }, LIVE_INFOVIEW_DEBOUNCE_MS)
+  }
+
+  function toggleLiveInfoview() {
+    const next = !liveInfoview
+    setLiveInfoview(next)
+    liveEnabledRef.current = next
+    try {
+      window.localStorage.setItem(LIVE_INFOVIEW_STORAGE_KEY, next ? '1' : '0')
+    } catch {
+      // Storage may be unavailable in private or embedded contexts.
+    }
+    if (next) {
+      lastLiveKeyRef.current = ''
+      scheduleLiveCheck(value, cursor.line, cursor.column, true)
+    } else {
+      clearLiveTimer()
+    }
+  }
 
   const lines = value.split('\n')
   const lineCount = Math.max(lines.length, 4)
@@ -194,10 +310,12 @@ export default function FormalProofInput({
     const line = parts.length
     const column = (parts[parts.length - 1]?.length ?? 0) + 1
     setCursor((prev) => (prev.line === line && prev.column === column ? prev : { line, column }))
+    scheduleLiveCheck(el.value, line, column)
   }
 
   function triggerCheck() {
     if (!onCheck || disabled || checkBusy || value.trim().length === 0) return
+    clearLiveTimer()
     setCheckedCursorLine(cursor.line)
     onCheck(value, cursor.line, cursor.column)
   }
@@ -370,6 +488,20 @@ export default function FormalProofInput({
             )}
           </div>
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={toggleLiveInfoview}
+              disabled={disabled || !onCheck}
+              aria-pressed={liveInfoview}
+              title="Automatically inspect Lean 4 goals after a short pause in typing or cursor movement"
+              className={`min-h-[30px] border px-2 font-mono text-[11px] transition-colors disabled:opacity-40 ${
+                liveInfoview
+                  ? 'border-mathua-green bg-mathua-bg text-mathua-green'
+                  : 'border-mathua-border bg-mathua-surface text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
+              }`}
+            >
+              Live Infoview ({liveInfoview ? 'On' : 'Off'})
+            </button>
             {manualDisallowed.length > 0 && onToggleManualChallenge && (
               <button
                 type="button"

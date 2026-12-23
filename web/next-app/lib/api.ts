@@ -2218,6 +2218,7 @@ export async function checkFormalProof(
 	manualChallenge?: boolean,
 	cursorLine?: number,
 	cursorColumn?: number,
+	signal?: AbortSignal,
 ): Promise<FormalCheckRes> {
 	const payload: Record<string, unknown> = {
 		exercise_id: exerciseId,
@@ -2234,6 +2235,7 @@ export async function checkFormalProof(
 		method: 'POST',
 		headers: { 'Content-Type': 'application/json' },
 		body: JSON.stringify(payload),
+		signal,
 	})
 	if (!res.ok) await throwWithResponse(res, 'Could not check the Lean 4 proof')
 	return (await res.json()) as FormalCheckRes

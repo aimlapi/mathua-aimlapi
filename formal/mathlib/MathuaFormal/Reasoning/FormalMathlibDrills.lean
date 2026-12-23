@@ -83,4 +83,53 @@ theorem int_dvd_add (a b c : Int) (h1 : a ∣ b) (h2 : a ∣ c) : a ∣ b + c :=
   rcases h2 with ⟨y, rfl⟩
   exact ⟨x + y, by ring⟩
 
+
+-- Track 9: Analysis and Geometry in Mathlib
+
+theorem seminorm_nonnegative (p : ℝ → ℝ)
+    (hSub : ∀ x y, p (x + y) ≤ p x + p y)
+    (hHom : ∀ c x, p (c * x) = |c| * p x) : ∀ x, 0 ≤ p x := by
+  intro x
+  have h0 : p 0 = 0 := by
+    have h := hHom 0 0
+    simpa using h
+  have hsum : p 0 ≤ p x + p (-x) := by
+    have h := hSub x (-x)
+    simpa using h
+  have hneg : p (-x) = p x := by
+    have h := hHom (-1) x
+    simpa using h
+  rw [h0, hneg] at hsum
+  linarith
+
+theorem parallelogram_2d (a b c d : ℝ) :
+    (a + c) ^ 2 + (b + d) ^ 2 + ((a - c) ^ 2 + (b - d) ^ 2) =
+      2 * (a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2) := by
+  ring
+
+theorem vanishing_ideal_add (f g : ℝ → ℝ) (a : ℝ) (hf : f a = 0) (hg : g a = 0) :
+    (fun x => f x + g x) a = 0 := by
+  simp [hf, hg]
+
+theorem conic_factor (x y : ℝ) (h : x ^ 2 - y ^ 2 = 0) : x = y ∨ x = -y := by
+  have hfac : (x - y) * (x + y) = 0 := by
+    rw [show (x - y) * (x + y) = x ^ 2 - y ^ 2 by ring]
+    exact h
+  rcases mul_eq_zero.mp hfac with h1 | h2
+  · left
+    linarith
+  · right
+    linarith
+
+theorem derivation_one_eq_zero (D : (ℝ → ℝ) → ℝ) (p : ℝ)
+    (hLeib : ∀ f g : ℝ → ℝ, D (fun x => f x * g x) = f p * D g + g p * D f) :
+    D (fun _ => (1 : ℝ)) = 0 := by
+  have h := hLeib (fun _ : ℝ => (1 : ℝ)) (fun _ : ℝ => (1 : ℝ))
+  simp only [one_mul] at h
+  linarith
+
+theorem affine_chart_composition (a b c d x : ℝ) :
+    a * (b * x + c) + d = (a * b) * x + (a * c + d) := by
+  ring
+
 end MathuaFormal.Reasoning.FormalMathlibDrills
