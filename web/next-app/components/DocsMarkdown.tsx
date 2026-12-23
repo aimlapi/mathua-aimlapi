@@ -27,6 +27,9 @@ const DOC_ROUTES: Record<string, string> = {
   'system-design.md': '/docs/system-design',
   'math-input.md': '/docs/math-input',
   'efficacy.md': '/docs/efficacy',
+  'reasoning-lab.md': '/docs/reasoning-lab',
+  'lean-benchmark.md': '/docs/lean-benchmark',
+  'lean-research.md': '/docs/lean-research',
   'CONTRIBUTING.md': '/docs/contributing',
   'THIRD_PARTY_NOTICES.md': '/licenses',
 }

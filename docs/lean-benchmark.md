@@ -2,7 +2,7 @@
 
 This document records the Phase 3 benchmark gate required before building any live learner-facing Lean 4 backend (Phase 4 of the formal verification rollout; see [ADR-063](adr/ADR-063-lean4-formal-verification.md) and [docs/lean-research.md](lean-research.md)).
 
-> **Measurement provenance:** All numeric tables in Sections 2 through 4 are **directly measured** on a local x86_64 Linux host using [scripts/bench_lean4.py](../scripts/bench_lean4.py) against the pinned `leanprover/lean4:v4.28.0` toolchain and `mathlib4` `v4.28.0` `.olean` cache. **Fly.io Firecracker microVM measurements are pending cloud execution** because `flyctl` is not installed in the local development environment and all formal verification commits are currently local-only. Section 7 provides the exact reproducible Fly.io benchmark runbook using [deploy/Dockerfile.lean4-bench](../deploy/Dockerfile.lean4-bench) and [deploy/fly.lean4-bench.toml](../deploy/fly.lean4-bench.toml).
+> **Measurement provenance:** All numeric tables in Sections 2 through 4 are **directly measured** on a local x86_64 Linux host using [scripts/bench_lean4.py](../scripts/bench_lean4.py) against the pinned `leanprover/lean4:v4.28.0` toolchain and `mathlib4` `v4.28.0` `.olean` cache. **Fly.io Firecracker microVM measurements remain pending cloud execution**; the local Docker deployment image was built and smoke-tested (Section 8), while the three Fly.io benchmark tiers have not yet been recorded. Section 7 provides the exact reproducible Fly.io benchmark runbook using [deploy/Dockerfile.lean4-bench](../deploy/Dockerfile.lean4-bench) and [deploy/fly.lean4-bench.toml](../deploy/fly.lean4-bench.toml).
 
 ---
 
@@ -186,4 +186,36 @@ fly machine run --app mathua-lean4-bench --region ams --vm-size performance-4x -
 | `performance-2x` (4 GB) | `ams` | Pending | Pending | Pending | Pending | Not yet executed |
 | `performance-4x` (8 GB) | `ams` | Pending | Pending | Pending | Pending | Not yet executed |
 
-> **Note on Bubblewrap inside Firecracker:** Fly.io Firecracker microVMs run a real Linux kernel with root inside the VM, so `bwrap` runs without requiring unprivileged user namespaces. If a future Fly kernel restricts `bwrap` flags, re-check `bwrap_available` in the JSON output from Step 2 before proceeding to Phase 4.
+> **Note on Bubblewrap inside Firecracker:** Fly.io Firecracker microVMs run a real Linux kernel with root inside the VM, so `bwrap` runs without requiring unprivileged user namespaces. If a future Fly kernel restricts `bwrap` flags, re-check `bwrap_available` in the JSON output from Step 2 before proceeding to Phase 4. Local Docker smoke tests require `--privileged`; the default Docker seccomp profile blocks Bubblewrap namespace creation, as recorded in Section 8.
+
+## 8. Local Docker verifier smoke test
+
+The local Docker deployment image is built and checked separately from the pending Fly.io Firecracker benchmark tiers. From the repository root:
+
+```bash
+docker build -f deploy/Dockerfile.lean4 -t mathua-lean4:local .
+docker run --rm --privileged -p 8091:8091 -e LEAN4_AUTH_TOKEN=smoke-secret mathua-lean4:local
+```
+
+`--privileged` is required on a host where the default Docker seccomp profile blocks Bubblewrap namespace creation. Without it, the container starts with `mathlib_ready: true` but `/health` returns 503 with `bwrap: Creating new namespace failed: Operation not permitted`. Passing `--cap-add SYS_ADMIN --security-opt seccomp=unconfined` also failed in this environment with `bwrap: loopback: Failed RTM_NEWADDR: No child processes`. With `--privileged`, `/health` returns 200 with `ok: true`, `sandboxed: true` and `mathlib_ready: true`.
+
+Smoke-check the running container with the configured token:
+
+```bash
+curl -sS http://127.0.0.1:8091/health
+curl -sS -o /dev/null -w '%{http_code}\n' -X POST http://127.0.0.1:8091/verify
+curl -sS -X POST http://127.0.0.1:8091/verify \
+  -H 'Authorization: Bearer smoke-secret' \
+  -H 'Content-Type: application/json' \
+  --data '{"profile":"init_std","header":"theorem arith_subtraction_borrow : (81 : Nat) - 52 = 29 := by","theorem_name":"arith_subtraction_borrow","goal_type":"(81 : Nat) - 52 = 29","body":"decide"}'
+curl -sS -X POST http://127.0.0.1:8091/verify \
+  -H 'Authorization: Bearer smoke-secret' \
+  -H 'Content-Type: application/json' \
+  --data '{"profile":"mathlib","imports":["Mathlib.Data.Real.Basic","Mathlib.Tactic.Ring"],"header":"theorem numa_bisection_width (a b : ℝ) : (b - (a + b) / 2) * 2 = b - a := by","theorem_name":"numa_bisection_width","goal_type":"∀ (a b : ℝ), (b - (a + b) / 2) * 2 = b - a","body":"ring"}'
+curl -sS -X POST http://127.0.0.1:8091/goal \
+  -H 'Authorization: Bearer smoke-secret' \
+  -H 'Content-Type: application/json' \
+  --data '{"profile":"init_std","header":"theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by","theorem_name":"modus_ponens","goal_type":"∀ (P Q : Prop), P → (P → Q) → Q","body":"apply hpq","cursor_line":1,"cursor_column":6}'
+```
+
+The local smoke run returned 401 for an unauthenticated `/verify` request, verified the Init/Std fixture in about 1.1 s, verified the selective Mathlib fixture in about 7.9 s with the standard axioms and returned the remaining `P` goal from `/goal` in about 0.36 s. A remote deployment uses the same endpoints with `LEAN4_SERVICE_URL` and an `Authorization: Bearer` header carrying the shared `LEAN4_AUTH_TOKEN`. Set `LEAN4_AUTH_TOKEN` as a Fly secret on the verifier app and set both `LEAN4_SERVICE_URL` and `LEAN4_AUTH_TOKEN` on the web app.

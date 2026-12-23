@@ -24,7 +24,7 @@ hot path where SymPy already wins**:
 
 1. **Best immediate use (zero production RAM, zero security risk): offline CI verification.** Use
    Lean 4 (`omega`, `decide`, `grind`) plus Mathlib4 (`ring`, `norm_num`, `linarith`, `nlinarith`,
-   `positivity`) and `leanchecker` in CI to formally verify Reasoning Lab's 150 exercises, authored
+   `positivity`) and `leanchecker` in CI to formally verify all 466 Reasoning Lab exercises, authored
    lesson theorems and counterexamples, and universal identities assumed by Go problem generators.
    This directly closes the limitation recorded in `docs/academic-depth.md` ("No verdict claims a
    theorem is true or a proof is valid") with zero runtime cost.
@@ -52,18 +52,18 @@ hot path where SymPy already wins**:
 
 ### 1.1 Offline CI verification of Reasoning Lab (highest ROI)
 
-Mathua's Reasoning Lab (`docs/reasoning-lab.md`) currently holds **150 exercises across 8 domains**
-(Data Structures and Algorithms 24, Calculus I 18, Calculus II 18, Linear Algebra 18, Discrete
-Mathematics 18, Probability Theory 18, Real Analysis 18 and Abstract Algebra 18), split into:
+Mathua's Reasoning Lab (`docs/reasoning-lab.md`) currently holds **466 exercises across all 43
+corpus domains**, split into:
 
-- **48 assumption identification** exercises (each assumption labeled `necessary`,
+- **114 assumption identification** exercises (each assumption labeled `necessary`,
   `sufficient_unnecessary` or `irrelevant` in `internal/reasoning/exercise.go`),
-- **48 counterexample selection** exercises (exactly one candidate satisfies all hypotheses and
-  falsifies the conclusion), and
-- **54 proof-order** exercises (four to six steps forming an acyclic dependency DAG).
+- **114 counterexample selection** exercises (exactly one candidate satisfies all hypotheses and
+  falsifies the conclusion),
+- **120 proof-order** exercises (four to six steps forming an acyclic dependency DAG), and
+- **118 Lean 4 formal-proof** exercises checked by the kernel in Bubblewrap.
 
-Today, mathematical soundness of those 150 exercises relies on manual review
-(`docs/audit/reasoning-lab-review.md`). Lean 4 can mechanically verify all three families in CI:
+Today, mathematical soundness of the 466 informal exercises relies on manual review
+(`docs/audit/reasoning-lab-review.md`). Lean 4 can mechanically verify all three informal families in CI and already kernel-checks the 118 interactive formal-proof drills:
 
 - **Counterexample items:** For each valid counterexample candidate, state and prove
   `Hypotheses c ∧ ¬ Conclusion c` in Lean; for each invalid candidate, prove either
@@ -367,7 +367,8 @@ Any online Lean grading or editor service for Mathua must enforce **all four def
    - Create a standalone `formal/` Lake project pinned to Lean $\ge$ `v4.28.0` (for built-in `grind`
      and `leanchecker`) using `lake exe cache get` for Mathlib `.olean` artifacts in CI.
    - Formalize the 36 Real Analysis and Abstract Algebra Reasoning Lab exercises first (counterexample
-     validity, assumption necessity and proof-step entailment), then expand to all 150 exercises.
+     validity, assumption necessity and proof-step entailment), then expand to every exercise in the
+     Reasoning Lab catalogue.
    - Gate merges with `lake build` + `leanchecker` + an axiom check permitting only `propext`,
      `Quot.sound` and `Classical.choice`.
 2. **Phase 1 — Lesson theorem verification and generator proof checks (aligns with Roadmap Stages 1–3):**
@@ -401,8 +402,9 @@ Any online Lean grading or editor service for Mathua must enforce **all four def
   `lean --server` watchdog/worker architecture; `bwrap` sandboxing in `lean4web` and `lean4game`;
   `repl` JSON/pickle protocol and open timeout/stability issues; `PyPantograph` architecture;
   Mathlib4 coverage pages (`undergrad.yaml`, `100.yaml`, `mathlib_stats.html`) and `Physlib`
-  consolidation; Mathua's Reasoning Lab count (150 exercises across 8 domains), Fly.io VM sizing,
-  SymPy RAM (~57 MB child) and wake latency (2.3–2.8 s) from local repo files.
+  consolidation; Mathua's Reasoning Lab count (466 exercises across 43 domains and 118 Lean 4
+  formal-proof drills), Fly.io VM sizing, SymPy RAM (~57 MB child) and wake latency (2.3–2.8 s) from
+  local repo files.
 - **Not verified from a primary benchmark (must be measured before Phase 3):** Exact RSS memory and
   cold-start milliseconds on Fly.io Firecracker microVMs for `Init`-only vs. narrow selective
   Mathlib submodule imports, and exact concurrent user density per GB under Linux `mmap` page-cache

@@ -76,6 +76,21 @@ const DOCS = [
     source: 'THIRD_PARTY_NOTICES.md',
     description: 'Every third-party library, content source and font Mathua ships, with its license.',
   },
+  {
+    slug: 'reasoning-lab',
+    source: 'docs/reasoning-lab.md',
+    description: 'Original assumption, counterexample, proof-order and Lean 4 formal-proof drills across every corpus domain.',
+  },
+  {
+    slug: 'lean-benchmark',
+    source: 'docs/lean-benchmark.md',
+    description: 'Lean 4 sandbox benchmark results, Fly.io VM sizing and local Docker verifier smoke tests.',
+  },
+  {
+    slug: 'lean-research',
+    source: 'docs/lean-research.md',
+    description: 'Why and how Mathua uses Lean 4 and Mathlib for formal verification.',
+  },
 ]
 
 function titleOf(markdown, fallback) {

@@ -170,3 +170,20 @@ Attempts live in `reasoning_attempts`, keyed by student, exercise, kind and
 concept, with the replayed submission and an optional idempotency key. The
 rollup and the review rule are computed from that table on read, so the lab adds
 no scheduler state and no mastery row.
+
+## Lean 4 verifier deployment
+
+The web server calls a standalone Lean 4 verifier when `LEAN4_SERVICE_URL` is set.
+Build the image from `deploy/Dockerfile.lean4` and deploy it with
+`deploy/fly.lean4.toml` as the `mathua-lean4` app. Set `LEAN4_AUTH_TOKEN` as a
+Fly secret on the verifier app, then set `LEAN4_SERVICE_URL=https://mathua-lean4.fly.dev`
+and the same `LEAN4_AUTH_TOKEN` on the web app. The Fly config uses one
+`performance-2x` 4 GB machine in `ams` with `min_machines_running = 0`,
+`auto_stop_machines = "stop"` and `auto_start_machines = true`, so VM compute
+stops when idle. There are no volumes, though image and registry storage may
+still incur small charges.
+
+Local Docker smoke tests require `--privileged` because the default Docker seccomp
+profile blocks Bubblewrap namespace creation. The build command, container run
+command and `/health`, `/verify` and `/goal` smoke payloads are in
+[docs/lean-benchmark.md](lean-benchmark.md) Section 8.

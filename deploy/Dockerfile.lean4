@@ -6,6 +6,9 @@
 #
 # Build from repository root:
 #   docker build -f deploy/Dockerfile.lean4 -t mathua-lean4 .
+# Run locally with --privileged so Bubblewrap can create its namespaces (default
+# Docker seccomp blocks it; see docs/lean-benchmark.md Section 8):
+#   docker run --rm --privileged -p 8091:8091 -e LEAN4_AUTH_TOKEN=smoke-secret mathua-lean4:local
 
 FROM golang:1.26-bookworm AS builder
 

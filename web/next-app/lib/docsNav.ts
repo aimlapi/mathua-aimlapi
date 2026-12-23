@@ -151,6 +151,27 @@ export const DOCS_NAV_GROUPS: DocsNavGroup[] = [
         description: 'How Mathua measures learning and the honest limits of those measurements.',
         keywords: ['research', 'pedagogy', 'retention', 'evidence', 'measurement'],
       },
+      {
+        href: '/docs/reasoning-lab',
+        slug: 'reasoning-lab',
+        title: 'Reasoning Lab',
+        description: 'Original proof drills, Live Infoview, formal Lean 4 tracks and verifier deployment.',
+        keywords: ['reasoning', 'lab', 'lean', 'formal proof', 'assumption', 'counterexample', 'proof order', 'infoview'],
+      },
+      {
+        href: '/docs/lean-benchmark',
+        slug: 'lean-benchmark',
+        title: 'Lean 4 benchmark',
+        description: 'Measured Lean 4 sandbox performance, Fly.io VM sizing and local Docker smoke tests.',
+        keywords: ['lean', 'mathlib', 'benchmark', 'bubblewrap', 'fly', 'docker', 'sandbox', 'verifier'],
+      },
+      {
+        href: '/docs/lean-research',
+        slug: 'lean-research',
+        title: 'Lean 4 research',
+        description: 'Research notes on Lean 4 and Mathlib architecture for Mathua.',
+        keywords: ['lean', 'mathlib', 'research', 'verification', 'adr', 'proof'],
+      },
     ],
   },
   {
