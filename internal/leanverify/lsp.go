@@ -260,6 +260,9 @@ func (w *lspWorker) spawn() error {
 	w.procMu.Unlock()
 	w.stdin = stdin
 	w.stdout = stdout
+	go func() {
+		_ = cmd.Wait()
+	}()
 	go w.readLoop(stdout)
 	return nil
 }
@@ -851,7 +854,17 @@ func (v *LocalVerifier) CheckGoalAtCursor(ctx context.Context, req Request) Resu
 	dur := time.Since(start)
 	v.totalDurationNanos.Add(uint64(dur.Nanoseconds()))
 	v.rejectedTotal.Add(1)
-	statusCat, envHint, enriched := ClassifyDiagnostics(req.Profile, req.Body, diags, cursorGoals, false)
+	var remainingGoals []Goal
+	for _, d := range diags {
+		if strings.Contains(d.Message, "unsolved goals") {
+			remainingGoals = append(remainingGoals, parseUnsolvedGoals(d.Message)...)
+		}
+	}
+	goalsForClassify := remainingGoals
+	if len(goalsForClassify) == 0 {
+		goalsForClassify = cursorGoals
+	}
+	statusCat, envHint, enriched := ClassifyDiagnostics(req.Profile, req.Body, diags, goalsForClassify, false)
 	feedback := "The proof does not verify yet. Review the Lean 4 diagnostics and remaining goals."
 	if envHint != "" {
 		feedback = envHint
@@ -868,6 +881,7 @@ func (v *LocalVerifier) CheckGoalAtCursor(ctx context.Context, req Request) Resu
 		EnvironmentHint: envHint,
 		Feedback:        feedback,
 		Diagnostics:     enriched,
+		Goals:           remainingGoals,
 		CursorGoals:     cursorGoals,
 		ElapsedMs:       dur.Milliseconds(),
 	}
