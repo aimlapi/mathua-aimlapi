@@ -147,7 +147,8 @@ def read_proc_memory_kb(pid: int) -> dict[str, int]:
                     if line.startswith(key + ":"):
                         out[key] = int(line.split()[1])
         except OSError:
-            pass
+            out["proc_read_error"] = 1
+            return out
     status = Path(f"/proc/{pid}/status")
     if status.exists():
         try:
@@ -157,7 +158,8 @@ def read_proc_memory_kb(pid: int) -> dict[str, int]:
                 elif line.startswith("VmRSS:") and "Rss" not in out:
                     out["Rss"] = int(line.split()[1])
         except OSError:
-            pass
+            out["proc_read_error"] = 1
+            return out
     return out
 
 
@@ -390,8 +392,8 @@ class LeanLSPWorker:
                 if self.proc.stderr is not None:
                     try:
                         stderr_txt = self.proc.stderr.read().decode("utf-8", "replace")[:400]
-                    except Exception:
-                        pass
+                    except (OSError, ValueError) as exc:
+                        stderr_txt = f"<stderr unavailable: {exc}>"
                 raise EOFError(f"lean --server closed stdout (stderr: {stderr_txt!r})")
             if line in (b"\r\n", b"\n"):
                 break
