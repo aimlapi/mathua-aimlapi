@@ -1,62 +1,75 @@
 # Elasticity of demand
 
-Elasticity measures the percentage change in demand for a one-percent change in price. It is a dimensionless ratio built from the derivative of the demand function.
+Price elasticity measures the relative response of quantity demanded to a relative change in price. Because it is dimensionless, changing the currency or the unit of quantity does not change it.
 
 ## The elasticity formula
 
-For demand q as a function of price p, elasticity is the price divided by the quantity times dq over dp. The sign is often omitted when speaking about magnitude. A power demand q equal to a p to the minus k has constant elasticity k.
+### Definition
+
+Let \(I\) be an open interval of positive real prices and let \(q:I\to(0,\infty)\) be a differentiable demand function with \(q'(p)\le 0\) for every \(p\in I\). Here \(p\) is price and \(q(p)\) is quantity demanded.
+
+The price elasticity of demand is
+\[
+\varepsilon(p)=-\frac{p}{q(p)}q'(p).
+\]
+The minus sign makes elasticity nonnegative for this demand model. The formula requires positive price and quantity, so zero price and zero demand are excluded.
+
+### Derivation of the percentage interpretation
+
+For a nonzero price change \(h\) small enough that \(p+h\in I\), the ratio of relative changes is
+\[
+\frac{(q(p+h)-q(p))/q(p)}{h/p}
+=\frac{p}{q(p)}\frac{q(p+h)-q(p)}{h}.
+\]
+As \(h\to 0\), the difference quotient tends to \(q'(p)\), so the ratio tends to \(-\varepsilon(p)\). Thus a one-percent increase in price, treated as a small change, lowers quantity by approximately \(\varepsilon(p)\) percent.
+
+### Worked example
+
+For power demand \(q(p)=Ap^{-k}\), where \(A>0\), \(k\ge 0\) and \(p>0\), the power rule gives
+\[
+q'(p)=-kAp^{-k-1},\qquad
+\varepsilon(p)=-\frac{p}{Ap^{-k}}(-kAp^{-k-1})=k.
+\]
+For \(q(p)=6p^{-3}\), enter 3 as the elasticity, regardless of price.
 
 ## Elastic, inelastic and unit
 
-Demand is elastic when the elasticity magnitude is greater than 1. It is inelastic when the magnitude is less than 1 and unit elastic when it equals 1. The labels describe how strongly quantity responds to price.
+Under the same demand hypotheses, classify demand at a price by its elasticity:
 
-## Elasticity and revenue
+- Elastic: \(\varepsilon(p)>1\).
+- Inelastic: \(0\le\varepsilon(p)<1\).
+- Unit elastic: \(\varepsilon(p)=1\).
 
-Revenue is price times quantity. Its derivative with respect to price is positive when demand is inelastic and negative when demand is elastic. Unit elasticity is the boundary where revenue stops rising.
+### Worked example
 
-Practice connects the three sections: state the relation, carry out the computation and interpret the result. A second method is a useful check when one is available.
-
-## Theorem (Elasticity of demand)
-
-Let demand \(q(p)>0\) be differentiable. The price elasticity of demand is
-\[
-\varepsilon(p)=-\frac{p}{q(p)}\,q'(p).
-\]
-It satisfies the first-order approximation
-\[
-\frac{\Delta q}{q}\approx -\varepsilon(p)\,\frac{\Delta p}{p},
-\]
-so a one percent rise in price changes demand by about \(-\varepsilon\) percent. Demand is elastic when \(\varepsilon>1\), inelastic when \(\varepsilon<1\) and unit elastic when \(\varepsilon=1\).
-
-## Proof
-
-The relative change of a positive differentiable quantity is
-\[
-\frac{q(p+\Delta p)-q(p)}{q(p)}=\frac{q'(p)}{q(p)}\Delta p+o(\Delta p)
-=-\varepsilon(p)\frac{\Delta p}{p}+o(\Delta p).
-\]
-Dividing by \(\Delta p/p\) and letting \(\Delta p\to 0\) gives the stated approximation. The revenue \(R(p)=p\,q(p)\) has derivative \(R'=q+pq'=q(1-\varepsilon)\), so revenue rises with price exactly when \(\varepsilon<1\).
-
-## Worked example
-
-For \(q(p)=100-2p\) at \(p=20\) we have \(q=60\) and \(q'=-2\). Hence
-\[
-\varepsilon(20)=-\frac{20}{60}(-2)=\frac{2}{3}.
-\]
-A one percent price increase lowers demand by about 0.67 percent.
-
-**Answer.** \(\varepsilon(20)=2/3\), so demand is inelastic at that price.
-
-**Check.** Revenue is \(R=p(100-2p)=100p-2p^2\), so \(R'(20)=100-80=20>0\). Inelastic demand and rising revenue agree, as the formula \(R'=q(1-\varepsilon)\) predicts.
+For \(q(p)=6p^{-1}\), elasticity is 1, so demand is unit elastic. For \(q(p)=6p^{-3}\), elasticity is 3, so demand is elastic. For \(q(p)=6p^{-1/2}\), elasticity is \(1/2\), so demand is inelastic. When practice asks for a classification code, enter 1 for elastic, 2 for inelastic or 3 for unit elastic.
 
 ### Common mistake
 
-Elasticity is not the slope \(q'(p)\). The slope of \(q=100-2p\) is \(-2\) at every price, while the elasticity changes with \(p\); at \(p=40\) it equals 4, which is elastic. A second error is dropping the minus sign and then misreading inelastic demand as elastic.
+A constant slope does not imply constant elasticity. For \(q(p)=100-2p\) on \(0<p<50\), the slope is always \(-2\), but
+\[
+\varepsilon(20)=\frac{40}{60}=\frac23,
+\qquad
+\varepsilon(40)=\frac{80}{20}=4.
+\]
+The same demand function is inelastic at price 20 and elastic at price 40. At price 50 the quantity is zero and elasticity is undefined.
 
-## Definition
+## Elasticity and revenue
 
-It is a dimensionless ratio built from the derivative of the demand function.
+Revenue is \(R(p)=pq(p)\). Under the demand hypotheses above, the product rule gives
+\[
+R'(p)=q(p)+pq'(p)=q(p)(1-\varepsilon(p)).
+\]
+Since \(q(p)>0\), marginal revenue with respect to price is positive for inelastic demand, negative for elastic demand and zero at unit elasticity. Unit elasticity at one price gives a stationary point of revenue. A maximum requires additional information, such as a change from positive to negative derivative.
+
+### Worked example
+
+For \(q(p)=6p^{-3}\), revenue is \(R(p)=6p^{-2}\) and \(R'(p)=-12p^{-3}<0\) for all positive prices. Revenue decreases as price increases. Enter -1.
+
+For \(q(p)=6p^{-1}\), revenue is constantly 6, so enter 0. For \(q(p)=6p^{-1/2}\), revenue is \(6p^{1/2}\) with derivative \(3p^{-1/2}>0\), so enter 1.
+
+More generally, power demand gives \(R(p)=Ap^{1-k}\) and \(R'(p)=A(1-k)p^{-k}\). The sign is the sign of \(1-k\) throughout the positive price interval, so the derivative determines the direction of revenue change on that interval.
 
 ## Related concepts
 
-This lesson builds on Product rule and Marginal analysis and applies them to Elasticity of demand.
+This lesson uses the power rule, the product rule and marginal analysis.
