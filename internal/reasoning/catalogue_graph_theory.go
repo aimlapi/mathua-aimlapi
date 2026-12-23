@@ -16,7 +16,7 @@ var graphTheoryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a bijection φ from the vertices of G to the vertices of H to be a graph isomorphism.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Graph isomorphism",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var graphTheoryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a connected finite graph on n vertices to be a tree.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Subgraphs and induced subgraphs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var graphTheoryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: two graphs with the same degree sequence are isomorphic. Choose one pair that satisfies the degree-sequence hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Graph isomorphism",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var graphTheoryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every subgraph of a connected graph is connected. Choose one choice that satisfies the connected-graph hypothesis and breaks the subgraph conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Subgraphs and induced subgraphs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var graphTheoryCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that count vertices and edges after removing a leaf from a tree.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Subgraphs and induced subgraphs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var graphTheoryCatalogue = []Exercise{
 		Explanation: "Removing a leaf takes away one vertex and one edge. Connectivity and acyclicity are preserved, so the smaller graph is still a tree with one fewer vertex.",
 	},
 	{
-		ID:           "reason.proof.isomorphism_degree_invariance",
-		Title:        "Graph isomorphism preserves vertex degrees",
-		ConceptID:    "graph.isomorphism",
-		ConceptLabel: "Graph isomorphism",
-		Domain:       "graph_theory",
-		KPOrdinal:    3,
-		KPLabel:      "Invariants and non-invariants",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that show isomorphic graphs have the same degree sequence.",
+		ID:               "reason.proof.isomorphism_degree_invariance",
+		PairedExerciseID: "reason.formal.graph_degree_preserved",
+		Title:            "Graph isomorphism preserves vertex degrees",
+		ConceptID:        "graph.isomorphism",
+		ConceptLabel:     "Graph isomorphism",
+		Domain:           "graph_theory",
+		KPOrdinal:        3,
+		KPLabel:          "Invariants and non-invariants",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that show isomorphic graphs have the same degree sequence.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Graph isomorphism",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

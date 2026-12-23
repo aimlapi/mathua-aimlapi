@@ -16,7 +16,7 @@ var gameTheory = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a strategy profile to be a pure-strategy Nash equilibrium in a normal-form game.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Normal-form games and payoff matrices",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var gameTheory = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a strategy to be strictly dominant for a player in a normal-form game.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Strict dominance and dominant-strategy equilibria",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var gameTheory = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every pure-strategy Nash equilibrium is Pareto efficient. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Normal-form games and payoff matrices",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var gameTheory = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every best response to a mixed opponent strategy is a pure strategy. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Best-response correspondences",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var gameTheory = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that show a profile is a pure Nash equilibrium exactly when every player chooses a best response to the others.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Pure-strategy Nash equilibrium",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var gameTheory = []Exercise{
 		Explanation: "A unilateral deviation changes only one coordinate. If all chosen coordinates are best responses, no deviation helps; conversely any helpful deviation contradicts best-response membership.",
 	},
 	{
-		ID:           "reason.proof.mixed_payoff_weighted",
-		Title:        "Expected payoff is a weighted average",
-		ConceptID:    "games.nf.mixed_strategies",
-		ConceptLabel: "Mixed strategies and expected payoffs",
-		Domain:       "game_theory",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that show a mixed-strategy expected payoff equals a weighted average of pure-strategy payoffs.",
+		ID:               "reason.proof.mixed_payoff_weighted",
+		PairedExerciseID: "reason.formal.game_weighted_payoff",
+		Title:            "Expected payoff is a weighted average",
+		ConceptID:        "games.nf.mixed_strategies",
+		ConceptLabel:     "Mixed strategies and expected payoffs",
+		Domain:           "game_theory",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that show a mixed-strategy expected payoff equals a weighted average of pure-strategy payoffs.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Mixed strategies and expected payoffs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

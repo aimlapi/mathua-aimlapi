@@ -16,7 +16,7 @@ var numericalAnalysisCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the absolute error formula $|\\hat{x}-x|$ to measure the error of an approximation $\\hat{x}$ to an exact value $x$.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Absolute and relative error",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var numericalAnalysisCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the bisection method to locate a root of a continuous function $f$ on an interval $[a,b]$.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on The bisection method",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var numericalAnalysisCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the relative error $|\\hat{x}-x|/|x|$ is defined for every finite exact value $x$. Choose one example that has a finite exact value and makes the relative error undefined.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Absolute and relative error",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var numericalAnalysisCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: floating-point addition of three finite numbers is always associative. Choose one example with finite floating-point inputs that breaks associativity.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Floating-point roundoff and machine epsilon",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var numericalAnalysisCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove the absolute error $|\\hat{x}-x|$ is nonnegative.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Absolute and relative error",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var numericalAnalysisCatalogue = []Exercise{
 		Explanation: "The error magnitude is the absolute value of a real difference. Nonnegativity is immediate from the defining property of absolute value.",
 	},
 	{
-		ID:           "reason.proof.bisection_width_halves",
-		Title:        "Bisection halves the bracket width",
-		ConceptID:    "numa.roots.bisection",
-		ConceptLabel: "The bisection method",
-		Domain:       "numerical_analysis",
-		KPOrdinal:    2,
-		KPLabel:      "Worked: counting the steps",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that show each bisection step halves the bracket width.",
+		ID:               "reason.proof.bisection_width_halves",
+		PairedExerciseID: "reason.formal.numa_bisection_width",
+		Title:            "Bisection halves the bracket width",
+		ConceptID:        "numa.roots.bisection",
+		ConceptLabel:     "The bisection method",
+		Domain:           "numerical_analysis",
+		KPOrdinal:        2,
+		KPLabel:          "Worked: counting the steps",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that show each bisection step halves the bracket width.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on The bisection method",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

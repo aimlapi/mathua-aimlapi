@@ -17,7 +17,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Close the Lean 4 goal $(27 : Nat) + 48 = 75$.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Addition with carrying",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -48,7 +48,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove the cross-product check $(2 : Nat) * 12 = 8 * 3$.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Find equivalent fractions",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -79,7 +79,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Close the Lean 4 goal $(120 : Int) + 35 = 155$ for 1.20 + 0.35.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Add decimals",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -110,7 +110,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove the straight-line identity $A + B + (180 - A - B) = 180$ over the integers.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Triangle angle sum is 180 degrees",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -141,7 +141,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Close the Lean 4 goal $(90 : Int) * 2 = 180$ from the full-turn proportion.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Radians and degrees conversion",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -172,7 +172,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Close the Lean 4 goal $(x + h) - h + k = x + k$ over the integers.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Function transformations: shifts, reflections, stretches",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -203,7 +203,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove the Lean 4 goals $(2 : Int) + 4 + 6 = 12$ and $12 = 3 * 4$.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Calculate the mean",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -234,7 +234,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Close the Lean 4 goal $(n - 1) + 1 = n$ for an integer $n$ with $1 ≤ n$.",
 		Origin: Provenance{
-			SourceTitle: "Graph theory original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Subgraphs and induced subgraphs",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -265,7 +265,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Given two integer payoff entries 3 and 2, verify the best response is at least the deviation payoff.",
 		Origin: Provenance{
-			SourceTitle: "Game theory original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Pure-strategy Nash equilibrium",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -296,7 +296,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Given inflow plus supply equals outflow at an integer node balance, verify inflow minus outflow equals negative supply.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Minimum-cost network flow and total unimodularity",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -327,7 +327,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "If a perceptron increment delta equals learning rate times feature, verify adding the increment matches adding the scaled feature.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Perceptron",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -358,7 +358,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Verify that principal plus principal times rate equals principal times one plus rate over the integers.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Discrete and continuous compounding conventions",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -389,7 +389,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Given survival at a later time is at most survival at an earlier time, verify the drop is nonnegative.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Future lifetime random variable and survival probabilities",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -421,7 +421,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Verify that multiplying a sum by a scalar distributes in a one-dimensional convective derivative term.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Material derivative and convective acceleration",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -453,7 +453,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Verify the cancellation behind the integrating factor step when a derivative equation is substituted into a linear combination.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on First-order linear ODEs",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -485,7 +485,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Verify that one plus one equals two, the discrete growth factor for doubling.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Exponential population growth and doubling time",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -517,7 +517,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that the usual distance $|x-y|$ on $\\mathbb{R}$ is symmetric.",
 		Origin: Provenance{
-			SourceTitle: "Topology original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Metric spaces",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -549,7 +549,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that the absolute error $|x-\\hat{x}|$ between a real value and an approximation is nonnegative.",
 		Origin: Provenance{
-			SourceTitle: "Numerical analysis original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Absolute and relative error",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -581,7 +581,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that the shifted square $(x-3)^2$ is nonnegative for every real number $x$.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Strict convexity and uniqueness",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -613,7 +613,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that the sum of two nonnegative signal energies is nonnegative.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Continuous and discrete signals, energy and power",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -645,7 +645,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 the algebraic regrouping step $(a+b)+c=a+(b+c)$ used when splitting entropy terms.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Chain rules for entropy and information",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -677,7 +677,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that the sum of the real and imaginary coordinate parts of $(a+bi)(c+di)$ equals $ac+ad+bc-bd$.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Multiply complex numbers",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{
@@ -709,7 +709,7 @@ var formalRemainingCatalogue = []Exercise{
 		Kind:             KindFormalProof,
 		Prompt:           "Prove in Lean 4 that if two real mixed partial derivative values are equal then their difference is zero.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original Lean 4 verification exercise",
+			SourceTitle: "Mathua original Lean 4 verification on Partial derivatives",
 			Note:        "Original interactive Lean 4 formalization written for Mathua.",
 		},
 		Formal: &FormalSpec{

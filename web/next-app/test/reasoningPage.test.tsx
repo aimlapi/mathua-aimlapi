@@ -195,10 +195,10 @@ describe('the Reasoning Lab page', () => {
       exercises: [exercises[0]],
       domain_counts: domainCounts,
       is_sampler: true,
-      locked_total: 439,
+      locked_total: 462,
     })
     render(<ReasoningPage />)
-    expect(await screen.findByText(/439 more across 43 domains with Mathua Plus/)).toBeTruthy()
+    expect(await screen.findByText(/462 more across 43 domains with Mathua Plus/)).toBeTruthy()
   })
 
   it('ignores an older Live Infoview response after a newer request is aborted and superseded', async () => {

@@ -16,7 +16,7 @@ var differentialEquations = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to solve a first-order separable equation by separating variables.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Separable differential equations",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var differentialEquations = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the integrating factor method on a first-order linear equation.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on First-order linear ODEs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var differentialEquations = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every first-order ordinary differential equation has a solution defined for all real $x$. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Exact equations",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var differentialEquations = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every homogeneous second-order linear constant-coefficient equation has oscillatory solutions. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Homogeneous second-order ODEs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var differentialEquations = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that show multiplying a linear equation by an integrating factor turns the left side into an exact derivative.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on First-order linear ODEs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var differentialEquations = []Exercise{
 		Explanation: "The integrating factor is chosen exactly so its logarithmic derivative equals $P$. That product rule identity turns the left side into a single derivative.",
 	},
 	{
-		ID:           "reason.proof.characteristic_roots",
-		Title:        "Characteristic roots for homogeneous equations",
-		ConceptID:    "ode.second_order.homogeneous",
-		ConceptLabel: "Homogeneous second-order ODEs",
-		Domain:       "differential_equations",
-		KPOrdinal:    3,
-		KPLabel:      "Radical homogeneous case",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that solve a homogeneous constant-coefficient second-order equation from its characteristic equation.",
+		ID:               "reason.proof.characteristic_roots",
+		PairedExerciseID: "reason.formal.ode_characteristic_roots",
+		Title:            "Characteristic roots for homogeneous equations",
+		ConceptID:        "ode.second_order.homogeneous",
+		ConceptLabel:     "Homogeneous second-order ODEs",
+		Domain:           "differential_equations",
+		KPOrdinal:        3,
+		KPLabel:          "Radical homogeneous case",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that solve a homogeneous constant-coefficient second-order equation from its characteristic equation.",
 		Origin: Provenance{
-			SourceTitle: "Differential equations original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Homogeneous second-order ODEs",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

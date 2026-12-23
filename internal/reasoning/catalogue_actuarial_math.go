@@ -16,7 +16,7 @@ var actuarialMath = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a function $S(t)$ to be the survival function of a lifetime random variable.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Future lifetime random variable and survival probabilities",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var actuarialMath = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for curtate life expectancy to equal $\\sum_{k \\ge 1} P(T \\ge k)$ for a nonnegative integer-valued lifetime $T$.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Curtate future lifetime and life expectancy",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var actuarialMath = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: doubling the age always halves the survival probability for every lifetime distribution. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Future lifetime random variable and survival probabilities",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var actuarialMath = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the force of mortality is constant for every lifetime distribution. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Force of mortality and hazard integration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var actuarialMath = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that show survival probabilities decrease with time.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Future lifetime random variable and survival probabilities",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var actuarialMath = []Exercise{
 		Explanation: "Surviving longer is a subset of surviving the shorter time, so its probability cannot be larger. Rearranging gives nonnegative survival drop.",
 	},
 	{
-		ID:           "reason.proof.force_mortality_integral",
-		Title:        "Integrating force of mortality",
-		ConceptID:    "act.surv.force_mortality",
-		ConceptLabel: "Force of mortality and hazard integration",
-		Domain:       "actuarial_math",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that recover the survival drop from the force of mortality.",
+		ID:               "reason.proof.force_mortality_integral",
+		PairedExerciseID: "reason.formal.actuarial_survival_drop",
+		Title:            "Integrating force of mortality",
+		ConceptID:        "act.surv.force_mortality",
+		ConceptLabel:     "Force of mortality and hazard integration",
+		Domain:           "actuarial_math",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that recover the survival drop from the force of mortality.",
 		Origin: Provenance{
-			SourceTitle: "Actuarial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Force of mortality and hazard integration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

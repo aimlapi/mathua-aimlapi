@@ -16,7 +16,7 @@ var continuumFluidMechanics = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to treat a fluid as a continuum with smooth density and velocity fields.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Continuum hypothesis and Knudsen number",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var continuumFluidMechanics = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the material derivative of a smooth scalar field to equal $\\partial_t \\phi + v \\cdot \\nabla \\phi$.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Material derivative and convective acceleration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var continuumFluidMechanics = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: in steady flow the material acceleration of a fluid particle is always zero. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Material derivative and convective acceleration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var continuumFluidMechanics = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: an incompressible velocity field always has zero strain-rate tensor. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Deformation gradient and Jacobian volume change",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var continuumFluidMechanics = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that expand the material derivative of a scalar field into local and convective parts.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Material derivative and convective acceleration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var continuumFluidMechanics = []Exercise{
 		Explanation: "The chain rule along a particle path generates one time derivative and one spatial gradient contracted with velocity. Grouping those terms yields the material derivative.",
 	},
 	{
-		ID:           "reason.proof.strain_decomposition",
-		Title:        "Symmetric and antisymmetric strain splitting",
-		ConceptID:    "fluids.kin.strain_tensors",
-		ConceptLabel: "Finite and infinitesimal strain tensors",
-		Domain:       "continuum_fluid_mechanics",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that split a velocity gradient into strain rate and spin tensors.",
+		ID:               "reason.proof.strain_decomposition",
+		PairedExerciseID: "reason.formal.fluids_strain_split",
+		Title:            "Symmetric and antisymmetric strain splitting",
+		ConceptID:        "fluids.kin.strain_tensors",
+		ConceptLabel:     "Finite and infinitesimal strain tensors",
+		Domain:           "continuum_fluid_mechanics",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that split a velocity gradient into strain rate and spin tensors.",
 		Origin: Provenance{
-			SourceTitle: "Continuum mechanics and fluid dynamics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Finite and infinitesimal strain tensors",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

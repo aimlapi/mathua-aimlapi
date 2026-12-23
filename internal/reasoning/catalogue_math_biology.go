@@ -16,7 +16,7 @@ var mathBiology = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a population to follow the Malthusian model $N(t) = N_0 e^{rt}$.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Exponential population growth and doubling time",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var mathBiology = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for $K$ to be a carrying capacity of logistic growth.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Logistic growth and carrying capacity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var mathBiology = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: a logistic population with positive initial size always grows exponentially without bound. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Logistic growth and carrying capacity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var mathBiology = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the positive Ricker map always converges monotonically to a fixed point. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Discrete-time Ricker and Beverton-Holt models",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var mathBiology = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that derive the per-step doubling factor from a discrete growth rate $r=1$.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Exponential population growth and doubling time",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var mathBiology = []Exercise{
 		Explanation: "A per-capita growth increment of one turns the update factor into one plus one. Simplifying the factor gives a doubling each step.",
 	},
 	{
-		ID:           "reason.proof.logistic_fixed_point",
-		Title:        "Logistic equilibria and stability",
-		ConceptID:    "bio.pop.logistic",
-		ConceptLabel: "Logistic growth and carrying capacity",
-		Domain:       "math_biology",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that find the positive equilibrium of logistic growth.",
+		ID:               "reason.proof.logistic_fixed_point",
+		PairedExerciseID: "reason.formal.bio_logistic_equilibrium",
+		Title:            "Logistic equilibria and stability",
+		ConceptID:        "bio.pop.logistic",
+		ConceptLabel:     "Logistic growth and carrying capacity",
+		Domain:           "math_biology",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that find the positive equilibrium of logistic growth.",
 		Origin: Provenance{
-			SourceTitle: "Mathematical biology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Logistic growth and carrying capacity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

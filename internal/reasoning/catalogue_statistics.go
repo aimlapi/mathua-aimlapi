@@ -16,7 +16,7 @@ var statisticsCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the mean of data values x_1, ..., x_n to equal $(x_1 + ... + x_n)/n$.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Calculate the mean",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var statisticsCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the range of a finite data set to equal the maximum value minus the minimum value.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Find the range of a data set",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var statisticsCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the mean of a nonempty data set is always one of the data values. Choose one data set that satisfies the nonempty hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Calculate the mean",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var statisticsCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: adding a very large value to a nonempty data set always increases the median. Choose one data set that satisfies the valid-addition hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Find the median",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var statisticsCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that compute the mean of the data values 2, 4 and 6.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Calculate the mean",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var statisticsCatalogue = []Exercise{
 		Explanation: "The sum of the three values is 12 and dividing by the count 3 gives 4. This mean is one of the entries here.",
 	},
 	{
-		ID:           "reason.proof.median_of_five",
-		Title:        "Finding the median of five values",
-		ConceptID:    "stat.data.median",
-		ConceptLabel: "Find the median",
-		Domain:       "statistics",
-		KPOrdinal:    2,
-		KPLabel:      "A distance-based definition of the median",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that find the median of the five data values 7, 2, 9, 4 and 5.",
+		ID:               "reason.proof.median_of_five",
+		PairedExerciseID: "reason.formal.statistics_median_five",
+		Title:            "Finding the median of five values",
+		ConceptID:        "stat.data.median",
+		ConceptLabel:     "Find the median",
+		Domain:           "statistics",
+		KPOrdinal:        2,
+		KPLabel:          "A distance-based definition of the median",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that find the median of the five data values 7, 2, 9, 4 and 5.",
 		Origin: Provenance{
-			SourceTitle: "Statistics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Find the median",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

@@ -6035,6 +6035,259 @@
       "declarations": [
         "MathuaFormal.Reasoning.FormalMathlibDrills.calc3_mixed_partial_symmetric"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.arith_subtraction_borrow",
+      "concept_id": "arith.sub.double",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.arith_subtraction_borrow"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.frac_cross_multiply_compare",
+      "concept_id": "frac.ops.compare",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.frac_cross_multiply_compare"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.prealgebra_decimal_product",
+      "concept_id": "dec.ops.mult",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.prealgebra_decimal_product"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.geometry_vertical_angles",
+      "concept_id": "geo.basic.vertical",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.geometry_vertical_angles"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.trig_pythagorean_scaled",
+      "concept_id": "trig.ident.pythagorean",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.trig_pythagorean_scaled"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.precalc_polar_radius",
+      "concept_id": "precalc.polar.coordinates",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.precalc_polar_radius"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.statistics_median_five",
+      "concept_id": "stat.data.median",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.statistics_median_five"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.graph_degree_preserved",
+      "concept_id": "graph.isomorphism",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.graph_degree_preserved"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.game_weighted_payoff",
+      "concept_id": "games.nf.mixed_strategies",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.game_weighted_payoff"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.or_tree_edge_count",
+      "concept_id": "or.net.network_simplex",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.or_tree_edge_count"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.ml_linear_composition",
+      "concept_id": "ml.forward_pass",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.ml_linear_composition"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.finmath_present_value",
+      "concept_id": "finmath.fi.pv_cashflows",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.finmath_present_value"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.actuarial_survival_drop",
+      "concept_id": "act.surv.force_mortality",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.actuarial_survival_drop"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.fluids_strain_split",
+      "concept_id": "fluids.kin.strain_tensors",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.fluids_strain_split"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.ode_characteristic_roots",
+      "concept_id": "ode.second_order.homogeneous",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.ode_characteristic_roots"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.bio_logistic_equilibrium",
+      "concept_id": "bio.pop.logistic",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.bio_logistic_equilibrium"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.topo_union_open",
+      "concept_id": "topo.basics.open_closed",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.topo_union_open"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.numa_bisection_width",
+      "concept_id": "numa.roots.bisection",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.numa_bisection_width"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.optim_convex_midpoint",
+      "concept_id": "optim.convex_set",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.optim_convex_midpoint"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.sigctrl_delta_identity",
+      "concept_id": "sigctrl.lti.impulse_step",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.sigctrl_delta_identity"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.info_kl_nonnegative",
+      "concept_id": "info.meas.kl_gibbs",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.info_kl_nonnegative"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.complex_conjugate_sum",
+      "concept_id": "complex.ops.conjugate",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.complex_conjugate_sum"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.calc3_directional_derivative",
+      "concept_id": "calc.deriv.gradient",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.calc3_directional_derivative"
+      ]
     }
   ]
 }

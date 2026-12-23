@@ -16,7 +16,7 @@ var operationsResearch = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for an arc-flow assignment to be feasible in a capacitated network with supplies and demands.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Minimum-cost network flow and total unimodularity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var operationsResearch = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a transportation problem to admit a feasible shipping plan.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Transportation and assignment problems",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var operationsResearch = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: increasing an arc capacity can never lower the minimum-cost feasible flow. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Minimum-cost network flow and total unimodularity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var operationsResearch = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every activity in a project schedule has positive slack. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Critical path method and activity slack",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var operationsResearch = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that rearrange node flow conservation into balance between inflow and outflow.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Minimum-cost network flow and total unimodularity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var operationsResearch = []Exercise{
 		Explanation: "Flow conservation states that inflow plus supply equals outflow plus demand. Subtracting outflow isolates the net flow as negative supply when demand vanishes.",
 	},
 	{
-		ID:           "reason.proof.spanning_tree_basis",
-		Title:        "Spanning-tree basis of a network",
-		ConceptID:    "or.net.network_simplex",
-		ConceptLabel: "Spanning-tree bases and network simplex",
-		Domain:       "operations_research",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that show a basic feasible flow in the network simplex method is supported on a spanning tree.",
+		ID:               "reason.proof.spanning_tree_basis",
+		PairedExerciseID: "reason.formal.or_tree_edge_count",
+		Title:            "Spanning-tree basis of a network",
+		ConceptID:        "or.net.network_simplex",
+		ConceptLabel:     "Spanning-tree bases and network simplex",
+		Domain:           "operations_research",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that show a basic feasible flow in the network simplex method is supported on a spanning tree.",
 		Origin: Provenance{
-			SourceTitle: "Operations research original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Spanning-tree bases and network simplex",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

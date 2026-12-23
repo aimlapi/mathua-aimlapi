@@ -16,7 +16,7 @@ var informationTheoryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for Shannon entropy $H(X)=-\\sum_x p(x)\\log_2 p(x)$ to measure the uncertainty of a finite probability distribution.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Joint and conditional Shannon entropy",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var informationTheoryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for Gibbs' inequality $D_{KL}(p \\Vert q) \\ge 0$.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Kullback-Leibler divergence and Gibbs' inequality",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var informationTheoryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every pair of random variables has positive mutual information. Choose one pair that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Mutual information and symmetry",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var informationTheoryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the numerical value of entropy is the same whether logarithms use base two or base $e$. Choose one variable whose entropy differs in bits and nats.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Joint and conditional Shannon entropy",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var informationTheoryCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that expand joint entropy into marginal and conditional entropy.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Chain rules for entropy and information",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var informationTheoryCatalogue = []Exercise{
 		Explanation: "Factoring the joint probability separates the logarithm into two terms. Summing them produces the marginal entropy plus the conditional entropy.",
 	},
 	{
-		ID:           "reason.proof.kl_gibbs_inequality",
-		Title:        "Gibbs' inequality by concavity",
-		ConceptID:    "info.meas.kl_gibbs",
-		ConceptLabel: "Kullback-Leibler divergence and Gibbs' inequality",
-		Domain:       "information_theory",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that prove relative entropy is nonnegative using concavity of the logarithm.",
+		ID:               "reason.proof.kl_gibbs_inequality",
+		PairedExerciseID: "reason.formal.info_kl_nonnegative",
+		Title:            "Gibbs' inequality by concavity",
+		ConceptID:        "info.meas.kl_gibbs",
+		ConceptLabel:     "Kullback-Leibler divergence and Gibbs' inequality",
+		Domain:           "information_theory",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that prove relative entropy is nonnegative using concavity of the logarithm.",
 		Origin: Provenance{
-			SourceTitle: "Information theory original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Kullback-Leibler divergence and Gibbs' inequality",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

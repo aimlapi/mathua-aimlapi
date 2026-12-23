@@ -16,7 +16,7 @@ var precalculusCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the graph of y = f(x - h) + k to be the graph of y = f(x) translated by (h, k).",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Function transformations: shifts, reflections, stretches",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var precalculusCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a point (x, y) to have polar coordinates (r, θ) satisfying x = r cos θ and y = r sin θ.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Polar coordinates: conversion between polar and rectangular",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var precalculusCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: a nonzero horizontal shift of a function always changes its y-intercept. Choose one choice that satisfies the nonzero-shift hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Function transformations: shifts, reflections, stretches",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var precalculusCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every nonempty parametric curve (x(t), y(t)) can be written as the graph of a function y = f(x). Choose one choice that satisfies the curve hypothesis and breaks the graph conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Parametric equations: converting between parametric and rectangular",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var precalculusCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that show how g(x) = f(x - h) + k relocates a point of the graph.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Function transformations: shifts, reflections, stretches",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var precalculusCatalogue = []Exercise{
 		Explanation: "Evaluating the shifted function at x + h cancels the horizontal change. The output gains k, so the point (x, f(x)) moves to (x + h, f(x) + k).",
 	},
 	{
-		ID:           "reason.proof.polar_circle_identity",
-		Title:        "Deriving x^2 + y^2 = r^2 in polar coordinates",
-		ConceptID:    "precalc.polar.coordinates",
-		ConceptLabel: "Polar coordinates: conversion between polar and rectangular",
-		Domain:       "precalculus",
-		KPOrdinal:    3,
-		KPLabel:      "Non-uniqueness of polar representation",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that derive $x^2 + y^2 = r^2$ from $x = r cos θ$ and $y = r sin θ$.",
+		ID:               "reason.proof.polar_circle_identity",
+		PairedExerciseID: "reason.formal.precalc_polar_radius",
+		Title:            "Deriving x^2 + y^2 = r^2 in polar coordinates",
+		ConceptID:        "precalc.polar.coordinates",
+		ConceptLabel:     "Polar coordinates: conversion between polar and rectangular",
+		Domain:           "precalculus",
+		KPOrdinal:        3,
+		KPLabel:          "Non-uniqueness of polar representation",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that derive $x^2 + y^2 = r^2$ from $x = r cos θ$ and $y = r sin θ$.",
 		Origin: Provenance{
-			SourceTitle: "Precalculus original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Polar coordinates: conversion between polar and rectangular",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

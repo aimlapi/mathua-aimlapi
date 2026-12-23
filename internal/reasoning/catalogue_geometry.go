@@ -16,7 +16,7 @@ var geometryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for two angles to be complementary.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Complementary and supplementary angles",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var geometryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the three interior angles of a triangle to sum to 180 degrees.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Triangle angle sum is 180 degrees",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var geometryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every pair of vertical angles is supplementary and sums to 180 degrees. Choose one pair that satisfies the vertical-angle hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Vertical angles and parallel lines",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var geometryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every triangle with positive integer side lengths is acute. Choose one triple with largest side c that satisfies the triangle inequality and breaks the acute condition $a^2 + b^2 > c^2$.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Triangle angle sum is 180 degrees",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var geometryCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove the interior angles of a Euclidean triangle sum to 180 degrees.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Triangle angle sum is 180 degrees",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var geometryCatalogue = []Exercise{
 		Explanation: "The parallel line turns the three interior angles into three angles along one straight line. A straight angle measures 180 degrees, so the triangle angles sum to 180.",
 	},
 	{
-		ID:           "reason.proof.vertical_angles_equal",
-		Title:        "Vertical angles are equal",
-		ConceptID:    "geo.basic.vertical",
-		ConceptLabel: "Vertical angles and parallel lines",
-		Domain:       "geometry",
-		KPOrdinal:    1,
-		KPLabel:      "Vertical Angles",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that prove two vertical angles have equal measure.",
+		ID:               "reason.proof.vertical_angles_equal",
+		PairedExerciseID: "reason.formal.geometry_vertical_angles",
+		Title:            "Vertical angles are equal",
+		ConceptID:        "geo.basic.vertical",
+		ConceptLabel:     "Vertical angles and parallel lines",
+		Domain:           "geometry",
+		KPOrdinal:        1,
+		KPLabel:          "Vertical Angles",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that prove two vertical angles have equal measure.",
 		Origin: Provenance{
-			SourceTitle: "Geometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Vertical angles and parallel lines",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

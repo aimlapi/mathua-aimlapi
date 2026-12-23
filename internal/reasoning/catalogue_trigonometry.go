@@ -16,7 +16,7 @@ var trigonometryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to convert an angle in degrees to radians with $θ_{rad} = θ_{deg} * π / 180$.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Radians and degrees conversion",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var trigonometryCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for $sin^2 θ + cos^2 θ = 1$ to hold for an angle θ.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Pythagorean identity sin²θ + cos²θ = 1",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var trigonometryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: tan θ is defined for every real angle θ. Choose one choice that satisfies the angle hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Tangent definition and ratio identity",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var trigonometryCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: sin θ = 1 for every real angle θ. Choose one choice that satisfies the angle hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Sine and cosine definitions in right triangles",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var trigonometryCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that derive $θ_{rad} = θ_{deg} * π / 180$ and convert 90 degrees.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Radians and degrees conversion",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var trigonometryCatalogue = []Exercise{
 		Explanation: "The proportion equates fractions of a full turn in radians and degrees. Simplifying the scale factor turns 90 degrees into π/2 radians.",
 	},
 	{
-		ID:           "reason.proof.pythagorean_identity",
-		Title:        "Deriving the Pythagorean identity",
-		ConceptID:    "trig.ident.pythagorean",
-		ConceptLabel: "Pythagorean identity sin²θ + cos²θ = 1",
-		Domain:       "trigonometry",
-		KPOrdinal:    3,
-		KPLabel:      "Validity for arbitrary angles",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that derive $sin^2 θ + cos^2 θ = 1$ from the unit circle.",
+		ID:               "reason.proof.pythagorean_identity",
+		PairedExerciseID: "reason.formal.trig_pythagorean_scaled",
+		Title:            "Deriving the Pythagorean identity",
+		ConceptID:        "trig.ident.pythagorean",
+		ConceptLabel:     "Pythagorean identity sin²θ + cos²θ = 1",
+		Domain:           "trigonometry",
+		KPOrdinal:        3,
+		KPLabel:          "Validity for arbitrary angles",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that derive $sin^2 θ + cos^2 θ = 1$ from the unit circle.",
 		Origin: Provenance{
-			SourceTitle: "Trigonometry original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Pythagorean identity sin²θ + cos²θ = 1",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

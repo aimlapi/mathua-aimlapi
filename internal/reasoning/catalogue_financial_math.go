@@ -16,7 +16,7 @@ var financialMath = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the one-period compound balance to equal $P(1+r)$ from principal $P$ and rate $r$.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Discrete and continuous compounding conventions",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var financialMath = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the present value of a one-period future cash flow $F$ to equal $F/(1+r)$ at rate $r$.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Present value, annuities and net present value",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var financialMath = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: at a fixed positive rate, doubling the number of compounding periods always doubles the final balance. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Discrete and continuous compounding conventions",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var financialMath = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: a bond with longer Macaulay duration always has smaller price sensitivity to a yield change. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Macaulay and modified duration",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var financialMath = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that derive the one-period compound balance $A = P(1+r)$.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Discrete and continuous compounding conventions",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var financialMath = []Exercise{
 		Explanation: "Interest is principal times rate. Adding it to the principal and factoring gives the clean one-period growth factor.",
 	},
 	{
-		ID:           "reason.proof.present_value_discount",
-		Title:        "Discounting a one-period cash flow",
-		ConceptID:    "finmath.fi.pv_cashflows",
-		ConceptLabel: "Present value, annuities and net present value",
-		Domain:       "financial_math",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that derive the present value of a future cash flow by dividing by the growth factor.",
+		ID:               "reason.proof.present_value_discount",
+		PairedExerciseID: "reason.formal.finmath_present_value",
+		Title:            "Discounting a one-period cash flow",
+		ConceptID:        "finmath.fi.pv_cashflows",
+		ConceptLabel:     "Present value, annuities and net present value",
+		Domain:           "financial_math",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that derive the present value of a future cash flow by dividing by the growth factor.",
 		Origin: Provenance{
-			SourceTitle: "Financial mathematics original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Present value, annuities and net present value",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

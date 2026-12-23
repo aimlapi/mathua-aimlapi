@@ -27,7 +27,7 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 443 exercises across the forty-three corpus domains that carry
+The catalogue holds 466 exercises across the forty-three corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
@@ -54,32 +54,32 @@ fails when either label drifts.
 | Thermodynamics and statistical mechanics | 8 |
 | Waves, optics and quantum mechanics | 8 |
 | Mathematical physics | 9 |
-| Arithmetic | 7 |
-| Fractions | 7 |
-| Pre-algebra | 7 |
-| Geometry | 7 |
-| Trigonometry | 7 |
-| Precalculus | 7 |
-| Statistics | 7 |
-| Graph theory | 7 |
-| Game theory | 7 |
-| Operations research | 7 |
-| Machine learning | 7 |
-| Financial mathematics | 7 |
-| Actuarial mathematics | 7 |
-| Continuum mechanics and fluid dynamics | 7 |
-| Differential equations | 7 |
-| Mathematical biology | 7 |
-| Topology | 7 |
-| Numerical analysis | 7 |
-| Optimization | 7 |
-| Signal processing and control | 7 |
-| Information theory | 7 |
-| Complex numbers | 7 |
-| Calculus III | 7 |
+| Arithmetic | 8 |
+| Fractions | 8 |
+| Pre-algebra | 8 |
+| Geometry | 8 |
+| Trigonometry | 8 |
+| Precalculus | 8 |
+| Statistics | 8 |
+| Graph theory | 8 |
+| Game theory | 8 |
+| Operations research | 8 |
+| Machine learning | 8 |
+| Financial mathematics | 8 |
+| Actuarial mathematics | 8 |
+| Continuum mechanics and fluid dynamics | 8 |
+| Differential equations | 8 |
+| Mathematical biology | 8 |
+| Topology | 8 |
+| Numerical analysis | 8 |
+| Optimization | 8 |
+| Signal processing and control | 8 |
+| Information theory | 8 |
+| Complex numbers | 8 |
+| Calculus III | 8 |
 
 By kind, that is 114 assumption identification exercises, 114 counterexample
-selection exercises, 120 proof-order exercises and 95 Lean 4 formal-proof
+selection exercises, 120 proof-order exercises and 118 Lean 4 formal-proof
 exercises.
 
 Assumption identification asks the learner to select every condition the claim

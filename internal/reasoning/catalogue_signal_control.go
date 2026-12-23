@@ -16,7 +16,7 @@ var signalControlCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a discrete-time system $T$ to be linear and time-invariant.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Linearity, time invariance and memory",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var signalControlCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a discrete-time LTI system with impulse response $h[n]$ to be bounded-input bounded-output stable.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on BIBO stability and absolute summability",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var signalControlCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every causal LTI system is bounded-input bounded-output stable. Choose one causal system whose impulse response is not absolutely summable.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Causality and impulse-response support",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var signalControlCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every finite-power signal has finite energy. Choose one signal that has finite average power and infinite total energy.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Continuous and discrete signals, energy and power",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var signalControlCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove the sum of two nonnegative signal energies is nonnegative.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Continuous and discrete signals, energy and power",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var signalControlCatalogue = []Exercise{
 		Explanation: "The sum of two nonnegative numbers is nonnegative. Adding energy from one signal cannot cancel the energy of another signal.",
 	},
 	{
-		ID:           "reason.proof.convolution_delta_identity",
-		Title:        "Convolution with a unit impulse returns the signal",
-		ConceptID:    "sigctrl.lti.impulse_step",
-		ConceptLabel: "Unit impulse, unit step and sifting property",
-		Domain:       "signal_control",
-		KPOrdinal:    3,
-		KPLabel:      "Worked patterns",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that show discrete convolution of a signal $x$ with the unit impulse $\\delta$ equals $x$.",
+		ID:               "reason.proof.convolution_delta_identity",
+		PairedExerciseID: "reason.formal.sigctrl_delta_identity",
+		Title:            "Convolution with a unit impulse returns the signal",
+		ConceptID:        "sigctrl.lti.impulse_step",
+		ConceptLabel:     "Unit impulse, unit step and sifting property",
+		Domain:           "signal_control",
+		KPOrdinal:        3,
+		KPLabel:          "Worked patterns",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that show discrete convolution of a signal $x$ with the unit impulse $\\delta$ equals $x$.",
 		Origin: Provenance{
-			SourceTitle: "Signal processing and control original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Unit impulse, unit step and sifting property",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

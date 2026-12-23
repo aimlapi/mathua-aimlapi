@@ -16,7 +16,7 @@ var prealgebraCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to compare 0.7 and 0.65 by place value.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Compare decimal values",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var prealgebraCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to add 1.2 and 0.35 in columns.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Add decimals",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var prealgebraCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: if decimal B has more digits after the decimal point than decimal A, then B is larger than A. Choose one pair that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Compare decimal values",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var prealgebraCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: multiplying two positive decimals always gives a product larger than both factors. Choose one pair that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Multiply decimals",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var prealgebraCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that add 1.2 and 0.35 by place value.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Add decimals",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var prealgebraCatalogue = []Exercise{
 		Explanation: "Aligning decimal points puts hundredths over hundredths and tenths over tenths. Each column adds independently to produce 1.55.",
 	},
 	{
-		ID:           "reason.proof.multiplying_decimals",
-		Title:        "Multiplying 2.5 and 1.2",
-		ConceptID:    "dec.ops.mult",
-		ConceptLabel: "Multiply decimals",
-		Domain:       "prealgebra",
-		KPOrdinal:    2,
-		KPLabel:      "Multiply decimal numbers",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that compute 2.5 * 1.2 by counting decimal places.",
+		ID:               "reason.proof.multiplying_decimals",
+		PairedExerciseID: "reason.formal.prealgebra_decimal_product",
+		Title:            "Multiplying 2.5 and 1.2",
+		ConceptID:        "dec.ops.mult",
+		ConceptLabel:     "Multiply decimals",
+		Domain:           "prealgebra",
+		KPOrdinal:        2,
+		KPLabel:          "Multiply decimal numbers",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that compute 2.5 * 1.2 by counting decimal places.",
 		Origin: Provenance{
-			SourceTitle: "Pre-algebra original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Multiply decimals",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

@@ -16,7 +16,7 @@ var fractionsCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for two integer fractions $a/b$ and $c/d$ to be equivalent.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Find equivalent fractions",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var fractionsCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to compare $3/5$ and $2/3$ by cross multiplication.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Compare fractions: which is larger",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var fractionsCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every expression a/b formed from whole numbers a and b is a valid fraction. Choose one pair that satisfies the whole-number hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on What is a fraction",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var fractionsCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: for positive denominators, a/b + c/b equals (a + c)/(2b). Choose one triple that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Numerator and denominator",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var fractionsCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that show $2/3 = 8/12$ by scaling both parts.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Find equivalent fractions",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var fractionsCatalogue = []Exercise{
 		Explanation: "Multiplying numerator and denominator by the same nonzero integer multiplies the fraction by 1, so the value stays unchanged.",
 	},
 	{
-		ID:           "reason.proof.comparing_fractions",
-		Title:        "Comparing 3/5 and 2/3",
-		ConceptID:    "frac.ops.compare",
-		ConceptLabel: "Compare fractions: which is larger",
-		Domain:       "fractions",
-		KPOrdinal:    3,
-		KPLabel:      "Order fractions",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that compare $3/5$ and $2/3$ by cross multiplication.",
+		ID:               "reason.proof.comparing_fractions",
+		PairedExerciseID: "reason.formal.frac_cross_multiply_compare",
+		Title:            "Comparing 3/5 and 2/3",
+		ConceptID:        "frac.ops.compare",
+		ConceptLabel:     "Compare fractions: which is larger",
+		Domain:           "fractions",
+		KPOrdinal:        3,
+		KPLabel:          "Order fractions",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that compare $3/5$ and $2/3$ by cross multiplication.",
 		Origin: Provenance{
-			SourceTitle: "Fractions original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Compare fractions: which is larger",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

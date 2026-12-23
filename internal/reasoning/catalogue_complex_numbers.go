@@ -16,7 +16,7 @@ var complexNumbersCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for two complex numbers $a+bi$ and $c+di$ to be equal.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Imaginary unit i and complex numbers",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var complexNumbersCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the quotient $w/z$ of two complex numbers to be defined by multiplying numerator and denominator by $\\bar{z}$.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Divide complex numbers",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var complexNumbersCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: the square of every complex number is a nonnegative real number. Choose one complex number whose square is negative.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Multiply complex numbers",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var complexNumbersCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every complex number equals its own conjugate. Choose one complex number that is not fixed by conjugation.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Complex conjugate",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var complexNumbersCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that multiply $(a+bi)(c+di)$ in Cartesian coordinates.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Multiply complex numbers",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var complexNumbersCatalogue = []Exercise{
 		Explanation: "Distributing the factors produces four terms. Replacing $i^2$ by minus one pairs the real terms, and the remaining terms with one factor of $i$ form the imaginary part.",
 	},
 	{
-		ID:           "reason.proof.conjugate_of_sum",
-		Title:        "The conjugate of a sum is the sum of conjugates",
-		ConceptID:    "complex.ops.conjugate",
-		ConceptLabel: "Complex conjugate",
-		Domain:       "complex_numbers",
-		KPOrdinal:    3,
-		KPLabel:      "Product of complex numbers",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that prove $\\overline{z_1+z_2}=\\bar{z_1}+\\bar{z_2}$.",
+		ID:               "reason.proof.conjugate_of_sum",
+		PairedExerciseID: "reason.formal.complex_conjugate_sum",
+		Title:            "The conjugate of a sum is the sum of conjugates",
+		ConceptID:        "complex.ops.conjugate",
+		ConceptLabel:     "Complex conjugate",
+		Domain:           "complex_numbers",
+		KPOrdinal:        3,
+		KPLabel:          "Product of complex numbers",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that prove $\\overline{z_1+z_2}=\\bar{z_1}+\\bar{z_2}$.",
 		Origin: Provenance{
-			SourceTitle: "Complex numbers original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Complex conjugate",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

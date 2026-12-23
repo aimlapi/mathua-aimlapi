@@ -16,7 +16,7 @@ var arithmeticCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to add 27 and 48 correctly by column addition.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Addition with carrying",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var arithmeticCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to compute 81 - 52 by column subtraction with borrowing.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Two-digit subtraction",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var arithmeticCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: adding two whole numbers always gives a sum larger than each addend. Choose one pair that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Two-digit addition",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var arithmeticCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: subtracting a smaller whole number from a larger one always gives a result larger than the number subtracted. Choose one pair that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Single-digit subtraction",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var arithmeticCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that add 27 and 48 by place value with carrying.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Addition with carrying",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var arithmeticCatalogue = []Exercise{
 		Explanation: "The ones sum produces one ten and five ones. Adding that ten to the tens column gives seven tens, so the sum is 75.",
 	},
 	{
-		ID:           "reason.proof.column_subtraction",
-		Title:        "Column subtraction of 52 from 81",
-		ConceptID:    "arith.sub.double",
-		ConceptLabel: "Two-digit subtraction",
-		Domain:       "arithmetic",
-		KPOrdinal:    3,
-		KPLabel:      "Subtract whole numbers",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that compute 81 - 52 by place value with borrowing.",
+		ID:               "reason.proof.column_subtraction",
+		PairedExerciseID: "reason.formal.arith_subtraction_borrow",
+		Title:            "Column subtraction of 52 from 81",
+		ConceptID:        "arith.sub.double",
+		ConceptLabel:     "Two-digit subtraction",
+		Domain:           "arithmetic",
+		KPOrdinal:        3,
+		KPLabel:          "Subtract whole numbers",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that compute 81 - 52 by place value with borrowing.",
 		Origin: Provenance{
-			SourceTitle: "Arithmetic original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Two-digit subtraction",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

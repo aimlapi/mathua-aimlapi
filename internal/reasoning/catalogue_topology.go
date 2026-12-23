@@ -16,7 +16,7 @@ var topologyCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a function $d : X \\times X \\to \\mathbb{R}$ to be a metric on a nonempty set $X$.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Metric spaces",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var topologyCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a map $f : X \\to Y$ between metric spaces to be continuous in terms of open sets.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Continuity in topological spaces",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var topologyCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: a symmetric nonnegative function $d$ with $d(x,x)=0$ for every $x$ automatically satisfies the triangle inequality. Choose one example that satisfies the stated symmetry and diagonal conditions and breaks the triangle inequality.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Metric spaces",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var topologyCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every connected subset of $\\mathbb{R}$ is compact. Choose one example that satisfies connectedness and breaks compactness.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Connected spaces",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var topologyCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove the usual distance $d(x,y)=|x-y|$ on $\\mathbb{R}$ is symmetric.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Metric spaces",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var topologyCatalogue = []Exercise{
 		Explanation: "Negating the difference of two real numbers reverses its sign. The absolute value is unchanged by that sign reversal, which proves symmetry of the distance.",
 	},
 	{
-		ID:           "reason.proof.union_open",
-		Title:        "The union of two open sets is open",
-		ConceptID:    "topo.basics.open_closed",
-		ConceptLabel: "Open and closed sets",
-		Domain:       "topology",
-		KPOrdinal:    3,
-		KPLabel:      "Properties",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that prove the union of two open subsets of a metric space is open.",
+		ID:               "reason.proof.union_open",
+		PairedExerciseID: "reason.formal.topo_union_open",
+		Title:            "The union of two open sets is open",
+		ConceptID:        "topo.basics.open_closed",
+		ConceptLabel:     "Open and closed sets",
+		Domain:           "topology",
+		KPOrdinal:        3,
+		KPLabel:          "Properties",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that prove the union of two open subsets of a metric space is open.",
 		Origin: Provenance{
-			SourceTitle: "Topology original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Open and closed sets",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

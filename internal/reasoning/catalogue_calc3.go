@@ -16,7 +16,7 @@ var calculus3Catalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for the partial derivative $\\partial f/\\partial x$ of $f(x,y)$ at $(a,b)$ to exist.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Partial derivatives",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var calculus3Catalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for Euler's number to be the limit of $(1+1/n)^n$ as $n \\to \\infty$.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Euler's number as a limit of a sequence",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var calculus3Catalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: if a function of two variables is continuous at a point then its partial derivatives exist there. Choose one example that is continuous and has a failing partial derivative.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Partial derivatives",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var calculus3Catalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: if both partial derivatives of a function exist at a point then the function is continuous there. Choose one example with existing partial derivatives that is discontinuous.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Partial derivatives",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var calculus3Catalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove the difference of equal mixed partial derivatives is zero.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Partial derivatives",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var calculus3Catalogue = []Exercise{
 		Explanation: "Symmetry of mixed partials identifies the two quantities. Subtracting equal real numbers yields zero, which is the algebraic step verified in the paired Lean drill.",
 	},
 	{
-		ID:           "reason.proof.directional_derivative_compute",
-		Title:        "Directional derivative of a quadratic",
-		ConceptID:    "calc.deriv.gradient",
-		ConceptLabel: "Gradient of a multivariable function",
-		Domain:       "calc3",
-		KPOrdinal:    3,
-		KPLabel:      "Worked gradient examples",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that compute the directional derivative of $f(x,y)=x^2+y^2$ at $(1,2)$ in the unit direction $u=(3/5,4/5)$.",
+		ID:               "reason.proof.directional_derivative_compute",
+		PairedExerciseID: "reason.formal.calc3_directional_derivative",
+		Title:            "Directional derivative of a quadratic",
+		ConceptID:        "calc.deriv.gradient",
+		ConceptLabel:     "Gradient of a multivariable function",
+		Domain:           "calc3",
+		KPOrdinal:        3,
+		KPLabel:          "Worked gradient examples",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that compute the directional derivative of $f(x,y)=x^2+y^2$ at $(1,2)$ in the unit direction $u=(3/5,4/5)$.",
 		Origin: Provenance{
-			SourceTitle: "Calculus III original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Gradient of a multivariable function",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

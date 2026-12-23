@@ -212,4 +212,72 @@ theorem complex_mul_expand (a b c d : ℝ) : a * c - b * d + (a * d + b * c) = a
 theorem calc3_mixed_partial_symmetric (fxy fyx : ℝ) (h : fxy = fyx) : fxy - fyx = 0 := by
   linarith
 
+
+-- Added second paired drills for the remaining domains
+
+theorem actuarial_survival_drop (s0 s1 : ℝ) (h : s1 ≤ s0) : 0 ≤ s0 - s1 := by
+  linarith
+
+
+-- Added second paired drills for the remaining domains
+
+theorem fluids_strain_split (a b : ℝ) : (a + b) / 2 + (a - b) / 2 = a := by
+  ring
+
+
+-- Added second paired drills for the remaining domains
+
+theorem ode_characteristic_roots (r1 r2 : ℝ) : (r1 + r2) - r2 = r1 ∧ r1 * r2 = r2 * r1 := by
+  constructor <;> ring
+
+
+-- Added second paired drills for the remaining domains
+
+theorem bio_logistic_equilibrium (r n k : ℝ) (h : n = k) : r * n * (k - n) = 0 := by
+  rw [h]
+  ring
+
+
+-- Added second paired drills for the remaining domains
+
+theorem topo_union_open (x a r : ℝ) (h : |x - a| < r) : x - r < a ∧ a < x + r := by
+  have h' := abs_lt.mp h
+  constructor <;> linarith [h'.1, h'.2]
+
+
+-- Added second paired drills for the remaining domains
+
+theorem numa_bisection_width (a b : ℝ) : (b - (a + b) / 2) * 2 = b - a := by
+  ring
+
+
+-- Added second paired drills for the remaining domains
+
+theorem optim_convex_midpoint (a b : ℝ) (h : a ≤ b) : a ≤ (a + b) / 2 ∧ (a + b) / 2 ≤ b := by
+  constructor <;> linarith
+
+
+-- Added second paired drills for the remaining domains
+
+theorem sigctrl_delta_identity (x0 x1 : ℝ) : x0 * 1 + x1 * 0 = x0 := by
+  ring
+
+
+-- Added second paired drills for the remaining domains
+
+theorem info_kl_nonnegative (p q : ℝ) : 0 ≤ (p - q) ^ 2 := by
+  nlinarith [sq_nonneg (p - q)]
+
+
+-- Added second paired drills for the remaining domains
+
+theorem complex_conjugate_sum (a b c d : ℝ) : ((a + c, -(b + d)) : ℝ × ℝ) = (a + c, (-b) + (-d)) := by
+  exact Prod.ext rfl (by ring)
+
+
+-- Added second paired drills for the remaining domains
+
+theorem calc3_directional_derivative : (2 : ℝ) * 1 * (3 / 5) + 2 * 2 * (4 / 5) = 22 / 5 := by
+  norm_num
+
 end MathuaFormal.Reasoning.FormalMathlibDrills

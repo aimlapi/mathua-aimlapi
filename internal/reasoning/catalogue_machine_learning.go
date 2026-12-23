@@ -16,7 +16,7 @@ var machineLearning = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a perceptron to assign a point the positive class label during a forward pass.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Perceptron",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var machineLearning = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed to compute one gradient-descent update for mean squared error.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Mean squared error loss",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var machineLearning = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: gradient descent with a fixed positive learning rate converges to a global minimum on every smooth objective. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Gradient descent",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var machineLearning = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: a single-layer perceptron can represent every Boolean function. Choose one example that satisfies the hypothesis and breaks the conclusion.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Perceptron",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var machineLearning = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that update a perceptron weight after a misclassified example.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Perceptron",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var machineLearning = []Exercise{
 		Explanation: "The perceptron update adds the scaled error times the feature to each weight. A zero error leaves the weight unchanged, and the sign of the error moves the decision boundary toward the correct side.",
 	},
 	{
-		ID:           "reason.proof.forward_layer_composition",
-		Title:        "Composing linear layers in a forward pass",
-		ConceptID:    "ml.forward_pass",
-		ConceptLabel: "Forward pass",
-		Domain:       "machine_learning",
-		KPOrdinal:    3,
-		KPLabel:      "Before backpropagation",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that compute a two-layer linear forward pass.",
+		ID:               "reason.proof.forward_layer_composition",
+		PairedExerciseID: "reason.formal.ml_linear_composition",
+		Title:            "Composing linear layers in a forward pass",
+		ConceptID:        "ml.forward_pass",
+		ConceptLabel:     "Forward pass",
+		Domain:           "machine_learning",
+		KPOrdinal:        3,
+		KPLabel:          "Before backpropagation",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that compute a two-layer linear forward pass.",
 		Origin: Provenance{
-			SourceTitle: "Machine learning original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Forward pass",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{

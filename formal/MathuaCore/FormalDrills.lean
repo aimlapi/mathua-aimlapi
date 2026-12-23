@@ -349,4 +349,76 @@ theorem ml_perceptron_update (w x eta delta : Int) (h : delta = eta * x) : w + d
 theorem finmath_compound_identity (P r : Int) : P + P * r = P * (1 + r) := by
   grind
 
+
+-- Added second paired drills for the remaining domains
+
+theorem arith_subtraction_borrow : (81 : Nat) - 52 = 29 := by
+  decide
+
+
+-- Added second paired drills for the remaining domains
+
+theorem frac_cross_multiply_compare : (3 : Int) * 3 < 2 * 5 := by
+  decide
+
+
+-- Added second paired drills for the remaining domains
+
+theorem prealgebra_decimal_product : (25 : Int) * 12 = 300 := by
+  decide
+
+
+-- Added second paired drills for the remaining domains
+
+theorem geometry_vertical_angles (x y z : Int) (hx : x + z = 180) (hy : y + z = 180) : x = y := by
+  omega
+
+
+-- Added second paired drills for the remaining domains
+
+theorem trig_pythagorean_scaled : (3 : Int) ^ 2 + (4 : Int) ^ 2 = (5 : Int) ^ 2 := by
+  decide
+
+
+-- Added second paired drills for the remaining domains
+
+theorem precalc_polar_radius (r c s : Int) (h : c ^ 2 + s ^ 2 = 1) : (r * c) ^ 2 + (r * s) ^ 2 = r ^ 2 := by
+  grind
+
+
+-- Added second paired drills for the remaining domains
+
+theorem statistics_median_five : (2 + 4 + 5 + 7 + 9 : Nat) / 5 = 5 ∧ (4 : Nat) ≤ 5 ∧ 5 ≤ 7 := by
+  decide
+
+
+-- Added second paired drills for the remaining domains
+
+theorem graph_degree_preserved (a b c : Nat) : a + b + c = c + b + a := by
+  omega
+
+
+-- Added second paired drills for the remaining domains
+
+theorem game_weighted_payoff (p r s : Int) : p * r + (100 - p) * s = 100 * s + p * (r - s) := by
+  grind
+
+
+-- Added second paired drills for the remaining domains
+
+theorem or_tree_edge_count (n : Nat) (hn : 1 ≤ n) : (n - 1) + 1 = n := by
+  omega
+
+
+-- Added second paired drills for the remaining domains
+
+theorem ml_linear_composition (w1 w2 x b1 b2 : Int) : w2 * (w1 * x + b1) + b2 = (w2 * w1) * x + (w2 * b1 + b2) := by
+  grind
+
+
+-- Added second paired drills for the remaining domains
+
+theorem finmath_present_value : (100 * 11) / 10 = 110 := by
+  decide
+
 end MathuaCore.FormalDrills

@@ -56,6 +56,7 @@ var catalogue = assemble(
 	formalPureMathCatalogue,
 	formalPhysicsCatalogue,
 	formalRemainingCatalogue,
+	formalRemainingExtraCatalogue,
 )
 
 func assemble(groups ...[]Exercise) []Exercise {

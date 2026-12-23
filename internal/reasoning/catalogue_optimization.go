@@ -16,7 +16,7 @@ var optimizationCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a point $x^*$ to be a global minimizer of a function $f$ on a feasible set $C$.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Local and global minima",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -46,7 +46,7 @@ var optimizationCatalogue = []Exercise{
 		Kind:         KindAssumption,
 		Prompt:       "Select every condition needed for a subset $C$ of a real vector space to be convex.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Convex sets",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -76,7 +76,7 @@ var optimizationCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every local minimum of a real function is a global minimum. Choose one example that has a local minimum that is not global.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Local and global minima",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -105,7 +105,7 @@ var optimizationCatalogue = []Exercise{
 		Kind:         KindCounterexample,
 		Prompt:       "A claim: every convex function on $\\mathbb{R}$ is strictly convex. Choose one function that is convex but not strictly convex.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Strict convexity and uniqueness",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Options: []Option{
@@ -135,7 +135,7 @@ var optimizationCatalogue = []Exercise{
 		Kind:             KindProofOrder,
 		Prompt:           "Order the steps that prove $x=3$ minimizes $(x-3)^2$ over the real numbers.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Strict convexity and uniqueness",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
@@ -152,17 +152,18 @@ var optimizationCatalogue = []Exercise{
 		Explanation: "A real square is never negative and vanishes precisely at its zero input. Evaluating at three attains the lower bound zero, which proves global minimality.",
 	},
 	{
-		ID:           "reason.proof.convex_midpoint",
-		Title:        "Midpoints of a convex set stay inside it",
-		ConceptID:    "optim.convex_set",
-		ConceptLabel: "Convex sets",
-		Domain:       "optimization",
-		KPOrdinal:    3,
-		KPLabel:      "Read convexity from a description",
-		Kind:         KindProofOrder,
-		Prompt:       "Order the steps that prove the midpoint of two points in a convex set lies in that set.",
+		ID:               "reason.proof.convex_midpoint",
+		PairedExerciseID: "reason.formal.optim_convex_midpoint",
+		Title:            "Midpoints of a convex set stay inside it",
+		ConceptID:        "optim.convex_set",
+		ConceptLabel:     "Convex sets",
+		Domain:           "optimization",
+		KPOrdinal:        3,
+		KPLabel:          "Read convexity from a description",
+		Kind:             KindProofOrder,
+		Prompt:           "Order the steps that prove the midpoint of two points in a convex set lies in that set.",
 		Origin: Provenance{
-			SourceTitle: "Optimization original reasoning exercise",
+			SourceTitle: "Mathua original reasoning exercise on Convex sets",
 			Note:        "Original statement, options and explanation written for Mathua.",
 		},
 		Steps: []Step{
