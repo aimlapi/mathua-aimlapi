@@ -10,6 +10,9 @@ import Mathlib.Data.Real.Basic
 import Mathlib.Tactic.Ring
 import Mathlib.Tactic.Linarith
 
+import Mathlib.Data.Int.ModEq
+import Mathlib.Data.Nat.Prime.Basic
+import Mathlib.Algebra.Group.Basic
 namespace MathuaFormal.Reasoning.FormalMathlibDrills
 
 theorem binomial_square_int (a b : Int) :
@@ -40,5 +43,44 @@ theorem squeeze_eps_bound (a x b L ε : ℝ) (hax : a ≤ x) (hxb : x ≤ b)
   constructor
   · linarith
   · linarith
+
+theorem linear_growth_bound (m b x y : ℝ) (hxy : x ≤ y) (hm : 0 ≤ m) : m * x + b ≤ m * y + b := by
+  nlinarith
+
+theorem sq_le_one_of_abs_le_one (x : ℝ) (h : |x| ≤ 1) : x ^ 2 ≤ 1 := by
+  have := mul_self_le_mul_self (abs_nonneg x) h
+  simpa [pow_two, sq_abs] using this
+
+theorem trace_det_2x2 (a b c d : ℝ) : (a + d) ^ 2 - 4 * (a * d - b * c) = (a - d) ^ 2 + 4 * b * c := by
+  ring
+
+theorem orthogonal_norm_add (a b c d : ℝ) (h : a * c + b * d = 0) : (a + c) ^ 2 + (b + d) ^ 2 = a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2 := by
+  nlinarith
+
+theorem abs_bounds (a : ℝ) : -|a| ≤ a ∧ a ≤ |a| := by
+  exact abs_le.mp (le_refl |a|)
+
+theorem real_triangle_abs (x y : ℝ) : |x + y| ≤ |x| + |y| := by
+  exact abs_add_le x y
+
+theorem int_no_zero_divisors (a b : Int) (h : a * b = 0) : a = 0 ∨ b = 0 := by
+  exact Int.mul_eq_zero.mp h
+
+theorem group_mul_left_cancel {G : Type*} [Group G] (a b c : G) (h : a * b = a * c) : b = c := by
+  exact mul_left_cancel h
+
+theorem diff_squares_factor (a b : Int) : (a - b) * (a + b) = a ^ 2 - b ^ 2 := by
+  ring
+
+theorem twin_primes_11_13 : Nat.Prime 11 ∧ Nat.Prime 13 := by
+  decide
+
+theorem mod_add_congruence (a b c d n : Int) (h1 : a % n = b % n) (h2 : c % n = d % n) : (a + c) % n = (b + d) % n := by
+  rw [Int.add_emod, h1, h2, ← Int.add_emod]
+
+theorem int_dvd_add (a b c : Int) (h1 : a ∣ b) (h2 : a ∣ c) : a ∣ b + c := by
+  rcases h1 with ⟨x, rfl⟩
+  rcases h2 with ⟨y, rfl⟩
+  exact ⟨x + y, by ring⟩
 
 end MathuaFormal.Reasoning.FormalMathlibDrills

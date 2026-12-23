@@ -384,4 +384,412 @@ var formalTracksCatalogue = []Exercise{
 		},
 		Explanation: "Order transitivity chains `L - ε < a ≤ x` and `x ≤ b < L + ε`, which is the exact algebraic core that forces a squeezed sequence into every `ε`-neighborhood of `L`.",
 	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 37)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_nt_dvd_add",
+		Title:        "Divisibility is closed under addition",
+		ConceptID:    "nt.basics.divisibility",
+		ConceptLabel: "Divisibility rules",
+		Domain:       "number_theory",
+		KPOrdinal:    1,
+		KPLabel:      "Definition",
+		Kind:         KindFormalProof,
+		Prompt:       "Given integer divisibility hypotheses $a \\mid b$ and $a \\mid c$, prove that $a \\mid (b + c)$ by unpacking both witnesses and using commutativity of addition.",
+		Origin: Provenance{
+			SourceTitle: "Elementary number theory, divisibility closure",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Tactic.Ring"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     37,
+			Header:         "theorem int_dvd_add (a b c : Int) (h1 : a ∣ b) (h2 : a ∣ c) : a ∣ b + c := by",
+			TheoremName:    "int_dvd_add",
+			GoalType:       "∀ (a b c : Int), a ∣ b → a ∣ c → a ∣ b + c",
+			StarterBody:    "-- Unpack both divisibility hypotheses with rcases, then prove the sum witness\n",
+			AllowedTactics: []string{"rcases", "exact", "ring"},
+			TacticHints: []string{
+				"Unpack `h1` and `h2` into witnesses `x` and `y`, then supply the witness `x + y` and verify the arithmetic with `ring`.",
+			},
+			ReferenceProof: "rcases h1 with ⟨x, rfl⟩\nrcases h2 with ⟨y, rfl⟩\nexact ⟨x + y, by ring⟩",
+		},
+		Explanation: "If $b = a x$ and $c = a y$, then $b + c = a(x + y)$, so the sum of two multiples of $a$ is again a multiple of $a$.",
+	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 38)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_mod_add_congruence",
+		Title:        "Congruence respects addition",
+		ConceptID:    "nt.basics.modular",
+		ConceptLabel: "Modular arithmetic",
+		Domain:       "number_theory",
+		KPOrdinal:    3,
+		KPLabel:      "Congruence modulo n",
+		Kind:         KindFormalProof,
+		Prompt:       "If $a \\equiv b \\pmod n$ and $c \\equiv d \\pmod n$, prove $(a + c) \\equiv (b + d) \\pmod n$ using the modular reduction identities.",
+		Origin: Provenance{
+			SourceTitle: "Modular arithmetic, congruence compatibility with addition",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Int.ModEq"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     38,
+			Header:         "theorem mod_add_congruence (a b c d n : Int) (h1 : a % n = b % n) (h2 : c % n = d % n) : (a + c) % n = (b + d) % n := by",
+			TheoremName:    "mod_add_congruence",
+			GoalType:       "∀ (a b c d n : Int), a % n = b % n → c % n = d % n → (a + c) % n = (b + d) % n",
+			StarterBody:    "-- Rewrite both remainders using Int.add_emod and the two hypotheses\n",
+			AllowedTactics: []string{"rw"},
+			TacticHints: []string{
+				"Reduce `(a + c) % n` to `(a % n + c % n) % n`, rewrite with `h1` and `h2`, then fold the addition back.",
+			},
+			ReferenceProof: "rw [Int.add_emod, h1, h2, ← Int.add_emod]",
+		},
+		Explanation: "The remainder of a sum modulo $n$ depends only on the remainders of the summands, so replacing each term by a congruent residue preserves the congruence class.",
+	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 39)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_twin_primes_11_13",
+		Title:        "A twin-prime pair is prime",
+		ConceptID:    "nt.adv.twin_primes",
+		ConceptLabel: "Twin primes",
+		Domain:       "number_theory",
+		KPOrdinal:    3,
+		KPLabel:      "Testing a candidate",
+		Kind:         KindFormalProof,
+		Prompt:       "Verify the twin-prime candidate pair $11$ and $13$ by proving $\\mathrm{Prime}(11) \\land \\mathrm{Prime}(13)$ with Lean 4.",
+		Origin: Provenance{
+			SourceTitle: "Number theory, testing twin-prime candidates",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Nat.Prime.Basic"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     39,
+			Header:         "theorem twin_primes_11_13 : Nat.Prime 11 ∧ Nat.Prime 13 := by",
+			TheoremName:    "twin_primes_11_13",
+			GoalType:       "Nat.Prime 11 ∧ Nat.Prime 13",
+			StarterBody:    "-- Both primes are small concrete numerals; let Lean decide the decidable proposition\n",
+			AllowedTactics: []string{"decide"},
+			TacticHints: []string{
+				"The primality predicates on the numerals 11 and 13 are decidable, so `decide` closes the conjunction directly.",
+			},
+			ReferenceProof: "decide",
+		},
+		Explanation: "Both 11 and 13 have no nontrivial divisors, and Lean kernel-checks the decidable primality propositions for those concrete numerals.",
+	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 40)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_diff_squares_factor",
+		Title:        "Factoring a difference of squares",
+		ConceptID:    "alg.factor.diff_squares",
+		ConceptLabel: "Factor difference of two squares",
+		Domain:       "algebra",
+		KPOrdinal:    1,
+		KPLabel:      "Difference of squares",
+		Kind:         KindFormalProof,
+		Prompt:       "Verify the difference-of-squares identity $(a - b)(a + b) = a^2 - b^2$ over the integers using Mathlib `ring`.",
+		Origin: Provenance{
+			SourceTitle: "Algebra, difference of squares factorization",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Tactic.Ring"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     40,
+			Header:         "theorem diff_squares_factor (a b : Int) : (a - b) * (a + b) = a ^ 2 - b ^ 2 := by",
+			TheoremName:    "diff_squares_factor",
+			GoalType:       "∀ (a b : Int), (a - b) * (a + b) = a ^ 2 - b ^ 2",
+			StarterBody:    "-- Expand the product with `ring`\n",
+			AllowedTactics: []string{"ring"},
+			TacticHints: []string{
+				"Both sides are polynomial expressions in the commutative ring `ℤ`; `ring` closes the identity.",
+			},
+			ReferenceProof: "ring",
+		},
+		Explanation: "Expanding $(a - b)(a + b)$ gives $a^2 + ab - ba - b^2$, and the cross terms cancel to leave $a^2 - b^2$.",
+	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 41)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_group_left_cancel",
+		Title:        "Left cancellation in a group",
+		ConceptID:    "abstract.group.def",
+		ConceptLabel: "Definition of a group",
+		Domain:       "abstract_algebra",
+		KPOrdinal:    1,
+		KPLabel:      "Definition",
+		Kind:         KindFormalProof,
+		Prompt:       "In any group $G$, if $a b = a c$, prove $b = c$. The theorem is stated generically over an arbitrary type with a `Group` instance.",
+		Origin: Provenance{
+			SourceTitle: "Abstract algebra, group cancellation law",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Algebra.Group.Basic"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     41,
+			Header:         "theorem group_mul_left_cancel {G : Type*} [Group G] (a b c : G) (h : a * b = a * c) : b = c := by",
+			TheoremName:    "group_mul_left_cancel",
+			GoalType:       "∀ {G : Type*} [Group G] (a b c : G), a * b = a * c → b = c",
+			StarterBody:    "-- Apply left cancellation to the equality hypothesis\n",
+			AllowedTactics: []string{"exact", "simpa"},
+			TacticHints: []string{
+				"Mathlib names the group cancellation theorem `mul_left_cancel`; apply it to `h`.",
+			},
+			ReferenceProof: "exact mul_left_cancel h",
+		},
+		Explanation: "Multiplying both sides of $ab = ac$ on the left by $a^{-1}$ and using associativity gives $b = c$.",
+	},
+	// -------------------------------------------------------------------------
+	// 6. Mathlib Number Theory and Algebra (TrackOrder 42)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_int_no_zero_divisors",
+		Title:        "The integers have no zero divisors",
+		ConceptID:    "abstract.rings.integral_domain",
+		ConceptLabel: "Integral domains",
+		Domain:       "abstract_algebra",
+		KPOrdinal:    1,
+		KPLabel:      "A commutative ring with no zero divisors",
+		Kind:         KindFormalProof,
+		Prompt:       "Prove that if $a b = 0$ for integers $a$ and $b$, then $a = 0$ or $b = 0$. This is the cancellation property behind integral domains.",
+		Origin: Provenance{
+			SourceTitle: "Abstract algebra, integral domain zero-divisor axiom",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Algebra.Group.Basic"},
+			Track:          "6. Mathlib Number Theory and Algebra",
+			TrackOrder:     42,
+			Header:         "theorem int_no_zero_divisors (a b : Int) (h : a * b = 0) : a = 0 ∨ b = 0 := by",
+			TheoremName:    "int_no_zero_divisors",
+			GoalType:       "∀ (a b : Int), a * b = 0 → a = 0 ∨ b = 0",
+			StarterBody:    "-- Use the integer product-zero theorem\n",
+			AllowedTactics: []string{"exact"},
+			TacticHints: []string{
+				"For `Int`, `Int.mul_eq_zero` is the biconditional `a * b = 0 ↔ a = 0 ∨ b = 0`.",
+			},
+			ReferenceProof: "exact Int.mul_eq_zero.mp h",
+		},
+		Explanation: "The integers form an integral domain: a product of two nonzero integers is nonzero, so $ab = 0$ forces one factor to vanish.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 43)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_real_triangle_abs",
+		Title:        "Triangle inequality for real absolute value",
+		ConceptID:    "alg.ineq.absolute_value",
+		ConceptLabel: "Inequalities with absolute value",
+		Domain:       "algebra",
+		KPOrdinal:    2,
+		KPLabel:      "Triangle inequality",
+		Kind:         KindFormalProof,
+		Prompt:       "Prove the real triangle inequality $|x + y| \\le |x| + |y|$ for all real numbers $x$ and $y$.",
+		Origin: Provenance{
+			SourceTitle: "Algebra, absolute-value inequalities and triangle inequality",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     43,
+			Header:         "theorem real_triangle_abs (x y : ℝ) : |x + y| ≤ |x| + |y| := by",
+			TheoremName:    "real_triangle_abs",
+			GoalType:       "∀ (x y : ℝ), |x + y| ≤ |x| + |y|",
+			StarterBody:    "-- Use the ordered-field triangle inequality lemma\n",
+			AllowedTactics: []string{"exact", "apply"},
+			TacticHints: []string{
+				"Mathlib proves the triangle inequality for `ℝ` as `abs_add_le`.",
+			},
+			ReferenceProof: "exact abs_add_le x y",
+		},
+		Explanation: "The triangle inequality follows by splitting according to the signs of $x$ and $y$ and using the ordered-field axioms of $\\mathbb{R}$.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 44)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_abs_bounds",
+		Title:        "Absolute value bounds a real number",
+		ConceptID:    "calc.seq.bounded",
+		ConceptLabel: "Bounded sequences",
+		Domain:       "calc2",
+		KPOrdinal:    1,
+		KPLabel:      "Bounded sequences",
+		Kind:         KindFormalProof,
+		Prompt:       "For every real number $a$, prove the two-sided bound $-|a| \\le a \\le |a|$ using the absolute-value inequality characterization.",
+		Origin: Provenance{
+			SourceTitle: "Calculus II, boundedness and absolute-value bounds",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     44,
+			Header:         "theorem abs_bounds (a : ℝ) : -|a| ≤ a ∧ a ≤ |a| := by",
+			TheoremName:    "abs_bounds",
+			GoalType:       "∀ (a : ℝ), -|a| ≤ a ∧ a ≤ |a|",
+			StarterBody:    "-- Apply `abs_le` to the reflexive inequality `|a| ≤ |a|`\n",
+			AllowedTactics: []string{"abs_le"},
+			TacticHints: []string{
+				"`abs_le` turns `|a| ≤ b` into the pair of bounds `-b ≤ a ∧ a ≤ b`; take `b = |a|`.",
+			},
+			ReferenceProof: "exact abs_le.mp (le_refl |a|)",
+		},
+		Explanation: "The inequalities $a \\le |a|$ and $-a \\le |a|$ are the two halves of the absolute-value bound characterization.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 45)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_orthogonal_norm_add",
+		Title:        "Pythagorean norm addition for orthogonal vectors",
+		ConceptID:    "linalg.inner_product",
+		ConceptLabel: "Inner products and orthogonality",
+		Domain:       "linear_algebra",
+		KPOrdinal:    1,
+		KPLabel:      "Worked: (1,2)·(3,4) = 11",
+		Kind:         KindFormalProof,
+		Prompt:       "In $\\mathbb{R}^2$, if $(a, b)$ and $(c, d)$ are orthogonal, meaning $ac + bd = 0$, prove that $(a + c)^2 + (b + d)^2 = a^2 + b^2 + c^2 + d^2$.",
+		Origin: Provenance{
+			SourceTitle: "Linear algebra, inner products and orthogonality",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic", "Mathlib.Tactic.Linarith"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     45,
+			Header:         "theorem orthogonal_norm_add (a b c d : ℝ) (h : a * c + b * d = 0) : (a + c) ^ 2 + (b + d) ^ 2 = a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2 := by",
+			TheoremName:    "orthogonal_norm_add",
+			GoalType:       "∀ (a b c d : ℝ), a * c + b * d = 0 → (a + c) ^ 2 + (b + d) ^ 2 = a ^ 2 + b ^ 2 + c ^ 2 + d ^ 2",
+			StarterBody:    "-- Expand both sides and use the orthogonality hypothesis h with `nlinarith`\n",
+			AllowedTactics: []string{"nlinarith", "linarith"},
+			TacticHints: []string{
+				"Expanding gives two cross terms equal to `2 * (a * c + b * d)`, which vanish by `h`.",
+			},
+			ReferenceProof: "nlinarith",
+		},
+		Explanation: "Expanding the left side adds the cross term $2(ac + bd)$ to the squared norms; orthogonality makes that term zero.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 46)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_trace_det_2x2",
+		Title:        "Trace and determinant identity for a 2x2 real matrix",
+		ConceptID:    "linalg.eigen.trace",
+		ConceptLabel: "The trace as a sum of eigenvalues",
+		Domain:       "linear_algebra",
+		KPOrdinal:    1,
+		KPLabel:      "The trace",
+		Kind:         KindFormalProof,
+		Prompt:       "For the real matrix with entries $a, b, c, d$, prove the trace-determinant identity $(a + d)^2 - 4(ad - bc) = (a - d)^2 + 4bc$.",
+		Origin: Provenance{
+			SourceTitle: "Linear algebra, trace and determinant of a 2x2 matrix",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic", "Mathlib.Tactic.Ring"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     46,
+			Header:         "theorem trace_det_2x2 (a b c d : ℝ) : (a + d) ^ 2 - 4 * (a * d - b * c) = (a - d) ^ 2 + 4 * b * c := by",
+			TheoremName:    "trace_det_2x2",
+			GoalType:       "∀ (a b c d : ℝ), (a + d) ^ 2 - 4 * (a * d - b * c) = (a - d) ^ 2 + 4 * b * c",
+			StarterBody:    "-- Both sides are polynomial identities in the matrix entries; use `ring`\n",
+			AllowedTactics: []string{"ring"},
+			TacticHints: []string{
+				"Expand both sides with `ring`; the `ad` terms cancel and the `bc` terms match.",
+			},
+			ReferenceProof: "ring",
+		},
+		Explanation: "The identity is the discriminant form of the characteristic polynomial $\\lambda^2 - (a+d)\\lambda + (ad-bc)$ of the 2x2 real matrix.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 47)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_sq_le_one_of_abs_le_one",
+		Title:        "Squaring preserves the unit bound",
+		ConceptID:    "calc.deriv.mvt_applications",
+		ConceptLabel: "Mean value theorem applications",
+		Domain:       "calc1",
+		KPOrdinal:    3,
+		KPLabel:      "Consequences for estimates",
+		Kind:         KindFormalProof,
+		Prompt:       "If a real number $x$ satisfies $|x| \\le 1$, prove that $x^2 \\le 1$. This is a basic estimate used in mean-value-theorem bounding arguments.",
+		Origin: Provenance{
+			SourceTitle: "Calculus I, mean value theorem estimates and absolute value bounds",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     47,
+			Header:         "theorem sq_le_one_of_abs_le_one (x : ℝ) (h : |x| ≤ 1) : x ^ 2 ≤ 1 := by",
+			TheoremName:    "sq_le_one_of_abs_le_one",
+			GoalType:       "∀ (x : ℝ), |x| ≤ 1 → x ^ 2 ≤ 1",
+			StarterBody:    "-- Square the absolute-value bound using `mul_self_le_mul_self`\n",
+			AllowedTactics: []string{"have", "simpa"},
+			TacticHints: []string{
+				"From `0 ≤ |x|` and `|x| ≤ 1`, multiply the inequality by itself and rewrite `|x| * |x|` as `x ^ 2`.",
+			},
+			ReferenceProof: "have := mul_self_le_mul_self (abs_nonneg x) h\nsimpa [pow_two, sq_abs] using this",
+		},
+		Explanation: "Because $|x| \\ge 0$, the inequality $|x| \\le 1$ can be multiplied by itself to obtain $|x|^2 \\le 1$, and $|x|^2 = x^2$.",
+	},
+	// -------------------------------------------------------------------------
+	// 7. Mathlib Calculus and Linear Algebra (TrackOrder 48)
+	// -------------------------------------------------------------------------
+	{
+		ID:           "reason.formal.mathlib_linear_growth_bound",
+		Title:        "A slope bound for increasing affine expressions",
+		ConceptID:    "calc.deriv.mvt",
+		ConceptLabel: "Mean value theorem (Lagrange)",
+		Domain:       "calc1",
+		KPOrdinal:    3,
+		KPLabel:      "Proof",
+		Kind:         KindFormalProof,
+		Prompt:       "If $x \\le y$ and the slope $m \\ge 0$, prove the mean-value-style inequality $m x + b \\le m y + b$ over $\\mathbb{R}$.",
+		Origin: Provenance{
+			SourceTitle: "Calculus I, mean value theorem and monotone growth bounds",
+			Note:        "Original interactive Mathlib 4 formalization written for Mathua.",
+		},
+		Formal: &FormalSpec{
+			Profile:        leanverify.ProfileMathlib,
+			Imports:        []string{"Mathlib.Data.Real.Basic", "Mathlib.Tactic.Linarith"},
+			Track:          "7. Mathlib Calculus and Linear Algebra",
+			TrackOrder:     48,
+			Header:         "theorem linear_growth_bound (m b x y : ℝ) (hxy : x ≤ y) (hm : 0 ≤ m) : m * x + b ≤ m * y + b := by",
+			TheoremName:    "linear_growth_bound",
+			GoalType:       "∀ (m b x y : ℝ), x ≤ y → 0 ≤ m → m * x + b ≤ m * y + b",
+			StarterBody:    "-- Multiply `hxy` by the nonnegative slope `hm` and simplify with `nlinarith`\n",
+			AllowedTactics: []string{"nlinarith", "linarith"},
+			TacticHints: []string{
+				"Multiplying `x ≤ y` by `m ≥ 0` gives `m * x ≤ m * y`; add `b` to both sides.",
+			},
+			ReferenceProof: "nlinarith",
+		},
+		Explanation: "A nonnegative slope multiplies an ordered difference without reversing the inequality, so increasing the input never decreases the affine value.",
+	},
 }

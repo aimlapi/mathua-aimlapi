@@ -2597,6 +2597,138 @@
       "declarations": [
         "MathuaFormal.Reasoning.FormalMathlibDrills.squeeze_eps_bound"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_nt_dvd_add",
+      "concept_id": "nt.basics.divisibility",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.int_dvd_add"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_mod_add_congruence",
+      "concept_id": "nt.basics.modular",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.mod_add_congruence"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_twin_primes_11_13",
+      "concept_id": "nt.adv.twin_primes",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.twin_primes_11_13"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_diff_squares_factor",
+      "concept_id": "alg.factor.diff_squares",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.diff_squares_factor"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_group_left_cancel",
+      "concept_id": "abstract.group.def",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.group_mul_left_cancel"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_int_no_zero_divisors",
+      "concept_id": "abstract.rings.integral_domain",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.int_no_zero_divisors"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_real_triangle_abs",
+      "concept_id": "alg.ineq.absolute_value",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.real_triangle_abs"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_abs_bounds",
+      "concept_id": "calc.seq.bounded",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.abs_bounds"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_orthogonal_norm_add",
+      "concept_id": "linalg.inner_product",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.orthogonal_norm_add"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_trace_det_2x2",
+      "concept_id": "linalg.eigen.trace",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.trace_det_2x2"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_sq_le_one_of_abs_le_one",
+      "concept_id": "calc.deriv.mvt_applications",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.sq_le_one_of_abs_le_one"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathlib_linear_growth_bound",
+      "concept_id": "calc.deriv.mvt",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.linear_growth_bound"
+      ]
     }
   ]
 }
