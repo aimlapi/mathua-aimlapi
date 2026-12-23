@@ -3,27 +3,27 @@
     "label": "Two faces of convexity",
     "section": "Two faces of convexity",
     "subgoals": [
-      "Draw a chord above the graph",
-      "Equate it with a nonnegative second derivative",
-      "Keep convexity under positive combinations"
+      "Check the chord inequality on the interval",
+      "Apply the second derivative test with its hypotheses",
+      "Distinguish convexity from increasing behavior"
     ]
   },
   {
     "label": "Jensen's inequality",
     "section": "Jensen's inequality",
     "subgoals": [
-      "Average the inputs with weights",
-      "Compare the value of the average with the average of the values",
-      "Reverse it for concave functions"
+      "Check nonnegative weights that sum to one",
+      "Compute the weighted input and weighted output",
+      "Compare the values with the correct inequality direction"
     ]
   },
   {
     "label": "Subgradients and uses",
     "section": "Subgradients and uses",
     "subgoals": [
-      "Allow corners, keep continuity",
-      "Use the increasing derivative",
-      "Find the global minimum at a flat point"
+      "Find supporting slopes using the subgradient inequality",
+      "Check positive, negative and zero inputs at a corner",
+      "Use a zero subgradient to identify a global minimum"
     ]
   }
 ]
