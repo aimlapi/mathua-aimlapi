@@ -34,17 +34,17 @@ Continuity alone does not guarantee an extension from a dense subset to its clos
 
 ## The definition and Lipschitz maps
 
-A map is Lipschitz with constant \(L\) when \(d_Y(f(x),f(y)) \le L\,d_X(x,y)\) for all \(x,y\). Every Lipschitz map is uniformly continuous: take \(\delta = \varepsilon/L\) for \(L > 0\), and any \(\delta\) for \(L = 0\).
+A map \(f:X\to Y\) between metric spaces is Lipschitz if there is a constant \(L\ge 0\) such that \(d_Y(f(x),f(y)) \le L\,d_X(x,y)\) for all \(x,y\in X\). Every Lipschitz map is uniformly continuous. For \(L>0\), take \(\delta=\varepsilon/L\), so the Lipschitz inequality gives an output distance less than \(\varepsilon\) whenever the input distance is less than \(\delta\). For \(L=0\), the output distance is always zero and any positive \(\delta\) works.
 
-**Example.** The sine function is Lipschitz with constant 1, because \(|\sin x - \sin y| \le |x - y|\). It is uniformly continuous on \(\mathbb{R}\) with \(\delta = \varepsilon\).
+**Example.** The sine function is Lipschitz with constant 1. For real angles in radians, \(|\sin t|\le |t|\) because the vertical displacement on the unit circle is at most the length of the arc. The difference identity then gives \(|\sin x-\sin y|=2|\cos((x+y)/2)\sin((x-y)/2)|\le |x-y|\). It is uniformly continuous on \(\mathbb{R}\) with \(\delta = \varepsilon\).
 
-**Example (uniform continuity without Lipschitz).** On \([0,1]\), \(f(x) = \sqrt{x}\) is uniformly continuous. For \(x,y \ge 0\),
+**Example (uniform continuity without Lipschitz).** On \([0,1]\), \(f(x) = \sqrt{x}\) is uniformly continuous. For \(x\ge y\ge 0\), squaring the nonnegative difference gives \((\sqrt{x}-\sqrt{y})^2=x+y-2\sqrt{xy}\le x-y\) because \(\sqrt{xy}\ge y\). Interchanging the points if needed gives
 
 \[
 |\sqrt{x} - \sqrt{y}| \le \sqrt{|x-y|},
 \]
 
-so \(\delta = \varepsilon^2\) works. It is not Lipschitz: at \(y = 0\), the ratio \(|\sqrt{x} - 0|/|x - 0| = 1/\sqrt{x}\) is unbounded as \(x \to 0\). The derivative blows up at the endpoint, which rules out a Lipschitz bound but not uniform continuity.
+so \(\delta = \varepsilon^2\) works even on \([0,\infty)\). On \([0,1]\) it is not Lipschitz. For \(0<x\le 1\) and \(y=0\), the ratio \(|\sqrt{x}-\sqrt{0}|/|x-0|=1/\sqrt{x}\) is unbounded as \(x\to 0^+\). Also \(f'(x)=1/(2\sqrt{x})\to +\infty\) as \(x\to 0^+\). A Lipschitz constant would bound the absolute value of every difference quotient and hence every derivative at an interior point. The square root shows that uniform continuity can hold despite an unbounded derivative.
 
 ## Heine–Cantor and its proof
 
