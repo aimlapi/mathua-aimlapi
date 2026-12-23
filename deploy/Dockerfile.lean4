@@ -46,6 +46,18 @@ WORKDIR /app/formal/mathlib
 RUN lake exe cache get \
     && lake build Mathlib.Data.Int.ModEq Mathlib.Data.Nat.Prime.Basic Mathlib.Algebra.Group.Basic Mathlib.Data.Real.Basic Mathlib.Tactic.Ring Mathlib.Tactic.Linarith
 
+# Keep only the artifacts the Lean runtime loads. `cache get` also unpacks
+# source, git history, compiled binaries, traces, hashes and editor metadata;
+# the full tree is 7 GB and its final image is 13.6 GB, which exceeds Fly's
+# 8 GiB rootfs unpack limit. Restrict it to the transitive import closure of
+# the verifier's selective Mathlib topics and the four extensions Lean 4.28
+# loads: olean/server/private for declarations and IR for interpreter data.
+COPY deploy/prune_lean4_cache.py /tmp/prune_lean4_cache.py
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends python3 \
+    && rm -rf /var/lib/apt/lists/* \
+    && python3 /tmp/prune_lean4_cache.py /app/formal/mathlib/.lake
+
 FROM debian:bookworm-slim
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -61,10 +73,27 @@ ENV PATH=/opt/elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/
 
 WORKDIR /app
 COPY formal/lean-toolchain /app/formal/lean-toolchain
-RUN curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-    | sh -s -- -y --no-modify-path --default-toolchain none \
-    && elan toolchain install "$(cat /app/formal/lean-toolchain)" \
-    && elan default "$(cat /app/formal/lean-toolchain)"
+# The verifier only runs `lean --stdin`; keep bin/lean and the shared runtime
+# libraries alongside the four module artifact extensions. Removing docs,
+# sources, static libraries, compiler drivers and editor metadata cuts the
+# toolchain from 2.6 GB to about 2.0 GB while the elan shim still resolves.
+# Install and prune in one layer so the removed toolchain files never enter
+# the final image.
+RUN set -eux; \
+    curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+      | sh -s -- -y --no-modify-path --default-toolchain none; \
+    elan toolchain install "$(cat /app/formal/lean-toolchain)"; \
+    elan default "$(cat /app/formal/lean-toolchain)"; \
+    for tool in /opt/elan/toolchains/*; do \
+      find "$tool" -mindepth 1 -maxdepth 1 ! -name bin ! -name lib -exec rm -rf {} +; \
+      find "$tool/bin" -mindepth 1 ! -name lean -exec rm -rf {} +; \
+      find "$tool/lib" -mindepth 1 -maxdepth 1 ! -name lean -exec rm -rf {} +; \
+      find "$tool/lib/lean" -type f \
+        ! \( -name '*.olean' -o -name '*.olean.server' -o -name '*.olean.private' -o -name '*.ir' -o -name '*.so' \) \
+        -delete; \
+      find "$tool/lib/lean" -type l -delete; \
+      find "$tool" -depth -type d -empty -delete; \
+    done
 
 COPY --from=mathlib-cache /app/formal/mathlib/.lake /app/formal/mathlib/.lake
 COPY formal/mathlib/lakefile.toml formal/mathlib/lake-manifest.json formal/mathlib/lean-toolchain /app/formal/mathlib/
