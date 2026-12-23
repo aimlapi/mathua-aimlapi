@@ -227,4 +227,87 @@ theorem cat_mono_comp (C : PreCat) {W X Y : C.Obj} (f : C.Hom W X) (g : C.Hom X 
     exact hab
   exact hf Z a b hmid
 
+-- Track 10: Physics Foundations (Init/Std)
+
+theorem mech_momentum_conservation (p1 p2 j1 j2 p1' p2' : Int)
+    (h1 : p1' = p1 + j1) (h2 : p2' = p2 + j2) (hJ : j1 + j2 = 0) :
+    p1' + p2' = p1 + p2 := by
+  omega
+
+theorem em_kirchhoff_junction (i1 i2 i3 i4 : Int) (h : i1 + i2 = i3 + i4) :
+    i1 + i2 - i3 - i4 = 0 ∧ i4 = i1 + i2 - i3 := by
+  constructor <;> omega
+
+theorem thermo_cycle_first_law (dU Q W : Int) (hFirst : dU = Q - W) (hCycle : dU = 0) :
+    Q = W := by
+  omega
+
+theorem mech_work_energy_identity (m a F d vf vi : Int)
+    (hF : F = m * a) (hKin : vf ^ 2 - vi ^ 2 = 2 * a * d) :
+    m * (vf ^ 2 - vi ^ 2) = 2 * F * d := by
+  rw [hKin, hF]
+  grind
+
+theorem qm_debroglie_relation (lam p h m K : Int)
+    (hLam : lam * p = h) (hK : p * p = 2 * m * K) :
+    lam * lam * (2 * m * K) = h * h := by
+  rw [← hK, ← hLam]
+  grind
+
+structure GInt where
+  re : Int
+  im : Int
+  deriving DecidableEq
+
+def gadd (a b : GInt) : GInt := ⟨a.re + b.re, a.im + b.im⟩
+
+def gmul (a b : GInt) : GInt :=
+  ⟨a.re * b.re - a.im * b.im, a.re * b.im + a.im * b.re⟩
+
+def gzero : GInt := ⟨0, 0⟩
+def gone : GInt := ⟨1, 0⟩
+
+structure Mat2 where
+  a00 : GInt
+  a01 : GInt
+  a10 : GInt
+  a11 : GInt
+  deriving DecidableEq
+
+def Mat2.mul (A B : Mat2) : Mat2 :=
+  { a00 := gadd (gmul A.a00 B.a00) (gmul A.a01 B.a10)
+    a01 := gadd (gmul A.a00 B.a01) (gmul A.a01 B.a11)
+    a10 := gadd (gmul A.a10 B.a00) (gmul A.a11 B.a10)
+    a11 := gadd (gmul A.a10 B.a01) (gmul A.a11 B.a11) }
+
+def Mat2.add (A B : Mat2) : Mat2 :=
+  { a00 := gadd A.a00 B.a00
+    a01 := gadd A.a01 B.a01
+    a10 := gadd A.a10 B.a10
+    a11 := gadd A.a11 B.a11 }
+
+def Mat2.zero : Mat2 :=
+  { a00 := gzero, a01 := gzero, a10 := gzero, a11 := gzero }
+
+def Mat2.one : Mat2 :=
+  { a00 := gone, a01 := gzero, a10 := gzero, a11 := gone }
+
+def pauliX : Mat2 :=
+  { a00 := gzero, a01 := gone, a10 := gone, a11 := gzero }
+
+def pauliY : Mat2 :=
+  { a00 := gzero, a01 := ⟨0, -1⟩, a10 := ⟨0, 1⟩, a11 := gzero }
+
+def pauliZ : Mat2 :=
+  { a00 := gone, a01 := gzero, a10 := gzero, a11 := ⟨-1, 0⟩ }
+
+theorem mathphys_pauli_clifford :
+    Mat2.add (Mat2.mul pauliX pauliY) (Mat2.mul pauliY pauliX) = Mat2.zero ∧
+      Mat2.add (Mat2.mul pauliX pauliZ) (Mat2.mul pauliZ pauliX) = Mat2.zero ∧
+      Mat2.add (Mat2.mul pauliY pauliZ) (Mat2.mul pauliZ pauliY) = Mat2.zero ∧
+      Mat2.mul pauliX pauliX = Mat2.one ∧
+      Mat2.mul pauliY pauliY = Mat2.one ∧
+      Mat2.mul pauliZ pauliZ = Mat2.one := by
+  decide
+
 end MathuaCore.FormalDrills

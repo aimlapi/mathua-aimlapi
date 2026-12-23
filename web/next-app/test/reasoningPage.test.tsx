@@ -159,16 +159,23 @@ describe('the Reasoning Lab page', () => {
         'logic',
         'category_theory',
         'functional_analysis',
+        'differential_geometry',
+        'algebraic_geometry',
+        'classical_mechanics',
+        'electromagnetism',
+        'thermodynamics_statmech',
+        'quantum_mechanics',
+        'mathematical_physics',
       ].map((domain) => [domain, 1]),
     )
     listExercises.mockResolvedValue({
       exercises: [exercises[0]],
       domain_counts: domainCounts,
       is_sampler: true,
-      locked_total: 236,
+      locked_total: 278,
     })
     render(<ReasoningPage />)
-    expect(await screen.findByText(/236 more across 13 domains with Mathua Plus/)).toBeTruthy()
+    expect(await screen.findByText(/278 more across 20 domains with Mathua Plus/)).toBeTruthy()
   })
 
   it('ignores an older Live Infoview response after a newer request is aborted and superseded', async () => {

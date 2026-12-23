@@ -100,8 +100,8 @@ func topologicalOrder(t *testing.T, e *Exercise) []string {
 
 func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 	all := loadCatalogue(t)
-	if len(all) != 240 {
-		t.Fatalf("catalogue has %d exercises, want 240", len(all))
+	if len(all) != 282 {
+		t.Fatalf("catalogue has %d exercises, want 282", len(all))
 	}
 	counts := map[Kind]int{}
 	domains := map[string]int{}
@@ -118,11 +118,11 @@ func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 			samplers++
 		}
 	}
-	if counts[KindAssumption] != 58 || counts[KindCounterexample] != 58 || counts[KindProofOrder] != 64 || counts[KindFormalProof] != 60 {
-		t.Fatalf("kind mix is %v, want 58/58/64/60", counts)
+	if counts[KindAssumption] != 68 || counts[KindCounterexample] != 68 || counts[KindProofOrder] != 74 || counts[KindFormalProof] != 72 {
+		t.Fatalf("kind mix is %v, want 68/68/74/72", counts)
 	}
-	if len(domains) != 15 {
-		t.Fatalf("catalogue covers %d domains, want 15: %v", len(domains), domains)
+	if len(domains) != 20 {
+		t.Fatalf("catalogue covers %d domains, want 20: %v", len(domains), domains)
 	}
 	if samplers != 4 {
 		t.Fatalf("catalogue has %d samplers, want 4", samplers)
@@ -145,7 +145,7 @@ func TestReasoningDocMatchesCatalogue(t *testing.T) {
 	}
 	doc := strings.Join(strings.Fields(string(raw)), " ")
 	for _, want := range []string{
-		"The catalogue holds 240 exercises across the fifteen corpus domains",
+		"The catalogue holds 282 exercises across the twenty corpus domains",
 		"| Calculus I | 21 |",
 		"| Abstract algebra | 24 |",
 		"| Linear algebra | 22 |",
@@ -159,9 +159,15 @@ func TestReasoningDocMatchesCatalogue(t *testing.T) {
 		"| Functional analysis | 8 |",
 		"| Differential geometry | 8 |",
 		"| Algebraic geometry | 8 |",
-		"58 assumption identification exercises",
-		"64 proof-order exercises",
-		"60 Lean 4 formal-proof exercises",
+		"| Classical mechanics | 9 |",
+		"| Electromagnetism | 8 |",
+		"| Thermodynamics and statistical mechanics | 8 |",
+		"| Waves, optics and quantum mechanics | 8 |",
+		"| Mathematical physics | 9 |",
+		"68 assumption identification exercises",
+		"68 counterexample selection exercises",
+		"74 proof-order exercises",
+		"72 Lean 4 formal-proof exercises",
 		"one of that concept's three knowledge points",
 	} {
 		if !strings.Contains(doc, want) {
@@ -189,8 +195,8 @@ func TestFormalCataloguePublicHidesSecretsAndVerifiesReferenceProofs(t *testing.
 			}
 		}
 	}
-	if len(formal) != 60 {
-		t.Fatalf("got %d formal exercises, want 60", len(formal))
+	if len(formal) != 72 {
+		t.Fatalf("got %d formal exercises, want 72", len(formal))
 	}
 
 	v := leanverify.NewLocalVerifier(leanverify.LocalConfig{ExecTimeout: 15 * time.Second})
@@ -227,8 +233,8 @@ func TestFormalTracksAndBidirectionalPairs(t *testing.T) {
 			if strings.TrimSpace(e.Formal.Track) == "" {
 				t.Errorf("%s: missing formal Track", e.ID)
 			}
-			if e.Formal.TrackOrder < 1 || e.Formal.TrackOrder > 60 {
-				t.Errorf("%s: TrackOrder %d out of 1..60", e.ID, e.Formal.TrackOrder)
+			if e.Formal.TrackOrder < 1 || e.Formal.TrackOrder > 72 {
+				t.Errorf("%s: TrackOrder %d out of 1..72", e.ID, e.Formal.TrackOrder)
 			}
 			if prev, dup := orders[e.Formal.TrackOrder]; dup {
 				t.Errorf("%s and %s share TrackOrder %d", prev, e.ID, e.Formal.TrackOrder)
@@ -250,11 +256,11 @@ func TestFormalTracksAndBidirectionalPairs(t *testing.T) {
 			}
 		}
 	}
-	if len(orders) != 60 {
-		t.Fatalf("got %d distinct formal TrackOrders, want 60", len(orders))
+	if len(orders) != 72 {
+		t.Fatalf("got %d distinct formal TrackOrders, want 72", len(orders))
 	}
-	if pairedCount < 24 {
-		t.Fatalf("got %d paired exercise endpoints, want at least 24 (12 pairs)", pairedCount)
+	if pairedCount < 52 {
+		t.Fatalf("got %d paired exercise endpoints, want at least 52 (26 pairs)", pairedCount)
 	}
 }
 

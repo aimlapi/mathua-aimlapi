@@ -3284,6 +3284,572 @@
       "declarations": [
         "MathuaFormal.Reasoning.FormalMathlibDrills.affine_chart_composition"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.constant_accel_formula",
+      "concept_id": "mech.kin.acceleration_1d",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_accel_formula_sound",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_accel_formula_o1_necessary",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_accel_formula_o2_necessary",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_accel_formula_o3_sufficient",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_accel_formula_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.fixed_axis_angular_momentum",
+      "concept_id": "mech.rot.torque_angmom",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_sound",
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_o1_necessary",
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_o2_necessary",
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_o3_necessary",
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_o4_irrelevant",
+        "MathuaFormal.Reasoning.ClassicalMechanics.fixed_axis_angular_momentum_o5_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.parallel_plate_capacitance",
+      "concept_id": "em.diel.capacitance",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.parallel_plate_capacitance_sound",
+        "MathuaFormal.Reasoning.Electromagnetism.parallel_plate_capacitance_o1_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.parallel_plate_capacitance_o2_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.parallel_plate_capacitance_o3_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.parallel_plate_capacitance_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.resistor_power_conditions",
+      "concept_id": "em.diel.ohms_law_resistance",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.resistor_power_conditions_sound",
+        "MathuaFormal.Reasoning.Electromagnetism.resistor_power_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.resistor_power_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.resistor_power_conditions_o3_necessary",
+        "MathuaFormal.Reasoning.Electromagnetism.resistor_power_conditions_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.ideal_gas_law_conditions",
+      "concept_id": "thermo.laws.ideal_gas",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_law_conditions_sound",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_law_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_law_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_law_conditions_o3_sufficient",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_law_conditions_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.heat_capacities_relation",
+      "concept_id": "thermo.laws.heat_capacities",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_sound",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_o1_necessary",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_o2_necessary",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_o3_necessary",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_o4_sufficient",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.heat_capacities_relation_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.photoelectric_conditions",
+      "concept_id": "qm.found.photoelectric",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_sound",
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_o3_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_o4_irrelevant",
+        "MathuaFormal.Reasoning.QuantumMechanics.photoelectric_conditions_o5_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.box_boundary_conditions",
+      "concept_id": "qm.oned.infinite_well",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_sound",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_o3_necessary",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_o4_irrelevant",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_boundary_conditions_o5_sufficient"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.symplectic_form_conditions",
+      "concept_id": "mathphys.symp.symplectic_manifolds",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.symplectic_form_conditions_sound",
+        "MathuaFormal.Reasoning.MathematicalPhysics.symplectic_form_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.symplectic_form_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.symplectic_form_conditions_o3_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.symplectic_form_conditions_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "assumption_identification",
+      "target_id": "reason.assumption.lorentzian_metric_conditions",
+      "concept_id": "mathphys.rg.lorentzian_causal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.lorentzian_metric_conditions_sound",
+        "MathuaFormal.Reasoning.MathematicalPhysics.lorentzian_metric_conditions_o1_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.lorentzian_metric_conditions_o2_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.lorentzian_metric_conditions_o3_necessary",
+        "MathuaFormal.Reasoning.MathematicalPhysics.lorentzian_metric_conditions_o4_o5_irrelevant"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.constant_force_work_sign",
+      "concept_id": "mech.cons.work_energy",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_force_work_sign_o1_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_force_work_sign_o2_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_force_work_sign_o3_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.constant_force_work_sign_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.sho_energy_not_linear",
+      "concept_id": "mech.osc.simple_harmonic",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.sho_energy_not_linear_o1_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.sho_energy_not_linear_o2_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.sho_energy_not_linear_o3_verdict",
+        "MathuaFormal.Reasoning.ClassicalMechanics.sho_energy_not_linear_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.magnetic_force_parallel_velocity",
+      "concept_id": "em.mag.lorentz_force",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.magnetic_force_parallel_velocity_o1_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.magnetic_force_parallel_velocity_o2_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.magnetic_force_parallel_velocity_o3_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.magnetic_force_parallel_velocity_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.faraday_current_resistance",
+      "concept_id": "em.edyn.faraday_law",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_current_resistance_o1_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_current_resistance_o2_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_current_resistance_o3_verdict",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_current_resistance_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.engine_positive_efficiency_reversible",
+      "concept_id": "thermo.ent.second_law",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.engine_positive_efficiency_reversible_o1_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.engine_positive_efficiency_reversible_o2_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.engine_positive_efficiency_reversible_o3_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.engine_positive_efficiency_reversible_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.ideal_gas_pressure_volume",
+      "concept_id": "thermo.laws.ideal_gas",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_pressure_volume_o1_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_pressure_volume_o2_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_pressure_volume_o3_verdict",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.ideal_gas_pressure_volume_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.double_slit_wavelength",
+      "concept_id": "qm.wave.double_slit",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.double_slit_wavelength_o1_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.double_slit_wavelength_o2_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.double_slit_wavelength_o3_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.double_slit_wavelength_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.phase_group_velocity_dispersion",
+      "concept_id": "qm.wave.phase_group_velocity",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.phase_group_velocity_dispersion_o1_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.phase_group_velocity_dispersion_o2_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.phase_group_velocity_dispersion_o3_verdict",
+        "MathuaFormal.Reasoning.QuantumMechanics.phase_group_velocity_dispersion_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.degenerate_skew_not_symplectic",
+      "concept_id": "mathphys.symp.symplectic_manifolds",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.degenerate_skew_not_symplectic_o1_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.degenerate_skew_not_symplectic_o2_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.degenerate_skew_not_symplectic_o3_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.degenerate_skew_not_symplectic_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "counterexample_selection",
+      "target_id": "reason.counterexample.antisymmetric_without_jacobi",
+      "concept_id": "mathphys.symp.poisson_brackets",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.antisymmetric_without_jacobi_o1_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.antisymmetric_without_jacobi_o2_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.antisymmetric_without_jacobi_o3_verdict",
+        "MathuaFormal.Reasoning.MathematicalPhysics.antisymmetric_without_jacobi_o4_verdict"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.energy_conservation_gravity",
+      "concept_id": "mech.cons.energy_conservation",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.energy_conservation_gravity_s1",
+        "MathuaFormal.Reasoning.ClassicalMechanics.energy_conservation_gravity_s2",
+        "MathuaFormal.Reasoning.ClassicalMechanics.energy_conservation_gravity_s3",
+        "MathuaFormal.Reasoning.ClassicalMechanics.energy_conservation_gravity_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.momentum_conservation_pair",
+      "concept_id": "mech.cons.linear_momentum",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ClassicalMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.ClassicalMechanics.momentum_conservation_pair_s1",
+        "MathuaFormal.Reasoning.ClassicalMechanics.momentum_conservation_pair_s2",
+        "MathuaFormal.Reasoning.ClassicalMechanics.momentum_conservation_pair_s3",
+        "MathuaFormal.Reasoning.ClassicalMechanics.momentum_conservation_pair_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.kirchhoff_junction",
+      "concept_id": "em.diel.kirchhoff_laws",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.kirchhoff_junction_s1",
+        "MathuaFormal.Reasoning.Electromagnetism.kirchhoff_junction_s2",
+        "MathuaFormal.Reasoning.Electromagnetism.kirchhoff_junction_s3",
+        "MathuaFormal.Reasoning.Electromagnetism.kirchhoff_junction_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.faraday_flux_change",
+      "concept_id": "em.edyn.faraday_law",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.Electromagnetism",
+      "declarations": [
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_flux_change_s1",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_flux_change_s2",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_flux_change_s3",
+        "MathuaFormal.Reasoning.Electromagnetism.faraday_flux_change_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.first_law_cycle",
+      "concept_id": "thermo.laws.heat_first_law",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.first_law_cycle_s1",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.first_law_cycle_s2",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.first_law_cycle_s3",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.first_law_cycle_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.carnot_efficiency",
+      "concept_id": "thermo.ent.carnot_cycle",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.ThermodynamicsStatmech",
+      "declarations": [
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.carnot_efficiency_s1",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.carnot_efficiency_s2",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.carnot_efficiency_s3",
+        "MathuaFormal.Reasoning.ThermodynamicsStatmech.carnot_efficiency_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.de_broglie_energy",
+      "concept_id": "qm.found.de_broglie",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.de_broglie_energy_s1",
+        "MathuaFormal.Reasoning.QuantumMechanics.de_broglie_energy_s2",
+        "MathuaFormal.Reasoning.QuantumMechanics.de_broglie_energy_s3",
+        "MathuaFormal.Reasoning.QuantumMechanics.de_broglie_energy_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.box_energy_quantization",
+      "concept_id": "qm.oned.infinite_well",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.QuantumMechanics",
+      "declarations": [
+        "MathuaFormal.Reasoning.QuantumMechanics.box_energy_quantization_s1",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_energy_quantization_s2",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_energy_quantization_s3",
+        "MathuaFormal.Reasoning.QuantumMechanics.box_energy_quantization_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.pauli_anticommutation",
+      "concept_id": "mathphys.sym.clifford_algebras",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.pauli_anticommutation_s1",
+        "MathuaFormal.Reasoning.MathematicalPhysics.pauli_anticommutation_s2",
+        "MathuaFormal.Reasoning.MathematicalPhysics.pauli_anticommutation_s3",
+        "MathuaFormal.Reasoning.MathematicalPhysics.pauli_anticommutation_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "proof_order",
+      "target_id": "reason.proof.schwarzschild_horizon",
+      "concept_id": "mathphys.rg.schwarzschild",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.MathematicalPhysics",
+      "declarations": [
+        "MathuaFormal.Reasoning.MathematicalPhysics.schwarzschild_horizon_s1",
+        "MathuaFormal.Reasoning.MathematicalPhysics.schwarzschild_horizon_s2",
+        "MathuaFormal.Reasoning.MathematicalPhysics.schwarzschild_horizon_s3",
+        "MathuaFormal.Reasoning.MathematicalPhysics.schwarzschild_horizon_s4"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mech_momentum_conservation",
+      "concept_id": "mech.cons.linear_momentum",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.mech_momentum_conservation"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.em_kirchhoff_junction",
+      "concept_id": "em.diel.kirchhoff_laws",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.em_kirchhoff_junction"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.thermo_cycle_first_law",
+      "concept_id": "thermo.laws.heat_first_law",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.thermo_cycle_first_law"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mech_work_energy_identity",
+      "concept_id": "mech.cons.work_energy",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.mech_work_energy_identity"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.qm_debroglie_relation",
+      "concept_id": "qm.found.de_broglie",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.qm_debroglie_relation"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathphys_pauli_clifford",
+      "concept_id": "mathphys.sym.clifford_algebras",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.mathphys_pauli_clifford"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mech_energy_conservation",
+      "concept_id": "mech.cons.energy_conservation",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.mech_energy_conservation"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.em_faraday_flux_change",
+      "concept_id": "em.edyn.faraday_law",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.em_faraday_flux_change"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.thermo_carnot_efficiency",
+      "concept_id": "thermo.ent.carnot_cycle",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.thermo_carnot_efficiency"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.qm_box_energy",
+      "concept_id": "qm.oned.infinite_well",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.qm_box_energy"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathphys_schwarzschild_horizon",
+      "concept_id": "mathphys.rg.schwarzschild",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.mathphys_schwarzschild_horizon"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mathphys_poisson_antisymmetry",
+      "concept_id": "mathphys.symp.poisson_brackets",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Reasoning.FormalMathlibDrills",
+      "declarations": [
+        "MathuaFormal.Reasoning.FormalMathlibDrills.mathphys_poisson_antisymmetry"
+      ]
     }
   ]
 }

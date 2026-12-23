@@ -132,4 +132,48 @@ theorem affine_chart_composition (a b c d x : ℝ) :
     a * (b * x + c) + d = (a * b) * x + (a * c + d) := by
   ring
 
+
+-- Track 11: Mathematical Physics in Mathlib
+
+theorem mech_energy_conservation (m g h_i h_f v_i v_f : ℝ)
+    (hKin : v_f ^ 2 - v_i ^ 2 = 2 * g * (h_i - h_f)) :
+    (1 / 2 : ℝ) * m * v_f ^ 2 + m * g * h_f =
+      (1 / 2 : ℝ) * m * v_i ^ 2 + m * g * h_i := by
+  have hm := congrArg (fun x : ℝ => (1 / 2 : ℝ) * m * x) hKin
+  nlinarith [hm]
+
+theorem em_faraday_flux_change (A dB dt : ℝ) (_hdt : dt ≠ 0) :
+    -((dB * A) / dt) = -(dB / dt) * A := by
+  ring
+
+theorem thermo_carnot_efficiency (QH QC TH TC : ℝ) (hQH : QH ≠ 0)
+    (_hTH : TH ≠ 0) (hRatio : QC / QH = TC / TH) :
+    (QH - QC) / QH = 1 - TC / TH := by
+  rw [sub_div, div_self hQH, hRatio]
+
+theorem qm_box_energy (n h m L : ℝ) (_hm : m ≠ 0) (_hL : L ≠ 0) :
+    (n * h / (2 * L)) ^ 2 / (2 * m) = n ^ 2 * h ^ 2 / (8 * m * L ^ 2) := by
+  ring
+
+theorem mathphys_schwarzschild_horizon (G M c r : ℝ) (hc : c ≠ 0) (hr : r ≠ 0)
+    (h : 1 - 2 * G * M / (c ^ 2 * r) = 0) : r = 2 * G * M / c ^ 2 := by
+  have hc2 : c ^ 2 ≠ 0 := pow_ne_zero 2 hc
+  have hden : c ^ 2 * r ≠ 0 := mul_ne_zero hc2 hr
+  have hmul := congrArg (fun x : ℝ => x * (c ^ 2 * r)) h
+  have h1 : (1 - 2 * G * M / (c ^ 2 * r)) * (c ^ 2 * r) =
+      c ^ 2 * r - 2 * G * M := by
+    rw [sub_mul, one_mul, div_mul_cancel₀ _ hden]
+  dsimp only at hmul
+  rw [h1, zero_mul] at hmul
+  have hc2r : c ^ 2 * r = 2 * G * M := by linarith
+  have h4 : r * c ^ 2 = (2 * G * M / c ^ 2) * c ^ 2 := by
+    calc r * c ^ 2 = c ^ 2 * r := by ring
+      _ = 2 * G * M := hc2r
+      _ = (2 * G * M / c ^ 2) * c ^ 2 := by rw [div_mul_cancel₀ _ hc2]
+  exact mul_right_cancel₀ hc2 h4
+
+theorem mathphys_poisson_antisymmetry (u v : ℝ × ℝ) :
+    u.1 * v.2 - u.2 * v.1 = -(v.1 * u.2 - v.2 * u.1) := by
+  ring
+
 end MathuaFormal.Reasoning.FormalMathlibDrills

@@ -27,7 +27,7 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 240 exercises across the fifteen corpus domains that carry
+The catalogue holds 282 exercises across the twenty corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
@@ -49,9 +49,14 @@ fails when either label drifts.
 | Functional analysis | 8 |
 | Differential geometry | 8 |
 | Algebraic geometry | 8 |
+| Classical mechanics | 9 |
+| Electromagnetism | 8 |
+| Thermodynamics and statistical mechanics | 8 |
+| Waves, optics and quantum mechanics | 8 |
+| Mathematical physics | 9 |
 
-By kind, that is 58 assumption identification exercises, 58 counterexample
-selection exercises, 64 proof-order exercises and 60 Lean 4 formal-proof
+By kind, that is 68 assumption identification exercises, 68 counterexample
+selection exercises, 74 proof-order exercises and 72 Lean 4 formal-proof
 exercises.
 
 Assumption identification asks the learner to select every condition the claim

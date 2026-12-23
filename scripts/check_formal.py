@@ -572,11 +572,17 @@ def run_verify(formal_dir: Path = FORMAL_DIR) -> int:
         return 0
 
     mathlib_dir = formal_dir / "mathlib"
-    for cmd in (
-        ["lake", "build", "MathuaFormal"],
-        ["lake", "env", "leanchecker", "MathuaFormal"],
-    ):
-        rc = run_cmd(cmd, mathlib_dir)
+    rc = run_cmd(["lake", "build", "MathuaFormal"], mathlib_dir)
+    if rc != 0:
+        return rc
+    # `leanchecker MathuaFormal` treats the argument as a prefix and replays
+    # every matching module concurrently, which can exceed host memory once the
+    # library has many Mathlib-backed modules. Replay each registered module in
+    # turn instead: every module still goes through the kernel checker, but the
+    # peak memory stays bounded by one replay environment.
+    modules = sorted({t["module"] for t in mathlib_targets if t.get("module")})
+    for module in modules:
+        rc = run_cmd(["lake", "env", "leanchecker", module], mathlib_dir)
         if rc != 0:
             return rc
 

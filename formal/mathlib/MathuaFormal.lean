@@ -18,5 +18,10 @@ import MathuaFormal.Reasoning.CategoryTheory
 import MathuaFormal.Reasoning.FunctionalAnalysis
 import MathuaFormal.Reasoning.DifferentialGeometry
 import MathuaFormal.Reasoning.AlgebraicGeometry
+import MathuaFormal.Reasoning.ClassicalMechanics
+import MathuaFormal.Reasoning.Electromagnetism
+import MathuaFormal.Reasoning.ThermodynamicsStatmech
+import MathuaFormal.Reasoning.QuantumMechanics
+import MathuaFormal.Reasoning.MathematicalPhysics
 import MathuaFormal.Lessons.ProofBand
 import MathuaFormal.Lessons.PureMathWaves

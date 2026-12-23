@@ -23,9 +23,15 @@ var catalogue = assemble(
 	functionalAnalysisCatalogue,
 	differentialGeometryCatalogue,
 	algebraicGeometryCatalogue,
+	classicalMechanicsCatalogue,
+	electromagnetismCatalogue,
+	thermodynamicsStatmechCatalogue,
+	quantumMechanicsCatalogue,
+	mathematicalPhysicsCatalogue,
 	formalCatalogue,
 	formalTracksCatalogue,
 	formalPureMathCatalogue,
+	formalPhysicsCatalogue,
 )
 
 func assemble(groups ...[]Exercise) []Exercise {
