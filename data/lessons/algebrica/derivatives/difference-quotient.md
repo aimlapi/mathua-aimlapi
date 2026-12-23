@@ -1,127 +1,95 @@
-This lesson develops Difference quotient in calc1. It brings together What is the difference quotient, Alternative forms and Selected references and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
+A difference quotient measures the average rate of change of a function between two distinct inputs. Imagine recording the distance traveled at two different times. Dividing the change in distance by the elapsed time gives the average speed when the distance is total distance traveled.
 
 ## What is the difference quotient
 
-Consider a function \(y = f(x)\) defined on the interval \([a, b]\), and two real numbers \(c\) and \(c + h\) with \(h \neq 0\), both lying within the interval \([a, b]\). The difference quotient of \(f\) at the point \(c\) is defined as the ratio:
+Let \(I\) be a real interval and \(f:I\to\mathbb R\). Choose a base point \(c\in I\) and a real increment \(h\neq 0\) such that \(c+h\in I\).
 
-\[\frac{\Delta y}{\Delta x} = \frac{f(c+h)-f \left(c \right)}{h} \]
+The horizontal change is \(\Delta x=h\) and the vertical change is \(\Delta y=f(c+h)-f(c)\). The **difference quotient** is
 
-The condition \( h \neq 0 \) is necessary: for \( h = 0 \) the points \( A \) and \( B \) coincide, the secant line is not defined, and the ratio reduces to \( \frac{0}{0} \). Consider the points \(A\) and \(B\) with:
+\[\frac{\Delta y}{\Delta x}=\frac{f(c+h)-f(c)}{h}.\]
 
-  * \(A(c, f \left(c \right))\)
-  * \(B(c+h, f(c+h))\)
+It is the slope of the secant through the points \((c,f(c))\) and \((c+h,f(c+h))\). The increment can be positive or negative.
 
+![A secant through two points on the function graph](/diagrams/algebrica/difference-quotient-2.png)
 
-the **difference quotient** of \(f\) at the point \(c\) is the slope of the line passing through \(A\) and \(B\).
+### Worked example: quadratic
 
-![](/diagrams/algebrica/difference-quotient-2.png)
+For \(f(x)=2x^2+3x\) on \(\mathbb R\), compute the quotient at \(c=2\) with \(h=3\).
 
-The difference quotient is fundamental to the definition of the [derivative](<../derivatives>). The derivative of a function at a point is the [limit](<../limits/>) of the difference quotient as \(h\) approaches zero.
+1. Find the second input: \(c+h=5\).
+2. Evaluate both outputs: \(f(5)=65\) and \(f(2)=14\).
+3. Subtract and divide: \((65-14)/3=17\).
 
-\[f' \left(c \right) = \lim_{h \to 0} \frac{f(c+h)-f \left(c \right)}{h} \]
+### Worked example: linear
 
-This process, known as the limit of the difference quotient, provides the instantaneous rate of change of the function at that point, or equivalently, the slope of the tangent line to the graph of the function.
+For \(f(x)=4x+1\) on \(\mathbb R\), with any admissible \(c\) and \(h\),
 
+\[\frac{4(c+h)+1-(4c+1)}{h}=\frac{4h}{h}=4.\]
 
-In general, the difference quotient measures how a function changes over a finite displacement. As the interval shrinks, it transitions from a global measure of variation to a local one.
-
-  * The difference quotient provides an approximation of the rate of change. It is calculated over a finite interval \( [x, x + \Delta x] \) and represents the average rate of change.
-
-  * The derivative provides the exact rate of change. It is calculated by taking the limit as \( \Delta x \to 0 \) and represents the instantaneous rate of change.
-
-
-It is worth noting that the difference quotient and the [derivative](<../derivatives>) measure the same geometric quantity at different scales.
-
-  * The difference quotient measures the slope of a [secant](<../secant-and-cosecant/>) line over a finite interval.
-  * The derivative measures the slope of the [tangent](<../tangent-and-cotangent/>) line at a point.
-
+For instance, \(c=3\) and \(h=2\) give \((21-13)/2=4\). Every secant of this line has the same slope.
 
 ## Alternative forms
 
-  * \[\text{1.} \quad \frac{f(c+h) - f(c)}{h} \]
+If the two inputs are \(x_0,x_1\in I\) with \(x_1\neq x_0\), the same quotient is
 
-  * \[\text{2.} \quad \frac{f(x_1) - f(x_0)}{x_1 - x_0} \]
+\[\frac{f(x_1)-f(x_0)}{x_1-x_0}.\]
 
-  * \[\text{3.} \quad \frac{f(x + \Delta x) - f(x)}{\Delta x} \]
+Set \(x_0=c\) and \(x_1=c+h\) to recover the increment form. Swapping the two inputs reverses the signs of both differences and leaves the quotient unchanged.
 
-  * \[\text{4.} \quad \frac{f(x + dx) - f(x)}{dx} \]
+### Worked example: cubic
 
+For \(f(x)=x^3\) on \(\mathbb R\), take \(x_0=2\) and \(x_1=5\). The increment is \(h=3\).
 
-###### The expressions above represent the same quantity and differ only in how the two points are labeled, depending on the notation in use.
+\[\frac{5^3-2^3}{5-2}=\frac{125-8}{3}=39.\]
 
-## Example 1
+The increment form gives the same result.
 
-Let us calculate the difference quotient of the function \(y = f(x) = 3x^2-x\) at the point \(c = 1\) for a generic \(h\).
+### Derivation for a cubic
 
-Determine \(f(c+h) = f(1+h)\):
+Expanding the cube for general \(c\) and nonzero \(h\) gives
 
-\[\begin{align*} f(1+h) &= 3(1+h)^2-(1+h) \\\\[0.4em] &= 3(1 + h^2 + 2h)-1-h \\\\[0.4em] &= 3 + 3h^2 + 6h-1-h \\\\[0.4em] &= 3h^2 + 5h + 2 \end{align*} \]
+\[\frac{(c+h)^3-c^3}{h}=\frac{3c^2h+3ch^2+h^3}{h}=3c^2+3ch+h^2.\]
 
+At \(c=2\) and \(h=3\), this equals \(12+18+9=39\).
 
-Determine \(f \left(c \right) = f(1)\):
-\[f(1) = 3(1)^2 - 1 = 3 - 1 = 2 \]
+### Worked example: base point zero
 
+For \(f(x)=3x^2+2x\) on \(\mathbb R\), use inputs zero and four:
 
-Calculate the difference quotient: \[\begin{align*} \frac{f(1+h)-f(1)}{h} &= \frac{(3h^2 + 5h + 2)-2}{h}\\\\[0.4em] &= \frac{3h^2 + 5h + 2-2}{h} \\\\[0.4em] &= \frac{3h^2 + 5h}{h}\\\\[0.4em] &= 3h + 5 \end{align*} \]
+\[\frac{f(4)-f(0)}{4-0}=\frac{56-0}{4}=14.\]
 
-The expression \(3h + 5\) represents, as \(h\) varies, the slope of a secant line passing through point \(A\) on the graph with an abscissa of 1.
+### Domain restriction
 
-## Example 2
+For \(f(x)=\sqrt{x}\) on \([0,\infty)\), take \(c=4\). The allowed increments satisfy \(h\geq -4\) and \(h\neq 0\). Rationalizing gives
 
-Let us now consider a function that is not polynomial: \( f(x) = \sqrt{x} \),calculated at the point \( c = 4 \). The procedure is the same as before, but the simplification of the difference quotient requires an additional step. Determine \( f(4+h) \):
+\[\frac{\sqrt{4+h}-2}{h}
+=\frac{(4+h)-4}{h(\sqrt{4+h}+2)}
+=\frac{1}{\sqrt{4+h}+2}.\]
 
-\[f(4+h) = \sqrt{4+h} \]
+The conjugate is positive on the allowed domain. At \(h=-4\), both forms give \(1/2\). At \(h=-5\), neither form is real.
 
-Determine \( f(4) \):
+## From secant slope to a limit
 
-\[f(4) = \sqrt{4} = 2 \]
+Suppose \(c\) is an interior point of \(I\). If the following two-sided limit exists as a finite real number, it defines the derivative at \(c\):
 
-The difference quotient takes the form:
+\[f'(c)=\lim_{h\to 0}\frac{f(c+h)-f(c)}{h}.\]
 
-\[\frac{f(4+h) - f(4)}{h} = \frac{\sqrt{4+h} - 2}{h} \]
+For \(f(x)=3x^2\) on \(\mathbb R\) and \(c=2\),
 
-As it stands, this expression cannot be simplified directly since numerator and denominator share no obvious common factor. The standard approach is to rationalize the numerator by multiplying both numerator and denominator by the conjugate expression \( \sqrt{4+h} + 2 \):
+\[\frac{3(2+h)^2-12}{h}=\frac{12h+3h^2}{h}=12+3h\quad(h\neq 0).\]
 
-\[\begin{align*} \frac{\sqrt{4+h} - 2}{h} \cdot \frac{\sqrt{4+h} + 2}{\sqrt{4+h} + 2} &= \frac{(4+h) - 4}{h\left(\sqrt{4+h} + 2\right)} \\\\[0.4em] &= \frac{h}{h\left(\sqrt{4+h} + 2\right)} \\\\[0.4em] &= \frac{1}{\sqrt{4+h} + 2} \end{align*} \]
+The limit is 12. For comparison, the finite quotient with \(h=1\) is 15.
 
-The factor \( h \) cancels and the result is well-defined for every \( h \neq 0 \).
+**Common mistake:** substituting zero for the increment in the original quotient gives \(0/0\), which is undefined. Simplification is valid only for nonzero increments. The limit of the simplified expression can exist even when the original quotient is undefined at zero.
 
-The expression \( \dfrac{1}{\sqrt{4+h}+2} \) represents the slope of the secant through \( A = (4,\ 2) \) and \( B = (4+h,\ \sqrt{4+h}) \) as \( h \) varies.
+### Counterexample: a corner
 
-As \( h \to 0 \), this slope approaches \( \dfrac{1}{4} \) which is precisely the derivative of \( \sqrt{x} \) at \( x = 4 \).
-
-## Selected references
-
-  * **Purdue University, N. Egbert**. [The Difference Quotient](https://www.math.purdue.edu/~egbertn/fa2016/notes/lesson8.pdf)
-
-  * **Dartmouth College**. [The Difference Quotient and the Derivative](https://math.dartmouth.edu/opencalc2/cole/lecture21.pdf)
-
-  * **Princeton University**. [Differential and Integral Calculus](https://imai.fas.harvard.edu/teaching/files/calculus.pdf)
-
-  * **Harvard University, O. Knill**. [Introduction to Calculus](https://people.math.harvard.edu/~knill/teaching/math1a_2012/handouts/math1a_2012.pdf)
-
-  * **California State University San Marcos**. [Difference Quotient](https://www.csusm.edu/mathlab/documents/differencequotient-r6.pdf)
-
-## Theorem (The symmetric difference quotient)
-
-If \(f\) is differentiable at \(x\), then
-\[
-\frac{f(x+h) - f(x-h)}{2h} \longrightarrow f'(x) \quad \text{as } h \to 0 .
-\]
-Consequently the symmetric quotient has an error of order \(h^{2}\) for twice differentiable \(f\), while the one-sided quotient has an error of order \(h\).
-
-## Proof
-
-Write each value by its first-order expansion: \(f(x+h) = f(x) + hf'(x) + o(h)\) and \(f(x-h) = f(x) - hf'(x) + o(h)\). Subtracting gives \(2hf'(x) + o(h)\), and dividing by \(2h\) gives \(f'(x) + o(1)\). With a second derivative, Taylor's theorem gives the sharper form
-\[
-f(x+h) - f(x-h) = 2hf'(x) + \frac{h^{3}}{3}f^{\prime\prime\prime}(\xi),
-\]
-so the quotient differs from \(f'(x)\) by \(O(h^{2})\).
-
-### Common mistake
-
-For the symmetric quotient the leading error cancels, which is why numerical differentiation often uses it. The forward quotient \((f(x+h)-f(x))/h\) keeps the \(h f''(x)/2\) term and is only first-order accurate.
+A finite difference quotient also does not guarantee a derivative. For \(f(x)=|x|\) on \(\mathbb R\) at \(c=0\), the quotient is \(|h|/h\). It equals 1 for positive \(h\) and \(-1\) for negative \(h\). The two one-sided limits differ, so the derivative does not exist at zero.
 
 ## Related concepts
 
-This lesson builds on Concept of a limit and provides the foundation for Epsilon-delta definition of the derivative and The derivative as a limit.
+The concept of a limit explains how a quotient can approach a value without being defined at the limiting input. The derivative as a limit builds on this idea.
+
+## Selected references
+
+Adapted from Antonio Lupetti, [Difference quotient](https://algebrica.org/difference-quotient/), sections "What is the difference quotient" and "Alternative forms", under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The exposition and worked practice have been revised for Mathua.
