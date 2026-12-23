@@ -4,7 +4,7 @@ Pointwise continuity chooses a tolerance for each point. Uniform continuity choo
 
 ## Uniform continuity and the failure of pointwise continuity
 
-A function \(f: X \to Y\) between metric spaces is uniformly continuous when
+A function \(f: X \to Y\) between metric spaces \( (X,d_X) \) and \( (Y,d_Y) \) is uniformly continuous when
 
 \[
 \forall \varepsilon > 0 \; \exists \delta > 0 \; \forall x,y \in X: \quad d_X(x,y) < \delta \implies d_Y(f(x),f(y)) < \varepsilon.
@@ -12,7 +12,15 @@ A function \(f: X \to Y\) between metric spaces is uniformly continuous when
 
 The order of the quantifiers is the definition. Pointwise continuity allows \(\delta\) to depend on \(x\), and uniform continuity does not.
 
-**Example (failure on an open interval).** On \((0,1)\), the function \(f(x) = 1/x\) is continuous. It is not uniformly continuous: with \(x_n = 1/n\) and \(y_n = 1/(n+1)\), the distance \(|x_n - y_n|\) tends to zero while \(|f(x_n) - f(y_n)| = 1\) for every \(n\).
+**Sequential characterisation.** A map \(f:X\to Y\) between metric spaces is uniformly continuous if and only if every pair of sequences \((x_n)\) and \((y_n)\) in \(X\) satisfying \(d_X(x_n,y_n)\to 0\) also satisfies \(d_Y(f(x_n),f(y_n))\to 0\).
+
+*Proof.* If \(f\) is uniformly continuous, fix \(\varepsilon>0\) and choose its uniform \(\delta>0\). Since \(d_X(x_n,y_n)\to 0\), all sufficiently large \(n\) satisfy \(d_X(x_n,y_n)<\delta\). Hence \(d_Y(f(x_n),f(y_n))<\varepsilon\), which proves convergence to zero.
+
+Conversely, suppose \(f\) is not uniformly continuous. Then some \(\varepsilon_0>0\) has the property that for every \(\delta>0\) there are \(x,y\in X\) with \(d_X(x,y)<\delta\) and \(d_Y(f(x),f(y))\ge\varepsilon_0\). For each integer \(n\ge 1\), take \(\delta=1/n\) and choose such a pair \(x_n,y_n\). Their input distance tends to zero while their output distance stays at least \(\varepsilon_0\), contradicting the sequential condition. \(\square\)
+
+**Example (a uniform tolerance).** For the real function \(f(x)=kx\) with \(k>0\), choose \(\delta=\varepsilon/k\). Then \(|x-y|<\delta\) implies \(|f(x)-f(y)|=k|x-y|<\varepsilon\) for every pair of real numbers.
+
+**Example (failure on an open interval).** On \((0,1)\), the function \(f(x) = 1/x\) is continuous. It is not uniformly continuous: with \(x_n = 1/n\) and \(y_n = 1/(n+1)\) for integers \(n\ge 2\), the distance \(|x_n - y_n|\) tends to zero while \(|f(x_n) - f(y_n)| = 1\) for every \(n\).
 
 **Example (failure on all of R).** The function \(f(x) = x^2\) is continuous on \(\mathbb{R}\) but not uniformly continuous. With \(x_n = n + 1/n\) and \(y_n = n\), the gap is \(1/n\), which tends to zero, while
 
@@ -20,9 +28,9 @@ The order of the quantifiers is the definition. Pointwise continuity allows \(\d
 f(x_n) - f(y_n) = \left(n + \frac1n\right)^2 - n^2 = 2 + \frac{1}{n^2},
 \]
 
-which does not tend to zero. These sequences are unbounded, so they show a failure on \(\mathbb{R}\), not a failure on a closed interval.
+which does not tend to zero. The sequential characterisation therefore rules out uniform continuity on \(\mathbb{R}\). The sequences escape every bounded interval.
 
-Continuity alone does not let a function on a dense subset extend to the closure. If \(Y\) is complete and \(f\) is uniformly continuous on a dense subset \(D\) of \(X\), a continuous extension to \(X\) exists and is unique because Cauchy sequences in \(D\) have Cauchy images. In particular this holds for real-valued functions. Without uniform continuity the extension can fail: \(f(x) = 1/x\) on \((0,1)\) has no continuous extension to \([0,1]\).
+Continuity alone does not guarantee an extension from a dense subset to its closure. If \(Y\) is complete and \(f\) is uniformly continuous on a dense subset \(D\) of \(X\), a unique uniformly continuous extension to \(X\) exists. For each \(x\in X\), choose a sequence \((u_n)\) in \(D\) converging to \(x\). Its image is Cauchy by uniform continuity and converges by completeness of \(Y\). Any other sequence in \(D\) converging to \(x\) gives the same limit by the sequential characterisation. Define the extension \(F(x)\) by that limit. Given \(\varepsilon>0\), take the uniform tolerance \(\delta\) of \(f\) for \(\varepsilon/2\). If \(d_X(x,y)<\delta/2\), sequences in \(D\) approaching \(x,y\) eventually have distance less than \(\delta\). Taking limits gives \(d_Y(F(x),F(y))\le\varepsilon/2<\varepsilon\). Constant sequences show that \(F\) agrees with \(f\) on \(D\). Any continuous extension must agree with these limits, proving uniqueness. In particular this holds for real-valued functions. Without uniform continuity the extension can fail: \(f(x) = 1/x\) on \((0,1)\) has no continuous extension to \([0,1]\).
 
 ## The definition and Lipschitz maps
 
@@ -54,7 +62,7 @@ Two consequences used later: a uniformly continuous function sends Cauchy sequen
 
 ### Counterexample
 
-Continuity on a non-compact domain does not upgrade to uniform continuity. On $(0,1)$ the function $f(x) = 1/x$ is continuous, yet for $\varepsilon = 1$ no $\delta$ works: take $x = 1/n$ and $y = 1/(n+1)$, whose distance is $\frac{1}{n(n+1)} \to 0$ while $|f(x) - f(y)| = 1$. The same phenomenon appears on $\mathbb{R}$ with $f(x) = x^2$, where $x = n$ and $y = n + 1/n$ differ by $1/n$ and the values differ by $2 + 1/n^2$. In both cases the derivative is unbounded, and Heine–Cantor's theorem does not apply because the domain is not compact.
+Continuity on a non-compact domain does not upgrade to uniform continuity. On $(0,1)$ the function $f(x) = 1/x$ is continuous, yet for $\varepsilon = 1$ no $\delta$ works: take $x = 1/n$ and $y = 1/(n+1)$ for integers $n\ge 2$, whose distance is $\frac{1}{n(n+1)} \to 0$ while $|f(x) - f(y)| = 1$. The same phenomenon appears on $\mathbb{R}$ with $f(x) = x^2$, where $x = n$ and $y = n + 1/n$ differ by $1/n$ and the values differ by $2 + 1/n^2$. In both cases the derivative is unbounded, and Heine–Cantor's theorem does not apply because the domain is not compact.
 
 ### Common mistake
 
