@@ -1,76 +1,81 @@
 # Differential of a Function
 
-Consider \(f(x)\) a [differentiable](<../derivatives>) function on the interval \([a,b]\). Since the function is differentiable, it is also [continuous](<../continuous-functions/>) on the given interval. Let us consider two points \(x\) and \(x + \Delta x \in [a,b]\).
+A derivative gives the slope of a curve at a point. The differential uses this slope to predict the change in the function for a given change in the input.
 
-It is defined the differential of a function \(f(x)\), relative to the point \(x\) and the increment \(\Delta x\), as the product of the derivative of the function evaluated at \(x\) and the increment \(\Delta x\):
+> Adapted from Antonio Lupetti, [Differential of a Function (Algebrica)](https://algebrica.org/differential-of-a-function/), CC BY-NC 4.0.
 
-\[\mathrm{d}y = f'(x) \cdot \Delta x \tag{1} \]
+## Differential of a function
 
-The differential of the independent variable \(x\) is equal to the increment of the variable itself: \(\mathrm{d}x = \Delta x.\) By substituting the value into the definition, we obtain:
+### Definition
 
-\[\mathrm{d}y = f'(x) \cdot \mathrm{d}x \tag{2} \]
+Let \(f:I\to\mathbb R\) be a real-valued function on an open interval \(I\subseteq\mathbb R\), differentiable at \(x\in I\) with a finite derivative \(f'(x)\). For a real increment \(\Delta x\) with \(x+\Delta x\in I\), define the input differential and the function differential by
 
-From the formula, it follows that the first derivative of a function is the ratio between the differential of the function and that of the independent variable:
-
-\[f'(x) = \frac{\mathrm{d}y}{\mathrm{d}x} \tag{3} \]
-
-![](/diagrams/algebrica/differential.png)
-
-From a geometric point of view, consider the triangle ABC. By the properties of [trigonometry](<../tag/trigonometry/>) and of right triangles, the side \(\overline{BC}\) can be rewritten as:
-
-\[\overline{BC} = \overline{AB} \cdot \tan(\alpha) \tag{4}\]
-
-where \(\overline{AB} = \Delta x\) and \(\tan(\alpha) = f'(x)\). The equality \((4)\) can therefore be rewritten as:
-
-\[\begin{align} \overline{BC} &= \overline{AB} \cdot \tan(\alpha) \tag{5} \\\\[0.5em] &= \Delta x \cdot f'(x) \\\\[0.5em] &= \mathrm{d}y \end{align} \]
-
-In other words, the differential \( dy \) is the change in the ordinate of the tangent line to the curve when moving from point A with abscissa \( x \) to point B with abscissa \( x + \Delta x \).
-
-## Theorem (differentiability implies continuity and linear approximation)
-
-If \(f\) is differentiable at \(a\) with derivative \(f'(a)\), then \(f\)
-is continuous at \(a\), and
 \[
-f(a+h)=f(a)+f'(a)h+o(h)\qquad (h\to 0).
+dx=\Delta x,\qquad dy=f'(x)\,dx.
 \]
 
-## Proof
+The differential is defined even when \(dx=0\), in which case \(dy=0\).
 
-By definition of the derivative,
+### Worked example
+
+Find \(dy\) for \(y=3x^2\) at \(x=2\) with \(dx=4\).
+
+1. State the rule: \(dy=f'(x)\,dx\).
+2. Differentiate and evaluate: \(f'(x)=6x\), so \(f'(2)=12\).
+3. Multiply: \(dy=12\cdot4=48\).
+
+## Approximating change with dy
+
+The actual change in the function is \(\Delta y=f(x+dx)-f(x)\). For small increments, \(\Delta y\approx dy\).
+
+### Theorem and proof
+
+Under the hypotheses above, differentiability at \(x\) implies continuity at \(x\) and linear approximation. For nonzero \(dx\), define the error per unit increment by
+
 \[
-\frac{f(a+h)-f(a)}{h}\longrightarrow f'(a).
+r(dx)=\frac{f(x+dx)-f(x)}{dx}-f'(x).
 \]
-Hence \(f(a+h)-f(a)=h\left(f'(a)+r(h)\right)\) with \(r(h)\to 0\). Letting
-\(h\to 0\) gives \(f(a+h)-f(a)\to 0\), so \(f\) is continuous at \(a\). The
-same identity rearranges to
-\(f(a+h)=f(a)+f'(a)h+h\,r(h)\), and \(h\,r(h)=o(h)\).
 
-## Worked example
+By the definition of the derivative, \(r(dx)\to0\) as \(dx\to0\). Multiplying by \(dx\) gives
 
-Use the linear approximation of \(f(x)=x^{2}\) at \(a=3\) to estimate
-\(f(3.02)\).
-
-Here \(f'(x)=2x\), so \(f'(3)=6\) and
 \[
-f(3.02)\approx f(3)+f'(3)(0.02)=9+6(0.02)=9.12.
+\Delta y=f'(x)dx+dx\,r(dx)=dy+dx\,r(dx).
 \]
 
-**Answer.** 9.12.
+Both terms tend to zero as \(dx\to0\), proving continuity. The approximation error \(\Delta y-dy\) divided by \(dx\) tends to zero. At \(dx=0\), both changes are exactly zero.
 
-**Check.** The exact value is \(3.02^{2}=9.1204\), so the error is 0.0004. That
-agrees with the second-order term \(\tfrac12 f''(3)h^{2}=h^{2}=0.0004\).
+### Worked example
+
+Find the differential for \(f(x)=2x^3\) at \(x=2\) with \(dx=1\).
+
+1. State the rule: \(dy=f'(x)\,dx\).
+2. Differentiate and evaluate: \(f'(x)=6x^2\), so \(f'(2)=24\).
+3. Multiply: \(dy=24\cdot1=24\).
+
+The differential exists for this increment, but the actual change is \(2(3^3-2^3)=38\). With a smaller increment \(dx=0.1\), the differential is \(2.4\) and the actual change is \(2(2.1^3-2^3)=2.522\).
 
 ### Common mistake
 
-The differential \(dy=f'(x)\,dx\) is the linear part of the change, not
-the exact change. For \(x^{2}\) at 3 with \(dx=0.02\) it returns 0.12,
-while the true change is 0.1204. The gap is second order in \(dx\), so it
-shrinks faster than \(dx\) but does not vanish.
+Treating \(dy\) as the exact change can give a wrong answer even for a polynomial. The example above shows that a differential can be computed exactly while its approximation of the actual change is imperfect. Differentiability alone gives the error limit proved above, without guaranteeing a quadratic error bound.
 
-## Definition
+## Tangent-line meaning
 
-Since the function is differentiable, it is also [continuous](<../continuous-functions/>) on the given interval.
+At the point \((x,f(x))\), the tangent line has slope \(f'(x)\). Its height at the input \(x+dx\) is \(f(x)+f'(x)dx\). Thus \(dy\) is its signed vertical change, including negative changes when the slope and increment have opposite signs.
+
+![](/diagrams/algebrica/differential.png)
+
+For \(dx\ne0\), the ratio \(dy/dx\) equals \(f'(x)\). When \(dx=0\), the ratio is undefined even though the derivative exists. If \(f'(x)=0\), the tangent is horizontal and \(dy=0\) for every admissible increment.
+
+### Worked example
+
+For \(f(x)=2x^2+3x\) at \(x=2\) with \(dx=2\), find the tangent-line change.
+
+1. State the rule: \(dy=f'(x)\,dx\).
+2. Differentiate and evaluate: \(f'(x)=4x+3\), so \(f'(2)=11\).
+3. Multiply: \(dy=11\cdot2=22\).
+
+The tangent height at the new input is \(f(2)+22=14+22=36\). Its signed change is 22.
 
 ## Related concepts
 
-This lesson builds on Derivative as slope of tangent line and provides the foundation for Linear approximation of functions, Error propagation with differentials and Differentiability and the total differential.
+This lesson builds on Derivative as slope of tangent line and provides the foundation for Linear approximation of functions and Error propagation with differentials.
