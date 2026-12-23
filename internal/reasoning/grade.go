@@ -74,13 +74,18 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	if verifier == nil {
 		verifier = leanverify.DefaultVerifier()
 	}
+	var disallowed []string
+	if sub.ManualChallenge && len(e.Formal.ManualDisallowed) > 0 {
+		disallowed = append([]string(nil), e.Formal.ManualDisallowed...)
+	}
 	vres := verifier.Verify(ctx, leanverify.Request{
-		Profile:     e.Formal.Profile,
-		Preamble:    e.Formal.Preamble,
-		Header:      e.Formal.Header,
-		TheoremName: e.Formal.TheoremName,
-		GoalType:    e.Formal.GoalType,
-		Body:        sub.ProofBody,
+		Profile:           e.Formal.Profile,
+		Preamble:          e.Formal.Preamble,
+		Header:            e.Formal.Header,
+		TheoremName:       e.Formal.TheoremName,
+		GoalType:          e.Formal.GoalType,
+		Body:              sub.ProofBody,
+		DisallowedTactics: disallowed,
 	})
 	if vres.Unavailable {
 		return Result{
@@ -91,12 +96,13 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	}
 	if vres.Verified {
 		return withExplanation(e, Result{
-			Correct:     true,
-			Score:       100,
-			Feedback:    vres.Feedback,
-			Diagnostics: vres.Diagnostics,
-			Axioms:      vres.Axioms,
-			ElapsedMs:   vres.ElapsedMs,
+			Correct:        true,
+			Score:          100,
+			Feedback:       vres.Feedback,
+			ReferenceProof: e.Formal.ReferenceProof,
+			Diagnostics:    vres.Diagnostics,
+			Axioms:         vres.Axioms,
+			ElapsedMs:      vres.ElapsedMs,
 		})
 	}
 	return Result{
@@ -466,6 +472,83 @@ func Diagnose(e *Exercise, sub Submission) Diagnosis {
 	}
 
 	return d
+}
+
+// DiagnoseFormal analyzes a KindFormalProof submission using the live Lean 4
+// verifier to produce a non-spoiling diagnosis summary (goals and diagnostic
+// error classes) for Socratic coaching. It never exposes ReferenceProof and
+// degrades cleanly to static hints if the verifier is unavailable (ADR-006).
+func DiagnoseFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise, sub Submission) Diagnosis {
+	if e == nil || e.Kind != KindFormalProof || e.Formal == nil {
+		return Diagnose(e, sub)
+	}
+	if strings.TrimSpace(sub.ProofBody) == "" {
+		return Diagnosis{
+			ErrorClass:       "empty_proof",
+			Summary:          "Learner has not written a Lean 4 tactic body yet.",
+			SocraticHint:     formalSocraticHint(e, leanverify.Result{}),
+			SocraticFeedback: "Write one or more Lean 4 tactics inside the proof body, then check the goal state.",
+		}
+	}
+	res := GradeFormal(ctx, verifier, e, sub)
+	if res.Unavailable {
+		return Diagnosis{
+			ErrorClass:       "verifier_unavailable",
+			Summary:          "Lean 4 verifier is temporarily unavailable; guide the learner conceptually from the theorem statement without revealing the exact proof.",
+			SocraticHint:     formalSocraticHint(e, leanverify.Result{}),
+			SocraticFeedback: res.Feedback,
+		}
+	}
+	if res.Correct {
+		return Diagnosis{
+			Correct:          true,
+			Score:            100,
+			ErrorClass:       "correct",
+			Summary:          "Learner's Lean 4 proof already verifies cleanly with standard axioms.",
+			SocraticFeedback: res.Feedback,
+		}
+	}
+	errClass := classifyFormalFailure(res)
+	var sum strings.Builder
+	if len(res.Goals) > 0 {
+		fmt.Fprintf(&sum, "Learner proof has %d remaining goal(s); first goal target is %q.", len(res.Goals), res.Goals[0].Target)
+	} else if len(res.Diagnostics) > 0 {
+		first := strings.SplitN(res.Diagnostics[0].Message, "\n", 2)[0]
+		if len(first) > 140 {
+			first = first[:137] + "..."
+		}
+		fmt.Fprintf(&sum, "Lean 4 reported an error on line %d: %s", res.Diagnostics[0].Line, first)
+	} else {
+		sum.WriteString("Learner submitted a Lean 4 proof body that did not verify yet.")
+	}
+	return Diagnosis{
+		ErrorClass:       errClass,
+		Summary:          sum.String(),
+		SocraticHint:     res.SocraticHint,
+		SocraticFeedback: res.Feedback,
+	}
+}
+
+func classifyFormalFailure(res Result) string {
+	if len(res.Goals) > 0 {
+		return "unsolved_goals"
+	}
+	if len(res.Diagnostics) == 0 {
+		return "formal_proof_incomplete"
+	}
+	msg := strings.ToLower(res.Diagnostics[0].Message)
+	switch {
+	case strings.Contains(msg, "not permitted") || strings.Contains(msg, "forbids"):
+		return "disallowed_construct"
+	case strings.Contains(msg, "type mismatch"):
+		return "type_mismatch"
+	case strings.Contains(msg, "unknown identifier") || strings.Contains(msg, "unknown tactic"):
+		return "unknown_identifier"
+	case strings.Contains(msg, "unexpected token") || strings.Contains(msg, "expected"):
+		return "syntax_error"
+	default:
+		return "tactic_failed"
+	}
 }
 
 func stepText(e *Exercise, id string) string {

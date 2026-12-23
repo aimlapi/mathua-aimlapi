@@ -48,6 +48,7 @@ export function proofSeedAnswer(proof: ProofItem | null | undefined): string {
 export function proofAnswerForOrder(
   proof: ProofItem | null | undefined,
   order: string[],
+  manualChallenge?: boolean,
 ): string {
   if (!proof) return ''
   if (proof.kind === 'proof_order') return proofOrderSubmission(order)
@@ -59,7 +60,7 @@ export function proofAnswerForOrder(
   }
   if (proof.kind === 'formal_proof') {
     const body = order[0] ?? ''
-    return body.trim().length > 0 ? proofFormalSubmission(body) : ''
+    return body.trim().length > 0 ? proofFormalSubmission(body, manualChallenge) : ''
   }
   return ''
 }
@@ -74,6 +75,9 @@ export default function ProofInput({
   onCheckFormal,
   formalCheckBusy = false,
   formalCheckResult = null,
+  manualChallenge = false,
+  onToggleManualChallenge,
+  draftSaved = false,
 }: {
   proof: ProofItem
   order: string[]
@@ -84,6 +88,9 @@ export default function ProofInput({
   onCheckFormal?: (body: string) => void
   formalCheckBusy?: boolean
   formalCheckResult?: FormalCheckRes | null
+  manualChallenge?: boolean
+  onToggleManualChallenge?: () => void
+  draftSaved?: boolean
 }) {
   if (proof.kind === 'formal_proof' && proof.formal) {
     return (
@@ -95,6 +102,9 @@ export default function ProofInput({
         onCheck={onCheckFormal}
         checkBusy={formalCheckBusy}
         checkResult={formalCheckResult}
+        manualChallenge={manualChallenge}
+        onToggleManualChallenge={onToggleManualChallenge}
+        draftSaved={draftSaved}
       />
     )
   }

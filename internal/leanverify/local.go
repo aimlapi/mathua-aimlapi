@@ -49,10 +49,12 @@ type LocalVerifier struct {
 	execTimeout      time.Duration
 	memoryMB         int
 
-	sem              chan struct{}
-	verifiedTotal    atomic.Uint64
-	rejectedTotal    atomic.Uint64
-	unavailableTotal atomic.Uint64
+	sem                chan struct{}
+	activeWorkers      atomic.Int32
+	verifiedTotal      atomic.Uint64
+	rejectedTotal      atomic.Uint64
+	unavailableTotal   atomic.Uint64
+	totalDurationNanos atomic.Uint64
 
 	probeOnce  sync.Once
 	probeErr   error
@@ -203,6 +205,20 @@ func (v *LocalVerifier) Health() (ok bool, leanVersion string, sandboxed bool, d
 	return true, v.leanVer, v.usingBwrap, "ok"
 }
 
+// Stats reports current utilization and counters for Prometheus scraping.
+func (v *LocalVerifier) Stats() RuntimeStats {
+	return RuntimeStats{
+		Mode:               "local",
+		Sandboxed:          v.usingBwrap,
+		PoolSize:           cap(v.sem),
+		ActiveWorkers:      int(v.activeWorkers.Load()),
+		VerifiedTotal:      v.verifiedTotal.Load(),
+		RejectedTotal:      v.rejectedTotal.Load(),
+		UnavailableTotal:   v.unavailableTotal.Load(),
+		TotalDurationNanos: v.totalDurationNanos.Load(),
+	}
+}
+
 func (v *LocalVerifier) buildBwrapArgs(leanArgs []string) []string {
 	args := make([]string, 0, 48)
 	if os.Geteuid() != 0 {
@@ -289,7 +305,11 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 	select {
 	case v.sem <- struct{}{}:
 		waitTimer.Stop()
-		defer func() { <-v.sem }()
+		v.activeWorkers.Add(1)
+		defer func() {
+			v.activeWorkers.Add(-1)
+			<-v.sem
+		}()
 	case <-waitTimer.C:
 		v.unavailableTotal.Add(1)
 		return Result{
@@ -313,7 +333,9 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 	defer cancel()
 
 	stdout, stderr, exitCode, timedOut, execErr := v.execSandboxed(runCtx, source)
-	elapsed := time.Since(start).Milliseconds()
+	dur := time.Since(start)
+	v.totalDurationNanos.Add(uint64(dur.Nanoseconds()))
+	elapsed := dur.Milliseconds()
 
 	if timedOut {
 		// Deterministic heartbeat timeout produces a normal exit code 1 with

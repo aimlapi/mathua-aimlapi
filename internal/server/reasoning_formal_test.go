@@ -3,6 +3,7 @@ package server
 import (
 	"context"
 	"net/http"
+	"strings"
 	"testing"
 
 	"github.com/chuma-beep/mathua/internal/auth"
@@ -143,5 +144,101 @@ func TestReasoningFormalSamplerEntitlement(t *testing.T) {
 	})
 	if status != http.StatusForbidden {
 		t.Fatalf("free non-sampler check status = %d, want 403; body = %s", status, raw)
+	}
+}
+
+func TestReasoningFormalEarnedReferenceProofManualChallengeAndSocratic(t *testing.T) {
+	s, mux, pairA, _ := reasoningAuthMux(t)
+	tokenA, _ := splitToken(t, pairA)
+
+	var seenDisallowed []string
+	s.leanVerifier = stubLeanVerifier{fn: func(_ context.Context, req leanverify.Request) leanverify.Result {
+		seenDisallowed = append([]string(nil), req.DisallowedTactics...)
+		if req.Body == "exact hpq hp" {
+			return leanverify.Result{Verified: true, Feedback: "verified"}
+		}
+		return leanverify.Result{
+			Verified: false,
+			Feedback: "Line 1: unsolved goals",
+			Goals:    []leanverify.Goal{{Hypotheses: []string{"hp : P"}, Target: "P"}},
+			Diagnostics: []leanverify.Diagnostic{
+				{Line: 1, Column: 1, Severity: "error", Message: "unsolved goals\n⊢ P"},
+			},
+		}
+	}}
+
+	// 1. Live check with manual_challenge=true forwards exercise's ManualDisallowed list.
+	status, body, raw := muxJSON(t, mux, http.MethodPost, "/api/reasoning/formal/check", tokenA, map[string]any{
+		"exercise_id":      "reason.formal.dot_product_comm",
+		"proof_body":       "grind",
+		"manual_challenge": true,
+	})
+	if status != http.StatusOK {
+		t.Fatalf("manual check status = %d, body = %s", status, raw)
+	}
+	if len(seenDisallowed) == 0 {
+		t.Fatalf("expected ManualDisallowed to be forwarded on manual_challenge=true")
+	}
+	if _, leaked := body["reference_proof"]; leaked {
+		t.Fatalf("live check must never expose reference_proof")
+	}
+
+	// 2. Earned reference_proof reveal: absent on 1st and 2nd misses, revealed on 3rd miss.
+	for attempt := 1; attempt <= 3; attempt++ {
+		status, body, raw = muxJSON(t, mux, http.MethodPost, "/api/reasoning/attempts", tokenA, map[string]any{
+			"exercise_id": "reason.formal.modus_ponens",
+			"submission": map[string]any{
+				"v":          1,
+				"kind":       string(reasoning.KindFormalProof),
+				"proof_body": "apply hpq",
+			},
+		})
+		if status != http.StatusOK {
+			t.Fatalf("attempt %d status = %d, body = %s", attempt, status, raw)
+		}
+		ref, _ := body["reference_proof"].(string)
+		if attempt < 3 && ref != "" {
+			t.Fatalf("attempt %d leaked reference_proof too early: %q", attempt, ref)
+		}
+		if attempt == 3 && ref == "" {
+			t.Fatalf("attempt 3 should reveal reference_proof after two prior misses; body=%v", body)
+		}
+	}
+
+	// 3. Lean-aware Socratic coaching uses live goal diagnosis without leaking ReferenceProof.
+	status, body, raw = muxJSON(t, mux, http.MethodPost, "/api/socratic/turn", tokenA, map[string]any{
+		"surface":     "reasoning",
+		"exercise_id": "reason.formal.modus_ponens",
+		"last_submission": map[string]any{
+			"v":          1,
+			"kind":       string(reasoning.KindFormalProof),
+			"proof_body": "apply hpq",
+		},
+	})
+	if status != http.StatusOK {
+		t.Fatalf("socratic formal turn status = %d, body = %s", status, raw)
+	}
+	reply, _ := body["reply"].(string)
+	if reply == "" {
+		t.Fatalf("expected non-empty Socratic reply for formal proof; body=%v", body)
+	}
+	if reply == "exact hpq hp" {
+		t.Fatalf("Socratic reply leaked exact ReferenceProof")
+	}
+
+	// 4. Prometheus /metrics exports Lean 4 counters.
+	t.Setenv("MATHUA_METRICS_TOKEN", "test-metrics-token")
+	metricsCode, _, metricsRaw := muxJSON(t, mux, http.MethodGet, "/metrics", "test-metrics-token", nil)
+	if metricsCode != http.StatusOK {
+		t.Fatalf("/metrics status = %d", metricsCode)
+	}
+	for _, want := range []string{
+		"mathua_lean4_verified_total",
+		"mathua_lean4_rejected_total",
+		"mathua_lean4_unavailable_total",
+	} {
+		if !strings.Contains(metricsRaw, want) {
+			t.Fatalf("/metrics missing %q", want)
+		}
 	}
 }

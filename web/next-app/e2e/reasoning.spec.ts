@@ -224,6 +224,7 @@ test('reasoning lab formal proof checks live Infoview goals, verifies and honors
           score: 100,
           feedback: 'Lean 4 kernel verified the proof using standard axioms only.',
           explanation: 'Applying hpq to hp directly produces Q.',
+          reference_proof: 'exact hpq hp',
           axioms: [],
           elapsed_ms: 220,
           created_at: '2026-12-23T00:00:00Z',
@@ -237,13 +238,18 @@ test('reasoning lab formal proof checks live Infoview goals, verifies and honors
   await expect(page.getByRole('heading', { name: 'Prove modus ponens in Lean 4' })).toBeVisible({ timeout: 20_000 })
   await expect(page.getByText(/Server-owned theorem header/)).toBeVisible()
 
-  // Insert tactic via palette, run live Lean check and inspect Infoview goal card.
-  await page.getByRole('button', { name: 'apply', exact: true }).click()
+  // Verify backslash Unicode expansion inside the proof editor (\to + Space -> → ).
   const editor = page.getByRole('textbox', { name: 'Lean 4 proof body' })
+  await editor.click()
+  await editor.pressSequentially('-- P \\to ')
+  await expect(editor).toHaveValue('-- P → ')
+
+  // Insert tactic via palette, run live Lean check and inspect Infoview goal card + jump button.
   await editor.fill('apply hpq')
   await page.getByRole('button', { name: 'Check proof (Lean 4)' }).click()
   await expect(page.getByText('⊢ P')).toBeVisible()
-  await expect(page.getByText('Line 1, col 1')).toBeVisible()
+  await page.getByRole('button', { name: 'Line 1, col 1' }).click()
+  await expect(editor).toBeFocused()
 
   // First submit simulates ADR-006 verifier outage: must not penalize or show 0 / 100.
   await editor.fill('exact hpq hp')
@@ -251,10 +257,12 @@ test('reasoning lab formal proof checks live Infoview goals, verifies and honors
   await expect(page.getByText(/Verifier temporarily unavailable · No attempt recorded/)).toBeVisible()
   await expect(page.getByText(/Best 0 \/ 100/)).toHaveCount(0)
 
-  // Second submit succeeds through the Lean 4 kernel.
+  // Second submit succeeds through the Lean 4 kernel and exposes earned reference proof disclosure.
   await page.getByRole('button', { name: 'Submit answer' }).click()
   await expect(page.getByText(/Correct · 100 \/ 100/)).toBeVisible()
   await expect(page.getByText(/Lean 4 kernel verified · Axioms:/)).toBeVisible()
+  await page.getByRole('button', { name: 'Compare with reference Lean 4 proof' }).click()
+  await expect(page.locator('pre').filter({ hasText: 'exact hpq hp' })).toBeVisible()
   expect(lastSubmitted?.submission?.kind).toBe('formal_proof')
   expect(lastSubmitted?.submission?.proof_body).toBe('exact hpq hp')
 })

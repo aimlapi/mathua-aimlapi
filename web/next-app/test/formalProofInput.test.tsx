@@ -1,15 +1,18 @@
 import { describe, expect, it, vi } from 'vitest'
 import { fireEvent, render, screen } from '@testing-library/react'
-import FormalProofInput from '../components/proof/FormalProofInput'
+import FormalProofInput, { expandLeanBackslash } from '../components/proof/FormalProofInput'
 import type { ReasoningFormalSpec } from '../lib/api'
 
 const sampleFormal: ReasoningFormalSpec = {
   profile: 'init_std',
+  track: '1. Propositional Logic',
+  track_order: 1,
   header: 'theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by',
   theorem_name: 'modus_ponens',
   starter_body: '',
-  allowed_tactics: ['exact', 'apply'],
+  allowed_tactics: ['exact', 'apply', 'omega'],
   tactic_hints: ['Try applying hpq to reduce the goal from Q to P.'],
+  manual_disallowed: ['omega'],
 }
 
 describe('FormalProofInput workbench', () => {
@@ -96,5 +99,55 @@ describe('FormalProofInput workbench', () => {
 
     expect(screen.getByText(/Goals accomplished/)).toBeTruthy()
     expect(screen.getByText(/none \(pure constructive term\)/)).toBeTruthy()
+  })
+
+  it('expands Lean backslash Unicode abbreviations on Space and renders multi-goal branch cards', () => {
+    expect(expandLeanBackslash('P \\to', 5, ' ')).toEqual({ nextText: 'P → ', nextCursor: 4 })
+    expect(expandLeanBackslash('\\<h.2, h.1\\>', 2, '')).toEqual({ nextText: '⟨h.2, h.1\\>', nextCursor: 1 })
+    expect(expandLeanBackslash('plain text', 10, ' ')).toBeNull()
+
+    const onChange = vi.fn()
+    const onToggleManual = vi.fn()
+    const { container } = render(
+      <FormalProofInput
+        formal={sampleFormal}
+        value={'P \\to'}
+        onChange={onChange}
+        manualChallenge={true}
+        onToggleManualChallenge={onToggleManual}
+        draftSaved={true}
+        checkResult={{
+          exercise_id: 'reason.formal.modus_ponens',
+          verified: false,
+          feedback: 'Line 1: unsolved goals',
+          goals: [
+            { hypotheses: ['h : P ∧ Q'], target: 'Q' },
+            { hypotheses: ['h : P ∧ Q'], target: 'P' },
+          ],
+          diagnostics: [{ line: 1, column: 2, severity: 'error', message: 'unsolved goals' }],
+        }}
+      />,
+    )
+
+    const editor = screen.getByRole('textbox', { name: 'Lean 4 proof body' }) as HTMLTextAreaElement
+    editor.setSelectionRange(5, 5)
+    fireEvent.keyDown(editor, { key: ' ' })
+    expect(onChange).toHaveBeenCalledWith('P → ')
+
+    expect(screen.getByText('Goal 1 of 2')).toBeTruthy()
+    expect(screen.getByText('Goal 2 of 2')).toBeTruthy()
+    expect(screen.getByText(/Draft saved locally/)).toBeTruthy()
+    expect(container.querySelector('[data-line-severity="error"]')).not.toBeNull()
+
+    // Manual mode disables blocked tactic chip and allows toggling.
+    const omegaBtn = screen.getByRole('button', { name: 'omega' }) as HTMLButtonElement
+    expect(omegaBtn.disabled).toBe(true)
+    fireEvent.click(screen.getByRole('button', { name: /Manual mode/ }))
+    expect(onToggleManual).toHaveBeenCalledTimes(1)
+
+    // Clicking diagnostic line badge focuses editor at line 1 col 2.
+    fireEvent.click(screen.getByRole('button', { name: 'Line 1, col 2' }))
+    expect(document.activeElement).toBe(editor)
+    expect(editor.selectionStart).toBe(1)
   })
 })

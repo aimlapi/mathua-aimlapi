@@ -21,12 +21,28 @@ const (
 // Preamble, Header, TheoremName and GoalType are always supplied by the server's
 // private exercise catalogue, never trusted from the browser.
 type Request struct {
-	Profile     string `json:"profile"`
-	Preamble    string `json:"preamble,omitempty"`
-	Header      string `json:"header"`
-	TheoremName string `json:"theorem_name"`
-	GoalType    string `json:"goal_type"`
-	Body        string `json:"body"`
+	Profile           string   `json:"profile"`
+	Preamble          string   `json:"preamble,omitempty"`
+	Header            string   `json:"header"`
+	TheoremName       string   `json:"theorem_name"`
+	GoalType          string   `json:"goal_type"`
+	Body              string   `json:"body"`
+	DisallowedTactics []string `json:"disallowed_tactics,omitempty"`
+}
+
+// RuntimeStats exposes Lean 4 verifier utilization and circuit-breaker state
+// for Prometheus scraping (mirroring grader.SymPyRuntimeStats).
+type RuntimeStats struct {
+	Mode               string
+	Sandboxed          bool
+	PoolSize           int
+	ActiveWorkers      int
+	CircuitOpen        bool
+	VerifiedTotal      uint64
+	RejectedTotal      uint64
+	UnavailableTotal   uint64
+	TotalDurationNanos uint64
+	RemoteFailures     int64
 }
 
 // Diagnostic is one structured Lean 4 compiler message mapped back to 1-based

@@ -1,10 +1,12 @@
 package server
 
 import (
+	"context"
 	"encoding/json"
 	"net/http"
 	"net/url"
 	"strings"
+	"time"
 
 	"github.com/chuma-beep/mathua/internal/ai"
 	"github.com/chuma-beep/mathua/internal/entitlements"
@@ -104,7 +106,14 @@ func (s *Server) handleSocraticTurn(w http.ResponseWriter, r *http.Request) {
 		if req.LastSubmission != nil {
 			sub = *req.LastSubmission
 		}
-		diag := reasoning.Diagnose(ex, sub)
+		var diag reasoning.Diagnosis
+		if ex.Kind == reasoning.KindFormalProof {
+			diagCtx, cancel := context.WithTimeout(r.Context(), 4*time.Second)
+			diag = reasoning.DiagnoseFormal(diagCtx, s.formalVerifier(), ex, sub)
+			cancel()
+		} else {
+			diag = reasoning.Diagnose(ex, sub)
+		}
 		fallbackReply = diag.SocraticHint
 		if fallbackReply == "" {
 			fallbackReply = "What exact hypothesis in the claim would fail first if you test a simple boundary case?"

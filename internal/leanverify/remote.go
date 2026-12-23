@@ -34,8 +34,10 @@ type RemoteVerifier struct {
 	consecutiveFailures int
 	openUntil           time.Time
 
-	verifiedTotal    atomic.Uint64
-	unavailableTotal atomic.Uint64
+	verifiedTotal      atomic.Uint64
+	rejectedTotal      atomic.Uint64
+	unavailableTotal   atomic.Uint64
+	totalDurationNanos atomic.Uint64
 }
 
 // NewRemoteVerifier creates a remote HTTP Lean 4 verifier client.
@@ -98,9 +100,11 @@ func waitRetry(ctx context.Context) bool {
 
 // Verify posts a formal proof verification request to the remote Lean 4 service.
 func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
+	start := time.Now()
 	// Run static body validation locally first to save round trips and fail fast
 	// on obvious syntax/policy errors.
-	if err := ValidateBody(req.Body); err != nil {
+	if err := ValidateBodyWithDisallowed(req.Body, req.DisallowedTactics); err != nil {
+		c.rejectedTotal.Add(1)
 		return Result{
 			Verified: false,
 			Feedback: err.Error(),
@@ -174,23 +178,46 @@ func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
 			break
 		}
 		if out.Unavailable {
+			c.totalDurationNanos.Add(uint64(time.Since(start).Nanoseconds()))
 			c.recordFailure(time.Now())
 			c.unavailableTotal.Add(1)
 			return out
 		}
+		c.totalDurationNanos.Add(uint64(time.Since(start).Nanoseconds()))
 		c.recordSuccess()
 		if out.Verified {
 			c.verifiedTotal.Add(1)
+		} else {
+			c.rejectedTotal.Add(1)
 		}
 		return out
 	}
 
+	c.totalDurationNanos.Add(uint64(time.Since(start).Nanoseconds()))
 	c.recordFailure(time.Now())
 	c.unavailableTotal.Add(1)
 	return Result{
 		Verified:    false,
 		Unavailable: true,
 		Feedback:    failureFeedback,
+	}
+}
+
+// Stats reports remote verifier counters and circuit-breaker state.
+func (c *RemoteVerifier) Stats() RuntimeStats {
+	c.mu.Lock()
+	open := !c.openUntil.IsZero() && time.Now().Before(c.openUntil)
+	fails := int64(c.consecutiveFailures)
+	c.mu.Unlock()
+	return RuntimeStats{
+		Mode:               "remote",
+		Sandboxed:          true,
+		CircuitOpen:        open,
+		VerifiedTotal:      c.verifiedTotal.Load(),
+		RejectedTotal:      c.rejectedTotal.Load(),
+		UnavailableTotal:   c.unavailableTotal.Load(),
+		TotalDurationNanos: c.totalDurationNanos.Load(),
+		RemoteFailures:     fails,
 	}
 }
 
@@ -216,4 +243,16 @@ func DefaultVerifier() Verifier {
 		defaultInst = NewLocalVerifier(LocalConfig{})
 	}
 	return defaultInst
+}
+
+// Stats returns RuntimeStats for the active default verifier (local or remote).
+func Stats() RuntimeStats {
+	switch v := DefaultVerifier().(type) {
+	case *RemoteVerifier:
+		return v.Stats()
+	case *LocalVerifier:
+		return v.Stats()
+	default:
+		return RuntimeStats{Mode: "custom"}
+	}
 }

@@ -115,6 +115,10 @@ type Exercise struct {
 	Steps        []Step
 	Dependencies []Dependency
 
+	// PairedExerciseID optionally cross-links a proof_order exercise with its
+	// Lean 4 formal_proof counterpart (bidirectional).
+	PairedExerciseID string
+
 	// Formal backs interactive Lean 4 formal-proof exercises.
 	Formal *FormalSpec
 }
@@ -122,26 +126,32 @@ type Exercise struct {
 // FormalSpec is the private Lean 4 formal-proof specification. GoalType and
 // ReferenceProof never leave the server; the browser receives PublicFormalSpec.
 type FormalSpec struct {
-	Profile        string
-	Preamble       string
-	Header         string
-	TheoremName    string
-	GoalType       string
-	StarterBody    string
-	AllowedTactics []string
-	TacticHints    []string
-	ReferenceProof string
+	Profile          string
+	Track            string
+	TrackOrder       int
+	Preamble         string
+	Header           string
+	TheoremName      string
+	GoalType         string
+	StarterBody      string
+	AllowedTactics   []string
+	TacticHints      []string
+	ManualDisallowed []string
+	ReferenceProof   string
 }
 
 // PublicFormalSpec is the browser-safe view of a Lean 4 formal-proof exercise.
 type PublicFormalSpec struct {
-	Profile        string   `json:"profile"`
-	Preamble       string   `json:"preamble,omitempty"`
-	Header         string   `json:"header"`
-	TheoremName    string   `json:"theorem_name"`
-	StarterBody    string   `json:"starter_body,omitempty"`
-	AllowedTactics []string `json:"allowed_tactics,omitempty"`
-	TacticHints    []string `json:"tactic_hints,omitempty"`
+	Profile          string   `json:"profile"`
+	Track            string   `json:"track,omitempty"`
+	TrackOrder       int      `json:"track_order,omitempty"`
+	Preamble         string   `json:"preamble,omitempty"`
+	Header           string   `json:"header"`
+	TheoremName      string   `json:"theorem_name"`
+	StarterBody      string   `json:"starter_body,omitempty"`
+	AllowedTactics   []string `json:"allowed_tactics,omitempty"`
+	TacticHints      []string `json:"tactic_hints,omitempty"`
+	ManualDisallowed []string `json:"manual_disallowed,omitempty"`
 }
 
 // Verdict is the private classification of a counterexample candidate.
@@ -153,31 +163,33 @@ type Verdict struct {
 // PublicExercise is what the browser receives. It has no roles, verdicts,
 // answer ids or dependency edges.
 type PublicExercise struct {
-	ID           string            `json:"id"`
-	Kind         Kind              `json:"kind"`
-	Title        string            `json:"title"`
-	ConceptID    string            `json:"concept_id"`
-	ConceptLabel string            `json:"concept_label"`
-	Domain       string            `json:"domain"`
-	KPOrdinal    int               `json:"kp_ordinal"`
-	KPLabel      string            `json:"kp_label"`
-	Prompt       string            `json:"prompt"`
-	Origin       Provenance        `json:"origin"`
-	IsSampler    bool              `json:"is_sampler,omitempty"`
-	Options      []Option          `json:"options,omitempty"`
-	Steps        []Step            `json:"steps,omitempty"`
-	Formal       *PublicFormalSpec `json:"formal,omitempty"`
+	ID               string            `json:"id"`
+	Kind             Kind              `json:"kind"`
+	Title            string            `json:"title"`
+	ConceptID        string            `json:"concept_id"`
+	ConceptLabel     string            `json:"concept_label"`
+	Domain           string            `json:"domain"`
+	KPOrdinal        int               `json:"kp_ordinal"`
+	KPLabel          string            `json:"kp_label"`
+	Prompt           string            `json:"prompt"`
+	Origin           Provenance        `json:"origin"`
+	IsSampler        bool              `json:"is_sampler,omitempty"`
+	PairedExerciseID string            `json:"paired_exercise_id,omitempty"`
+	Options          []Option          `json:"options,omitempty"`
+	Steps            []Step            `json:"steps,omitempty"`
+	Formal           *PublicFormalSpec `json:"formal,omitempty"`
 }
 
 // Submission is the learner's answer. Version is optional on the wire and
 // defaults to 1.
 type Submission struct {
-	Version     int      `json:"v,omitempty"`
-	Kind        Kind     `json:"kind,omitempty"`
-	Selected    []string `json:"selected,omitempty"`
-	Order       []string `json:"order,omitempty"`
-	CandidateID string   `json:"candidate_id,omitempty"`
-	ProofBody   string   `json:"proof_body,omitempty"`
+	Version         int      `json:"v,omitempty"`
+	Kind            Kind     `json:"kind,omitempty"`
+	Selected        []string `json:"selected,omitempty"`
+	Order           []string `json:"order,omitempty"`
+	CandidateID     string   `json:"candidate_id,omitempty"`
+	ProofBody       string   `json:"proof_body,omitempty"`
+	ManualChallenge bool     `json:"manual_challenge,omitempty"`
 }
 
 // Result is the verdict shown to the learner. Score is 0 to 100. Explanation
@@ -185,16 +197,17 @@ type Submission struct {
 // server decides the learner has earned it: on a correct answer, or after a
 // second miss. Grade itself attaches it on a correct answer.
 type Result struct {
-	Correct      bool                    `json:"correct"`
-	Unavailable  bool                    `json:"unavailable,omitempty"`
-	Score        int                     `json:"score"`
-	Feedback     string                  `json:"feedback"`
-	SocraticHint string                  `json:"socratic_hint,omitempty"`
-	Explanation  string                  `json:"explanation,omitempty"`
-	Diagnostics  []leanverify.Diagnostic `json:"diagnostics,omitempty"`
-	Goals        []leanverify.Goal       `json:"goals,omitempty"`
-	Axioms       []string                `json:"axioms,omitempty"`
-	ElapsedMs    int64                   `json:"elapsed_ms,omitempty"`
+	Correct        bool                    `json:"correct"`
+	Unavailable    bool                    `json:"unavailable,omitempty"`
+	Score          int                     `json:"score"`
+	Feedback       string                  `json:"feedback"`
+	SocraticHint   string                  `json:"socratic_hint,omitempty"`
+	Explanation    string                  `json:"explanation,omitempty"`
+	ReferenceProof string                  `json:"reference_proof,omitempty"`
+	Diagnostics    []leanverify.Diagnostic `json:"diagnostics,omitempty"`
+	Goals          []leanverify.Goal       `json:"goals,omitempty"`
+	Axioms         []string                `json:"axioms,omitempty"`
+	ElapsedMs      int64                   `json:"elapsed_ms,omitempty"`
 }
 
 // Diagnosis is the structured server-side error analysis for one reasoning
@@ -230,17 +243,18 @@ func normalizeKind(kind Kind) Kind {
 // nothing about the canonical order.
 func (e *Exercise) Public() PublicExercise {
 	p := PublicExercise{
-		ID:           e.ID,
-		Kind:         e.Kind,
-		Title:        e.Title,
-		ConceptID:    e.ConceptID,
-		ConceptLabel: e.ConceptLabel,
-		Domain:       e.Domain,
-		KPOrdinal:    e.KPOrdinal,
-		KPLabel:      e.KPLabel,
-		Prompt:       e.Prompt,
-		Origin:       e.Origin,
-		IsSampler:    e.IsSampler,
+		ID:               e.ID,
+		Kind:             e.Kind,
+		Title:            e.Title,
+		ConceptID:        e.ConceptID,
+		ConceptLabel:     e.ConceptLabel,
+		Domain:           e.Domain,
+		KPOrdinal:        e.KPOrdinal,
+		KPLabel:          e.KPLabel,
+		Prompt:           e.Prompt,
+		Origin:           e.Origin,
+		IsSampler:        e.IsSampler,
+		PairedExerciseID: e.PairedExerciseID,
 	}
 	if len(e.Options) > 0 {
 		options := make([]Option, len(e.Options))
@@ -258,13 +272,16 @@ func (e *Exercise) Public() PublicExercise {
 	}
 	if e.Formal != nil {
 		p.Formal = &PublicFormalSpec{
-			Profile:        e.Formal.Profile,
-			Preamble:       e.Formal.Preamble,
-			Header:         e.Formal.Header,
-			TheoremName:    e.Formal.TheoremName,
-			StarterBody:    e.Formal.StarterBody,
-			AllowedTactics: append([]string(nil), e.Formal.AllowedTactics...),
-			TacticHints:    append([]string(nil), e.Formal.TacticHints...),
+			Profile:          e.Formal.Profile,
+			Track:            e.Formal.Track,
+			TrackOrder:       e.Formal.TrackOrder,
+			Preamble:         e.Formal.Preamble,
+			Header:           e.Formal.Header,
+			TheoremName:      e.Formal.TheoremName,
+			StarterBody:      e.Formal.StarterBody,
+			AllowedTactics:   append([]string(nil), e.Formal.AllowedTactics...),
+			TacticHints:      append([]string(nil), e.Formal.TacticHints...),
+			ManualDisallowed: append([]string(nil), e.Formal.ManualDisallowed...),
 		}
 	}
 	return p

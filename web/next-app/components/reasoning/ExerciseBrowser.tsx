@@ -145,6 +145,29 @@ export default function ExerciseBrowser({
     }
   }
 
+  const formalTrackGroups = useMemo(() => {
+    if (kind !== 'formal_proof') return null
+    const groups = new Map<string, ReasoningExercise[]>()
+    const sorted = visible.slice().sort((a, b) => {
+      const oa = a.formal?.track_order ?? 999
+      const ob = b.formal?.track_order ?? 999
+      if (oa !== ob) return oa - ob
+      return a.id.localeCompare(b.id)
+    })
+    for (const ex of sorted) {
+      const track = ex.formal?.track ?? 'Formal proofs'
+      const list = groups.get(track) ?? []
+      list.push(ex)
+      groups.set(track, list)
+    }
+    if (groups.size === 0) return null
+    return Array.from(groups.entries()).map(([track, items]) => ({
+      track,
+      items,
+      solved: items.filter((ex) => rollup[ex.id]?.solved).length,
+    }))
+  }, [kind, visible, rollup])
+
   const Wrapper = isDrawer ? 'div' : 'section'
 
   return (
@@ -378,6 +401,56 @@ export default function ExerciseBrowser({
               </button>
             </div>
           )
+        ) : formalTrackGroups ? (
+          <div className="space-y-3">
+            {formalTrackGroups.map((group) => (
+              <div key={group.track} className="space-y-1">
+                <div className="flex items-center justify-between gap-2 border-b border-mathua-border px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+                  <span className="truncate">{group.track}</span>
+                  <span className="shrink-0">
+                    {group.solved}/{group.items.length}
+                  </span>
+                </div>
+                {group.items.map((exercise) => {
+                  const active = exercise.id === selectedID
+                  const badge = statusTag(exercise.id)
+                  const isSolved = statusOf(exercise.id) === 'solved'
+                  return (
+                    <button
+                      key={exercise.id}
+                      type="button"
+                      onClick={() => onSelect(exercise.id)}
+                      aria-current={active ? 'true' : undefined}
+                      className={`w-full border px-3 py-2.5 text-left transition-colors ${
+                        active
+                          ? 'border-mathua-blue bg-mathua-blue-faint'
+                          : 'border-transparent bg-mathua-surface hover:border-mathua-border hover:bg-mathua-bg'
+                      }`}
+                    >
+                      <div className="flex items-start justify-between gap-2">
+                        <span
+                          className={`text-xs leading-snug line-clamp-2 ${
+                            active ? 'font-medium text-mathua-primary' : 'text-mathua-primary'
+                          }`}
+                        >
+                          {exercise.title}
+                        </span>
+                        <span
+                          className={`shrink-0 inline-flex items-center gap-1 border px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${badge.tone}`}
+                        >
+                          {isSolved && <Check size={9} isAnimated={false} />}
+                          <span>{badge.label}</span>
+                        </span>
+                      </div>
+                      <p className="mt-1 truncate font-mono text-[10px] text-mathua-muted">
+                        {exercise.concept_label} · {reasoningKindLabel(exercise.kind)}
+                      </p>
+                    </button>
+                  )
+                })}
+              </div>
+            ))}
+          </div>
         ) : (
           visible.map((exercise) => {
             const active = exercise.id === selectedID

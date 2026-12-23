@@ -188,3 +188,35 @@ func TestLocalVerifierLiveLean4AndAdversarialProbes(t *testing.T) {
 		t.Fatalf("expected Unavailable=true when Lean binary is missing; got %+v", resMiss)
 	}
 }
+
+func TestValidateBodyWithDisallowedAndStats(t *testing.T) {
+	if err := ValidateBodyWithDisallowed("omega", []string{"omega", "grind"}); err == nil {
+		t.Fatalf("expected manual challenge mode to reject omega")
+	}
+	if err := ValidateBodyWithDisallowed("-- omega in comment\nexact rfl", []string{"omega", "grind"}); err != nil {
+		t.Fatalf("comment mentioning disallowed tactic should pass: %v", err)
+	}
+	if err := ValidateBodyWithDisallowed("omega", nil); err != nil {
+		t.Fatalf("omega should pass when disallowed list is empty: %v", err)
+	}
+
+	v := NewLocalVerifier(LocalConfig{LeanBin: "/nonexistent/lean"})
+	_ = v.Verify(context.Background(), Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem t : True := by",
+		TheoremName: "t",
+		GoalType:    "True",
+		Body:        "sorry",
+	})
+	_ = v.Verify(context.Background(), Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem t : True := by",
+		TheoremName: "t",
+		GoalType:    "True",
+		Body:        "trivial",
+	})
+	st := v.Stats()
+	if st.Mode != "local" || st.RejectedTotal != 1 || st.UnavailableTotal != 1 {
+		t.Fatalf("unexpected local stats: %+v", st)
+	}
+}

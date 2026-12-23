@@ -335,4 +335,69 @@ describe('the Reasoning Lab page', () => {
     expect(await screen.findByText('What invariant must hold after shrinking the interval?')).toBeTruthy()
     expect(screen.getByText('Using your model')).toBeTruthy()
   })
+
+  it('navigates paired informal-to-formal drills, groups formal tracks and reveals earned reference proof', async () => {
+    const pairedOrder = {
+      ...exercises[0],
+      id: 'reason.proof.sum_formula',
+      title: 'The sum of the first n integers',
+      paired_exercise_id: 'reason.formal.induction_sum',
+    }
+    const pairedFormal = {
+      id: 'reason.formal.induction_sum',
+      kind: 'formal_proof',
+      title: 'Prove the triangular sum formula by induction',
+      concept_id: 'discrete.proof.induction',
+      concept_label: 'Mathematical induction',
+      domain: 'discrete_math',
+      kp_ordinal: 2,
+      kp_label: 'Mathematical induction',
+      prompt: 'Prove $2 \\sum k = n(n+1)$.',
+      origin: { source_title: 'Induction', note: 'Original wording.' },
+      paired_exercise_id: 'reason.proof.sum_formula',
+      formal: {
+        profile: 'init_std',
+        track: '3. Induction and Invariants',
+        track_order: 11,
+        header: 'theorem twice_triSum (n : Nat) : 2 * triSum n = n * (n + 1) := by',
+        theorem_name: 'twice_triSum',
+        starter_body: 'induction n',
+        allowed_tactics: ['induction', 'rfl', 'grind'],
+      },
+    }
+    listExercises.mockResolvedValue({
+      exercises: [pairedOrder, pairedFormal],
+      domain_counts: { data_structures_algorithms: 1, discrete_math: 1 },
+      is_sampler: false,
+    })
+    submitAttempt.mockResolvedValue({
+      attempt_id: 9,
+      exercise_id: pairedFormal.id,
+      kind: 'formal_proof',
+      concept_id: pairedFormal.concept_id,
+      correct: true,
+      score: 100,
+      feedback: 'Lean 4 kernel verified the proof using standard axioms only.',
+      explanation: 'Base case and inductive step both close cleanly.',
+      reference_proof: 'induction n with\n| zero => rfl',
+      axioms: [],
+      created_at: '2026-12-23T00:00:00Z',
+    })
+
+    render(<ReasoningPage />)
+    await screen.findAllByText('The sum of the first n integers')
+    fireEvent.click(screen.getByRole('button', { name: 'Formalize in Lean 4 →' }))
+    await screen.findByRole('heading', { name: 'Prove the triangular sum formula by induction' })
+
+    // Filtering by Formal proof renders the track group header.
+    fireEvent.change(screen.getByRole('combobox', { name: 'Filter by exercise type' }), {
+      target: { value: 'formal_proof' },
+    })
+    expect(screen.getByText('3. Induction and Invariants')).toBeTruthy()
+
+    // Submitting a verified proof reveals the collapsible earned reference proof disclosure.
+    fireEvent.click(screen.getByRole('button', { name: 'Submit answer' }))
+    fireEvent.click(await screen.findByRole('button', { name: 'Compare with reference Lean 4 proof' }))
+    expect(screen.getByText(/induction n with/)).toBeTruthy()
+  })
 })

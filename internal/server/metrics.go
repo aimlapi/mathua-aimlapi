@@ -13,6 +13,7 @@ import (
 	"time"
 
 	"github.com/chuma-beep/mathua/internal/grader"
+	"github.com/chuma-beep/mathua/internal/leanverify"
 )
 
 var httpLatencyBuckets = []float64{0.01, 0.025, 0.05, 0.1, 0.25, 0.5, 1.0, 2.5}
@@ -216,6 +217,22 @@ func (s *Server) handleMetrics(w http.ResponseWriter, r *http.Request) {
 	fmt.Fprintf(&b, "mathua_sympy_pool_size{mode=%q} %d\n", sym.Mode, sym.PoolSize)
 	fmt.Fprintf(&b, "mathua_sympy_idle_workers{mode=%q} %d\n", sym.Mode, sym.IdleWorkers)
 	fmt.Fprintf(&b, "mathua_sympy_circuit_open{mode=%q} %d\n", sym.Mode, circuitOpen)
+
+	// Lean 4 formal verifier pool / remote service metrics.
+	leanStats := leanverify.Stats()
+	leanCircuitOpen := 0
+	if leanStats.CircuitOpen {
+		leanCircuitOpen = 1
+	}
+	b.WriteString("# HELP mathua_lean4_verified_total Total Lean 4 formal proofs verified.\n")
+	b.WriteString("# TYPE mathua_lean4_verified_total counter\n")
+	fmt.Fprintf(&b, "mathua_lean4_verified_total{mode=%q} %d\n", leanStats.Mode, leanStats.VerifiedTotal)
+	fmt.Fprintf(&b, "mathua_lean4_rejected_total{mode=%q} %d\n", leanStats.Mode, leanStats.RejectedTotal)
+	fmt.Fprintf(&b, "mathua_lean4_unavailable_total{mode=%q} %d\n", leanStats.Mode, leanStats.UnavailableTotal)
+	fmt.Fprintf(&b, "mathua_lean4_duration_seconds_total{mode=%q} %.6f\n", leanStats.Mode, float64(leanStats.TotalDurationNanos)/1e9)
+	fmt.Fprintf(&b, "mathua_lean4_pool_size{mode=%q} %d\n", leanStats.Mode, leanStats.PoolSize)
+	fmt.Fprintf(&b, "mathua_lean4_active_workers{mode=%q} %d\n", leanStats.Mode, leanStats.ActiveWorkers)
+	fmt.Fprintf(&b, "mathua_lean4_circuit_open{mode=%q} %d\n", leanStats.Mode, leanCircuitOpen)
 
 	// Rate-limiter cardinality and rejections.
 	b.WriteString("# HELP mathua_ratelimit_keys Active keys currently tracked in rate limiter.\n")

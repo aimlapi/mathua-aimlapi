@@ -91,6 +91,7 @@ func cloneExercise(e Exercise) Exercise {
 		cp := *e.Formal
 		cp.AllowedTactics = append([]string(nil), e.Formal.AllowedTactics...)
 		cp.TacticHints = append([]string(nil), e.Formal.TacticHints...)
+		cp.ManualDisallowed = append([]string(nil), e.Formal.ManualDisallowed...)
 		out.Formal = &cp
 	}
 	return out

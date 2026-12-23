@@ -1,6 +1,6 @@
 'use client'
 
-import { type RefObject } from 'react'
+import { useEffect, useState, type RefObject } from 'react'
 import Link from 'next/link'
 import KatexContent from '../KatexContent'
 import ProofInput from '../proof/ProofInput'
@@ -42,6 +42,11 @@ interface ExerciseStageProps {
   onCheckFormal?: (body: string) => void
   formalCheckBusy?: boolean
   formalCheckResult?: FormalCheckRes | null
+  manualChallenge?: boolean
+  onToggleManualChallenge?: () => void
+  draftSaved?: boolean
+  pairedExercise?: ReasoningExercise | null
+  onOpenPairedExercise?: (id: string) => void
 }
 
 export default function ExerciseStage({
@@ -71,7 +76,17 @@ export default function ExerciseStage({
   onCheckFormal,
   formalCheckBusy,
   formalCheckResult,
+  manualChallenge,
+  onToggleManualChallenge,
+  draftSaved,
+  pairedExercise,
+  onOpenPairedExercise,
 }: ExerciseStageProps) {
+  const [refProofOpen, setRefProofOpen] = useState(false)
+
+  useEffect(() => {
+    setRefProofOpen(false)
+  }, [exercise?.id, result?.attempt_id])
   if (!exercise || !proof) {
     return (
       <article
@@ -192,6 +207,24 @@ export default function ExerciseStage({
             <p className="border-t border-mathua-border pt-2.5 font-mono text-[11px] leading-relaxed text-mathua-muted">
               {REASONING_KIND_HINT[exercise.kind]}
             </p>
+            {pairedExercise && onOpenPairedExercise && (
+              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-mathua-border pt-2.5">
+                <span className="font-mono text-[11px] text-mathua-secondary">
+                  {pairedExercise.kind === 'formal_proof'
+                    ? 'Paired Lean 4 drill available for this theorem.'
+                    : 'Paired proof-order drill available for this theorem.'}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => onOpenPairedExercise(pairedExercise.id)}
+                  className="font-mono text-[11px] text-mathua-blue hover:underline"
+                >
+                  {pairedExercise.kind === 'formal_proof'
+                    ? 'Formalize in Lean 4 →'
+                    : 'Review proof-order drill →'}
+                </button>
+              </div>
+            )}
           </div>
 
           {/* Interactive answer surface */}
@@ -205,6 +238,9 @@ export default function ExerciseStage({
               onCheckFormal={onCheckFormal}
               formalCheckBusy={formalCheckBusy}
               formalCheckResult={formalCheckResult}
+              manualChallenge={manualChallenge}
+              onToggleManualChallenge={onToggleManualChallenge}
+              draftSaved={draftSaved}
             />
           </div>
 
@@ -286,6 +322,28 @@ export default function ExerciseStage({
               {result.explanation && (
                 <div className="border-t border-mathua-border pt-2.5 overflow-x-auto text-xs leading-relaxed text-mathua-secondary">
                   <KatexContent>{result.explanation}</KatexContent>
+                </div>
+              )}
+
+              {result.reference_proof && (
+                <div className="border-t border-mathua-border pt-2.5 space-y-2">
+                  <button
+                    type="button"
+                    aria-expanded={refProofOpen}
+                    onClick={() => setRefProofOpen((open) => !open)}
+                    className="font-mono text-[11px] text-mathua-blue hover:underline"
+                  >
+                    {refProofOpen
+                      ? 'Hide reference Lean 4 proof'
+                      : result.correct
+                        ? 'Compare with reference Lean 4 proof'
+                        : 'Reveal worked Lean 4 proof'}
+                  </button>
+                  {refProofOpen && (
+                    <pre className="overflow-x-auto border border-mathua-border bg-mathua-bg p-3 font-mono text-xs leading-relaxed text-mathua-primary">
+                      {result.reference_proof}
+                    </pre>
+                  )}
                 </div>
               )}
             </div>

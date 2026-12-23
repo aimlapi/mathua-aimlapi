@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import { Check, Lightbulb, Play } from '../icons'
 import type { FormalCheckRes, ReasoningFormalSpec } from '../../lib/api'
 
@@ -24,6 +24,60 @@ const TACTIC_HELP: Record<string, { snippet: string; note: string }> = {
 
 const LEAN_SYMBOLS = ['→', '↔', '∧', '∨', '¬', '∀', '∃', '≤', '≥', '≠', '⟨', '⟩', '←'] as const
 
+export const LEAN_BACKSLASH_ABBREVS: Record<string, string> = {
+  '\\to': '→',
+  '\\r': '→',
+  '\\l': '←',
+  '\\<-': '←',
+  '\\iff': '↔',
+  '\\lr': '↔',
+  '\\and': '∧',
+  '\\or': '∨',
+  '\\not': '¬',
+  '\\neg': '¬',
+  '\\forall': '∀',
+  '\\exists': '∃',
+  '\\le': '≤',
+  '\\ge': '≥',
+  '\\ne': '≠',
+  '\\<': '⟨',
+  '\\langle': '⟨',
+  '\\>': '⟩',
+  '\\rangle': '⟩',
+}
+
+/**
+ * Expands a Lean backslash abbreviation immediately before `cursor` (e.g. `\to` -> `→`).
+ * Returns null if the text before the cursor does not end with a known shortcut.
+ */
+export function expandLeanBackslash(
+  text: string,
+  cursor: number,
+  appendChar: string,
+): { nextText: string; nextCursor: number } | null {
+  const before = text.slice(0, cursor)
+  const slashIdx = before.lastIndexOf('\\')
+  if (slashIdx < 0) return null
+  const token = before.slice(slashIdx)
+  const replacement = LEAN_BACKSLASH_ABBREVS[token]
+  if (!replacement) return null
+  const inserted = replacement + appendChar
+  const nextText = text.slice(0, slashIdx) + inserted + text.slice(cursor)
+  return { nextText, nextCursor: slashIdx + inserted.length }
+}
+
+function offsetForLineCol(text: string, line: number, col: number): number {
+  const lines = text.split('\n')
+  const clampedLine = Math.max(1, Math.min(lines.length, line))
+  let offset = 0
+  for (let i = 0; i < clampedLine - 1; i++) {
+    offset += (lines[i]?.length ?? 0) + 1
+  }
+  const lineLen = lines[clampedLine - 1]?.length ?? 0
+  const clampedCol = Math.max(1, Math.min(lineLen + 1, col))
+  return offset + (clampedCol - 1)
+}
+
 interface FormalProofInputProps {
   formal: ReasoningFormalSpec
   value: string
@@ -32,6 +86,9 @@ interface FormalProofInputProps {
   onCheck?: (body: string) => void
   checkBusy?: boolean
   checkResult?: FormalCheckRes | null
+  manualChallenge?: boolean
+  onToggleManualChallenge?: () => void
+  draftSaved?: boolean
 }
 
 export default function FormalProofInput({
@@ -42,6 +99,9 @@ export default function FormalProofInput({
   onCheck,
   checkBusy = false,
   checkResult = null,
+  manualChallenge = false,
+  onToggleManualChallenge,
+  draftSaved = false,
 }: FormalProofInputProps) {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null)
   const [hintOpen, setHintOpen] = useState(false)
@@ -49,6 +109,18 @@ export default function FormalProofInput({
 
   const lines = value.split('\n')
   const lineCount = Math.max(lines.length, 4)
+
+  const lineSeverity = useMemo(() => {
+    const map = new Map<number, 'error' | 'warning'>()
+    for (const d of checkResult?.diagnostics ?? []) {
+      if (d.severity === 'error') {
+        map.set(d.line, 'error')
+      } else if (d.severity === 'warning' && !map.has(d.line)) {
+        map.set(d.line, 'warning')
+      }
+    }
+    return map
+  }, [checkResult?.diagnostics])
 
   function insertAtCursor(snippet: string) {
     const el = textareaRef.current
@@ -64,6 +136,14 @@ export default function FormalProofInput({
     })
   }
 
+  function jumpToLineCol(line: number, col: number) {
+    const el = textareaRef.current
+    if (!el) return
+    const pos = offsetForLineCol(value, line, col)
+    el.focus()
+    el.setSelectionRange(pos, pos)
+  }
+
   function handleKeyDown(event: React.KeyboardEvent<HTMLTextAreaElement>) {
     if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') {
       event.preventDefault()
@@ -71,6 +151,23 @@ export default function FormalProofInput({
         onCheck(value)
       }
       return
+    }
+    const el = textareaRef.current
+    if ((event.key === ' ' || event.key === 'Tab') && el && el.selectionStart === el.selectionEnd) {
+      const expanded = expandLeanBackslash(
+        value,
+        el.selectionStart ?? value.length,
+        event.key === ' ' ? ' ' : '',
+      )
+      if (expanded) {
+        event.preventDefault()
+        onChange(expanded.nextText)
+        requestAnimationFrame(() => {
+          el.focus()
+          el.setSelectionRange(expanded.nextCursor, expanded.nextCursor)
+        })
+        return
+      }
     }
     if (event.key === 'Tab') {
       event.preventDefault()
@@ -80,13 +177,16 @@ export default function FormalProofInput({
 
   const tactics = formal.allowed_tactics ?? []
   const hints = formal.tactic_hints ?? []
+  const manualDisallowed = formal.manual_disallowed ?? []
 
   return (
     <div className="space-y-3">
       {/* Immutable server-owned Lean 4 header */}
       <div className="border border-mathua-border bg-mathua-surface">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-mathua-border bg-mathua-bg px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-          <span>Lean 4 · Init/Std · Server-owned theorem header</span>
+          <span>
+            Lean 4 · Init/Std{formal.track ? ` · ${formal.track}` : ''} · Server-owned theorem header
+          </span>
           <span>Read-only</span>
         </div>
         <pre className="overflow-x-auto px-3.5 py-2.5 font-mono text-xs leading-relaxed text-mathua-primary">
@@ -112,16 +212,25 @@ export default function FormalProofInput({
             <div className="flex flex-wrap gap-1.5">
               {tactics.map((tactic) => {
                 const info = TACTIC_HELP[tactic]
+                const blockedByManual = manualChallenge && manualDisallowed.includes(tactic)
                 return (
                   <button
                     key={tactic}
                     type="button"
-                    disabled={disabled}
-                    title={info?.note ?? `Insert ${tactic}`}
+                    disabled={disabled || blockedByManual}
+                    title={
+                      blockedByManual
+                        ? `Disabled in manual challenge mode`
+                        : (info?.note ?? `Insert ${tactic}`)
+                    }
                     onMouseEnter={() => setActiveTactic(tactic)}
                     onFocus={() => setActiveTactic(tactic)}
                     onClick={() => insertAtCursor(info?.snippet ?? `${tactic} `)}
-                    className="min-h-[32px] border border-mathua-border bg-mathua-bg px-2.5 font-mono text-xs text-mathua-blue transition-colors hover:border-mathua-blue hover:bg-mathua-blue-faint disabled:opacity-40"
+                    className={`min-h-[32px] border px-2.5 font-mono text-xs transition-colors disabled:opacity-40 ${
+                      blockedByManual
+                        ? 'border-mathua-border bg-mathua-surface text-mathua-muted line-through'
+                        : 'border-mathua-border bg-mathua-bg text-mathua-blue hover:border-mathua-blue hover:bg-mathua-blue-faint'
+                    }`}
                   >
                     {tactic}
                   </button>
@@ -131,35 +240,62 @@ export default function FormalProofInput({
           </div>
         )}
 
-        <div className="flex flex-wrap items-center gap-1 border-t border-mathua-border pt-2">
-          <span className="mr-1 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-            Symbols
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-mathua-border pt-2">
+          <div className="flex flex-wrap items-center gap-1">
+            <span className="mr-1 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
+              Symbols
+            </span>
+            {LEAN_SYMBOLS.map((sym) => (
+              <button
+                key={sym}
+                type="button"
+                disabled={disabled}
+                aria-label={`Insert ${sym}`}
+                onClick={() => insertAtCursor(sym)}
+                className="flex h-7 min-w-[28px] items-center justify-center border border-mathua-border bg-mathua-bg px-1.5 font-mono text-xs text-mathua-primary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
+              >
+                {sym}
+              </button>
+            ))}
+          </div>
+          <span className="font-mono text-[10px] text-mathua-muted">
+            Shortcuts: \to →, \and ∧, \&lt; ⟨ (Space/Tab)
           </span>
-          {LEAN_SYMBOLS.map((sym) => (
-            <button
-              key={sym}
-              type="button"
-              disabled={disabled}
-              aria-label={`Insert ${sym}`}
-              onClick={() => insertAtCursor(sym)}
-              className="flex h-7 min-w-[28px] items-center justify-center border border-mathua-border bg-mathua-bg px-1.5 font-mono text-xs text-mathua-primary hover:border-mathua-blue hover:text-mathua-blue disabled:opacity-40"
-            >
-              {sym}
-            </button>
-          ))}
         </div>
       </div>
 
-      {/* Editable proof body with line numbers */}
+      {/* Editable proof body with inline error-highlighted line gutter */}
       <div className="border border-mathua-border bg-mathua-surface">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-mathua-border bg-mathua-bg px-3 py-1.5">
-          <label
-            htmlFor="lean4-proof-body"
-            className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted"
-          >
-            Proof body (Ctrl+Enter to check)
-          </label>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <label
+              htmlFor="lean4-proof-body"
+              className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted"
+            >
+              Proof body (Ctrl+Enter to check)
+            </label>
+            {draftSaved && (
+              <span className="font-mono text-[10px] text-mathua-muted">
+                · Draft saved locally
+              </span>
+            )}
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            {manualDisallowed.length > 0 && onToggleManualChallenge && (
+              <button
+                type="button"
+                onClick={onToggleManualChallenge}
+                aria-pressed={manualChallenge}
+                title={`Forbid ${manualDisallowed.join(', ')} to practice manual proof steps`}
+                className={`min-h-[30px] border px-2 font-mono text-[11px] transition-colors ${
+                  manualChallenge
+                    ? 'border-mathua-blue bg-mathua-blue-faint text-mathua-blue'
+                    : 'border-mathua-border bg-mathua-surface text-mathua-secondary hover:border-mathua-blue hover:text-mathua-blue'
+                }`}
+              >
+                Manual mode ({manualChallenge ? 'On' : 'Off'})
+              </button>
+            )}
             {hints.length > 0 && (
               <button
                 type="button"
@@ -190,9 +326,25 @@ export default function FormalProofInput({
             aria-hidden="true"
             className="select-none border-r border-mathua-border bg-mathua-surface px-2.5 py-3 text-right font-mono text-xs leading-6 text-mathua-muted"
           >
-            {Array.from({ length: lineCount }, (_, idx) => (
-              <div key={idx}>{idx + 1}</div>
-            ))}
+            {Array.from({ length: lineCount }, (_, idx) => {
+              const lineNo = idx + 1
+              const sev = lineSeverity.get(lineNo)
+              return (
+                <div
+                  key={idx}
+                  data-line-severity={sev ?? undefined}
+                  className={
+                    sev === 'error'
+                      ? 'font-semibold text-mathua-red'
+                      : sev === 'warning'
+                        ? 'font-semibold text-mathua-blue'
+                        : undefined
+                  }
+                >
+                  {lineNo}
+                </div>
+              )
+            })}
           </div>
           <textarea
             id="lean4-proof-body"
@@ -225,7 +377,7 @@ export default function FormalProofInput({
         </div>
       )}
 
-      {/* Live Lean 4 Infoview panel (goals + diagnostics + kernel verification badge) */}
+      {/* Live Lean 4 Infoview panel (branching goal cards + clickable diagnostics + kernel badge) */}
       {checkResult && (
         <div
           role="status"
@@ -283,32 +435,39 @@ export default function FormalProofInput({
             </div>
           ) : (
             <div className="space-y-3">
-              {/* Structured tactic goal cards */}
+              {/* Structured branching tactic goal cards */}
               {checkResult.goals && checkResult.goals.length > 0 && (
                 <div className="space-y-2">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
                     Tactic state ({checkResult.goals.length}{' '}
                     {checkResult.goals.length === 1 ? 'goal' : 'goals'})
                   </p>
-                  {checkResult.goals.map((goal, idx) => (
-                    <div
-                      key={idx}
-                      className="border border-mathua-border bg-mathua-bg p-2.5 font-mono text-xs space-y-1.5"
-                    >
-                      {goal.hypotheses && goal.hypotheses.length > 0 && (
-                        <div className="space-y-0.5 border-b border-mathua-border pb-1.5 text-mathua-secondary">
-                          {goal.hypotheses.map((hyp, hIdx) => (
-                            <div key={hIdx}>{hyp}</div>
-                          ))}
-                        </div>
-                      )}
-                      <div className="text-mathua-blue">⊢ {goal.target}</div>
-                    </div>
-                  ))}
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+                    {checkResult.goals.map((goal, idx) => (
+                      <div
+                        key={idx}
+                        className="border border-mathua-border bg-mathua-bg p-2.5 font-mono text-xs space-y-1.5"
+                      >
+                        {checkResult.goals && checkResult.goals.length > 1 && (
+                          <div className="text-[10px] uppercase tracking-wider text-mathua-muted">
+                            Goal {idx + 1} of {checkResult.goals.length}
+                          </div>
+                        )}
+                        {goal.hypotheses && goal.hypotheses.length > 0 && (
+                          <div className="space-y-0.5 border-b border-mathua-border pb-1.5 text-mathua-secondary">
+                            {goal.hypotheses.map((hyp, hIdx) => (
+                              <div key={hIdx}>{hyp}</div>
+                            ))}
+                          </div>
+                        )}
+                        <div className="text-mathua-blue">⊢ {goal.target}</div>
+                      </div>
+                    ))}
+                  </div>
                 </div>
               )}
 
-              {/* Structured Lean compiler diagnostics */}
+              {/* Clickable Lean compiler diagnostics */}
               {checkResult.diagnostics && checkResult.diagnostics.length > 0 ? (
                 <div className="space-y-1.5">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
@@ -319,7 +478,7 @@ export default function FormalProofInput({
                       key={idx}
                       className="border border-mathua-border bg-mathua-bg p-2.5 font-mono text-xs space-y-1"
                     >
-                      <div className="flex items-center gap-2 text-[10px] uppercase tracking-wider">
+                      <div className="flex items-center justify-between gap-2 text-[10px] uppercase tracking-wider">
                         <span
                           className={
                             diag.severity === 'error'
@@ -329,9 +488,13 @@ export default function FormalProofInput({
                         >
                           {diag.severity}
                         </span>
-                        <span className="text-mathua-muted">
+                        <button
+                          type="button"
+                          onClick={() => jumpToLineCol(diag.line, diag.column)}
+                          className="text-mathua-blue hover:underline"
+                        >
                           Line {diag.line}, col {diag.column}
-                        </span>
+                        </button>
                       </div>
                       <pre className="whitespace-pre-wrap break-words text-xs text-mathua-primary">
                         {diag.message}

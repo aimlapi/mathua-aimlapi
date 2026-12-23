@@ -242,8 +242,12 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 					return
 				}
 				explanation := ""
+				referenceProof := ""
 				if existing.Correct {
 					explanation = exercise.Explanation
+					if exercise.Formal != nil {
+						referenceProof = exercise.Formal.ReferenceProof
+					}
 				} else {
 					// A retry of a key that was already stored must reveal what the
 					// fresh POST would have revealed. That is the explanation on a
@@ -255,9 +259,12 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 					}
 					if prior >= 3 {
 						explanation = exercise.Explanation
+						if exercise.Formal != nil {
+							referenceProof = exercise.Formal.ReferenceProof
+						}
 					}
 				}
-				writeReasoningAttempt(w, existing, explanation, "", nil)
+				writeReasoningAttempt(w, existing, explanation, "", referenceProof, nil)
 				return
 			}
 		}
@@ -289,11 +296,15 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 			verdict = reasoning.Grade(exercise, req.Submission)
 		}
 		explanation := verdict.Explanation
+		referenceProof := verdict.ReferenceProof
 		if explanation == "" && prior >= 2 {
 			// A learner who has missed twice has earned the reason even if the
 			// third attempt is also wrong, so a stuck learner is never left
 			// without the mathematics.
 			explanation = exercise.Explanation
+			if exercise.Formal != nil && referenceProof == "" {
+				referenceProof = exercise.Formal.ReferenceProof
+			}
 		}
 		feedback := verdict.Feedback
 		socraticHint := verdict.SocraticHint
@@ -324,7 +335,7 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 			writeError(w, "could not record the attempt", http.StatusInternalServerError)
 			return
 		}
-		writeReasoningAttempt(w, saved, explanation, socraticHint, &verdict)
+		writeReasoningAttempt(w, saved, explanation, socraticHint, referenceProof, &verdict)
 	default:
 		writeError(w, "method not allowed", http.StatusMethodNotAllowed)
 	}
@@ -473,8 +484,9 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 	entitled := s.entitlementForStudent(studentID).Allows(entitlements.CapabilityReasoningLab)
 
 	var req struct {
-		ExerciseID string `json:"exercise_id"`
-		ProofBody  string `json:"proof_body"`
+		ExerciseID      string `json:"exercise_id"`
+		ProofBody       string `json:"proof_body"`
+		ManualChallenge bool   `json:"manual_challenge"`
 	}
 	if err := json.NewDecoder(http.MaxBytesReader(w, r.Body, 32<<10)).Decode(&req); err != nil {
 		writeError(w, "invalid request body", http.StatusBadRequest)
@@ -499,9 +511,10 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 		return
 	}
 	verdict := reasoning.GradeFormal(r.Context(), s.formalVerifier(), exercise, reasoning.Submission{
-		Version:   1,
-		Kind:      reasoning.KindFormalProof,
-		ProofBody: req.ProofBody,
+		Version:         1,
+		Kind:            reasoning.KindFormalProof,
+		ProofBody:       req.ProofBody,
+		ManualChallenge: req.ManualChallenge,
 	})
 	writeJSON(w, map[string]any{
 		"exercise_id":   exercise.ID,
@@ -516,7 +529,7 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 	})
 }
 
-func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttempt, explanation, socraticHint string, verdict *reasoning.Result) {
+func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttempt, explanation, socraticHint, referenceProof string, verdict *reasoning.Result) {
 	payload := map[string]any{
 		"attempt_id":  attempt.ID,
 		"exercise_id": attempt.ExerciseID,
@@ -530,6 +543,9 @@ func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttem
 	}
 	if socraticHint != "" {
 		payload["socratic_hint"] = socraticHint
+	}
+	if referenceProof != "" {
+		payload["reference_proof"] = referenceProof
 	}
 	if verdict != nil {
 		if len(verdict.Diagnostics) > 0 {

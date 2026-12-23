@@ -201,6 +201,51 @@ func TestFormalCataloguePublicHidesSecretsAndVerifiesReferenceProofs(t *testing.
 	}
 }
 
+func TestFormalTracksAndBidirectionalPairs(t *testing.T) {
+	all := loadCatalogue(t)
+	byID := make(map[string]Exercise, len(all))
+	for _, e := range all {
+		byID[e.ID] = e
+	}
+
+	orders := map[int]string{}
+	pairedCount := 0
+	for _, e := range all {
+		if e.Kind == KindFormalProof {
+			if strings.TrimSpace(e.Formal.Track) == "" {
+				t.Errorf("%s: missing formal Track", e.ID)
+			}
+			if e.Formal.TrackOrder < 1 || e.Formal.TrackOrder > 24 {
+				t.Errorf("%s: TrackOrder %d out of 1..24", e.ID, e.Formal.TrackOrder)
+			}
+			if prev, dup := orders[e.Formal.TrackOrder]; dup {
+				t.Errorf("%s and %s share TrackOrder %d", prev, e.ID, e.Formal.TrackOrder)
+			}
+			orders[e.Formal.TrackOrder] = e.ID
+		}
+		if e.PairedExerciseID != "" {
+			pairedCount++
+			other, ok := byID[e.PairedExerciseID]
+			if !ok {
+				t.Errorf("%s: PairedExerciseID %q not found", e.ID, e.PairedExerciseID)
+				continue
+			}
+			if other.PairedExerciseID != e.ID {
+				t.Errorf("%s pairs with %s, but %s pairs with %q", e.ID, other.ID, other.ID, other.PairedExerciseID)
+			}
+			if e.Kind == other.Kind {
+				t.Errorf("%s and %s have same kind %q", e.ID, other.ID, e.Kind)
+			}
+		}
+	}
+	if len(orders) != 24 {
+		t.Fatalf("got %d distinct formal TrackOrders, want 24", len(orders))
+	}
+	if pairedCount < 12 {
+		t.Fatalf("got %d paired exercise endpoints, want at least 12 (6 pairs)", pairedCount)
+	}
+}
+
 func TestCatalogueConceptAndKPAlignment(t *testing.T) {
 	type conceptRow struct {
 		ID    string `json:"id"`

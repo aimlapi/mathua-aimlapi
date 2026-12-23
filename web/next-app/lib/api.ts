@@ -1941,12 +1941,15 @@ export interface LeanGoal {
 
 export interface ReasoningFormalSpec {
 	profile: string
+	track?: string
+	track_order?: number
 	preamble?: string
 	header: string
 	theorem_name: string
 	starter_body?: string
 	allowed_tactics?: string[]
 	tactic_hints?: string[]
+	manual_disallowed?: string[]
 }
 
 export interface FormalCheckRes {
@@ -1982,6 +1985,7 @@ export interface ProofSubmission {
 	selected?: string[]
 	candidate_id?: string
 	proof_body?: string
+	manual_challenge?: boolean
 }
 
 export function proofOrderSubmission(order: string[]): string {
@@ -2011,11 +2015,12 @@ export function proofAssumptionSubmission(selected: string[]): string {
 	return JSON.stringify(submission)
 }
 
-export function proofFormalSubmission(proofBody: string): string {
+export function proofFormalSubmission(proofBody: string, manualChallenge?: boolean): string {
 	const submission: ProofSubmission = {
 		v: 1,
 		kind: 'formal_proof',
 		proof_body: proofBody,
+		...(manualChallenge ? { manual_challenge: true } : {}),
 	}
 	return JSON.stringify(submission)
 }
@@ -2057,6 +2062,7 @@ export interface ReasoningExercise {
 	prompt: string
 	origin: ReasoningOrigin
 	is_sampler?: boolean
+	paired_exercise_id?: string
 	options?: ReasoningOption[]
 	steps?: ReasoningStep[]
 	formal?: ReasoningFormalSpec
@@ -2073,6 +2079,7 @@ export interface ReasoningAttemptRes {
 	feedback: string
 	socratic_hint?: string
 	explanation?: string
+	reference_proof?: string
 	diagnostics?: LeanDiagnostic[]
 	goals?: LeanGoal[]
 	axioms?: string[]
@@ -2189,14 +2196,19 @@ export async function submitReasoningAttempt(
 export async function checkFormalProof(
 	exerciseId: string,
 	proofBody: string,
+	manualChallenge?: boolean,
 ): Promise<FormalCheckRes> {
+	const payload: Record<string, unknown> = {
+		exercise_id: exerciseId,
+		proof_body: proofBody,
+	}
+	if (manualChallenge) {
+		payload.manual_challenge = true
+	}
 	const res = await authedFetch(`${API_BASE}/api/reasoning/formal/check`, {
 		method: 'POST',
 		headers: { 'Content-Type': 'application/json' },
-		body: JSON.stringify({
-			exercise_id: exerciseId,
-			proof_body: proofBody,
-		}),
+		body: JSON.stringify(payload),
 	})
 	if (!res.ok) await throwWithResponse(res, 'Could not check the Lean 4 proof')
 	return (await res.json()) as FormalCheckRes

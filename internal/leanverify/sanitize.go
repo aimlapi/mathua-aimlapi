@@ -103,6 +103,13 @@ func stripLeanComments(src string) (string, error) {
 // ValidateBody enforces size, line-count, comment-balance and static safety
 // rules on an untrusted learner proof body before Lean ever parses it.
 func ValidateBody(body string) error {
+	return ValidateBodyWithDisallowed(body, nil)
+}
+
+// ValidateBodyWithDisallowed enforces ValidateBody plus an optional set of
+// disallowed tactic names (used by manual-challenge mode to forbid automation
+// such as omega or grind on exercises designed to practice manual proofs).
+func ValidateBodyWithDisallowed(body string, disallowed []string) error {
 	if len(body) > MaxBodyBytes {
 		return fmt.Errorf("proof body exceeds maximum size of %d bytes", MaxBodyBytes)
 	}
@@ -126,6 +133,16 @@ func ValidateBody(body string) error {
 			return fmt.Errorf("%s", rule.reason)
 		}
 	}
+	for _, tactic := range disallowed {
+		tok := strings.TrimSpace(tactic)
+		if tok == "" || !validIdentRe.MatchString(tok) {
+			continue
+		}
+		re := regexp.MustCompile(`\b` + regexp.QuoteMeta(tok) + `\b`)
+		if re.MatchString(stripped) {
+			return fmt.Errorf("manual challenge mode forbids %q; write the proof steps explicitly", tok)
+		}
+	}
 	return nil
 }
 
@@ -142,7 +159,7 @@ func AssembleSource(req Request) (source string, bodyStartLine int, err error) {
 	if strings.TrimSpace(req.Header) == "" || strings.TrimSpace(req.GoalType) == "" {
 		return "", 0, fmt.Errorf("exercise header and goal type are required")
 	}
-	if err := ValidateBody(req.Body); err != nil {
+	if err := ValidateBodyWithDisallowed(req.Body, req.DisallowedTactics); err != nil {
 		return "", 0, err
 	}
 

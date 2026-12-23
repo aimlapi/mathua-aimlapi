@@ -41,6 +41,32 @@ import { DOMAIN_LABELS } from '../../lib/graphDomains'
 // The server never sends the answer key or the explanation of an unattempted
 // exercise, so the browser cannot render or store them.
 
+const FORMAL_DRAFT_PREFIX = 'mathua_formal_draft:'
+
+function readFormalDraft(exerciseID: string): string | null {
+  try {
+    return localStorage.getItem(FORMAL_DRAFT_PREFIX + exerciseID)
+  } catch {
+    return null
+  }
+}
+
+function writeFormalDraft(exerciseID: string, value: string): void {
+  try {
+    localStorage.setItem(FORMAL_DRAFT_PREFIX + exerciseID, value)
+  } catch {
+    /* ignore */
+  }
+}
+
+function clearFormalDraft(exerciseID: string): void {
+  try {
+    localStorage.removeItem(FORMAL_DRAFT_PREFIX + exerciseID)
+  } catch {
+    /* ignore */
+  }
+}
+
 function readParams(): URLSearchParams {
   if (typeof window === 'undefined') return new URLSearchParams()
   return new URLSearchParams(window.location.search)
@@ -82,6 +108,8 @@ export default function ReasoningPage() {
   const [submitError, setSubmitError] = useState('')
   const [formalCheckBusy, setFormalCheckBusy] = useState(false)
   const [formalCheckResult, setFormalCheckResult] = useState<FormalCheckRes | null>(null)
+  const [manualChallenge, setManualChallenge] = useState(false)
+  const [draftSaved, setDraftSaved] = useState(false)
   const [focusDetail, setFocusDetail] = useState(false)
 
   const headingRef = useRef<HTMLHeadingElement | null>(null)
@@ -197,13 +225,31 @@ export default function ReasoningPage() {
     () => exercises.find((e) => e.id === selectedID) ?? null,
     [exercises, selectedID],
   )
+  const pairedExercise = useMemo(() => {
+    if (!selected?.paired_exercise_id) return null
+    return exercises.find((e) => e.id === selected.paired_exercise_id) ?? null
+  }, [exercises, selected])
   const proof = useMemo(() => (selected ? reasoningProofItem(selected) : null), [selected])
 
   useEffect(() => {
     setResult(null)
     setSubmitError('')
     setFormalCheckResult(null)
-    setOrder(proofInitialOrder(selected ? reasoningProofItem(selected) : null))
+    setManualChallenge(false)
+    const initial = proofInitialOrder(selected ? reasoningProofItem(selected) : null)
+    if (selected?.kind === 'formal_proof') {
+      const saved = readFormalDraft(selected.id)
+      if (saved !== null && saved !== (selected.formal?.starter_body ?? '')) {
+        setOrder([saved])
+        setDraftSaved(true)
+      } else {
+        setOrder(initial)
+        setDraftSaved(false)
+      }
+    } else {
+      setOrder(initial)
+      setDraftSaved(false)
+    }
     pendingAttemptKey.current = ''
   }, [selectedID, selected])
 
@@ -339,6 +385,17 @@ export default function ReasoningPage() {
     setResult(null)
     setSubmitError('')
     setOrder(next)
+    if (selected?.kind === 'formal_proof') {
+      const body = next[0] ?? ''
+      const starter = selected.formal?.starter_body ?? ''
+      if (body.trim().length > 0 && body !== starter) {
+        writeFormalDraft(selected.id, body)
+        setDraftSaved(true)
+      } else {
+        clearFormalDraft(selected.id)
+        setDraftSaved(false)
+      }
+    }
   }
 
   async function handleCheckFormal(body: string) {
@@ -346,7 +403,7 @@ export default function ReasoningPage() {
     setFormalCheckBusy(true)
     setSubmitError('')
     try {
-      const res = await checkFormalProof(selected.id, body)
+      const res = await checkFormalProof(selected.id, body, manualChallenge)
       setFormalCheckResult(res)
     } catch (err) {
       setFormalCheckResult({
@@ -370,7 +427,7 @@ export default function ReasoningPage() {
     return pendingAttemptKey.current
   }
 
-  const rawAnswer = proofAnswerForOrder(proof, order)
+  const rawAnswer = proofAnswerForOrder(proof, order, manualChallenge)
 
   async function submit() {
     if (!selected || !rawAnswer || busy) return
@@ -450,8 +507,39 @@ export default function ReasoningPage() {
     setResult(null)
     setSubmitError('')
     setFormalCheckResult(null)
+    setDraftSaved(false)
+    if (selected?.kind === 'formal_proof') {
+      clearFormalDraft(selected.id)
+    }
     setOrder(proofInitialOrder(proof))
   }
+
+  function openPairedExercise(id: string) {
+    const target = exercises.find((e) => e.id === id)
+    if (!target) return
+    if (filter !== 'all' && filter !== target.kind) {
+      setFilter(target.kind)
+    }
+    if (domain !== 'all' && domain !== target.domain) {
+      setDomain(target.domain)
+    }
+    selectExercise(id)
+  }
+
+  const coachSubmission = useMemo<ProofSubmission | undefined>(() => {
+    if (selected?.kind === 'formal_proof') {
+      const body = order[0] ?? ''
+      if (body.trim().length > 0) {
+        return {
+          v: 1,
+          kind: 'formal_proof',
+          proof_body: body,
+          ...(manualChallenge ? { manual_challenge: true } : {}),
+        }
+      }
+    }
+    return lastSubmission
+  }, [selected, order, manualChallenge, lastSubmission])
 
   function prevExercise() {
     if (!selected || visible.length <= 1) return
@@ -664,6 +752,11 @@ export default function ReasoningPage() {
                 onCheckFormal={selected?.kind === 'formal_proof' ? handleCheckFormal : undefined}
                 formalCheckBusy={formalCheckBusy}
                 formalCheckResult={formalCheckResult}
+                manualChallenge={manualChallenge}
+                onToggleManualChallenge={() => setManualChallenge((on) => !on)}
+                draftSaved={draftSaved}
+                pairedExercise={pairedExercise}
+                onOpenPairedExercise={openPairedExercise}
               />
             </div>
 
@@ -676,7 +769,7 @@ export default function ReasoningPage() {
                   surface="reasoning"
                   contextKey={`reasoning:${selected.id}:${result?.attempt_id ?? 0}`}
                   exerciseId={selected.id}
-                  lastSubmission={lastSubmission}
+                  lastSubmission={coachSubmission}
                   variant="panel"
                   onClose={() => setSocraticOpen(false)}
                 />
