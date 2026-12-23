@@ -244,49 +244,64 @@ func (g *squeezeGen) Generate(ctx generator.GeneratorContext) generator.Problem 
 type supremumGen struct{}
 
 func (g *supremumGen) Generate(ctx generator.GeneratorContext) generator.Problem {
-	switch rand.Intn(6) {
+	a := randRange(ctx.Difficulty, -8, 8)
+	b := randRange(ctx.Difficulty, 2, 9)
+	kind := rand.Intn(6)
+	if ctx.Difficulty >= 0.5 {
+		kind = rand.Intn(8)
+	}
+	switch kind {
 	case 0:
-		c := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the supremum of the set \\(\\{%d-%d/n : n \\in \\mathbb{N}\\}\\)?", c, c),
-			Answer:      strconv.Itoa(c),
-			Explanation: fmt.Sprintf("Every element is below %d and the elements approach it from below, so %d is the least upper bound. It is not in the set, because no finite \\(n\\) attains it.", c, c),
+			Question:    fmt.Sprintf("Find the supremum of \\(\\{%d-%d/n : n=1,2,\\ldots\\}\\).", a, b),
+			Answer:      strconv.Itoa(a),
+			Explanation: fmt.Sprintf("Every element is below %d. For every \\(\\varepsilon>0\\), choose an integer \\(n>%d/\\varepsilon\\). Then \\(%d-\\varepsilon<%d-%d/n\\), so %d is the least upper bound. The sequence converges to this bound without attaining it.", a, b, a, a, b, a),
 		}
 	case 1:
-		c := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the infimum of the set \\(\\{%d/n : n \\in \\mathbb{N}\\}\\)?", c),
-			Answer:      "0",
-			Explanation: "The elements are positive and shrink towards 0, so 0 is the greatest lower bound. It is not attained.",
+			Question:    fmt.Sprintf("Find the infimum of \\(\\{%d+%d/n : n=1,2,\\ldots\\}\\).", a, b),
+			Answer:      strconv.Itoa(a),
+			Explanation: fmt.Sprintf("Every element exceeds %d. For every \\(\\varepsilon>0\\), choose an integer \\(n>%d/\\varepsilon\\). Then \\(%d+%d/n<%d+\\varepsilon\\), so %d is the greatest lower bound, never attained.", a, b, a, b, a, a),
 		}
 	case 2:
-		a := randRange(ctx.Difficulty, 2, 12)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is \\(\\sup\\{x \\in \\mathbb{R} : x^{2}<%d\\}\\)? (enter as sqrt(...))", a),
-			Answer:      fmt.Sprintf("sqrt(%d)", a),
-			Explanation: fmt.Sprintf("The set is the open interval between \\(-\\sqrt{%d}\\) and \\(\\sqrt{%d}\\). The least upper bound is \\(\\sqrt{%d}\\), which the strict inequality excludes from the set.", a, a, a),
+			Question:    fmt.Sprintf("Find the supremum of \\((%d,%d)\\).", a, a+b),
+			Answer:      strconv.Itoa(a + b),
+			Explanation: fmt.Sprintf("The right endpoint %d is an upper bound. For every \\(\\varepsilon>0\\), subtract \\(\\min(\\varepsilon/2,%d/2)\\) from it to obtain an interval element strictly greater than \\(%d-\\varepsilon\\). Thus it is the supremum but not a maximum.", a+b, b, a+b),
 		}
 	case 3:
-		a := randRange(ctx.Difficulty, 1, 8)
-		b := randRange(ctx.Difficulty, 2, 9)
 		return generator.Problem{
-			Question:    fmt.Sprintf("What is the infimum of the set \\(\\{%d+%d/n : n \\in \\mathbb{N}\\}\\)?", a, b),
+			Question:    fmt.Sprintf("Find the infimum of \\([%d,%d]\\).", a, a+b),
 			Answer:      strconv.Itoa(a),
-			Explanation: fmt.Sprintf("Every element exceeds %d, and the elements approach it as \\(n\\) grows, so %d is the greatest lower bound.", a, a),
+			Explanation: fmt.Sprintf("The left endpoint %d is a lower bound and belongs to the interval. For every \\(\\varepsilon>0\\), this endpoint is itself less than \\(%d+\\varepsilon\\), so it is both the infimum and minimum.", a, a),
 		}
 	case 4:
 		return limitChoice(
-			"Is the supremum of a set always an element of the set?",
+			fmt.Sprintf("Does \\(\\{%d+%dn:n=1,2,\\ldots\\}\\) have a finite real supremum?", a, b),
 			"no",
-			"An open interval has a supremum at its endpoint, and that endpoint is not in the set.",
+			fmt.Sprintf("Given any real candidate bound M, choose a positive integer n greater than \\((M-(%d))/%d\\). The resulting element exceeds M, so there is no upper bound and no finite supremum.", a, b),
 			"yes",
 		)
-	default:
+	case 5:
 		return limitChoice(
-			"If a set has a maximum, is that maximum equal to its supremum?",
-			"yes",
-			"A maximum is an upper bound that belongs to the set, so no smaller bound can work.",
+			"Does \\(\\{q\\in\\mathbb{Q}:q^2<2\\}\\) have a supremum in \\(\\mathbb{Q}\\)?",
 			"no",
+			"Rational numbers are dense in the reals. For every \\(\\varepsilon>0\\), there is a rational q strictly between \\(\\max(0,\\sqrt{2}-\\varepsilon)\\) and \\(\\sqrt{2}\\). Thus the real supremum is \\(\\sqrt{2}\\). Every rational upper bound is strictly greater than it and has a smaller rational upper bound by density. There is no least rational upper bound.",
+			"yes",
 		)
+	case 6:
+		// Use nonsquare radicands so this remains a radical exercise.
+		k := []int{2, 3, 5, 6, 7, 8, 10, 11}[rand.Intn(8)]
+		return generator.Problem{
+			Question:    fmt.Sprintf("Find the real supremum of \\(\\{q\\in\\mathbb{Q}:q^2<%d\\}\\).", k),
+			Answer:      fmt.Sprintf("sqrt(%d)", k),
+			Explanation: fmt.Sprintf("Every element is less than \\(\\sqrt{%d}\\). For every \\(\\varepsilon>0\\), density supplies a rational between \\(\\max(0,\\sqrt{%d}-\\varepsilon)\\) and \\(\\sqrt{%d}\\). This proves the real supremum is \\(\\sqrt{%d}\\), which is irrational and not attained.", k, k, k, k),
+		}
+	default:
+		return generator.Problem{
+			Question:    fmt.Sprintf("Find the supremum of \\(\\{%dx/(x+%d):x>0\\}\\).", b, b),
+			Answer:      strconv.Itoa(b),
+			Explanation: fmt.Sprintf("The gap from %d is \\(\\frac{%d}{x+%d}>0\\), so %d is an upper bound. For every \\(\\varepsilon>0\\), choose \\(x>%d/\\varepsilon\\). The gap is then less than epsilon. Equivalently, taking x=n gives a sequence in the set converging to %d. Hence %d is the unattained supremum.", b, b*b, b, b, b*b, b, b),
+		}
 	}
 }
