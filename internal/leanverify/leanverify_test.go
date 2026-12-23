@@ -1,0 +1,190 @@
+package leanverify
+
+import (
+	"context"
+	"encoding/json"
+	"net/http"
+	"net/http/httptest"
+	"strings"
+	"sync/atomic"
+	"testing"
+	"time"
+)
+
+func TestValidateBodyBlocksAdversarialEscapes(t *testing.T) {
+	adversarial := []struct {
+		name string
+		body string
+	}{
+		{"empty", "   \n  -- only a comment\n"},
+		{"sorry", "sorry"},
+		{"admit", "admit"},
+		{"custom_axiom", "exact by\naxiom cheat : False\nexact False.elim cheat"},
+		{"unsafe", "unsafe def x := 1"},
+		{"extern_attr", "@[extern \"system\"] def pwn := 0"},
+		{"implemented_by", "@[implemented_by foo] def bar := 0"},
+		{"eval_cmd", "#eval IO.println \"pwn\""},
+		{"import_escape", "import Mathlib\nomega"},
+		{"set_option_escape", "set_option maxHeartbeats 999999999\nomega"},
+		{"io_access", "let _ := IO.FS.readFile \"/etc/passwd\"\nomega"},
+		{"macro_escape", "macro \"boom\" : tactic => `(tactic| sorry)"},
+		{"end_namespace_escape", "end MathuaSandbox\ntheorem fake : True := trivial"},
+		{"unclosed_block_comment", "omega\n/- comment out footer"},
+		{"nested_unclosed_comment", "/- outer /- inner -/ still open\nomega"},
+		{"nul_byte", "omega\x00"},
+		{"oversized_bytes", strings.Repeat("a", MaxBodyBytes+1)},
+		{"oversized_lines", strings.Repeat("omega\n", MaxBodyLines+2)},
+	}
+
+	for _, tc := range adversarial {
+		t.Run(tc.name, func(t *testing.T) {
+			if err := ValidateBody(tc.body); err == nil {
+				t.Fatalf("ValidateBody(%q) unexpectedly passed", tc.name)
+			}
+		})
+	}
+
+	// Legitimate comments mentioning words must not trigger false positives.
+	validBodies := []string{
+		"-- Avoid sorry here; apply hpq directly\nexact hpq hp",
+		"/- Nested /- comment mentioning #eval and axiom -/ -/\nrcases ha with ⟨k, rfl⟩\nomega",
+		"induction n with\n| zero => rfl\n| succ k ih =>\n  simp only [triSum]\n  grind",
+	}
+	for _, body := range validBodies {
+		if err := ValidateBody(body); err != nil {
+			t.Fatalf("ValidateBody rejected legitimate body %q: %v", body, err)
+		}
+	}
+}
+
+func TestParseOutputMapsLinesGoalsAndAxioms(t *testing.T) {
+	stdout := `<stdin>:8:4: error: unsolved goals
+P Q : Prop
+h : P ∧ Q
+⊢ Q ∧ P
+
+<stdin>:10:0: info: 'MathuaSandbox.and_comm_prop' depends on axioms: [propext]
+`
+	diags, goals, axioms, sawAxiom, disallowed := ParseOutput(stdout, "", "and_comm_prop", 7, 3)
+	if len(diags) != 1 {
+		t.Fatalf("got %d diagnostics, want 1: %+v", len(diags), diags)
+	}
+	if diags[0].Line != 2 || diags[0].Column != 2 || diags[0].Severity != "error" {
+		t.Fatalf("unexpected diagnostic mapping: %+v", diags[0])
+	}
+	if len(goals) != 1 || goals[0].Target != "Q ∧ P" || len(goals[0].Hypotheses) != 2 {
+		t.Fatalf("unexpected parsed goals: %+v", goals)
+	}
+	if !sawAxiom || len(disallowed) != 0 || len(axioms) != 1 || axioms[0] != "propext" {
+		t.Fatalf("unexpected axioms: saw=%v axioms=%v disallowed=%v", sawAxiom, axioms, disallowed)
+	}
+
+	// Disallowed axiom detection (sorryAx / custom axiom / Lean.trustCompiler).
+	badOut := `'MathuaSandbox.foo' depends on axioms: [propext, sorryAx, EvilAxiom]`
+	_, _, _, saw2, bad := ParseOutput(badOut, "", "foo", 5, 2)
+	if !saw2 || len(bad) != 2 {
+		t.Fatalf("expected 2 disallowed axioms, got saw=%v bad=%v", saw2, bad)
+	}
+}
+
+func TestRemoteVerifierADR006UnavailableAndCircuitBreaker(t *testing.T) {
+	var hits atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Header.Get("Authorization") != "Bearer test-secret" {
+			http.Error(w, "unauthorized", http.StatusUnauthorized)
+			return
+		}
+		if hits.Add(1) <= 15 {
+			http.Error(w, "upstream overloaded", http.StatusServiceUnavailable)
+			return
+		}
+		_ = json.NewEncoder(w).Encode(Result{Verified: true, Feedback: "ok"})
+	}))
+	defer srv.Close()
+
+	client := NewRemoteVerifier(srv.URL, "test-secret")
+	req := Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem t (P : Prop) (h : P) : P := by",
+		TheoremName: "t",
+		GoalType:    "∀ (P : Prop), P → P",
+		Body:        "exact h",
+	}
+
+	// 5 failed calls should all return Unavailable=true (ADR-006) and open the circuit.
+	for i := 0; i < remoteFailureThreshold; i++ {
+		res := client.Verify(context.Background(), req)
+		if !res.Unavailable || res.Verified {
+			t.Fatalf("call %d: expected Unavailable=true, Verified=false; got %+v", i, res)
+		}
+	}
+	beforeOpen := hits.Load()
+	resOpen := client.Verify(context.Background(), req)
+	if !resOpen.Unavailable {
+		t.Fatalf("expected circuit-open Unavailable=true, got %+v", resOpen)
+	}
+	if hits.Load() != beforeOpen {
+		t.Fatalf("circuit breaker did not short-circuit HTTP call")
+	}
+
+	// Static validation still rejects sorry locally without touching the remote service.
+	badReq := req
+	badReq.Body = "sorry"
+	resBad := client.Verify(context.Background(), badReq)
+	if resBad.Unavailable || resBad.Verified {
+		t.Fatalf("static sorry rejection should not be Unavailable: %+v", resBad)
+	}
+}
+
+func TestLocalVerifierLiveLean4AndAdversarialProbes(t *testing.T) {
+	v := NewLocalVerifier(LocalConfig{ExecTimeout: 6 * time.Second})
+	ok, ver, sandboxed, detail := v.Health()
+	if !ok {
+		t.Skipf("local Lean 4 / bwrap unavailable in this environment (%s); skipping live kernel test", detail)
+	}
+	t.Logf("live Lean 4 verifier ready: %s (bwrap=%v)", ver, sandboxed)
+
+	// 1. Valid proof verifies with standard axioms only.
+	validReq := Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by",
+		TheoremName: "modus_ponens",
+		GoalType:    "∀ (P Q : Prop), P → (P → Q) → Q",
+		Body:        "exact hpq hp",
+	}
+	res := v.Verify(context.Background(), validReq)
+	if !res.Verified || res.Unavailable {
+		t.Fatalf("expected valid proof to verify; got %+v", res)
+	}
+
+	// 2. Incomplete proof returns structured unsolved goals (not Unavailable).
+	incompleteReq := validReq
+	incompleteReq.Body = "apply hpq"
+	resInc := v.Verify(context.Background(), incompleteReq)
+	if resInc.Verified || resInc.Unavailable {
+		t.Fatalf("expected incomplete proof to fail cleanly; got %+v", resInc)
+	}
+	if len(resInc.Goals) == 0 || resInc.Goals[0].Target != "P" {
+		t.Fatalf("expected parsed unsolved goal 'P', got goals=%+v diags=%+v", resInc.Goals, resInc.Diagnostics)
+	}
+
+	// 3. Invalid proof returns non-Unavailable error diagnostic.
+	wrongReq := Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem add_comm_nat (a b : Nat) : a + b = b + a := by",
+		TheoremName: "add_comm_nat",
+		GoalType:    "∀ (a b : Nat), a + b = b + a",
+		Body:        "rfl",
+	}
+	resWrong := v.Verify(context.Background(), wrongReq)
+	if resWrong.Verified || resWrong.Unavailable || len(resWrong.Diagnostics) == 0 {
+		t.Fatalf("expected clean diagnostic rejection for wrong proof; got %+v", resWrong)
+	}
+
+	// 4. Missing Lean binary fails open as ADR-006 Unavailable.
+	missing := NewLocalVerifier(LocalConfig{LeanBin: "/nonexistent/lean"})
+	resMiss := missing.Verify(context.Background(), validReq)
+	if !resMiss.Unavailable || resMiss.Verified {
+		t.Fatalf("expected Unavailable=true when Lean binary is missing; got %+v", resMiss)
+	}
+}

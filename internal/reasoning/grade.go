@@ -1,8 +1,11 @@
 package reasoning
 
 import (
+	"context"
 	"fmt"
 	"strings"
+
+	"github.com/chuma-beep/mathua/internal/leanverify"
 )
 
 // Grade scores one public submission against the exercise's private key. It
@@ -41,9 +44,84 @@ func grade(e *Exercise, sub Submission, translate bool) Result {
 	case KindProofOrder:
 		res := gradeProofOrder(e, sub)
 		return withExplanation(e, res)
+	case KindFormalProof:
+		return GradeFormal(context.Background(), leanverify.DefaultVerifier(), e, sub)
 	default:
 		return Result{Feedback: "This exercise has no grader."}
 	}
+}
+
+// GradeFormal verifies a KindFormalProof submission through the provided Lean 4
+// verifier. Per ADR-006, infrastructure failures return Unavailable=true and
+// never score as a learner miss.
+func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise, sub Submission) Result {
+	kind := normalizeKind(sub.Kind)
+	if kind == "" {
+		kind = e.Kind
+	}
+	if kind != KindFormalProof || e.Kind != KindFormalProof || e.Formal == nil {
+		return Result{Feedback: "This submission is for a different kind of exercise."}
+	}
+	if len(sub.Selected) > 0 || len(sub.Order) > 0 || sub.CandidateID != "" {
+		return Result{Feedback: "This exercise is answered by writing a Lean 4 proof body."}
+	}
+	if strings.TrimSpace(sub.ProofBody) == "" {
+		return Result{
+			Feedback:     "Write at least one Lean 4 tactic before submitting.",
+			SocraticHint: formalSocraticHint(e, leanverify.Result{}),
+		}
+	}
+	if verifier == nil {
+		verifier = leanverify.DefaultVerifier()
+	}
+	vres := verifier.Verify(ctx, leanverify.Request{
+		Profile:     e.Formal.Profile,
+		Preamble:    e.Formal.Preamble,
+		Header:      e.Formal.Header,
+		TheoremName: e.Formal.TheoremName,
+		GoalType:    e.Formal.GoalType,
+		Body:        sub.ProofBody,
+	})
+	if vres.Unavailable {
+		return Result{
+			Unavailable: true,
+			Feedback:    vres.Feedback,
+			ElapsedMs:   vres.ElapsedMs,
+		}
+	}
+	if vres.Verified {
+		return withExplanation(e, Result{
+			Correct:     true,
+			Score:       100,
+			Feedback:    vres.Feedback,
+			Diagnostics: vres.Diagnostics,
+			Axioms:      vres.Axioms,
+			ElapsedMs:   vres.ElapsedMs,
+		})
+	}
+	return Result{
+		Correct:      false,
+		Score:        0,
+		Feedback:     vres.Feedback,
+		SocraticHint: formalSocraticHint(e, vres),
+		Diagnostics:  vres.Diagnostics,
+		Goals:        vres.Goals,
+		Axioms:       vres.Axioms,
+		ElapsedMs:    vres.ElapsedMs,
+	}
+}
+
+func formalSocraticHint(e *Exercise, res leanverify.Result) string {
+	if e.Formal != nil && len(e.Formal.TacticHints) > 0 {
+		if len(res.Goals) > 0 {
+			return fmt.Sprintf("Inspect the remaining goal (%s). %s", res.Goals[0].Target, e.Formal.TacticHints[0])
+		}
+		return e.Formal.TacticHints[0]
+	}
+	if len(res.Goals) > 0 {
+		return fmt.Sprintf("Focus on the remaining goal %q and check which hypothesis matches its shape.", res.Goals[0].Target)
+	}
+	return "Check the first Lean diagnostic line and verify that each tactic matches the current goal."
 }
 
 // withExplanation attaches the exercise's private reason to a correct verdict.
@@ -370,6 +448,21 @@ func Diagnose(e *Exercise, sub Submission) Diagnosis {
 		d.ErrorClass = "reversed_dependency"
 		d.Summary = fmt.Sprintf("Respected %d of %d proof dependencies; at least one step appears before a fact it depends on.", respected, len(e.Dependencies))
 		d.SocraticFeedback = fmt.Sprintf("You respected %d of %d proof dependencies. Use the guiding question below to check the order.", respected, len(e.Dependencies))
+
+	case KindFormalProof:
+		if strings.TrimSpace(translated.ProofBody) == "" {
+			d.ErrorClass = "empty_proof"
+			d.Summary = "Learner has not written a Lean 4 proof body yet."
+			d.SocraticHint = formalSocraticHint(e, leanverify.Result{})
+			d.SocraticFeedback = "Write one or more Lean 4 tactics inside the proof body, then check the goal state."
+			return d
+		}
+		d.ErrorClass = "formal_proof_incomplete"
+		d.Summary = "Learner submitted a Lean 4 proof body that did not yet verify cleanly."
+		d.SocraticFeedback = res.Feedback
+		if d.SocraticHint == "" {
+			d.SocraticHint = formalSocraticHint(e, leanverify.Result{Goals: res.Goals})
+		}
 	}
 
 	return d

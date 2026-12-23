@@ -1927,15 +1927,50 @@ export interface ProofStep {
 	statement: string
 }
 
+export interface LeanDiagnostic {
+	line: number
+	column: number
+	severity: 'error' | 'warning' | 'info' | string
+	message: string
+}
+
+export interface LeanGoal {
+	hypotheses?: string[]
+	target: string
+}
+
+export interface ReasoningFormalSpec {
+	profile: string
+	preamble?: string
+	header: string
+	theorem_name: string
+	starter_body?: string
+	allowed_tactics?: string[]
+	tactic_hints?: string[]
+}
+
+export interface FormalCheckRes {
+	exercise_id: string
+	verified: boolean
+	unavailable?: boolean
+	feedback: string
+	socratic_hint?: string
+	diagnostics?: LeanDiagnostic[]
+	goals?: LeanGoal[]
+	axioms?: string[]
+	elapsed_ms?: number
+}
+
 // The public half of a structured proof item. The private half (the answer key)
 // never leaves the server, so this is the whole shape a browser can see.
 export interface ProofItem {
 	v: number
-	kind: 'proof_steps' | 'proof_order' | 'assumption' | 'counterexample'
+	kind: 'proof_steps' | 'proof_order' | 'assumption' | 'counterexample' | 'formal_proof'
 	prompt: string
 	steps?: ProofStep[]
 	assumptions?: ProofStep[]
 	candidates?: ProofStep[]
+	formal?: ReasoningFormalSpec
 }
 
 // The submission a proof item is graded against. It travels in the ordinary
@@ -1946,6 +1981,7 @@ export interface ProofSubmission {
 	order?: string[]
 	selected?: string[]
 	candidate_id?: string
+	proof_body?: string
 }
 
 export function proofOrderSubmission(order: string[]): string {
@@ -1975,10 +2011,23 @@ export function proofAssumptionSubmission(selected: string[]): string {
 	return JSON.stringify(submission)
 }
 
-// The Reasoning Lab is a standalone catalogue. It maps to canonical DSA
+export function proofFormalSubmission(proofBody: string): string {
+	const submission: ProofSubmission = {
+		v: 1,
+		kind: 'formal_proof',
+		proof_body: proofBody,
+	}
+	return JSON.stringify(submission)
+}
+
+// The Reasoning Lab is a standalone catalogue. It maps to canonical
 // concepts but is not a study session: an answer here awards no XP and moves no
 // mastery. Public exercises carry no roles, verdicts or dependency edges.
-export type ReasoningKind = 'assumption_identification' | 'counterexample_selection' | 'proof_order'
+export type ReasoningKind =
+	| 'assumption_identification'
+	| 'counterexample_selection'
+	| 'proof_order'
+	| 'formal_proof'
 
 export interface ReasoningOrigin {
 	source_title: string
@@ -2010,6 +2059,7 @@ export interface ReasoningExercise {
 	is_sampler?: boolean
 	options?: ReasoningOption[]
 	steps?: ReasoningStep[]
+	formal?: ReasoningFormalSpec
 }
 
 export interface ReasoningAttemptRes {
@@ -2018,10 +2068,15 @@ export interface ReasoningAttemptRes {
 	kind: ReasoningKind
 	concept_id: string
 	correct: boolean
+	unavailable?: boolean
 	score: number
 	feedback: string
 	socratic_hint?: string
 	explanation?: string
+	diagnostics?: LeanDiagnostic[]
+	goals?: LeanGoal[]
+	axioms?: string[]
+	elapsed_ms?: number
 	created_at: string
 }
 
@@ -2129,6 +2184,22 @@ export async function submitReasoningAttempt(
 	})
 	if (!res.ok) await throwWithResponse(res, 'Could not submit the reasoning attempt')
 	return (await res.json()) as ReasoningAttemptRes
+}
+
+export async function checkFormalProof(
+	exerciseId: string,
+	proofBody: string,
+): Promise<FormalCheckRes> {
+	const res = await authedFetch(`${API_BASE}/api/reasoning/formal/check`, {
+		method: 'POST',
+		headers: { 'Content-Type': 'application/json' },
+		body: JSON.stringify({
+			exercise_id: exerciseId,
+			proof_body: proofBody,
+		}),
+	})
+	if (!res.ok) await throwWithResponse(res, 'Could not check the Lean 4 proof')
+	return (await res.json()) as FormalCheckRes
 }
 
 export interface SocraticTurn {

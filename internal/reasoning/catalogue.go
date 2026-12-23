@@ -18,6 +18,7 @@ var catalogue = assemble(
 	probabilityCatalogue,
 	realAnalysisCatalogue,
 	abstractAlgebraCatalogue,
+	formalCatalogue,
 )
 
 func assemble(groups ...[]Exercise) []Exercise {
@@ -85,6 +86,12 @@ func cloneExercise(e Exercise) Exercise {
 		for id, verdict := range e.CounterexampleVerdicts {
 			out.CounterexampleVerdicts[id] = verdict
 		}
+	}
+	if e.Formal != nil {
+		cp := *e.Formal
+		cp.AllowedTactics = append([]string(nil), e.Formal.AllowedTactics...)
+		cp.TacticHints = append([]string(nil), e.Formal.TacticHints...)
+		out.Formal = &cp
 	}
 	return out
 }

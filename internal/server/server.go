@@ -42,6 +42,7 @@ import (
 	"github.com/chuma-beep/mathua/internal/integrations"
 	"github.com/chuma-beep/mathua/internal/jobs"
 	"github.com/chuma-beep/mathua/internal/leaderboard"
+	"github.com/chuma-beep/mathua/internal/leanverify"
 	"github.com/chuma-beep/mathua/internal/lessons"
 	"github.com/chuma-beep/mathua/internal/mastery"
 	"github.com/chuma-beep/mathua/internal/metering"
@@ -308,6 +309,9 @@ type Server struct {
 	// manager never returns a token to a handler; only connection metadata.
 	integrations        *integrations.Manager
 	integrationsEnabled bool
+	// leanVerifier is optional; nil falls back to leanverify.DefaultVerifier().
+	// Tests inject a fake or unavailable verifier to verify ADR-006 failover.
+	leanVerifier leanverify.Verifier
 	// audit is optional. Integration actions record a small, content-free
 	// event when it is present; a nil recorder leaves the action unchanged.
 	audit *audit.Recorder
@@ -1040,6 +1044,7 @@ func (s *Server) Register(mux *http.ServeMux) {
 	mux.HandleFunc("/api/learner/reports/history", s.logRequest(cors(s.authMiddleware(s.handleLearnerReportHistory))))
 	mux.HandleFunc("/api/reasoning/exercises", s.logRequest(cors(s.authMiddleware(s.handleReasoningExercises))))
 	mux.HandleFunc("/api/reasoning/attempts", s.logRequest(cors(s.authMiddleware(s.writeLimiter.writeMiddleware(s.handleReasoningAttempts)))))
+	mux.HandleFunc("/api/reasoning/formal/check", s.logRequest(cors(s.authMiddleware(s.writeLimiter.writeMiddleware(s.handleReasoningFormalCheck)))))
 	mux.HandleFunc("/api/reasoning/index", s.logRequest(cors(s.optionalAuthMiddleware(s.handleReasoningIndex))))
 	// Course Mapper is a Plus capability. Every operation below, including the
 	// read of an uploaded document, is behind the authenticated learner and the

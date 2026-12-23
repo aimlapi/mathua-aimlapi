@@ -388,7 +388,7 @@ The web server exposes a REST API through Go's standard `net/http` package. No e
 
 | Middleware | Purpose |
 |-----------|---------|
-| `cors` | Sets `Access-Control-Allow-Origin` from `CORS_ALLOWED_ORIGINS` allowlist (`server.go:141`), handles OPTIONS (204), `Vary: Origin` |
+| `cors` | Sets `Access-Control-Allow-Origin` from `CORS_ALLOWED_ORIGINS` allowlist (`server.go:142`), handles OPTIONS (204), `Vary: Origin` |
 | `mcpPublicCORS` | Wildcard CORS without credentials for public `.well-known/oauth-*`, `/api/mcp` and OAuth register/token/revoke routes, exposing `WWW-Authenticate`, `MCP-Protocol-Version` and `Mcp-Session-Id` |
 | `logRequest` | Logs method and path |
 | `authMiddleware` | Reads `Authorization: Bearer <token>`, validates `HS256` JWT (`auth.go:98`), injects `studentID` into context |

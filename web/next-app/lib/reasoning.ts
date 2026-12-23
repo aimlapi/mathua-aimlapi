@@ -10,6 +10,7 @@ export const REASONING_KIND_LABEL: Record<ReasoningKind, string> = {
   assumption_identification: 'Assumptions',
   counterexample_selection: 'Counterexample',
   proof_order: 'Proof order',
+  formal_proof: 'Formal proof',
 }
 
 export const REASONING_KIND_HINT: Record<ReasoningKind, string> = {
@@ -18,6 +19,8 @@ export const REASONING_KIND_HINT: Record<ReasoningKind, string> = {
   counterexample_selection:
     'Choose the example that satisfies the hypotheses and breaks the conclusion.',
   proof_order: 'Put the steps in an order that respects every dependency.',
+  formal_proof:
+    'Write Lean 4 tactics inside the proof body. Check the live goal state at any time before submitting.',
 }
 
 export function reasoningKindLabel(kind: ReasoningKind): string {
@@ -26,6 +29,13 @@ export function reasoningKindLabel(kind: ReasoningKind): string {
 
 export function reasoningProofItem(e: ReasoningExercise): ProofItem {
   const base = { v: 1, prompt: e.prompt }
+  if (e.kind === 'formal_proof') {
+    return {
+      ...base,
+      kind: 'formal_proof',
+      formal: e.formal,
+    }
+  }
   if (e.kind === 'proof_order') {
     return {
       ...base,

@@ -1,9 +1,9 @@
 # Reasoning Lab
 
 The Reasoning Lab is a standalone practice surface for mathematical argument. A
-learner identifies the assumptions behind a theorem, chooses a counterexample or
-orders the steps of a proof. It is not a study session and it is not contest
-mode.
+learner identifies the assumptions behind a theorem, chooses a counterexample,
+orders the steps of a proof or writes a Lean 4 formal proof checked by the
+Lean kernel. It is not a study session and it is not contest mode.
 
 ## What it does not touch
 
@@ -18,7 +18,7 @@ The full lab is a Mathua Plus capability. The server checks the resolved plan on
 both `/api/reasoning/exercises` and `/api/reasoning/attempts`, so a hidden button
 cannot unlock it.
 
-A signed-in Free account is not refused outright. It receives three sampler
+A signed-in Free account is not refused outright. It receives four sampler
 exercises, one per kind, and may answer only those. The response marks the set
 with `is_sampler` and reports `locked_total`. The page shows the sampler with a
 banner that names the size of the full catalogue and links to `/upgrade`.
@@ -27,24 +27,25 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 150 exercises across the eight corpus domains that carry
+The catalogue holds 162 exercises across the eight corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
 
 | Domain | Exercises |
 | --- | --- |
-| Data structures and algorithms | 24 |
+| Data structures and algorithms | 26 |
 | Calculus I | 18 |
 | Calculus II | 18 |
 | Linear algebra | 18 |
-| Discrete mathematics | 18 |
+| Discrete mathematics | 28 |
 | Probability theory | 18 |
 | Real analysis | 18 |
 | Abstract algebra | 18 |
 
 By kind, that is 48 assumption identification exercises, 48 counterexample
-selection exercises and 54 proof-order exercises.
+selection exercises, 54 proof-order exercises and 12 Lean 4 formal-proof
+exercises.
 
 Assumption identification asks the learner to select every condition the claim
 needs. An option is necessary when removing it admits a counterexample, and
@@ -53,7 +54,11 @@ Counterexample selection offers four candidates: exactly one satisfies the
 hypotheses and breaks the conclusion, at least one fails the hypotheses and at
 least one satisfies both. Proof order uses four to six steps with an acyclic
 dependency graph, and the grader credits every topological order rather than one
-memorised sequence.
+memorised sequence. Formal proof gives the learner an immutable Lean 4 theorem
+header (using `Init`/`Std` only) and checks their tactic body inside a
+Bubblewrap sandbox with deterministic heartbeat limits and kernel axiom replay;
+if the Lean verifier is temporarily unavailable, ADR-006 applies and no attempt
+is penalized or recorded.
 
 Statements, options and steps are original. Provenance names the classical
 result or textbook chapter the exercise is built on and records that the wording

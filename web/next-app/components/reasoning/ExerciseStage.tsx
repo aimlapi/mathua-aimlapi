@@ -6,6 +6,7 @@ import KatexContent from '../KatexContent'
 import ProofInput from '../proof/ProofInput'
 import { BookOpen, ChevronLeft, ChevronRight, Lightbulb } from '../icons'
 import type {
+  FormalCheckRes,
   ProofItem,
   ReasoningAttemptRes,
   ReasoningExercise,
@@ -38,6 +39,9 @@ interface ExerciseStageProps {
   detailRef: RefObject<HTMLElement | null>
   headingRef: RefObject<HTMLHeadingElement | null>
   resultRef: RefObject<HTMLDivElement | null>
+  onCheckFormal?: (body: string) => void
+  formalCheckBusy?: boolean
+  formalCheckResult?: FormalCheckRes | null
 }
 
 export default function ExerciseStage({
@@ -64,6 +68,9 @@ export default function ExerciseStage({
   detailRef,
   headingRef,
   resultRef,
+  onCheckFormal,
+  formalCheckBusy,
+  formalCheckResult,
 }: ExerciseStageProps) {
   if (!exercise || !proof) {
     return (
@@ -195,6 +202,9 @@ export default function ExerciseStage({
               onChange={onChangeOrder}
               disabled={busy}
               showHint={false}
+              onCheckFormal={onCheckFormal}
+              formalCheckBusy={formalCheckBusy}
+              formalCheckResult={formalCheckResult}
             />
           </div>
 
@@ -222,10 +232,16 @@ export default function ExerciseStage({
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span
                   className={`font-mono text-xs uppercase tracking-wider ${
-                    result.correct ? 'text-mathua-green' : 'text-mathua-primary'
+                    result.unavailable
+                      ? 'text-mathua-secondary'
+                      : result.correct
+                        ? 'text-mathua-green'
+                        : 'text-mathua-primary'
                   }`}
                 >
-                  {result.correct ? 'Correct' : 'Not quite yet'} · {result.score} / 100
+                  {result.unavailable
+                    ? 'Verifier temporarily unavailable · No attempt recorded'
+                    : `${result.correct ? 'Correct' : 'Not quite yet'} · ${result.score} / 100`}
                 </span>
                 {result.correct && (
                   <button
@@ -238,7 +254,19 @@ export default function ExerciseStage({
                 )}
               </div>
 
-              {result.socratic_hint && !result.correct && (
+              {result.correct && exercise.kind === 'formal_proof' && (
+                <p className="font-mono text-[11px] text-mathua-muted">
+                  Lean 4 kernel verified · Axioms:{' '}
+                  {result.axioms && result.axioms.length > 0
+                    ? result.axioms.join(', ')
+                    : 'none (pure constructive term)'}
+                  {typeof result.elapsed_ms === 'number' && result.elapsed_ms > 0
+                    ? ` · ${result.elapsed_ms} ms`
+                    : ''}
+                </p>
+              )}
+
+              {result.socratic_hint && !result.correct && !result.unavailable && (
                 <div className="border border-mathua-blue bg-mathua-blue-faint p-3.5 space-y-1.5 overflow-x-auto">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-blue">
                     Guiding question

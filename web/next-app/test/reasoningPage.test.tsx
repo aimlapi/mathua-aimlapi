@@ -6,6 +6,7 @@ import ReasoningPage from '../app/reasoning/page'
 const listExercises = vi.fn()
 const listAttempts = vi.fn()
 const submitAttempt = vi.fn()
+const checkFormal = vi.fn()
 const requestSocraticTurn = vi.fn()
 
 vi.mock('../hooks/useAuthState', () => ({
@@ -25,6 +26,7 @@ vi.mock('../lib/api', () => ({
   listReasoningExercises: (query?: unknown) => listExercises(query),
   listReasoningAttempts: () => listAttempts(),
   submitReasoningAttempt: (...args: unknown[]) => submitAttempt(...args),
+  checkFormalProof: (...args: unknown[]) => checkFormal(...args),
   requestSocraticTurn: (...args: unknown[]) => requestSocraticTurn(...args),
 }))
 
@@ -118,11 +120,11 @@ describe('the Reasoning Lab page', () => {
       exercises: [exercises[0]],
       domain_counts: { data_structures_algorithms: 1 },
       is_sampler: true,
-      locked_total: 147,
+      locked_total: 158,
     })
     render(<ReasoningPage />)
-    expect(await screen.findByText(/3 free preview exercises/)).toBeTruthy()
-    expect(screen.getByText(/147 more across 8 domains/)).toBeTruthy()
+    expect(await screen.findByText(/1 free preview exercises/)).toBeTruthy()
+    expect(screen.getByText(/158 more across 8 domains/)).toBeTruthy()
   })
 
   it('filters by domain from the compact domain picker without hiding the list', async () => {
@@ -225,8 +227,50 @@ describe('the Reasoning Lab page', () => {
     fireEvent.click(screen.getByRole('button', { name: /Calculus I/ }))
     expect(await screen.findByText(/Calculus I has 18 drills in Mathua Plus/)).toBeTruthy()
     expect(screen.queryByText('No exercise matches these filters.')).toBeNull()
-    fireEvent.click(screen.getByRole('button', { name: 'View the 3 free preview exercises' }))
+    fireEvent.click(screen.getByRole('button', { name: 'View the free preview exercises' }))
     await waitFor(() => expect(screen.getAllByText('First exercise').length).toBeGreaterThan(0))
+  })
+
+  it('shows ADR-006 unavailable notice without penalizing rollup on formal_proof outage', async () => {
+    const formalEx = {
+      id: 'reason.formal.modus_ponens',
+      kind: 'formal_proof',
+      title: 'Prove modus ponens in Lean 4',
+      concept_id: 'discrete.logic.inference',
+      concept_label: 'Valid argument forms and fallacies',
+      domain: 'discrete_math',
+      kp_ordinal: 1,
+      kp_label: 'Valid forms',
+      prompt: 'Prove $Q$.',
+      origin: { source_title: 'Logic', note: 'Original wording.' },
+      formal: {
+        profile: 'init_std',
+        header: 'theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by',
+        theorem_name: 'modus_ponens',
+        starter_body: 'exact hpq hp',
+        allowed_tactics: ['exact', 'apply'],
+      },
+    }
+    listExercises.mockResolvedValue({
+      exercises: [formalEx],
+      domain_counts: { discrete_math: 1 },
+      is_sampler: false,
+    })
+    submitAttempt.mockResolvedValue({
+      attempt_id: 0,
+      exercise_id: formalEx.id,
+      kind: 'formal_proof',
+      concept_id: formalEx.concept_id,
+      correct: false,
+      unavailable: true,
+      score: 0,
+      feedback: 'Lean 4 verifier is temporarily unavailable.',
+      created_at: '',
+    })
+    render(<ReasoningPage />)
+    fireEvent.click(await screen.findByRole('button', { name: 'Submit answer' }))
+    expect(await screen.findByText(/Verifier temporarily unavailable · No attempt recorded/)).toBeTruthy()
+    expect(screen.queryByText(/Best 0 \/ 100/)).toBeNull()
   })
 
   it('shows how many of a domain are solved for a Plus account', async () => {

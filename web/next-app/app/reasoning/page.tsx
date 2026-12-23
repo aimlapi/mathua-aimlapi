@@ -16,11 +16,13 @@ import type {
   ReasoningWorkspaceTab,
 } from '../../components/reasoning/types'
 import {
+  checkFormalProof,
   getErrorMessage,
   listReasoningAttempts,
   listReasoningExercises,
   submitReasoningAttempt,
   type CreateSocraticSessionRequest,
+  type FormalCheckRes,
   type ProofSubmission,
   type ReasoningAttemptRes,
   type ReasoningExercise,
@@ -78,6 +80,8 @@ export default function ReasoningPage() {
   const [socraticOpen, setSocraticOpen] = useState(false)
   const [busy, setBusy] = useState(false)
   const [submitError, setSubmitError] = useState('')
+  const [formalCheckBusy, setFormalCheckBusy] = useState(false)
+  const [formalCheckResult, setFormalCheckResult] = useState<FormalCheckRes | null>(null)
   const [focusDetail, setFocusDetail] = useState(false)
 
   const headingRef = useRef<HTMLHeadingElement | null>(null)
@@ -198,6 +202,7 @@ export default function ReasoningPage() {
   useEffect(() => {
     setResult(null)
     setSubmitError('')
+    setFormalCheckResult(null)
     setOrder(proofInitialOrder(selected ? reasoningProofItem(selected) : null))
     pendingAttemptKey.current = ''
   }, [selectedID, selected])
@@ -336,6 +341,25 @@ export default function ReasoningPage() {
     setOrder(next)
   }
 
+  async function handleCheckFormal(body: string) {
+    if (!selected || selected.kind !== 'formal_proof' || formalCheckBusy) return
+    setFormalCheckBusy(true)
+    setSubmitError('')
+    try {
+      const res = await checkFormalProof(selected.id, body)
+      setFormalCheckResult(res)
+    } catch (err) {
+      setFormalCheckResult({
+        exercise_id: selected.id,
+        verified: false,
+        unavailable: true,
+        feedback: getErrorMessage(err),
+      })
+    } finally {
+      setFormalCheckBusy(false)
+    }
+  }
+
   function attemptKey(): string {
     if (pendingAttemptKey.current) return pendingAttemptKey.current
     if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
@@ -364,6 +388,22 @@ export default function ReasoningPage() {
       const res = await submitReasoningAttempt(selected.id, submission, attemptKey(), socraticMode)
       pendingAttemptKey.current = ''
       setResult(res)
+      if (selected.kind === 'formal_proof') {
+        setFormalCheckResult({
+          exercise_id: res.exercise_id,
+          verified: res.correct,
+          unavailable: res.unavailable,
+          feedback: res.feedback,
+          socratic_hint: res.socratic_hint,
+          diagnostics: res.diagnostics,
+          goals: res.goals,
+          axioms: res.axioms,
+          elapsed_ms: res.elapsed_ms,
+        })
+      }
+      if (res.unavailable) {
+        return
+      }
       const duplicate = history.some((row) => row.attempt_id === res.attempt_id)
       setHistory((prev) =>
         duplicate || prev.some((row) => row.attempt_id === res.attempt_id)
@@ -409,6 +449,7 @@ export default function ReasoningPage() {
     pendingAttemptKey.current = ''
     setResult(null)
     setSubmitError('')
+    setFormalCheckResult(null)
     setOrder(proofInitialOrder(proof))
   }
 
@@ -448,7 +489,7 @@ export default function ReasoningPage() {
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             {isSampler && (
               <span>
-                3 free preview exercises · {lockedTotal} more across 8 domains with Mathua Plus
+                {exercises.length} free preview exercises · {lockedTotal} more across 8 domains with Mathua Plus
               </span>
             )}
             {conceptFilter && (
@@ -528,9 +569,10 @@ export default function ReasoningPage() {
                 Sign in to open the Reasoning Lab.
               </p>
               <p className="font-mono text-xs leading-relaxed text-mathua-secondary">
-                Original exercises in three forms: identify the assumptions, choose the counterexample
-                or order the steps of a proof. Reading the catalogue and recording an attempt both
-                require an account, so your verdict appears in your history without affecting XP or mastery.
+                Original exercises in four forms: identify the assumptions, choose the counterexample,
+                order the steps of a proof or write a Lean 4 formal proof. Reading the catalogue and
+                recording an attempt both require an account, so your verdict appears in your history
+                without affecting XP or mastery.
               </p>
               <div className="pt-1">
                 <Link
@@ -619,6 +661,9 @@ export default function ReasoningPage() {
                 detailRef={detailRef}
                 headingRef={headingRef}
                 resultRef={resultRef}
+                onCheckFormal={selected?.kind === 'formal_proof' ? handleCheckFormal : undefined}
+                formalCheckBusy={formalCheckBusy}
+                formalCheckResult={formalCheckResult}
               />
             </div>
 

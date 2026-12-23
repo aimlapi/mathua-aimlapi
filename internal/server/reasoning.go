@@ -8,9 +8,17 @@ import (
 	"time"
 
 	"github.com/chuma-beep/mathua/internal/entitlements"
+	"github.com/chuma-beep/mathua/internal/leanverify"
 	"github.com/chuma-beep/mathua/internal/reasoning"
 	"github.com/chuma-beep/mathua/internal/storage"
 )
+
+func (s *Server) formalVerifier() leanverify.Verifier {
+	if s.leanVerifier != nil {
+		return s.leanVerifier
+	}
+	return leanverify.DefaultVerifier()
+}
 
 // The Reasoning Lab is a standalone practice surface for mathematical
 // argument. It is intentionally outside the study session: an answer here
@@ -249,7 +257,7 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 						explanation = exercise.Explanation
 					}
 				}
-				writeReasoningAttempt(w, existing, explanation, "")
+				writeReasoningAttempt(w, existing, explanation, "", nil)
 				return
 			}
 		}
@@ -258,7 +266,28 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 			writeError(w, "could not read the attempt count", http.StatusInternalServerError)
 			return
 		}
-		verdict := reasoning.Grade(exercise, req.Submission)
+		var verdict reasoning.Result
+		if exercise.Kind == reasoning.KindFormalProof {
+			verdict = reasoning.GradeFormal(r.Context(), s.formalVerifier(), exercise, req.Submission)
+			if verdict.Unavailable {
+				// ADR-006: an infrastructure fault never penalizes the learner and
+				// never writes a reasoning_attempts row.
+				writeJSON(w, map[string]any{
+					"attempt_id":  0,
+					"exercise_id": exercise.ID,
+					"kind":        string(exercise.Kind),
+					"concept_id":  exercise.ConceptID,
+					"correct":     false,
+					"unavailable": true,
+					"score":       0,
+					"feedback":    verdict.Feedback,
+					"elapsed_ms":  verdict.ElapsedMs,
+				})
+				return
+			}
+		} else {
+			verdict = reasoning.Grade(exercise, req.Submission)
+		}
 		explanation := verdict.Explanation
 		if explanation == "" && prior >= 2 {
 			// A learner who has missed twice has earned the reason even if the
@@ -268,7 +297,7 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 		}
 		feedback := verdict.Feedback
 		socraticHint := verdict.SocraticHint
-		if req.SocraticMode && !verdict.Correct && prior == 0 {
+		if req.SocraticMode && !verdict.Correct && prior == 0 && exercise.Kind != reasoning.KindFormalProof {
 			diag := reasoning.Diagnose(exercise, req.Submission)
 			if diag.SocraticFeedback != "" {
 				feedback = diag.SocraticFeedback
@@ -295,7 +324,7 @@ func (s *Server) handleReasoningAttempts(w http.ResponseWriter, r *http.Request)
 			writeError(w, "could not record the attempt", http.StatusInternalServerError)
 			return
 		}
-		writeReasoningAttempt(w, saved, explanation, socraticHint)
+		writeReasoningAttempt(w, saved, explanation, socraticHint, &verdict)
 	default:
 		writeError(w, "method not allowed", http.StatusMethodNotAllowed)
 	}
@@ -424,7 +453,70 @@ func countSamplers(all []reasoning.Exercise) int {
 	return n
 }
 
-func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttempt, explanation, socraticHint string) {
+// POST /api/reasoning/formal/check
+// Runs the sandboxed Lean 4 verifier on an in-progress proof body to return
+// live diagnostics and remaining tactic goals without recording an attempt.
+func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Request) {
+	if r.Method != http.MethodPost {
+		writeError(w, "method not allowed", http.StatusMethodNotAllowed)
+		return
+	}
+	studentID, _ := r.Context().Value(authStudentKey{}).(string)
+	if studentID == "" {
+		writeError(w, "authentication required", http.StatusUnauthorized)
+		return
+	}
+	if strings.HasPrefix(studentID, "guest_") {
+		writeError(w, "create an account to use the reasoning lab", http.StatusForbidden)
+		return
+	}
+	entitled := s.entitlementForStudent(studentID).Allows(entitlements.CapabilityReasoningLab)
+
+	var req struct {
+		ExerciseID string `json:"exercise_id"`
+		ProofBody  string `json:"proof_body"`
+	}
+	if err := json.NewDecoder(http.MaxBytesReader(w, r.Body, 32<<10)).Decode(&req); err != nil {
+		writeError(w, "invalid request body", http.StatusBadRequest)
+		return
+	}
+	req.ExerciseID = strings.TrimSpace(req.ExerciseID)
+	if req.ExerciseID == "" {
+		writeError(w, "exercise_id is required", http.StatusBadRequest)
+		return
+	}
+	exercise, found := reasoning.Lookup(req.ExerciseID)
+	if !found {
+		writeError(w, "exercise not found", http.StatusNotFound)
+		return
+	}
+	if !entitled && !exercise.IsSampler {
+		writeError(w, samplerLockedMessage, http.StatusForbidden)
+		return
+	}
+	if exercise.Kind != reasoning.KindFormalProof {
+		writeError(w, "exercise is not a Lean 4 formal proof", http.StatusBadRequest)
+		return
+	}
+	verdict := reasoning.GradeFormal(r.Context(), s.formalVerifier(), exercise, reasoning.Submission{
+		Version:   1,
+		Kind:      reasoning.KindFormalProof,
+		ProofBody: req.ProofBody,
+	})
+	writeJSON(w, map[string]any{
+		"exercise_id":   exercise.ID,
+		"verified":      verdict.Correct,
+		"unavailable":   verdict.Unavailable,
+		"feedback":      verdict.Feedback,
+		"socratic_hint": verdict.SocraticHint,
+		"diagnostics":   verdict.Diagnostics,
+		"goals":         verdict.Goals,
+		"axioms":        verdict.Axioms,
+		"elapsed_ms":    verdict.ElapsedMs,
+	})
+}
+
+func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttempt, explanation, socraticHint string, verdict *reasoning.Result) {
 	payload := map[string]any{
 		"attempt_id":  attempt.ID,
 		"exercise_id": attempt.ExerciseID,
@@ -438,6 +530,20 @@ func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttem
 	}
 	if socraticHint != "" {
 		payload["socratic_hint"] = socraticHint
+	}
+	if verdict != nil {
+		if len(verdict.Diagnostics) > 0 {
+			payload["diagnostics"] = verdict.Diagnostics
+		}
+		if len(verdict.Goals) > 0 {
+			payload["goals"] = verdict.Goals
+		}
+		if len(verdict.Axioms) > 0 {
+			payload["axioms"] = verdict.Axioms
+		}
+		if verdict.ElapsedMs > 0 {
+			payload["elapsed_ms"] = verdict.ElapsedMs
+		}
 	}
 	writeJSON(w, payload)
 }

@@ -3,10 +3,13 @@
 import ProofOrderInput from './ProofOrderInput'
 import CounterexampleInput from './CounterexampleInput'
 import AssumptionInput from './AssumptionInput'
+import FormalProofInput from './FormalProofInput'
 import {
   proofAssumptionSubmission,
   proofCounterexampleSubmission,
+  proofFormalSubmission,
   proofOrderSubmission,
+  type FormalCheckRes,
   type ProofItem,
 } from '../../lib/api'
 
@@ -15,18 +18,27 @@ import {
 // no submission, so a future server can serve it without any host silently
 // submitting the wrong shape.
 export function isSupportedProofKind(kind: ProofItem['kind']): boolean {
-  return kind === 'proof_order' || kind === 'counterexample' || kind === 'assumption'
+  return (
+    kind === 'proof_order' ||
+    kind === 'counterexample' ||
+    kind === 'assumption' ||
+    kind === 'formal_proof'
+  )
 }
 
-// The order a proof_order item starts with. Other kinds start empty, which
-// keeps the host's Check button disabled until the learner selects something.
+// The order a proof_order item starts with. Formal proofs seed their starter
+// body; other kinds start empty, which keeps the host's Check button disabled
+// until the learner selects something.
 export function proofInitialOrder(proof: ProofItem | null | undefined): string[] {
-  if (!proof || proof.kind !== 'proof_order') return []
-  return proof.steps?.map((step) => step.id) ?? []
+  if (!proof) return []
+  if (proof.kind === 'proof_order') return proof.steps?.map((step) => step.id) ?? []
+  if (proof.kind === 'formal_proof') return [proof.formal?.starter_body ?? '']
+  return []
 }
 
 // The answer a freshly served item submits. Empty until the learner acts.
 export function proofSeedAnswer(proof: ProofItem | null | undefined): string {
+  if (!proof || proof.kind === 'formal_proof') return ''
   const order = proofInitialOrder(proof)
   return order.length > 0 ? proofOrderSubmission(order) : ''
 }
@@ -45,6 +57,10 @@ export function proofAnswerForOrder(
   if (proof.kind === 'assumption') {
     return order.length > 0 ? proofAssumptionSubmission(order) : ''
   }
+  if (proof.kind === 'formal_proof') {
+    const body = order[0] ?? ''
+    return body.trim().length > 0 ? proofFormalSubmission(body) : ''
+  }
   return ''
 }
 
@@ -55,6 +71,9 @@ export default function ProofInput({
   disabled = false,
   allowAside = true,
   showHint = true,
+  onCheckFormal,
+  formalCheckBusy = false,
+  formalCheckResult = null,
 }: {
   proof: ProofItem
   order: string[]
@@ -62,7 +81,23 @@ export default function ProofInput({
   disabled?: boolean
   allowAside?: boolean
   showHint?: boolean
+  onCheckFormal?: (body: string) => void
+  formalCheckBusy?: boolean
+  formalCheckResult?: FormalCheckRes | null
 }) {
+  if (proof.kind === 'formal_proof' && proof.formal) {
+    return (
+      <FormalProofInput
+        formal={proof.formal}
+        value={order[0] ?? ''}
+        onChange={(next) => onChange([next])}
+        disabled={disabled}
+        onCheck={onCheckFormal}
+        checkBusy={formalCheckBusy}
+        checkResult={formalCheckResult}
+      />
+    )
+  }
   if (proof.kind === 'proof_order') {
     return (
       <ProofOrderInput

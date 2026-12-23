@@ -1,0 +1,64 @@
+// Package leanverify runs untrusted Lean 4 learner proof bodies inside a
+// four-layer sandbox (static pre-filter, Bubblewrap OS isolation, deterministic
+// heartbeat/memory/wall limits and kernel type+axiom replay) and exposes a
+// Fly.io remote client with ADR-006 Unavailable failover.
+package leanverify
+
+import "context"
+
+const (
+	// ProfileInitStd restricts verification to Lean 4 Init/Std with zero Mathlib.
+	// Phase 3 benchmarks verified 147-167 MB incremental PSS and 228 ms p95 on this tier.
+	ProfileInitStd = "init_std"
+
+	// MaxBodyBytes caps untrusted learner proof submissions.
+	MaxBodyBytes = 8192
+	// MaxBodyLines caps line count in learner proof submissions.
+	MaxBodyLines = 120
+)
+
+// Request describes one server-owned theorem and an untrusted learner proof body.
+// Preamble, Header, TheoremName and GoalType are always supplied by the server's
+// private exercise catalogue, never trusted from the browser.
+type Request struct {
+	Profile     string `json:"profile"`
+	Preamble    string `json:"preamble,omitempty"`
+	Header      string `json:"header"`
+	TheoremName string `json:"theorem_name"`
+	GoalType    string `json:"goal_type"`
+	Body        string `json:"body"`
+}
+
+// Diagnostic is one structured Lean 4 compiler message mapped back to 1-based
+// coordinates within the learner's proof body.
+type Diagnostic struct {
+	Line     int    `json:"line"`
+	Column   int    `json:"column"`
+	Severity string `json:"severity"`
+	Message  string `json:"message"`
+}
+
+// Goal represents one unsolved tactic goal parsed from Lean 4 output for the
+// interactive Infoview panel.
+type Goal struct {
+	Hypotheses []string `json:"hypotheses,omitempty"`
+	Target     string   `json:"target"`
+}
+
+// Result is the structured verdict returned by both local and remote verifiers.
+// When Unavailable is true, ADR-006 applies: callers must never penalize the
+// learner or write a failed attempt.
+type Result struct {
+	Verified    bool         `json:"verified"`
+	Unavailable bool         `json:"unavailable,omitempty"`
+	Feedback    string       `json:"feedback"`
+	Diagnostics []Diagnostic `json:"diagnostics,omitempty"`
+	Goals       []Goal       `json:"goals,omitempty"`
+	Axioms      []string     `json:"axioms,omitempty"`
+	ElapsedMs   int64        `json:"elapsed_ms,omitempty"`
+}
+
+// Verifier verifies a single Lean 4 formal-proof submission.
+type Verifier interface {
+	Verify(ctx context.Context, req Request) Result
+}

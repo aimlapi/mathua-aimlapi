@@ -2092,6 +2092,138 @@
         "MathuaFormal.Lessons.ProofBand.hausdorff_compact_is_closed",
         "MathuaFormal.Lessons.ProofBand.hausdorff_limit_unique"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.modus_ponens",
+      "concept_id": "discrete.logic.inference",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.modus_ponens"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.and_comm",
+      "concept_id": "discrete.logic.equivalence",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.and_comm_prop"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.or_comm",
+      "concept_id": "discrete.proof.cases",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.or_comm_prop"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.contrapositive",
+      "concept_id": "discrete.proof.contrapositive",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.contrapositive_step"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.ex_falso",
+      "concept_id": "discrete.proof.contradiction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.absurd_elim"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.even_sum",
+      "concept_id": "discrete.proof.constructive",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.even_sum"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.divides_trans",
+      "concept_id": "discrete.sets.partial_order",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.divides_trans"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.mod_add_compat",
+      "concept_id": "discrete.sets.equivalence_classes",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.mod_add_compat"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.induction_sum",
+      "concept_id": "discrete.proof.induction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.twice_triSum"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.loop_invariant_step",
+      "concept_id": "discrete.proof.invariant",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.invariant_step"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.binsearch_midpoint",
+      "concept_id": "dsa.search.binary",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.binsearch_mid_bounds"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.binsearch_progress",
+      "concept_id": "dsa.search.binary",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.binsearch_strict_shrink"
+      ]
     }
   ]
 }

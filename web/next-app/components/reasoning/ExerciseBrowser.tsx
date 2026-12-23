@@ -41,6 +41,7 @@ const KIND_OPTIONS: Array<{ value: 'all' | ReasoningKind; label: string }> = [
   { value: 'assumption_identification', label: 'Assumptions' },
   { value: 'counterexample_selection', label: 'Counterexample' },
   { value: 'proof_order', label: 'Proof order' },
+  { value: 'formal_proof', label: 'Formal proof' },
 ]
 
 export default function ExerciseBrowser({
@@ -340,7 +341,7 @@ export default function ExerciseBrowser({
                 {DOMAIN_LABELS[domain] ?? domain} has {lockedSelectedDomainCount} drills in Mathua Plus.
               </p>
               <p className="font-mono text-[11px] leading-relaxed text-mathua-secondary">
-                Your Free account includes the 3 preview exercises across three domains.
+                Your Free account includes {exercises.length} preview exercises covering each exercise kind.
               </p>
               <div className="flex flex-wrap items-center gap-2 pt-1">
                 <button
@@ -348,7 +349,7 @@ export default function ExerciseBrowser({
                   onClick={onResetToPreview}
                   className="border border-mathua-border bg-mathua-surface px-2.5 py-1.5 font-mono text-[11px] text-mathua-primary hover:border-mathua-blue hover:text-mathua-blue"
                 >
-                  View the 3 free preview exercises
+                  View the free preview exercises
                 </button>
                 <Link
                   href="/settings?tab=billing"

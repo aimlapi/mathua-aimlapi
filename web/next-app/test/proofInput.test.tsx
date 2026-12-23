@@ -96,6 +96,40 @@ describe('proof kind dispatch', () => {
     expect(isSupportedProofKind('assumption')).toBe(true)
   })
 
+  it('renders the Lean 4 workbench for formal_proof and encodes proof_body submissions', () => {
+    let bodyState = ['']
+    const formalItem: ProofItem = {
+      v: 1,
+      kind: 'formal_proof',
+      prompt: 'Prove modus ponens.',
+      formal: {
+        profile: 'init_std',
+        header: 'theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by',
+        theorem_name: 'modus_ponens',
+        starter_body: '-- start\n',
+        allowed_tactics: ['exact', 'apply'],
+      },
+    }
+    const { rerender } = render(
+      <ProofInput proof={formalItem} order={bodyState} onChange={(next) => { bodyState = next }} />,
+    )
+    expect(isSupportedProofKind('formal_proof')).toBe(true)
+    expect(proofInitialOrder(formalItem)).toEqual(['-- start\n'])
+    expect(proofSeedAnswer(formalItem)).toBe('')
+    expect(proofAnswerForOrder(formalItem, ['   '])).toBe('')
+
+    fireEvent.change(screen.getByRole('textbox', { name: 'Lean 4 proof body' }), {
+      target: { value: 'exact hpq hp' },
+    })
+    expect(bodyState).toEqual(['exact hpq hp'])
+    rerender(
+      <ProofInput proof={formalItem} order={bodyState} onChange={(next) => { bodyState = next }} />,
+    )
+    expect(proofAnswerForOrder(formalItem, bodyState)).toBe(
+      '{"v":1,"kind":"formal_proof","proof_body":"exact hpq hp"}',
+    )
+  })
+
   for (const item of unsupportedItems) {
     it(`shows an explicit unsupported state for ${item.kind}`, () => {
       render(<ProofInput proof={item} order={[]} onChange={() => {}} />)

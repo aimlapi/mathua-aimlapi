@@ -1,0 +1,44 @@
+# Standalone autoscaled Lean 4 verification microservice for Phase 4 Reasoning Lab.
+# Uses Init/Std only (zero Mathlib download), Bubblewrap OS isolation and exact
+# pinned Lean 4 release from formal/lean-toolchain.
+#
+# Build from repository root:
+#   docker build -f deploy/Dockerfile.lean4 -t mathua-lean4 .
+
+FROM golang:1.26-bookworm AS builder
+
+WORKDIR /src
+COPY go.mod go.sum ./
+RUN go mod download
+COPY cmd/lean4-verifier ./cmd/lean4-verifier
+COPY internal/leanverify ./internal/leanverify
+RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/lean4-verifier ./cmd/lean4-verifier
+
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bubblewrap \
+    ca-certificates \
+    curl \
+    libgmp10 \
+    zstd \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV ELAN_HOME=/opt/elan
+ENV PATH=/opt/elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+WORKDIR /app
+COPY formal/lean-toolchain /app/formal/lean-toolchain
+RUN curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+    | sh -s -- -y --no-modify-path --default-toolchain none \
+    && elan toolchain install "$(cat /app/formal/lean-toolchain)" \
+    && elan default "$(cat /app/formal/lean-toolchain)"
+
+COPY --from=builder /out/lean4-verifier /usr/local/bin/lean4-verifier
+
+ENV LEAN4_HOST=::
+ENV LEAN4_PORT=8091
+ENV LEAN4_WORKERS=4
+
+EXPOSE 8091
+CMD ["/usr/local/bin/lean4-verifier"]

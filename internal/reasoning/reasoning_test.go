@@ -1,11 +1,15 @@
 package reasoning
 
 import (
+	"context"
 	"encoding/json"
 	"os"
 	"sort"
 	"strings"
 	"testing"
+	"time"
+
+	"github.com/chuma-beep/mathua/internal/leanverify"
 )
 
 func loadCatalogue(t *testing.T) []Exercise {
@@ -96,8 +100,8 @@ func topologicalOrder(t *testing.T, e *Exercise) []string {
 
 func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 	all := loadCatalogue(t)
-	if len(all) != 150 {
-		t.Fatalf("catalogue has %d exercises, want 150", len(all))
+	if len(all) != 162 {
+		t.Fatalf("catalogue has %d exercises, want 162", len(all))
 	}
 	counts := map[Kind]int{}
 	domains := map[string]int{}
@@ -114,14 +118,14 @@ func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 			samplers++
 		}
 	}
-	if counts[KindAssumption] != 48 || counts[KindCounterexample] != 48 || counts[KindProofOrder] != 54 {
-		t.Fatalf("kind mix is %v, want 48/48/54", counts)
+	if counts[KindAssumption] != 48 || counts[KindCounterexample] != 48 || counts[KindProofOrder] != 54 || counts[KindFormalProof] != 12 {
+		t.Fatalf("kind mix is %v, want 48/48/54/12", counts)
 	}
 	if len(domains) != 8 {
 		t.Fatalf("catalogue covers %d domains, want 8: %v", len(domains), domains)
 	}
-	if samplers != 3 {
-		t.Fatalf("catalogue has %d samplers, want 3", samplers)
+	if samplers != 4 {
+		t.Fatalf("catalogue has %d samplers, want 4", samplers)
 	}
 	samplerKinds := map[Kind]bool{}
 	for _, e := range all {
@@ -129,8 +133,8 @@ func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 			samplerKinds[e.Kind] = true
 		}
 	}
-	if len(samplerKinds) != 3 {
-		t.Fatalf("samplers cover %d kinds, want 3", len(samplerKinds))
+	if len(samplerKinds) != 4 {
+		t.Fatalf("samplers cover %d kinds, want 4", len(samplerKinds))
 	}
 }
 
@@ -141,15 +145,57 @@ func TestReasoningDocMatchesCatalogue(t *testing.T) {
 	}
 	doc := strings.Join(strings.Fields(string(raw)), " ")
 	for _, want := range []string{
-		"The catalogue holds 150 exercises across the eight corpus domains",
+		"The catalogue holds 162 exercises across the eight corpus domains",
 		"| Calculus I | 18 |",
 		"| Abstract algebra | 18 |",
+		"| Discrete mathematics | 28 |",
+		"| Data structures and algorithms | 26 |",
 		"48 assumption identification exercises",
 		"54 proof-order exercises",
+		"12 Lean 4 formal-proof exercises",
 		"one of that concept's three knowledge points",
 	} {
 		if !strings.Contains(doc, want) {
 			t.Errorf("docs/reasoning-lab.md is missing %q", want)
+		}
+	}
+}
+
+func TestFormalCataloguePublicHidesSecretsAndVerifiesReferenceProofs(t *testing.T) {
+	all := loadCatalogue(t)
+	var formal []Exercise
+	for _, e := range all {
+		if e.Kind == KindFormalProof {
+			formal = append(formal, e)
+			pub := e.Public()
+			raw, err := json.Marshal(pub)
+			if err != nil {
+				t.Fatalf("%s: marshal public: %v", e.ID, err)
+			}
+			if len(strings.Fields(e.Formal.ReferenceProof)) > 1 && strings.Contains(string(raw), e.Formal.ReferenceProof) {
+				t.Fatalf("%s: public JSON leaks multi-token ReferenceProof", e.ID)
+			}
+			if strings.Contains(string(raw), "reference_proof") || strings.Contains(string(raw), "goal_type") {
+				t.Fatalf("%s: public JSON leaks private formal field names", e.ID)
+			}
+		}
+	}
+	if len(formal) != 12 {
+		t.Fatalf("got %d formal exercises, want 12", len(formal))
+	}
+
+	v := leanverify.NewLocalVerifier(leanverify.LocalConfig{ExecTimeout: 10 * time.Second})
+	if ok, _, _, detail := v.Health(); !ok {
+		t.Skipf("local Lean 4 / bwrap unavailable (%s); skipping live drill verification", detail)
+	}
+	for _, e := range formal {
+		res := GradeFormal(context.Background(), v, &e, Submission{
+			Version:   1,
+			Kind:      KindFormalProof,
+			ProofBody: e.Formal.ReferenceProof,
+		})
+		if !res.Correct || res.Unavailable || res.Score != 100 {
+			t.Fatalf("%s: reference proof failed verification: %+v", e.ID, res)
 		}
 	}
 }
@@ -846,8 +892,8 @@ func TestSamplersCoverThreeDomainsAndKinds(t *testing.T) {
 	if len(domains) != 3 {
 		t.Fatalf("samplers cover %d domains, want 3", len(domains))
 	}
-	if len(kinds) != 3 {
-		t.Fatalf("samplers cover %d kinds, want 3", len(kinds))
+	if len(kinds) != 4 {
+		t.Fatalf("samplers cover %d kinds, want 4", len(kinds))
 	}
 }
 

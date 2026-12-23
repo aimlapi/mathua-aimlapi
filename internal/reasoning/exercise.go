@@ -22,15 +22,18 @@ import (
 	"strings"
 	"sync/atomic"
 	"time"
+
+	"github.com/chuma-beep/mathua/internal/leanverify"
 )
 
-// Kind names one of the three exercise families in the lab.
+// Kind names one of the four exercise families in the lab.
 type Kind string
 
 const (
 	KindAssumption     Kind = "assumption_identification"
 	KindCounterexample Kind = "counterexample_selection"
 	KindProofOrder     Kind = "proof_order"
+	KindFormalProof    Kind = "formal_proof"
 )
 
 // Option is one choice in an assumption or counterexample exercise. Only the
@@ -111,6 +114,34 @@ type Exercise struct {
 	// Steps and Dependencies back proof-order exercises.
 	Steps        []Step
 	Dependencies []Dependency
+
+	// Formal backs interactive Lean 4 formal-proof exercises.
+	Formal *FormalSpec
+}
+
+// FormalSpec is the private Lean 4 formal-proof specification. GoalType and
+// ReferenceProof never leave the server; the browser receives PublicFormalSpec.
+type FormalSpec struct {
+	Profile        string
+	Preamble       string
+	Header         string
+	TheoremName    string
+	GoalType       string
+	StarterBody    string
+	AllowedTactics []string
+	TacticHints    []string
+	ReferenceProof string
+}
+
+// PublicFormalSpec is the browser-safe view of a Lean 4 formal-proof exercise.
+type PublicFormalSpec struct {
+	Profile        string   `json:"profile"`
+	Preamble       string   `json:"preamble,omitempty"`
+	Header         string   `json:"header"`
+	TheoremName    string   `json:"theorem_name"`
+	StarterBody    string   `json:"starter_body,omitempty"`
+	AllowedTactics []string `json:"allowed_tactics,omitempty"`
+	TacticHints    []string `json:"tactic_hints,omitempty"`
 }
 
 // Verdict is the private classification of a counterexample candidate.
@@ -122,19 +153,20 @@ type Verdict struct {
 // PublicExercise is what the browser receives. It has no roles, verdicts,
 // answer ids or dependency edges.
 type PublicExercise struct {
-	ID           string     `json:"id"`
-	Kind         Kind       `json:"kind"`
-	Title        string     `json:"title"`
-	ConceptID    string     `json:"concept_id"`
-	ConceptLabel string     `json:"concept_label"`
-	Domain       string     `json:"domain"`
-	KPOrdinal    int        `json:"kp_ordinal"`
-	KPLabel      string     `json:"kp_label"`
-	Prompt       string     `json:"prompt"`
-	Origin       Provenance `json:"origin"`
-	IsSampler    bool       `json:"is_sampler,omitempty"`
-	Options      []Option   `json:"options,omitempty"`
-	Steps        []Step     `json:"steps,omitempty"`
+	ID           string            `json:"id"`
+	Kind         Kind              `json:"kind"`
+	Title        string            `json:"title"`
+	ConceptID    string            `json:"concept_id"`
+	ConceptLabel string            `json:"concept_label"`
+	Domain       string            `json:"domain"`
+	KPOrdinal    int               `json:"kp_ordinal"`
+	KPLabel      string            `json:"kp_label"`
+	Prompt       string            `json:"prompt"`
+	Origin       Provenance        `json:"origin"`
+	IsSampler    bool              `json:"is_sampler,omitempty"`
+	Options      []Option          `json:"options,omitempty"`
+	Steps        []Step            `json:"steps,omitempty"`
+	Formal       *PublicFormalSpec `json:"formal,omitempty"`
 }
 
 // Submission is the learner's answer. Version is optional on the wire and
@@ -145,6 +177,7 @@ type Submission struct {
 	Selected    []string `json:"selected,omitempty"`
 	Order       []string `json:"order,omitempty"`
 	CandidateID string   `json:"candidate_id,omitempty"`
+	ProofBody   string   `json:"proof_body,omitempty"`
 }
 
 // Result is the verdict shown to the learner. Score is 0 to 100. Explanation
@@ -152,11 +185,16 @@ type Submission struct {
 // server decides the learner has earned it: on a correct answer, or after a
 // second miss. Grade itself attaches it on a correct answer.
 type Result struct {
-	Correct      bool   `json:"correct"`
-	Score        int    `json:"score"`
-	Feedback     string `json:"feedback"`
-	SocraticHint string `json:"socratic_hint,omitempty"`
-	Explanation  string `json:"explanation,omitempty"`
+	Correct      bool                    `json:"correct"`
+	Unavailable  bool                    `json:"unavailable,omitempty"`
+	Score        int                     `json:"score"`
+	Feedback     string                  `json:"feedback"`
+	SocraticHint string                  `json:"socratic_hint,omitempty"`
+	Explanation  string                  `json:"explanation,omitempty"`
+	Diagnostics  []leanverify.Diagnostic `json:"diagnostics,omitempty"`
+	Goals        []leanverify.Goal       `json:"goals,omitempty"`
+	Axioms       []string                `json:"axioms,omitempty"`
+	ElapsedMs    int64                   `json:"elapsed_ms,omitempty"`
 }
 
 // Diagnosis is the structured server-side error analysis for one reasoning
@@ -180,6 +218,8 @@ func normalizeKind(kind Kind) Kind {
 		return KindAssumption
 	case "counterexample", KindCounterexample:
 		return KindCounterexample
+	case "formal", KindFormalProof:
+		return KindFormalProof
 	default:
 		return kind
 	}
@@ -215,6 +255,17 @@ func (e *Exercise) Public() PublicExercise {
 			steps[i] = Step{ID: signedID("s", e.ID, s.ID), Text: s.Text}
 		}
 		p.Steps = shuffled(steps, e.ID+":steps")
+	}
+	if e.Formal != nil {
+		p.Formal = &PublicFormalSpec{
+			Profile:        e.Formal.Profile,
+			Preamble:       e.Formal.Preamble,
+			Header:         e.Formal.Header,
+			TheoremName:    e.Formal.TheoremName,
+			StarterBody:    e.Formal.StarterBody,
+			AllowedTactics: append([]string(nil), e.Formal.AllowedTactics...),
+			TacticHints:    append([]string(nil), e.Formal.TacticHints...),
+		}
 	}
 	return p
 }
@@ -504,6 +555,22 @@ func (e *Exercise) Validate() error {
 		}
 		if err := acyclic(e.Steps, e.Dependencies); err != nil {
 			return fmt.Errorf("%s: %w", e.ID, err)
+		}
+	case KindFormalProof:
+		if e.Formal == nil {
+			return fmt.Errorf("%s: formal_proof exercise needs a Formal spec", e.ID)
+		}
+		if e.Formal.Profile != leanverify.ProfileInitStd {
+			return fmt.Errorf("%s: unsupported formal profile %q", e.ID, e.Formal.Profile)
+		}
+		if strings.TrimSpace(e.Formal.Header) == "" || strings.TrimSpace(e.Formal.TheoremName) == "" || strings.TrimSpace(e.Formal.GoalType) == "" {
+			return fmt.Errorf("%s: formal spec needs header, theorem_name and goal_type", e.ID)
+		}
+		if strings.TrimSpace(e.Formal.ReferenceProof) == "" {
+			return fmt.Errorf("%s: formal spec needs a reference proof", e.ID)
+		}
+		if err := leanverify.ValidateBody(e.Formal.ReferenceProof); err != nil {
+			return fmt.Errorf("%s: invalid reference proof: %w", e.ID, err)
 		}
 	default:
 		return fmt.Errorf("%s: unknown kind %q", e.ID, e.Kind)

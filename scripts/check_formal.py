@@ -49,6 +49,7 @@ KIND_CONST_TO_VALUE = {
     "KindAssumption": "assumption_identification",
     "KindCounterexample": "counterexample_selection",
     "KindProofOrder": "proof_order",
+    "KindFormalProof": "formal_proof",
 }
 
 REQUIRED_SMOKE_EXERCISE_KINDS = {

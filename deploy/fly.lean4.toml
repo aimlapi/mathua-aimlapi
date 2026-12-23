@@ -1,0 +1,37 @@
+# Standalone autoscaled Lean 4 verifier service on Fly.io (Phase 4).
+# Mirrors deploy/fly.sympy.toml: set LEAN4_SERVICE_URL=https://mathua-lean4.fly.dev
+# and LEAN4_AUTH_TOKEN on the mathua web machines.
+#
+# Sized from Phase 3 measurements (docs/lean-benchmark.md):
+#   Init/Std tier uses 586 MB PSS for 1 worker and 147-167 MB incremental PSS
+#   per additional isolated Bubblewrap worker (4-5 concurrent workers fit on 2 GB;
+#   upgrade to performance-2x 4 GB before enabling selective Mathlib imports).
+
+app = "mathua-lean4"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile.lean4"
+
+[http_service]
+  internal_port = 8091
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/health"
+    interval = "15s"
+    timeout = "2s"
+    grace_period = "15s"
+
+[[vm]]
+  size = "shared-cpu-2x"
+  memory = "2gb"
+
+[env]
+  LEAN4_HOST = "::"
+  LEAN4_PORT = "8091"
+  LEAN4_WORKERS = "4"
