@@ -31,3 +31,7 @@ fly.toml
 data/*.db
 data/*.db-wal
 data/*.db-shm
+
+# Local Lean build caches: the mathlib-cache stage rebuilds the selective cache.
+formal/.lake
+formal/mathlib/.lake

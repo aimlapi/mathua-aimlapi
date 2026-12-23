@@ -26,9 +26,10 @@ const (
 // circuit-breaker protection, bounded cold-start retries and ADR-006
 // Unavailable failover (mirroring internal/grader/sympy_remote.go).
 type RemoteVerifier struct {
-	endpoint string
-	token    string
-	client   *http.Client
+	endpoint     string
+	goalEndpoint string
+	token        string
+	client       *http.Client
 
 	mu                  sync.Mutex
 	consecutiveFailures int
@@ -55,9 +56,10 @@ func NewRemoteVerifier(baseURL, token string) *RemoteVerifier {
 		IdleConnTimeout:     90 * time.Second,
 	}
 	return &RemoteVerifier{
-		endpoint: base + "/verify",
-		token:    strings.TrimSpace(token),
-		client:   &http.Client{Transport: transport, Timeout: remoteAttemptTimeout},
+		endpoint:     base + "/verify",
+		goalEndpoint: base + "/goal",
+		token:        strings.TrimSpace(token),
+		client:       &http.Client{Transport: transport},
 	}
 }
 
@@ -98,22 +100,47 @@ func waitRetry(ctx context.Context) bool {
 	}
 }
 
+func remoteAttemptTimeoutFor(profile string) time.Duration {
+	if profile == ProfileMathlib {
+		return 18 * time.Second
+	}
+	return remoteAttemptTimeout
+}
+
 // Verify posts a formal proof verification request to the remote Lean 4 service.
 func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
+	return c.verifyAt(ctx, req, c.endpoint, false)
+}
+
+// CheckGoalAtCursor posts an interactive cursor-line goal request to the
+// remote /goal route and falls back to the ordinary verify route when an older
+// verifier image does not expose that route.
+func (c *RemoteVerifier) CheckGoalAtCursor(ctx context.Context, req Request) Result {
+	if req.CursorLine <= 0 {
+		return c.Verify(ctx, req)
+	}
+	return c.verifyAt(ctx, req, c.goalEndpoint, true)
+}
+
+func (c *RemoteVerifier) verifyAt(ctx context.Context, req Request, endpoint string, fallbackOnGoalMissing bool) Result {
 	start := time.Now()
 	// Run static body validation locally first to save round trips and fail fast
 	// on obvious syntax/policy errors.
 	if err := ValidateBodyWithDisallowed(req.Body, req.DisallowedTactics); err != nil {
 		c.rejectedTotal.Add(1)
+		diags := []Diagnostic{{
+			Line:     1,
+			Column:   1,
+			Severity: "error",
+			Message:  err.Error(),
+		}}
+		statusCat, envHint, enriched := ClassifyDiagnostics(req.Profile, req.Body, diags, nil, false)
 		return Result{
-			Verified: false,
-			Feedback: err.Error(),
-			Diagnostics: []Diagnostic{{
-				Line:     1,
-				Column:   1,
-				Severity: "error",
-				Message:  err.Error(),
-			}},
+			Verified:        false,
+			StatusCategory:  statusCat,
+			EnvironmentHint: envHint,
+			Feedback:        err.Error(),
+			Diagnostics:     enriched,
 		}
 	}
 
@@ -141,8 +168,10 @@ func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
 		if attempt > 0 && !waitRetry(ctx) {
 			break
 		}
-		httpReq, err := http.NewRequestWithContext(ctx, http.MethodPost, c.endpoint, bytes.NewReader(payload))
-		if err != nil {
+		attemptCtx, cancel := context.WithTimeout(ctx, remoteAttemptTimeoutFor(req.Profile))
+		httpReq, reqErr := http.NewRequestWithContext(attemptCtx, http.MethodPost, endpoint, bytes.NewReader(payload))
+		if reqErr != nil {
+			cancel()
 			break
 		}
 		httpReq.Header.Set("Content-Type", "application/json")
@@ -151,15 +180,23 @@ func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
 		}
 		resp, err := c.client.Do(httpReq)
 		if err != nil {
+			cancel()
 			failureFeedback = "Lean 4 verifier service is unreachable."
 			if ctx.Err() != nil || attempt+1 >= remoteMaxAttempts {
 				break
 			}
 			continue
 		}
+		if fallbackOnGoalMissing && (resp.StatusCode == http.StatusNotFound || resp.StatusCode == http.StatusMethodNotAllowed) {
+			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4<<10))
+			resp.Body.Close()
+			cancel()
+			return c.Verify(ctx, req)
+		}
 		if retryableHTTPStatus(resp.StatusCode) {
 			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4<<10))
 			resp.Body.Close()
+			cancel()
 			if attempt+1 < remoteMaxAttempts && ctx.Err() == nil {
 				continue
 			}
@@ -168,11 +205,13 @@ func (c *RemoteVerifier) Verify(ctx context.Context, req Request) Result {
 		if resp.StatusCode != http.StatusOK {
 			_, _ = io.Copy(io.Discard, io.LimitReader(resp.Body, 4<<10))
 			resp.Body.Close()
+			cancel()
 			break
 		}
 		var out Result
 		decErr := json.NewDecoder(io.LimitReader(resp.Body, 128<<10)).Decode(&out)
 		resp.Body.Close()
+		cancel()
 		if decErr != nil {
 			failureFeedback = "Lean 4 verifier returned an unreadable response."
 			break

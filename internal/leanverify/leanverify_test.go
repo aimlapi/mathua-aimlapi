@@ -355,3 +355,51 @@ func TestLocalVerifierCursorGoalInspectionAndFallback(t *testing.T) {
 		t.Fatalf("expected stateless fallback to verify complete proof, got %+v", fallback)
 	}
 }
+
+func TestRemoteVerifierRoundTripsMathlibFields(t *testing.T) {
+	var seen Request
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Header.Get("Authorization") != "Bearer test-secret" {
+			http.Error(w, "unauthorized", http.StatusUnauthorized)
+			return
+		}
+		if err := json.NewDecoder(r.Body).Decode(&seen); err != nil {
+			http.Error(w, "bad request", http.StatusBadRequest)
+			return
+		}
+		_ = json.NewEncoder(w).Encode(Result{
+			Verified:        false,
+			StatusCategory:  CategoryMissingTactic,
+			EnvironmentHint: "selective import missing",
+			Feedback:        "missing tactic",
+		})
+	}))
+	defer srv.Close()
+
+	client := NewRemoteVerifier(srv.URL, "test-secret")
+	req := Request{
+		Profile:     ProfileMathlib,
+		Imports:     []string{"Mathlib.Tactic.Ring", "Mathlib.Data.Real.Basic"},
+		Header:      "theorem t (x y : ℝ) : (x + y)^2 = x^2 + 2*x*y + y^2 := by",
+		TheoremName: "t",
+		GoalType:    "∀ (x y : ℝ), (x + y)^2 = x^2 + 2*x*y + y^2",
+		Body:        "ring",
+	}
+	res := client.Verify(context.Background(), req)
+	if res.Unavailable || res.Verified {
+		t.Fatalf("unexpected result: %+v", res)
+	}
+	if seen.Profile != ProfileMathlib || len(seen.Imports) != 2 || seen.Imports[1] != "Mathlib.Data.Real.Basic" {
+		t.Fatalf("remote request lost profile/imports: %+v", seen)
+	}
+	if res.StatusCategory != CategoryMissingTactic || res.EnvironmentHint != "selective import missing" {
+		t.Fatalf("remote result lost status classification: %+v", res)
+	}
+
+	bad := req
+	bad.Body = "sorry"
+	badRes := client.Verify(context.Background(), bad)
+	if badRes.StatusCategory != CategoryProofError || badRes.Diagnostics == nil || badRes.Diagnostics[0].Category != CategoryProofError {
+		t.Fatalf("local rejection did not run diagnostic classification: %+v", badRes)
+	}
+}

@@ -1,11 +1,14 @@
 # Standalone autoscaled Lean 4 verifier service on Fly.io (Phase 4).
 # Mirrors deploy/fly.sympy.toml: set LEAN4_SERVICE_URL=https://mathua-lean4.fly.dev
-# and LEAN4_AUTH_TOKEN on the mathua web machines.
+# and LEAN4_AUTH_TOKEN on the mathua web machines. The web caller also sets
+# LEAN4_WORKERS when tuning per-machine concurrency.
 #
 # Sized from Phase 3 measurements (docs/lean-benchmark.md):
 #   Init/Std tier uses 586 MB PSS for 1 worker and 147-167 MB incremental PSS
-#   per additional isolated Bubblewrap worker (4-5 concurrent workers fit on 2 GB;
-#   upgrade to performance-2x 4 GB before enabling selective Mathlib imports).
+#   per additional isolated Bubblewrap worker.
+#   Selective Mathlib 4 workers add ~177-187 MB PSS each after the shared
+#   .olean cache is warm, and benefit from >= 4 GB RAM at concurrency.
+#   performance-2x / 4gb is therefore the baseline for Tracks 5-7.
 
 app = "mathua-lean4"
 primary_region = "ams"
@@ -28,10 +31,13 @@ primary_region = "ams"
     grace_period = "15s"
 
 [[vm]]
-  size = "shared-cpu-2x"
-  memory = "2gb"
+  size = "performance-2x"
+  memory = "4gb"
 
 [env]
   LEAN4_HOST = "::"
   LEAN4_PORT = "8091"
   LEAN4_WORKERS = "4"
+  # Precompiled selective Mathlib .olean cache copied from the Docker build stage.
+  LEAN4_MATHLIB_DIR = "/app/formal/mathlib/.lake"
+  # LEAN4_AUTH_TOKEN is supplied as a Fly secret, never checked into config.
