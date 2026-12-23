@@ -3,24 +3,27 @@
     "label": "The limit of a difference quotient",
     "section": "The limit of a difference quotient",
     "subgoals": [
-      "Explain the limit of a difference quotient",
-      "Apply the limit of a difference quotient to an example"
+      "Fix the point and form the quotient for a nonzero step",
+      "Expand and cancel the step for a square",
+      "Take the two-sided limit to find the derivative"
     ]
   },
   {
     "label": "Evaluating the limit algebraically",
     "section": "Evaluating the limit algebraically",
     "subgoals": [
-      "Explain evaluating the limit algebraically",
-      "Apply evaluating the limit algebraically to an example"
+      "Expand the cubic at the point plus the step",
+      "Subtract the value at the point and cancel the nonzero step",
+      "Evaluate the simplified polynomial at zero step"
     ]
   },
   {
     "label": "Interpreting the derivative",
     "section": "Interpreting the derivative",
     "subgoals": [
-      "Explain interpreting the derivative",
-      "Apply interpreting the derivative to an example"
+      "Form the quotient for a scaled square",
+      "Simplify and take the limit at zero step",
+      "Interpret the derivative as a tangent slope or instantaneous rate"
     ]
   }
 ]
