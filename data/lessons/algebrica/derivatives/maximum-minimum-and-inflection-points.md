@@ -1,249 +1,98 @@
-This lesson develops Critical points and the first derivative test in calc1. It brings together Local maxima and minima, Finding critical points and Worked classification and connects the key steps through worked examples and checks. Use the definitions and conditions in each section before working the practice problems.
-
-## Global maximum and minimum points
-
-The maximum and minimum of a function \( f(x) \) represent, respectively, the highest and lowest values that the function can attain within its [domain](<../determining-the-domain-of-a-function/>). In other words, they indicate the extreme points of the function, showing where \( f(x) \) reaches its greatest possible value or its smallest possible value for all permissible values of \( x \) in the given domain.
-
-Given a function \( y = f(x) \) with domain \( D \), a point \( x_0 \in D \) is a **global maximum** if \( f(x_0) \geq f(x) \) for every \( x \in D \). The value \( f(x_0) = M \) is the global maximum of the function.
-
-![Graph of a function f\(x\) showing a maximum point, where the curve reaches its highest value at a smooth peak.](/diagrams/algebrica/max-min-1.png)
-
-
-Given a function \( y = f(x) \) with domain \( D \), a point \( x_0 \in D \) is a **global minimum** if \( f(x_0) \leq f(x) \) for every \( x \in D \). The value \( f(x_0) = m \) is the global minimum of the function.
-
-![Graph of a function f\(x\) showing a minimum point, where the curve reaches its lowest value at a smooth valley.](/diagrams/algebrica/max-min-2.png)
-
-If the global maximum value and the global minimum value of a function exist, each value is unique. A global extreme value can be attained at more than one point, as with \(\sin x\) on \([0,4\pi]\). By the [Weierstrass’s Theorem](<../weierstrass-theorem/>), if a function is [continuous](<../continuous-functions/>) on a closed and bounded interval \([a, b]\), then it attains both a global maximum and a global minimum on that interval.
+Critical points identify candidates for peaks and valleys of a real-valued function. The first derivative test tells us how to classify these candidates by looking at the slope on each side. We will find critical points of polynomials and of functions with corners, then distinguish extrema from points where the graph continues in the same direction.
 
 ## Local maximum and minimum points
 
-In some cases, a function can display more than one peak or valley within a particular interval. Such points are known as local maxima and local minima. They correspond to positions where the function reaches a relatively highest or lowest value compared to its immediate surroundings, without necessarily being the absolute extremes over the entire domain.
+### Definitions
 
-Given a function \( y = f(x) \) defined on an interval \([a, b]\), the point \( x_0 \in [a, b] \) is a **local maximum** if there exists a neighborhood \( I \) of the point \( x_0 \) such that \( f(x_0) \geq f(x) \) for every \( x \) in the interval \( I \).
+Let \(f:D\to\mathbb{R}\), where \(D\subseteq\mathbb{R}\) is a nonempty subset of the real numbers. A point \(c\in D\) is a **local maximum** if there is some \(\delta>0\) such that
 
-![Graph of a function f\(x\) showing a local maximum point, where the curve reaches a temporary highest value compared to nearby points.](/diagrams/algebrica/max-min-3-1.png)
+\[f(x)\le f(c)\quad\text{for all }x\in D\text{ with }|x-c|<\delta.\]
 
-In more formal terms, given a function \( y = f(x) \) that is defined and continuous in a neighborhood of the point \( x_0 \), and differentiable in the same neighborhood for every \( x \neq x_0 \), if for every \( x \) in the neighborhood the following conditions hold:
+For a **local minimum**, reverse the inequality to \(f(x)\ge f(c)\). Equality is allowed, so every point of a constant function is both a local maximum and a local minimum. The extrema are strict if the inequality is strict whenever \(x\ne c\). A global extremum satisfies the corresponding inequality throughout \(D\).
 
-\[\begin{align} f'(x) &> 0 \quad \text{for} \quad x < x_0 \\\ f'(x) &< 0 \quad \text{for} \quad x > x_0 \end{align} \]
+![A graph with a local peak compared to nearby points.](/diagrams/algebrica/max-min-3-1.png)
 
-then, \( x_0 \) is a point of **local maximum** for the function \( f(x) \). We have:
+In this lesson a **critical point** is a point \(c\) in the interior of \(D\) (some open interval around \(c\) lies in \(D\)) where \(f'(c)=0\) or the derivative \(f'(c)\) does not exist as a finite real number. A critical point with \(f'(c)=0\) is called a **stationary point**. We use the input \(c\) as the critical point and \((c,f(c))\) when we need the corresponding point on the graph. Included boundary points, such as the endpoints of a closed interval, can be local extrema under our definition. Check them separately from interior critical points.
 
-| | \[x_0 \]
----|---|---
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)
+By Fermat's theorem, an interior local extremum where \(f\) is differentiable must satisfy \(f'(c)=0\). At a local maximum, the difference quotient \((f(c+h)-f(c))/h\) is nonpositive for sufficiently small \(h>0\) and nonnegative for sufficiently small \(h<0\). If the derivative exists, the two limits agree and must equal zero. For a local minimum the inequalities reverse. Thus every interior local extremum is a critical point, including those where the derivative fails to exist.
 
+### Worked example: a corner
 
-Given a function \( y = f(x) \) defined on an interval \([a, b]\), the point \( x_0 \in [a, b] \) is a **local minimum** if there exists a neighborhood \( I \) of the point \( x_0 \) such that \( f(x_0) \leq f(x) \) for every \( x \) in the interval \( I \).
-
-![Graph of a function f\(x\) showing a local minimum point, where the curve reaches a temporary lowest value compared to nearby points.](/diagrams/algebrica/max-min-4.png)
-
-If the following conditions hold:
-
-\[\begin{align} f'(x) &< 0 \quad \text{for} \quad x < x_0 \\\ f'(x) &> 0 \quad \text{for} \quad x > x_0 \end{align} \]
-
-then, \( x_0 \) is a point of **local minimum** for the function \( f(x) \). We have:
-
-| | \[x_0 \]
----|---|---
-\( f'(x) \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
-\( f(x) \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)
-
-
-A function can have at most one global maximum value and at most one global minimum value, but it can have multiple local maxima and local minima within its domain. By [Fermat’s theorem](<../fermat-theorem/>), the relative maximum and minimum points of a differentiable function, located within the domain of the function, are **stationary points**. This implies that the tangent line at a point of a relative maximum or minimum is parallel to the x-axis. In this case, the [derivative](<../derivatives/>) of the function at \(x_0\) is zero, and we have \(f{\prime}(x_0) = 0\).
-
-## Upward and downward concavity
-
-We say that the function \( f(x) \) is **concave upward** at \( x_0 \) if there exists a neighborhood \( I \) of \( x_0 \) such that, for every \( x \in I \) with \( x \neq x_0 \), the function \( f(x) \) takes values greater than those of the line \( y = t(x) \), which is the tangent line to the graph of \( f(x) \) at \( x_0 \).
-
-\[f(x) > t(x) \quad \forall x \in I - \lbrace x_0 \rbrace \]
-
-![](/diagrams/algebrica/max-min-5.png)
-
-
-Similarly, we say that the function \( f(x) \) is **concave downward** at \( x_0 \) if there exists a neighborhood \( I \) of \( x_0 \) such that, for every \( x \in I \) with \( x \neq x_0 \), the function \( f(x) \) takes values less than those of the line \( y = t(x) \).
-
-\[f(x) < t(x) \quad \forall x \in I - \lbrace x_0 \rbrace \]
-
-![](/diagrams/algebrica/maximum-minimum-6-1.png)
-
-The concepts of concavity and convexity are discussed in detail and in their analytical formulation in the entry [Convexity and Concavity of Functions](<../convexity-and-concavity-of-functions/>)
-
-## Inflection points and change in concavity
-
-An **inflection point** is a point where the concavity of a function changes.
-
-Let us consider the case where a function \( y = f(x) \) is defined on an interval \( (a, b) \), and let \( x_0 \in (a, b) \) be either a point where \( f(x) \) is differentiable, or a point where:
-
-\[\lim_{x \to x_0} f'(x) = +\infty \quad \text{or} \quad \lim_{x \to x_0} f'(x) = -\infty \]
-
-The point \( x_0 \) is defined as an inflection point if the function changes concavity at \( x_0 \).
-
-![An _inflection point_ is a point where the concavity of a function changes.](/diagrams/algebrica/maximum-minimum-7.png)
-
-An inflection point is called horizontal if the tangent at the inflection point is parallel to the x-axis. When the tangent is parallel to the y-axis, the inflection point is called vertical. In all other cases, as in the case shown in the figure, it is called oblique.
-
-![](/diagrams/algebrica/maximum-minimum-8.png)
-
-\( x_0 \) is an **horizontal inflection point** for a function \( f(x) \) if \( f'(x) = 0 \) and the sign of \( f'(x) \) is the same\(^1\) for every \( x \neq x_0 \) in the neighborhood \( I \).
-
-| | \[x_0 \]
----|---|---
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{+} \)
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\nearrow} \)
-
-###### The signs in the neighborhood of \(x_0\) can be both positive (as in the scheme above) or both negative.
+For \(f(x)=|x|\) on \(\mathbb{R}\), the derivative is \(-1\) for \(x<0\) and 1 for \(x>0\). At zero the left and right derivatives differ, so \(f'(0)\) does not exist. The point \(c=0\) is critical and \(f(0)=0\) is a strict global minimum because \(|x|>0\) for every \(x\ne0\).
 
 ## How to calculate the points of local maximum and minimum
 
-Given a continuous function, to find the local maximum and minimum points, we analyze the sign of the first derivative. The procedure involves the following steps:
+1. Determine the domain of \(f\) and compute \(f'\) where it exists.
+2. Find the interior points where \(f'(x)=0\) or \(f'(x)\) does not exist. Include only inputs where \(f\) is defined.
+3. Inspect the sign of \(f'\) on either side of each candidate. Check included boundary points separately.
 
-  * Compute the derivative \( f'(x) \) and determine its domain to identify points where the function is not differentiable (e.g., cusps, corners).
+### Theorem: first derivative test
 
-  * Study the sign of the derivative by analyzing where \( f'(x) \) is positive, negative, or zero.
+Suppose \(c\) is an interior point and \(f\) is continuous on \((c-\delta,c+\delta)\) for some \(\delta>0\) with this interval contained in its domain. Suppose \(f\) is differentiable on \((c-\delta,c)\) and \((c,c+\delta)\).
 
-  * Identify local maxima and minima: a point \( x_0 \) is a local maximum if \( f'(x) \) changes from positive to negative around \( x_0 \). A point \( x_0 \) is a local minimum if \( f'(x) \) changes from negative to positive around \( x_0 \).
+| Sign of \(f'\) to the left of \(c\) | Sign of \(f'\) to the right of \(c\) | Classification |
+| --- | --- | --- |
+| Positive | Negative | Strict local maximum |
+| Negative | Positive | Strict local minimum |
+| Positive | Positive | Neither |
+| Negative | Negative | Neither |
 
+Each sign must hold throughout its side of the neighborhood. If the signs do not fit these cases, use the definition of a local extremum to investigate further.
+
+### Proof
+
+We use the mean value theorem: if a function is continuous on \([u,v]\) and differentiable on \((u,v)\), with \(u<v\), its average slope \((f(v)-f(u))/(v-u)\) equals its derivative at some interior point.
+
+For \(c-\delta<x<c\), apply the theorem on \([x,c]\). There exists \(t\in(x,c)\) such that
+
+\[f(c)-f(x)=f'(t)(c-x).\]
+
+Since \(c-x>0\), the sign of this difference is the sign of the derivative on the left. For \(c<x<c+\delta\), applying the theorem on \([c,x]\) gives some \(s\in(c,x)\) with
+
+\[f(x)-f(c)=f'(s)(x-c).\]
+
+Again \(x-c>0\), so the difference has the sign of the derivative on the right. A positive left sign and negative right sign give \(f(c)>f(x)\) on both sides. The reverse signs give \(f(c)<f(x)\) on both sides. Equal strict signs give values both above and below \(f(c)\), ruling out either extremum. The argument never uses \(f'(c)\), so it also applies to the corner in the first example.
+
+### Worked example: find a critical point
+
+Find the critical point of \(f(x)=x^2-6x+5\), with domain \(\mathbb{R}\). Its derivative \(f'(x)=2x-6\) exists everywhere. Solve
+
+\[2x-6=0\implies x=3.\]
+
+The only critical point is \(x=3\), in the same answer form used in practice. For \(x<3\), the derivative is negative and for \(x>3\) it is positive. Therefore the critical point is a strict local minimum. The graph point is \((3,-4)\), since \(f(3)=9-18+5=-4\).
 
 ## Example 1
 
-Let us calculate the local maximum and minimum points of the following function:
+Find and classify all critical points of \(f(x)=x^3-\frac12 x^2\) on \(\mathbb{R}\).
 
-\[y = f(x) = x^3 - \frac{1}{2}x^2 \]
+The function is a polynomial, so it is continuous and differentiable everywhere. Differentiate and factor:
 
+\[f'(x)=3x^2-x=x(3x-1).\]
 
-Being a [polynomial function](<../polynomial-function/>), it is continuous and differentiable for all \( x \in \mathbb{R} \). Therefore, it does not have any points of discontinuity within its domain. Let us now calculate the first derivative of the function. We obtain:
+A product is zero when at least one factor is zero. Hence \(x=0\) or \(x=\frac13\). These are all the critical points because the derivative exists everywhere.
 
-\[f'(x) = 3x^2 - x\]
+The factors have fixed signs between their zeros:
 
+| Interval | \(x\) | \(3x-1\) | \(f'(x)\) |
+| --- | --- | --- | --- |
+| \(x<0\) | Negative | Negative | Positive |
+| \(0<x<\frac13\) | Positive | Negative | Negative |
+| \(x>\frac13\) | Positive | Positive | Positive |
 
-Now, we study the sign of the derivative by imposing: \[3x^2 - x > 0 \]
+At \(x=0\) the derivative changes from positive to negative, giving a strict local maximum at \((0,0)\). At \(x=\frac13\) the derivative changes from negative to positive, giving a strict local minimum. Its value is
 
-Passing to the associated equation, we obtain:
+\[f\left(\frac13\right)=\frac1{27}-\frac1{18}=-\frac1{54}.\]
 
-\[3x^2 - x = 0 \implies x(3x -1) = 0\]
+The local minimum graph point is \(\left(\frac13,-\frac1{54}\right)\).
 
-The equation is satisfied for \( x = 0 \) and \( x = \dfrac{1}{3} \).
+### Common mistakes and counterexamples
 
-
-Returning to the inequality, we obtain that \( f'(x) > 0 \) for \( x < 0 \) and \( x > \dfrac{1}{3} \).
-
-
-Let us now represent the sign chart and observe that the function is increasing for \( x < 0 \), decreasing for \( 0 < x < \dfrac{1}{3} \), and increasing again for \( x > \dfrac{1}{3} \).
-
-| | \[0 \]| \[+\dfrac{1}{3} \]
----|---|---|---
-\( f'(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)| \( \boldsymbol{+} \)
-\( f(x) \)| \( \boldsymbol{\nearrow} \)| \( \boldsymbol{\searrow} \)| \( \boldsymbol{\nearrow} \)
-
-
-For ( x = 0 ) the function takes the value \( f(0) = 0^3 - \dfrac{1}{2}0^2 = 0 \). The point \( (0,0) \) is therefore a local maximum.
-
-
-For \( x = \dfrac{1}{3} \), the function takes the value: \[\begin{align} f\left( \dfrac{1}{3} \right) &= \left( \dfrac{1}{3} \right)^3 - \dfrac{1}{2} \left( \dfrac{1}{3} \right)^2 \\\\[0.5em] &= \dfrac{1}{27} - \dfrac{1}{2} \times \dfrac{1}{9} \\\\[0.5em] &= -\dfrac{1}{54}\\\ \end{align} \]
-
-The point \( \left( \dfrac{1}{3}, -\dfrac{1}{54} \right) \) is therefore a local minimum. In this way, we have found the local maximum and minimum points of the function \(f(x)\).
-
-## How to determine the concavity of a function
-
-Let \( y = f(x) \) be a continuous function defined in a neighborhood of the point \( x_0 \), along with its first and second derivatives.
-
-If at \( x_0 \) we have \( f''(x_0) \neq 0 \), then:
-
-  * The function is concave upward if \( f''(x_0) > 0 \).
-  * The function is concave downward if \( f''(x_0) < 0 \).
-
-
-## Example 2
-
-Let us consider the function from Example 1 and determine its [convexity and concavity](<../convexity-and-concavity-of-functions/>):
-
-\[y = f(x) = x^3 - \frac{1}{2}x^2 \]
-
-
-The second derivative of the function is:
-
-\[f''(x) = 6x - 1 \]
-
-Let us now study the sign by imposing:
-
-\[6x - 1 > 0 \implies x > \frac{1}{6} \]
-
-
-Let’s represent the sign chart, obtaining the intervals in which the function is concave upward or concave downward.
-
-| | \[\dfrac{1}{6} \]
----|---|---
-\( f''(x) \)| \( \boldsymbol{+} \)| \( \boldsymbol{-} \)
-\( f(x) \)| \( \boldsymbol{\bigcup} \)| \( \boldsymbol{\bigcap} \)
-Concavity| Upward| Downward
-
-In this way, we have obtained the intervals of concavity of the function.
-
-## Identifying inflection points
-
-An inflection point occurs when the concavity of a function changes sign. This change indicates a transition from a concave upward shape to a concave downward shape, or vice versa. To determine if a point is truly an inflection point, we need to verify if the second derivative \(f{\prime}{\prime}(x)\) changes sign as we pass through that point.
-
-  * A point \( x_0 \) is a horizontal inflection point if: \[f'(x_0) = 0, \quad f''(x_0) = 0 \] but the concavity changes sign in the neighborhood of \( x_0 \). In this case, the tangent line at \( x_0 \) is horizontal.
-
-  * A point \( x_0 \) is a vertical inflection point if the function is not differentiable at \( x_0 \) and the concavity changes sign around \( x_0 \). This type of inflection point often occurs at points with sharp corners or cusps where the function is continuous but not smooth.
-
-  * A point \( x_0 \) is an oblique inflection point if: \[f'(x_0) \neq 0, \quad f''(x_0) = 0 \] and the concavity changes sign around \( x_0 \). In this case, the tangent line is neither horizontal nor vertical but has a non-zero slope.
-
-
-## Exercises to find maxima, minima, and inflection points of functions
-
-  * \[\text{1. } \quad f(x) = x^3 - 6x^2 + 9x \] [solution](<#>)
-
-  * \[\text{2. } \quad f(x) = \dfrac{x^2}{x^2 + 1} \] [solution](<#>)
-
-  * \[\text{3. } \quad f(x) = \ln(x^2 + 1) \] [solution](<#>)
-
-  * \[\text{4. } \quad f(x) = x e^{-x} \] [solution](<#>)
-
-  * \[\text{5. } \quad f(x) = \sin(x) + \cos(x) \] [solution](<#>)
-
-  * \[\text{5. } \quad f(x) = x^2 \ln(x) \] [solution](<#>)
-
-
-##### The proposed functions are carefully designed to help you consolidate your understanding of local maxima, minima, and inflection points. Each function requires you to compute the first and second derivatives, identify critical points, and analyze concavity changes. Some are more direct, while others involve algebraic manipulation or mixed expressions ([polynomial](<../polynomials>), [exponential](<../exponential-function/>), [logarithmic](<../logarithms/>), or [trigonometric](<../unit-circle/>)). Try to determine and classify all relevant points independently before checking the solutions.
-
-## Theorem (Fermat's rule and the second derivative test)
-
-Let \(f\) be differentiable on an open interval containing \(c\).
-
-1. If \(f\) has a local maximum or local minimum at \(c\), then \(f'(c)=0\).
-2. If \(f'(c)=0\) and \(f''(c)>0\), then \(f\) has a local minimum at \(c\). If
-   \(f'(c)=0\) and \(f''(c)<0\), then \(f\) has a local maximum at \(c\).
-
-## Proof
-
-For (1), suppose \(c\) is a local maximum. For small positive \(h\),
-\(f(c+h)\le f(c)\), so the right difference quotient is at most 0 and its
-limit \(f'(c)\) is at most 0. For small negative \(h\), the numerator is at
-most 0 and the denominator is negative, so the quotient is at least 0
-and \(f'(c)\) is at least 0. Hence \(f'(c)=0\). The minimum case is the
-same with the inequalities reversed.
-
-For (2), Taylor's formula with Peano remainder at \(c\), using \(f'(c)=0\),
-gives
-\[
-f(c+h)=f(c)+\tfrac12 f''(c)h^{2}+o(h^{2})
-=f(c)+h^{2}\left(\tfrac12 f''(c)+o(1)\right).
-\]
-If \(f''(c)>0\), the bracket is positive for all sufficiently small nonzero
-\(h\), so \(f(c+h)>f(c)\) and \(c\) is a local minimum. If \(f''(c)<0\), the
-bracket is negative and \(c\) is a local maximum.
-
-### Common mistake
-
-A zero derivative is necessary, not sufficient. The function \(f(x)=x^{3}\)
-has \(f'(0)=0\) and no extremum at 0. The second derivative does not repair
-this: \(f''(0)=0\) leaves the test silent, and both \(x^{4}\) (a minimum) and
-\(x^{3}\) (no extremum) satisfy it. Check a sign change of \(f'\), or inspect
-higher derivatives, before naming an extremum.
+- A stationary point need not be an extremum. For \(f(x)=x^3\), the derivative \(3x^2\) vanishes at zero but is positive on both sides. The point \(x=0\) is critical and neither a maximum nor a minimum.
+- An undefined derivative alone does not identify a critical point. For \(f(x)=1/x\), zero is outside the domain and cannot be a critical point. Its derivative \(-1/x^2\) is negative wherever it exists.
+- Fermat's theorem requires an interior point. On \([0,1]\), the function \(f(x)=x\) has a minimum at zero and a maximum at one, although its slope in the interior is always one.
 
 ## Related concepts
 
-This lesson builds on Fermat's theorem on stationary points and provides the foundation for Second derivative test for local extrema, Global maxima and minima on closed intervals and Reading derivatives from a graph.
+The first derivative test builds on Fermat's theorem on stationary points. It prepares you for the second derivative test, inflection points and finding global extrema on closed intervals.
+
+Adapted from Antonio Lupetti, Algebrica, [Maximum, minimum and inflection points](https://algebrica.org/maximum-minimum-and-inflection-points/), sections "Local maximum and minimum points", "How to calculate the points of local maximum and minimum" and "Example 1". Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The definitions, proof, examples and explanations have been revised for Mathua.

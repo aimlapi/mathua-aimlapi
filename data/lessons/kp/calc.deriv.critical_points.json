@@ -3,27 +3,27 @@
     "label": "Local maxima and minima",
     "section": "Local maximum and minimum points",
     "subgoals": [
-      "Pin local extrema via neighborhoods",
-      "Connect extrema to flat tangents",
-      "Preview the critical-point hunt"
+      "Compare function values in a neighborhood",
+      "Distinguish stationary points from corners",
+      "Use Fermat's theorem at interior extrema"
     ]
   },
   {
     "label": "Finding critical points",
     "section": "How to calculate the points of local maximum and minimum",
     "subgoals": [
-      "Solve f'(x) = 0",
-      "Include points where f' is undefined",
-      "Check x^3-3x gives x = -1, 1"
+      "Find the domain and differentiate",
+      "Solve f'(x) = 0 and include undefined derivatives in the interior",
+      "Report the critical x-coordinate and classify by derivative signs"
     ]
   },
   {
     "label": "Worked classification",
     "section": "Example 1",
     "subgoals": [
-      "Solve f'(x) = 0 for the worked cubic",
-      "List all candidates before classifying",
-      "Confirm none are missed"
+      "Factor the derivative to find all candidates",
+      "Determine the sign on every interval",
+      "Classify each critical point and evaluate the function"
     ]
   }
 ]
