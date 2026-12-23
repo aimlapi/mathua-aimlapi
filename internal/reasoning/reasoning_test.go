@@ -100,8 +100,8 @@ func topologicalOrder(t *testing.T, e *Exercise) []string {
 
 func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 	all := loadCatalogue(t)
-	if len(all) != 162 {
-		t.Fatalf("catalogue has %d exercises, want 162", len(all))
+	if len(all) != 174 {
+		t.Fatalf("catalogue has %d exercises, want 174", len(all))
 	}
 	counts := map[Kind]int{}
 	domains := map[string]int{}
@@ -118,8 +118,8 @@ func TestCatalogueHasTheAdvertisedMix(t *testing.T) {
 			samplers++
 		}
 	}
-	if counts[KindAssumption] != 48 || counts[KindCounterexample] != 48 || counts[KindProofOrder] != 54 || counts[KindFormalProof] != 12 {
-		t.Fatalf("kind mix is %v, want 48/48/54/12", counts)
+	if counts[KindAssumption] != 48 || counts[KindCounterexample] != 48 || counts[KindProofOrder] != 54 || counts[KindFormalProof] != 24 {
+		t.Fatalf("kind mix is %v, want 48/48/54/24", counts)
 	}
 	if len(domains) != 8 {
 		t.Fatalf("catalogue covers %d domains, want 8: %v", len(domains), domains)
@@ -145,14 +145,15 @@ func TestReasoningDocMatchesCatalogue(t *testing.T) {
 	}
 	doc := strings.Join(strings.Fields(string(raw)), " ")
 	for _, want := range []string{
-		"The catalogue holds 162 exercises across the eight corpus domains",
+		"The catalogue holds 174 exercises across the eight corpus domains",
 		"| Calculus I | 18 |",
-		"| Abstract algebra | 18 |",
-		"| Discrete mathematics | 28 |",
-		"| Data structures and algorithms | 26 |",
+		"| Abstract algebra | 20 |",
+		"| Linear algebra | 20 |",
+		"| Discrete mathematics | 33 |",
+		"| Data structures and algorithms | 29 |",
 		"48 assumption identification exercises",
 		"54 proof-order exercises",
-		"12 Lean 4 formal-proof exercises",
+		"24 Lean 4 formal-proof exercises",
 		"one of that concept's three knowledge points",
 	} {
 		if !strings.Contains(doc, want) {
@@ -180,8 +181,8 @@ func TestFormalCataloguePublicHidesSecretsAndVerifiesReferenceProofs(t *testing.
 			}
 		}
 	}
-	if len(formal) != 12 {
-		t.Fatalf("got %d formal exercises, want 12", len(formal))
+	if len(formal) != 24 {
+		t.Fatalf("got %d formal exercises, want 24", len(formal))
 	}
 
 	v := leanverify.NewLocalVerifier(leanverify.LocalConfig{ExecTimeout: 10 * time.Second})

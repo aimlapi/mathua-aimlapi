@@ -13,3 +13,4 @@ import MathuaFormal.Reasoning.Probability
 import MathuaFormal.Reasoning.Calc1
 import MathuaFormal.Reasoning.Calc2
 import MathuaFormal.Lessons.ProofBand
+import MathuaFormal.Lessons.PureMathWaves

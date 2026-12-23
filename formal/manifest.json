@@ -2224,6 +2224,247 @@
       "declarations": [
         "MathuaCore.FormalDrills.binsearch_strict_shrink"
       ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.de_morgan_or",
+      "concept_id": "discrete.logic.equivalence",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.de_morgan_or"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.quantifier_swap",
+      "concept_id": "discrete.logic.predicates",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.exists_forall_to_forall_exists"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.list_append_length",
+      "concept_id": "discrete.proof.structural",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.list_append_len"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.pow_two_gt_n",
+      "concept_id": "discrete.proof.induction",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.pow_two_gt_n"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.pascal_col_one",
+      "concept_id": "discrete.combinatorics.pascal",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.choose_one"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.heap_parent_lt",
+      "concept_id": "dsa.sorting.heap",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.heap_parent_strictly_smaller"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.heap_children_parent",
+      "concept_id": "dsa.sorting.heap",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.heap_children_invert_parent"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.merge_split_partition",
+      "concept_id": "dsa.foundations.recurrences",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.split_sizes_sum"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.dot_product_comm",
+      "concept_id": "linalg.vector.dot",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.dot2_comm"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.det2x2_mul",
+      "concept_id": "linalg.det.2x2",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.det2_multiplicative"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.group_cancel_left",
+      "concept_id": "abstract.group.def",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.group_left_cancel"
+      ]
+    },
+    {
+      "kind": "reasoning_exercise",
+      "exercise_kind": "formal_proof",
+      "target_id": "reason.formal.group_id_unique",
+      "concept_id": "abstract.group.def",
+      "library": "MathuaCore",
+      "module": "MathuaCore.FormalDrills",
+      "declarations": [
+        "MathuaCore.FormalDrills.group_identity_unique"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "logic.first_order.consequence",
+      "concept_id": "logic.first_order.consequence",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.fo_satisfiable_mono",
+        "MathuaFormal.Lessons.PureMathWaves.fo_models_subset"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "logic.first_order.compactness",
+      "concept_id": "logic.first_order.compactness",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.fo_compactness_iff",
+        "MathuaFormal.Lessons.PureMathWaves.fo_compactness_finite_subtheory"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "cat.basics.isomorphisms",
+      "concept_id": "cat.basics.isomorphisms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.iso_inv_unique",
+        "MathuaFormal.Lessons.PureMathWaves.iso_comp_closed"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "cat.functors.functor",
+      "concept_id": "cat.functors.functor",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.functor_preserves_iso",
+        "MathuaFormal.Lessons.PureMathWaves.functor_preserves_id_and_comp"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "ag.affine.vanishing_ideal",
+      "concept_id": "ag.affine.vanishing_ideal",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.zeroLocus_antitone",
+        "MathuaFormal.Lessons.PureMathWaves.vanishingIdeal_antitone"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "ag.affine.zariski",
+      "concept_id": "ag.affine.zariski",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.zariski_zero_and_top",
+        "MathuaFormal.Lessons.PureMathWaves.zariski_mul_eq_union"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "fa.topological_vs.seminorms",
+      "concept_id": "fa.topological_vs.seminorms",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.seminorm_nonneg_and_zero",
+        "MathuaFormal.Lessons.PureMathWaves.seminorm_reverse_triangle"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "fa.banach_algebras.units_group",
+      "concept_id": "fa.banach_algebras.units_group",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.banach_algebra_norm_mul_le",
+        "MathuaFormal.Lessons.PureMathWaves.banach_algebra_unit_inv_unique"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "diffgeo.manifolds.smooth_maps",
+      "concept_id": "diffgeo.manifolds.smooth_maps",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.manifold_id_smooth",
+        "MathuaFormal.Lessons.PureMathWaves.manifold_comp_smooth"
+      ]
+    },
+    {
+      "kind": "lesson_theorem",
+      "target_id": "diffgeo.manifolds.tangent_map",
+      "concept_id": "diffgeo.manifolds.tangent_map",
+      "library": "MathuaFormal",
+      "module": "MathuaFormal.Lessons.PureMathWaves",
+      "declarations": [
+        "MathuaFormal.Lessons.PureMathWaves.manifold_tangent_chain_rule"
+      ]
     }
   ]
 }

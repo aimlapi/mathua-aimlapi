@@ -27,24 +27,24 @@ create a free account, because an attempt has to belong to somebody.
 
 ## The catalogue
 
-The catalogue holds 162 exercises across the eight corpus domains that carry
+The catalogue holds 174 exercises across the eight corpus domains that carry
 drills. Every exercise is mapped to a concept and to one of that concept's three
 knowledge points, and a test loads each domain's concept file and KP shard and
 fails when either label drifts.
 
 | Domain | Exercises |
 | --- | --- |
-| Data structures and algorithms | 26 |
+| Data structures and algorithms | 29 |
 | Calculus I | 18 |
 | Calculus II | 18 |
-| Linear algebra | 18 |
-| Discrete mathematics | 28 |
+| Linear algebra | 20 |
+| Discrete mathematics | 33 |
 | Probability theory | 18 |
 | Real analysis | 18 |
-| Abstract algebra | 18 |
+| Abstract algebra | 20 |
 
 By kind, that is 48 assumption identification exercises, 48 counterexample
-selection exercises, 54 proof-order exercises and 12 Lean 4 formal-proof
+selection exercises, 54 proof-order exercises and 24 Lean 4 formal-proof
 exercises.
 
 Assumption identification asks the learner to select every condition the claim

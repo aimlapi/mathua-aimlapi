@@ -88,7 +88,7 @@ func TestPlusAccountSeesEveryDomainAndFilters(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if len(payload.Exercises) != 162 || len(payload.DomainCounts) != 8 {
+	if len(payload.Exercises) != 174 || len(payload.DomainCounts) != 8 {
 		t.Fatalf("catalogue = %d exercises across %d domains", len(payload.Exercises), len(payload.DomainCounts))
 	}
 
@@ -96,8 +96,8 @@ func TestPlusAccountSeesEveryDomainAndFilters(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if len(payload.Exercises) != 18 {
-		t.Fatalf("linear algebra filter returned %d exercises, want 18", len(payload.Exercises))
+	if len(payload.Exercises) != 20 {
+		t.Fatalf("linear algebra filter returned %d exercises, want 20", len(payload.Exercises))
 	}
 	for _, e := range payload.Exercises {
 		if e.Domain != "linear_algebra" {
@@ -151,7 +151,7 @@ func TestRecommendedQueuePutsAMissedExerciseFirst(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if len(payload.Exercises) != 162 {
+	if len(payload.Exercises) != 174 {
 		t.Fatalf("recommended returned %d exercises", len(payload.Exercises))
 	}
 	if payload.Exercises[0].ID != target.ID {
@@ -182,7 +182,7 @@ func TestReasoningIndexCountsWithoutKeys(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if payload.Total != 162 || len(payload.ByDomain) != 8 || len(payload.ByConcept) == 0 {
+	if payload.Total != 174 || len(payload.ByDomain) != 8 || len(payload.ByConcept) == 0 {
 		t.Fatalf("index payload = %d total, %d domains, %d concepts", payload.Total, len(payload.ByDomain), len(payload.ByConcept))
 	}
 }

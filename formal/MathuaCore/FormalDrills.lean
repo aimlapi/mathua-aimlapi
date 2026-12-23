@@ -66,4 +66,80 @@ theorem binsearch_strict_shrink (lo hi : Nat) (h : lo < hi) :
     hi - (lo + (hi - lo) / 2 + 1) < hi - lo ∧ (lo + (hi - lo) / 2) - lo < hi - lo := by
   omega
 
+theorem de_morgan_or (P Q : Prop) (h : ¬(P ∨ Q)) : ¬P ∧ ¬Q := by
+  constructor
+  · intro hp
+    exact h (Or.inl hp)
+  · intro hq
+    exact h (Or.inr hq)
+
+theorem exists_forall_to_forall_exists (α β : Type) (R : α → β → Prop)
+    (h : ∃ x : α, ∀ y : β, R x y) : ∀ y : β, ∃ x : α, R x y := by
+  intro y
+  rcases h with ⟨x, hx⟩
+  exact ⟨x, hx y⟩
+
+theorem list_append_len (α : Type) (xs ys : List α) :
+    (xs ++ ys).length = xs.length + ys.length := by
+  induction xs with
+  | nil => simp
+  | cons x rest ih =>
+    simp [ih]
+    omega
+
+theorem pow_two_gt_n (n : Nat) : n < 2 ^ n := by
+  induction n with
+  | zero => omega
+  | succ k ih =>
+    rw [Nat.pow_succ]
+    omega
+
+def choose : Nat → Nat → Nat
+  | _, 0 => 1
+  | 0, _ + 1 => 0
+  | n + 1, k + 1 => choose n k + choose n (k + 1)
+
+theorem choose_one (n : Nat) : choose n 1 = n := by
+  induction n with
+  | zero => rfl
+  | succ k ih =>
+    simp [choose, ih]
+    omega
+
+theorem heap_parent_strictly_smaller (i : Nat) (h : 0 < i) : (i - 1) / 2 < i := by
+  omega
+
+theorem heap_children_invert_parent (i : Nat) :
+    ((2 * i + 1) - 1) / 2 = i ∧ ((2 * i + 2) - 1) / 2 = i := by
+  omega
+
+theorem split_sizes_sum (n : Nat) : n / 2 + (n - n / 2) = n ∧ n / 2 ≤ n := by
+  omega
+
+theorem dot2_comm (x₁ x₂ y₁ y₂ : Int) :
+    x₁ * y₁ + x₂ * y₂ = y₁ * x₁ + y₂ * x₂ := by
+  rw [Int.mul_comm x₁ y₁, Int.mul_comm x₂ y₂]
+
+theorem det2_multiplicative (a b c d e f g h : Int) :
+    (a * e + b * g) * (c * f + d * h) - (a * f + b * h) * (c * e + d * g) =
+      (a * d - b * c) * (e * h - f * g) := by
+  grind
+
+theorem group_left_cancel (G : Type) (mul : G → G → G) (e : G) (inv : G → G)
+    (assoc : ∀ x y z, mul (mul x y) z = mul x (mul y z))
+    (one_mul : ∀ x, mul e x = x) (inv_mul : ∀ x, mul (inv x) x = e)
+    (a b c : G) (h : mul a b = mul a c) : b = c := by
+  calc b = mul e b := (one_mul b).symm
+    _ = mul (mul (inv a) a) b := by rw [inv_mul]
+    _ = mul (inv a) (mul a b) := assoc (inv a) a b
+    _ = mul (inv a) (mul a c) := by rw [h]
+    _ = mul (mul (inv a) a) c := (assoc (inv a) a c).symm
+    _ = mul e c := by rw [inv_mul]
+    _ = c := one_mul c
+
+theorem group_identity_unique (G : Type) (mul : G → G → G) (e e' : G)
+    (he : ∀ x, mul e x = x) (he' : ∀ x, mul x e' = x) : e = e' := by
+  calc e = mul e e' := (he' e).symm
+    _ = e' := he e'
+
 end MathuaCore.FormalDrills
