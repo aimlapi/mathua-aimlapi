@@ -1,7 +1,7 @@
 [
   {
     "label": "Sketching strategy",
-    "section": "Exercises to find maxima, minima, and inflection points of functions",
+    "section": "Sketching strategy",
     "subgoals": [
       "Combine intercepts and asymptotes",
       "Add critical points and concavity",
@@ -12,18 +12,18 @@
     "label": "Critical points in sketches",
     "section": "How to calculate the points of local maximum and minimum",
     "subgoals": [
-      "Mark critical points first",
-      "Note increasing vs decreasing intervals",
-      "Check x^2 increases on (0, infinity)"
+      "Locate critical points within the domain",
+      "Use derivative signs to classify extrema",
+      "Determine where positive integer powers increase"
     ]
   },
   {
     "label": "Inflection in sketches",
     "section": "Identifying inflection points",
     "subgoals": [
-      "Mark inflection points on the sketch",
-      "Show concavity flips visually",
-      "Confirm 1/x asymptotes x = 0, y = 0"
+      "Find candidates using the second derivative",
+      "Verify opposite concavity on adjacent intervals",
+      "Distinguish an inflection point from an asymptote"
     ]
   }
 ]
