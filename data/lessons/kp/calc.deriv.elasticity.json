@@ -3,27 +3,27 @@
     "label": "The elasticity formula",
     "section": "The elasticity formula",
     "subgoals": [
-      "State the relation used in the elasticity formula",
-      "Identify the quantities in the elasticity formula step",
-      "Carry out the elasticity formula computation"
+      "Differentiate the demand function",
+      "Substitute positive price and quantity into the elasticity formula",
+      "Simplify to obtain the numeric elasticity"
     ]
   },
   {
     "label": "Elastic, inelastic and unit",
     "section": "Elastic, inelastic and unit",
     "subgoals": [
-      "State the relation used in elastic, inelastic and unit",
-      "Identify the quantities in the elastic, inelastic and unit step",
-      "Carry out the elastic, inelastic and unit computation"
+      "Find the nonnegative elasticity",
+      "Compare elasticity with 1",
+      "Select the corresponding classification code"
     ]
   },
   {
     "label": "Elasticity and revenue",
     "section": "Elasticity and revenue",
     "subgoals": [
-      "State the relation used in elasticity and revenue",
-      "Identify the quantities in the elasticity and revenue step",
-      "Carry out the elasticity and revenue computation"
+      "Express revenue as price times quantity",
+      "Find the sign of 1 minus elasticity",
+      "Select the code for the direction of revenue change"
     ]
   }
 ]
