@@ -1,0 +1,189 @@
+# Phase 3 Lean 4 Resource, Concurrency and Sandbox Benchmark
+
+This document records the Phase 3 benchmark gate required before building any live learner-facing Lean 4 backend (Phase 4 of the formal verification rollout; see [ADR-063](adr/ADR-063-lean4-formal-verification.md) and [docs/lean-research.md](lean-research.md)).
+
+> **Measurement provenance:** All numeric tables in Sections 2 through 4 are **directly measured** on a local x86_64 Linux host using [scripts/bench_lean4.py](../scripts/bench_lean4.py) against the pinned `leanprover/lean4:v4.28.0` toolchain and `mathlib4` `v4.28.0` `.olean` cache. **Fly.io Firecracker microVM measurements are pending cloud execution** because `flyctl` is not installed in the local development environment and all formal verification commits are currently local-only. Section 7 provides the exact reproducible Fly.io benchmark runbook using [deploy/Dockerfile.lean4-bench](../deploy/Dockerfile.lean4-bench) and [deploy/fly.lean4-bench.toml](../deploy/fly.lean4-bench.toml).
+
+---
+
+## 1. Benchmark Configuration and Methodology
+
+### Host and toolchain (local Linux baseline)
+
+| Field | Measured Value |
+|---|---|
+| Platform | `Linux-7.3.10-4-omarchy-x86_64-with-glibc2.44` |
+| CPU / RAM | 16 logical CPUs, 29.10 GiB RAM |
+| Lean 4 pin | `leanprover/lean4:v4.28.0` (commit `7e01a1bf5c70`) |
+| Mathlib4 pin | `v4.28.0` (pre-built `.olean` cache in `formal/mathlib/.lake/`) |
+| Sandbox | Bubblewrap (`bwrap`) with `--unshare-user --unshare-net --unshare-pid --die-with-parent --new-session --clearenv`, read-only host mounts and writable `--tmpfs /tmp` |
+| Runner command | `python3 scripts/bench_lean4.py --workers 1,2,4,8 --oneshot-runs 3` |
+
+### Three import tiers tested
+
+1. **`init_std` (`Init`/`Std` only, zero Mathlib):** Pure Lean 4 tactics (`omega`, `decide` and `grind`) with no external packages. Representative of Logic, Discrete Math, Number Theory and proof-skeleton exercises.
+2. **`selective_mathlib` (`Mathlib.Tactic.Ring` + `Mathlib.Data.Real.Basic`):** Narrow selective Mathlib imports representing real-number algebra and introductory analysis exercises.
+3. **`full_mathlib` (`import Mathlib`):** Full Mathlib umbrella import included as the worst-case upper bound.
+
+### Memory accounting
+
+Every persistent `lean --server` session spawns two `lean` processes (the LSP watchdog and a file worker). For each concurrency level $N \in \{1, 2, 4, 8\}$ (capped at $\{1, 2\}$ for `full_mathlib`), the harness reads `/proc/<pid>/smaps_rollup` and `/proc/<pid>/status` across all `lean` processes while all $N$ workers hold their elaborated environments resident simultaneously:
+
+- **Sum RSS:** Naive sum of per-process `Rss`, which double-counts read-only `mmap`'d `.olean` pages shared via the Linux page cache.
+- **Total PSS:** Sum of per-process `Pss` (Proportional Set Size), which accurately measures actual physical RAM consumed by all $N$ workers combined.
+- **Incremental PSS / extra worker:** $(\text{Total PSS}_N - \text{Total PSS}_1) / (N - 1)$, measuring the true marginal RAM cost of adding another isolated learner session on the same VM.
+- **Shared Clean / Private Dirty:** Confirms how much `.olean` memory Linux shares across separate `bwrap` mount namespaces versus per-worker mutable heap.
+
+---
+
+## 2. Measured Results: One-Shot `lean --stdin` (Native vs `bwrap`)
+
+One-shot invocations parse imports from disk/page cache on every call, verify one theorem and exit.
+
+| Tier | Mode | Runs | Cold (ms) | p50 (ms) | p95 (ms) | Max (ms) | Peak RSS (MB) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| `init_std` | Native | 3 | 246.2 | 246.2 | 250.8 | 250.8 | 435.12 |
+| `init_std` | `bwrap` | 3 | 248.6 | 252.2 | 264.7 | 264.7 | 433.05 |
+| `selective_mathlib` | Native | 3 | 1546.1 | 1506.1 | 1546.1 | 1546.1 | 1788.06 |
+| `selective_mathlib` | `bwrap` | 3 | 1461.4 | 1465.1 | 1497.7 | 1497.7 | 1791.85 |
+| `full_mathlib` | Native | 1 | 6524.3 | 6524.3 | 6524.3 | 6524.3 | 6242.84 |
+| `full_mathlib` | `bwrap` | 1 | 5181.1 | 5181.1 | 5181.1 | 5181.1 | 6247.82 |
+
+**Observations:**
+
+- **Bubblewrap overhead is negligible:** On `init_std`, `bwrap` adds **+6.0 ms p50** (~2.4%) and **0 MB RSS**. On `selective_mathlib` and `full_mathlib`, namespace setup is completely dominated by `.olean` loading (note that an earlier cold-disk one-shot `full_mathlib` run before OS page-cache warm-up took **14.9 s**; warm page cache reduces one-shot `full_mathlib` to **5.2–6.5 s**, while RSS remains **6.25 GB**).
+- **One-shot `init_std` is already fast enough for stateless submission checks:** At ~252 ms p50 inside `bwrap`, stateless kernel replay (`lean --stdin` / `leanchecker`) is viable on every final submission for `init_std` exercises.
+
+---
+
+## 3. Measured Results: Persistent `lean --server` (LSP) Under `bwrap`
+
+Each worker runs in its own isolated `bwrap` sandbox (zero cross-user state sharing). After opening a warm-up file, all $N$ workers concurrently execute 5 `textDocument/didChange` + `textDocument/waitForDiagnostics` verification rounds (2 rounds for `full_mathlib`) with identical import headers so Lean 4 reuses the already-elaborated import snapshot.
+
+### Tier A: `init_std` (`Init`/`Std` only, zero Mathlib)
+
+| Workers ($N$) | `lean` Procs | Cold Open Wall (ms) | Warm p50 (ms) | Warm p95 (ms) | Warm Max (ms) | Sum RSS (MB) | Total PSS (MB) | PSS / Worker (MB) | Incremental PSS / Extra Worker (MB) | Shared Clean (MB) | Private Dirty / Worker (MB) | Crash Recovery (ms) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 307.3 | 202.1 | 202.2 | 202.2 | 658.30 | 586.36 | 586.36 | — | 138.64 | 200.82 | 311.9 |
+| 2 | 4 | 394.2 | 202.2 | 203.2 | 203.2 | 1245.49 | 753.70 | 376.85 | **167.34** | 855.44 | 184.01 | — |
+| 4 | 8 | 612.8 | 202.8 | 204.1 | 213.0 | 2497.16 | 1079.65 | 269.91 | **164.43** | 1803.18 | 173.46 | — |
+| 8 | 16 | 1145.4 | 204.2 | 228.5 | 235.6 | 4874.42 | 1617.54 | 202.19 | **147.31** | 3642.66 | 153.93 | — |
+
+### Tier B: `selective_mathlib` (`Mathlib.Tactic.Ring` + `Mathlib.Data.Real.Basic`)
+
+| Workers ($N$) | `lean` Procs | Cold Open Wall (ms) | Warm p50 (ms) | Warm p95 (ms) | Warm Max (ms) | Sum RSS (MB) | Total PSS (MB) | PSS / Worker (MB) | Incremental PSS / Extra Worker (MB) | Shared Clean (MB) | Private Dirty / Worker (MB) | Crash Recovery (ms) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 1478.8 | 203.0 | 203.1 | 203.1 | 1929.00 | 1857.05 | 1857.05 | — | 138.66 | 202.33 | 1520.7 |
+| 2 | 4 | 1784.3 | 203.8 | 206.1 | 206.1 | 3709.90 | 2043.85 | 1021.92 | **186.80** | 3202.90 | 194.53 | — |
+| 4 | 8 | 2672.4 | 204.2 | 205.4 | 205.4 | 7628.40 | 2396.42 | 599.11 | **179.79** | 6886.72 | 185.38 | — |
+| 8 | 16 | 4711.5 | 209.5 | 303.8 | 316.4 | 15242.30 | 3095.99 | 387.00 | **176.99** | 13801.20 | 180.10 | — |
+
+### Tier C: `full_mathlib` (`import Mathlib`, worst-case baseline)
+
+| Workers ($N$) | `lean` Procs | Cold Open Wall (ms) | Warm p50 (ms) | Warm p95 (ms) | Warm Max (ms) | Sum RSS (MB) | Total PSS (MB) | PSS / Worker (MB) | Incremental PSS / Extra Worker (MB) | Shared Clean (MB) | Private Dirty / Worker (MB) | Crash Recovery (ms) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 5066.5 | 205.6 | 205.7 | 205.7 | 6383.26 | 6311.28 | 6311.28 | — | 138.69 | 467.20 | 5475.1 |
+| 2 | 4 | 6262.0 | 206.4 | 207.0 | 207.0 | 12279.80 | 6734.11 | 3367.05 | **422.83** | 10962.88 | 444.98 | — |
+
+### Key findings from concurrency scaling
+
+1. **Linux OS `mmap` sharing works across separate `bwrap` sandboxes:** At 8 concurrent `selective_mathlib` workers, naive RSS sums to **15.24 GB**, yet actual physical RAM (`Total PSS`) is only **3.10 GB** because **13.80 GB** of `Shared_Clean` `.olean` mappings resolve to the same read-only host inodes.
+2. **Marginal session RAM is ~150–190 MB for both `init_std` and `selective_mathlib`:** Once the first worker faults the read-only `.olean` files into page cache, each additional isolated `bwrap` worker adds **147–167 MB PSS** (`init_std`) or **177–187 MB PSS** (`selective_mathlib`).
+3. **The ~202 ms warm latency floor is Lean 4's LSP edit debounce:** Across all three tiers at low contention, `didChange` + `waitForDiagnostics` clusters tightly around **202–206 ms**. Lean 4's LSP watchdog applies an edit-coalescing window of ~200 ms before starting incremental re-elaboration; the actual proof step elaboration finishes in single-digit milliseconds. Even at 8 simultaneous workers, warm p95 stays at **228.5 ms** (`init_std`) and **303.8 ms** (`selective_mathlib`).
+4. **All concurrency runs returned 0 unexpected errors:** Both `init_errors` and `warm_errors` were `0` across every run.
+
+---
+
+## 4. Measured Results: Adversarial and Sandbox Probes
+
+| Probe | Result | Measured Detail |
+|---|---|---|
+| `max_heartbeats_abort` | **PASS** (`blocked: true`, `mentions_heartbeats: true`) | Structurally recursive `ack 3 6` under `set_option maxHeartbeats 500` aborted deterministically in **273.2 ms** with `maximum number of heartbeats (500) has been reached`. |
+| `bwrap_isolation` | **PASS** (`ok: true`) | `host_visible=False ro_blocked=True net_blocked=True` — host temporary sentinel file invisible, write to `/usr` blocked with `OSError` and outbound TCP (`1.1.1.1:443`) blocked inside `--unshare-net`. |
+| `lsp_rejects_invalid_proof` | **PASS** (`ok: true`) | `theorem false_claim : 1 = 2 := by omega` returned `error_count: 1` (`severity: 1`) in **260.8 ms**, proving `waitForDiagnostics` waits for full elaboration and catches invalid proofs. |
+
+---
+
+## 5. Worker Protocol Comparison: `lean --server` vs `repl` vs `PyPantograph`
+
+Only `lean --stdin` (one-shot) and `lean --server` (LSP) were benchmarked directly in this harness. The comparison with `leanprover-community/repl` and `PyPantograph` below summarizes architectural trade-offs documented in [docs/lean-research.md](lean-research.md) alongside our measured `lean --server` behavior:
+
+| Backend | Benchmark Status | Strengths | Constraints / Costs | Fit for Mathua Phase 4 |
+|---|---|---|---|---|
+| **`lean --server` (LSP)** | **Measured** | Zero extra packages (ships in `leanprover/lean4:v4.28.0`); native protocol for Apache-2.0 `lean4monaco` + Infoview; proven OS `mmap` sharing across `bwrap` workers; 0.31 s (`init_std`) and 1.52 s (`selective_mathlib`) crash recovery. | ~200 ms LSP edit debounce on `didChange`; spawns 2 processes (watchdog + file worker) per session. | **Recommended primary backend** for live interactive sessions. |
+| **`lean --stdin` + `leanchecker`** | **Measured** (`lean --stdin`) | Stateless, simple process model; ~252 ms p50 (`init_std`) inside `bwrap`; kernel-verified axiom audit via `leanchecker` / `Audit.lean`. | Cold `.olean` import cost on every request (~1.47 s `selective_mathlib`, ~5.2–14.9 s `full_mathlib`). | **Recommended final-submission verifier** (authoritative grading check after interactive editing). |
+| **`leanprover-community/repl`** | Architectural (not built in harness) | JSON stdin/stdout without the ~200 ms LSP debounce; supports differential `.olean` pickling for checkpointing tactic states. | External dependency that must track exact Lean 4 release pins; does not speak LSP to `lean4monaco` Infoview without a custom bridge. | Optional optimization only if sub-200 ms headless tactic-stepping becomes a product requirement. |
+| **`PyPantograph`** | Architectural (not built in harness) | Purpose-built Python API for branching proof search and RL/LLM agents. | Adds a Python runtime layer alongside Go; mismatched with interactive Monaco/LSP browser editing. | Not recommended for Mathua's Go + `lean4monaco` stack. |
+
+---
+
+## 6. Go/No-Go Evaluation and Fly.io VM Sizing Projections
+
+### Evaluation against Phase 4 acceptance thresholds
+
+Phase 4 requires **`< 500 MB` incremental RAM per active session** and **`< 3 s` p95 check latency under load**.
+
+| Import Tier | Measured Incremental PSS / Extra Worker | Measured Warm p95 Latency (8 workers; 2 for full) | Local Linux Gate Verdict | Phase 4 Recommendation |
+|---|---:|---:|---|---|
+| **`init_std`** (`Init`/`Std` only) | **147–167 MB** (`< 500 MB`) | **228.5 ms** (`< 3000 ms`) | **PASS** | **GO** — Launch Phase 4 here first (Discrete Math, Logic, Number Theory, proof skeletons). |
+| **`selective_mathlib`** (`Ring` + `Real.Basic`) | **177–187 MB** (`< 500 MB`) | **303.8 ms** (`< 3000 ms`) | **PASS** (on >= 4 GB VM) | **CONDITIONAL GO** — Require >= 4 GB VM (`performance-2x`), fixed per-module import allowlist and Fly.io microVM confirmation before enabling. |
+| **`full_mathlib`** (`import Mathlib`) | **422.8 MB** (6.31 GB base!) | **207.0 ms** warm / **5.07–14.9 s** cold | **FAIL** (base RAM + cold start) | **NO-GO** — Never permit `import Mathlib` in online learner sessions. |
+
+### Projected Fly.io Firecracker microVM capacity (to be verified on Fly.io)
+
+Projections reserve ~500 MB for the Linux kernel, Fly init, Go HTTP/WebSocket supervisor and burst headroom:
+
+| Fly.io VM Tier | RAM | `init_std` Projected Safe Concurrency | `selective_mathlib` Projected Safe Concurrency | `full_mathlib` |
+|---|---:|---|---|---|
+| `shared-cpu-2x` | 2 GB | **4–5 warm workers** (~1.08–1.25 GB PSS) | **Not viable** (1 worker alone needs 1.86 GB PSS) | **OOM** |
+| `performance-2x` | 4 GB | **12–16 warm workers** (CPU-bound before RAM) | **6–8 warm workers** (~2.7–3.1 GB PSS) | **OOM** |
+| `performance-4x` | 8 GB | **24+ warm workers** (CPU-bound before RAM) | **16–24 warm workers** (CPU-bound before RAM) | **1–2 workers max** (~6.3–6.7 GB PSS; poor unit economics) |
+
+### Engineering traps discovered for Phase 4's Go supervisor
+
+Two concrete Linux/LSP failure modes were caught while building and running `scripts/bench_lean4.py`:
+
+1. **`bwrap --die-with-parent` uses Linux `PR_SET_PDEATHSIG`, which fires on OS thread exit:** Spawning `bwrap --die-with-parent` from an ephemeral worker thread (or an unpinned goroutine whose OS thread later exits) causes the kernel to send `SIGKILL` to the live `lean --server` sandbox. The Phase 4 Go supervisor must either spawn `bwrap` from a dedicated `runtime.LockOSThread()` supervisor goroutine or manage child process groups explicitly without thread-exit coupling.
+2. **Lean 4 LSP requires `/etc/localtime` and emits server-to-client JSON-RPC requests:** Without `/etc/localtime` bound read-only inside `bwrap`, `lean --server` aborts on `didOpen` with `Watchdog error: no such file or directory: /etc/localtime`. In addition, Lean 4 sends server-to-client requests (`workspace/inlayHint/refresh`, `client/registerCapability`) using its own low sequential IDs (`1, 2, ...`). Any Go JSON-RPC client or proxy must match responses strictly by `"method" not in msg && msg.id == reqID` and reply to server-to-client requests (`{"jsonrpc":"2.0","id":...,"result":null}`).
+
+---
+
+## 7. Pending Fly.io Firecracker MicroVM Verification Runbook
+
+Before shipping Phase 4 to production, run the exact benchmark container on Fly.io to verify that Firecracker microVM `mmap` sharing, vCPU throttling on `shared-cpu-2x` and cold-disk `.olean` wake latency match the local Linux baseline above.
+
+### Step 1: Build and push the benchmark image
+
+```bash
+fly apps create mathua-lean4-bench
+fly deploy -c deploy/fly.lean4-bench.toml --build-only --push
+```
+
+### Step 2: Run the three Fly.io VM tiers
+
+```bash
+# Tier 1: shared-cpu-2x (2 GB RAM) — Init/Std only + selective Mathlib check
+fly machine run --app mathua-lean4-bench --region ams --vm-size shared-cpu-2x --vm-memory 2048 --rm \
+  registry.fly.io/mathua-lean4-bench:deployment-latest \
+  python3 /app/scripts/bench_lean4.py --skip-full-mathlib --workers 1,2,4
+
+# Tier 2: performance-2x (4 GB RAM) — Init/Std + selective Mathlib up to 8 workers
+fly machine run --app mathua-lean4-bench --region ams --vm-size performance-2x --vm-memory 4096 --rm \
+  registry.fly.io/mathua-lean4-bench:deployment-latest \
+  python3 /app/scripts/bench_lean4.py --skip-full-mathlib --workers 1,2,4,8
+
+# Tier 3: performance-4x (8 GB RAM) — all three tiers including full import Mathlib
+fly machine run --app mathua-lean4-bench --region ams --vm-size performance-4x --vm-memory 8192 --rm \
+  registry.fly.io/mathua-lean4-bench:deployment-latest \
+  python3 /app/scripts/bench_lean4.py --workers 1,2,4,8
+```
+
+### Step 3: Record Fly.io measurements here before Phase 4 production launch
+
+| Fly.io Tier | Region | `init_std` 4w PSS / p95 | `selective_mathlib` 4w PSS / p95 | `selective_mathlib` 8w PSS / p95 | `bwrap` Available | Status |
+|---|---|---|---|---|---|---|
+| `shared-cpu-2x` (2 GB) | `ams` | Pending | Pending | N/A | Pending | Not yet executed |
+| `performance-2x` (4 GB) | `ams` | Pending | Pending | Pending | Pending | Not yet executed |
+| `performance-4x` (8 GB) | `ams` | Pending | Pending | Pending | Pending | Not yet executed |
+
+> **Note on Bubblewrap inside Firecracker:** Fly.io Firecracker microVMs run a real Linux kernel with root inside the VM, so `bwrap` runs without requiring unprivileged user namespaces. If a future Fly kernel restricts `bwrap` flags, re-check `bwrap_available` in the JSON output from Step 2 before proceeding to Phase 4.

@@ -1,0 +1,43 @@
+# Reproducible Lean 4 + Bubblewrap benchmark image for Phase 3 Fly.io Firecracker
+# microVM measurements (shared-cpu-2x 2 GB, performance-2x 4 GB, performance-4x 8 GB).
+#
+# Build from repository root:
+#   docker build -f deploy/Dockerfile.lean4-bench -t mathua-lean4-bench .
+#
+# Run locally (requires --cap-add=SYS_ADMIN or default unprivileged userns for bwrap):
+#   docker run --rm --security-opt seccomp=unconfined mathua-lean4-bench
+
+FROM debian:bookworm-slim
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bubblewrap \
+    ca-certificates \
+    curl \
+    git \
+    libgmp10 \
+    python3 \
+    zstd \
+    && rm -rf /var/lib/apt/lists/*
+
+ENV ELAN_HOME=/opt/elan
+ENV PATH=/opt/elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+WORKDIR /app
+
+# Install elan and the exact pinned Lean 4 release from formal/lean-toolchain.
+COPY formal/lean-toolchain /app/formal/lean-toolchain
+COPY formal/lakefile.toml /app/formal/lakefile.toml
+RUN curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+    | sh -s -- -y --no-modify-path --default-toolchain none \
+    && elan toolchain install "$(cat /app/formal/lean-toolchain)" \
+    && elan default "$(cat /app/formal/lean-toolchain)"
+
+# Pre-populate the exact pinned Mathlib4 olean cache from lake-manifest.json.
+COPY formal/mathlib/lean-toolchain /app/formal/mathlib/lean-toolchain
+COPY formal/mathlib/lakefile.toml /app/formal/mathlib/lakefile.toml
+COPY formal/mathlib/lake-manifest.json /app/formal/mathlib/lake-manifest.json
+RUN cd /app/formal/mathlib && lake exe cache get
+
+COPY scripts/bench_lean4.py /app/scripts/bench_lean4.py
+
+CMD ["python3", "/app/scripts/bench_lean4.py", "--json-out", "/tmp/lean4-bench.json"]

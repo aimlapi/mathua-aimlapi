@@ -1,0 +1,32 @@
+# Phase 3 Fly.io benchmark configuration for Lean 4 resource measurements.
+#
+# This app is a one-shot benchmark harness, not a live learner-facing service.
+# Build and run across the three target Fly.io tiers before deciding Phase 4:
+#
+#   fly apps create mathua-lean4-bench
+#   fly deploy -c deploy/fly.lean4-bench.toml --build-only --push
+#
+#   # Tier 1: shared-cpu-2x (2 GB RAM) — Init/Std + selective Mathlib
+#   fly machine run --app mathua-lean4-bench --region ams --vm-size shared-cpu-2x --vm-memory 2048 --rm \
+#     registry.fly.io/mathua-lean4-bench:deployment-latest \
+#     python3 /app/scripts/bench_lean4.py --skip-full-mathlib --workers 1,2,4
+#
+#   # Tier 2: performance-2x (4 GB RAM) — Init/Std + selective Mathlib
+#   fly machine run --app mathua-lean4-bench --region ams --vm-size performance-2x --vm-memory 4096 --rm \
+#     registry.fly.io/mathua-lean4-bench:deployment-latest \
+#     python3 /app/scripts/bench_lean4.py --skip-full-mathlib --workers 1,2,4,8
+#
+#   # Tier 3: performance-4x (8 GB RAM) — all three tiers including full import Mathlib
+#   fly machine run --app mathua-lean4-bench --region ams --vm-size performance-4x --vm-memory 8192 --rm \
+#     registry.fly.io/mathua-lean4-bench:deployment-latest \
+#     python3 /app/scripts/bench_lean4.py --workers 1,2,4,8
+
+app = "mathua-lean4-bench"
+primary_region = "ams"
+
+[build]
+  dockerfile = "Dockerfile.lean4-bench"
+
+[[vm]]
+  size = "performance-2x"
+  memory = "4gb"
