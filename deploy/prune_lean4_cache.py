@@ -112,10 +112,8 @@ def main() -> int:
                 path.unlink()
                 removed += 1
                 continue
-            try:
+            if not any(path.iterdir()):
                 path.rmdir()
-            except OSError:
-                pass
 
     print(f"kept {len(kept)} artifacts for {len(modules)} modules, removed {removed} paths")
     return 0
