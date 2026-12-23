@@ -4,7 +4,7 @@ Pointwise continuity chooses a tolerance for each point. Uniform continuity choo
 
 ## Uniform continuity and the failure of pointwise continuity
 
-A function \(f: X \to Y\) between metric spaces \( (X,d_X) \) and \( (Y,d_Y) \) is uniformly continuous when
+A function \(f: X \to Y\) between metric spaces \((X,d_X)\) and \((Y,d_Y)\) is uniformly continuous when
 
 \[
 \forall \varepsilon > 0 \; \exists \delta > 0 \; \forall x,y \in X: \quad d_X(x,y) < \delta \implies d_Y(f(x),f(y)) < \varepsilon.
@@ -22,7 +22,7 @@ Conversely, suppose \(f\) is not uniformly continuous. Then some \(\varepsilon_0
 
 **Example (failure on an open interval).** On \((0,1)\), the function \(f(x) = 1/x\) is continuous. It is not uniformly continuous: with \(x_n = 1/n\) and \(y_n = 1/(n+1)\) for integers \(n\ge 2\), the distance \(|x_n - y_n|\) tends to zero while \(|f(x_n) - f(y_n)| = 1\) for every \(n\).
 
-**Example (failure on all of R).** The function \(f(x) = x^2\) is continuous on \(\mathbb{R}\) but not uniformly continuous. With \(x_n = n + 1/n\) and \(y_n = n\), the gap is \(1/n\), which tends to zero, while
+**Example (failure on all of R).** The function \(f(x) = x^2\) is continuous on \(\mathbb{R}\) but not uniformly continuous. For integers \(n\ge 1\), take \(x_n = n + 1/n\) and \(y_n = n\). Then the gap is \(1/n\), which tends to zero, while
 
 \[
 f(x_n) - f(y_n) = \left(n + \frac1n\right)^2 - n^2 = 2 + \frac{1}{n^2},
@@ -48,17 +48,27 @@ so \(\delta = \varepsilon^2\) works even on \([0,\infty)\). On \([0,1]\) it is n
 
 ## Heine–Cantor and its proof
 
-**Theorem (Heine–Cantor).** If \(X\) is compact and \(f: X \to Y\) is continuous, then \(f\) is uniformly continuous.
+**Theorem (Heine–Cantor).** Let \(X\) and \(Y\) be metric spaces with \(X\) compact. If \(f:X\to Y\) is continuous, then \(f\) is uniformly continuous.
 
-*Proof.* Suppose not. Then there is \(\varepsilon > 0\) such that for every \(n\) there are \(x_n, y_n \in X\) with \(d_X(x_n,y_n) < 1/n\) and \(d_Y(f(x_n),f(y_n)) \ge \varepsilon\). Compactness of \(X\) gives a subsequence \(x_{n_k} \to x\). Since \(d_X(x_{n_k}, y_{n_k}) < 1/n_k\), the same subsequence has \(y_{n_k} \to x\). Continuity at \(x\) gives \(f(x_{n_k}) \to f(x)\) and \(f(y_{n_k}) \to f(x)\), so for large \(k\) the distance \(d_Y(f(x_{n_k}),f(y_{n_k}))\) is less than \(\varepsilon\), contradicting the choice of the pairs. Hence a single \(\delta\) works for the whole domain. \(\square\)
+*Open-cover proof.* The empty domain satisfies uniform continuity vacuously. Otherwise, fix \(\varepsilon>0\). By continuity, for each \(p\in X\) choose \(r_p>0\) such that \(d_X(p,z)<2r_p\) implies \(d_Y(f(p),f(z))<\varepsilon/2\) for \(z\in X\).
 
-**Corollary.** Every continuous function on a closed bounded interval \([a,b]\) is uniformly continuous.
+The open balls \(B(p,r_p)=\{z\in X:d_X(p,z)<r_p\}\) cover \(X\). Compactness gives a finite subcover with centres \(p_1,\ldots,p_m\). Set \(\delta=\min_{1\le i\le m}r_{p_i}>0\). If \(d_X(x,y)<\delta\), choose a ball of the subcover containing \(x\), say \(B(p_i,r_{p_i})\). Then
 
-**Example.** On \([0,1]\), \(x^2\) is uniformly continuous by the theorem, and directly: \(|x^2 - y^2| = |x+y||x-y| \le 2|x-y|\), so \(\delta = \varepsilon/2\) works because both points lie in \([0,1]\).
+\[
+d_X(p_i,y)\le d_X(p_i,x)+d_X(x,y)<r_{p_i}+\delta\le 2r_{p_i}.
+\]
+
+Both points have images within \(\varepsilon/2\) of \(f(p_i)\), so the triangle inequality gives \(d_Y(f(x),f(y))<\varepsilon\). This one \(\delta\) works for every pair in \(X\). \(\square\)
+
+*Sequential proof.* Suppose uniform continuity fails. Then there is \(\varepsilon > 0\) such that for each integer \(n\ge 1\) there are \(x_n, y_n \in X\) with \(d_X(x_n,y_n) < 1/n\) and \(d_Y(f(x_n),f(y_n)) \ge \varepsilon\). Compactness of a metric space implies sequential compactness, so there is a subsequence \(x_{n_k}\to x\in X\). Since \(d_X(x_{n_k}, y_{n_k}) < 1/n_k\), the same subsequence has \(y_{n_k} \to x\). Continuity at \(x\) gives \(f(x_{n_k}) \to f(x)\) and \(f(y_{n_k}) \to f(x)\), so for large \(k\) the distance \(d_Y(f(x_{n_k}),f(y_{n_k}))\) is less than \(\varepsilon\), contradicting the choice of the pairs. Hence a single \(\delta\) works for the whole domain. \(\square\)
+
+**Corollary.** Every continuous real-valued function on a closed bounded real interval \([a,b]\) with \(a\le b\) is uniformly continuous, since the interval is compact. When \(a=b\), all input pairs coincide and any positive \(\delta\) works.
+
+**Example.** On \([0,1]\), \(x^2\) is uniformly continuous by the theorem, and directly. Given \(\varepsilon>0\), choose \(\delta=\varepsilon/2\). For \(x,y\in[0,1]\) with \(|x-y|<\delta\), we have \(|x^2-y^2|=|x+y||x-y|\le 2|x-y|<\varepsilon\), since \(0\le x+y\le 2\).
 
 The compactness hypothesis cannot be dropped. On \((0,1)\) the function \(1/x\) is continuous but not uniformly continuous, and the interval is not compact. On \(\mathbb{R}\) the function \(x^2\) is continuous but not uniformly continuous, and \(\mathbb{R}\) is not compact.
 
-Two consequences used later: a uniformly continuous function sends Cauchy sequences to Cauchy sequences, and a continuous function on a compact set attains its extrema.
+Two consequences used later: a uniformly continuous function sends Cauchy sequences to Cauchy sequences, and a continuous real-valued function on a nonempty compact set attains its extrema.
 
 ### Counterexample
 
@@ -66,7 +76,7 @@ Continuity on a non-compact domain does not upgrade to uniform continuity. On $(
 
 ### Common mistake
 
-A common mistake when working with Uniform continuity is to skip the step "Write forall epsilon exists delta that works for every pair of points" and treat the result as automatic. Work that step explicitly and check each condition before simplifying or evaluating the answer.
+A common mistake is to use a pointwise tolerance as though it were uniform. For \(x^2\) on \(\mathbb{R}\), the factor \(|x+y|\) can grow without bound, so a tolerance that depends on the chosen point does not prove uniform continuity. On \([0,1]\), the bound \(|x+y|\le 2\) permits one tolerance for the entire interval.
 
 ## Related concepts
 
