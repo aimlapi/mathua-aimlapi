@@ -283,6 +283,14 @@ func (g *supremumGen) Generate(ctx generator.GeneratorContext) generator.Problem
 			"yes",
 		)
 	case 5:
+		if rand.Intn(2) == 0 {
+			return limitChoice(
+				"Does \\(\\{q\\in\\mathbb{Q}:q^2<2\\}\\) have a rational upper bound?",
+				"yes",
+				"The rational number 2 is an upper bound because every element is below the real supremum \\(\\sqrt{2}\\). But density gives a smaller rational upper bound between any rational upper bound and \\(\\sqrt{2}\\), so no least rational upper bound exists.",
+				"no",
+			)
+		}
 		return limitChoice(
 			"Does \\(\\{q\\in\\mathbb{Q}:q^2<2\\}\\) have a supremum in \\(\\mathbb{Q}\\)?",
 			"no",

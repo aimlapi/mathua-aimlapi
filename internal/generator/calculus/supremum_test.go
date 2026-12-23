@@ -64,6 +64,9 @@ func TestSupremumAnswerKeys(t *testing.T) {
 			case strings.Contains(p.Question, "finite real supremum"):
 				want = "no"
 				seen["unbounded"] = true
+			case strings.Contains(p.Question, "have a rational upper bound"):
+				want = "yes"
+				seen["rational upper bound"] = true
 			case strings.Contains(p.Question, "supremum in"):
 				want = "no"
 				seen["rational existence"] = true
@@ -91,9 +94,9 @@ func TestSupremumAnswerKeys(t *testing.T) {
 				t.Fatalf("question %q: answer %q, want %q", p.Question, p.Answer, want)
 			}
 		}
-		wantKinds := 6
+		wantKinds := 7
 		if difficulty >= 0.5 {
-			wantKinds = 8
+			wantKinds = 9
 		}
 		if len(seen) != wantKinds {
 			t.Fatalf("difficulty %g: saw %v, want %d kinds", difficulty, seen, wantKinds)
