@@ -154,29 +154,6 @@ func computedConceptClaims(id string) []conceptClaim {
 				distractors: []string{"no"},
 			},
 		}
-	case "calc.seq.cauchy":
-		n := 2 + rand.Intn(8)
-		p := 1 + rand.Intn(3)
-		return []conceptClaim{
-			{
-				question:    fmt.Sprintf("Is the sequence $a_n = 1/n^{%d}$ Cauchy?", p),
-				correct:     "yes",
-				reason:      fmt.Sprintf("$1/n^{%d}$ converges to 0, and every convergent sequence is Cauchy.", p),
-				distractors: []string{"no"},
-			},
-			{
-				question:    fmt.Sprintf("Is the sequence $a_n = n^{%d}$ Cauchy?", p),
-				correct:     "no",
-				reason:      fmt.Sprintf("Terms of $n^{%d}$ separate without bound, so no tail stays within a fixed epsilon.", p),
-				distractors: []string{"yes"},
-			},
-			{
-				question:    fmt.Sprintf("Is the sequence $a_n = (%dn + 1)/n$ Cauchy?", n),
-				correct:     "yes",
-				reason:      fmt.Sprintf("$(%dn + 1)/n$ tends to %d, so it converges and is therefore Cauchy.", n, n),
-				distractors: []string{"no"},
-			},
-		}
 	case "calc.seq.bounded":
 		n := 2 + rand.Intn(8)
 		p := 1 + rand.Intn(3)

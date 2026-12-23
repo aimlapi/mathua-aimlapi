@@ -2438,13 +2438,41 @@ func (g *seqConvergenceGen) Generate(ctx generator.GeneratorContext) generator.P
 type cauchySeqGen struct{}
 
 func (g *cauchySeqGen) Generate(ctx generator.GeneratorContext) generator.Problem {
-	claims := []conceptClaim{
-		{question: "Is this the Cauchy condition: for every ε>0 there is N with |aₘ-aₙ|<ε for all m,n>N? (yes/no)", correct: "yes", reason: "A sequence is Cauchy where for every ε>0 there exists N such that |aₘ-aₙ|<ε for all m,n>N. The single index n in the informal phrase is not enough.", distractors: []string{"no"}},
-		{question: "In ℝ, do all Cauchy sequences converge?", correct: "yes", reason: "ℝ is complete, every Cauchy sequence in ℝ converges to a real number.", distractors: []string{"no"}},
-		{question: "In ℚ, do all Cauchy sequences converge?", correct: "no", reason: "ℚ is not complete. E.g., a sequence of rationals converging to √2 is Cauchy in ℚ but does not converge in ℚ.", distractors: []string{"yes"}},
-		{question: "Is every convergent sequence Cauchy?", correct: "yes", reason: "Every convergent sequence is Cauchy. In ℝ, the converse also holds: Cauchy ⟺ convergent.", distractors: []string{"no"}},
+	c := 1 + rand.Intn(8)
+	k := 2 + rand.Intn(9)
+	if ctx.Difficulty < 0.5 {
+		if rand.Intn(2) == 0 {
+			return generator.Problem{
+				Question:    fmt.Sprintf("For $a_n=%d/n$ and $\\varepsilon=1/%d$, find the smallest positive integer $N$ satisfying $2\\cdot %d/N<\\varepsilon$.", c, k, c),
+				Answer:      strconv.Itoa(2*c*k + 1),
+				Explanation: fmt.Sprintf("For $m,n\\ge N$, the triangle inequality gives $|a_m-a_n|\\le 2\\cdot %d/N$. To make this strictly less than $1/%d$, require $N>%d$. The smallest such integer is %d. The Cauchy condition depends on the distance between tail terms.", c, k, 2*c*k, 2*c*k+1),
+			}
+		}
+		return generator.Problem{
+			Question:    fmt.Sprintf("The bounded sequence $a_n=%d(-1)^n$ is not Cauchy. Find the distance $|a_{N+1}-a_N|$ for any positive integer $N$.", c),
+			Answer:      strconv.Itoa(2 * c),
+			Explanation: fmt.Sprintf("Consecutive terms have opposite signs and magnitude %d, giving distance %d. With $\\varepsilon=%d$, every tail violates the strict Cauchy inequality. Boundedness alone is insufficient.", c, 2*c, 2*c),
+		}
 	}
-	return conceptPickMC(append(claims, computedConceptClaims("calc.seq.cauchy")...))
+	if rand.Intn(2) == 0 {
+		// A geometric partial sum has tail distance strictly below c/2^N.
+		power := 1 << k
+		n := k
+		for 1<<n < c*power {
+			n++
+		}
+		return generator.Problem{
+			Question:    fmt.Sprintf("Let $s_n=\\sum_{j=1}^n %d/2^j$. For $\\varepsilon=1/%d$, find the smallest positive integer $N$ satisfying $%d/2^N\\le\\varepsilon$.", c, power, c),
+			Answer:      strconv.Itoa(n),
+			Explanation: fmt.Sprintf("For $m>n\\ge N$, $|s_m-s_n|=%d(2^{-n}-2^{-m})<%d/2^N$. Thus $%d/2^N\\le 1/%d$ suffices, or $2^N\\ge %d$. Since $2^{%d}<%d\\le 2^{%d}$, the smallest such $N$ is %d. This proves the tail condition at the given tolerance; the bound can be made arbitrarily small.", c, c, c, power, c*power, n-1, c*power, n, n),
+		}
+	}
+	d := []int{2, 3, 5, 6, 7, 10, 11, 13}[c-1]
+	return generator.Problem{
+		Question:    fmt.Sprintf("Let $a_n$ be the truncation of $\\sqrt{%d}$ to $n$ decimal places. This rational sequence is Cauchy. Find its limit in $\\mathbb{R}$.", d),
+		Answer:      fmt.Sprintf("sqrt(%d)", d),
+		Explanation: fmt.Sprintf("Each truncation is within $10^{-n}$ of $\\sqrt{%d}$, so for $m,n\\ge N$ their distance is less than $2\\cdot10^{-N}$. Choose $N$ with $2\\cdot10^{-N}<\\varepsilon$. The real limit is $\\sqrt{%d}$, irrational since %d is not a perfect square. Hence there is no rational limit. In general, a real Cauchy sequence is bounded (take $\\varepsilon=1$), so Bolzano-Weierstrass gives a convergent subsequence. The Cauchy condition and triangle inequality then put the entire tail within $\\varepsilon$ of that subsequence limit, using $\\varepsilon/2$ for each distance.", d, d, d),
+	}
 }
 
 type monotoneSeqGen struct{}
