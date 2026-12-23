@@ -3,17 +3,16 @@
     "label": "Uniform continuity and the failure of pointwise continuity",
     "section": "Uniform continuity and the failure of pointwise continuity",
     "subgoals": [
-      "Write forall epsilon exists delta that works for every pair of points",
-      "Contrast the single delta with the pointwise delta depending on x",
-      "Show 1/x on (0,1) and x^2 on R fail with the drawn sequences",
-      "State why extending a continuous function from a dense set needs uniform continuity"
+      "Choose one delta for every pair of points, as for f(x) = kx",
+      "Use the sequential characterisation to show 1/x on (0,1) and x^2 on R fail",
+      "Explain why continuity alone does not guarantee extension from a dense subset"
     ]
   },
   {
     "label": "The definition and Lipschitz maps",
     "section": "The definition and Lipschitz maps",
     "subgoals": [
-      "Prove a Lipschitz map is uniformly continuous with delta = epsilon/L",
+      "Prove a Lipschitz map is uniformly continuous for L > 0 and L = 0",
       "Check sin x is Lipschitz and read off L = 1",
       "Show sqrt x on [0,1] is uniformly continuous but not Lipschitz"
     ]
@@ -22,7 +21,7 @@
     "label": "Heine–Cantor and its proof",
     "section": "Heine–Cantor and its proof",
     "subgoals": [
-      "Prove continuity on a compact set implies uniform continuity by contradiction",
+      "Prove uniform continuity on a compact domain by a finite subcover or a convergent subsequence",
       "Apply the theorem to x^2 on [0,1] with delta = epsilon/2",
       "Explain why compactness cannot be dropped and where the convergent subsequence is used"
     ]
