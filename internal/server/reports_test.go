@@ -7,6 +7,7 @@ import (
 	"net/http/httptest"
 	"strconv"
 	"testing"
+	"time"
 
 	"github.com/chuma-beep/mathua/internal/storage"
 )
@@ -234,6 +235,64 @@ func TestAdminReportGrade_ReplaysWithoutWriting(t *testing.T) {
 	}
 	if after.Status != "open" {
 		t.Errorf("status = %q after replay, want open", after.Status)
+	}
+}
+
+// A practice report filed before the browser forwarded the expected answer has
+// no expected value of its own. Its stored attempt does, and replay must recover
+// it for ordinary grading as well as for proof envelopes.
+func TestAdminReportGrade_RecoversNonProofExpectedFromRecentAttempt(t *testing.T) {
+	s := testServer(t)
+	st, err := s.repo.CreateStudent("practice-reporter")
+	if err != nil {
+		t.Fatalf("create student: %v", err)
+	}
+	if err := s.repo.EnsureSession("study-session", st.ID); err != nil {
+		t.Fatalf("ensure session: %v", err)
+	}
+	if _, err := s.repo.RecordAttempt(storage.AttemptEntry{
+		SessionID: "study-session",
+		StudentID: st.ID,
+		ConceptID: "a",
+		Answer:    "4",
+		Expected:  "4",
+		Correct:   true,
+		Timestamp: time.Now(),
+		Question:  "2+2=?",
+		Source:    "practice",
+	}); err != nil {
+		t.Fatalf("record attempt: %v", err)
+	}
+	id, err := s.repo.CreateReport(storage.QuestionReport{
+		ReporterID:  st.ID,
+		ConceptID:   "a",
+		Kind:        "question",
+		Question:    "2+2=?",
+		AnswerGiven: "4",
+		GradingType: "numeric",
+		Reason:      "wrong_answer",
+		Status:      "open",
+	})
+	if err != nil {
+		t.Fatalf("create report: %v", err)
+	}
+
+	body, _ := json.Marshal(map[string]string{"answer": "4"})
+	rec := httptest.NewRecorder()
+	req := httptest.NewRequest("POST", "/api/admin/reports/"+strconv.FormatInt(id, 10)+"/grade", bytes.NewReader(body))
+	s.handleAdminReport(rec, req)
+	if rec.Code != 200 {
+		t.Fatalf("non-proof replay: %d %s", rec.Code, rec.Body.String())
+	}
+	var res map[string]interface{}
+	if err := json.Unmarshal(rec.Body.Bytes(), &res); err != nil {
+		t.Fatalf("decode: %v", err)
+	}
+	if res["correct"] != true {
+		t.Fatalf("replay did not recover the stored expected answer: %v", res)
+	}
+	if res["writes"] != false {
+		t.Fatalf("replay wrote state: %v", res)
 	}
 }
 

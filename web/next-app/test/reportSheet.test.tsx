@@ -49,6 +49,39 @@ describe('the report sheet', () => {
     })
   })
 
+  it('forwards the expected answer and learner attempt so replay can recover them', async () => {
+    render(
+      <ReportButton
+        kind="question"
+        conceptId="calc.deriv.general_exp"
+        question="Find f'(x) if f(x)=5^x."
+        expected="5^x*ln(5)"
+        explanation="Differentiate the exponential and multiply by ln(5)."
+        source="practice"
+        answerGiven="5^(x*ln(5))"
+        gradingType="symbolic"
+        answerHint="Use ln(b) for base b."
+        answerInputMode="math"
+      />,
+    )
+    fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))
+    fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+
+    await waitFor(() => expect(submitReport).toHaveBeenCalledTimes(1))
+    expect(vi.mocked(submitReport).mock.calls[0][0]).toMatchObject({
+      concept_id: 'calc.deriv.general_exp',
+      kind: 'question',
+      question: "Find f'(x) if f(x)=5^x.",
+      expected: '5^x*ln(5)',
+      explanation: 'Differentiate the exponential and multiply by ln(5).',
+      source: 'practice',
+      answer_given: '5^(x*ln(5))',
+      grading_type: 'symbolic',
+      answer_hint: 'Use ln(b) for base b.',
+      answer_input_mode: 'math',
+    })
+  })
+
   it('resets the confirmation when the question changes', async () => {
     const { rerender } = render(<ReportButton kind="question" conceptId="a" question="q1" />)
     fireEvent.click(screen.getByRole('button', { name: /report a problem/i }))

@@ -582,7 +582,7 @@ func TestAdminReportGrade_ReplaysAProofFromTheStoredAttempt(t *testing.T) {
 // The Learn card reports without a session id and a quiz report carries the
 // quiz session, while the attempt row lives under the study session. Neither
 // matches, so the replay falls back to the reporter's recent attempts for the
-// concept and accepts only an attempt that stored a proof envelope.
+// concept and recovers the stored expected answer from there.
 func TestAdminReportGrade_ReplaysAProofWithoutASession(t *testing.T) {
 	s := proofLabServer(t)
 	st, err := s.repo.CreateStudent("proof-reporter-no-session")

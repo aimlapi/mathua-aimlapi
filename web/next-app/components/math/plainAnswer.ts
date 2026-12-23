@@ -26,6 +26,16 @@ export function fixDivision(s: string): string {
   return s.split('-:').join('/')
 }
 
+// MathLive serializes a typed `*` as U+2217, and may emit the other multiplication
+// signs when a learner uses the symbol keypad. The grader's allowed-character check
+// runs before parsing, so these reach it as illegal characters unless they are
+// restored to ASCII `*` here.
+const MULTIPLICATION_SIGNS = /[∗×·⋅]/g
+
+export function fixMultiplication(s: string): string {
+  return s.replace(MULTIPLICATION_SIGNS, '*')
+}
+
 const MIXED_RE = /(-?\d+)\((\d+)\)\/\((\d+)\)/
 // A single token, not an arbitrary expression: MathLive parenthesises the numerator and
 // denominator of every fraction, so `\frac{\pi}{2}` comes back as `(pi)/(2)` exactly as
@@ -107,6 +117,33 @@ export function fixImplicitLetterSpacing(s: string): string {
   })
 }
 
+// MathLive serialises every function name as spaced letters: typing `ln(5)`
+// gives plain `l n(5)` and `5^x*ln(5)` gives `5^x∗l n(5)`. The implicit-letter
+// rule above repairs a name at the start of an answer, but deliberately refuses
+// a run that follows an operator or digit so `2pi r` survives. A known function
+// followed by its argument list, exponent or absolute-value bar is no such
+// product: joining its letters is always safe.
+const FUNCTION_NAMES = [
+  'arcsinh', 'arccosh', 'arctanh', 'arcsech', 'arccsch', 'arccoth',
+  'arcsin', 'arccos', 'arctan', 'arcsec', 'arccsc', 'arccot',
+  'asinh', 'acosh', 'atanh', 'asech', 'acsch', 'acoth',
+  'sinh', 'cosh', 'tanh', 'sech', 'csch', 'coth',
+  'asin', 'acos', 'atan', 'asec', 'acsc', 'acot',
+  'sin', 'cos', 'tan', 'sec', 'csc', 'cot',
+  'sqrt', 'exp', 'log', 'Abs', 'ln',
+].sort((a, b) => b.length - a.length)
+
+const FUNCTION_SPACING_RE = new RegExp(
+  `(^|[^A-Za-z])(${FUNCTION_NAMES.map((name) => name.split('').join('\\s*')).join('|')})(?=\\s*[(^|])`,
+  'g',
+)
+
+export function fixFunctionSpacing(s: string): string {
+  return s.replace(FUNCTION_SPACING_RE, (_match, prefix: string, name: string) => {
+    return prefix + name.replace(/\s+/g, '')
+  })
+}
+
 /**
  * The plain-text answer submitted to the existing endpoints. Identical wire
  * format to what a plain `<input>` produced; only the fidelity improves, so a
@@ -116,6 +153,10 @@ export function toPlainAnswer(plainText: string): string {
   // Last, so it sees the text the other rules produced. Running it first would work on
   // a string `fixMixedNumbers` was about to rewrite.
   return fixImplicitLetterSpacing(
-    fixNameSpacing(fixExponentParens(fixFractionParens(fixMixedNumbers(fixDivision(plainText))))),
+    fixFunctionSpacing(
+      fixNameSpacing(
+        fixExponentParens(fixFractionParens(fixMixedNumbers(fixDivision(fixMultiplication(plainText))))),
+      ),
+    ),
   )
 }

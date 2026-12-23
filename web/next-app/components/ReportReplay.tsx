@@ -26,7 +26,10 @@ export default function ReportReplay({ report }: { report: QuestionReport }) {
     answer_hint: report.answer_hint,
     answer_input_mode: report.answer_input_mode,
   })
-  const canReplay = Boolean(report.concept_id && (report.expected || report.grading_type === 'proof'))
+  // Older practice reports and proof reports arrive without the expected answer; the
+  // server recovers it from the stored attempt. A stored learner answer is enough to
+  // ask it to replay once the concept is known.
+  const canReplay = Boolean(report.concept_id && (report.expected || report.grading_type === 'proof' || report.answer_given))
 
   async function replay() {
     if (busy) return
@@ -69,7 +72,7 @@ export default function ReportReplay({ report }: { report: QuestionReport }) {
               <div className="sm:col-span-2">
                 <dt className="text-mathua-muted">Expected answer</dt>
                 <dd className="break-words text-mathua-primary">
-                  {report.expected || 'Recovered from the stored attempt; the browser never received it.'}
+                  {report.expected || 'Recovered from the stored attempt; the report did not carry it.'}
                 </dd>
               </div>
               {report.answer_given ? (

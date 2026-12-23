@@ -73,6 +73,29 @@ _ALIAS_NAMES = tuple(sorted(_FUNC_ALIASES, key=len, reverse=True))
 _UNPAREN_ALIAS_RE = re.compile(r"(?<![a-zA-Z_])(" + "|".join(_ALIAS_NAMES) + r")(?=\s)")
 _KNOWN_FUNCS = frozenset(_CALL_FUNCS) | frozenset(_FUNC_ALIASES.values())
 
+# MathLive serializes a typed `*` as U+2217 and can emit the other multiplication
+# signs from its symbol keypad. The allowed-character gate runs before preprocessing,
+# so these have to become ASCII `*` first.
+_MATHLIVE_OPERATORS = str.maketrans({
+    '∗': '*',
+    '×': '*',
+    '·': '*',
+    '⋅': '*',
+})
+
+# MathLive writes every function name as spaced letters from the plain-text
+# serializer (`ln(5)` becomes `l n(5)`). Join only known function names followed by
+# an argument list, exponent or absolute-value bar, so an implicit product such as
+# `2pi r` is not touched.
+_SPACED_FUNC_RE = re.compile(
+    r"(?<![A-Za-z])(?:"
+    + "|".join(
+        r"\s*".join(re.escape(ch) for ch in name)
+        for name in sorted(_CALL_FUNCS, key=len, reverse=True)
+    )
+    + r")(?=\s*[\(^|])"
+)
+
 _PI_RE = re.compile(r"π")
 
 _FUNC_POWER_RE = re.compile(
@@ -164,8 +187,16 @@ def _group_euler_monomial_exp(s: str) -> str:
     return _EULER_MONOMIAL_EXP_RE.sub(repl, s)
 
 
+def _normalize_mathlive_operators(s: str) -> str:
+    return s.translate(_MATHLIVE_OPERATORS)
+
+
+def _collapse_spaced_functions(s: str) -> str:
+    return _SPACED_FUNC_RE.sub(lambda m: re.sub(r"\s+", "", m.group(0)), s)
+
+
 def preprocess(s: str, is_integral: bool = False) -> str:
-    s = s.strip()
+    s = _normalize_mathlive_operators(s).strip()
 
     # Strip variable assignments: "y = ..." -> "..."
     s = re.sub(r"^[a-zA-Z_]\w*\s*=\s*", "", s)
@@ -178,6 +209,9 @@ def preprocess(s: str, is_integral: bool = False) -> str:
 
     # Normalize Unicode pi before function and multiplication passes
     s = _normalize_unicode_pi(s)
+
+    # Rejoin function names MathLive serialized as spaced letters
+    s = _collapse_spaced_functions(s)
 
     # Rewrite trig/log power notation (sin^2(x) -> ((sin(x))**2))
     s = _rewrite_func_powers(s)
@@ -307,6 +341,8 @@ def _numerical_check(ee: Expr, ea: Expr, num_points: int = 10) -> tuple[bool, st
 def grade(expected: str, answer: str) -> tuple[bool, str]:
     if len(expected) > MAX_INPUT_LENGTH or len(answer) > MAX_INPUT_LENGTH:
         return False, "Input too long"
+    expected = _normalize_mathlive_operators(expected)
+    answer = _normalize_mathlive_operators(answer)
     if not set(expected).issubset(ALLOWED_CHARS) or not set(answer).issubset(ALLOWED_CHARS):
         return False, "Input contains disallowed characters"
 

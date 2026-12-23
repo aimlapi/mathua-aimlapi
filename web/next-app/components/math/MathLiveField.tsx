@@ -365,14 +365,41 @@ export default function MathLiveField({
     if (!el) return
     let prevDigit = false
     let inExponentRun = false
+    // Arrow keys deliberately move the caret, including back inside an exponent.
+    // Once the learner has done that, operators stay in the exponent until the
+    // caret leaves it; only the caret MathLive leaves behind after typing `5^x`
+    // is auto-escaped.
+    let navigated = false
+    const insideTrailingExponent = () => {
+      if (!el.selectionIsCollapsed) return false
+      const full = el.getValue('latex')
+      const m = full.match(/\^(?:\{([^{}]+)\}|([A-Za-z0-9]))$/)
+      if (!m) return false
+      const exponent = m[1] ?? m[2]
+      const before = el.getValue(0, el.position, 'latex')
+      return before === full.slice(0, full.length - m[0].length) + exponent
+    }
     const onKeyDown = (e: KeyboardEvent) => {
       const typed = e.key.length === 1 && !e.ctrlKey && !e.metaKey && !e.altKey
       if (!typed || el.readOnly) {
+        if (!el.readOnly && (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'ArrowUp' || e.key === 'ArrowDown')) {
+          navigated = true
+        }
         prevDigit = false
         inExponentRun = false
         return
       }
       const digit = e.key >= '0' && e.key <= '9'
+      const inside = insideTrailingExponent()
+      if (!inside) navigated = false
+      // MathLive leaves the caret in a letter or grouped superscript after typing it,
+      // so `5^x*ln(5)` used to become `5^{x*ln(5)}`. An operator or space typed at the
+      // end of such an exponent belongs at the base. Only move when the caret is
+      // actually inside a trailing exponent it reaches through typing.
+      const leavesExponent = e.key === '*' || e.key === ' ' || e.key === '+' || e.key === '-' || e.key === '/'
+      if (leavesExponent && !inExponentRun && !navigated && inside) {
+        el.executeCommand('moveAfterParent')
+      }
       if (digit && prevDigit && !inExponentRun && el.selectionIsCollapsed) {
         const before = el.getValue(0, el.position, 'latex')
         if (/\^[0-9]$/.test(before)) {

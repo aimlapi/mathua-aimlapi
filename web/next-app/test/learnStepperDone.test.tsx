@@ -12,6 +12,7 @@ import {
   getDueReviews,
   getScores,
   getNext,
+  submitReport,
 } from '../lib/api'
 import { getUserInfo } from '../lib/auth'
 import { answerCard, answerField, answerFields, findMathField, typeAnswer } from './helpers/answerInput'
@@ -30,6 +31,7 @@ vi.mock('../lib/api', async (importOriginal) => {
     getDueReviews: vi.fn(),
     getScores: vi.fn(),
     getNext: vi.fn(),
+    submitReport: vi.fn(),
   }
 })
 
@@ -92,6 +94,8 @@ beforeEach(() => {
   vi.mocked(getWeaknesses).mockResolvedValue({ by_domain: {} })
   vi.mocked(getDueReviews).mockResolvedValue({ count: 0 })
   vi.mocked(getScores).mockResolvedValue({ concepts_mastered: 3 } as Awaited<ReturnType<typeof getScores>>)
+  vi.mocked(submitReport).mockReset()
+  vi.mocked(submitReport).mockResolvedValue(undefined)
 })
 
 async function answerCurrent(value: string) {
@@ -289,6 +293,39 @@ describe('LearnStepper done state (PR5)', () => {
       vi.useRealTimers()
     }
   }, 30000)
+})
+
+// The report sheet existed once the answer was checked, but the expected answer
+// and explanation arrived in that response and were not passed to the sheet, so
+// moderation could not replay the attempt from the report.
+describe('LearnStepper report replay data', () => {
+  it('forwards the graded expected answer and explanation to the report sheet', async () => {
+    vi.mocked(submitStudyAnswer).mockResolvedValueOnce({
+      correct: false,
+      feedback: 'Not quite',
+      explanation: 'Add 2 and 3 to get 5.',
+      expected_answer: '5',
+      xp: 0,
+    })
+    render(<LearnStepper conceptId={CID} />)
+    fireEvent.click(await screen.findByRole('button', { name: 'Next →' }))
+    await answerCurrent('4')
+    await screen.findByText(/Not quite/)
+
+    fireEvent.click(screen.getAllByRole('button', { name: /report a problem/i })[0])
+    fireEvent.click(screen.getByRole('button', { name: /send report/i }))
+
+    await waitFor(() => expect(submitReport).toHaveBeenCalledTimes(1))
+    expect(vi.mocked(submitReport).mock.calls[0][0]).toMatchObject({
+      concept_id: CID,
+      kind: 'question',
+      question: '2 + 3 = ?',
+      source: 'practice',
+      answer_given: '4',
+      expected: '5',
+      explanation: 'Add 2 and 3 to get 5.',
+    })
+  }, 15000)
 })
 
 // The loop teaches on both verdicts. A correct answer used to show only the

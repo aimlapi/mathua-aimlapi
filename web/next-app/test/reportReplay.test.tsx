@@ -110,6 +110,19 @@ describe('ReportReplay', () => {
     expect(screen.getByRole('button', { name: /grade this answer/i })).toBeInTheDocument()
   })
 
+  it('replays an older practice report whose expected answer is recovered from the attempt', () => {
+    render(<ReportReplay report={report({
+      concept_id: 'calc.deriv.general_exp',
+      grading_type: 'symbolic',
+      expected: '',
+      question: 'Find f\'(x) if f(x)=5^x.',
+      answer_given: '5^x*l n(5)',
+    })} />)
+
+    expect(screen.getByText(/Recovered from the stored attempt/)).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /grade this answer/i })).toBeInTheDocument()
+  })
+
   it('refuses to guess when the report has no concept to grade against', () => {
     render(<ReportReplay report={report({ concept_id: '', expected: '' })} />)
 

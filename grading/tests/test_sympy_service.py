@@ -381,6 +381,25 @@ def test_unicode_pi_and_implicit_function_multiplication():
         assert correct is False, f"Expected False for ({expected!r}, {answer!r})"
 
 
+def test_mathlive_spaced_functions_and_multiplication_signs():
+    """MathLive emits spaced function letters and U+2217 for a typed star."""
+    for expected, answer in [
+        ("5^x*ln(5)", "5^x∗l n(5)"),
+        ("5^x*ln(5)", "5^x l n(5)"),
+        ("ln(5)*5^x", "l n(5)∗5^x"),
+        ("sin(x)", "s i n(x)"),
+        ("log(5)", "l o g(5)"),
+        ("2*3", "2×3"),
+        ("2*3", "2·3"),
+        ("2*3", "2⋅3"),
+    ]:
+        correct, feedback = sympy_service.grade(expected, answer)
+        assert correct is True, f"Expected True for ({expected!r}, {answer!r}), got {feedback!r}"
+
+    result = grade_via_service("5^x*ln(5)", "5^x∗l n(5)")
+    assert result["correct"] is True, f"Expected True via service, got {result}"
+
+
 def test_numerical_check_is_deterministic_across_calls():
     """_numerical_check must not depend on prior global RNG state."""
     import random

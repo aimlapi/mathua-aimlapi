@@ -364,6 +364,21 @@ test.describe('submission is unchanged', () => {
     expect(submitted()).toBe('4 1/10')
   })
 
+  test('ln after a letter exponent stays outside it and reaches the server normalized', async ({ page }) => {
+    const submitted = captureSubmittedAnswer(page, '/api/study/answer')
+    await page.route('**/api/study/answer', route => route.fulfill({ json: { correct: true, feedback: 'Correct!', xp: 1, halted: false } }))
+    await openLearn(page)
+    await fresh(page, '5^x*ln(5)')
+    const latex = await answerLatex(page)
+    expect(latex).toContain('5^{x}')
+    expect(latex).not.toContain('5^{x*')
+    await page.getByRole('button', { name: 'Check', exact: true }).first().click()
+    await expect(page.getByText('+1 XP').first()).toBeVisible({ timeout: 20_000 })
+    // MathLive emits `5^x∗l n(5)` for this input; both the multiplication sign and
+    // the spaced function name must be repaired before the grader receives it.
+    expect(submitted()).toBe('5^x*ln(5)')
+  })
+
   test('the learning loop is unbroken: question → answer → verdict → explanation → next', async ({ page }) => {
     await page.route('**/api/study/answer', route => {
       const body = JSON.parse(route.request().postData() ?? '{}') as { answer?: string }

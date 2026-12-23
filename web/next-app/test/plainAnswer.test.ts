@@ -9,10 +9,12 @@
 import { describe, it, expect } from 'vitest'
 import {
   fixDivision,
+  fixMultiplication,
   fixMixedNumbers,
   fixFractionParens,
   fixExponentParens,
   fixNameSpacing,
+  fixFunctionSpacing,
   fixImplicitLetterSpacing,
   toPlainAnswer,
 } from '../components/math/plainAnswer'
@@ -163,5 +165,33 @@ describe('fixExponentParens', () => {
     expect(fixExponentParens('x^(-1)')).toBe('x^(-1)')
     expect(fixExponentParens('x^(n+1)')).toBe('x^(n+1)')
     expect(fixExponentParens('2^(1.5)')).toBe('2^(1.5)')
+  })
+})
+
+describe('MathLive multiplication signs and spaced function names', () => {
+  it('restores ASCII multiplication from the symbol MathLive emits', () => {
+    expect(fixMultiplication('5^x∗l n(5)')).toBe('5^x*l n(5)')
+    expect(fixMultiplication('2×3·4⋅5')).toBe('2*3*4*5')
+  })
+
+  it('joins spaced letters only for a recognized function call or exponent', () => {
+    expect(fixFunctionSpacing('5^x*l n(5)')).toBe('5^x*ln(5)')
+    expect(fixFunctionSpacing('l o g(5)')).toBe('log(5)')
+    expect(fixFunctionSpacing('s i n(x)')).toBe('sin(x)')
+    expect(fixFunctionSpacing('2pi r')).toBe('2pi r')
+  })
+
+  it('normalizes what the calculus answer field actually produced', () => {
+    const rows: [string, string][] = [
+      ['l n(x)', 'ln(x)'],
+      ['5^x∗l n(5)', '5^x*ln(5)'],
+      ['5^(x∗l n(5))', '5^(x*ln(5))'],
+      ['l n(5)∗5^x', 'ln(5)*5^x'],
+      ['5^x l n(5)', '5^x ln(5)'],
+      ['5^x∗l n (5)', '5^x*ln(5)'],
+    ]
+    for (const [raw, want] of rows) {
+      expect(toPlainAnswer(raw)).toBe(want)
+    }
   })
 })
