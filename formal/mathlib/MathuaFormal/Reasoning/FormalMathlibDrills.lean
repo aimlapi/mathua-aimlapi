@@ -176,4 +176,40 @@ theorem mathphys_poisson_antisymmetry (u v : ℝ × ℝ) :
     u.1 * v.2 - u.2 * v.1 = -(v.1 * u.2 - v.2 * u.1) := by
   ring
 
+
+-- Track 13: Analysis and Applied Mathematics in Mathlib
+
+theorem actuarial_survival_nonincreasing (s0 s1 : ℝ) (h : s1 ≤ s0) : 0 ≤ s0 - s1 := by
+  linarith
+
+theorem fluids_material_derivative_linear (a b c x : ℝ) : a * (b + c * x) = a * b + a * c * x := by
+  ring
+
+theorem ode_linear_cancellation (P y Q : ℝ) : P * y + (Q - P * y) = Q := by
+  ring
+
+theorem bio_doubling_step (n0 : ℝ) : n0 * (1 + 1) = 2 * n0 := by
+  ring
+
+theorem topo_metric_symmetry (x y : ℝ) : |x - y| = |y - x| := by
+  exact abs_sub_comm x y
+
+theorem numa_absolute_error_nonnegative (x xhat : ℝ) : 0 ≤ |x - xhat| := by
+  exact abs_nonneg (x - xhat)
+
+theorem optim_square_min_at_zero (x : ℝ) : 0 ≤ (x - 3) ^ 2 := by
+  exact sq_nonneg (x - 3)
+
+theorem sigctrl_energy_sum_nonnegative (e1 e2 : ℝ) (h1 : 0 ≤ e1) (h2 : 0 ≤ e2) : 0 ≤ e1 + e2 := by
+  linarith
+
+theorem info_chain_rule_identity (a b c : ℝ) : a + b + c = a + (b + c) := by
+  ring
+
+theorem complex_mul_expand (a b c d : ℝ) : a * c - b * d + (a * d + b * c) = a * c + a * d + b * c - b * d := by
+  ring
+
+theorem calc3_mixed_partial_symmetric (fxy fyx : ℝ) (h : fxy = fyx) : fxy - fyx = 0 := by
+  linarith
+
 end MathuaFormal.Reasoning.FormalMathlibDrills

@@ -310,4 +310,43 @@ theorem mathphys_pauli_clifford :
       Mat2.mul pauliZ pauliZ = Mat2.one := by
   decide
 
+
+-- Track 12: Foundations and Applied Domains (Init/Std)
+
+theorem arith_column_addition : (27 : Nat) + 48 = 75 := by
+  decide
+
+theorem frac_equivalent_scaling : (2 : Nat) * 12 = 8 * 3 := by
+  decide
+
+theorem prealgebra_decimal_addition : (120 : Int) + 35 = 155 := by
+  decide
+
+theorem geometry_triangle_angle_sum (A B : Int) : A + B + (180 - A - B) = 180 := by
+  omega
+
+theorem trig_degree_conversion : (90 : Int) * 2 = 180 := by
+  decide
+
+theorem precalc_shift_identity (x h k : Int) : x + h - h + k = x + k := by
+  omega
+
+theorem statistics_mean_identity : (2 : Int) + 4 + 6 = 12 ∧ 12 = 3 * 4 := by
+  decide
+
+theorem graph_tree_edge_count (n : Int) (hn : 1 ≤ n) : (n - 1) + 1 = n := by
+  omega
+
+theorem game_best_response_fixed_point (a b : Int) (ha : a = 3) (hb : b = 2) : a ≥ b := by
+  omega
+
+theorem or_network_flow_conservation (fin fout supply : Int) (h : fin + supply = fout) : fin - fout = -supply := by
+  omega
+
+theorem ml_perceptron_update (w x eta delta : Int) (h : delta = eta * x) : w + delta = w + eta * x := by
+  rw [h]
+
+theorem finmath_compound_identity (P r : Int) : P + P * r = P * (1 + r) := by
+  grind
+
 end MathuaCore.FormalDrills

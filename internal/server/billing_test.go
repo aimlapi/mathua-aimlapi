@@ -269,8 +269,8 @@ func TestReasoningLabServesTheSamplerToFreeAccounts(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &free); err != nil {
 		t.Fatal(err)
 	}
-	if !free.IsSampler || len(free.Exercises) != 4 || free.LockedTotal != 278 {
-		t.Fatalf("free payload = %+v, want 4 samplers and 278 locked", free)
+	if !free.IsSampler || len(free.Exercises) != 4 || free.LockedTotal != 439 {
+		t.Fatalf("free payload = %+v, want 4 samplers and 439 locked", free)
 	}
 	for _, e := range free.Exercises {
 		if _, ok := e["explanation"]; ok {
@@ -299,7 +299,7 @@ func TestReasoningLabServesTheSamplerToFreeAccounts(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &paid); err != nil {
 		t.Fatal(err)
 	}
-	if paid.IsSampler || len(paid.Exercises) != 282 {
+	if paid.IsSampler || len(paid.Exercises) != 443 {
 		t.Fatalf("premium payload = %d exercises, sampler %v", len(paid.Exercises), paid.IsSampler)
 	}
 }

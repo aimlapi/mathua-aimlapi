@@ -88,7 +88,7 @@ func TestPlusAccountSeesEveryDomainAndFilters(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if len(payload.Exercises) != 282 || len(payload.DomainCounts) != 20 {
+	if len(payload.Exercises) != 443 || len(payload.DomainCounts) != 43 {
 		t.Fatalf("catalogue = %d exercises across %d domains", len(payload.Exercises), len(payload.DomainCounts))
 	}
 
@@ -151,7 +151,7 @@ func TestRecommendedQueuePutsAMissedExerciseFirst(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if len(payload.Exercises) != 282 {
+	if len(payload.Exercises) != 443 {
 		t.Fatalf("recommended returned %d exercises", len(payload.Exercises))
 	}
 	if payload.Exercises[0].ID != target.ID {
@@ -182,7 +182,7 @@ func TestReasoningIndexCountsWithoutKeys(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
 		t.Fatal(err)
 	}
-	if payload.Total != 282 || len(payload.ByDomain) != 20 || len(payload.ByConcept) == 0 {
+	if payload.Total != 443 || len(payload.ByDomain) != 43 || len(payload.ByConcept) == 0 {
 		t.Fatalf("index payload = %d total, %d domains, %d concepts", payload.Total, len(payload.ByDomain), len(payload.ByConcept))
 	}
 }
