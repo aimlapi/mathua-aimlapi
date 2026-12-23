@@ -121,6 +121,7 @@ export default function ReasoningPage() {
   const [formalCheckResult, setFormalCheckResult] = useState<FormalCheckRes | null>(null)
   const [manualChallenge, setManualChallenge] = useState(false)
   const [draftSaved, setDraftSaved] = useState(false)
+  const [quickStartDismissed, setQuickStartDismissed] = useState(false)
   const [focusDetail, setFocusDetail] = useState(false)
 
   const headingRef = useRef<HTMLHeadingElement | null>(null)
@@ -137,6 +138,9 @@ export default function ReasoningPage() {
       }
       if (localStorage.getItem('mathua_reasoning_browser') === 'collapsed') {
         setBrowserCollapsed(true)
+      }
+      if (localStorage.getItem('mathua_formal_quickstart_dismissed') === '1') {
+        setQuickStartDismissed(true)
       }
     } catch {
       /* ignore */
@@ -359,6 +363,20 @@ export default function ReasoningPage() {
     [formalExercises, rollup],
   )
 
+  const formalAttemptCount = useMemo(
+    () => formalExercises.reduce((sum, e) => sum + (rollup[e.id]?.attempts ?? 0), 0),
+    [formalExercises, rollup],
+  )
+
+  function dismissQuickStart() {
+    setQuickStartDismissed(true)
+    try {
+      localStorage.setItem('mathua_formal_quickstart_dismissed', '1')
+    } catch {
+      /* ignore */
+    }
+  }
+
   const reviewCount = useMemo(
     () => Object.values(rollup).filter((row) => row.needs_review).length,
     [rollup],
@@ -569,6 +587,8 @@ export default function ReasoningPage() {
           exercise_id: res.exercise_id,
           verified: res.correct,
           unavailable: res.unavailable,
+          status_category: res.status_category,
+          environment_hint: res.environment_hint,
           feedback: res.feedback,
           socratic_hint: res.socratic_hint,
           diagnostics: res.diagnostics,
@@ -901,6 +921,8 @@ export default function ReasoningPage() {
                 manualChallenge={manualChallenge}
                 onToggleManualChallenge={() => setManualChallenge((on) => !on)}
                 draftSaved={draftSaved}
+                showFormalQuickStart={!quickStartDismissed && formalAttemptCount === 0}
+                onDismissFormalQuickStart={dismissQuickStart}
                 pairedExercise={pairedExercise}
                 onOpenPairedExercise={openPairedExercise}
               />

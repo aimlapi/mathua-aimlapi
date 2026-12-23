@@ -220,3 +220,47 @@ func TestValidateBodyWithDisallowedAndStats(t *testing.T) {
 		t.Fatalf("unexpected local stats: %+v", st)
 	}
 }
+
+func TestClassifyDiagnosticsFiveCategories(t *testing.T) {
+	// 1. Verified
+	cat, hint, _ := ClassifyDiagnostics(ProfileInitStd, "exact hpq hp", nil, nil, true)
+	if cat != CategoryVerified || hint != "" {
+		t.Fatalf("expected verified, got cat=%q hint=%q", cat, hint)
+	}
+
+	// 2. Missing Mathlib tactic (`by ring`) with cascading `unsolved goals`
+	body := "rcases hab with ⟨k, hk⟩\nrcases hbc with ⟨m, hm⟩\nrefine ⟨k * m, ?_⟩\ncalc\n  c = b * m := hm\n  _ = (a * k) * m := by rw [hk]\n  _ = a * (k * m) := by ring"
+	diags := []Diagnostic{
+		{Line: 7, Column: 25, Severity: "error", Message: "unknown tactic"},
+		{Line: 7, Column: 21, Severity: "error", Message: "unsolved goals\n⊢ a * k * m = a * (k * m)"},
+	}
+	goals := []Goal{{Target: "a * k * m = a * (k * m)"}}
+	cat, hint, enriched := ClassifyDiagnostics(ProfileInitStd, body, diags, goals, false)
+	if cat != CategoryMissingTactic {
+		t.Fatalf("expected missing_tactic, got %q", cat)
+	}
+	if !strings.Contains(hint, "Mathlib") || !strings.Contains(hint, "grind") {
+		t.Fatalf("expected actionable Init/Std replacement hint for ring, got %q", hint)
+	}
+	if len(enriched) != 2 || enriched[0].Category != CategoryMissingTactic || enriched[1].Category != CategoryUnsolvedGoal {
+		t.Fatalf("unexpected enriched diagnostics: %+v", enriched)
+	}
+
+	// 3. Syntax error
+	cat, _, enriched = ClassifyDiagnostics(ProfileInitStd, "exact (hp", []Diagnostic{{Line: 1, Column: 10, Severity: "error", Message: "unexpected end of input; expected ')'"}}, nil, false)
+	if cat != CategorySyntaxError || enriched[0].Category != CategorySyntaxError {
+		t.Fatalf("expected syntax_error, got cat=%q diag=%+v", cat, enriched)
+	}
+
+	// 4. Unsolved goal only
+	cat, _, enriched = ClassifyDiagnostics(ProfileInitStd, "apply hpq", []Diagnostic{{Line: 1, Column: 1, Severity: "error", Message: "unsolved goals\n⊢ P"}}, []Goal{{Target: "P"}}, false)
+	if cat != CategoryUnsolvedGoal || enriched[0].Category != CategoryUnsolvedGoal {
+		t.Fatalf("expected unsolved_goal, got cat=%q diag=%+v", cat, enriched)
+	}
+
+	// 5. Proof/type error
+	cat, _, enriched = ClassifyDiagnostics(ProfileInitStd, "exact hp", []Diagnostic{{Line: 1, Column: 7, Severity: "error", Message: "type mismatch\n  hp\nhas type\n  P\nbut is expected to have type\n  Q"}}, nil, false)
+	if cat != CategoryProofError || enriched[0].Category != CategoryProofError {
+		t.Fatalf("expected proof_error, got cat=%q diag=%+v", cat, enriched)
+	}
+}

@@ -1,8 +1,11 @@
 package reasoning
 
 import (
+	"context"
 	"strings"
 	"testing"
+
+	"github.com/chuma-beep/mathua/internal/leanverify"
 )
 
 func TestDiagnoseAndSocraticHintAcrossAllKinds(t *testing.T) {
@@ -106,5 +109,45 @@ func TestDiagnoseAndSocraticHintAcrossAllKinds(t *testing.T) {
 	}
 	if strings.Contains(diagP.SocraticFeedback, "These dependencies are reversed:") {
 		t.Fatalf("SocraticFeedback must not leak exact reversed dependency pairs: %q", diagP.SocraticFeedback)
+	}
+}
+
+type stubFormalVerifier struct {
+	res leanverify.Result
+}
+
+func (s stubFormalVerifier) Verify(_ context.Context, _ leanverify.Request) leanverify.Result {
+	return s.res
+}
+
+func TestDiagnoseFormalDistinguishesEnvironmentFromMathError(t *testing.T) {
+	ex, ok := Lookup("reason.formal.divides_trans")
+	if !ok {
+		t.Fatalf("expected reason.formal.divides_trans in catalogue")
+	}
+
+	body := "rcases hab with ⟨k, hk⟩\nrcases hbc with ⟨m, hm⟩\nrefine ⟨k * m, ?_⟩\ncalc\n  c = b * m := hm\n  _ = (a * k) * m := by rw [hk]\n  _ = a * (k * m) := by ring"
+	ver := stubFormalVerifier{res: leanverify.Result{
+		Verified: false,
+		Feedback: "Line 7: unknown tactic",
+		Diagnostics: []leanverify.Diagnostic{
+			{Line: 7, Column: 25, Severity: "error", Message: "unknown tactic"},
+			{Line: 7, Column: 21, Severity: "error", Message: "unsolved goals"},
+		},
+		Goals: []leanverify.Goal{{Target: "a * k * m = a * (k * m)"}},
+	}}
+
+	diag := DiagnoseFormal(context.Background(), ver, ex, Submission{
+		Kind:      KindFormalProof,
+		ProofBody: body,
+	})
+	if diag.ErrorClass != "missing_tactic_or_theorem" {
+		t.Fatalf("expected missing_tactic_or_theorem, got %+v", diag)
+	}
+	if !strings.Contains(diag.Summary, "Environment limitation") {
+		t.Fatalf("expected Socratic summary to distinguish environment limitation, got %q", diag.Summary)
+	}
+	if !strings.Contains(diag.SocraticHint, "grind") {
+		t.Fatalf("expected Init/Std replacement hint in SocraticHint, got %q", diag.SocraticHint)
 	}
 }

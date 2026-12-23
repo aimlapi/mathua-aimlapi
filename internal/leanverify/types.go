@@ -48,10 +48,12 @@ type RuntimeStats struct {
 // Diagnostic is one structured Lean 4 compiler message mapped back to 1-based
 // coordinates within the learner's proof body.
 type Diagnostic struct {
-	Line     int    `json:"line"`
-	Column   int    `json:"column"`
-	Severity string `json:"severity"`
-	Message  string `json:"message"`
+	Line       int    `json:"line"`
+	Column     int    `json:"column"`
+	Severity   string `json:"severity"`
+	Category   string `json:"category,omitempty"`
+	Message    string `json:"message"`
+	Suggestion string `json:"suggestion,omitempty"`
 }
 
 // Goal represents one unsolved tactic goal parsed from Lean 4 output for the
@@ -65,13 +67,15 @@ type Goal struct {
 // When Unavailable is true, ADR-006 applies: callers must never penalize the
 // learner or write a failed attempt.
 type Result struct {
-	Verified    bool         `json:"verified"`
-	Unavailable bool         `json:"unavailable,omitempty"`
-	Feedback    string       `json:"feedback"`
-	Diagnostics []Diagnostic `json:"diagnostics,omitempty"`
-	Goals       []Goal       `json:"goals,omitempty"`
-	Axioms      []string     `json:"axioms,omitempty"`
-	ElapsedMs   int64        `json:"elapsed_ms,omitempty"`
+	Verified        bool         `json:"verified"`
+	Unavailable     bool         `json:"unavailable,omitempty"`
+	StatusCategory  string       `json:"status_category,omitempty"`
+	EnvironmentHint string       `json:"environment_hint,omitempty"`
+	Feedback        string       `json:"feedback"`
+	Diagnostics     []Diagnostic `json:"diagnostics,omitempty"`
+	Goals           []Goal       `json:"goals,omitempty"`
+	Axioms          []string     `json:"axioms,omitempty"`
+	ElapsedMs       int64        `json:"elapsed_ms,omitempty"`
 }
 
 // Verifier verifies a single Lean 4 formal-proof submission.

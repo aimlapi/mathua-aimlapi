@@ -150,4 +150,42 @@ describe('FormalProofInput workbench', () => {
     expect(document.activeElement).toBe(editor)
     expect(editor.selectionStart).toBe(1)
   })
+
+  it('surfaces environment unavailable-tactic notes distinctly from math errors and supports quick-start dismiss', () => {
+    const onDismiss = vi.fn()
+    render(
+      <FormalProofInput
+        formal={sampleFormal}
+        value="by ring"
+        onChange={() => {}}
+        showQuickStart={true}
+        onDismissQuickStart={onDismiss}
+        checkResult={{
+          exercise_id: 'reason.formal.divides_trans',
+          verified: false,
+          status_category: 'missing_tactic',
+          environment_hint: '`ring` belongs to Mathlib and is not loaded in this Init/Std drill. Try `grind`.',
+          feedback: '`ring` belongs to Mathlib and is not loaded in this Init/Std drill. Try `grind`.',
+          diagnostics: [
+            {
+              line: 1,
+              column: 4,
+              severity: 'error',
+              category: 'missing_tactic',
+              message: 'unknown tactic',
+              suggestion: 'Try `grind` or `Int.mul_assoc`.',
+            },
+          ],
+        }}
+      />,
+    )
+
+    expect(screen.getByText('Environment · Unavailable tactic')).toBeTruthy()
+    expect(screen.getByText('Environment note (not a math error)')).toBeTruthy()
+    expect(screen.getByText('Unavailable tactic')).toBeTruthy()
+    expect(screen.getByText('Try `grind` or `Int.mul_assoc`.')).toBeTruthy()
+
+    fireEvent.click(screen.getByRole('button', { name: 'Dismiss Lean 4 quick start' }))
+    expect(onDismiss).toHaveBeenCalledTimes(1)
+  })
 })

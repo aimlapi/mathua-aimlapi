@@ -68,7 +68,7 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	if strings.TrimSpace(sub.ProofBody) == "" {
 		return Result{
 			Feedback:     "Write at least one Lean 4 tactic before submitting.",
-			SocraticHint: formalSocraticHint(e, leanverify.Result{}),
+			SocraticHint: formalSocraticHint(e, leanverify.Result{}, "", ""),
 		}
 	}
 	if verifier == nil {
@@ -97,6 +97,7 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	if vres.Verified {
 		return withExplanation(e, Result{
 			Correct:        true,
+			StatusCategory: leanverify.CategoryVerified,
 			Score:          100,
 			Feedback:       vres.Feedback,
 			ReferenceProof: e.Formal.ReferenceProof,
@@ -105,19 +106,33 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 			ElapsedMs:      vres.ElapsedMs,
 		})
 	}
+	statusCat := vres.StatusCategory
+	envHint := vres.EnvironmentHint
+	diags := vres.Diagnostics
+	if statusCat == "" {
+		statusCat, envHint, diags = leanverify.ClassifyDiagnostics(e.Formal.Profile, sub.ProofBody, vres.Diagnostics, vres.Goals, false)
+	}
 	return Result{
-		Correct:      false,
-		Score:        0,
-		Feedback:     vres.Feedback,
-		SocraticHint: formalSocraticHint(e, vres),
-		Diagnostics:  vres.Diagnostics,
-		Goals:        vres.Goals,
-		Axioms:       vres.Axioms,
-		ElapsedMs:    vres.ElapsedMs,
+		Correct:         false,
+		StatusCategory:  statusCat,
+		EnvironmentHint: envHint,
+		Score:           0,
+		Feedback:        vres.Feedback,
+		SocraticHint:    formalSocraticHint(e, vres, statusCat, envHint),
+		Diagnostics:     diags,
+		Goals:           vres.Goals,
+		Axioms:          vres.Axioms,
+		ElapsedMs:       vres.ElapsedMs,
 	}
 }
 
-func formalSocraticHint(e *Exercise, res leanverify.Result) string {
+func formalSocraticHint(e *Exercise, res leanverify.Result, statusCat, envHint string) string {
+	if statusCat == leanverify.CategoryMissingTactic && envHint != "" {
+		return envHint
+	}
+	if statusCat == leanverify.CategorySyntaxError {
+		return "This is a Lean syntax error rather than a mathematical error. Check delimiters, indentation and tactic structure on the flagged line."
+	}
 	if e.Formal != nil && len(e.Formal.TacticHints) > 0 {
 		if len(res.Goals) > 0 {
 			return fmt.Sprintf("Inspect the remaining goal (%s). %s", res.Goals[0].Target, e.Formal.TacticHints[0])
@@ -459,7 +474,7 @@ func Diagnose(e *Exercise, sub Submission) Diagnosis {
 		if strings.TrimSpace(translated.ProofBody) == "" {
 			d.ErrorClass = "empty_proof"
 			d.Summary = "Learner has not written a Lean 4 proof body yet."
-			d.SocraticHint = formalSocraticHint(e, leanverify.Result{})
+			d.SocraticHint = formalSocraticHint(e, leanverify.Result{}, "", "")
 			d.SocraticFeedback = "Write one or more Lean 4 tactics inside the proof body, then check the goal state."
 			return d
 		}
@@ -467,7 +482,7 @@ func Diagnose(e *Exercise, sub Submission) Diagnosis {
 		d.Summary = "Learner submitted a Lean 4 proof body that did not yet verify cleanly."
 		d.SocraticFeedback = res.Feedback
 		if d.SocraticHint == "" {
-			d.SocraticHint = formalSocraticHint(e, leanverify.Result{Goals: res.Goals})
+			d.SocraticHint = formalSocraticHint(e, leanverify.Result{Goals: res.Goals}, res.StatusCategory, res.EnvironmentHint)
 		}
 	}
 
@@ -486,7 +501,7 @@ func DiagnoseFormal(ctx context.Context, verifier leanverify.Verifier, e *Exerci
 		return Diagnosis{
 			ErrorClass:       "empty_proof",
 			Summary:          "Learner has not written a Lean 4 tactic body yet.",
-			SocraticHint:     formalSocraticHint(e, leanverify.Result{}),
+			SocraticHint:     formalSocraticHint(e, leanverify.Result{}, "", ""),
 			SocraticFeedback: "Write one or more Lean 4 tactics inside the proof body, then check the goal state.",
 		}
 	}
@@ -495,7 +510,7 @@ func DiagnoseFormal(ctx context.Context, verifier leanverify.Verifier, e *Exerci
 		return Diagnosis{
 			ErrorClass:       "verifier_unavailable",
 			Summary:          "Lean 4 verifier is temporarily unavailable; guide the learner conceptually from the theorem statement without revealing the exact proof.",
-			SocraticHint:     formalSocraticHint(e, leanverify.Result{}),
+			SocraticHint:     formalSocraticHint(e, leanverify.Result{}, "", ""),
 			SocraticFeedback: res.Feedback,
 		}
 	}
@@ -510,16 +525,36 @@ func DiagnoseFormal(ctx context.Context, verifier leanverify.Verifier, e *Exerci
 	}
 	errClass := classifyFormalFailure(res)
 	var sum strings.Builder
-	if len(res.Goals) > 0 {
-		fmt.Fprintf(&sum, "Learner proof has %d remaining goal(s); first goal target is %q.", len(res.Goals), res.Goals[0].Target)
-	} else if len(res.Diagnostics) > 0 {
-		first := strings.SplitN(res.Diagnostics[0].Message, "\n", 2)[0]
-		if len(first) > 140 {
-			first = first[:137] + "..."
+	switch res.StatusCategory {
+	case leanverify.CategoryMissingTactic:
+		sum.WriteString("Environment limitation (not necessarily a mathematical error): learner used a tactic or theorem unavailable in Init/Std.")
+		if res.EnvironmentHint != "" {
+			sum.WriteString(" Guidance: " + res.EnvironmentHint)
 		}
-		fmt.Fprintf(&sum, "Lean 4 reported an error on line %d: %s", res.Diagnostics[0].Line, first)
-	} else {
-		sum.WriteString("Learner submitted a Lean 4 proof body that did not verify yet.")
+		if len(res.Goals) > 0 {
+			fmt.Fprintf(&sum, " Remaining goal target is %q.", res.Goals[0].Target)
+		}
+	case leanverify.CategorySyntaxError:
+		sum.WriteString("Lean syntax error (not a mathematical mistake).")
+		if len(res.Diagnostics) > 0 {
+			first := strings.SplitN(res.Diagnostics[0].Message, "\n", 2)[0]
+			if len(first) > 140 {
+				first = first[:137] + "..."
+			}
+			fmt.Fprintf(&sum, " Line %d: %s", res.Diagnostics[0].Line, first)
+		}
+	default:
+		if len(res.Goals) > 0 {
+			fmt.Fprintf(&sum, "Learner proof has %d remaining goal(s); first goal target is %q.", len(res.Goals), res.Goals[0].Target)
+		} else if len(res.Diagnostics) > 0 {
+			first := strings.SplitN(res.Diagnostics[0].Message, "\n", 2)[0]
+			if len(first) > 140 {
+				first = first[:137] + "..."
+			}
+			fmt.Fprintf(&sum, "Lean 4 reported an error on line %d: %s", res.Diagnostics[0].Line, first)
+		} else {
+			sum.WriteString("Learner submitted a Lean 4 proof body that did not verify yet.")
+		}
 	}
 	return Diagnosis{
 		ErrorClass:       errClass,
@@ -530,6 +565,14 @@ func DiagnoseFormal(ctx context.Context, verifier leanverify.Verifier, e *Exerci
 }
 
 func classifyFormalFailure(res Result) string {
+	switch res.StatusCategory {
+	case leanverify.CategoryMissingTactic:
+		return "missing_tactic_or_theorem"
+	case leanverify.CategorySyntaxError:
+		return "syntax_error"
+	case leanverify.CategoryUnsolvedGoal:
+		return "unsolved_goals"
+	}
 	if len(res.Goals) > 0 {
 		return "unsolved_goals"
 	}
@@ -543,7 +586,7 @@ func classifyFormalFailure(res Result) string {
 	case strings.Contains(msg, "type mismatch"):
 		return "type_mismatch"
 	case strings.Contains(msg, "unknown identifier") || strings.Contains(msg, "unknown tactic"):
-		return "unknown_identifier"
+		return "missing_tactic_or_theorem"
 	case strings.Contains(msg, "unexpected token") || strings.Contains(msg, "expected"):
 		return "syntax_error"
 	default:

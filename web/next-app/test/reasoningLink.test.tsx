@@ -34,10 +34,24 @@ describe('ReasoningLink', () => {
   })
 
   it('renders nothing for a concept without drills', async () => {
-    getReasoningIndex.mockResolvedValue({ by_concept: {} })
+    getReasoningIndex.mockResolvedValue({ by_concept: {}, formal_by_concept: {} })
     const { container } = render(<ReasoningLink conceptId="calc.deriv.ftc" />)
     await Promise.resolve()
     await Promise.resolve()
     expect(container).toBeEmptyDOMElement()
+  })
+
+  it('surfaces a direct Prove in Lean 4 link when a concept has a formal drill', async () => {
+    getReasoningIndex.mockResolvedValue({
+      by_concept: { 'discrete.logic.inference': 4 },
+      formal_by_concept: { 'discrete.logic.inference': 'reason.formal.modus_ponens' },
+    })
+    // Module caches the first successful fetch per page; verify on fresh module import.
+    vi.resetModules()
+    const { default: FreshReasoningLink } = await import('../components/ReasoningLink')
+    render(<FreshReasoningLink conceptId="discrete.logic.inference" />)
+    expect(await screen.findByText('Practice reasoning (4)')).toBeTruthy()
+    const formalLink = await screen.findByRole('link', { name: 'Prove in Lean 4 →' })
+    expect(formalLink.getAttribute('href')).toBe('/reasoning?exercise=reason.formal.modus_ponens')
   })
 })

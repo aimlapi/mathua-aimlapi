@@ -45,6 +45,8 @@ interface ExerciseStageProps {
   manualChallenge?: boolean
   onToggleManualChallenge?: () => void
   draftSaved?: boolean
+  showFormalQuickStart?: boolean
+  onDismissFormalQuickStart?: () => void
   pairedExercise?: ReasoningExercise | null
   onOpenPairedExercise?: (id: string) => void
 }
@@ -79,6 +81,8 @@ export default function ExerciseStage({
   manualChallenge,
   onToggleManualChallenge,
   draftSaved,
+  showFormalQuickStart,
+  onDismissFormalQuickStart,
   pairedExercise,
   onOpenPairedExercise,
 }: ExerciseStageProps) {
@@ -213,10 +217,16 @@ export default function ExerciseStage({
               {REASONING_KIND_HINT[exercise.kind]}
             </p>
             {pairedExercise && onOpenPairedExercise && (
-              <div className="flex flex-wrap items-center justify-between gap-2 border-t border-mathua-border pt-2.5">
-                <span className="font-mono text-[11px] text-mathua-secondary">
+              <div
+                className={`flex flex-wrap items-center justify-between gap-2 border px-3 py-2 ${
+                  pairedExercise.kind === 'formal_proof'
+                    ? 'border-mathua-blue bg-mathua-blue-faint'
+                    : 'border-mathua-border bg-mathua-bg'
+                }`}
+              >
+                <span className="font-mono text-[11px] text-mathua-primary">
                   {pairedExercise.kind === 'formal_proof'
-                    ? 'Paired Lean 4 drill available for this theorem.'
+                    ? 'Machine-verified Lean 4 drill available for this theorem.'
                     : 'Paired proof-order drill available for this theorem.'}
                 </span>
                 <button
@@ -246,6 +256,8 @@ export default function ExerciseStage({
               manualChallenge={manualChallenge}
               onToggleManualChallenge={onToggleManualChallenge}
               draftSaved={draftSaved}
+              showFormalQuickStart={showFormalQuickStart}
+              onDismissFormalQuickStart={onDismissFormalQuickStart}
             />
           </div>
 
@@ -285,13 +297,24 @@ export default function ExerciseStage({
                     : `${result.correct ? 'Correct' : 'Not quite yet'} · ${result.score} / 100`}
                 </span>
                 {result.correct && (
-                  <button
-                    type="button"
-                    onClick={onNext}
-                    className="font-mono text-xs text-mathua-blue hover:underline"
-                  >
-                    Continue to next →
-                  </button>
+                  <div className="flex flex-wrap items-center gap-3">
+                    {pairedExercise?.kind === 'formal_proof' && onOpenPairedExercise && (
+                      <button
+                        type="button"
+                        onClick={() => onOpenPairedExercise(pairedExercise.id)}
+                        className="border border-mathua-blue bg-mathua-blue-faint px-2.5 py-1 font-mono text-[11px] text-mathua-blue hover:bg-mathua-bg"
+                      >
+                        Now prove it in Lean 4 →
+                      </button>
+                    )}
+                    <button
+                      type="button"
+                      onClick={onNext}
+                      className="font-mono text-xs text-mathua-blue hover:underline"
+                    >
+                      Continue to next →
+                    </button>
+                  </div>
                 )}
               </div>
 

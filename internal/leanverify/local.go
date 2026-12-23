@@ -277,16 +277,20 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 	source, bodyStartLine, err := AssembleSource(req)
 	if err != nil {
 		v.rejectedTotal.Add(1)
+		diags := []Diagnostic{{
+			Line:     1,
+			Column:   1,
+			Severity: "error",
+			Message:  err.Error(),
+		}}
+		statusCat, envHint, enriched := ClassifyDiagnostics(req.Profile, req.Body, diags, nil, false)
 		return Result{
-			Verified: false,
-			Feedback: err.Error(),
-			Diagnostics: []Diagnostic{{
-				Line:     1,
-				Column:   1,
-				Severity: "error",
-				Message:  err.Error(),
-			}},
-			ElapsedMs: time.Since(start).Milliseconds(),
+			Verified:        false,
+			StatusCategory:  statusCat,
+			EnvironmentHint: envHint,
+			Feedback:        err.Error(),
+			Diagnostics:     enriched,
+			ElapsedMs:       time.Since(start).Milliseconds(),
 		}
 	}
 
@@ -374,23 +378,26 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 		if len(disallowed) > 0 {
 			v.rejectedTotal.Add(1)
 			msg := fmt.Sprintf("Proof uses disallowed axiom(s): %s.", strings.Join(disallowed, ", "))
+			allDiags := append(diags, Diagnostic{Line: 1, Column: 1, Severity: "error", Category: CategoryProofError, Message: msg})
 			return Result{
-				Verified:    false,
-				Feedback:    msg,
-				Diagnostics: append(diags, Diagnostic{Line: 1, Column: 1, Severity: "error", Message: msg}),
-				Goals:       goals,
-				Axioms:      axioms,
-				ElapsedMs:   elapsed,
+				Verified:       false,
+				StatusCategory: CategoryProofError,
+				Feedback:       msg,
+				Diagnostics:    allDiags,
+				Goals:          goals,
+				Axioms:         axioms,
+				ElapsedMs:      elapsed,
 			}
 		}
 		if sawAxiomLine {
 			v.verifiedTotal.Add(1)
 			return Result{
-				Verified:    true,
-				Feedback:    "Lean 4 kernel verified the proof using standard axioms only.",
-				Diagnostics: diags,
-				Axioms:      axioms,
-				ElapsedMs:   elapsed,
+				Verified:       true,
+				StatusCategory: CategoryVerified,
+				Feedback:       "Lean 4 kernel verified the proof using standard axioms only.",
+				Diagnostics:    diags,
+				Axioms:         axioms,
+				ElapsedMs:      elapsed,
 			}
 		}
 	}
@@ -410,23 +417,28 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 	}
 
 	v.rejectedTotal.Add(1)
+	statusCat, envHint, enriched := ClassifyDiagnostics(req.Profile, req.Body, diags, goals, false)
 	fb := "The proof does not verify yet. Review the Lean 4 diagnostics and remaining goals."
-	if len(diags) > 0 {
-		first := strings.SplitN(diags[0].Message, "\n", 2)[0]
+	if envHint != "" {
+		fb = envHint
+	} else if len(enriched) > 0 {
+		first := strings.SplitN(enriched[0].Message, "\n", 2)[0]
 		if len(first) > 160 {
 			first = first[:157] + "..."
 		}
-		fb = fmt.Sprintf("Line %d: %s", diags[0].Line, first)
+		fb = fmt.Sprintf("Line %d: %s", enriched[0].Line, first)
 	} else if !sawAxiomLine && exitCode == 0 {
 		fb = "Lean did not confirm the expected theorem declaration and axiom audit."
 	}
 	return Result{
-		Verified:    false,
-		Feedback:    fb,
-		Diagnostics: diags,
-		Goals:       goals,
-		Axioms:      axioms,
-		ElapsedMs:   elapsed,
+		Verified:        false,
+		StatusCategory:  statusCat,
+		EnvironmentHint: envHint,
+		Feedback:        fb,
+		Diagnostics:     enriched,
+		Goals:           goals,
+		Axioms:          axioms,
+		ElapsedMs:       elapsed,
 	}
 }
 

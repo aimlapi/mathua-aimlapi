@@ -1,8 +1,38 @@
 'use client'
 
 import { useMemo, useRef, useState } from 'react'
-import { Check, Lightbulb, Play } from '../icons'
+import { Check, Close, Lightbulb, Play } from '../icons'
 import type { FormalCheckRes, ReasoningFormalSpec } from '../../lib/api'
+
+const STATUS_CATEGORY_META: Record<string, { label: string; tone: string }> = {
+  verified: {
+    label: 'Verified',
+    tone: 'border-mathua-green text-mathua-green bg-mathua-bg',
+  },
+  unsolved_goal: {
+    label: 'Incomplete · Unsolved goal',
+    tone: 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint',
+  },
+  missing_tactic: {
+    label: 'Environment · Unavailable tactic',
+    tone: 'border-mathua-blue text-mathua-blue bg-mathua-blue-faint',
+  },
+  syntax_error: {
+    label: 'Syntax error',
+    tone: 'border-mathua-red text-mathua-red bg-mathua-bg',
+  },
+  proof_error: {
+    label: 'Proof error',
+    tone: 'border-mathua-red text-mathua-red bg-mathua-bg',
+  },
+}
+
+const DIAG_CATEGORY_LABEL: Record<string, string> = {
+  unsolved_goal: 'Unsolved goal',
+  missing_tactic: 'Unavailable tactic',
+  syntax_error: 'Syntax',
+  proof_error: 'Proof error',
+}
 
 const TACTIC_HELP: Record<string, { snippet: string; note: string }> = {
   exact: { snippet: 'exact ', note: 'Close the goal with a proof term of the exact target type.' },
@@ -89,6 +119,8 @@ interface FormalProofInputProps {
   manualChallenge?: boolean
   onToggleManualChallenge?: () => void
   draftSaved?: boolean
+  showQuickStart?: boolean
+  onDismissQuickStart?: () => void
 }
 
 export default function FormalProofInput({
@@ -102,6 +134,8 @@ export default function FormalProofInput({
   manualChallenge = false,
   onToggleManualChallenge,
   draftSaved = false,
+  showQuickStart = false,
+  onDismissQuickStart,
 }: FormalProofInputProps) {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null)
   const [hintOpen, setHintOpen] = useState(false)
@@ -178,9 +212,31 @@ export default function FormalProofInput({
   const tactics = formal.allowed_tactics ?? []
   const hints = formal.tactic_hints ?? []
   const manualDisallowed = formal.manual_disallowed ?? []
+  const statusMeta = checkResult?.status_category
+    ? STATUS_CATEGORY_META[checkResult.status_category]
+    : undefined
 
   return (
     <div className="space-y-3">
+      {/* First-visit dismissible Lean 4 quick-start strip */}
+      {showQuickStart && (
+        <div className="flex items-start justify-between gap-3 border border-mathua-blue bg-mathua-blue-faint px-3.5 py-2.5">
+          <p className="font-mono text-[11px] leading-relaxed text-mathua-primary">
+            Quick start: press <span className="text-mathua-blue">Ctrl+Enter</span> anytime to inspect live Lean 4 goals, type shortcuts like <span className="text-mathua-blue">\to</span> or <span className="text-mathua-blue">\&lt;</span> + Space for symbols, and note this track runs Lean 4 Init/Std (use <span className="text-mathua-blue">grind</span> or <span className="text-mathua-blue">omega</span> instead of Mathlib tactics like <span className="text-mathua-blue">ring</span>).
+          </p>
+          {onDismissQuickStart && (
+            <button
+              type="button"
+              onClick={onDismissQuickStart}
+              aria-label="Dismiss Lean 4 quick start"
+              className="flex h-6 w-6 shrink-0 items-center justify-center border border-mathua-border bg-mathua-surface text-mathua-muted hover:border-mathua-blue hover:text-mathua-blue"
+            >
+              <Close size={12} isAnimated={false} />
+            </button>
+          )}
+        </div>
+      )}
+
       {/* Immutable server-owned Lean 4 header */}
       <div className="border border-mathua-border bg-mathua-surface">
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-mathua-border bg-mathua-bg px-3 py-1.5 font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
@@ -391,24 +447,33 @@ export default function FormalProofInput({
           }`}
         >
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span
-              className={`inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider ${
-                checkResult.unavailable
-                  ? 'text-mathua-secondary'
-                  : checkResult.verified
-                    ? 'text-mathua-green'
-                    : 'text-mathua-primary'
-              }`}
-            >
-              {checkResult.verified && <Check size={12} isAnimated={false} />}
-              <span>
-                {checkResult.unavailable
-                  ? 'Lean 4 verifier temporarily unavailable'
-                  : checkResult.verified
-                    ? 'Lean 4 Infoview · Goals accomplished'
-                    : 'Lean 4 Infoview · Remaining goals and diagnostics'}
+            <div className="flex flex-wrap items-center gap-2">
+              <span
+                className={`inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider ${
+                  checkResult.unavailable
+                    ? 'text-mathua-secondary'
+                    : checkResult.verified
+                      ? 'text-mathua-green'
+                      : 'text-mathua-primary'
+                }`}
+              >
+                {checkResult.verified && <Check size={12} isAnimated={false} />}
+                <span>
+                  {checkResult.unavailable
+                    ? 'Lean 4 verifier temporarily unavailable'
+                    : checkResult.verified
+                      ? 'Lean 4 Infoview · Goals accomplished'
+                      : 'Lean 4 Infoview · Remaining goals and diagnostics'}
+                </span>
               </span>
-            </span>
+              {!checkResult.unavailable && statusMeta && (
+                <span
+                  className={`border px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wider ${statusMeta.tone}`}
+                >
+                  {statusMeta.label}
+                </span>
+              )}
+            </div>
             {typeof checkResult.elapsed_ms === 'number' && checkResult.elapsed_ms > 0 && (
               <span className="font-mono text-[10px] text-mathua-muted">
                 {checkResult.elapsed_ms} ms
@@ -435,6 +500,18 @@ export default function FormalProofInput({
             </div>
           ) : (
             <div className="space-y-3">
+              {/* Explicit environment note when a Mathlib tactic or unavailable theorem was used */}
+              {checkResult.environment_hint && (
+                <div className="border border-mathua-blue bg-mathua-blue-faint p-3 space-y-1">
+                  <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-blue">
+                    Environment note (not a math error)
+                  </p>
+                  <p className="font-mono text-xs leading-relaxed text-mathua-primary">
+                    {checkResult.environment_hint}
+                  </p>
+                </div>
+              )}
+
               {/* Structured branching tactic goal cards */}
               {checkResult.goals && checkResult.goals.length > 0 && (
                 <div className="space-y-2">
@@ -479,15 +556,19 @@ export default function FormalProofInput({
                       className="border border-mathua-border bg-mathua-bg p-2.5 font-mono text-xs space-y-1"
                     >
                       <div className="flex items-center justify-between gap-2 text-[10px] uppercase tracking-wider">
-                        <span
-                          className={
-                            diag.severity === 'error'
-                              ? 'text-mathua-red'
-                              : 'text-mathua-secondary'
-                          }
-                        >
-                          {diag.severity}
-                        </span>
+                        <div className="flex items-center gap-2">
+                          <span
+                            className={
+                              diag.category === 'missing_tactic' || diag.category === 'unsolved_goal'
+                                ? 'text-mathua-blue'
+                                : diag.severity === 'error'
+                                  ? 'text-mathua-red'
+                                  : 'text-mathua-secondary'
+                            }
+                          >
+                            {(diag.category && DIAG_CATEGORY_LABEL[diag.category]) || diag.severity}
+                          </span>
+                        </div>
                         <button
                           type="button"
                           onClick={() => jumpToLineCol(diag.line, diag.column)}
@@ -499,6 +580,11 @@ export default function FormalProofInput({
                       <pre className="whitespace-pre-wrap break-words text-xs text-mathua-primary">
                         {diag.message}
                       </pre>
+                      {diag.suggestion && (
+                        <p className="border-t border-mathua-border pt-1.5 font-mono text-[11px] leading-relaxed text-mathua-secondary">
+                          {diag.suggestion}
+                        </p>
+                      )}
                     </div>
                   ))}
                 </div>

@@ -135,13 +135,27 @@ func (s *Server) handleReasoningIndex(w http.ResponseWriter, r *http.Request) {
 			return
 		}
 		byConcept := map[string]int{}
+		formalByConcept := map[string]string{}
+		formalOrder := map[string]int{}
 		for i := range all {
-			byConcept[all[i].ConceptID]++
+			ex := &all[i]
+			byConcept[ex.ConceptID]++
+			if ex.Kind == reasoning.KindFormalProof {
+				ord := 999
+				if ex.Formal != nil && ex.Formal.TrackOrder > 0 {
+					ord = ex.Formal.TrackOrder
+				}
+				if prevOrd, exists := formalOrder[ex.ConceptID]; !exists || ord < prevOrd || (ord == prevOrd && ex.ID < formalByConcept[ex.ConceptID]) {
+					formalOrder[ex.ConceptID] = ord
+					formalByConcept[ex.ConceptID] = ex.ID
+				}
+			}
 		}
 		if built, berr := buildPreencodedJSON(map[string]any{
-			"total":      len(all),
-			"by_domain":  reasoning.DomainCounts(all),
-			"by_concept": byConcept,
+			"total":             len(all),
+			"by_domain":         reasoning.DomainCounts(all),
+			"by_concept":        byConcept,
+			"formal_by_concept": formalByConcept,
 		}); berr == nil {
 			s.reasoningIndexCache = built
 		}
@@ -517,15 +531,17 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 		ManualChallenge: req.ManualChallenge,
 	})
 	writeJSON(w, map[string]any{
-		"exercise_id":   exercise.ID,
-		"verified":      verdict.Correct,
-		"unavailable":   verdict.Unavailable,
-		"feedback":      verdict.Feedback,
-		"socratic_hint": verdict.SocraticHint,
-		"diagnostics":   verdict.Diagnostics,
-		"goals":         verdict.Goals,
-		"axioms":        verdict.Axioms,
-		"elapsed_ms":    verdict.ElapsedMs,
+		"exercise_id":      exercise.ID,
+		"verified":         verdict.Correct,
+		"unavailable":      verdict.Unavailable,
+		"status_category":  verdict.StatusCategory,
+		"environment_hint": verdict.EnvironmentHint,
+		"feedback":         verdict.Feedback,
+		"socratic_hint":    verdict.SocraticHint,
+		"diagnostics":      verdict.Diagnostics,
+		"goals":            verdict.Goals,
+		"axioms":           verdict.Axioms,
+		"elapsed_ms":       verdict.ElapsedMs,
 	})
 }
 
@@ -548,6 +564,12 @@ func writeReasoningAttempt(w http.ResponseWriter, attempt storage.ReasoningAttem
 		payload["reference_proof"] = referenceProof
 	}
 	if verdict != nil {
+		if verdict.StatusCategory != "" {
+			payload["status_category"] = verdict.StatusCategory
+		}
+		if verdict.EnvironmentHint != "" {
+			payload["environment_hint"] = verdict.EnvironmentHint
+		}
 		if len(verdict.Diagnostics) > 0 {
 			payload["diagnostics"] = verdict.Diagnostics
 		}

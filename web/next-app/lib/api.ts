@@ -1927,11 +1927,20 @@ export interface ProofStep {
 	statement: string
 }
 
+export type LeanStatusCategory =
+	| 'verified'
+	| 'unsolved_goal'
+	| 'missing_tactic'
+	| 'syntax_error'
+	| 'proof_error'
+
 export interface LeanDiagnostic {
 	line: number
 	column: number
 	severity: 'error' | 'warning' | 'info' | string
+	category?: LeanStatusCategory | string
 	message: string
+	suggestion?: string
 }
 
 export interface LeanGoal {
@@ -1956,6 +1965,8 @@ export interface FormalCheckRes {
 	exercise_id: string
 	verified: boolean
 	unavailable?: boolean
+	status_category?: LeanStatusCategory | string
+	environment_hint?: string
 	feedback: string
 	socratic_hint?: string
 	diagnostics?: LeanDiagnostic[]
@@ -2075,6 +2086,8 @@ export interface ReasoningAttemptRes {
 	concept_id: string
 	correct: boolean
 	unavailable?: boolean
+	status_category?: LeanStatusCategory | string
+	environment_hint?: string
 	score: number
 	feedback: string
 	socratic_hint?: string
@@ -2121,6 +2134,7 @@ export interface ReasoningIndexRes {
 	total: number
 	by_domain: Record<string, number>
 	by_concept: Record<string, number>
+	formal_by_concept?: Record<string, string>
 }
 
 export interface ReasoningExerciseQuery {
@@ -2157,6 +2171,7 @@ export async function getReasoningIndex(): Promise<ReasoningIndexRes> {
 		total: data.total ?? 0,
 		by_domain: data.by_domain ?? {},
 		by_concept: data.by_concept ?? {},
+		formal_by_concept: data.formal_by_concept ?? {},
 	}
 }
 

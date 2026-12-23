@@ -197,17 +197,19 @@ type Submission struct {
 // server decides the learner has earned it: on a correct answer, or after a
 // second miss. Grade itself attaches it on a correct answer.
 type Result struct {
-	Correct        bool                    `json:"correct"`
-	Unavailable    bool                    `json:"unavailable,omitempty"`
-	Score          int                     `json:"score"`
-	Feedback       string                  `json:"feedback"`
-	SocraticHint   string                  `json:"socratic_hint,omitempty"`
-	Explanation    string                  `json:"explanation,omitempty"`
-	ReferenceProof string                  `json:"reference_proof,omitempty"`
-	Diagnostics    []leanverify.Diagnostic `json:"diagnostics,omitempty"`
-	Goals          []leanverify.Goal       `json:"goals,omitempty"`
-	Axioms         []string                `json:"axioms,omitempty"`
-	ElapsedMs      int64                   `json:"elapsed_ms,omitempty"`
+	Correct         bool                    `json:"correct"`
+	Unavailable     bool                    `json:"unavailable,omitempty"`
+	StatusCategory  string                  `json:"status_category,omitempty"`
+	EnvironmentHint string                  `json:"environment_hint,omitempty"`
+	Score           int                     `json:"score"`
+	Feedback        string                  `json:"feedback"`
+	SocraticHint    string                  `json:"socratic_hint,omitempty"`
+	Explanation     string                  `json:"explanation,omitempty"`
+	ReferenceProof  string                  `json:"reference_proof,omitempty"`
+	Diagnostics     []leanverify.Diagnostic `json:"diagnostics,omitempty"`
+	Goals           []leanverify.Goal       `json:"goals,omitempty"`
+	Axioms          []string                `json:"axioms,omitempty"`
+	ElapsedMs       int64                   `json:"elapsed_ms,omitempty"`
 }
 
 // Diagnosis is the structured server-side error analysis for one reasoning

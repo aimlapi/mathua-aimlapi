@@ -78,6 +78,8 @@ export default function ProofInput({
   manualChallenge = false,
   onToggleManualChallenge,
   draftSaved = false,
+  showFormalQuickStart = false,
+  onDismissFormalQuickStart,
 }: {
   proof: ProofItem
   order: string[]
@@ -91,6 +93,8 @@ export default function ProofInput({
   manualChallenge?: boolean
   onToggleManualChallenge?: () => void
   draftSaved?: boolean
+  showFormalQuickStart?: boolean
+  onDismissFormalQuickStart?: () => void
 }) {
   if (proof.kind === 'formal_proof' && proof.formal) {
     return (
@@ -105,6 +109,8 @@ export default function ProofInput({
         manualChallenge={manualChallenge}
         onToggleManualChallenge={onToggleManualChallenge}
         draftSaved={draftSaved}
+        showQuickStart={showFormalQuickStart}
+        onDismissQuickStart={onDismissFormalQuickStart}
       />
     )
   }
