@@ -301,7 +301,7 @@ func (g *supremumGen) Generate(ctx generator.GeneratorContext) generator.Problem
 		return generator.Problem{
 			Question:    fmt.Sprintf("Find the supremum of \\(\\{%dx/(x+%d):x>0\\}\\).", b, b),
 			Answer:      strconv.Itoa(b),
-			Explanation: fmt.Sprintf("The gap from %d is \\(\\frac{%d}{x+%d}>0\\), so %d is an upper bound. For every \\(\\varepsilon>0\\), choose \\(x>%d/\\varepsilon\\). The gap is then less than epsilon. Equivalently, taking x=n gives a sequence in the set converging to %d. Hence %d is the unattained supremum.", b, b*b, b, b, b*b, b, b),
+			Explanation: fmt.Sprintf("The gap from %d is \\(\\frac{%d}{x+%d}>0\\), so %d is an upper bound. For every \\(\\varepsilon>0\\), choose \\(x>%d/\\varepsilon\\). The gap is then less than epsilon. Taking x=n gives a sequence in the set converging to %d. In general, an upper bound is the supremum if and only if a sequence of set elements converges to it: choose an element within 1/n for each n using the epsilon condition, and conversely use convergence to find an element within any positive epsilon. Hence %d is the unattained supremum.", b, b*b, b, b, b*b, b, b),
 		}
 	}
 }
