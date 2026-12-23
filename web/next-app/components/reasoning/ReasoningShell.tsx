@@ -22,6 +22,8 @@ interface ReasoningShellProps {
   onSelectTab: (tab: ReasoningWorkspaceTab) => void
   solvedCount: number
   totalCount: number
+  formalSolvedCount?: number
+  formalTotalCount?: number
   isSampler: boolean
   lockedTotal: number
   visibleCount: number
@@ -41,6 +43,8 @@ export default function ReasoningShell({
   onSelectTab,
   solvedCount,
   totalCount,
+  formalSolvedCount = 0,
+  formalTotalCount = 0,
   isSampler,
   lockedTotal,
   visibleCount,
@@ -57,6 +61,7 @@ export default function ReasoningShell({
   const { mounted, toggleTheme } = useTheme()
 
   const showWorkspaceControls = loggedIn && !loading
+  const isExerciseView = activeTab === 'practice' || activeTab === 'formal'
 
   const tabButtonClass = (active: boolean) =>
     `h-9 md:h-8 px-2 sm:px-3.5 font-mono text-[11px] transition-colors truncate ${
@@ -99,7 +104,7 @@ export default function ReasoningShell({
               <h1 className="truncate font-mono text-xs uppercase tracking-wider text-mathua-primary">
                 Reasoning Lab
               </h1>
-              {showWorkspaceControls && activeTab === 'practice' && (
+              {showWorkspaceControls && isExerciseView && (
                 <button
                   type="button"
                   onClick={onToggleBrowserCollapsed}
@@ -143,6 +148,20 @@ export default function ReasoningShell({
               <button
                 type="button"
                 role="tab"
+                aria-selected={activeTab === 'formal'}
+                onClick={() => onSelectTab('formal')}
+                className={tabButtonClass(activeTab === 'formal')}
+              >
+                Lean 4 Proofs
+                {formalTotalCount > 0 && (
+                  <span className="ml-1.5 text-[10px] text-mathua-muted">
+                    {formalSolvedCount > 0 ? `${formalSolvedCount}/${formalTotalCount}` : formalTotalCount}
+                  </span>
+                )}
+              </button>
+              <button
+                type="button"
+                role="tab"
                 aria-selected={activeTab === 'tutor'}
                 onClick={() => onSelectTab('tutor')}
                 className={tabButtonClass(activeTab === 'tutor')}
@@ -168,7 +187,7 @@ export default function ReasoningShell({
 
           {/* Right: Mobile exercise drawer trigger, sampler badge and theme toggle */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            {showWorkspaceControls && activeTab === 'practice' && mobileBrowserContent && (
+            {showWorkspaceControls && isExerciseView && mobileBrowserContent && (
               <Sheet open={mobileBrowserOpen} onOpenChange={onMobileBrowserOpenChange}>
                 <SheetTrigger asChild>
                   <button
@@ -235,11 +254,11 @@ export default function ReasoningShell({
           </div>
         </div>
 
-        {/* Dedicated full-width 3-column tab row on mobile (< md) so nothing crowds or clips */}
+        {/* Dedicated full-width 4-column tab row on mobile (< md) so nothing crowds or clips */}
         {showWorkspaceControls && (
           <div
             aria-label="Mobile Reasoning Lab views"
-            className="grid grid-cols-3 border-t border-mathua-border bg-mathua-bg md:hidden"
+            className="grid grid-cols-4 border-t border-mathua-border bg-mathua-bg md:hidden"
           >
             <button
               type="button"
@@ -252,6 +271,23 @@ export default function ReasoningShell({
               }`}
             >
               Drills
+            </button>
+            <button
+              type="button"
+              aria-pressed={activeTab === 'formal'}
+              onClick={() => onSelectTab('formal')}
+              className={`h-10 border-r border-mathua-border px-2 font-mono text-[11px] transition-colors ${
+                activeTab === 'formal'
+                  ? 'bg-mathua-blue-faint text-mathua-blue'
+                  : 'text-mathua-secondary'
+              }`}
+            >
+              Lean 4
+              {formalTotalCount > 0 && (
+                <span className="ml-1 text-[10px] text-mathua-muted">
+                  {formalTotalCount}
+                </span>
+              )}
             </button>
             <button
               type="button"

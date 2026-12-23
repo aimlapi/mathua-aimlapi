@@ -72,8 +72,19 @@ function readParams(): URLSearchParams {
   return new URLSearchParams(window.location.search)
 }
 
+function sortFormalByTrack(list: ReasoningExercise[]): ReasoningExercise[] {
+  return list.slice().sort((a, b) => {
+    const oa = a.formal?.track_order ?? 999
+    const ob = b.formal?.track_order ?? 999
+    if (oa !== ob) return oa - ob
+    return a.id.localeCompare(b.id)
+  })
+}
+
 export default function ReasoningPage() {
   const { loggedIn } = useAuthState()
+  const [hydrated, setHydrated] = useState(false)
+  const effectiveLoggedIn = hydrated && loggedIn
   const [exercises, setExercises] = useState<ReasoningExercise[]>([])
   const [recommendedIDs, setRecommendedIDs] = useState<string[]>([])
   const [domainCounts, setDomainCounts] = useState<Record<string, number>>({})
@@ -119,6 +130,7 @@ export default function ReasoningPage() {
   const deepLinkApplied = useRef(false)
 
   useEffect(() => {
+    setHydrated(true)
     try {
       if (localStorage.getItem('mathua_reasoning_socratic_mode') === '0') {
         setSocraticMode(false)
@@ -132,6 +144,7 @@ export default function ReasoningPage() {
   }, [])
 
   useEffect(() => {
+    if (!hydrated) return
     if (!loggedIn) {
       setLoading(false)
       return
@@ -170,7 +183,7 @@ export default function ReasoningPage() {
     return () => {
       live = false
     }
-  }, [loggedIn])
+  }, [hydrated, loggedIn])
 
   // Deep links: ?exercise= preselects, ?concept= filters, ?domain= filters and
   // ?mode=recommended opens the queue tab. They are read on the first load with
@@ -182,9 +195,11 @@ export default function ReasoningPage() {
     const exerciseID = params.get('exercise') ?? ''
     const conceptID = params.get('concept') ?? ''
     const domainParam = params.get('domain') ?? ''
+    const kindParam = params.get('kind') ?? ''
     const tabParam = params.get('tab') ?? ''
     const mapParam = params.get('map') ?? ''
     const topicParam = params.get('topic') ?? ''
+    const openFormal = tabParam === 'formal' || kindParam === 'formal_proof'
     if (tabParam === 'tutor') {
       setWorkspaceTab('tutor')
       if (mapParam) {
@@ -201,6 +216,9 @@ export default function ReasoningPage() {
       }
     } else if (tabParam === 'progress') {
       setWorkspaceTab('progress')
+    } else if (openFormal) {
+      setWorkspaceTab('formal')
+      setFilter('formal_proof')
     }
     if (params.get('mode') === 'recommended') setStatus('recommended')
     if (domainParam) setDomain(domainParam)
@@ -212,12 +230,29 @@ export default function ReasoningPage() {
     if (exerciseID && exercises.some((e) => e.id === exerciseID)) {
       setSelectedID(exerciseID)
       const picked = exercises.find((e) => e.id === exerciseID)
-      if (picked && !domainParam) setDomain(picked.domain)
+      if (picked?.kind === 'formal_proof' && !tabParam) {
+        setWorkspaceTab('formal')
+        setFilter('formal_proof')
+      } else if (picked && !domainParam) {
+        setDomain(picked.domain)
+      }
       setConceptFilter('')
       setConceptLabel('')
     } else if (!exerciseID) {
-      const first = conceptID ? exercises.find((e) => e.concept_id === conceptID) : exercises[0]
-      setSelectedID(first?.id ?? '')
+      if (openFormal) {
+        const formalOrdered = sortFormalByTrack(
+          exercises.filter(
+            (e) =>
+              e.kind === 'formal_proof' &&
+              (!domainParam || e.domain === domainParam) &&
+              (!conceptID || e.concept_id === conceptID),
+          ),
+        )
+        setSelectedID(formalOrdered[0]?.id ?? exercises[0]?.id ?? '')
+      } else {
+        const first = conceptID ? exercises.find((e) => e.concept_id === conceptID) : exercises[0]
+        setSelectedID(first?.id ?? '')
+      }
     }
   }, [exercises])
 
@@ -302,7 +337,9 @@ export default function ReasoningPage() {
         )
       })
     }
-    if (status === 'recommended' && recommendedRank.size > 0) {
+    if (filter === 'formal_proof') {
+      list = sortFormalByTrack(list)
+    } else if (status === 'recommended' && recommendedRank.size > 0) {
       list.sort((a, b) => {
         const ra = recommendedRank.get(a.id) ?? Number.MAX_SAFE_INTEGER
         const rb = recommendedRank.get(b.id) ?? Number.MAX_SAFE_INTEGER
@@ -311,6 +348,16 @@ export default function ReasoningPage() {
     }
     return list
   }, [exercises, domain, filter, conceptFilter, status, searchQuery, rollup, recommendedRank, statusOf])
+
+  const formalExercises = useMemo(
+    () => sortFormalByTrack(exercises.filter((e) => e.kind === 'formal_proof')),
+    [exercises],
+  )
+
+  const formalSolvedCount = useMemo(
+    () => formalExercises.filter((e) => rollup[e.id]?.solved).length,
+    [formalExercises, rollup],
+  )
 
   const reviewCount = useMemo(
     () => Object.values(rollup).filter((row) => row.needs_review).length,
@@ -370,9 +417,81 @@ export default function ReasoningPage() {
     })
   }
 
+  function handleSelectTab(tab: ReasoningWorkspaceTab) {
+    setWorkspaceTab(tab)
+    if (tab === 'formal') {
+      setFilter('formal_proof')
+      setDomain('all')
+      setConceptFilter('')
+      setConceptLabel('')
+      setSearchQuery('')
+      setStatus('recommended')
+      if (selected?.kind !== 'formal_proof' && formalExercises.length > 0) {
+        const firstUnsolved =
+          formalExercises.find((e) => statusOf(e.id) !== 'solved') ?? formalExercises[0]
+        if (firstUnsolved) {
+          setSelectedID(firstUnsolved.id)
+          setSocraticOpen(false)
+          setLastSubmission(undefined)
+        }
+      }
+    } else if (tab === 'practice') {
+      if (filter === 'formal_proof') {
+        setFilter('all')
+      }
+    }
+  }
+
+  function handleKindChange(nextKind: 'all' | ReasoningKind) {
+    setFilter(nextKind)
+    if (nextKind === 'formal_proof') {
+      setWorkspaceTab('formal')
+    } else if (workspaceTab === 'formal') {
+      setWorkspaceTab('practice')
+    }
+    const candidates = exercises.filter(
+      (e) =>
+        (nextKind === 'all' || e.kind === nextKind) &&
+        (domain === 'all' || e.domain === domain) &&
+        (!conceptFilter || e.concept_id === conceptFilter),
+    )
+    if (candidates.length > 0 && !candidates.some((e) => e.id === selectedID)) {
+      const ordered = nextKind === 'formal_proof' ? sortFormalByTrack(candidates) : candidates
+      const pick = ordered.find((e) => statusOf(e.id) !== 'solved') ?? ordered[0]
+      if (pick) {
+        setSelectedID(pick.id)
+        setSocraticOpen(false)
+        setLastSubmission(undefined)
+      }
+    }
+  }
+
+  function handleDomainChange(nextDomain: string) {
+    setDomain(nextDomain)
+    const candidates = exercises.filter(
+      (e) =>
+        (nextDomain === 'all' || e.domain === nextDomain) &&
+        (filter === 'all' || e.kind === filter) &&
+        (!conceptFilter || e.concept_id === conceptFilter),
+    )
+    if (candidates.length > 0 && !candidates.some((e) => e.id === selectedID)) {
+      const ordered = filter === 'formal_proof' ? sortFormalByTrack(candidates) : candidates
+      if (ordered[0]) {
+        setSelectedID(ordered[0].id)
+        setSocraticOpen(false)
+        setLastSubmission(undefined)
+      }
+    }
+  }
+
   function selectExercise(id: string) {
     setMobileBrowserOpen(false)
-    setWorkspaceTab('practice')
+    const target = exercises.find((e) => e.id === id)
+    if (target?.kind === 'formal_proof' && (workspaceTab === 'formal' || filter === 'formal_proof')) {
+      setWorkspaceTab('formal')
+    } else {
+      setWorkspaceTab('practice')
+    }
     if (id === selectedID) return
     setSelectedID(id)
     setSocraticOpen(false)
@@ -517,13 +636,23 @@ export default function ReasoningPage() {
   function openPairedExercise(id: string) {
     const target = exercises.find((e) => e.id === id)
     if (!target) return
-    if (filter !== 'all' && filter !== target.kind) {
-      setFilter(target.kind)
+    if (target.kind === 'formal_proof') {
+      setWorkspaceTab('formal')
+      setFilter('formal_proof')
+    } else {
+      setWorkspaceTab('practice')
+      if (filter !== 'all' && filter !== target.kind) {
+        setFilter(target.kind)
+      }
     }
     if (domain !== 'all' && domain !== target.domain) {
       setDomain(target.domain)
     }
-    selectExercise(id)
+    setMobileBrowserOpen(false)
+    setSelectedID(id)
+    setSocraticOpen(false)
+    setLastSubmission(undefined)
+    setFocusDetail(true)
   }
 
   const coachSubmission = useMemo<ProofSubmission | undefined>(() => {
@@ -560,6 +689,7 @@ export default function ReasoningPage() {
   function resetToPreview() {
     setDomain('all')
     setFilter('all')
+    setWorkspaceTab('practice')
     setConceptFilter('')
     setConceptLabel('')
     setSearchQuery('')
@@ -571,7 +701,7 @@ export default function ReasoningPage() {
     visibleIndex >= 0 && visible.length > 0 ? `${visibleIndex + 1} of ${visible.length}` : undefined
 
   const banner =
-    loggedIn && !loading && !loadError && (isSampler || conceptFilter) ? (
+    effectiveLoggedIn && !loading && !loadError && (isSampler || conceptFilter) ? (
       <div className="shrink-0 border-b border-mathua-border bg-mathua-blue-faint px-4 py-2 sm:px-5">
         <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] text-mathua-primary">
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -620,9 +750,9 @@ export default function ReasoningPage() {
     status,
     onStatusChange: setStatus,
     domain,
-    onDomainChange: setDomain,
+    onDomainChange: handleDomainChange,
     kind: filter,
-    onKindChange: setFilter,
+    onKindChange: handleKindChange,
     domainCounts,
     rollup,
     reviewCount,
@@ -634,14 +764,16 @@ export default function ReasoningPage() {
   return (
     <ReasoningShell
       activeTab={workspaceTab}
-      onSelectTab={setWorkspaceTab}
+      onSelectTab={handleSelectTab}
       solvedCount={solvedCount}
       totalCount={exercises.length}
+      formalSolvedCount={formalSolvedCount}
+      formalTotalCount={formalExercises.length}
       isSampler={isSampler}
       lockedTotal={lockedTotal}
       visibleCount={visible.length}
-      loggedIn={loggedIn}
-      loading={loading}
+      loggedIn={effectiveLoggedIn}
+      loading={!hydrated || loading}
       browserCollapsed={browserCollapsed}
       onToggleBrowserCollapsed={toggleBrowserCollapsed}
       mobileBrowserOpen={mobileBrowserOpen}
@@ -649,7 +781,13 @@ export default function ReasoningPage() {
       mobileBrowserContent={<ExerciseBrowser {...browserProps} isDrawer />}
       banner={banner}
     >
-      {!loggedIn ? (
+      {!hydrated || (effectiveLoggedIn && loading) ? (
+        <div className="min-h-0 flex-1 overflow-y-auto">
+          <div className="mx-auto w-full max-w-3xl px-4 py-16">
+            <Loading label="LOADING REASONING EXERCISES" />
+          </div>
+        </div>
+      ) : !effectiveLoggedIn ? (
         <div className="min-h-0 flex-1 overflow-y-auto">
           <div className="mx-auto w-full max-w-xl px-4 py-16">
             <div className="border border-mathua-border bg-mathua-surface p-6 space-y-3">
@@ -671,12 +809,6 @@ export default function ReasoningPage() {
                 </Link>
               </div>
             </div>
-          </div>
-        </div>
-      ) : loading ? (
-        <div className="min-h-0 flex-1 overflow-y-auto">
-          <div className="mx-auto w-full max-w-3xl px-4 py-16">
-            <Loading label="LOADING REASONING EXERCISES" />
           </div>
         </div>
       ) : loadError ? (
@@ -706,6 +838,20 @@ export default function ReasoningPage() {
           historyError={historyError}
           onOpenExercise={(exerciseID) => {
             selectExercise(exerciseID)
+          }}
+          onOpenFormal={(exerciseID) => {
+            setWorkspaceTab('formal')
+            setFilter('formal_proof')
+            setDomain('all')
+            setConceptFilter('')
+            setConceptLabel('')
+            setSearchQuery('')
+            if (exerciseID) {
+              setSelectedID(exerciseID)
+            } else if (formalExercises[0]) {
+              const pick = formalExercises.find((e) => statusOf(e.id) !== 'solved') ?? formalExercises[0]
+              setSelectedID(pick.id)
+            }
           }}
           onFilterDomain={(domainKey) => {
             setDomain(domainKey)

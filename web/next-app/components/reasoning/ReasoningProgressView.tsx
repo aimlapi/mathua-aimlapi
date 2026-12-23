@@ -19,6 +19,7 @@ interface ReasoningProgressViewProps {
   history: ReasoningAttemptRes[]
   historyError: string
   onOpenExercise: (exerciseID: string) => void
+  onOpenFormal?: (exerciseID?: string) => void
   onFilterDomain: (domainKey: string) => void
   onFilterConcept: (conceptID: string, label: string) => void
 }
@@ -31,6 +32,7 @@ export default function ReasoningProgressView({
   history,
   historyError,
   onOpenExercise,
+  onOpenFormal,
   onFilterDomain,
   onFilterConcept,
 }: ReasoningProgressViewProps) {
@@ -62,6 +64,24 @@ export default function ReasoningProgressView({
       }
     })
   }, [domainCounts, exercises, rollup])
+
+  const formalTracks = useMemo(() => {
+    const formal = exercises
+      .filter((e) => e.kind === 'formal_proof')
+      .sort((a, b) => (a.formal?.track_order ?? 999) - (b.formal?.track_order ?? 999))
+    const groups = new Map<string, ReasoningExercise[]>()
+    for (const ex of formal) {
+      const track = ex.formal?.track ?? 'Formal proofs'
+      const list = groups.get(track) ?? []
+      list.push(ex)
+      groups.set(track, list)
+    }
+    return Array.from(groups.entries()).map(([track, items]) => {
+      const solved = items.filter((ex) => rollup[ex.id]?.solved).length
+      const next = items.find((ex) => !rollup[ex.id]?.solved) ?? items[0]
+      return { track, solved, total: items.length, nextID: next?.id }
+    })
+  }, [exercises, rollup])
 
   const titleFor = (exerciseID: string) =>
     exercises.find((e) => e.id === exerciseID)?.title ?? exerciseID
@@ -115,6 +135,52 @@ export default function ReasoningProgressView({
           >
             {historyError}
           </div>
+        )}
+
+        {/* Lean 4 Formal Proof tracks */}
+        {formalTracks.length > 0 && (
+          <section aria-label="Lean 4 formal proof tracks" className="space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <h2 className="font-mono text-xs uppercase tracking-wider text-mathua-primary">
+                Lean 4 formal proof tracks
+              </h2>
+              {onOpenFormal && (
+                <button
+                  type="button"
+                  onClick={() => onOpenFormal()}
+                  className="font-mono text-[11px] text-mathua-blue hover:underline"
+                >
+                  Open Lean 4 Proofs →
+                </button>
+              )}
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+              {formalTracks.map((row) => {
+                const pct = row.total > 0 ? Math.round((row.solved / row.total) * 100) : 0
+                return (
+                  <button
+                    key={row.track}
+                    type="button"
+                    onClick={() => (onOpenFormal ? onOpenFormal(row.nextID) : row.nextID && onOpenExercise(row.nextID))}
+                    className="border border-mathua-border bg-mathua-surface p-3.5 text-left transition-colors hover:border-mathua-blue"
+                  >
+                    <div className="flex items-baseline justify-between gap-2">
+                      <span className="text-xs text-mathua-primary truncate">{row.track}</span>
+                      <span className="shrink-0 font-mono text-[11px] text-mathua-secondary">
+                        {row.solved}/{row.total}
+                      </span>
+                    </div>
+                    <div className="mt-2.5 h-1.5 w-full bg-mathua-bg overflow-hidden">
+                      <div
+                        className="h-full bg-mathua-blue"
+                        style={{ width: `${pct}%` }}
+                      />
+                    </div>
+                  </button>
+                )
+              })}
+            </div>
+          </section>
         )}
 
         {/* By domain */}

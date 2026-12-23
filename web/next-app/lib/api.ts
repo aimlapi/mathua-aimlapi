@@ -2145,6 +2145,7 @@ export async function listReasoningExercises(query: ReasoningExerciseQuery = {})
 		locked_total: data.locked_total,
 		is_sampler: data.is_sampler,
 		domain_counts: data.domain_counts ?? {},
+		recommended_ids: data.recommended_ids,
 	}
 }
 

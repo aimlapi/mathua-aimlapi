@@ -389,15 +389,51 @@ describe('the Reasoning Lab page', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Formalize in Lean 4 →' }))
     await screen.findByRole('heading', { name: 'Prove the triangular sum formula by induction' })
 
-    // Filtering by Formal proof renders the track group header.
+    // Filtering by Formal proof renders both the stage track badge and sidebar group header.
     fireEvent.change(screen.getByRole('combobox', { name: 'Filter by exercise type' }), {
       target: { value: 'formal_proof' },
     })
-    expect(screen.getByText('3. Induction and Invariants')).toBeTruthy()
+    expect(screen.getAllByText('3. Induction and Invariants').length).toBeGreaterThanOrEqual(2)
 
     // Submitting a verified proof reveals the collapsible earned reference proof disclosure.
     fireEvent.click(screen.getByRole('button', { name: 'Submit answer' }))
     fireEvent.click(await screen.findByRole('button', { name: 'Compare with reference Lean 4 proof' }))
     expect(screen.getByText(/induction n with/)).toBeTruthy()
+  })
+
+  it('opens the first Lean 4 drill immediately from the top-level Lean 4 Proofs tab', async () => {
+    const formalEx = {
+      id: 'reason.formal.modus_ponens',
+      kind: 'formal_proof',
+      title: 'Prove modus ponens in Lean 4',
+      concept_id: 'discrete.logic.inference',
+      concept_label: 'Valid argument forms and fallacies',
+      domain: 'discrete_math',
+      kp_ordinal: 1,
+      kp_label: 'Valid forms',
+      prompt: 'Prove $Q$.',
+      origin: { source_title: 'Logic', note: 'Original wording.' },
+      formal: {
+        profile: 'init_std',
+        track: '1. Propositional Logic',
+        track_order: 1,
+        header: 'theorem modus_ponens (P Q : Prop) (hp : P) (hpq : P → Q) : Q := by',
+        theorem_name: 'modus_ponens',
+        starter_body: '',
+        allowed_tactics: ['exact', 'apply'],
+      },
+    }
+    listExercises.mockResolvedValue({
+      exercises: [exercises[0], formalEx],
+      domain_counts: { data_structures_algorithms: 1, discrete_math: 1 },
+      is_sampler: false,
+    })
+
+    render(<ReasoningPage />)
+    await screen.findByRole('heading', { name: 'First exercise' })
+
+    fireEvent.click(screen.getByRole('tab', { name: /Lean 4 Proofs/ }))
+    expect(await screen.findByRole('heading', { name: 'Prove modus ponens in Lean 4' })).toBeTruthy()
+    expect(screen.getAllByText('1. Propositional Logic').length).toBeGreaterThan(0)
   })
 })

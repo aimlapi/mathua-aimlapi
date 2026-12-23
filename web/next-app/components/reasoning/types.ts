@@ -1,6 +1,6 @@
 export type ReasoningStatusFilter = 'recommended' | 'review' | 'unsolved' | 'solved' | 'all'
 
-export type ReasoningWorkspaceTab = 'practice' | 'tutor' | 'progress'
+export type ReasoningWorkspaceTab = 'practice' | 'formal' | 'tutor' | 'progress'
 
 export type ExerciseProgressStatus = 'new' | 'retry' | 'due' | 'solved'
 

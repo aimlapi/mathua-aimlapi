@@ -120,6 +120,11 @@ export default function ExerciseStage({
                 <span className="truncate border border-mathua-border bg-mathua-surface px-2 py-0.5 uppercase tracking-wider text-mathua-secondary">
                   {domainLabel}
                 </span>
+                {exercise.formal?.track && (
+                  <span className="hidden sm:inline-block truncate border border-mathua-blue bg-mathua-blue-faint px-2 py-0.5 uppercase tracking-wider text-mathua-blue">
+                    {exercise.formal.track}
+                  </span>
+                )}
                 {positionLabel && (
                   <span className="shrink-0">{positionLabel}</span>
                 )}
