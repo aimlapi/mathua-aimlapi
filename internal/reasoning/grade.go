@@ -78,7 +78,7 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 	if sub.ManualChallenge && len(e.Formal.ManualDisallowed) > 0 {
 		disallowed = append([]string(nil), e.Formal.ManualDisallowed...)
 	}
-	vres := verifier.Verify(ctx, leanverify.Request{
+	leanReq := leanverify.Request{
 		Profile:           e.Formal.Profile,
 		Imports:           e.Formal.Imports,
 		Preamble:          e.Formal.Preamble,
@@ -87,7 +87,19 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 		GoalType:          e.Formal.GoalType,
 		Body:              sub.ProofBody,
 		DisallowedTactics: disallowed,
-	})
+		CursorLine:        sub.CursorLine,
+		CursorColumn:      sub.CursorColumn,
+	}
+	var vres leanverify.Result
+	if sub.CursorLine > 0 {
+		if inspector, ok := verifier.(leanverify.CursorInspector); ok {
+			vres = inspector.CheckGoalAtCursor(ctx, leanReq)
+		} else {
+			vres = verifier.Verify(ctx, leanReq)
+		}
+	} else {
+		vres = verifier.Verify(ctx, leanReq)
+	}
 	if vres.Unavailable {
 		return Result{
 			Unavailable: true,
@@ -103,6 +115,8 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 			Feedback:       vres.Feedback,
 			ReferenceProof: e.Formal.ReferenceProof,
 			Diagnostics:    vres.Diagnostics,
+			Goals:          vres.Goals,
+			CursorGoals:    vres.CursorGoals,
 			Axioms:         vres.Axioms,
 			ElapsedMs:      vres.ElapsedMs,
 		})
@@ -122,6 +136,7 @@ func GradeFormal(ctx context.Context, verifier leanverify.Verifier, e *Exercise,
 		SocraticHint:    formalSocraticHint(e, vres, statusCat, envHint),
 		Diagnostics:     diags,
 		Goals:           vres.Goals,
+		CursorGoals:     vres.CursorGoals,
 		Axioms:          vres.Axioms,
 		ElapsedMs:       vres.ElapsedMs,
 	}

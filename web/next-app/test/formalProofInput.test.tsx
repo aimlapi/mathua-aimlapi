@@ -56,7 +56,7 @@ describe('FormalProofInput workbench', () => {
     )
 
     fireEvent.click(screen.getByRole('button', { name: 'Check proof (Lean 4)' }))
-    expect(onCheck).toHaveBeenCalledWith('apply hpq')
+    expect(onCheck).toHaveBeenCalledWith('apply hpq', 1, 1)
     expect(screen.getByText('⊢ P')).toBeTruthy()
     expect(screen.getByText('Line 1, col 1')).toBeTruthy()
     expect(screen.getByText('240 ms')).toBeTruthy()
@@ -210,5 +210,35 @@ describe('FormalProofInput workbench', () => {
     expect(screen.getByText(/import Mathlib\.Data\.Real\.Basic/)).toBeTruthy()
     expect(screen.getByText(/import Mathlib\.Tactic\.Linarith/)).toBeTruthy()
     expect(screen.getByRole('button', { name: 'nlinarith' })).toBeTruthy()
+  })
+
+  it('tracks the textarea cursor and requests cursor-line inspection', () => {
+    const onCheck = vi.fn()
+    render(
+      <FormalProofInput
+        formal={sampleFormal}
+        value={'intro h\nexact h'}
+        onChange={() => {}}
+        onCheck={onCheck}
+        checkResult={{
+          exercise_id: 'reason.formal.modus_ponens',
+          verified: false,
+          cursor_line: 2,
+          cursor_goals: [{ hypotheses: ['h : P'], target: 'P' }],
+          goals: [{ target: 'stale goal' }],
+          feedback: 'Line 2: unsolved goals',
+          diagnostics: [{ line: 2, column: 1, severity: 'error', message: 'unsolved goals' }],
+        }}
+      />,
+    )
+
+    const editor = screen.getByRole('textbox', { name: 'Lean 4 proof body' }) as HTMLTextAreaElement
+    editor.setSelectionRange(13, 13)
+    fireEvent.click(editor)
+    fireEvent.click(screen.getByRole('button', { name: 'Check proof (Lean 4)' }))
+    expect(onCheck).toHaveBeenCalledWith('intro h\nexact h', 2, 6)
+    expect(screen.getByText(/Tactic state at line 2/)).toBeTruthy()
+    expect(screen.getByText('⊢ P')).toBeTruthy()
+    expect(screen.queryByText('⊢ stale goal')).toBeNull()
   })
 })

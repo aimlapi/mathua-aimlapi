@@ -192,6 +192,8 @@ type Submission struct {
 	CandidateID     string   `json:"candidate_id,omitempty"`
 	ProofBody       string   `json:"proof_body,omitempty"`
 	ManualChallenge bool     `json:"manual_challenge,omitempty"`
+	CursorLine      int      `json:"cursor_line,omitempty"`
+	CursorColumn    int      `json:"cursor_column,omitempty"`
 }
 
 // Result is the verdict shown to the learner. Score is 0 to 100. Explanation
@@ -210,6 +212,7 @@ type Result struct {
 	ReferenceProof  string                  `json:"reference_proof,omitempty"`
 	Diagnostics     []leanverify.Diagnostic `json:"diagnostics,omitempty"`
 	Goals           []leanverify.Goal       `json:"goals,omitempty"`
+	CursorGoals     []leanverify.Goal       `json:"cursor_goals,omitempty"`
 	Axioms          []string                `json:"axioms,omitempty"`
 	ElapsedMs       int64                   `json:"elapsed_ms,omitempty"`
 }

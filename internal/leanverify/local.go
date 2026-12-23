@@ -67,6 +67,9 @@ type LocalVerifier struct {
 	probeErr   error
 	leanVer    string
 	usingBwrap bool
+
+	lspMu    sync.Mutex
+	lspPools map[string]*lspPool
 }
 
 // NewLocalVerifier constructs a LocalVerifier using explicit or auto-detected paths.
@@ -632,4 +635,22 @@ func (v *LocalVerifier) execSandboxed(ctx context.Context, source string, useMat
 
 	res := <-done
 	return res.stdout, res.stderr, res.exitCode, res.timedOut, res.err
+}
+
+func (v *LocalVerifier) lspPoolFor(profile string) *lspPool {
+	v.lspMu.Lock()
+	defer v.lspMu.Unlock()
+	if v.lspPools == nil {
+		v.lspPools = map[string]*lspPool{}
+	}
+	if p := v.lspPools[profile]; p != nil {
+		return p
+	}
+	maxWorkers := lspMaxWorkersInitStd
+	if profile == ProfileMathlib {
+		maxWorkers = lspMaxWorkersMathlib
+	}
+	p := newLSPPool(profile, maxWorkers)
+	v.lspPools[profile] = p
+	return p
 }

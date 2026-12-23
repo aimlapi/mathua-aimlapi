@@ -242,3 +242,57 @@ func TestReasoningFormalEarnedReferenceProofManualChallengeAndSocratic(t *testin
 		}
 	}
 }
+
+type stubCursorVerifier struct {
+	stubLeanVerifier
+	cursorFn func(ctx context.Context, req leanverify.Request) leanverify.Result
+}
+
+func (s stubCursorVerifier) CheckGoalAtCursor(ctx context.Context, req leanverify.Request) leanverify.Result {
+	return s.cursorFn(ctx, req)
+}
+
+func TestReasoningFormalCursorCheckForwardsCoordinatesWithoutRecording(t *testing.T) {
+	s, mux, pairA, _ := reasoningAuthMux(t)
+	tokenA, studentA := splitToken(t, pairA)
+	var seen leanverify.Request
+	s.leanVerifier = stubCursorVerifier{
+		stubLeanVerifier: stubLeanVerifier{fn: func(context.Context, leanverify.Request) leanverify.Result {
+			return leanverify.Result{Verified: false, Feedback: "stateless fallback"}
+		}},
+		cursorFn: func(_ context.Context, req leanverify.Request) leanverify.Result {
+			seen = req
+			return leanverify.Result{
+				Verified:       false,
+				StatusCategory: leanverify.CategoryUnsolvedGoal,
+				Feedback:       "Line 2: unsolved goals",
+				Diagnostics:    []leanverify.Diagnostic{{Line: 2, Column: 1, Severity: "error", Message: "unsolved goals"}},
+				CursorGoals:    []leanverify.Goal{{Hypotheses: []string{"h : P"}, Target: "P"}},
+				ElapsedMs:      15,
+			}
+		},
+	}
+	status, body, raw := muxJSON(t, mux, http.MethodPost, "/api/reasoning/formal/check", tokenA, map[string]any{
+		"exercise_id":   "reason.formal.divides_trans",
+		"proof_body":    "rcases hab with ⟨k, rfl⟩\nrcases hbc with ⟨m, rfl⟩",
+		"cursor_line":   2,
+		"cursor_column": 5,
+	})
+	if status != http.StatusOK {
+		t.Fatalf("cursor formal check status = %d, body = %s", status, raw)
+	}
+	if seen.CursorLine != 2 || seen.CursorColumn != 5 {
+		t.Fatalf("cursor coordinates not forwarded: %+v", seen)
+	}
+	if body["cursor_line"] != float64(2) {
+		t.Fatalf("response missing cursor_line: %v", body)
+	}
+	goals, _ := body["cursor_goals"].([]any)
+	if len(goals) != 1 {
+		t.Fatalf("response missing cursor_goals: %v", body)
+	}
+	store := s.repo.(storage.ReasoningStore)
+	if n, err := store.CountReasoningAttempts(studentA, "reason.formal.divides_trans"); err != nil || n != 0 {
+		t.Fatalf("cursor check recorded %d attempt(s), err=%v", n, err)
+	}
+}

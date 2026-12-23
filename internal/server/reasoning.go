@@ -501,6 +501,8 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 		ExerciseID      string `json:"exercise_id"`
 		ProofBody       string `json:"proof_body"`
 		ManualChallenge bool   `json:"manual_challenge"`
+		CursorLine      int    `json:"cursor_line"`
+		CursorColumn    int    `json:"cursor_column"`
 	}
 	if err := json.NewDecoder(http.MaxBytesReader(w, r.Body, 32<<10)).Decode(&req); err != nil {
 		writeError(w, "invalid request body", http.StatusBadRequest)
@@ -529,6 +531,8 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 		Kind:            reasoning.KindFormalProof,
 		ProofBody:       req.ProofBody,
 		ManualChallenge: req.ManualChallenge,
+		CursorLine:      req.CursorLine,
+		CursorColumn:    req.CursorColumn,
 	})
 	writeJSON(w, map[string]any{
 		"exercise_id":      exercise.ID,
@@ -540,6 +544,8 @@ func (s *Server) handleReasoningFormalCheck(w http.ResponseWriter, r *http.Reque
 		"socratic_hint":    verdict.SocraticHint,
 		"diagnostics":      verdict.Diagnostics,
 		"goals":            verdict.Goals,
+		"cursor_goals":     verdict.CursorGoals,
+		"cursor_line":      req.CursorLine,
 		"axioms":           verdict.Axioms,
 		"elapsed_ms":       verdict.ElapsedMs,
 	})

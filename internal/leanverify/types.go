@@ -34,6 +34,8 @@ type Request struct {
 	GoalType          string   `json:"goal_type"`
 	Body              string   `json:"body"`
 	DisallowedTactics []string `json:"disallowed_tactics,omitempty"`
+	CursorLine        int      `json:"cursor_line,omitempty"`
+	CursorColumn      int      `json:"cursor_column,omitempty"`
 }
 
 // RuntimeStats exposes Lean 4 verifier utilization and circuit-breaker state
@@ -81,6 +83,7 @@ type Result struct {
 	Feedback        string       `json:"feedback"`
 	Diagnostics     []Diagnostic `json:"diagnostics,omitempty"`
 	Goals           []Goal       `json:"goals,omitempty"`
+	CursorGoals     []Goal       `json:"cursor_goals,omitempty"`
 	Axioms          []string     `json:"axioms,omitempty"`
 	ElapsedMs       int64        `json:"elapsed_ms,omitempty"`
 }
@@ -88,4 +91,10 @@ type Result struct {
 // Verifier verifies a single Lean 4 formal-proof submission.
 type Verifier interface {
 	Verify(ctx context.Context, req Request) Result
+}
+
+// CursorInspector is an optional verifier surface for interactive cursor-line
+// goal inspection. Final grading always uses Verifier.Verify.
+type CursorInspector interface {
+	CheckGoalAtCursor(ctx context.Context, req Request) Result
 }

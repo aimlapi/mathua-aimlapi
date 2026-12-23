@@ -1972,6 +1972,8 @@ export interface FormalCheckRes {
 	socratic_hint?: string
 	diagnostics?: LeanDiagnostic[]
 	goals?: LeanGoal[]
+	cursor_goals?: LeanGoal[]
+	cursor_line?: number
 	axioms?: string[]
 	elapsed_ms?: number
 }
@@ -2214,6 +2216,8 @@ export async function checkFormalProof(
 	exerciseId: string,
 	proofBody: string,
 	manualChallenge?: boolean,
+	cursorLine?: number,
+	cursorColumn?: number,
 ): Promise<FormalCheckRes> {
 	const payload: Record<string, unknown> = {
 		exercise_id: exerciseId,
@@ -2221,6 +2225,10 @@ export async function checkFormalProof(
 	}
 	if (manualChallenge) {
 		payload.manual_challenge = true
+	}
+	if (cursorLine && cursorLine > 0) {
+		payload.cursor_line = cursorLine
+		payload.cursor_column = cursorColumn && cursorColumn > 0 ? cursorColumn : 1
 	}
 	const res = await authedFetch(`${API_BASE}/api/reasoning/formal/check`, {
 		method: 'POST',

@@ -87,7 +87,7 @@ export default function ProofInput({
   disabled?: boolean
   allowAside?: boolean
   showHint?: boolean
-  onCheckFormal?: (body: string) => void
+  onCheckFormal?: (body: string, cursorLine?: number, cursorColumn?: number) => void
   formalCheckBusy?: boolean
   formalCheckResult?: FormalCheckRes | null
   manualChallenge?: boolean

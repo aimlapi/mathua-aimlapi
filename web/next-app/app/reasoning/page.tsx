@@ -535,12 +535,12 @@ export default function ReasoningPage() {
     }
   }
 
-  async function handleCheckFormal(body: string) {
+  async function handleCheckFormal(body: string, cursorLine?: number, cursorColumn?: number) {
     if (!selected || selected.kind !== 'formal_proof' || formalCheckBusy) return
     setFormalCheckBusy(true)
     setSubmitError('')
     try {
-      const res = await checkFormalProof(selected.id, body, manualChallenge)
+      const res = await checkFormalProof(selected.id, body, manualChallenge, cursorLine, cursorColumn)
       setFormalCheckResult(res)
     } catch (err) {
       setFormalCheckResult({

@@ -306,3 +306,52 @@ func TestMathlibAssembleAndLocalSandbox(t *testing.T) {
 		t.Fatalf("expected sandboxed Mathlib proof to verify cleanly; got %+v", res)
 	}
 }
+
+func TestLocalVerifierCursorGoalInspectionAndFallback(t *testing.T) {
+	v := NewLocalVerifier(LocalConfig{ExecTimeout: 8 * time.Second})
+	if ok, _, _, detail := v.Health(); !ok {
+		t.Skipf("local Lean 4 / bwrap unavailable in this environment (%s); skipping LSP cursor test", detail)
+	}
+
+	req := Request{
+		Profile:      ProfileInitStd,
+		Header:       "theorem divides_trans (a b c : Int) (hab : ∃ k : Int, b = a * k) (hbc : ∃ m : Int, c = b * m) : ∃ n : Int, c = a * n := by",
+		TheoremName:  "divides_trans",
+		GoalType:     "∀ (a b c : Int), (∃ k : Int, b = a * k) → (∃ m : Int, c = b * m) → ∃ n : Int, c = a * n",
+		Body:         "rcases hab with ⟨k, rfl⟩\nrcases hbc with ⟨m, rfl⟩\nexact ⟨k * m, by grind⟩",
+		CursorLine:   2,
+		CursorColumn: 1,
+	}
+	res := v.CheckGoalAtCursor(context.Background(), req)
+	if res.Unavailable {
+		t.Fatalf("cursor check returned Unavailable: %+v", res)
+	}
+	if len(res.CursorGoals) == 0 {
+		t.Fatalf("expected intermediate tactic state at line 2, got %+v", res)
+	}
+
+	// A malformed learner body must return diagnostics without poisoning the
+	// worker; the next valid check must still return a cursor goal state.
+	bad := req
+	bad.Body = "rcases hab with ⟨k, rfl⟩\nthisTacticDoesNotExist"
+	badRes := v.CheckGoalAtCursor(context.Background(), bad)
+	if badRes.Unavailable || badRes.Verified || len(badRes.Diagnostics) == 0 {
+		t.Fatalf("expected clean diagnostic rejection for bad body, got %+v", badRes)
+	}
+	again := v.CheckGoalAtCursor(context.Background(), req)
+	if again.Unavailable || len(again.CursorGoals) == 0 {
+		t.Fatalf("worker did not recover after bad input: %+v", again)
+	}
+
+	// Force worker creation failure and confirm clean stateless fallback.
+	oldHook := startLSPWorkerHook
+	startLSPWorkerHook = func(context.Context, *LocalVerifier, string) (*lspWorker, error) {
+		return nil, context.DeadlineExceeded
+	}
+	defer func() { startLSPWorkerHook = oldHook }()
+	fallbackVerifier := NewLocalVerifier(LocalConfig{ExecTimeout: 8 * time.Second})
+	fallback := fallbackVerifier.CheckGoalAtCursor(context.Background(), req)
+	if fallback.Unavailable || !fallback.Verified {
+		t.Fatalf("expected stateless fallback to verify complete proof, got %+v", fallback)
+	}
+}

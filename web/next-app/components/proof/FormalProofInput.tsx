@@ -53,6 +53,9 @@ const TACTIC_HELP: Record<string, { snippet: string; note: string }> = {
   ring: { snippet: 'ring', note: 'Prove commutative-ring polynomial equalities in Mathlib drills.' },
   linarith: { snippet: 'linarith', note: 'Decide linear inequalities over ℝ, ℚ, ℤ and ℕ in Mathlib drills.' },
   nlinarith: { snippet: 'nlinarith [sq_nonneg ()]', note: 'Prove polynomial inequalities over ℝ using supplied non-negative terms.' },
+  positivity: { snippet: 'positivity', note: 'Prove strict or nonnegative sign goals over ordered rings in Mathlib drills.' },
+  norm_num: { snippet: 'norm_num', note: 'Close concrete arithmetic and numeric equality goals in Mathlib drills.' },
+  abs_le: { snippet: 'abs_le', note: 'Rewrite an absolute-value inequality into a pair of linear bounds.' },
 }
 
 const LEAN_SYMBOLS = ['→', '↔', '∧', '∨', '¬', '∀', '∃', '≤', '≥', '≠', '⟨', '⟩', '←'] as const
@@ -116,7 +119,7 @@ interface FormalProofInputProps {
   value: string
   onChange: (next: string) => void
   disabled?: boolean
-  onCheck?: (body: string) => void
+  onCheck?: (body: string, cursorLine?: number, cursorColumn?: number) => void
   checkBusy?: boolean
   checkResult?: FormalCheckRes | null
   manualChallenge?: boolean
@@ -143,6 +146,8 @@ export default function FormalProofInput({
   const textareaRef = useRef<HTMLTextAreaElement | null>(null)
   const [hintOpen, setHintOpen] = useState(false)
   const [activeTactic, setActiveTactic] = useState('')
+  const [cursor, setCursor] = useState({ line: 1, column: 1 })
+  const [checkedCursorLine, setCheckedCursorLine] = useState<number | null>(null)
 
   const lines = value.split('\n')
   const lineCount = Math.max(lines.length, 4)
@@ -181,12 +186,26 @@ export default function FormalProofInput({
     el.setSelectionRange(pos, pos)
   }
 
+  function trackCursor(event: React.SyntheticEvent<HTMLTextAreaElement>) {
+    const el = event.currentTarget
+    const pos = el.selectionStart ?? 0
+    const before = el.value.slice(0, pos)
+    const parts = before.split('\n')
+    const line = parts.length
+    const column = (parts[parts.length - 1]?.length ?? 0) + 1
+    setCursor((prev) => (prev.line === line && prev.column === column ? prev : { line, column }))
+  }
+
+  function triggerCheck() {
+    if (!onCheck || disabled || checkBusy || value.trim().length === 0) return
+    setCheckedCursorLine(cursor.line)
+    onCheck(value, cursor.line, cursor.column)
+  }
+
   function handleKeyDown(event: React.KeyboardEvent<HTMLTextAreaElement>) {
     if ((event.ctrlKey || event.metaKey) && event.key === 'Enter') {
       event.preventDefault()
-      if (onCheck && !disabled && !checkBusy && value.trim().length > 0) {
-        onCheck(value)
-      }
+      triggerCheck()
       return
     }
     const el = textareaRef.current
@@ -221,6 +240,10 @@ export default function FormalProofInput({
   const statusMeta = checkResult?.status_category
     ? STATUS_CATEGORY_META[checkResult.status_category]
     : undefined
+  const cursorGoals = checkResult?.cursor_goals ?? []
+  const hasCursorGoals = cursorGoals.length > 0
+  const displayedGoals = hasCursorGoals ? cursorGoals : (checkResult?.goals ?? [])
+  const cursorLineLabel = checkResult?.cursor_line ?? checkedCursorLine ?? cursor.line
 
   return (
     <div className="space-y-3">
@@ -377,7 +400,7 @@ export default function FormalProofInput({
               <button
                 type="button"
                 disabled={disabled || checkBusy || value.trim().length === 0}
-                onClick={() => onCheck(value)}
+                onClick={triggerCheck}
                 className="inline-flex min-h-[30px] items-center gap-1.5 border border-mathua-blue bg-mathua-blue-faint px-2.5 font-mono text-[11px] text-mathua-blue hover:bg-mathua-blue hover:text-mathua-surface disabled:opacity-40"
               >
                 <Play size={11} isAnimated={false} />
@@ -416,7 +439,13 @@ export default function FormalProofInput({
             id="lean4-proof-body"
             ref={textareaRef}
             value={value}
-            onChange={(event) => onChange(event.target.value)}
+            onChange={(event) => {
+              onChange(event.target.value)
+              trackCursor(event)
+            }}
+            onClick={trackCursor}
+            onKeyUp={trackCursor}
+            onSelect={trackCursor}
             onKeyDown={handleKeyDown}
             disabled={disabled}
             spellCheck={false}
@@ -523,21 +552,22 @@ export default function FormalProofInput({
               )}
 
               {/* Structured branching tactic goal cards */}
-              {checkResult.goals && checkResult.goals.length > 0 && (
+              {displayedGoals.length > 0 && (
                 <div className="space-y-2">
                   <p className="font-mono text-[10px] uppercase tracking-wider text-mathua-muted">
-                    Tactic state ({checkResult.goals.length}{' '}
-                    {checkResult.goals.length === 1 ? 'goal' : 'goals'})
+                    {hasCursorGoals
+                      ? `Tactic state at line ${cursorLineLabel} (${displayedGoals.length} ${displayedGoals.length === 1 ? 'goal' : 'goals'})`
+                      : `Remaining goals (${displayedGoals.length} ${displayedGoals.length === 1 ? 'goal' : 'goals'})`}
                   </p>
                   <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                    {checkResult.goals.map((goal, idx) => (
+                    {displayedGoals.map((goal, idx) => (
                       <div
                         key={idx}
                         className="border border-mathua-border bg-mathua-bg p-2.5 font-mono text-xs space-y-1.5"
                       >
-                        {checkResult.goals && checkResult.goals.length > 1 && (
+                        {displayedGoals.length > 1 && (
                           <div className="text-[10px] uppercase tracking-wider text-mathua-muted">
-                            Goal {idx + 1} of {checkResult.goals.length}
+                            Goal {idx + 1} of {displayedGoals.length}
                           </div>
                         )}
                         {goal.hypotheses && goal.hypotheses.length > 0 && (
