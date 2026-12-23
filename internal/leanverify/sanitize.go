@@ -37,7 +37,7 @@ var (
 		{regexp.MustCompile(`\b(?:IO|System|Lean\.Elab|Lean\.Meta|Lean\.Core)\b`), "IO and compiler internals are not permitted"},
 	}
 
-	diagHeaderRe = regexp.MustCompile(`^<stdin>:(\d+):(\d+):\s*(error|warning|info):\s*(.*)$`)
+	diagHeaderRe  = regexp.MustCompile(`^<stdin>:(\d+):(\d+):\s*(error|warning|info):\s*(.*)$`)
 	axiomsListRe  = regexp.MustCompile(`'([^']+)'\s+depends on axioms:\s*\[([^\]]*)\]`)
 	noAxiomsRe    = regexp.MustCompile(`'([^']+)'\s+does not depend on any axioms`)
 	validIdentRe  = regexp.MustCompile(`^[A-Za-z_][A-Za-z0-9_']*$`)
