@@ -24,19 +24,46 @@ ENV PATH=/opt/elan/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/
 
 WORKDIR /app
 
-# Install elan and the exact pinned Lean 4 release from formal/lean-toolchain.
 COPY formal/lean-toolchain /app/formal/lean-toolchain
 COPY formal/lakefile.toml /app/formal/lakefile.toml
-RUN curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
-    | sh -s -- -y --no-modify-path --default-toolchain none \
-    && elan toolchain install "$(cat /app/formal/lean-toolchain)" \
-    && elan default "$(cat /app/formal/lean-toolchain)"
-
-# Pre-populate the exact pinned Mathlib4 olean cache from lake-manifest.json.
 COPY formal/mathlib/lean-toolchain /app/formal/mathlib/lean-toolchain
 COPY formal/mathlib/lakefile.toml /app/formal/mathlib/lakefile.toml
 COPY formal/mathlib/lake-manifest.json /app/formal/mathlib/lake-manifest.json
-RUN cd /app/formal/mathlib && lake exe cache get
+
+# Install elan and the exact pinned Lean 4 release from formal/lean-toolchain,
+# populate the pinned Mathlib cache, then prune both trees in the same layer so
+# the final image stays below Fly's 8 GiB rootfs limit.
+#
+# `lake exe cache get` needs the unpruned toolchain because Lake builds its
+# cache helper with the bundled compiler. After that we keep only `lean` and
+# `lake` plus the runtime libraries and compiled module artifacts. The cache
+# keeps only the four artifacts Lean 4.28 loads for the full import; package
+# git history, source, binaries, traces, hashes and editor metadata are removed.
+# The benchmark script resolves LEAN_PATH from lake-manifest.json, so package
+# `.git` metadata is not needed at runtime.
+RUN set -eux; \
+    curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh \
+      | sh -s -- -y --no-modify-path --default-toolchain none; \
+    elan toolchain install "$(cat /app/formal/lean-toolchain)"; \
+    elan default "$(cat /app/formal/lean-toolchain)"; \
+    cd /app/formal/mathlib; \
+    lake exe cache get; \
+    find /app/formal/mathlib/.lake -type f \
+      ! \( -name '*.olean' -o -name '*.olean.server' -o -name '*.olean.private' -o -name '*.ir' \) \
+      -delete; \
+    find /app/formal/mathlib/.lake -type l -delete; \
+    find /app/formal/mathlib/.lake -depth -type d -empty -delete; \
+    for tool in /opt/elan/toolchains/*; do \
+      find "$tool" -mindepth 1 -maxdepth 1 ! -name bin ! -name lib -exec rm -rf {} +; \
+      find "$tool/bin" -mindepth 1 ! -name lean ! -name lake -exec rm -rf {} +; \
+      find "$tool/lib" -mindepth 1 -maxdepth 1 ! -name lean -exec rm -rf {} +; \
+      find "$tool/lib/lean" -type f \
+        ! \( -name '*.olean' -o -name '*.olean.server' -o -name '*.olean.private' -o -name '*.ir' -o -name '*.so' \) \
+        -delete; \
+      find "$tool/lib/lean" -type l -delete; \
+      find "$tool" -depth -type d -empty -delete; \
+    done; \
+    rm -rf /root/.cache /tmp/* /var/tmp/*
 
 COPY scripts/bench_lean4.py /app/scripts/bench_lean4.py
 

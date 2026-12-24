@@ -116,24 +116,37 @@ theorem bench_full_v1 (a b : ℝ) : (a + b) ^ 3 = a ^ 3 + 3 * a ^ 2 * b + 3 * a 
 }
 
 
+def _lean_prefix() -> Path:
+    """Resolve the active Lean toolchain prefix from elan/PATH."""
+    res = subprocess.run(["lean", "--print-prefix"], cwd=FORMAL_DIR, capture_output=True, text=True, check=True)
+    return Path(res.stdout.strip())
+
+
 def get_lean_path(tier: str) -> str:
-    """Resolve LEAN_PATH via `lake env printenv LEAN_PATH` so Lean runs directly without Lake overhead."""
-    cwd = FORMAL_DIR if tier == "init_std" else MATHLIB_DIR
-    res = subprocess.run(
-        ["lake", "env", "printenv", "LEAN_PATH"],
-        cwd=cwd,
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    return res.stdout.strip()
+    """Resolve LEAN_PATH from the lake manifest so Lean runs without Lake overhead.
+
+    The benchmark image prunes `.git` and source files from `.lake` to fit
+    Fly's rootfs limit; `lake env` treats missing git metadata as a URL change
+    and tries to re-clone the packages. The manifest and compiled lib
+    directories are all Lean needs.
+    """
+    project = FORMAL_DIR if tier == "init_std" else MATHLIB_DIR
+    entries: list[str] = []
+    manifest = project / "lake-manifest.json"
+    if manifest.exists():
+        data = json.loads(manifest.read_text(encoding="utf-8"))
+        for package in reversed(data.get("packages", [])):
+            name = package.get("name")
+            if name:
+                entries.append(str(project / ".lake" / "packages" / name / ".lake" / "build" / "lib" / "lean"))
+    entries.append(str(project / ".lake" / "build" / "lib" / "lean"))
+    entries.append(str(_lean_prefix() / "lib" / "lean"))
+    return os.pathsep.join(entries)
 
 
 def resolve_lean_bin() -> str:
     """Resolve the concrete Lean 4 binary path from elan/PATH."""
-    res = subprocess.run(["lean", "--print-prefix"], cwd=FORMAL_DIR, capture_output=True, text=True, check=True)
-    prefix = Path(res.stdout.strip())
-    return str(prefix / "bin" / "lean")
+    return str(_lean_prefix() / "bin" / "lean")
 
 
 def read_proc_memory_kb(pid: int) -> dict[str, int]:
@@ -299,6 +312,10 @@ def run_oneshot_bench(
         assert proc.stdin is not None
         proc.stdin.write(snippet.encode("utf-8"))
         proc.stdin.close()
+        # Python 3.11's communicate() flushes stdin even after an explicit
+        # close, raising ValueError. Drop the closed pipe so it only drains
+        # stdout and stderr.
+        proc.stdin = None
 
         max_hwm_mb = 0.0
         while proc.poll() is None:
