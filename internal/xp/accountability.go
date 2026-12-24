@@ -646,7 +646,7 @@ func EvaluatePerformance(in Input) Decision {
 			return Decision{Outcome: OutcomeFull}
 		}
 		return performanceAdjustment(OutcomePartial, -deduction, ReasonAcceptablePerformance,
-			"Task performance was acceptable, so part of the XP earned was removed.")
+			"Task performance was acceptable, but below the full-XP threshold, so part of the XP earned was removed.")
 	}
 
 	if cfg.EnableBonus && cfg.BonusAmount > 0 && task.Attempts >= p.BonusMinAttempts &&

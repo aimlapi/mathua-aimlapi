@@ -269,7 +269,7 @@ func TestWave26AnswersRecompute(t *testing.T) {
 		{"prob.mv.wishart", func(t *testing.T, p generator.Problem, kp int) int {
 			d := wave26Fact(t, p, "d")
 			if kp == 1 {
-				return wave26Fact(t, p, "nu")
+				return d * wave26Fact(t, p, "nu")
 			}
 			if kp == 2 {
 				return d

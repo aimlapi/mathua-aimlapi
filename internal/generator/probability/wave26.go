@@ -479,7 +479,7 @@ func w26Wishart(o int) generator.Problem {
 	w26I(f, "nu", nu)
 	switch o {
 	case 1:
-		return w26P(o, fmt.Sprintf("A Wishart matrix has %d degrees of freedom. How many degrees of freedom does it have?", nu), strconv.Itoa(nu), "The parameter counts degrees of freedom.", f)
+		return w26P(o, fmt.Sprintf("For a Wishart matrix in %d dimensions with %d degrees of freedom and an identity scale matrix, what is the trace of its expected value?", d, nu), strconv.Itoa(d*nu), "With an identity scale matrix, E[W] = nu times the identity matrix, so its trace is d*nu.", f)
 	case 2:
 		return w26P(o, fmt.Sprintf("A Wishart matrix in %d dimensions summarises how many variables?", d), strconv.Itoa(d), "One per dimension.", f)
 	default:
