@@ -21,7 +21,7 @@ const (
 	defaultMaxWorkers     = 4
 	defaultQueueTimeout   = 3 * time.Second
 	defaultExecTimeout    = 8 * time.Second
-	mathlibMinExecTimeout = 15 * time.Second
+	mathlibMinExecTimeout = 30 * time.Second
 	defaultLeanMemoryMB   = 1024
 	mathlibMinMemoryMB    = 2048
 	defaultLeanStackKB    = 100000
@@ -375,6 +375,7 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 		return Result{
 			Verified:    false,
 			Unavailable: true,
+			Retryable:   true,
 			Feedback:    "Lean 4 verifier is temporarily unavailable.",
 			ElapsedMs:   time.Since(start).Milliseconds(),
 		}
@@ -405,6 +406,7 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 		return Result{
 			Verified:    false,
 			Unavailable: true,
+			Retryable:   true,
 			Feedback:    "Lean 4 verifier is busy; try again in a moment.",
 			ElapsedMs:   time.Since(start).Milliseconds(),
 		}
@@ -439,6 +441,7 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 		return Result{
 			Verified:    false,
 			Unavailable: true,
+			Retryable:   true,
 			Feedback:    "Lean 4 verification timed out; no attempt was penalized.",
 			ElapsedMs:   elapsed,
 		}
@@ -500,6 +503,7 @@ func (v *LocalVerifier) Verify(ctx context.Context, req Request) Result {
 			return Result{
 				Verified:    false,
 				Unavailable: true,
+				Retryable:   true,
 				Feedback:    "Lean 4 verifier hit a resource limit; no attempt was penalized.",
 				ElapsedMs:   elapsed,
 			}

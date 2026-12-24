@@ -17,7 +17,7 @@ import (
 const (
 	remoteFailureThreshold = 5
 	remoteCooldown         = 10 * time.Second
-	remoteAttemptTimeout   = 9 * time.Second
+	remoteAttemptTimeout   = 12 * time.Second
 	remoteMaxAttempts      = 3
 	remoteRetryDelay       = 150 * time.Millisecond
 )
@@ -102,7 +102,7 @@ func waitRetry(ctx context.Context) bool {
 
 func remoteAttemptTimeoutFor(profile string) time.Duration {
 	if profile == ProfileMathlib {
-		return 18 * time.Second
+		return 35 * time.Second
 	}
 	return remoteAttemptTimeout
 }
@@ -217,6 +217,12 @@ func (c *RemoteVerifier) verifyAt(ctx context.Context, req Request, endpoint str
 			break
 		}
 		if out.Unavailable {
+			// A cold verifier can time out its first Mathlib attempt while the
+			// machine and cache are still warming. Retry transient cold-start
+			// failures inside the same call instead of returning Unavailable.
+			if out.Retryable && attempt+1 < remoteMaxAttempts && ctx.Err() == nil {
+				continue
+			}
 			c.totalDurationNanos.Add(uint64(time.Since(start).Nanoseconds()))
 			c.recordFailure(time.Now())
 			c.unavailableTotal.Add(1)

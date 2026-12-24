@@ -403,3 +403,73 @@ func TestRemoteVerifierRoundTripsMathlibFields(t *testing.T) {
 		t.Fatalf("local rejection did not run diagnostic classification: %+v", badRes)
 	}
 }
+
+func TestRemoteVerifierRetriesRetryableUnavailable(t *testing.T) {
+	var hits atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		n := hits.Add(1)
+		var res Result
+		if n == 1 {
+			res = Result{
+				Unavailable: true,
+				Retryable:   true,
+				Feedback:    "Lean 4 verification timed out; no attempt was penalized.",
+			}
+		} else {
+			res = Result{Verified: true, Feedback: "ok"}
+		}
+		_ = json.NewEncoder(w).Encode(res)
+	}))
+	defer srv.Close()
+
+	client := NewRemoteVerifier(srv.URL, "test-secret")
+	req := Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem t (P : Prop) (h : P) : P := by",
+		TheoremName: "t",
+		GoalType:    "P",
+		Body:        "exact h",
+	}
+	res := client.Verify(context.Background(), req)
+	if !res.Verified || res.Unavailable {
+		t.Fatalf("retryable unavailable was not retried to success: %+v", res)
+	}
+	if got := hits.Load(); got != 2 {
+		t.Fatalf("attempts = %d, want 2", got)
+	}
+}
+
+func TestRemoteVerifierDoesNotRetryNonRetryableUnavailable(t *testing.T) {
+	var hits atomic.Int32
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		hits.Add(1)
+		_ = json.NewEncoder(w).Encode(Result{
+			Unavailable: true,
+			Feedback:    "Mathlib 4 verification environment is not configured.",
+		})
+	}))
+	defer srv.Close()
+
+	client := NewRemoteVerifier(srv.URL, "test-secret")
+	req := Request{
+		Profile:     ProfileInitStd,
+		Header:      "theorem t (P : Prop) (h : P) : P := by",
+		TheoremName: "t",
+		GoalType:    "P",
+		Body:        "exact h",
+	}
+	res := client.Verify(context.Background(), req)
+	if !res.Unavailable || res.Verified {
+		t.Fatalf("non-retryable unavailable should be returned: %+v", res)
+	}
+	if got := hits.Load(); got != 1 {
+		t.Fatalf("attempts = %d, want 1", got)
+	}
+}
+
+func TestRemoteMathlibTimeoutExceedsServerExecTimeout(t *testing.T) {
+	clientTimeout := remoteAttemptTimeoutFor(ProfileMathlib)
+	if clientTimeout <= mathlibMinExecTimeout {
+		t.Fatalf("remote mathlib timeout %s must exceed local mathlib timeout %s", clientTimeout, mathlibMinExecTimeout)
+	}
+}

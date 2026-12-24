@@ -78,6 +78,7 @@ type Goal struct {
 type Result struct {
 	Verified        bool         `json:"verified"`
 	Unavailable     bool         `json:"unavailable,omitempty"`
+	Retryable       bool         `json:"retryable,omitempty"`
 	StatusCategory  string       `json:"status_category,omitempty"`
 	EnvironmentHint string       `json:"environment_hint,omitempty"`
 	Feedback        string       `json:"feedback"`

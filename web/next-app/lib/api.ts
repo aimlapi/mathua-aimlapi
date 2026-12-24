@@ -2236,6 +2236,8 @@ export async function checkFormalProof(
 		headers: { 'Content-Type': 'application/json' },
 		body: JSON.stringify(payload),
 		signal,
+		// Cold-start retries can outlast the default 30s client budget.
+		timeoutMs: 120000,
 	})
 	if (!res.ok) await throwWithResponse(res, 'Could not check the Lean 4 proof')
 	return (await res.json()) as FormalCheckRes
