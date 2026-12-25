@@ -203,8 +203,8 @@ func w6Gaussian(kp int) generator.Problem {
 		return w6PM(kp, fmt.Sprintf("For standard Brownian motion with $s=%d$ and $t=%d$, what is $\\operatorname{Var}(B_t-B_s)$?", s, t), strconv.Itoa(t-s),
 			"Brownian increments have variance equal to the time elapsed: $t-s$.", f)
 	default:
-		t := w6PRem(1, 4)
-		s := t + w6PRem(1, 5)
+		s := w6PRem(1, 4)
+		t := s + w6PRem(1, 5)
 		b := s * k
 		f := map[string]string{"s": strconv.Itoa(s), "t": strconv.Itoa(t), "k": strconv.Itoa(k), "b": strconv.Itoa(b)}
 		return w6PM(kp, fmt.Sprintf("For standard Brownian motion, $B_s=%d$ is observed at time $s=%d$. What is $E[B_t \\mid B_s]$ at time $t=%d$?", b, s, t), strconv.Itoa(t*k),

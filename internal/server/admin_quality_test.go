@@ -1,7 +1,11 @@
 package server
 
 import (
+	"encoding/json"
+	"net/http"
+	"net/http/httptest"
 	"testing"
+	"time"
 
 	"github.com/chuma-beep/mathua/internal/quality"
 	"github.com/chuma-beep/mathua/internal/storage"
@@ -37,5 +41,42 @@ func TestReportQualityPayloadExposesAuditFields(t *testing.T) {
 	}
 	if payload["original_question"] != report.Question || payload["expected_answer"] != report.Expected || payload["actual_learner_answer"] != report.AnswerGiven {
 		t.Fatalf("quality payload did not preserve report fields: %#v", payload)
+	}
+}
+
+func TestAdminReportQualityStatsPaginatesAllReports(t *testing.T) {
+	s := testServer(t)
+	for i := 0; i < 205; i++ {
+		if _, err := s.repo.CreateReport(storage.QuestionReport{
+			ReporterID:  "test",
+			ConceptID:   "a",
+			Kind:        "question",
+			Question:    "What is 1+1?",
+			Expected:    "2",
+			GradingType: "numeric",
+			AnswerGiven: "2",
+			Status:      "open",
+			Source:      "practice",
+			Reason:      "other",
+			CreatedAt:   time.Now(),
+		}); err != nil {
+			t.Fatalf("create report %d: %v", i, err)
+		}
+	}
+	req := httptest.NewRequest(http.MethodGet, "/api/admin/reports?stats=1", nil)
+	rec := httptest.NewRecorder()
+	s.handleAdminReportQualityStats(rec, req)
+	if rec.Code != http.StatusOK {
+		t.Fatalf("status=%d body=%s", rec.Code, rec.Body.String())
+	}
+	var payload map[string]interface{}
+	if err := json.Unmarshal(rec.Body.Bytes(), &payload); err != nil {
+		t.Fatalf("decode quality stats: %v", err)
+	}
+	if got := payload["total_reports"]; got != float64(205) {
+		t.Fatalf("total_reports=%v want 205", got)
+	}
+	if _, ok := payload["scope_limit"]; ok {
+		t.Fatalf("scope_limit should be absent: %v", payload["scope_limit"])
 	}
 }

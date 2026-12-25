@@ -673,7 +673,6 @@ func checkArithmeticAnswer(item Item) []Finding {
 
 func checkDerivativeIntegralAnswer(item Item) []Finding {
 	q := strings.TrimSpace(item.Question)
-	qPlain := latexToPlain(q)
 	type task struct {
 		integrand string
 		kind      string
@@ -739,7 +738,6 @@ func checkDerivativeIntegralAnswer(item Item) []Finding {
 			fmt.Sprintf("integrand=%q antiderivativeKey=%q", t.integrand, item.Answer),
 			"Recompute the antiderivative and accept equivalent forms and the constant of integration.")}
 	}
-	_ = qPlain
 	return nil
 }
 

@@ -1,13 +1,9 @@
 package quality
 
 import (
-	"crypto/sha256"
-	"encoding/hex"
-	"encoding/json"
 	"fmt"
 	"sort"
 	"strings"
-	"sync"
 	"time"
 )
 
@@ -34,7 +30,7 @@ func Evaluate(item Item, opts Options) (res Result) {
 				EvaluatedAt:         time.Now().UTC(),
 			}
 			for _, d := range AllDimensions {
-				res.Dimensions[d] = DimensionResult{Score: 0, Status: "fail"}
+				res.Dimensions[d] = DimensionResult{Score: 0, Status: DimensionStatusFail}
 			}
 		}
 	}()
@@ -48,7 +44,7 @@ func Evaluate(item Item, opts Options) (res Result) {
 		EvaluatedAt:   time.Now().UTC(),
 	}
 	for _, d := range AllDimensions {
-		res.Dimensions[d] = DimensionResult{Score: 1.0, Status: "pass"}
+		res.Dimensions[d] = DimensionResult{Score: 1.0, Status: DimensionStatusPass}
 	}
 
 	add := func(fs ...Finding) {
@@ -79,35 +75,30 @@ func Evaluate(item Item, opts Options) (res Result) {
 	add(mathFindings...)
 	mathVerified := len(mathFindings) > 0 || deterministicMathCheckAvailable(item)
 	if mathVerified && len(mathFindings) == 0 {
-		res.Dimensions[DimMathematicalCorrectness] = DimensionResult{Score: 1.0, Status: "pass",
+		res.Dimensions[DimMathematicalCorrectness] = DimensionResult{Score: 1.0, Status: DimensionStatusPass,
 			Explanation: "independent deterministic evaluation agrees with the answer key"}
 	} else if !mathVerified {
-		res.Dimensions[DimMathematicalCorrectness] = DimensionResult{Score: 0.8, Status: "partial",
+		res.Dimensions[DimMathematicalCorrectness] = DimensionResult{Score: 0.8, Status: DimensionStatusPartial,
 			Explanation: "no closed-form independent check was available; logical checks and grader consistency applied"}
 	}
 
 	// Grading compatibility is a separate axis from mathematical correctness.
-	gradingUnavailable := false
 	if opts.SkipGrading {
-		gradingUnavailable = true
-		res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: "unverified",
+		res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: DimensionStatusUnverified,
 			Explanation: "grading compatibility check was skipped by configuration"}
 	} else {
 		if item.GradingType == "" {
-			gradingUnavailable = true
-			res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: "unverified",
+			res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: DimensionStatusUnverified,
 				Explanation: "no grading type metadata was supplied"}
 		} else {
 			gfs := checkGrading(item, opts.Grade)
 			add(gfs...)
 			if len(gfs) == 0 && gradingRuntimeUnavailable(item, opts.Grade) {
-				gradingUnavailable = true
-				res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: "unverified",
+				res.Dimensions[DimGradingCompatibility] = DimensionResult{Score: 0.7, Status: DimensionStatusUnverified,
 					Explanation: "the symbolic grading runtime was unavailable"}
 			}
 		}
 	}
-	_ = gradingUnavailable
 
 	// Optional formal verification of a proposition.
 	if item.Formal != nil && opts.Deep != nil {
@@ -123,7 +114,7 @@ func Evaluate(item Item, opts Options) (res Result) {
 
 	// Apply findings to dimensions and compute the disposition. Critical
 	// correctness failures always reject, independent of other scores.
-	order := map[Severity]int{SeverityLow: 1, SeverityMedium: 2, SeverityHigh: 3, SeverityCritical: 4}
+	severityRank := map[Severity]int{SeverityLow: 1, SeverityMedium: 2, SeverityHigh: 3, SeverityCritical: 4}
 	reject := false
 	needsReview := false
 	humanReview := false
@@ -140,18 +131,18 @@ func Evaluate(item Item, opts Options) (res Result) {
 		}
 		d := res.Dimensions[f.Dimension]
 		target := 1.0
-		status := "pass"
+		status := DimensionStatusPass
 		switch f.Severity {
 		case SeverityCritical:
-			target, status = 0.0, "fail"
+			target, status = 0.0, DimensionStatusFail
 		case SeverityHigh:
-			target, status = 0.25, "fail"
+			target, status = 0.25, DimensionStatusFail
 		case SeverityMedium:
-			target, status = 0.6, "warning"
+			target, status = 0.6, DimensionStatusWarning
 		case SeverityLow:
-			target, status = 0.85, "warning"
+			target, status = 0.85, DimensionStatusWarning
 		}
-		if order[f.Severity] >= 3 || d.Score > target {
+		if severityRank[f.Severity] >= 3 || d.Score > target {
 			if d.Score > target {
 				d.Score = target
 				d.Status = status
@@ -171,8 +162,8 @@ func Evaluate(item Item, opts Options) (res Result) {
 		if d.Score > 0.75 {
 			d.Score = 0.75
 		}
-		if d.Status == "pass" {
-			d.Status = "partial"
+		if d.Status == DimensionStatusPass {
+			d.Status = DimensionStatusPartial
 			d.Explanation = "no concept title or knowledge-point description was supplied for alignment review"
 		}
 		res.Dimensions[DimConceptAlignment] = d
@@ -182,8 +173,8 @@ func Evaluate(item Item, opts Options) (res Result) {
 		if d.Score > 0.75 {
 			d.Score = 0.75
 		}
-		if d.Status == "pass" {
-			d.Status = "partial"
+		if d.Status == DimensionStatusPass {
+			d.Status = DimensionStatusPartial
 			d.Explanation = "no knowledge-point ordinal was supplied"
 		}
 		res.Dimensions[DimDifficultyAppropriateness] = d
@@ -194,8 +185,8 @@ func Evaluate(item Item, opts Options) (res Result) {
 		d := res.Dimensions[DimDiagnosticDiscrimination]
 		if d.Score > 0.55 {
 			d.Score = 0.55
-			if d.Status == "pass" {
-				d.Status = "limited"
+			if d.Status == DimensionStatusPass {
+				d.Status = DimensionStatusLimited
 				d.Explanation = "binary answer has a 50 percent guess floor"
 			}
 		}
@@ -234,7 +225,7 @@ func Evaluate(item Item, opts Options) (res Result) {
 	}
 	// Stable order of findings: severity descending, then code.
 	sort.SliceStable(res.Findings, func(i, j int) bool {
-		si, sj := order[res.Findings[i].Severity], order[res.Findings[j].Severity]
+		si, sj := severityRank[res.Findings[i].Severity], severityRank[res.Findings[j].Severity]
 		if si != sj {
 			return si > sj
 		}
@@ -279,80 +270,3 @@ func gradingRuntimeUnavailable(item Item, grade GradeFunc) bool {
 }
 
 // CacheStats exposes cache effectiveness for admin and audit reports.
-type CacheStats struct {
-	Hits   int `json:"hits"`
-	Misses int `json:"misses"`
-	Size   int `json:"size"`
-}
-
-// Evaluator caches verdicts by content and policy version. The deterministic
-// layer is cheap, but the same audit and admin views request the same verdicts
-// repeatedly and cached semantic/deep results must never be recomputed with a
-// different policy version silently.
-type Evaluator struct {
-	mu    sync.Mutex
-	cache map[string]Result
-	hits  int
-	miss  int
-	opts  Options
-}
-
-func NewEvaluator(opts Options) *Evaluator {
-	return &Evaluator{cache: map[string]Result{}, opts: opts}
-}
-
-func (e *Evaluator) WithOptions(opts Options) {
-	e.mu.Lock()
-	e.opts = opts
-	e.mu.Unlock()
-}
-
-func cacheKey(item Item) string {
-	cp := item
-	// Facts map order is not stable in JSON, so encode through a canonical
-	// wrapper after setting the policy version.
-	b, _ := json.Marshal(struct {
-		V    string `json:"v"`
-		Item Item   `json:"item"`
-	}{PolicyVersion, cp})
-	sum := sha256.Sum256(b)
-	return hex.EncodeToString(sum[:])
-}
-
-func (e *Evaluator) Evaluate(item Item) Result {
-	return e.EvaluateWithOptions(item, e.opts)
-}
-
-// EvaluateWithOptions evaluates with an explicit option set and caches under a
-// key that distinguishes grading and deep-verification availability.
-func (e *Evaluator) EvaluateWithOptions(item Item, opts Options) Result {
-	key := cacheKey(item) + fmt.Sprintf("|s=%t|g=%t|d=%t", opts.SkipGrading, opts.Grade != nil, opts.Deep != nil)
-	e.mu.Lock()
-	if res, ok := e.cache[key]; ok {
-		e.hits++
-		e.mu.Unlock()
-		res.Cached = true
-		return res
-	}
-	e.miss++
-	e.mu.Unlock()
-
-	res := Evaluate(item, opts)
-	e.mu.Lock()
-	e.cache[key] = res
-	e.mu.Unlock()
-	return res
-}
-
-func (e *Evaluator) Stats() CacheStats {
-	e.mu.Lock()
-	defer e.mu.Unlock()
-	return CacheStats{Hits: e.hits, Misses: e.miss, Size: len(e.cache)}
-}
-
-func (e *Evaluator) Clear() {
-	e.mu.Lock()
-	e.cache = map[string]Result{}
-	e.hits, e.miss = 0, 0
-	e.mu.Unlock()
-}

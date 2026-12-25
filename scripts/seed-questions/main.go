@@ -85,9 +85,6 @@ func main() {
 				item.Domain = c.Domain
 				item.GradingType = c.GradingType
 			}
-			if item.Source == "" {
-				item.Source = "imported"
-			}
 			res := qe.EvaluateWithOptions(item, quality.Options{SkipGrading: c == nil || c.GradingType == ""})
 			if !res.ActiveAssessmentAllowed() {
 				rejected++

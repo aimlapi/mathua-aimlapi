@@ -20,17 +20,17 @@ Root cause in the pipeline:
 2. `Registry.Register` checks only that a generator exists and that graded generators accept their own key. It had no semantic check, no independent math check and no concept check.
 3. `Registry.GenerateContext` returned the first generated problem without validating its logical relation to the stem.
 4. Diagnostic, lesson practice, review, quiz and practice selection all draw from `Registry.GenerateContext` or `BatchGenerateContext`, so every pathway inherited the defect.
-5. Curated questions imported through `scripts/seed-questions` and served by `handlePractice` had no quality check either.
+5. Curated questions imported through `scripts/seed-questions` and served by `handleLessonConcept` had no quality check either.
 6. Existing tests checked formatting, overflow, LaTeX duplication and answer-pattern leaks. None checked tautology, independent answer verification or concept alignment.
 
-Wishart now passes all three knowledge points. KP1 asks for the trace of the expected value with an identity scale matrix (`d * nu`). KP2 asks for the expected `(1,1)` entry (`nu`). KP3 asks for the number of independent off-diagonal entries (`d(d-1)/2`). The facts map is unchanged, so difficulty and prompt parameter distributions are preserved.
+Wishart now passes all three knowledge points. KP1 asks for the trace of the expected value with an identity scale matrix (`d * nu`). KP2 asks for the expected `(1,1)` entry of a Wishart matrix with scale matrix `a I`, where `a` is a random integer from 2 to 5, which equals `nu * a`. KP3 asks for the number of independent off-diagonal entries (`d(d-1)/2`). The facts map gains `a` and the template draws one extra random integer; the original `d` and `nu` ranges are unchanged.
 
 ## 2. Assessment source and pathway inventory
 
 | Source or pathway | Location | Selection or delivery | Gate coverage |
 | --- | --- | --- | --- |
 | Generator registry | `internal/generator/registry.go` | Used by study, review, remedial, practice, diagnostic, quiz and lab | Fail-closed before return, redraw then quarantine |
-| Main practice | `internal/server/server.go` `handlePractice` | Generator batch when a generator exists; curated DB rows otherwise | Generator gate plus curated evaluator filter |
+| Main practice | `internal/server/server.go` `handleLessonConcept` | Generator batch when a generator exists; curated DB rows otherwise | Generator gate plus curated evaluator filter |
 | Diagnostic CAT | `internal/diagnostic/cat.go` | Calls registry for adaptive items | Registry gate |
 | Mastery quiz | `internal/quiz/quiz.go` | Calls registry and grades via grader | Registry gate |
 | Engine next, review and remedial | `internal/engine/engine.go` | Calls `GenerateContext` and persists anchors | Registry gate |
@@ -39,7 +39,7 @@ Wishart now passes all three knowledge points. KP1 asks for the trace of the exp
 | Learner reports | `POST /api/reports`, `internal/server/reports.go` | Stored in `question_reports` | Admin detail and stats evaluate report content |
 | Admin reports | `internal/server/adminv2.go` | List, detail, status update and grade replay | Detail returns quality payload; list with `stats=1` returns aggregates |
 
-The practice handler is the only reader of the curated `questions` table during delivery. The main binary purges generated rows from that table at boot, so generated items always pass through the registry.
+`handleLessonConcept` is the only reader of the curated `questions` table during delivery. The main binary purges generated rows from that table at boot, so generated items always pass through the registry.
 
 ## 3. Defect taxonomy and rules
 
@@ -121,20 +121,20 @@ The grading-enabled audit reports zero rejects. The grading-enabled audit also c
 Repaired in the quality branch:
 
 - `prob.mv.wishart` KP1, KP2 and KP3 in `internal/generator/probability/wave26.go`, with matching recomputation tests in `wave26_test.go`. KP1 asks for the trace of the expected value. KP2 asks for the expected `(1,1)` entry with scale matrix `a I`. KP3 asks for the number of independent off-diagonal entries.
-- All 35 concepts in `wave26.go`: the seven `prob.stoch.*` concepts (quadratic variation, Ito formula, Ito isometry, Girsanov, Fokker-Planck, martingale representation and Levy characterisation), the seven `prob.stat.*` concepts (estimator, bias, consistency, sufficiency, Cramer-Rao, MLE and confidence interval), the seven `prob.mv.*` concepts (normal, conditioning, covariance, Dirichlet, copula, Wishart and elliptical), the seven `prob.comb.*` concepts (coupon, birthday, occupancy, records, permutation, hashing and bins) and the seven `prob.rel.*` concepts (hazard, survival, Weibull, reliability function, MTBF, series and parallel). Each knowledge point now asks for a derived integer quantity, keeps its facts map and recomputation test. Each passes the quality gate with at least five distinct prompts per knowledge point in twelve draws.
+- All 35 concepts in `wave26.go`: the seven `prob.stoch.*` concepts (quadratic variation, Ito formula, Ito isometry, Girsanov, Fokker-Planck, martingale representation and Levy characterisation), the seven `prob.stat.*` concepts (estimator, bias, consistency, sufficiency, Cramer-Rao, MLE and confidence interval), the seven `prob.mv.*` concepts (normal, conditioning, covariance, Dirichlet, copula, Wishart and elliptical), the seven `prob.comb.*` concepts (coupon, birthday, occupancy, records, permutation, hashing and bins) and the seven `prob.rel.*` concepts (hazard, survival, Weibull, reliability function, MTBF, series and parallel). Each knowledge point now asks for a derived integer quantity, updates its facts map to record the new prompt parameters and keeps a recomputation test. Each passes the quality gate with at least five distinct prompts per knowledge point in twelve draws.
 - `prob.process.gaussian` in `wave6_remaining.go`, with matching recomputation tests in `wave6_remaining_test.go`: covariance of Brownian motion at two times, variance of an increment and a conditional expectation given an earlier value.
 - All 22 previously quarantined machine learning concepts in `internal/generator/machinelearning/wave22.go`, with recomputation tests in `wave22_test.go`: the six `ml.causal.*` concepts (ATE, confounding, counterfactual, DAG, instrumental variables and propensity), the three `ml.kernel.*` concepts (GP regression, kernel PCA and multiple kernel), the four `ml.prob.*` concepts (Bayesian optimization, Dirichlet, MCMC and variational inference), the five `ml.robust.*` concepts (adversarial examples, distribution shift, fairness, OOD and poisoning) and the four `ml.theory.*` concepts (concentration, ERM, no free lunch and shattering). Each knowledge point now asks for a derived integer quantity and passes the quality gate.
 - Numeric grading tolerance in `internal/grader/numeric.go`: fixed decimal keys use half a unit in the last printed place, so a large key such as `9218138713.786` no longer accepts `9218138721.036` through a relative window. Exact integer keys reject nonzero fractional additions. Regression tests are in `numeric_tolerance_test.go`.
 
 The probability and machine learning redesigns removed all 22 probability rejects and all 22 machine learning rejects reported earlier, including their 39 previously quarantined concepts. Together with the discrete, linear algebra, geometry, optimization, precalculus, abstract structures, numerical analysis, ordinary differential equations, topology and algebra half-life redesigns below, no probability, machine learning, discrete, linear algebra, geometry, optimization, precalculus, abstract structures, numerical analysis, ordinary differential equations, topology or algebra concept remains quarantined in either committed audit report.
 
-- Discrete family in `internal/generator/discrete`: all 16 quarantined concepts (Dijkstra, Huffman, backtracking, branch and bound, Shannon entropy, LDPC, BCH, space complexity, approximation algorithms, characteristic roots, continued fractions, lattices, loop invariants, infinite descent, constructive proofs and Turing machines) now ask derived integer computations across all three knowledge points. Entropy lives in `variety_wave2g.go` and Turing machines in `wave6_remaining.go`; the other functions and helpers live in `wave27.go`. Recompute cases are in `wave27_test.go` and `wave6_remaining_test.go`.
+- Discrete family in `internal/generator/discrete`: all 16 quarantined concepts (Dijkstra, Huffman, backtracking, branch and bound, Shannon entropy, LDPC, BCH, space complexity, approximation algorithms, characteristic roots, continued fractions, lattices, loop invariants, infinite descent, constructive proofs and Turing machines) now ask derived integer computations across all three knowledge points. Entropy lives in `variety_wave2g.go` and Turing machines in `wave6_remaining.go`; the other functions and helpers live in `wave27.go`. Recompute cases are in `wave27_test.go` and `wave6_remaining_test.go`. Explanation notes in `counting.go` are joined with sentence punctuation.
 - Linear algebra family in `internal/generator/linalg/wave24.go`: all 10 quarantined concepts (direct sums, Jacobi splitting, residuals, convergence rates, Arnoldi, GMRES, conjugate gradients, preconditioned iterations, forward error and componentwise stability) now ask derived integer computations across all three knowledge points, with recompute cases in `wave24_test.go`. Formulas are wrapped in LaTeX and facts maps are preserved.
 
 - Geometry family in `internal/generator/geometry/wave28.go`: all four quarantined concepts (`geo.solid.platonic`, `geo.polygon.apothem`, `geo.polygon.star` and `geo.polygon.constructible`) now ask derived integer computations across all three knowledge points, with recomputation tests in `wave28_test.go`. Constructible polygons also publishes the `primes` fact used by its existing solution schema.
 - Optimization family: all five quarantined concepts (`optim.column_generation` and `optim.dantzig_wolfe` in `internal/generator/optimization/wave13b.go`, `optim.bundle_method` in `wave13c.go`, `optim.riccati` in `wave14.go` and `optim.complex_step` in `wave14c.go`) now ask derived integer computations across all three knowledge points, with recomputation tests in `recompute_test.go`.
 
-- Precalculus and abstract structures families: all five quarantined precalculus concepts (`precalc.exp.log_properties`, `precalc.trig.harmonic`, `precalc.seq.geometric_mean`, `precalc.seq.amortization` and `precalc.seq.series_bound`) in `internal/generator/precalculus/wave25.go` and all three quarantined abstract structures concepts (`abstract.structures.chain_homotopy`, `abstract.structures.direct_limit` and `abstract.structures.exact_functor`) in `internal/generator/abstract/wave23.go` now ask derived integer computations across all three knowledge points. Recompute cases live in `wave25_test.go` and `wave23_test.go`. Raw formulas are wrapped in LaTeX. The Artin and Hilbert90 parameter lists were expanded to remove variety flakes. The quarantine gate test now uses a synthetic tautology generator so it does not depend on an unrepaired concept.
+- Precalculus and abstract structures families: all five quarantined precalculus concepts (`precalc.exp.log_properties`, `precalc.trig.harmonic`, `precalc.seq.geometric_mean`, `precalc.seq.amortization` and `precalc.seq.series_bound`) in `internal/generator/precalculus/wave25.go` and all three quarantined abstract structures concepts (`abstract.structures.chain_homotopy`, `abstract.structures.direct_limit` and `abstract.structures.exact_functor`) in `internal/generator/abstract/wave23.go` now ask derived integer computations across all three knowledge points. Recompute cases live in `wave25_test.go` and `wave23_test.go`. Raw formulas are wrapped in LaTeX. The Artin and Hilbert90 parameter lists were expanded to remove variety flakes. The quarantine gate test now uses a synthetic tautology generator so it does not depend on an unrepaired concept. The `w9rDoubling` template in `wave9_remaining.go` draws its doubling count from 2 to 6 so it does not emit `1 doublings` wording.
 - Numerical analysis family: all four quarantined concepts in `internal/generator/numerical/wave16.go` and `wave16c.go` (`numa.sparse.matvec`, `numa.stochastic.quasi`, `numa.stochastic.bootstrap` and `numa.stochastic.rng`) now ask derived integer computations across all three knowledge points. Sparse matrix-vector products ask multiply-add counts and savings, quasi-Monte Carlo asks digit gain, bound factor and warm-up adjusted evaluations, bootstrap asks total observations, operation counts and replicates per worker. Random number generation asks LCG values and total seeds. Global quality checks pass.
 - Ordinary differential equations family: all three quarantined concepts in `internal/generator/odes/wave15b.go` (`ode.stiff.rosenbrock`, `ode.stiff.symplectic` and `ode.variational.geodesic`) now ask derived integer computations across all three knowledge points. Rosenbrock counts scalar unknowns, matrix factorizations and total linear solves. Symplectic integration counts force evaluations, phase-space dimension and energy-error width. Geodesics count squared lengths and angular metric components. Global quality checks pass.
 - Topology family: all three quarantined concepts in `internal/generator/topology/wave20b.go` and `wave7_remaining.go` (`topo.hom.snake_lemma`, `topo.partition_unity` and `topo.singular_homology`) now ask derived integer computations across all three knowledge points, with recomputation updates in `wave20_test.go` and `wave7_remaining_test.go`. The snake lemma counts groups, degree shifts and gaps between segments. Partition of unity counts refinement sets, overlapping support pairs and surviving nonzero functions. Singular homology counts graph first-homology rank, wedge sums and Euler characteristic. Global quality checks pass.
@@ -150,7 +150,7 @@ Creation, import and selection use one versioned policy:
 - `quality.Evaluator` caches results by SHA-256 of policy version and item content. Expensive checks such as symbolic equivalence or grader replay are skipped in the hot path when the type is not safely inferable and are run in the audit command and admin reporting.
 - `Registry.GenerateContext` evaluates each draw, redraws up to eight attempts and caches the last rejection as quarantine for that concept. A defective item cannot enter active assessment even if an earlier stage accepted it.
 - `BatchGenerateContext` returns only allowed items. If none survive, it returns `QualityError`.
-- `handlePractice` filters curated rows through the same evaluator and returns 503 if rows exist but none pass. It never falls back to an unvalidated row.
+- `handleLessonConcept` filters curated rows through the same evaluator and returns 503 if rows exist but none pass. It never falls back to an unvalidated row.
 - `scripts/seed-questions` rejects defective external rows and exits with code 2 after importing only passing rows.
 - Admin report detail evaluates the reported content and exposes the full quality payload. `GET /api/admin/reports?stats=1` aggregates quality dispositions, defect categories, defect codes and recurring concepts.
 - Existing report status changes remain in the admin audit history. Report records and learner attempts are never removed by the pipeline.
@@ -167,6 +167,8 @@ Tests added:
 
 Deterministic math verification is intentionally bounded to questions whose mathematics can be parsed exactly or evaluated safely. It computes independent answers instead of trusting generator keys, checks polynomial equivalence with exact rational coefficients and checks domain conditions such as negative discriminants and theorem hypotheses. Questions outside those parsers receive partial verification scores and are never marked mathematically verified solely because an LLM or another generator agrees.
 
+Corpus-wide format and variety sweeps call `Registry.SetQualityGate(false)` to exercise raw templates without production gate cost. Production callers leave the gate enabled.
+
 ## 8. Limitations and human review
 
 - The semantic detectors are deterministic heuristics plus exact parsers. They can miss subtle mathematical falsehoods or unusual prose. A pass means no rule matched, not a proof of correctness.
@@ -178,67 +180,74 @@ Deterministic math verification is intentionally bounded to questions whose math
 
 ## 9. Exact files changed
 
-Quality package:
-
-- `internal/quality/types.go`
-- `internal/quality/semantic.go`
-- `internal/quality/mathcheck.go`
-- `internal/quality/grading.go`
-- `internal/quality/evaluate.go`
-- `internal/quality/duplicates.go`
-- `internal/quality/report.go`
-- `internal/quality/quality_test.go`
-
-Integration and remediation:
-
-- `internal/generator/registry.go`
-- `internal/generator/generator_test.go`
-- `internal/generator/solutions_contract_test.go`
-- `internal/generator/all/quality_gate_test.go`
-- `internal/generator/probability/wave26.go`
-- `internal/generator/probability/wave26_test.go`
-- `internal/generator/probability/wave6_remaining.go`
-- `internal/generator/probability/wave6_remaining_test.go`
-- `internal/generator/machinelearning/wave22.go`
-- `internal/generator/machinelearning/wave22_test.go`
-- `internal/generator/precalculus/wave9_remaining.go`
-- `internal/grader/numeric.go`
-- `internal/grader/numeric_tolerance_test.go`
-- `internal/server/server.go`
-- `internal/server/adminv2.go`
-- `internal/server/admin_quality_test.go`
-- `internal/generator/discrete/wave27.go`
-- `internal/generator/discrete/wave27_test.go`
-- `internal/generator/discrete/variety_wave2g.go`
-- `internal/generator/discrete/wave6_remaining.go`
-- `internal/generator/discrete/wave6_remaining_test.go`
-- `internal/generator/linalg/wave24.go`
-- `internal/generator/linalg/wave24_test.go`
-- `scripts/seed-questions/main.go`
 - `cmd/audit-questions/main.go`
-- `reports/question-audit.json`
-- `internal/generator/precalculus/wave25.go`
-- `internal/generator/precalculus/wave25_test.go`
+- `docs/assessment-question-quality.md`
+- `docs/system-design.md`
+- `internal/engine/proof_order_session_test.go`
 - `internal/generator/abstract/wave23.go`
 - `internal/generator/abstract/wave23_test.go`
+- `internal/generator/algebra/bridge.go`
+- `internal/generator/all/contract_test.go`
+- `internal/generator/all/latexmath_test.go`
+- `internal/generator/all/quality_gate_test.go`
+- `internal/generator/all/selftest_test.go`
+- `internal/generator/all/variety_floor_test.go`
+- `internal/generator/all/variety_wave2b_test.go`
+- `internal/generator/all/variety_wave2c_test.go`
+- `internal/generator/all/variety_wave2g_test.go`
+- `internal/generator/discrete/counting.go`
+- `internal/generator/discrete/variety_wave2g.go`
+- `internal/generator/discrete/wave27.go`
+- `internal/generator/discrete/wave27_test.go`
+- `internal/generator/discrete/wave6_remaining.go`
+- `internal/generator/discrete/wave6_remaining_test.go`
+- `internal/generator/generator_test.go`
+- `internal/generator/geometry/wave28.go`
+- `internal/generator/geometry/wave28_test.go`
+- `internal/generator/linalg/wave24.go`
+- `internal/generator/linalg/wave24_test.go`
+- `internal/generator/machinelearning/wave22.go`
+- `internal/generator/machinelearning/wave22_test.go`
 - `internal/generator/numerical/wave16.go`
 - `internal/generator/numerical/wave16c.go`
 - `internal/generator/odes/wave15b.go`
-- `internal/generator/algebra/bridge.go`
-- `internal/generator/topology/wave7_remaining_test.go`
-- `internal/generator/topology/wave20_test.go`
-- `internal/generator/topology/wave7_remaining.go`
-- `internal/generator/topology/wave20b.go`
-- `reports/question-audit-fast.json`
-- `docs/assessment-question-quality.md`
-
-- `internal/generator/geometry/wave28.go`
-- `internal/generator/geometry/wave28_test.go`
+- `internal/generator/optimization/optimization_test.go`
+- `internal/generator/optimization/recompute_test.go`
 - `internal/generator/optimization/wave13b.go`
 - `internal/generator/optimization/wave13c.go`
 - `internal/generator/optimization/wave14.go`
 - `internal/generator/optimization/wave14c.go`
-- `internal/generator/optimization/recompute_test.go`
+- `internal/generator/precalculus/wave25.go`
+- `internal/generator/precalculus/wave25_test.go`
+- `internal/generator/precalculus/wave9_remaining.go`
+- `internal/generator/probability/wave26.go`
+- `internal/generator/probability/wave26_test.go`
+- `internal/generator/probability/wave6_remaining.go`
+- `internal/generator/probability/wave6_remaining_test.go`
+- `internal/generator/registry.go`
+- `internal/generator/solutions_contract_test.go`
+- `internal/generator/topology/wave20_test.go`
+- `internal/generator/topology/wave20b.go`
+- `internal/generator/topology/wave7_remaining.go`
+- `internal/generator/topology/wave7_remaining_test.go`
+- `internal/grader/numeric.go`
+- `internal/grader/numeric_tolerance_test.go`
+- `internal/quality/duplicates.go`
+- `internal/quality/evaluate.go`
+- `internal/quality/evaluator.go`
+- `internal/quality/grading.go`
+- `internal/quality/mathcheck.go`
+- `internal/quality/quality_test.go`
+- `internal/quality/report.go`
+- `internal/quality/semantic.go`
+- `internal/quality/types.go`
+- `internal/server/admin_quality_test.go`
+- `internal/server/adminv2.go`
+- `internal/server/diagnostic_coverage_test.go`
+- `internal/server/server.go`
+- `reports/question-audit-fast.json`
+- `reports/question-audit.json`
+- `scripts/seed-questions/main.go`
 
 ## 10. Database migrations
 

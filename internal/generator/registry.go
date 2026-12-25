@@ -18,6 +18,7 @@ import (
 // canonicalizes and validates every generated problem, which is useful while
 // authoring generators but too expensive to run on every live practice serve.
 var validateGeneratedLatex = os.Getenv("MATHUA_VALIDATE_GENERATORS") == "1"
+var generatorGraderRouter = grader.NewRouter()
 
 type Registry struct {
 	mu        sync.RWMutex
@@ -90,7 +91,7 @@ func (r *Registry) evaluateGenerated(conceptID string, gen Generator, p Problem,
 		gt = inferGradingType(gt, p.Answer)
 		if gt != "" {
 			grade = func(gradingType, expected, user string) grader.Result {
-				return grader.NewRouter().Grade(grader.GradingType(gradingType), expected, user)
+				return generatorGraderRouter.Grade(grader.GradingType(gradingType), expected, user)
 			}
 		}
 	}
@@ -227,27 +228,58 @@ func (r *Registry) Generate(conceptID string, difficulty float64) (Problem, erro
 	return r.GenerateContext(conceptID, GeneratorContext{Difficulty: difficulty})
 }
 
-func (r *Registry) GenerateContext(conceptID string, ctx GeneratorContext) (Problem, error) {
+func (r *Registry) generatorFor(conceptID string) (Generator, bool, error) {
 	r.mu.RLock()
 	gen, exists := r.gens[conceptID]
 	gate := r.qualityGate
 	r.mu.RUnlock()
 	if !exists {
-		return Problem{}, fmt.Errorf("no generator registered for concept %q", conceptID)
+		return nil, false, fmt.Errorf("no generator registered for concept %q", conceptID)
 	}
 	if gate {
 		r.mu.RLock()
 		q, isQ := r.quarantined[conceptID]
 		r.mu.RUnlock()
 		if isQ {
-			return Problem{}, &QualityError{ConceptID: conceptID, Result: q}
+			return nil, true, &QualityError{ConceptID: conceptID, Result: q}
 		}
 	}
-	if ctx.Seed != 0 {
+	return gen, gate, nil
+}
+
+func (r *Registry) seedRandom(seed int64) {
+	if seed != 0 {
 		r.randMu.Lock()
-		rand.Seed(ctx.Seed)
+		rand.Seed(seed)
 		r.randMu.Unlock()
 	}
+}
+
+func (r *Registry) warnLatex(conceptID string, p Problem, batch bool) {
+	if !validateGeneratedLatex {
+		return
+	}
+	for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
+		if batch {
+			fmt.Printf("latex warning in generator %q (batch): %s\n", conceptID, w)
+		} else {
+			fmt.Printf("latex warning in generator %q: %s\n", conceptID, w)
+		}
+	}
+}
+
+func (r *Registry) storeQuarantine(conceptID string, res quality.Result) {
+	r.mu.Lock()
+	r.quarantined[conceptID] = res
+	r.mu.Unlock()
+}
+
+func (r *Registry) GenerateContext(conceptID string, ctx GeneratorContext) (Problem, error) {
+	gen, gate, err := r.generatorFor(conceptID)
+	if err != nil {
+		return Problem{}, err
+	}
+	r.seedRandom(ctx.Seed)
 	attempts := 1
 	if gate {
 		attempts = 8
@@ -260,17 +292,11 @@ func (r *Registry) GenerateContext(conceptID string, ctx GeneratorContext) (Prob
 		}
 		last = r.evaluateGenerated(conceptID, gen, p, ctx.KPOrdinal)
 		if last.ActiveAssessmentAllowed() {
-			if validateGeneratedLatex {
-				for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
-					fmt.Printf("latex warning in generator %q: %s\n", conceptID, w)
-				}
-			}
+			r.warnLatex(conceptID, p, false)
 			return p, nil
 		}
 	}
-	r.mu.Lock()
-	r.quarantined[conceptID] = last
-	r.mu.Unlock()
+	r.storeQuarantine(conceptID, last)
 	return Problem{}, &QualityError{ConceptID: conceptID, Result: last}
 }
 
@@ -298,29 +324,13 @@ func (r *Registry) BatchGenerateContext(conceptID string, count int, ctx Generat
 	if count > 20 {
 		count = 20
 	}
-	r.mu.RLock()
-	gen, exists := r.gens[conceptID]
-	gate := r.qualityGate
-	r.mu.RUnlock()
-	if !exists {
-		return nil, fmt.Errorf("no generator registered for concept %q", conceptID)
+	gen, gate, err := r.generatorFor(conceptID)
+	if err != nil {
+		return nil, err
 	}
-	if gate {
-		r.mu.RLock()
-		q, isQ := r.quarantined[conceptID]
-		r.mu.RUnlock()
-		if isQ {
-			return nil, &QualityError{ConceptID: conceptID, Result: q}
-		}
-	}
-	if ctx.Seed != 0 {
-		r.randMu.Lock()
-		rand.Seed(ctx.Seed)
-		r.randMu.Unlock()
-	}
+	r.seedRandom(ctx.Seed)
 	problems := make([]Problem, 0, count)
 	seen := make(map[string]bool)
-	// Use higher multiplier to avoid starvation for low-entropy generators (e.g. small table-driven ML gens)
 	maxAttempts := count * 10
 	if maxAttempts < 30 {
 		maxAttempts = 30
@@ -334,20 +344,14 @@ func (r *Registry) BatchGenerateContext(conceptID string, count int, ctx Generat
 				continue
 			}
 		}
-		if validateGeneratedLatex {
-			for _, w := range latex.Validate(p.Question+"\n"+p.Explanation, latex.Generators) {
-				fmt.Printf("latex warning in generator %q (batch): %s\n", conceptID, w)
-			}
-		}
+		r.warnLatex(conceptID, p, true)
 		if !seen[p.Question] {
 			seen[p.Question] = true
 			problems = append(problems, p)
 		}
 	}
 	if gate && len(problems) == 0 {
-		r.mu.Lock()
-		r.quarantined[conceptID] = last
-		r.mu.Unlock()
+		r.storeQuarantine(conceptID, last)
 		return nil, &QualityError{ConceptID: conceptID, Result: last}
 	}
 	return problems, nil

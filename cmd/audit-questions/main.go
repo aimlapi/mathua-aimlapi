@@ -1,6 +1,6 @@
 // Command audit-questions inspects every question source the platform knows
-// about and writes a structured quality report. It is deterministic, local and
-// free of external AI dependencies.
+// about and writes a structured quality report. It is local and free of
+// external AI dependencies; repeated runs use fresh random draws.
 package main
 
 import (
@@ -152,9 +152,6 @@ func main() {
 		report.Totals.Inspected, report.Totals.Pass, report.Totals.Warning, report.Totals.Reject, report.Totals.NeedsReview, report.Totals.Critical)
 	fmt.Printf("duplicates=%d near_duplicates=%d high_risk_concepts=%d report=%s\n",
 		len(report.Duplicates), len(report.NearDuplicates), len(report.HighRiskConcepts), *outPath)
-	for _, c := range report.DefectsByCategory {
-		_ = c
-	}
 	keys := make([]string, 0, len(report.DefectsByCode))
 	for k := range report.DefectsByCode {
 		keys = append(keys, k)
@@ -219,13 +216,13 @@ func auditCurated(dbPath string, dag *concepts.DAG, ev *quality.Evaluator, skipG
 
 func auditReasoning(dag *concepts.DAG, ev *quality.Evaluator, skipGrading bool, filter map[string]bool) ([]quality.Item, []quality.Result) {
 	ev.WithOptions(quality.Options{SkipGrading: skipGrading})
-	all, err := reasoning.Catalogue()
+	catalogue, err := reasoning.Catalogue()
 	if err != nil {
 		log.Fatalf("reasoning catalogue: %v", err)
 	}
 	var items []quality.Item
 	var results []quality.Result
-	for _, x := range all {
+	for _, x := range catalogue {
 		if len(filter) > 0 && !filter[x.ConceptID] {
 			continue
 		}

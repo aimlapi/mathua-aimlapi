@@ -1120,10 +1120,18 @@ func (s *Server) handleAdminReportQualityStats(w http.ResponseWriter, r *http.Re
 		writeError(w, "method not allowed", 405)
 		return
 	}
-	reports, err := s.repo.ListReports("", 500, 0)
-	if err != nil {
-		writeError(w, "failed to list reports", 500)
-		return
+	var reports []storage.QuestionReport
+	for offset := 0; ; {
+		page, err := s.repo.ListReports("", 200, offset)
+		if err != nil {
+			writeError(w, "failed to list reports", 500)
+			return
+		}
+		reports = append(reports, page...)
+		if len(page) < 200 {
+			break
+		}
+		offset += len(page)
 	}
 	qe := quality.NewEvaluator(quality.Options{})
 	byStatus := map[string]int{}
@@ -1198,6 +1206,5 @@ func (s *Server) handleAdminReportQualityStats(w http.ResponseWriter, r *http.Re
 		"resolved_with_reason":   withResolution,
 		"recurring_defects":      recurringList,
 		"policy_version":         quality.PolicyVersion,
-		"scope_limit":            500,
 	})
 }

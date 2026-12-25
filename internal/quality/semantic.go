@@ -142,6 +142,10 @@ func stripMathForProse(s string) string {
 	return s
 }
 
+var rePremiseVerbCut = reCompile(`(?i)\s+(?:does|do|is|are|must|can|will|have|has|enter|enters|keep|keeps|appear|appears|summarised|summarized|occur|occurs|should)\b`)
+var rePremiseVerbTrim = reCompile(`(?i)\b(?:are|is|were|was|does|do|have|has|enter|enters|keep|keeps|must|can|will|should)\b`)
+var reNoRealRoots = reCompile(`(?i)\b(?:no\s+real\s+roots?|does\s+not\s+have\s+real\s+roots?)\b`)
+
 func detectTautology(item Item) []Finding {
 	q, a, ex := strings.TrimSpace(item.Question), strings.TrimSpace(item.Answer), strings.TrimSpace(item.Explanation)
 	var out []Finding
@@ -153,7 +157,7 @@ func detectTautology(item Item) []Finding {
 		askPhrase := ask[1]
 		// Cut the captured phrase at the first verb or trailing question mark
 		// so "degrees of freedom does it have" becomes "degrees of freedom".
-		cut := reCompile(`(?i)\s+(?:does|do|is|are|must|can|will|have|has|enter|enters|keep|keeps|appear|appears|summarised|summarized|occur|occurs|should)\b`).Split(askPhrase, 2)[0]
+		cut := rePremiseVerbCut.Split(askPhrase, 2)[0]
 		cut = strings.TrimSpace(strings.Trim(cut, "?.! "))
 		for _, m := range reNumberNoun.FindAllStringSubmatch(q, -1) {
 			if len(m) < 3 {
@@ -169,7 +173,7 @@ func detectTautology(item Item) []Finding {
 			}
 			premisePhrase := strings.TrimSpace(m[2])
 			// Trim the premise noun phrase at punctuation or a verb.
-			premisePhrase = reCompile(`(?i)\b(?:are|is|were|was|does|do|have|has|enter|enters|keep|keeps|must|can|will|should)\b`).Split(premisePhrase, 2)[0]
+			premisePhrase = rePremiseVerbTrim.Split(premisePhrase, 2)[0]
 			premisePhrase = strings.TrimSpace(strings.Trim(premisePhrase, "?.!,;: "))
 			if !phraseMatches(premisePhrase, cut) && !relationAliasMatches(premisePhrase, cut) {
 				continue
@@ -199,10 +203,6 @@ func detectTautology(item Item) []Finding {
 			if reCompile(`(?i)how\s+many\s+[a-z -]+\s+(?:do|does|will|would|can|must|should)\s+[^?]*\d`).MatchString(q) {
 				continue
 			}
-			if !phraseMatches(premisePhrase, cut) && !relationAliasMatches(premisePhrase, cut) {
-				continue
-			}
-			_ = remainder
 			if relationAliasMatches(premisePhrase, cut) || reAskRemainder.MatchString(" "+remainder+" ") || remainder == "" || reAskRemainder.MatchString(remainder) {
 				out = append(out, finding(DefectTautology, CategoryLogicalSemantic, DimLogicalConsistency, SeverityCritical,
 					"the stem states the quantity and then asks for the same quantity",
@@ -258,7 +258,7 @@ func detectTautology(item Item) []Finding {
 	if reHowManyQuestion.MatchString(q) && !reComputationalCue.MatchString(q) && !hasMultiNumberOperation(q) {
 		if av, ok := numericAnswer(a); ok && av == math.Trunc(av) && !strings.Contains(qLower, "probability") {
 			if ask := reCountAsk.FindStringSubmatch(q); len(ask) > 1 {
-				askPhrase := reCompile(`(?i)\s+(?:does|do|is|are|must|can|will|have|has|enter|enters|keep|keeps|appear|appears|summarised|summarized|occur|occurs|should)\b`).Split(ask[1], 2)[0]
+				askPhrase := rePremiseVerbCut.Split(ask[1], 2)[0]
 				for _, m := range reNumberNoun.FindAllStringSubmatch(q, -1) {
 					if len(m) < 3 {
 						continue
@@ -267,7 +267,7 @@ func detectTautology(item Item) []Finding {
 					if err != nil || math.Abs(n-av) > 1e-12 {
 						continue
 					}
-					premisePhrase := reCompile(`(?i)\b(?:are|is|were|was|does|do|have|has|enter|enters|keep|keeps|must|can|will|should)\b`).Split(m[2], 2)[0]
+					premisePhrase := rePremiseVerbTrim.Split(m[2], 2)[0]
 					if phraseMatches(strings.TrimSpace(premisePhrase), strings.TrimSpace(askPhrase)) {
 						out = append(out, finding(DefectTautology, CategoryLogicalSemantic, DimAnswerLeakage, SeverityCritical,
 							"the answer is a number already given in the stem and the question asks directly for that same quantity",
@@ -359,7 +359,7 @@ func parseQuadraticCoeffs(s string) (a, b, c float64, ok bool) {
 		return 0, 0, 0, false
 	}
 	a, b, c = 0, 0, 0
-	hasX2, hasX := false, false
+	hasX2 := false
 	for _, p := range parts {
 		p = strings.TrimSpace(p)
 		if p == "" {
@@ -396,7 +396,6 @@ func parseQuadraticCoeffs(s string) (a, b, c float64, ok bool) {
 				return 0, 0, 0, false
 			}
 			b += sign * v
-			hasX = true
 		default:
 			v, err := strconv.ParseFloat(p, 64)
 			if err != nil {
@@ -408,13 +407,12 @@ func parseQuadraticCoeffs(s string) (a, b, c float64, ok bool) {
 	if !hasX2 {
 		return 0, 0, 0, false
 	}
-	_ = hasX
 	return a, b, c, true
 }
 
 func detectPremiseContradictions(item Item) []Finding {
 	var out []Finding
-	q, a, ex := item.Question, strings.ToLower(item.Answer), strings.ToLower(item.Explanation)
+	q, a := item.Question, strings.ToLower(item.Answer)
 	combined := strings.ToLower(q + " " + item.Answer + " " + item.Explanation)
 
 	// Quadratic with negative discriminant claimed to have real roots, or
@@ -431,13 +429,13 @@ func detectPremiseContradictions(item Item) []Finding {
 					denies := strings.Contains(a, "no real") || strings.Contains(a, "none") || strings.TrimSpace(a) == "0" ||
 						strings.Contains(a, "does not have") || strings.Contains(a, "no solution") || strings.Contains(a, "empty")
 					asksCount := reCompile(`(?i)how\s+many\s+real\s+roots|does\s+.*have\s+(?:any\s+)?real\s+roots`).MatchString(q)
-					presumes := reRootsPresumed.MatchString(q) && !asksCount && !reCompile(`(?i)\b(?:no\s+real\s+roots?|does\s+not\s+have\s+real\s+roots?)\b`).MatchString(q)
+					presumes := reRootsPresumed.MatchString(q) && !asksCount && !reNoRealRoots.MatchString(q)
 					if !denies && (presumes || strings.Contains(combined, "x =")) {
 						out = append(out, finding(DefectInvalidPremise, CategoryMathCorrectness, DimMathematicalCorrectness, SeverityCritical,
 							"the stem asks for real roots of a quadratic whose discriminant is negative",
 							fmt.Sprintf("%s has discriminant %.4g", expr, disc),
 							"Ask for complex roots, ask how many real roots exist (answer 0) or rewrite the equation so real roots exist."))
-					} else if denies && !asksCount && !reCompile(`(?i)\b(?:no\s+real\s+roots?|does\s+not\s+have\s+real\s+roots?)\b`).MatchString(q) && presumes {
+					} else if denies && !asksCount && !reNoRealRoots.MatchString(q) && presumes {
 						out = append(out, finding(DefectInvalidPremise, CategoryLogicalSemantic, DimLogicalConsistency, SeverityHigh,
 							"the question presumes real roots exist while the answer says none exist",
 							fmt.Sprintf("%s has negative discriminant %.4g", expr, disc),
@@ -549,7 +547,6 @@ func detectPremiseContradictions(item Item) []Finding {
 				"State a restriction (for example x > 0) or expect both solutions."))
 		}
 	}
-	_ = ex
 	return out
 }
 
@@ -681,10 +678,6 @@ func detectExplanationMismatch(item Item) []Finding {
 				fmt.Sprintf("explanation says %q, key is %q", m[0], item.Answer),
 				"Correct the answer key or the explanation so both assert the same value."))
 		}
-	}
-	if strings.Contains(strings.ToLower(item.Question), "answer") && strings.Contains(strings.ToLower(ex), "answer is") {
-		// Explicit explanation-time answer announcements are not leakage; the
-		// explanation is shown after submission.
 	}
 	return out
 }

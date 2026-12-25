@@ -204,7 +204,7 @@ func w22VI(o int) generator.Problem {
 	case 2:
 		return w22P(o, fmt.Sprintf("A reparameterised gradient estimator uses %d Monte Carlo samples for each of %d latent variables. How many likelihood evaluations are needed per gradient estimate?", m, k), strconv.Itoa(m*k), "One likelihood evaluation per sample per latent variable.", f)
 	default:
-		return w22P(o, fmt.Sprintf("A Gaussian variational posterior has %d dimensions and diagonal covariance. How many distinct covariance entries are there on and above the diagonal?", k), strconv.Itoa(k*(k+1)/2), "A symmetric k by k matrix has k(k+1)/2 distinct entries.", f)
+		return w22P(o, fmt.Sprintf("A Gaussian variational posterior has %d dimensions and a full covariance matrix. How many distinct covariance entries are there on and above the diagonal?", k), strconv.Itoa(k*(k+1)/2), "A symmetric k by k matrix has k(k+1)/2 distinct entries.", f)
 	}
 }
 

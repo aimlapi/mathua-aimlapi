@@ -13,6 +13,17 @@ import (
 // GradeFunc lets a caller supply a custom grader, for example a
 // generator.GradedGenerator's own Grade method, without importing the
 // generator package here.
+
+var (
+	slashZeroPattern    = reCompile(`/(?:0+(?:\.0*)?)(?:$|[^0-9.])`)
+	fracZeroPattern     = reCompile(`\\frac\{[^{}]*\}\{(?:0+(?:\.0*)?)\}`)
+	defaultGraderRouter = grader.NewRouter()
+)
+
+func hasZeroDenominator(answer string) bool {
+	return slashZeroPattern.MatchString(answer) || fracZeroPattern.MatchString(answer)
+}
+
 type GradeFunc func(gradingType, expected, userAnswer string) grader.Result
 
 func checkGrading(item Item, grade GradeFunc) []Finding {
@@ -37,15 +48,14 @@ func checkGrading(item Item, grade GradeFunc) []Finding {
 		}
 		return nil
 	}
-	if strings.Contains(item.Answer, "/0") || strings.Contains(item.Answer, "\\frac{") && strings.Contains(item.Answer, "}{0}") {
+	if hasZeroDenominator(item.Answer) {
 		return []Finding{finding(DefectInvalidAnswerSpec, CategoryAnswerGrading, DimAnswerValidity, SeverityCritical,
 			"the answer key contains division by zero", item.Answer,
 			"Replace the key with a defined value or make the question ask why it is undefined.")}
 	}
 	if grade == nil {
 		grade = func(gradingType, expected, userAnswer string) grader.Result {
-			router := grader.NewRouter()
-			return router.Grade(grader.GradingType(gradingType), expected, userAnswer)
+			return defaultGraderRouter.Grade(grader.GradingType(gradingType), expected, userAnswer)
 		}
 	}
 	var out []Finding
@@ -72,7 +82,7 @@ func checkGrading(item Item, grade GradeFunc) []Finding {
 			"Reject empty input before comparing."))
 	}
 	// A clearly unrelated wrong response must not be accepted.
-	wrong := clearlyWrongAnswer(item.Answer, gt)
+	wrong := wrongAnswerProbe(item.Answer, gt)
 	if wrong != "" {
 		res := grade(gt, item.Answer, wrong)
 		if !res.Unavailable && res.Correct {
@@ -156,7 +166,7 @@ func graderResult(item Item, grade GradeFunc) grader.Result {
 		return grader.Result{Unavailable: true}
 	}
 	if grade == nil {
-		router := grader.NewRouter()
+		router := defaultGraderRouter
 		return router.Grade(grader.GradingType(item.GradingType), item.Answer, item.Answer)
 	}
 	return grade(item.GradingType, item.Answer, item.Answer)
@@ -170,7 +180,7 @@ func looksLikeProofPayload(answer string) bool {
 	return strings.Contains(a, "Proof") && strings.Contains(a, "\n")
 }
 
-func clearlyWrongAnswer(answer, gt string) string {
+func wrongAnswerProbe(answer, gt string) string {
 	a := strings.TrimSpace(strings.ToLower(answer))
 	switch a {
 	case "yes":

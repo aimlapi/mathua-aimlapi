@@ -101,10 +101,21 @@ var AllDimensions = []Dimension{
 	DimGradingCompatibility,
 }
 
+type DimensionStatus string
+
+const (
+	DimensionStatusPass       DimensionStatus = "pass"
+	DimensionStatusPartial    DimensionStatus = "partial"
+	DimensionStatusFail       DimensionStatus = "fail"
+	DimensionStatusWarning    DimensionStatus = "warning"
+	DimensionStatusUnverified DimensionStatus = "unverified"
+	DimensionStatusLimited    DimensionStatus = "limited"
+)
+
 type DimensionResult struct {
-	Score       float64 `json:"score"`
-	Status      string  `json:"status"`
-	Explanation string  `json:"explanation,omitempty"`
+	Score       float64         `json:"score"`
+	Status      DimensionStatus `json:"status"`
+	Explanation string          `json:"explanation,omitempty"`
 }
 
 type Disposition string
