@@ -205,7 +205,7 @@ export default function NotePage() {
               rel="noreferrer"
               style={{ color: 'var(--text-primary)', textDecoration: 'underline' }}
             >
-              tip the project on Myhappr
+              show me love on Selar
             </a>
             . That support helps keep Mathua free. It pays for hosting and diagrams, funds the time
             that goes into the curriculum and platform, and supports ongoing improvements and future
