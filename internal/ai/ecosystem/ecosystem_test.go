@@ -20,7 +20,7 @@ func TestRegistryCoversAllThreePriorities(t *testing.T) {
 		"mistral", "groq", "together", "fireworks", "xai",
 		"qwen", "zai", "minimax", "moonshot", "qianfan", "tencent",
 		"cohere", "nvidia_nim", "cerebras", "deepinfra", "novita",
-		"siliconflow", "huggingface", "replicate",
+		"siliconflow", "huggingface", "replicate", "aimlapi",
 		"litellm", "ollama", "lmstudio", "vllm", "sglang", "custom_openai",
 	}
 	for _, id := range required {

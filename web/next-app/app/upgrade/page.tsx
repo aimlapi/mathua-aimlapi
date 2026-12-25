@@ -67,7 +67,7 @@ const PLUS_FEATURES = [
   },
   {
     title: 'Bring Your Own AI & MCP',
-    body: 'Connect your own API key or local Ollama model across 30 providers with per-task routing, or connect ChatGPT, Claude, Cursor and VS Code read-only to your Mathua study plan via MCP.',
+    body: 'Connect your own API key or local Ollama model across 31 providers with per-task routing, or connect ChatGPT, Claude, Cursor and VS Code read-only to your Mathua study plan via MCP.',
     href: '/settings',
   },
 ]
