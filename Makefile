@@ -23,6 +23,7 @@ fmt-check:
 # ordinals. The fuzz target below stays unseeded on purpose.
 test: fmt-check
 	python3 scripts/check_duplicate_tests.py
+	python3 -m unittest scripts/test_bench_lean4.py
 	go vet ./...
 	GODEBUG=randseednop=0 go test ./...
 
