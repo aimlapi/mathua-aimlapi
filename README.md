@@ -9,7 +9,7 @@
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?style=flat-square&logo=go&logoColor=white)](https://golang.org)
 [![React](https://img.shields.io/badge/React-18+-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
 [![License](https://img.shields.io/badge/license-MIT-c8a96e?style=flat-square)](LICENSE)
-[![Support Show Me Love](https://img.shields.io/badge/support-Show%20Me%20Love-c8a96e?style=flat-square)](https://selar.com/showlove/wisddom)
+[![Support the project on Selar](https://img.shields.io/badge/support-the%20project%20on%20Selar-c8a96e?style=flat-square)](https://selar.com/showlove/wisddom)
 [![Sponsor](https://img.shields.io/badge/sponsor-GitHub-a8a0f0?style=flat-square)](https://github.com/sponsors/chuma-beep)
 [![Concepts](https://img.shields.io/badge/concepts-4035-a8a0f0?style=flat-square)](#content)
 [![Domains](https://img.shields.io/badge/domains-43-c8a96e?style=flat-square)](#content)

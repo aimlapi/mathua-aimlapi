@@ -49,7 +49,7 @@ describe('the contact page', () => {
   it('publishes the support page and the owner profiles', () => {
     render(<ContactPage />)
 
-    const support = screen.getByRole('link', { name: 'show me love on Selar' })
+    const support = screen.getByRole('link', { name: 'support the project on Selar' })
     expect(support).toHaveAttribute('href', 'https://selar.com/showlove/wisddom')
     expect(support).toHaveAttribute('target', '_blank')
     expect(support).toHaveAttribute('rel', 'noreferrer')
