@@ -138,7 +138,7 @@ export default function ContactPage() {
         <p style={textStyle}>
           If you would like to support the project, you can{' '}
           <a href={SUPPORT_URL} target="_blank" rel="noreferrer" style={linkStyle}>
-            tip Mathua on Myhappr
+            show me love on Selar
           </a>
           . Support helps keep Mathua free, funds ongoing improvements to the curriculum and
           platform, and contributes to future app work such as a mobile app.

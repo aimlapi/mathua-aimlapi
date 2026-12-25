@@ -287,7 +287,7 @@ export default function Footer({ className = '' }: FooterProps) {
                 rel="noreferrer"
                 className="inline-flex min-h-[32px] items-center justify-center border border-current px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors hover:bg-white/10"
               >
-                Support Mathua
+                show me love on Selar
               </a>
             </div>
             <a

@@ -16,7 +16,7 @@ describe('the footer creator links', () => {
   it('opens the public support page, not the creator dashboard', () => {
     render(<Footer />)
 
-    const support = screen.getByRole('link', { name: 'Support Mathua' })
+    const support = screen.getByRole('link', { name: 'show me love on Selar' })
     expect(support).toHaveAttribute('href', SUPPORT_URL)
     expect(support).toHaveAttribute('target', '_blank')
     expect(support).toHaveAttribute('rel', 'noreferrer')
